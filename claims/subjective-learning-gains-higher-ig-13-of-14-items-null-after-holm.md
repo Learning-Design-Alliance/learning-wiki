@@ -54,3 +54,4 @@ Tertiary endpoint from a 14-item adapted comparative self-assessment completed b
 - [First-year students' engagement advantage for differentiated instruction reached nominal significance but did not survive correction for multiple comparisons](di-engagement-first-year-nominal-not-robust.md) — related
 - [No OSCE item-level between-group difference remained significant after false discovery rate adjustment](osce-item-level-no-significant-differences.md) — related
 - [After adjusting for pre-test scores, chatbot users and non-users differed only in attainment value (B = 0.45, p = 0.010), a difference that did not survive Holm correction for 15 outcomes](ancova-attainment-value-only-nonsurviving.md) — related
+- [Image-generative AI during convergence yields higher final Aesthetic Quality at the unadjusted level but not after Holm correction](image-ai-convergence-aesthetic-quality-mixed.md) — related

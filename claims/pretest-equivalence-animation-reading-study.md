@@ -48,3 +48,4 @@ Independent-samples t-test on the 60 homogenized learners (30 per group, selecte
 - [Before treatment, the reciprocal teaching and control groups did not differ significantly on IELTS reading pretest scores](rtp-study-pretest-equivalence.md) — related
 - [The experimental and control groups were statistically comparable in reading comprehension before the treatment began](pretest-equivalence-presentation-strategy-groups.md) — related
 - [The two groups were equivalent on reading comprehension and DM knowledge before the intervention](dm-study-pretest-equivalence.md) — a broader claim this one bears on
+- Before the intervention, the experimental and control groups did not differ significantly in Blue Calico knowledge (pre-test baseline equivalence) — related

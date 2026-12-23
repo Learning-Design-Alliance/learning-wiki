@@ -103,3 +103,4 @@ The authors place this alongside earlier cross-domain findings of a modest link 
 - [Eight tested determinants, including cognitive ability, conscientiousness, gender, and performance-avoidance, show no significant meta-analytic effect on achievement](nonsignificant-determinants-personality-cognitive-ability.md) — reports the opposite
 - [Weight analysis identifies academic self-efficacy, conscientiousness, cognitive ability, SES, gender, and performance-avoidance as leading determinants of high school achievement](weight-analysis-leading-determinants.md) — related
 - [Achievement emotions relate to personality, control and value appraisals, and context perceptions as antecedents, and to strategy use, cognitive performance, and health problems as outcomes](nomological-network-achievement-emotions-antecedents-outcomes.md) — related
+- [Cooperation scores correlate positively with all five personality traits](cooperation-correlates-with-all-five-traits.md) — related

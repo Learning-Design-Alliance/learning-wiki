@@ -51,3 +51,4 @@ Descriptive statistics of Likert-scale items from the ASSA instrument administer
 - [Elementary students' perceived science ability significantly increased after the Dark Skies, Bright Kids astronomy program, while creativity and science aspirations did not change significantly](dsbk-science-confidence-increased.md) — reports the opposite
 - [The course produces no significant change in interest and no change in perceived relevance of science](cosmology-course-no-interest-relevance-change.md) — related
 - [Slalom control-training performance showed a positive trend after the intervention, but the increase in mean performance was not statistically significant](slalom-performance-gain-not-significant.md) — related
+- [Intervention students reported significantly improved attitudes toward science and astronomy while non-intervention students' attitude scores significantly dropped](attitudes-significant-small-effect-intervention.md) — reports the opposite

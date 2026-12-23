@@ -54,6 +54,7 @@ Preceptors in this study described deliberately moving learners from observation
 - [Structured stepwise endodontic curriculum: preclinical training, clinical observation, then supervised clinical practice](stepwise-endodontic-curriculum-preclinical-observation-practice.md)
 - [Scaffolded curricular progression: peer-designed collaborative simulation early, transitioning to individual encounters with professional standardized patients and then real patients](scaffolded-collaborative-to-individual-simulation-progression.md)
 - [Tiered ECE implementation: virtual and case-based learning first, then simulated patient interaction, then supervised real patient contact](tiered-ece-implementation-strategy.md)
+- [A stepwise preclinical learning flow: begin with high-frequency, higher-evidence formulas, progress to specialty-prevalent cases, then teach Sho-based theoretical foundations](kampo-stepwise-learning-flow-strategy.md)
 
 ## Examples
 -

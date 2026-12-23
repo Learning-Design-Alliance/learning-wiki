@@ -53,3 +53,4 @@ The review reports, citing Howard and Scott, a study on flexibility in a technol
 - [Students value the ability to pause, rewind and replay video podcasts to suit their own pace](podcast-control-pause-replay-valued.md) — related
 - [Synchronous students felt constrained by the lecturer's schedule while asynchronous students appreciated flexibility in managing their own time](time-management-flexibility-theme.md) — related
 - [Nearly all students appreciate instructor-generated videos, mainly because they perceive improved understanding](students-appreciate-instructor-generated-videos.md) — related
+- [Self-paced delivery of a wellbeing programme suits a self-directed student but leads others to put it off](self-paced-wellbeing-programme-suits-some-delays-others.md) — related

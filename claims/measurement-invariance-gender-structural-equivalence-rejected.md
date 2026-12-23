@@ -9,6 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-23
 sources:
   - id: alave-mamani-2026
     resource: "https://doi.org/10.1186/s40359-026-05450-0"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Configural–metric–scalar invariance held (ΔCFI ≤ 0.003 at every step), while the free-versus-constrained structural comparison rejected equivalence (Δχ2(8)=17.86, p=0.022). [→ Alave Mamani 2026](#alave-mamani-2026)

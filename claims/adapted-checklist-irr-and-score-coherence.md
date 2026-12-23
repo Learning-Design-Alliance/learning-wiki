@@ -74,3 +74,4 @@ Reliability analysis within the same RCT: two trained raters scored each session
 - [Assessment instruments show excellent internal consistency and inter-rater reliability in the feasibility study](simulator-assessment-reliability-excellent.md) — related
 - [Validity evidence for pandemic-adapted assessments was strikingly limited, confined to inter-rater reliability in a minority of studies](covid19-validity-evidence-limited.md) — related
 - [The adapted SPIKES-Based Performance Evaluation Checklist showed a reliability coefficient of 0.82, with positive correlations between the SPIKES subgroups and the measurement tool](spikes-checklist-reliability-alpha-082.md) — related
+- [DOPS checklist scores correlated strongly with global expert impression, while subjective competence correlated only weakly with objective performance](dops-global-impression-correlation-subjective-objective-weak.md) — related

@@ -68,3 +68,4 @@ Problems in the article itself, found on checking this page against it: Printed 
 - [The authors interpret the rally improvement as indirect evidence that instructional self-talk facilitates shifting of attention between sequential stimuli](self-talk-attention-shifting-interpretation.md) — related
 - [The self-talk intervention group achieved significantly better overall performance on the complex multi-stroke tennis rally than the control group](self-talk-improves-overall-rally-performance.md) — related
 - [Experts' complex movements are flexibly controlled via mental basic action concepts stored in long-term memory, as shown with tennis serves](bacs-long-term-memory-experts.md) — a broader claim this one bears on
+- [Practising with strategic instructional self-talk improves novices' golf putting more than the same practice without self-talk](self-talk-improves-golf-putting-novices.md) — related

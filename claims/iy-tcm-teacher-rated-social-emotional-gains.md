@@ -55,3 +55,4 @@ Pre- to post-intervention paired t-tests (Table 2) of teacher-rated outcomes in 
 - [Preschool children showed larger gains in peer-relations/empathy after IY-TCM than primary school children](iy-tcm-preschool-greater-gains-than-primary.md) — related
 - [IY-TCM effects did not differ significantly by training level (university vs local community) or by whether delivery was by teachers or other school-based professionals](iy-tcm-effective-regardless-training-background.md) — related
 - [Students with lower baseline social and academic competence benefited more from IY TCM than similar peers in control classrooms](iy-tcm-baseline-risk-moderation.md) — related
+- [Social skill scores rose from pre-test to post-test after gamified learning in one group with no comparison group, with largest gains for peer relationships and compliance with rules and more moderate gains for self-management and assertive behavior](differential-gains-social-skill-dimensions.md) — related

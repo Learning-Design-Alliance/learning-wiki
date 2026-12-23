@@ -55,3 +55,4 @@ Bootstrapping mediation analysis (5,000 resamples, bias-corrected 95% CIs) on th
 - [P-O fit is positively associated with pre-service preschool teachers' job satisfaction during internship](po-fit-positive-job-satisfaction-preservice-interns.md) — related
 - [P-O fit positively predicts teaching self-efficacy and perceived teacher competence](po-fit-predicts-efficacy-and-competence.md) — related
 - [Self-efficacy and pedagogical competence chain-mediate the resilience-to-well-being relationship](chain-mediation-self-efficacy-competence-wellbeing.md) — related
+- [Teachers’ self-efficacy is positively related to commitment to teaching, more so when self-efficacy is measured as Bandura defined it](teacher-self-efficacy-commitment-synthesis.md) — related

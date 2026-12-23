@@ -71,3 +71,4 @@ Same learning-experience survey. The article reports "R&R participants expressed
 - [Conversation-log analysis found the system hosted coherent EMT-based dialogues but was lenient toward partial explanations and sometimes repeated requests](conversation-analysis-coherent-but-lenient.md) — related
 - [In Evaluation 2, Ruffle&Riley showed no significant learning gains over reading despite requiring much more learning time](rr-eval2-no-gain-advantage-over-reading.md) — related
 - [Ruffle&Riley was rated significantly more helpful for understanding, remembering, and support, and more enjoyable and coherent, than the QA chatbot conditions](rr-higher-learning-experience-ratings-than-qa-chatbots.md) — related
+- [Students rate an AI tutor as enjoyable and helpful in a course where the tutor produced no significant learning difference](favourable-ai-tutor-ratings-without-learning-gains.md) — related

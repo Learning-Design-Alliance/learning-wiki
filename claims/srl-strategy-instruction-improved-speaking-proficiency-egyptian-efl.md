@@ -49,3 +49,4 @@ One-group pre-posttest quasi-experiment with forty third-year English majors at 
 - [Speaking anxiety scores decreased significantly from pretest to posttest after self-regulated strategy instruction, in one group of Egyptian EFL university students with no comparison group](srl-strategy-instruction-reduced-speaking-anxiety.md) — related
 - [Speaking proficiency and speaking anxiety were significantly negatively correlated at posttest](speaking-proficiency-anxiety-negative-correlation.md) — related
 - [Theme-based blended learning is associated with a statistically significant pre/post gain in overall oral performance (η² = 0.960) among Egyptian EFL university students](tbl-oral-performance-overall-gain.md) — related
+- [Grade 9 EFL students' English speaking scores were significantly higher after instruction with the MICRO-DST model than before it, with no comparison group](micro-dst-raises-efl-speaking-scores.md) — related

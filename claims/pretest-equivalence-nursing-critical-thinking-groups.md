@@ -52,3 +52,4 @@ Static-group comparison design; Levene's test and t-test on pre-test vignette sc
 - [Experimental group's critical thinking disposition improved significantly from pre-test to post-test](experimental-group-cctdi-pre-post-gain.md) — related
 - [Active-learning sequence did not significantly improve critical thinking scores over control](active-learning-no-significant-critical-thinking-gain.md) — related
 - [No significant pre-intervention difference in creative thinking scores between the experimental and control groups](pjbl-tps-pretest-no-significant-difference.md) — related
+- Experimental and control groups were statistically equivalent before the intervention (Cramér's V 0.049–0.122 across Q-sort blocks) — related

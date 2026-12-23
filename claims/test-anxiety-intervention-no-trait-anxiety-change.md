@@ -55,3 +55,5 @@ Regression of post-course trait anxiety on treatment controlling for pre-course 
 - [Learning strategies relate to test anxiety: persistence positively, environmental structuring negatively, time management not significantly, and women report higher test anxiety](learning-strategies-test-anxiety-effects.md) — related
 - [Combined expressive writing and arousal reappraisal interventions raised exam points for all students, with no differential benefit for women or highly anxious students](test-anxiety-interventions-raise-exam-points-for-all-students.md) — related
 - [Combining expressive writing with arousal reappraisal yields no additional benefit over either intervention alone](combined-expressive-writing-reappraisal-no-added-benefit.md) — related
+- [Trait test anxiety is negatively associated with final course grade and first exam performance in introductory biology and chemistry courses](trait-test-anxiety-negatively-predicts-stem-course-performance.md) — related
+- [The cognitive reappraisal intervention failed to reduce test anxiety or improve performance relative to placebo across institutions](reappraisal-intervention-failed-replication.md) — related

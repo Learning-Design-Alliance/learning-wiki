@@ -72,3 +72,5 @@ This PRISMA-based systematic review screened 86 articles down to 12 studies (17 
 - [Anchoring-and-adjusting perspective taking saves effort but adjustments systematically fall short](anchoring-adjustment-insufficient.md) — related
 - [Boundary conditions: some biases fit the two meta-biases only with argument or for some subgroups](meta-bias-boundary-conditions.md) — related
 - [Full disclosure of case content to faculty introduces hindsight bias into traditional case-based learning, risking reduced student exposure to diagnostic uncertainty](cl-full-disclosure-cbl-hindsight-bias.md) — related
+- [Brief lessons on cognitive biases and ways to counter them are reported to reduce bias for at least two to three months](brief-bias-education-reduces-bias-for-months-review.md) — related
+- [The authors argue that adding education about cognitive biases to existing social cognition programmes will make them more effective](debiasing-education-added-to-social-cognition-programmes-argument.md) — related

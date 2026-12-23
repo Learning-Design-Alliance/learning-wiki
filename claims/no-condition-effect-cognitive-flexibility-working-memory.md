@@ -70,3 +70,4 @@ The article also reports that "None of the types of play had a signiﬁcant adve
 - [Changes in inhibition control and working memory, but not cognitive flexibility, predict change in children's emotional competence](ic-wm-change-predicts-ec-change.md) — related
 - [Cognitive flexibility shows no significant association with sensorimotor synchronization in any task condition](cognitive-flexibility-no-sms-association.md) — related
 - [Play condition had a main effect only on motor persistence, with Child-led and Adult-led play each improving more than the Control group](play-condition-main-effect-motor-persistence.md) — related
+- [In a small randomised pilot, a 12-week executive function programme led to greater gains than a control condition in inhibition and in teacher-rated cognitive flexibility, working memory and global executive functioning in children aged 6–8](ef-intervention-significant-gains-inhibition-flexibility-working-memory.md) — related

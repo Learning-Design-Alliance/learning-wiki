@@ -13,7 +13,7 @@ generated:
 # Working Memory
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 221 claims (127 show a difference, 59 mixed, 35 no difference) · 182 studies (80 causal, 38 associational, 30 review, 18 quant-synthesis, 9 theoretical, 4 qualitative, 2 design), `q1`–`q4` · 41 of 182 report an effect size · 212 claims rest on one study
+> **Evidence** · 227 claims (130 show a difference, 60 mixed, 37 no difference) · 189 studies (85 causal, 40 associational, 30 review, 18 quant-synthesis, 9 theoretical, 4 qualitative, 2 design), `q1`–`q4` · 43 of 189 report an effect size · 216 claims rest on one study
 
 ## Description
 How much a learner can hold and manipulate at once. It is the best-evidenced dimension here and the most directly actionable: it converts into element counts per screen, whether two sources must be read together, and whether a problem is given whole or as a worked example. Capacity is near-fixed, but *effective* capacity is not — prior knowledge supplies the schemas that let several items be held as one, which is why the same screen overloads a novice and not an expert [~S].
@@ -259,6 +259,12 @@ How much a learner can hold and manipulate at once. It is the best-evidenced dim
 - [VR induces higher extraneous cognitive load than video, and extraneous load is negatively associated with self-efficacy](../claims/vr-higher-extraneous-cognitive-load-than-video.md) [+M] — measured as an outcome of the instruction studied
 - [Primary students taught with worked examples reported lower extraneous cognitive load than a class taught with question prompts, with no significant difference in intrinsic load](../claims/worked-examples-lower-extraneous-cognitive-load.md) [+M] — measured as an outcome of the instruction studied
 - [Grade 12 EFL learners in classes taught with gesture-based Leap Motion activities scored higher on working memory after six weeks than those in traditionally taught classes, in a non-randomised comparison (d = 0.99)](../claims/gesture-based-efl-working-memory-gains.md) [+M] — measured as an outcome of the instruction studied
+- [Higher spatial working memory capacity is associated with longer reaction times in tennis players' offensive tactical decision-making](../claims/high-swm-slower-tactical-reaction-time.md) [+S] — learners who differ on it differ in outcomes
+- [Phonological and central executive working memory predicted elementary students' control-of-variables performance after pre-test scores were controlled; visuospatial working memory did not significantly predict it](../claims/working-memory-components-predict-cvs-performance.md) [+S] — learners who differ on it differ in outcomes
+- [Spatial working memory capacity has a negligible influence on tennis players' offensive tactical decision-making accuracy](../claims/swm-capacity-no-accuracy-effect-tennis.md) [-M] — learners who differ on it differ in outcomes
+- [Memory for a virtual environment correlates with visuospatial working memory but not with how immersed people felt](../claims/visuospatial-working-memory-not-immersion-correlates-with-memory-for-virtual-environments.md) [+M] — learners who differ on it differ in outcomes
+- [Repeated play stays enjoyable for people with dementia who have weaker short-term memory but becomes boring for those who remember the content](../claims/exergame-repetition-boring-when-dementia-players-remember.md) [~W] — an instructional effect differs with it
+- [Six weeks of working memory training did not produce a significant improvement in word-list memory](../claims/working-memory-training-no-word-recall-transfer.md) [-M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 

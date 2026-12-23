@@ -57,3 +57,4 @@ Behavioral analysis in a quasi-experimental classroom MMLA study (N=37) found no
 - [Matching instruction (audiobook vs. e-text) to learners' auditory or visual word style preference does not improve immediate comprehension](style-instruction-match-no-comprehension-benefit.md) — related
 - [Preferred VARK learning style did not affect shoulder examination scores](vark-learning-style-no-effect-shoulder-examination.md) — a narrower finding that bears on this claim
 - [CBM performance does not differ significantly across VARK learner types](cbm-no-vark-learner-type-discrimination.md) — related
+- [Learning preference did not moderate the delivery-modality effect: no interaction between modality and kinesthetic-only versus other preferences](vark-does-not-moderate-modality-effect.md) — related

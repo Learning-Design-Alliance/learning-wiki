@@ -72,3 +72,4 @@ Paired-samples t-test within the ChatGPT-assisted experimental group (n = 30); l
 - [AI-assisted ChatGPT learning outperformed traditional instruction on CSL academic writing post-test scores](ai-assisted-learning-posttest-writing-advantage-csl.md) — related
 - [AI-assisted instruction produced significantly larger writing score gains than conventional instruction, with an effect size of d = 1.03](ai-writing-gains-pakistani-esl.md) — related
 - [Students taught through traditional lecture-based instruction achieved significantly higher post-test achievement than students taught with an AI assistant](traditional-lectures-outperform-ai-assistants-achievement-test.md) — related
+- [Pre-service elementary teachers taught magnetism with RADEC-based, virtual laboratory–assisted instruction scored significantly higher on conceptual change than a conventionally taught class](radec-virtual-lab-greater-conceptual-change.md) — related

@@ -50,3 +50,4 @@ Retrospective observational pilot in which eight cardiology practitioners (four 
 - [Experts show fewer and longer fixations than residents during ECG interpretation, indicating more targeted visual search](experts-fewer-longer-fixations-ecg.md) — related
 - [Experts show lower pupil dilation changes than residents during ECG interpretation, indicating lower cognitive load](experts-lower-pupil-dilation-cognitive-load.md) — related
 - [Increased ECG task difficulty raises pupil dilation, particularly among less experienced readers](task-difficulty-increases-pupil-dilation-novices.md) — related
+- [Medical students learning to read electrocardiograms are reported to change where they look as they acquire visual expertise](ecg-learners-attention-shifts-as-visual-expertise-grows.md) — related

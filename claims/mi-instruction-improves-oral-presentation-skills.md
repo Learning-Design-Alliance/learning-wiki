@@ -55,3 +55,4 @@ Same one-group pre-post quasi-experiment (n = 60). Oral presentation pretest M =
 - [Overall basic writing skills test scores rose significantly from pre-test to post-test after a writing workshop-based program, in one uncontrolled pre-post study of prospective English teachers](writing-workshop-improves-basic-writing-skills-prospective-teachers.md) — related
 - [Replacing the Teach component with oral presentations shows no interaction effect on pre-service biology teachers' professional values](teach-component-no-effect-professional-values.md) — related
 - [Pretest–posttest scores rose from 66.11 to 90.56 with N-gain 0.725 after one SIRKULASIKU session (Wilcoxon p < 0.001, r = 0.85)](sirkulasiku-prepost-learning-gain.md) — related
+- [Grade 9 EFL students' English speaking scores were significantly higher after instruction with the MICRO-DST model than before it, with no comparison group](micro-dst-raises-efl-speaking-scores.md) — related

@@ -54,3 +54,4 @@ Orthogonal-contrast GLM (C2: autonomy vs competence + relatedness) over the 64-v
 - [Bivariate SDT-based predictions about BPNSFS correlates were largely upheld: valence predictions correct for 95.2% and content predictions for 91.4% of scored cases](bivariate-prediction-accuracy-nomological-network.md) — a broader claim this one bears on
 - [In EERs, autonomy, competence, and relatedness are each supported by specific design features per self-determination theory](eer-sdt-needs-design-features.md) — related
 - [Interpersonal supports for autonomy, competence, and relatedness are strongly positively related to satisfaction of those needs and strongly negatively related to their frustration](need-supports-relate-to-need-satisfaction-and-frustration.md) — related
+- [Course rating was predicted by academic self-efficacy and social relatedness.](course-rating-predicted-self-efficacy-social-relatedness.md) — related

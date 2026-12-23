@@ -72,3 +72,4 @@ For Phoneme Discrimination without noise, the interaction was significant (F(2, 
 - [Phoneme discrimination training did not produce consistent improvements in speech perception in noise](phoneme-training-no-speech-in-noise-improvement.md) — reports the opposite
 - [ASTM improves recall of sentences in preschool children with SLI with a larger effect than the pedagogical activity program, which also improved](astm-improves-recall-of-sentences-sli.md) — related
 - [ASTM improves speech perception at high frequencies (4,000 and 3,000 Hz) in preschool children with SLI beyond both control groups](astm-improves-speech-perception-high-frequencies.md) — related
+- [Urdu-speaking children with Down syndrome show higher initial phoneme identification than final phoneme identification](initial-beats-final-phoneme-identification-ds-urdu.md) — related

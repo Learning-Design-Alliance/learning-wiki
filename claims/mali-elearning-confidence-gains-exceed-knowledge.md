@@ -77,3 +77,4 @@ Figure 3 (absolute and relative changes of overall scores) and its describing te
 - [Adaptive e-learning significantly increases neurosurgeons' self-assessed perceived knowledge of UBE](adaptive-elearning-increases-perceived-ube-knowledge.md) — a narrower finding that bears on this claim
 - [SATMAS improved students' confidence in assessing and managing trauma patients](satmas-confidence-gains.md) — related
 - [Educational interventions designed around assessed participant needs produced greater satisfaction and significant knowledge gains](needs-assessment-nutrition-education-design.md) — related
+- [Mirror training and orthotic assessment confidence did not demonstrate a significant change, though participants reported creative adaptations of these techniques](mirror-training-orthotic-assessment-no-significant-change.md) — related

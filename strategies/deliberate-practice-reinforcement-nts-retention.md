@@ -46,6 +46,7 @@ The review recommends that training programs include reinforcement schedules bec
 - [Combine RCDP with additional reinforcement methods to sustain long-term skill retention](combine-rcdp-with-reinforcement-for-retention.md)
 - [Schedule reinforcement follow-up when designing sepsis education interventions to sustain nurses' knowledge](reinforcement-follow-up-sustain-sepsis-knowledge.md)
 - [Use web-based learning as an on-demand reinforcing agent to maintain newly acquired ECG skills](wbl-on-demand-reinforcement-strategy.md)
+- [Sustain digital civic education beyond single short-term interventions to develop civic dispositions](long-term-civic-disposition-development-strategy.md)
 
 ## Examples
 -

@@ -52,3 +52,4 @@ ENA was run on 10 verbal idea units and four gestures for 112 participants using
 - [ENA reveals different utterance co-occurrence structures by age: older adults show a stronger active–interactive connection while younger adults' constructive–interactive connection is not statistically confirmed](ena-network-structure-age-differences-icap.md) — related
 - [Verbal idea-unit recall did not differ between the haptic and keyboard conditions](idea-units-no-condition-difference.md) — related
 - [High-embodied haptic and keyboard conditions showed equivalent posttest general chemistry knowledge in an RCT](mr-haptics-no-general-chemistry-advantage.md) — related
+- [Epistemic Network Analysis showed concept-map users linked motivational factors more frequently, including cross-dimensional academic-career connections](ena-cross-dimensional-integration-concept-map.md) — related

@@ -52,3 +52,4 @@ Cross-context descriptive comparison of pilot observations in Italy (N_IT = 12) 
 - [The commentary poses harmony as IDC's boldest and most challenging concept for Western readers](harmony-boldest-idc-concept.md) — related
 - [Cultural context shapes preschool educators' VE priorities: Chinese teachers emphasize getting along and social harmony, while Turkish educators emphasize character traits for responsible citizenship](cultural-context-shapes-ve-priorities.md) — related
 - [Cultural and policy context moderates which teacher values are emphasized, with benevolence dominant in Western contexts and conformity and security emphasized in China](culture-moderates-teacher-value-emphasis.md) — related
+- [The authors argue that reporting colleagues' misconduct, a duty in a Western professionalism charter, conflicts with Confucian social norms in China](peer-reporting-of-misconduct-culturally-contested-professionalism-item-china.md) — related

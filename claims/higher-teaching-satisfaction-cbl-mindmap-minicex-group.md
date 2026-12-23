@@ -55,3 +55,4 @@ Satisfaction questionnaire administered to all 42 residents (100% response rate)
 - [Residents in the scaffolded case-based learning group report maximal teaching satisfaction compared with the lecture-based group](scaffolded-cbd-teaching-satisfaction.md) — related
 - [Experimental group scored higher than the control group on the open questionnaire about the learning process](icpbl-questionnaire-participation-higher.md) — related
 - [Questionnaire satisfaction was higher in experimental group 2 than in experimental group 1, and higher in experimental group 1 than in the control group, across the five questionnaire items](satisfaction-exp2-exp1-control-ordering.md) — related
+- [Interns taught echocardiography with heart models, 4D images and mind maps rate their spatial understanding of the heart higher than interns taught traditionally](staged-image-model-teaching-higher-rated-spatial-understanding-of-heart.md) — related

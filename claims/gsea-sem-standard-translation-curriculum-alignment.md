@@ -1,0 +1,51 @@
+---
+type: claim
+title: In the GSEA SEM, association standard translation showed a stronger association with curriculum–practice alignment (β = 0.41) than enterprise participation (β = 0.27).
+description: In the GSEA SEM, association standard translation showed a stronger association with curriculum–practice alignment (β = 0.41) than enterprise participation (β = 0.27).
+id: gsea-sem-standard-translation-curriculum-alignment
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-23
+evidence_strength: moderate
+newest_evidence: 2026
+sources:
+  - id: li-s-and-ma-c-2026
+    resource: "https://doi.org/10.3389/fpubh.2026.1812820"
+    title: "Li S and Ma C (2026). GSEA model outcomes in pharmaceutical workforce development: a retrospective pilot study (2023–2025). Front. Public Health 14:1812820. https://doi.org/10.3389/fpubh.2026.1812820"
+    author: Li S and Ma C
+    q: 2
+    i: 3
+    kind: associational
+    rigour: 2
+---
+
+# In the GSEA SEM, association standard translation showed a stronger association with curriculum–practice alignment (β = 0.41) than enterprise participation (β = 0.27).
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · associational `r2` · `q2` · `i3` large
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i3` Association standard translation (β = 0.41, p < 0.001) and enterprise participation (β = 0.27, p < 0.01) were both significantly associated with curriculum–practice alignment, with the association pathway stronger. [→ Li S and Ma C 2026](#li-s-and-ma-c-2026)
+
+## Evidence
+
+### Li S and Ma C 2026
+
+Li S and Ma C (2026). GSEA model outcomes in pharmaceutical workforce development: a retrospective pilot study (2023–2025). Front. Public Health 14:1812820. https://doi.org/10.3389/fpubh.2026.1812820
+
+`q2 · i3` · `associational · r2`
+
+SEM analysis of routine monitoring data (surveys, interviews, administrative records) from the pilot, with acceptable fit (χ2/df = 2.13, CFI = 0.92, TLI = 0.91, RMSEA = 0.06, SRMR = 0.05). Standardized path coefficients printed, including "β = 0.41"; the comparison names both pathways. Authors stress estimates are "model-consistent associations rather than causal effects."
+
+> "association standard translation demonstrated a stronger effect (β = 0.41, p < 0.001) than enterprise participation (β = 0.27, p < 0.01), underscoring the central coordinating role of industry associations in bridging external standards and internal curriculum design."
+
+## Discussion
+Problems in the article itself, found on checking this page against it: Printed statistics cannot all be right: chi-squared of 28.64 (68.3% to 89.5%) and 22.15 (48.6% to 78.5%) are far too small for the stated 1,200 students; the 2023 certification rate is 48.6% in the text and 46.8% in Table 3; the mediated effect is 0.13 in the text and 0.33 in Table 7, and other paths differ between text and table (policy to standards 0.32 vs 0.40).
+
+## Related Claims
+- During the GSEA pilot, enterprise-commissioned R&D projects grew from 4 to 15, regional standards were adopted by 28 enterprises, and cooperation projects diversified. — related
+- In the GSEA SEM, association standard translation partially mediated the path from government policy empowerment to industry–education integration (indirect β = 0.13, 34.7% of the total modeled association). — related
+- [In the GSEA pilot, the municipal skill certification pass rate rose from 48.6% to 78.5%, 31.7 percentage points above non-pilot colleges.](gsea-certification-pass-rate-gain.md) — related
+- [In the GSEA SEM, curriculum–practice alignment was strongly associated with professional competency development (β = 0.55), which was linked to employment matching quality (β = 0.38) and enterprise satisfaction (β = 0.29).](gsea-sem-alignment-competency-employment-path.md) — related

@@ -54,3 +54,4 @@ RQ3 synthesis reports "science teachers hold a high level of acceptance and posi
 - [Teachers' attitudes toward GenAI tools significantly predict their behavioural intention to integrate them](attitude-predicts-intention-genai.md) — related
 - [Computer self-efficacy is positively correlated with all TAM variables in students' use of Zoom for language learning](computer-self-efficacy-positive-correlation-tam-zoom.md) — related
 - [Perceived enjoyment of GenAI tools is positively associated with in-service teachers' attitudes, perceived ease of use and behavioural intention in a Dominican Republic survey](enjoyment-predicts-attitude-ease-intention-genai.md) — related
+- [Post-test acceptance beliefs predict self-rated competency but show no significant positive association with instructor-assessed performance](acceptance-beliefs-predict-self-rating-not-performance.md) — related

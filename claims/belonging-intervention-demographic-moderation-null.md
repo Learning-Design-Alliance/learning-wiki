@@ -49,3 +49,5 @@ Moderation tests in the regression models included race, gender, and their 2- an
 - [Platform treatment effects did not vary across demographic subgroups, suggesting equal benefit regardless of racial background](mastery-platform-effects-uniform-across-demographics.md) — possibly the same claim (merge candidate)
 - [In an upper-division TBL biochemistry course, student gender, historically marginalized status, and generational status did not statistically explain differences in exam performance.](tbl-demographics-not-explain-exam-performance.md) — related
 - [No adverse impact on demographic groups was found, though the consequential analysis was weak](no-adverse-impact-demographics-standard-setting.md) — related
+- [The effect of the reappraisal intervention did not vary by institution type, gender, generation in college, or PEER status](reappraisal-effect-no-demographic-moderation.md) — related
+- [Best model showed no interaction between state test anxiety and demographics or institution type for first-exam performance](no-interaction-state-anxiety-demographics-performance.md) — related

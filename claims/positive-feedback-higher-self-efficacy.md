@@ -54,3 +54,4 @@ Between-group comparison in the same quasi-experimental posttest study, using an
 - [Positive feedback elicits stronger positive emotional responses than negative feedback.](positive-feedback-stronger-positive-emotions.md) — related
 - [Postgraduate students using the Bashayer chatbot reported higher task value and self-efficacy for learning and performance than control-group peers in traditional instruction](bashayer-higher-task-value-self-efficacy.md) — related
 - [The adaptive gamified group reported higher post-study intrinsic motivation and self-efficacy than the control group](adaptive-gamification-intrinsic-motivation-self-efficacy-gains.md) — related
+- [Experimental groups reported higher intrinsic goal orientation, task value, self-efficacy, cognitive strategy use, and self-regulation than the control group, with causality unwarranted](mslq-higher-in-experimental-groups-correlational.md) — related

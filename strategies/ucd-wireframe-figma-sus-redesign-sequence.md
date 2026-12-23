@@ -47,6 +47,10 @@ This strategy implements the article's full UCD workflow for improving an e-lear
 
 - [Evaluate a UI/UX redesign with the same SUS-based method before and after development](sus-pre-post-same-method-evaluation.md)
 - [Evaluate a website's usability by observing users on the interface, then collecting and analyzing questionnaire data](observe-then-questionnaire-usability-testing-strategy.md)
+- [Produce interface redesign prototypes targeting identified usability issues in an institutional LMS](live-unpad-interface-redesign-prototype-strategy.md)
+- [Evaluate academic website UI/UX with paired SUS and UEQ instruments on a sample drawn by the Slovin formula](sus-ueq-slovin-evaluation-strategy.md)
+- [Iterative two-phase UCD evaluation cycle: evaluate usability and cognitive load, redesign the interface, then re-evaluate with new participants](two-phase-ucd-evaluate-redesign-reevaluate-strategy.md)
+- [Redesign children's educational websites through UCD artifacts (wireframes, mockups, partial prototype) based on HE and SUS findings](ucd-redesign-artifacts-strategy.md)
 
 ## Examples
 -

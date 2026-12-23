@@ -46,6 +46,7 @@ The article recommends a bundled set of implementation practices for institution
 - [Robust governance frameworks, faculty development, equitable access, and rigorous validation required for successful AI integration](governance-faculty-development-equitable-access-ai-integration.md)
 - [Institutions should respond to GenAI with clear governance frameworks and structured professional training programs for staff.](genai-governance-frameworks-and-professional-training.md)
 - [Build ethical AI integration on four coordinated levels: faculty professional development, ethics curricula, clear institutional guidelines, and interdisciplinary updating](four-level-ethical-ai-integration-strategy.md)
+- [Introduce chatbots within an institutional framework that supports faculty and protects human teaching](institutional-framework-for-chatbot-integration-higher-education.md)
 
 ## Examples
 -

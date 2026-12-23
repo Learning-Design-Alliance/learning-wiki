@@ -49,3 +49,4 @@ Because procedural knowledge scores deviated from normal distribution (Shapiro�
 - [PS-I effects did not replicate in all domains: null sequence effects in Bayesian reasoning, javelin throwing, and inquiry-skill sequencing](ps-i-null-results-new-domains.md) — a broader claim this one bears on
 - [No significant interaction between order of phases and type of instruction on conceptual knowledge in the Bayesian-reasoning replication](ps-i-instruction-interaction-null-bayesian.md) — related
 - [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — a broader claim this one bears on
+- [Performance did not differ reliably between the COLL-PS and COLL-I variants of the 4F model, but equivalence tests gave mixed results](coll-ps-coll-i-performance-equivalence.md) — related

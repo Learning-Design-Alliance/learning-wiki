@@ -72,3 +72,4 @@ The bootstrap indirect effect of the OWC on stress through socio-emotional compe
 - [OWC participation was associated with a marginally significant greater reduction in perceived stress than the control condition](owc-reduced-perceived-stress-marginal.md) — related
 - [Pre-to-post gains in self-efficacy mediated the effect of the OWC on reductions in perceived stress](self-efficacy-gains-mediated-owc-stress-reduction.md) — related
 - [Teaching experience predicted gains in socio-emotional competence but not changes in self-efficacy or perceived stress](teaching-experience-predicted-sec-gains-only.md) — related
+- [Exploratory mediation analyses are consistent with SEC gains as one plausible intermediary of the intervention's mental health effects](sec-gains-plausible-mediation-havruta.md) — related

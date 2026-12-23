@@ -51,3 +51,4 @@ SEM direct paths from T1 beliefs (preschool) to T2 authoritative parenting (Grad
 - [Traditional beliefs predicted lower Grade 2 math achievement via lower authoritative parenting, with a direct effect remaining](traditional-beliefs-indirect-effect-math.md) — related
 - [Neither progressive nor traditional childrearing beliefs significantly predicted authoritarian parenting](beliefs-unrelated-to-authoritarian-parenting.md) — related
 - [Authoritative parenting is associated with better social-emotional and academic school readiness in Mexican and Dominican American students](authoritative-parenting-latino-school-readiness.md) — related
+- [Chinese preschool families with two or more children report less early learning and stimulation, greater endorsement of corporal punishment and higher parenting stress than 1-child families](family-size-baseline-differences-parenting.md) — related

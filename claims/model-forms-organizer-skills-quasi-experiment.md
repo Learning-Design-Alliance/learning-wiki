@@ -59,3 +59,4 @@ Quasi-experimental pretest–posttest design with non-equivalent control groups 
 - [In the experimental group, the share of students at a high graphic digital competence level rose to 40.9% while the low-level share declined to 9.1% after the intervention](cl-eg-level-redistribution.md) — related
 - [A modular three-component instructional framework produced a statistically significant pre–post gain in graphic digital competence in the experimental group, while the control group showed no significant change](cl-eg-prepost-gdc-gain.md) — related
 - [Students taught with a chatbot-supported system that included a new distance course showed larger gains in digital-culture levels than a traditionally taught control group](chatbot-system-effective-digital-culture.md) — related
+- An innovative teacher-training model was more effective than a traditional model in developing pre-service teachers' professional competencies — related

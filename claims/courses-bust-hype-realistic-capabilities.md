@@ -45,3 +45,4 @@ Professor Kavi argued in the interviews that educators should prepare students w
 
 
 ## Related Claims
+- [Quantum literacy is argued to be a democratic necessity because concentrated computational capability risks decisions being made by a few technical elites](quantum-literacy-democratic-participation-necessity.md) — related

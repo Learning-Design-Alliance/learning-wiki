@@ -49,6 +49,7 @@ The article recommends providing suitable learning tools for out-of-class biolog
 - [Offer adult learners flexible, continuously available tutoring outside traditional work hours](flexible-after-hours-tutor-availability-adults.md)
 - [Assign AI chatbot post-lesson review to provide immediate, on-demand academic support after class](ai-chatbot-post-lesson-review-strategy.md)
 - [Deploy domain-grounded custom AI tutors as on-demand evaluation job aids for time-constrained Extension professionals](pilot-domain-grounded-ai-tutors-as-evaluation-job-aids.md)
+- [Daily 10–15 minute chatbot talk on course phrasal verbs, discussed in class](daily-chatbot-talk-on-course-phrasal-verbs.md)
 
 ## Examples
 -

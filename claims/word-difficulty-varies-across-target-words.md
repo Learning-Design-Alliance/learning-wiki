@@ -50,3 +50,4 @@ Item-level analysis of correct responses showed that "the most difficult words f
 - [Letter-writing difficulty varies widely across letters, with O easiest and K hardest, and knowing the letter name raises per-letter probabilities substantially](per-letter-difficulty-and-name-knowledge-gains.md) — related
 - [Model performance varies by task category, with Basic Geometry easiest and Spiral consistently the most challenging category](spiral-hardest-basic-geometry-easiest-categories.md) — related
 - [The synthetic exercises differ in difficulty, with Teddy bears and Circles easiest, Matches and Glove finger intermediate, and Beans hardest](tes-exercise-difficulty-ordering.md) — related
+- [Function words were the easiest words for students to supply in a cloze task but the hardest to correct in a proof-reading task](function-words-easiest-in-cloze-hardest-in-proof-reading.md) — related

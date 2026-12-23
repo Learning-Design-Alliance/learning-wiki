@@ -91,3 +91,4 @@ Under Robotic Control, the review reports expert-novice contrasts: experts show 
 - [XR-derived kinematic and gaze metrics differentiate experience levels and correlate with OSCE performance, whereas total time and path length do not at participant level](xr-kinematic-gaze-metrics-differentiate-experience-levels.md) — reports the opposite
 - [Greater video game familiarity was associated with reduced travel times and reduced errors on both platforms](game-familiarity-faster-travel-fewer-errors.md) — related
 - [Experts read honest kinematic signals of opponents while novices attend to deceptive movements](experts-honest-signals-novices-deceptive-movements.md) — related
+- [In VR protective-equipment training, trainees whose movement paths vary more take longer to finish](more-movement-in-vr-ppe-training-goes-with-longer-completion-time.md) — related

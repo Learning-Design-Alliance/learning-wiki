@@ -13,7 +13,7 @@ generated:
 # Scenario-Based Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 19 claims (14 for, 5 mixed) · 15 studies (9 causal, 3 qualitative, 1 review, 1 associational, 1 design), `q2`–`q3` · 0 of 15 report an effect size · 19 claims rest on one study
+> **Evidence** · 20 claims (14 for, 6 mixed) · 16 studies (10 causal, 3 qualitative, 1 review, 1 associational, 1 design), `q2`–`q3` · 0 of 16 report an effect size · 20 claims rest on one study
 
 ## Description
 Scenario-based learning is the element in which instruction is organized around a realistic situation, case, or mission that requires learners to interpret information and make decisions in context. It is useful when the goal is application, transfer, and judgment under conditions that resemble real use.
@@ -61,6 +61,7 @@ Scenario-based learning is the element in which instruction is organized around 
 - [Scenario-based training produced higher post-test BLS knowledge scores than video training and control in nurse anesthesia students](../claims/sg-posttest-bls-knowledge-exceeds-vg-cg.md) [+W] — attached 2026-12-11 from Saidkhani V et al. (2024), which proposed "Two-hour scenario-based BLS training session with group scenario work on a mannequin, peer presentation, and coach feedback"; tests this page's relationship.
 - [Scenario-based training produced higher post-test BLS skill scores than video training and control in nurse anesthesia students](../claims/sg-posttest-bls-skill-exceeds-vg-cg.md) [+W] — attached 2026-12-11 from Saidkhani V et al. (2024), which proposed "Two-hour scenario-based BLS training session with group scenario work on a mannequin, peer presentation, and coach feedback"; tests this page's relationship.
 - [Inexperienced drug-use-prevention volunteers given SVVR training with group discussion reported larger gains in problem-solving than volunteers given no training](../claims/svvr-improves-volunteer-problem-solving.md) [+M] — attached 2026-12-22 from Chiang C-H et al. (2021), which proposed "Five-scenario SVVR training program for novice drug-use-prevention volunteers".
+- [Pre-service English teachers taught with gamified tourism scenarios scored higher than a traditionally taught cohort on linguistic competence, communicative effectiveness and interaction skills, but not overall](../claims/gamified-immersive-contextual-improved-linguistic-communicative-interaction.md) [~W] — attached 2026-12-23 from Nyshanova S et al. (2026), which proposed "Six-week scenario-based gamified intervention with systematic role rotation in tourism contexts".
 
 ## Related Elements
 - [Problem Scenario](problem-scenario.md)

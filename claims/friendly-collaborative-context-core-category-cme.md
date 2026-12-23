@@ -50,3 +50,4 @@ Grounded-theory analysis of 12 in-depth interviews with EWAPS participants, foll
 - [Organizational culture, communication and motivational efforts are identified as organizational behaviour factors in department chair performance improvement](dc-organizational-culture-communication-motivation.md) — related
 - [Limiting each EWAPS presentation to about three minutes followed by a twelve-minute discussion reduced the lecture-centred approach and promoted dialogue and critical reflection](short-presentation-long-discussion-cme-format.md) — related
 - [Hands-on skills workshops in CME enhance experiential learning, and peer knowledge-sharing runs in both directions between younger and more experienced surgeons](skills-workshops-experiential-peer-learning-cme.md) — related
+- [Community members responded positively to students' friendly approach, local-language communication, and sharing of personal contact numbers](pratham-community-positive-perceptions.md) — related

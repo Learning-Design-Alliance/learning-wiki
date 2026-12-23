@@ -48,6 +48,7 @@ The article recommends scaffolding before open case work: "Worked cases, part ta
 - [Gradual Release Of Responsibility](gradual-release-of-responsibility.md)
 - [Scaffolded Instruction](scaffolded_instruction.md)
 - [Select simple, typical, important authentic cases and sequence them from simple to complex, starting text-based before immersive modalities](sequenced-authentic-whole-task-cases-flipped-learning.md)
+- [Use mixed undergraduate–postgraduate groups of six so postgraduate peers scaffold novices during greenness games](mixed-cohort-groups-of-six-greenness-games.md)
 
 ## Examples
 -

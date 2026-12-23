@@ -61,3 +61,4 @@ Narrative review statement attributed to Baddeley (1996) and Morris & Gruneberg 
 - [Phonological processing is affected by and affects language control in switching, though effects are not uniform across studies](phonology-role-in-language-control.md) — related
 - [Visuospatial processing plays a pivotal role for learning](visuospatial-processing-pivotal-for-learning.md) — related
 - [Executive functions and language acquisition and processing are closely interrelated](executive-functions-language-interrelated.md) — a broader claim this one bears on
+- [Phonological and central executive working memory predicted elementary students' control-of-variables performance after pre-test scores were controlled; visuospatial working memory did not significantly predict it](working-memory-components-predict-cvs-performance.md) — related

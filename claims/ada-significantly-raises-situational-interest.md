@@ -75,3 +75,5 @@ Group comparison in the cluster-randomized controlled study (N = 195 ninth-grade
 - [High school students rated their science experiences more positively on all five subdomains after a six-lesson AI chatbot-integrated unit than before it (overall d = 0.85), with no control group](chatbot-instruction-improved-science-positive-experiences.md) — related
 - [More students taught with chatbots than students taught traditionally reported interest, enjoyment, less fear of mistakes and confidence in their knowledge](chatbot-motivation-confidence-ukrainian-students.md) — related
 - [Students taught with a chatbot-supported system that included a new distance course showed larger gains in digital-culture levels than a traditionally taught control group](chatbot-system-effective-digital-culture.md) — related
+- [Socratic tutoring raised situational interest and judgments of learning relative to explanation-only conditions](socratic-tutoring-raises-interest-and-jol.md) — related
+- [AI-enhanced instruction raised learners' self-reported motivation with a large effect](ai-instruction-raises-motivation.md) — related

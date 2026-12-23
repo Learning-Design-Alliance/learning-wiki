@@ -72,3 +72,4 @@ The same GLM univariate test showed the Time*Group interaction was significant f
 - [Pre-to-post gains in self-efficacy mediated the effect of the OWC on reductions in perceived stress](self-efficacy-gains-mediated-owc-stress-reduction.md) — related
 - [Gains in socio-emotional competence did not uniquely predict or mediate the reduction in teachers’ perceived stress](sec-gains-did-not-mediate-stress-reduction.md) — related
 - [Teaching experience predicted gains in socio-emotional competence but not changes in self-efficacy or perceived stress](teaching-experience-predicted-sec-gains-only.md) — related
+- [Havruta-structured dialogue increases self-reported social–emotional competence relative to an active control at post-intervention and follow-up](havruta-dialogue-increases-sec.md) — related

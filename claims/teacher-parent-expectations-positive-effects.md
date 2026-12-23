@@ -53,3 +53,4 @@ Longitudinal SEM analysis of the nationally representative ELS:2002 sample of 16
 - [Effects of parent aspirations on student outcomes are predominantly small and mixed in direction](parent-aspirations-small-mixed-effects.md) — related
 - [Associations between academic self-concept and parent expectations during the transition are bidirectional but asymmetric](bidirectional-self-concept-expectations-transition.md) — related
 - [Initial levels and changes in self-concepts and parent expectations predict third-level attainment, with parent expectations a stronger predictor for economically vulnerable children](self-concept-expectations-predict-attainment.md) — related
+- [Interventions that raise teachers' academic expectations have a small average positive effect on student achievement, with inconsistent results across studies](teacher-expectation-interventions-student-achievement-synthesis.md) — related

@@ -51,3 +51,4 @@ Problems in the article itself, found on checking this page against it: The ANCO
 - [After controlling for pretest performance, students receiving AI-supported iterative feedback earned higher design quality scores than students in teacher-led critique](aiff-higher-design-quality-than-teacher-led-critique.md) — related
 - [After controlling for pretest performance, AIFF students scored higher than TLC students on creative performance judged by independent raters](aiff-higher-creative-performance-cat.md) — related
 - [Within the AIFF group, iteration frequency was positively correlated with design quality gain over the semester](iteration-frequency-correlates-design-quality-gain.md) — related
+- [At posttest, the experimental group received higher expert-rated instructional-content quality than the control group (7.8 vs. 6.9 on a 0-10 scale, Cohen's d = 0.74, unadjusted).](ai-ustaz-content-quality-rating.md) — related

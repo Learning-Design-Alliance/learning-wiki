@@ -51,3 +51,4 @@ Narrative review assertion about cognitive architectures in educational psycholo
 - [Cognitive leap is the most prevalent deviation pattern of LLM-generated questions, and fine-grained prompting amplifies upward shifts while suppressing cognitive regression](cogleap-dominant-fgp-suppresses-regression.md) — related
 - [The wavefunction viewer reproduces the widely accepted degenerate HOMO and LUMO wavefunction distributions for benzene](benzene-homo-lumo-wavefunction-reproduction.md) — a narrower finding that bears on this claim
 - [EPAM explains a wide range of verbal learning phenomena with a single theory](epam-single-theory-verbal-learning-phenomena.md) — a narrower finding that bears on this claim
+- [Centaur best reproduces fine-grained human choice trajectories (r ≈ 0.90–0.95) and, unlike the Bayesian model, predicts that a hint can harm performance](centaur-reproduces-choice-trajectories-and-human-errors.md) — a narrower finding that bears on this claim

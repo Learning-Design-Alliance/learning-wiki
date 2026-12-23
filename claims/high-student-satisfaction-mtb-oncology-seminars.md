@@ -48,3 +48,4 @@ Evaluation of the seminar initiative with a 15-question Google survey developed 
 - [Residents reported very high satisfaction with the team-based simulation course (96.3 ± 3.7 of 100)](high-resident-satisfaction-simulation.md) — related
 - [Students in the blended PBL-CBL-seminar group report higher teaching-mode evaluation, internship-effect self-evaluation, and satisfaction than LBL students](blended-group-higher-questionnaire-satisfaction.md) — related
 - [Medical students reported positive satisfaction with the competitive learning experience and most would recommend it](positive-satisfaction-competitive-learning-medical-students.md) — related
+- 95% of surveyed TCM postgraduates were willing to recommend the OBE experimental science course, and 95% liked or very much liked the team competition format — related

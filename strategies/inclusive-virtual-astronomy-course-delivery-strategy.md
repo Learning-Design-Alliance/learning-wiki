@@ -51,6 +51,7 @@ A set of delivery practices the authors recommend from their Lessons Learnt for 
 - [Create structure and consistency through schedules, regular communication, and clear instructions in distance learning](structure-consistency-distance-learning-schedules.md)
 - [Ten preparation and delivery tips for virtual surgical skills sessions](virtual-surgical-skills-ten-tips-strategy.md)
 - [Improve online module delivery through earlier technology training, higher-quality lecture recordings and better annotation equipment](online-pbl-module-improvement-recommendations.md)
+- [Diversify online self-training media and apply online-learning strategies such as chunking to sustain teacher engagement](diversify-online-self-training-media-strategy.md)
 
 ## Examples
 -

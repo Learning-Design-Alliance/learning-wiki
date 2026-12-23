@@ -52,3 +52,4 @@ SEM analysis in Mplus 8.3 with gender, age, school, and grade as controls. The s
 - [Academic emotions—enjoyment, anxiety, and boredom—mediate the association between perceived AI-adaptive environments and SRL, accounting for 54.8% of the total effect](academic-emotions-mediate-ai-environment-srl.md) — related
 - [Foreign language emotions fully mediate the relationship between social support and English academic achievement](fl-emotions-fully-mediate-support-achievement.md) — a narrower finding that bears on this claim
 - [Mathematical self-concept fully mediates the relation between time spent in structured PA and mathematical achievement](math-self-concept-full-mediation-structured-pa-achievement.md) — related
+- [The association between children’s relatedness and their school grades is statistically accounted for by classroom engagement](engagement-mediates-relatedness-and-grades-elementary.md) — related

@@ -48,3 +48,4 @@ Baseline comparison across the three trajectory groups in the 202-child cohort (
 - [The Decline MVPA trajectory was associated with significantly higher reading and mathematics scores than the Low trajectory, but not language](decline-mvpa-trajectory-reading-math-only.md) — related
 - [Children in the High MVPA trajectory showed significantly higher reading, mathematics and language scores than the Low MVPA group over three years](high-mvpa-trajectory-better-academic-achievement.md) — related
 - [Three distinct MVPA trajectories (Low, Decline, High) were identified among Chinese primary school children over three years](three-mvpa-trajectories-primary-children.md) — related
+- [Across all three groups, knowledge was highest for school-age children and adolescent health and lowest for infant and child health](competency-level-score-patterns.md) — related

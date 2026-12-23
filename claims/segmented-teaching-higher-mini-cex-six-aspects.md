@@ -55,3 +55,4 @@ Post-training Mini-CEX assessment (7-item scale, 3-level 9-point scoring) in the
 - [FC combined with SNAPPS produced significantly higher Mini-CEX scores in history taking, physical examination, condition assessment, and clinical judgment](fc-snapps-higher-minicex-core-competencies.md) — related
 - [FC-SNAPPS showed no significant advantage over lecture-based teaching in doctor-patient communication or professional behavior](fc-snapps-no-gain-communication-professionalism.md) — related
 - [SBL interns scored significantly higher than LBL interns in six Mini-CEX technical and professional domains](sbl-higher-minicex-technical-domains.md) — related
+- [Physiotherapy students in a cohort sequenced by academic performance gained more in history taking, professionalism, counseling and organization/efficiency than a randomly sequenced cohort](performance-based-sequencing-gains-in-patient-interaction-subdomains.md) — related

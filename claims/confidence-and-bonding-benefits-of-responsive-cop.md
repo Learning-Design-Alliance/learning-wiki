@@ -49,3 +49,4 @@ Phenomenological analysis of teacher interviews identified two social benefits: 
 - [Relationship-focused PD shifts teacher conceptions of rigor and safety in argumentation instruction](relationship-focused-pd-shifts-teacher-conceptions-of-rigor-and-safety.md) — related
 - [All 13 teachers valued exchanging and developing pedagogical ideas and instructional materials with peers in the responsive PD community](peer-pedagogical-sharing-valued-by-all-teachers.md) — related
 - [Service-learning within integrated projects is associated with improvements in students' self-efﬁcacy, self-esteem, social responsibility, and community participation](service-learning-improves-civic-and-personal-outcomes.md) — related
+- [Qualitative interviews show peer accountability operated through affective responses, cohesive bonds, and interactive support among learning pals](qualitative-social-presence-experiences-learning-pal.md) — related

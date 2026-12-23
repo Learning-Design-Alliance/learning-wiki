@@ -47,6 +47,7 @@ A proactive extra academic support measure in which "All students would be able 
 - [Colleges can adopt evidence-based support practices—wrap-around advising, proactive advising, non-tuition financial support, co-requisite courses, early alert systems, and disaggregated data—to improve completion](evidence-based-college-completion-practices.md)
 - [Mini homework defenses: short oral one-on-one assessments of student solutions](mini-homework-defenses-oral-assessment.md)
 - [Zoom Family Hours](zoom_family_hours.md)
+- [Use an online appointment and self-service reservation system to extend skills practice beyond class hours](online-appointment-laboratory-practice-strategy.md)
 
 ## Examples
 -

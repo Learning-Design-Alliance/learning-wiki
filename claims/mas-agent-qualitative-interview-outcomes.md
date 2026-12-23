@@ -66,3 +66,4 @@ The same interviews surfaced reservations: "The prevalent concern was primarily 
 ## Related Claims
 - [Pre-service preschool teachers using a MAS-based AI pedagogical agent outperformed control-group peers using a conventional agent on creative instructional design task performance](mas-agent-improves-instructional-design-performance.md) — related
 - [Interviews with ChatBot-group students highlighted increased confidence, motivation, and engagement, alongside concerns about over-reliance and plagiarism](chatbot-interviews-confidence-motivation-engagement.md) — possibly the same claim (merge candidate)
+- [Student-teacher groups reported that ChatGPT made work more efficient and technology-focused, while some described less peer-to-peer idea-building and less creativity](ai-collaboration-tensions.md) — related

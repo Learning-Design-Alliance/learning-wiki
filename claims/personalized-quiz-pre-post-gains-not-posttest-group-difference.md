@@ -52,3 +52,4 @@ Within-group pretest-posttest comparisons in the same quasi-experiment (experime
 - [No statistically significant difference emerged between emergency knowledge and performance levels at posttest in either group](no-knowledge-performance-difference-posttest.md) — related
 - [Within the VR experimental group, pretest-to-posttest scores improved significantly (Z = –2.564, p = .010)](vr-group-significant-within-group-gain.md) — related
 - [Within the experimental group, physics scores rose from pretest to posttest, with a statistically significant change and a large effect; within the control group, the change was not statistically significant](within-group-prepost-physics-gains-mixed.md) — related
+- [A proportional-odds model of the group × time interaction showed a significantly larger pretest-to-posttest shift toward higher outcome levels in the experimental group across all three outcomes](it-alem-group-time-interaction-ordinal-model.md) — related

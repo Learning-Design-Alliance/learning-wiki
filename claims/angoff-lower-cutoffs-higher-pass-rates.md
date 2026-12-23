@@ -61,3 +61,4 @@ The review reports, from Khalid et al.'s comparison of Angoff with relative/norm
 - [Across 44 MCQ examinations, Cohen cutoffs closely agree with Angoff cutoffs, with a small mean upward shift of +1.03 points](cohen-cutoffs-agree-angoff-overall.md) — related
 - [Cohen pass rates closely agree with Angoff pass rates overall, with a mean paired difference of -0.76 percentage points](cohen-pass-rates-agree-angoff-overall.md) — related
 - [Most examinations show small Cohen-Angoff cutoff differences: 63.6% within 2 points and all 44 within 5 points](cutoff-differences-descriptive-bands.md) — related
+- [AI Cosmos learners' programs reached criterion-level algorithmic mastery more often than LLM-as-Teacher learners' did; the difference from a vanilla LLM, which had a similar passing rate, was not significant](ai-cosmos-criterion-mastery-vs-passing-score.md) — related

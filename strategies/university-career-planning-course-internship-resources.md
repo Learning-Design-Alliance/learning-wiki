@@ -53,6 +53,7 @@ A set of university practices for career planning and employment strategy educat
 - [Integrate AI literacy, digital skill development, and technology-focused career planning into coursework, with targeted support for higher-anxiety groups](ai-literacy-career-planning-support-strategy.md)
 - [Support quantum career preparation by connecting coursework to experiential learning opportunities and professional networks](experiential-learning-quantum-career-preparation-strategy.md)
 - [Combine accurate AI labor-market information, employability-building activities, and growth-oriented career support for students facing AI employment threat](ai-threat-career-education-support-strategy.md)
+- [Strengthen academic–workforce linkage through internship program design targeting skills, networks, and identity](strengthen-academic-workforce-linkage-via-internships.md)
 
 ## Examples
 -

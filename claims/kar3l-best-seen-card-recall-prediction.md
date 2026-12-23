@@ -51,3 +51,4 @@ Offline evaluation on the authors' collected dataset (Table 1) compares KAR3L ag
 - [Retrieving a moderate number of similar cards improves unseen-card predictions, but retrieving too many harms all metrics](retrieval-k-tradeoff-recall-prediction.md) — related
 - [In a single-group pre-post simulation with no comparison group, KAR3L's recall prediction for a semantically related, unstudied flashcard rose from before to after one flashcard was correctly recalled](semantic-transfer-forgetting-curve.md) — related
 - [In an online user study, KAR3L+Δ matches FSRS on post-test accuracy while reducing recall time, yielding higher testing throughput](kar3l-delta-policy-higher-testing-throughput.md) — related
+- [AUC does not detect miscalibrated predictions, so it is unsuitable as the only metric for skill models that drive mastery decisions](auc-ignores-calibration-student-skill-models.md) — related

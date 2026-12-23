@@ -49,3 +49,4 @@ One-group preexperimental pretest-posttest study of 128 students in four intact 
 - [After the programme, the share of students at the Initial achievement level fell from 95.3% to 1.6% and 65.6% reached the Achieved level](achievement-level-shift-initial-to-achieved.md) — related
 - [Cluster-level sensitivity analyses support the programme effect, with the experimental classroom gaining more than its paired control classroom in all four schools](cluster-level-analysis-confirms-programme-effect.md) — related
 - [No significant difference was found between pretest and posttest knowledge-test scores over the 4-week period](no-significant-pretest-posttest-difference-clinical-reasoning.md) — related
+- [Students shifted from lower achievement levels at pretest to higher achievement levels at posttest in research competencies.](achievement-level-shift-pre-post.md) — related

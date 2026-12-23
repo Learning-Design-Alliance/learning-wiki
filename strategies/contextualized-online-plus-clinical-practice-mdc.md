@@ -49,6 +49,7 @@ The authors recommend that, because no dosage error is acceptable for patient sa
 
 - [Use virtual simulation games as a preliminary or complementary method to face-to-face simulation and clinical practice](vsg-as-preliminary-or-complementary-simulation.md)
 - [Tiered ECE implementation: virtual and case-based learning first, then simulated patient interaction, then supervised real patient contact](tiered-ece-implementation-strategy.md)
+- [Organize autopsy material into reusable, clinically contextualized learning sequences combining case integrity, guided observation, discussion, and repeated digital access](autopsy-material-reusable-contextualized-sequences-strategy.md)
 
 ## Examples
 -

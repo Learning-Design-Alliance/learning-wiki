@@ -50,3 +50,4 @@ The conclusion section lists four categories of outcomes the author states the a
 ## Related Claims
 - [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — related
 - [The review reports, citing Karamustafaoğlu and Pektaş (2023), that inquiry-based STEM activities significantly enhance students' problem-solving skills and STEM awareness](inquiry-based-stem-activities-enhance-problem-solving-reported.md) — related
+- [In STEM classes using digital tools, 10th-graders' gains and their lead over control classes were largest in modeling and application and smallest in procedural knowledge](digital-stem-domain-specific-gains-modeling.md) — related

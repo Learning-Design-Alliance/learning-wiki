@@ -47,3 +47,4 @@ Thematic analysis of open-ended survey responses collected only from the experim
 
 ## Related Claims
 - [Grade 12 EFL learners in classes taught with gesture-based Leap Motion activities scored higher on working memory after six weeks than those in traditionally taught classes, in a non-randomised comparison (d = 0.99)](gesture-based-efl-working-memory-gains.md) — related
+- [EFL students given a visual syllabus describe their teacher as kinder and better organised, though some report no change in impression](visual-syllabus-students-describe-teacher-as-caring-efl.md) — related

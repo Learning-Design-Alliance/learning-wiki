@@ -45,6 +45,7 @@ The guide directs states, districts, and schools to allocate resources to "disma
 - [Remove participation barriers and use broad outreach to ensure fair representation on parent councils](remove-barriers-broad-parent-council-representation.md)
 - [Organize community education events with participation-driven and voice-oriented settings covering time, location, hybrid access, transportation, and feedback channels](participation-driven-voice-oriented-event-settings.md)
 - [Lower barriers to access through free entry and multilingual content](free-entry-multilingual-exhibition-content.md)
+- [Investigate and add access supports such as language interpretation, service navigation, and transportation to improve EI participation for underserved families](ei-access-supports-interpretation-navigation-transportation.md)
 
 ## Examples
 -

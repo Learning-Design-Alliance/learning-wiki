@@ -48,3 +48,5 @@ Repeated measures 2 (task interdependence) × 2 (friend vs stranger dyads) ANOVA
 - [In HICT, friend dyads' key-pressing scores correlate positively with IBS in right DLPFC and right pars triangularis](hict-friend-dyad-score-ibs-correlation.md) — related
 - [Task and interpersonal interdependence interact on intra-brain FC in DLPFC.R and SMG.R: strangers show higher FC under HICT, friends show higher FC under LICT](fc-interaction-task-interpersonal-dlpfc-smg.md) — related
 - [Task and interpersonal interdependence interact on inter-brain synchrony in the right supramarginal gyrus](ibs-interaction-smg-right.md) — related
+- [Most participants preferred cooperation and friend targets, with descriptive subgroup and friendship-quality patterns](cooperation-and-friend-target-preference-exploratory.md) — related
+- [Friend feedforward targets raise Interest/Enjoyment compared with stranger targets, while objective movement outcomes are unaffected by target](friend-targets-higher-interest-enjoyment-than-stranger.md) — related

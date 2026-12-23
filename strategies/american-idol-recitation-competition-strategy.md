@@ -50,6 +50,7 @@ In each PR recitation, students formed nine randomly generated teams of three to
 ## Related Strategies
 
 - [Run recitations as a timed peer-reflection tournament in which teams select and defend the best homework solution](peer-reflection-tournament-recitation-strategy.md)
+- [Three-round elevator-pitch team competition with multi-source formative assessment and immediate feedback](three-round-pitch-competition-formative-assessment-strategy.md)
 
 ## Examples
 -

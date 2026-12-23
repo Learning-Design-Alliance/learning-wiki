@@ -73,3 +73,4 @@ The review's synthesis of included studies (RQ1 findings section) reports that i
 - [Unguided use of AI chatbots lets students complete assignments without engaging critical thinking because chatbots are designed to be helpful, not to promote learning.](unguided-ai-chatbots-bypass-critical-thinking.md) — reports the opposite
 - [High school students who used AI chatbots reported greater learning independence afterwards, though no scores or group comparison are given](ai-chatbot-use-fostered-learning-independence.md) — related
 - [Chatbot responses were mostly rated incomplete (76.2%) on completeness yet mostly correct (83.3%) on accuracy](responses-incomplete-but-accurate.md) — related
+- [Nursing students said that finding errors in AI-generated scripts made them question and verify AI information, though overruling the AI could feel hard](nursing-students-verifying-ai-generated-scripts-prompts-questioning.md) — a narrower finding that bears on this claim

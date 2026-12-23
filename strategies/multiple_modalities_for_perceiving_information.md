@@ -70,6 +70,7 @@ Pairing words with relevant pictures or narration improves learning compared wit
 - [Use web-assisted conceptual change texts with visualizations to prevent and remediate science misconceptions](web-assisted-cct-misconception-strategy.md)
 - [Integrate animated video education into pre-procedural patient education](animated-video-preprocedural-education-strategy.md)
 - [Provide short, effective pre-module instructions and consider adding static visual images to text-based instructions for acquired brain injury patients](short-instructions-static-images-abi.md)
+- [Integrating dynamic knowledge visualization with structured learning pathways when designing online learning environments](integrate-knowledge-visualization-with-structured-pathways-strategy.md)
 
 ## Examples
 - **PhET Interactive Simulations** (https://phet.colorado.edu) — research-validated physics and chemistry simulations combining visual manipulation with optional guided-inquiry activities; widely used for dynamic processes that static text cannot show

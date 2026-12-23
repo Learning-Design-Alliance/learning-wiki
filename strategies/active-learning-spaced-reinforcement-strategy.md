@@ -56,6 +56,7 @@ The author recommends that future instruction examine combining structured Activ
 - [Deliver the Geriatrics 5Ms modules as individual sessions in a spaced longitudinal educational series to promote knowledge retention](geriatrics-5ms-spaced-educational-series-strategy.md)
 - [Spaced Practice Scheduling](spaced-practice-scheduling.md)
 - [Distributed Practice (Spaced Learning)](distributed-practice-spaced-learning.md)
+- [Embed ultrasound content longitudinally with spaced retrieval practice, spiral-curriculum revisiting, and interprofessional training](spiral-ultrasound-curriculum-longitudinal-integration-strategy.md)
 
 ## Examples
 -

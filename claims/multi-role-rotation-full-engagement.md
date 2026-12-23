@@ -54,3 +54,4 @@ Process data reported for the Participatory Learning phase: nurses rotated throu
 - [The inaugural student-led CBL workshop achieved 100% attendance among its 30 participants](cbl-workshop-full-attendance-feasibility.md) — related
 - [A simulation-based training programme for urgent laryngectomy care is feasible, with 93% of accepted multidisciplinary healthcare professionals completing all activities](simulation-laryngectomy-training-feasible.md) — related
 - [Student surveys report regular group attendance, effective role rotation for a majority, and that group work helped most students follow class ethics and JEDI ground rules](group-work-survey-attendance-roles-jedi.md) — related
+- Multi-stakeholder process evidence indicates the Havruta program was feasible, engaging and acceptable in the university context — related

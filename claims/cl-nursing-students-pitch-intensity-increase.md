@@ -68,3 +68,4 @@ Median mean-intensity comparison across pre- and posttraining phases for nursing
 - [Medical students spoke with significantly higher and more variable pitch after TeamSTEPPS virtual simulation training](cl-medical-students-higher-pitch-post-teamstepps.md) — related
 - [Teachers express prosody more strongly (higher energy and loudness) during negative feedback than positive feedback](stronger-prosody-negative-feedback.md) — related
 - [In speech-augmented demonstrations, mean pitch correlates with reward magnitude: higher-pitch \"yes\" utterances accompany higher returns and higher-pitch \"no\" utterances lower returns](pitch-correlates-reward-magnitude-demonstrations.md) — related
+- [Students’ voice and upper-body movement differ when they answer a virtual teacher rather than a human teacher, while pitch does not differ significantly between the two](speech-and-body-movement-differ-when-answering-virtual-versus-human-teacher.md) — related

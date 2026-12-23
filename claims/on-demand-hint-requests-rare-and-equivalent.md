@@ -71,3 +71,4 @@ Null check before hypothesis testing in the 100-student study. The ART ANOVA on 
 - [Student model changes can modify a tutoring system beyond problem selection, driving the creation of new problems and hint messages](student-model-changes-drive-tutor-content.md) — related
 - [Task goals increased requests for instrumental hints but did not affect requests for executive solutions](task-goal-increases-hint-requests-not-solutions.md) — related
 - [No recorded behavioral-log measure differed significantly among three agent conditions and a no-agent control](behavioral-logs-nonsignificant-across-conditions.md) — related
+- [Students credit immediate explanatory feedback, manageable difficulty steps, hints and varied input modes for enjoying algebra with an AI tutor](ai-tutor-features-students-credit-for-enjoyment-algebra.md) — related

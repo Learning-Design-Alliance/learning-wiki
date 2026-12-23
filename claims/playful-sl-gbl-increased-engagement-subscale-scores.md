@@ -49,3 +49,4 @@ Between-group rmANOVA in the same quasi-experimental pre/post study; Wilks' Lamb
 - [Teacher-implemented SRL intervention produced a significant multivariate group × time interaction on classroom engagement](srl-intervention-multivariate-engagement-interaction.md) — related
 - [AI-peer integrated feedback produces significantly higher posttest affective engagement than conventional peer feedback in EFL writing](ai-peer-feedback-higher-affective-engagement.md) — related
 - [Disengagement decreased after playful service-learning and increased after the traditional methodology](playful-sl-reduced-disengagement-versus-traditional.md) — related
+- [Statistically significant differences favoured students taught with non-digital games over a non-randomised control group on both a knowledge test and self-reported attitudes and motivation](gbl-multidimensional-outcomes-significant.md) — related

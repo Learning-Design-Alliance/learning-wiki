@@ -55,3 +55,4 @@ In the conditional growth model, initial FABs were highest in mathematics‐inte
 - [Physical education obtained the highest grade mean and satisfaction mean, while mathematics obtained the lowest grade mean](pe-highest-grade-and-satisfaction-math-lowest.md) — related
 - [Semantic matching reveals high cross-subject overlap, including 76% between Visual Arts and Computing and 34% between Health Science and Biology.](cross-subject-overlap-percentages.md) — related
 - [Peer-teacher agreement is significantly lower in medical/clinical subject areas than in social science/arts or science/engineering](medical-clinical-peer-assessment-lower-agreement.md) — related
+- [Engineering students scored highest and Art students lowest on most mathematical mindset dimensions, both before and after the intervention](engineering-highest-art-lowest-mindset-dimensions.md) — related

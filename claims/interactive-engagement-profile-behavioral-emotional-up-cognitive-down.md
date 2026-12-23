@@ -85,3 +85,4 @@ Same engagement survey, cognitive subscale, showing the reverse trend: tradition
 ## Related Claims
 - [Interactive learning increased positive emotion and flow and reduced negative emotion relative to traditional learning](interactive-positive-emotion-flow-negative-emotion-reduced.md) — related
 - [Interactive learning raised extrinsic and general motivation but left intrinsic motivation unaffected](interactive-motivation-extrinsic-up-intrinsic-null.md) — related
+- [AI-enhanced instruction raised learners' self-reported engagement with a large effect](ai-instruction-raises-engagement.md) — related

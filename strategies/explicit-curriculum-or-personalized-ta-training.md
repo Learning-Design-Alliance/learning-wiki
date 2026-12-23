@@ -43,7 +43,8 @@ For curricula whose interactive elements are enacted by multiple instructors, th
 - [Review reports TAs sharing the same agenda provided different meta-level learning opportunities through object-level adaptations](../claims/ta-agenda-object-meta-level-opportunities.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Practical implementation sequence for instructors building a similar multi-tool introductory course](instructor-sequence-organize-access-to-faded-scaffold.md)
 
 ## Examples
 -

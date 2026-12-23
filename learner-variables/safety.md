@@ -13,7 +13,7 @@ generated:
 # Safety
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 200 claims (140 show a difference, 45 mixed, 15 no difference) · 122 studies (33 associational, 25 review, 23 qualitative, 18 causal, 10 quant-synthesis, 9 design, 4 theoretical), `q1`–`q4` · 13 of 122 report an effect size · 200 claims rest on one study
+> **Evidence** · 204 claims (143 show a difference, 46 mixed, 15 no difference) · 125 studies (33 associational, 25 review, 23 qualitative, 20 causal, 10 quant-synthesis, 10 design, 4 theoretical), `q1`–`q4` · 14 of 125 report an effect size · 204 claims rest on one study
 
 ## Description
 Safety here means both being and feeling physically and psychologically secure in the places a learner spends time: home, school or work, the neighbourhood and the wider community. It covers violence and crime, bullying and cyberbullying, and, from adolescence on, a learner's own risk-taking behaviour such as substance use. It matters for learning because a learner who feels safe can focus on the task, while one who feels unsafe tends to miss school and take part less in class, losing learning opportunities. For adults, the LVN adds that learners who had bad experiences of school need to feel safe enough to learn again. It is measured with self-report bullying and victimisation scales, neighbourhood questionnaires and screening tools for risky behaviour. It overlaps with [adverse experiences](adverse-experiences.md), since feeling unsafe can be traumatic, and with [belonging](belonging.md).
@@ -236,6 +236,10 @@ Safety here means both being and feeling physically and psychologically secure i
 - [SCTC schools' teachers also rated psychological safety, institutional support and respect for diversity higher than matched comparison schools' teachers, with the smallest difference for respect for diversity](../claims/sctc-secondary-dimension-effects.md) [+M] — measured as an outcome of the instruction studied
 - [Emergency nurses trained with VR simulation reported higher psychological safety after handoff training than nurses trained with a traditional drill](../claims/vr-training-psychological-safety-handoff.md) [+M] — measured as an outcome of the instruction studied
 - [After training, nurses taught with VR scored higher than drill-trained nurses on dealing with uncertainty, being exposed and being unsupported, but not on interpersonal risk](../claims/vr-psychological-safety-domain-level-effects.md) [~M] — measured as an outcome of the instruction studied
+- [EFL learners said that repeated AI hints in AI-assisted dynamic assessment made struggle feel like part of learning and helped them not give up](../claims/ai-da-constructive-struggle-perseverance.md) [+M] — measured as an outcome of the instruction studied
+- [Perceived classroom psychological safety increased significantly more in the PEH condition than in the NEH condition (ηp² = 0.160)](../claims/peh-psychological-safety-increase.md) [+M] — measured as an outcome of the instruction studied
+- [Within the PEH condition, increases in perceived psychological safety covaried with pre-post improvements in tactical decision-making (indirect effect ab = 0.160, exploratory)](../claims/peh-safety-decision-covariation.md) [~W] — learners who differ on it differ in outcomes
+- [Students report feeling psychologically safer in a VR presentation role-play than in a real lecture situation](../claims/students-report-more-psychological-safety-presenting-in-vr-than-in-real-lecture.md) [+W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Electronic Bullying Questionnaire** (Kowalski & Limber, 2007): self-report of how often a person has been cyberbullied or has cyberbullied others.

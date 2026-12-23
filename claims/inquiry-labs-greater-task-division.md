@@ -74,3 +74,4 @@ Same intragroup variance analysis within inquiry labs, comparing single- versus 
 - [Student behaviour profiles vary week to week rather than representing stable semester-long behaviour types](student-profiles-vary-week-to-week.md) — related
 - [In mixed-gender inquiry-lab groups, women spent about twice as much time as men analyzing data on laptops (14±7% vs 6±3% of the lab period)](women-twice-laptop-analysis-time.md) — related
 - [Whether lab groups share or divide tasks does not seem to depend on single- versus mixed-gender composition](lab-task-sharing-independent-of-group-composition.md) — possibly the same claim (merge candidate)
+- [The TISE-VALORIZE intervention group showed substantially lower score variance (Var = 52.01) than both conventional-instruction control groups (Var = 335.78; Var = 290.98), with Levene's test confirming significant variance differences](tise-valorize-lower-score-dispersion.md) — related

@@ -51,3 +51,4 @@ Historical controlled trial with 68 undergraduate clinical students (PBL-online 
 - [The two teaching modes showed no significant difference in shaping physicians' sense of professionalism after the cardiac surgery internship](pbl-online-no-professionalism-difference.md) — related
 - [PBL-plus-Tencent-Conference teaching produced higher post-internship mastery of cardiac surgical history taking and ancillary tests than traditional teaching, with no differences on overall satisfaction items](pbl-online-post-internship-skills.md) — related
 - [Online PBL students reported a stronger sense of class learning than traditional online students](online-pbl-learning-subscale-higher.md) — related
+- [One virtual simulation session is not associated with a difference in total self-reported metacognition, although one subscale, cognitive self-consciousness, is higher](single-virtual-simulation-no-difference-total-metacognition.md) — related

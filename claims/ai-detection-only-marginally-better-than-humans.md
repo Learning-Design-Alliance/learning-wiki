@@ -67,3 +67,5 @@ The article reports, citing Wahle et al. (2022), that detection tools show "only
 - [The AI text classifier flagged more ChatGPT-group essays as likely AI-generated, but also produced false positives in the control group](ai-classifier-flags-more-gpt-essays-false-positives.md) — related
 - [Human markers identified AI versus human authorship only marginally better than random chance](human-judgment-ai-authorship-near-chance.md) — related
 - [Markers cannot reliably distinguish AI-produced student work from student-authored work, even with authentic assessment formats](markers-cannot-detect-genai-assessments.md) — related
+- [AI text detectors frequently misclassify human writing and disproportionately target non-native English speakers](ai-text-detectors-bias-against-non-native-english-writers.md) — related
+- [Automated integrity indicators require corroboration, competent human review, reasons, and appeal; a detector score alone cannot establish authorship or intent](automated-indicators-require-corroboration-and-review.md) — related

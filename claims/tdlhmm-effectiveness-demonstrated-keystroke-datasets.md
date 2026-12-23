@@ -9,6 +9,7 @@ generated:
   at: 2026-10-28
 evidence_strength: weak
 newest_evidence: 2020
+source_checked: 2026-12-23
 recheck_by: 2023
 sources:
   - id: uto-2020
@@ -25,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r?` · `q2`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2023**: tool and model accuracy changes quickly
+> **Currency** · newest study 2020 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2023**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Applying the proposed time- and learner-dependent HMM to actual keystroke log datasets demonstrated its effectiveness for estimating writing-process sequence patterns. [→ Uto 2020](#uto-2020)
@@ -38,7 +39,7 @@ Uto, M., Miyazawa, Y., Kato, Y., Nakajima, K., & Kuwata, H. (2020). Time- and Le
 
 `q2 · i?` · `design · r?`
 
-The authors report a demonstration of the proposed model on "actual keystroke log datasets," stating "effectiveness of the proposed model" was shown; no effect sizes or test statistics are printed in the available text.
+The authors report a demonstration of the proposed model on "actual keystroke log datasets," stating "effectiveness of the proposed model" was shown; the full text selects the number of states by log-marginal likelihood, compares the model's estimated distributions with the correct ones by Jensen–Shannon divergence, and clusters writers by their estimated writing processes, finding higher product quality in one cluster than the other. No effect size for learning is involved.
 
 > "We demonstrate effectiveness of the proposed model by applying it to actual keystroke log datasets."
 

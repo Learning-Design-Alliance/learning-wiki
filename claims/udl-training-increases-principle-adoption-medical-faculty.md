@@ -46,3 +46,4 @@ Pre/post survey of 262 medical faculty in a UDL-based faculty development progra
 
 
 ## Related Claims
+- [Educators reported no statistically significant change in professional attitude, teaching different learners or UDL-based teaching of each student after a three-session UDL programme](no-change-diversity-udl-practice-clusters.md) — related

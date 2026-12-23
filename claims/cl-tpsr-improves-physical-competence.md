@@ -55,3 +55,4 @@ Physical competence dimension of the same quasi-experiment: repeated-measures AN
 - [A 12-week TPSR-based basketball program increases primary school students' total physical literacy more than usual physical education](cl-tpsr-improves-physical-literacy-total.md) — related
 - [TPSR-based basketball improves the Caring, Leadership, Self-direction, and Value responsibility subscales, but not Effort, Goal, Responsibility, or Respect](cl-tpsr-responsibility-subscales-mixed.md) — related
 - [Junior high students in a 12-week values-guided basketball program reported more prosocial behavior than a class in conventional physical education](basketball-intervention-improves-prosocial-behavior.md) — related
+- [The authors argue the 2-hour daily physical activity target should be retained while motor competence is made an explicit learning outcome of its implementation, especially in primary school](motor-competence-explicit-outcome-two-hour-target.md) — related

@@ -55,3 +55,4 @@ AI-coded help-seeking typology over the 96 students with at least one REQUEST tu
 - [Students' stated pre-interaction intentions only weakly correspond to their enacted help-seeking with an LLM](stated-intentions-weakly-match-enacted-help-seeking.md) — related
 - [Chat-driven vibe-coding builders converge on a single generate-and-check script whose dominant time cost is dead waiting for the tool](shared-generate-and-check-loop-script.md) — related
 - [Adolescent digital self-regulation is enacted through a typology of four strategy types differing in executive effort versus external scaffolding](adolescent-digital-self-regulation-strategy-typology.md) — related
+- [Student-GPT-5 dialogue episodes shifted from predominantly procedural answer-making requests in discussion sessions to more sensemaking-oriented interactions on the end-of-term assignment.](dialogue-episodes-shift-answer-making-to-sensemaking.md) — related

@@ -58,3 +58,4 @@ Repeated-measures ANOVA on Gini coefficients for 11 groups across two tasks. The
 - [Participation within teams was fairly equal in all conditions, with Gini coefficients close to zero and no significant between-condition differences](equal-participation-across-collaboration-conditions.md) — related
 - [Practices P1, P2, P3, P4 and P7 received the highest percentages at the Redefinition level](p1-p2-p3-p4-p7-highest-redefinition-percentages.md) — related
 - [Courses with higher posting participation show more subgroups and more unequal communication than expected by chance, while high-interactivity courses show more equal participation](participation-unequal-communication-interactivity-equal.md) — related
+- [A proposed, untested theory holds that learners with lower creative self-efficacy need more scaffolding to reach equivalent creative activation (P4a)](p4a-creative-self-efficacy-scaffolding-condition.md) — related

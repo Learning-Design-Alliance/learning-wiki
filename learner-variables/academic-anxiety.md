@@ -13,7 +13,7 @@ generated:
 # Academic Anxiety
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 401 claims (263 show a difference, 72 mixed, 66 no difference) · 261 studies (98 causal, 87 associational, 33 review, 16 quant-synthesis, 10 design, 9 qualitative, 8 theoretical), `q1`–`q4` · 65 of 261 report an effect size · 388 claims rest on one study
+> **Evidence** · 410 claims (270 show a difference, 72 mixed, 68 no difference) · 265 studies (99 causal, 87 associational, 34 review, 17 quant-synthesis, 10 design, 9 qualitative, 9 theoretical), `q1`–`q4` · 68 of 265 report an effect size · 397 claims rest on one study
 
 ## Description
 Academic anxiety is fear or tension aroused by a subject or by being evaluated in it. The research mostly studies three forms: mathematics anxiety, test anxiety and foreign-language anxiety, each measured with self-report scales. Anxiety predicts lower performance, partly because worry takes up [working memory](working-memory.md); it moderates instructional effects (timed or high-stakes formats hurt anxious learners more); and it is an outcome that some designs reduce, such as low-stakes practice testing and expressive writing before an exam. It is a narrower case of [affect regulation](affect-regulation.md).
@@ -437,6 +437,15 @@ Academic anxiety is fear or tension aroused by a subject or by being evaluated i
 - [Within-group changes differed between groups: the Kahoot group reduced test anxiety, state anxiety, trait anxiety, and total CSI scores, while the paper-based group reduced only test anxiety](../claims/kahoot-within-group-changes-versus-paper.md) [~M] — measured as an outcome of the instruction studied
 - [Chatbot use significantly reduces anxiety in language learning compared with traditional instruction](../claims/ai-chatbot-reduces-language-anxiety.md) [+M] — measured as an outcome of the instruction studied
 - [Students learning Ukrainian with an AI chatbot reported more interest in the language and less anxiety than students taught by traditional methods](../claims/chatbot-motivation-anxiety-shifts.md) [+M] — measured as an outcome of the instruction studied
+- [Best model showed no interaction between state test anxiety and demographics or institution type for first-exam performance](../claims/no-interaction-state-anxiety-demographics-performance.md) [-M] — an instructional effect differs with it
+- [Trait test anxiety is negatively associated with final course grade and first exam performance in introductory biology and chemistry courses](../claims/trait-test-anxiety-negatively-predicts-stem-course-performance.md) [+M] — learners who differ on it differ in outcomes
+- [A meta-analysis reviewed in the paper found that digital games alone had a negligible effect on mathematics anxiety](../claims/digital-games-alone-negligible-effect-math-anxiety-review.md) [-W] — measured as an outcome of the instruction studied
+- [Higher math anxiety is associated with taking fewer high school math courses and with lower intent to enrol in college math](../claims/math-anxiety-math-avoidance-enrollment.md) [+M] — learners who differ on it differ in outcomes
+- [Interventions for mathematics anxiety moderately reduced anxiety and improved performance in a 50-study meta-analysis reviewed in the paper](../claims/math-anxiety-interventions-moderate-anxiety-and-performance-effects-review.md) [+M] — measured as an outcome of the instruction studied
+- [Interventions that combine mathematics skill work with anxiety regulation showed the largest reductions in mathematics anxiety in a meta-analysis reviewed in the paper](../claims/combined-math-skill-and-anxiety-regulation-largest-anxiety-reduction-review.md) [+M] — measured as an outcome of the instruction studied
+- [Test anxiety correlates negatively with classroom test performance at every school level, most strongly in the middle grades](../claims/test-anxiety-classroom-test-performance-peaks-middle-grades-meta.md) [+M] — learners who differ on it differ in outcomes
+- [Test anxiety correlates negatively with grade point average and, more strongly, with university entrance exam performance](../claims/test-anxiety-gpa-standardized-exams-negative-meta.md) [+M] — learners who differ on it differ in outcomes
+- [The cognitive (worry) component of test anxiety correlates more strongly with academic performance than the affective or physiological component](../claims/worry-component-test-anxiety-stronger-than-physiological-meta.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Do learners with higher anxiety about a subject or a test achieve less in it?* [Math anxiety has a small-to-moderate negative correlation with math achievement (r = −.28) in a meta-analysis of correlations from 223 studies](../claims/math-anxiety-degrades-performance.md) [+M]

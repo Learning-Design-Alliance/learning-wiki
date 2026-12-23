@@ -47,3 +47,5 @@ Wilcoxon signed-rank comparison of pre-test and post-test scores within the 15-c
 ## Related Claims
 - [The experimental group scored significantly higher than the control group on all five early-math checklist domains at post-test](ds-posttest-checklist-skills-higher.md) — related
 - [An 8-week digital story intervention produced significantly higher post-test TEMA-3 scores than direct instruction control in kindergarten children with mild intellectual disabilities](ds-posttest-tema3-higher-control.md) — related
+- [Kindergarteners taught with the revised 10 embodied mathematics teaching modules scored significantly higher in overall TEMA-SF mathematics at post-test than children taught with traditional modules](embodied-math-modules-posttest-total-score-advantage.md) — related
+- [Kindergarteners taught with embodied mathematics modules scored significantly higher than a comparison kindergarten in geometry, but not in numeracy, at post-test](embodied-math-modules-geometry-advantage-numeracy-null.md) — related

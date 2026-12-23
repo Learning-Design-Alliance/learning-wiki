@@ -54,6 +54,7 @@ The article recommends that public health schools integrate NbS and GbL through 
 - [Communities Of Practice](../principles/communities-of-practice.md)
 - [Embed the Long COVID core competencies in training and professional development to standardize practices and improve patient outcomes](embed-competencies-in-long-covid-training.md)
 - [Integrate digital health and informatics longitudinally into a compulsory course throughout nursing education, tailored by year and competency framework](longitudinal-digital-health-integration-nursing-curriculum.md)
+- [Adapt NbS pedagogical complexity progressively across educational levels from sensory exploration to transdisciplinary engagement](nbs-pedagogical-progression-across-levels.md)
 
 ## Examples
 -

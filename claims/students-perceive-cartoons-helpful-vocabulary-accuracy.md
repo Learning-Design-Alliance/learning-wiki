@@ -59,3 +59,4 @@ Posttest questionnaire with one yes/no item and an open-ended question administe
 - [Experimental-group students' opinions on concept cartoons clustered into five themes: learning, applicability to other lessons, correcting missing and false information, persistence, and being funny or different](student-opinions-concept-cartoons-five-themes.md) — related
 - [Students hold highly positive attitudes toward visualisation strategies for spelling.](positive-student-attitudes-toward-visualisation-strategies.md) — related
 - [Students held positive attitudes toward the DGE, rating it helpful for learning limit concepts (3.73/5) and interesting (4.4/5)](positive-student-attitudes-toward-dge-limit-activities.md) — related
+- [Adolescent EFL learners in classes using a digital mnemonic package retrieved word meanings more accurately than classes doing paper-based rote practice, immediately and four weeks later](digital-mnemonic-package-accuracy-retention.md) — related

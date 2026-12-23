@@ -40,6 +40,7 @@ The User Notes prescribe how secondary users should analyze and report the datas
 
 - [Extend in-house user-support training and robust documentation to preserve HEP data for future re-analysis by non-collaboration communities](user-support-training-for-data-preservation.md)
 - [Embed ethical safeguards — informed consent, moral decision-making frameworks, explainable AI — when deploying AI agents in MOOC research](ethical-safeguards-for-ai-agents-in-moocs.md)
+- [Reuse MUPWAM for correlational, cross-cultural, psychometric, and SEM analyses, with measurement invariance testing before subgroup comparisons](mupwam-reuse-strategy.md)
 
 ## Examples
 -

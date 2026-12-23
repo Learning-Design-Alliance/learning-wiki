@@ -71,6 +71,7 @@ Problem-based learning works as a team-building mechanism because a shared, cons
 - [Assign student teams to research and present real mining case studies with peer evaluation](student-case-study-presentations-peer-evaluation.md)
 - [Build conflict-resolution and communication skills into multidisciplinary team projects](conflict-resolution-modules-multidisciplinary-teams.md)
 - [Provide teachers with diversity training and conflict-resolution skills for facilitating heterogeneous PBL groups](diversity-training-for-pbl-facilitators.md)
+- [Structure preclinical collaborative learning with fixed teams, rotating functional roles, and interdependent case-based tasks to support professional identity formation](fixed-teams-rotating-roles-interdependent-tasks-strategy.md)
 
 ## Related Elements
 - [Check-In](../elements/check-in.md) — establishes psychological safety at the start of each session

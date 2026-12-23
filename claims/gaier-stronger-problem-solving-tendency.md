@@ -51,3 +51,4 @@ ANCOVA with the pre-questionnaire as covariate compared post-questionnaire probl
 - [The gamified AIER group reported higher flow experience than both comparison groups](gaier-higher-flow-experience-lab-safety.md) — related
 - [Students taught with A-5E-STEM rated their higher-order thinking (collaboration tendency, critical thinking awareness, problem-solving tendency) higher than students taught with 5E-STEM or conventional didactic methods](a5e-stem-greater-higher-order-thinking-skills.md) — related
 - [IVR-based 3D modeling improved elementary students' problem-solving skills tendency more than CVR-based 3D modeling](ivr-3d-modeling-problem-solving-tendency.md) — related
+- [Nursing students using graphic organizers within VR case-based learning had higher learning achievement and problem-solving tendency than a class using the same VR model without them](graphic-organizers-vr-case-learning-nursing-achievement-problem-solving-tendency.md) — related

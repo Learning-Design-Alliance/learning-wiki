@@ -57,6 +57,7 @@ The article recommends human oversight of LLM hint generation: its quality check
 - [Use embeddings for exploratory organization and human-in-the-loop review of student solutions, with external validation before any grading use](embeddings-exploratory-human-in-the-loop-review.md)
 - [Use LLM-generated isomorphic problems as supplemental instructional content with expert oversight, targeting distractor logic and narrative depth as future improvements](llm-problem-generation-supplemental-with-oversight.md)
 - [Deploy AI-generated questions only for formative self-assessment with structured expert review before use](expert-review-before-ai-question-deployment.md)
+- [Teacher-framed algebra lesson with guided AI tutor work](teacher-framed-ai-tutor-algebra-lesson.md)
 
 ## Examples
 -

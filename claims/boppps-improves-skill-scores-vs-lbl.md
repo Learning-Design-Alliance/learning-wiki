@@ -47,7 +47,7 @@ Problems in the article itself, found on checking this page against it: The text
 
 ## Related Claims
 - [BOPPPS teaching significantly improves final knowledge examination scores compared with LBL with a large effect (SMD 1.56)](boppps-improves-knowledge-examination-scores-vs-lbl.md) — related
-- [BOPPPS teaching significantly improves comprehensive ability scores compared with LBL (SMD 1.22)](boppps-improves-comprehensive-ability-scores-vs-lbl.md) — related
+- [In Chinese medical education, students taught with BOPPPS scored significantly higher on comprehensive ability than students taught with LBL (SMD 1.22)](boppps-improves-comprehensive-ability-scores-vs-lbl.md) — related
 - [Blended BOPPPS teaching is associated with higher practical skills scores than LBL](blended-boppps-higher-practice-scores.md) — related
 - [Blended BOPPPS teaching is associated with higher medical theory knowledge scores than LBL](blended-boppps-higher-knowledge-scores.md) — related
 - [Blended BOPPPS teaching is associated with higher total scores than lecture-based learning in Chinese medical undergraduates](blended-boppps-higher-total-scores.md) — related

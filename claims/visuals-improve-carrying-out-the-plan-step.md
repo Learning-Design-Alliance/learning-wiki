@@ -50,3 +50,4 @@ Mann Whitney U-test comparison of carrying-out-the-plan step scores in the post-
 - [Visuals improved fourth graders' scores on the looking-back step](visuals-improve-looking-back-step.md) — related
 - [Visuals improved fourth graders' scores on the suggesting-a-problem step](visuals-improve-suggesting-a-problem-step.md) — related
 - [Visuals improved fourth graders' scores on the understanding-the-problem step](visuals-improve-understanding-the-problem-step.md) — related
+- Carrying out the plan (d = 0.053) and looking back at the solution (d = 0.006) show near-zero effects of the intervention — reports the opposite

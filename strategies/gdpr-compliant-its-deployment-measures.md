@@ -47,6 +47,7 @@ To operate the ITS in a German university regulatory environment, the authors im
 - [Secure enclaves for privacy-protecting researcher access to student-level data](secure-enclave-kinetic-data-access.md)
 - [Three-level data protection mechanism for AI-SP privacy, informed consent, and legal risk management](ai-sp-three-level-data-protection.md)
 - [Use text-based LLM analysis instead of visual or physiological data collection to preserve privacy and scale emotion analysis](text-based-llm-analysis-privacy-preserving-strategy.md)
+- [Consent-after-grades research separation for instructor-led studies of their own courses](consent-after-grades-research-separation.md)
 
 ## Examples
 -

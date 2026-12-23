@@ -50,3 +50,4 @@ Behavioral analysis of comprehension accuracy and interest ratings across the th
 - [Low-interest segments show higher alpha and lower beta power, while noise has no effect on either band](low-interest-alpha-beta-signature.md) — related
 - [Irrelevant changing-state sounds impair children's serial recall of visually presented items, with developmental evidence pointing to two mechanisms](irrelevant-sound-effect-children-serial-recall.md) — related
 - [Exercise during class does not significantly affect depression, interest, sleep frequency, or mind-wandering](classroom-exercise-no-cognitive-engagement-effect.md) — related
+- [Construction and traffic noise go with slightly shorter fixation time on a text than the sound of keyboard typing](construction-and-traffic-noise-slightly-less-text-fixation-than-typing-sound.md) — related

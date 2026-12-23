@@ -51,3 +51,4 @@ Paired-samples t-test on 30-point essay scores of 33 second-year Thai EFL learne
 - [Female English majors' Advanced Writing achievement scores were significantly higher at post-test than pre-test after flipped learning, in one uncontrolled pre-post study](flipped-learning-significant-gain-advanced-writing.md) — related
 - [EFL students trained to use a rubric as an instructional tool outperformed control students on compare-and-contrast essay writing](rubric-instruction-improves-efl-writing-performance.md) — related
 - [Thai high school students' UDRU-ET English scores rose from 28.36 to 34.33 out of 60 after a 16-hour gamified CEFR-aligned program, in a single group of 33 volunteers with no comparison group](gamified-cefr-program-significant-pretest-posttest-gain.md) — related
+- [Undergraduates in AI-enhanced EFL classes scored higher on an EFL proficiency test after 12 weeks than before (74.2 to 85.6)](ai-efl-academic-gain-significant.md) — related

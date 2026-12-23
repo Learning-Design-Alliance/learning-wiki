@@ -14,7 +14,7 @@ grain_size: lesson
 # BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 37 claims (28 for, 7 mixed, 2 against) · 19 studies (15 causal, 3 quant-synthesis, 1 qualitative), `q2`–`q3` · 9 of 19 report an effect size · 37 claims rest on one study
+> **Evidence** · 39 claims (28 for, 9 mixed, 2 against) · 21 studies (17 causal, 3 quant-synthesis, 1 qualitative), `q2`–`q3` · 11 of 21 report an effect size · 39 claims rest on one study
 
 ## Description and scope
 
@@ -114,6 +114,8 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [NICU nurses trained in stoma care with SPOC + BOPPPS scored higher on a theoretical knowledge test than nurses taught by traditional lectures (F = 32.537, P < 0.001)](../claims/spoc-boppps-higher-theoretical-knowledge-nicu-stoma.md) [+W] — attached 2026-12-23 from Xushu Chen et al. (2026), which proposed "Adopt SPOC + BOPPPS blended instruction for stoma-related knowledge and clinical skills training because it shifts classrooms from teacher-led to nurse-led".
 - [NICU nurses trained in stoma care with SPOC + BOPPPS scored higher on a blinded practical skills test than nurses taught by traditional lectures (F = 17.257, P < 0.001)](../claims/spoc-boppps-higher-practical-skills-nicu-stoma.md) [+W] — attached 2026-12-23 from Xushu Chen et al. (2026), which proposed "Adopt SPOC + BOPPPS blended instruction for stoma-related knowledge and clinical skills training because it shifts classrooms from teacher-led to nurse-led".
 - [NICU nurses trained in stoma care with SPOC + BOPPPS reported higher stoma-care self-efficacy than nurses taught by traditional lectures (F = 21.706, P < 0.001)](../claims/spoc-boppps-higher-stoma-care-self-efficacy-total.md) [+W] — attached 2026-12-23 from Xushu Chen et al. (2026), which proposed "Adopt SPOC + BOPPPS blended instruction for stoma-related knowledge and clinical skills training because it shifts classrooms from teacher-led to nurse-led".
+- [BOPPPS + flipped classroom training yields higher clinical practice competency scores than lecture-based teaching across admission interview, clinical reasoning, and procedural skills in gastroenterology residents](../claims/boppps-flipped-clinical-competency-gastroenterology-rct.md) [~W] — attached 2026-12-23 from Li J et al. (2026), which proposed "BOPPPS + flipped classroom combined session design for procedural residency training".
+- [Nursing interns taught with BOPPPS ward rounds and empathy mapping reported higher empathy and communication skills than interns in routine ward rounds](../claims/boppps-empathy-mapping-ward-rounds-self-reported-empathy-communication.md) [~W] — attached 2026-12-23 from Linyan He et al. (2026), which proposed "BOPPPS teaching ward round with bedside empathy mapping".
 
 ## Related Patterns
 - [Gagné's 9 Events of Instruction](gagnes-9-events-of-instruction.md): a longer event list for a lesson; BOPPPS has six phases and places the pre-assessment and post-assessment at fixed points.
@@ -145,6 +147,10 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [\"W + flipped classroom\": course development based on working process systematization fused with flipped classroom activities](../designs/w-flipped-classroom-working-process-systematization.md)
 - [BOPPPS-CBL clinical clerkship sequence: pre-class videos and pre-assessment, in-class case-based participatory learning, post-assessment and summary](../designs/boppps-cbl-clerkship-sequence-pattern.md)
 - [Multi-component BOPPPS-CBL educational programme for occupational therapy clinical placements](../designs/boppps-cbl-ot-clinical-programme-element.md)
+- [The BL-BOPPPS model: blended learning integrated with the six-phase BOPPPS instructional framework](../designs/bl-boppps-model-framework.md)
+- [The “BOPPPS + PAD” blended learning model: BOPPPS stages integrated with a modified Discussion–Assimilation–Presentation PAD sequence around case-based teaching](../designs/boppps-pad-blended-model-framework.md)
+- [Dual-loop nested four-stage progressive smart practice teaching model mapping Kolb's experiential learning cycle onto the BOPPPS structure](../designs/four-stage-progressive-dual-loop-model.md)
+- [Interactive small-group session design combining standardized structure with varied active-teaching methods](../designs/interactive-standardized-session-structure-adolescent-program.md)
 
 ## Key Sources
 - Fan J, Wang M, Lv Q, Li D, Jiang H, Fu G, Zhang W. (2025). Application of the BOPPPS-CBL model in emergency chest pain management teaching for resident physicians: a randomized comparison. BMC Medical Education. https://doi.org/10.1186/s12909-025-06939-9

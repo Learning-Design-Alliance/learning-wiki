@@ -51,7 +51,7 @@ Observed in the Sim 1 results (Figure 2 and Table 7), where the lowest DC estima
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| Wolkowitz 2024 | q1 / q2 · design · r2 | i? | this claim; [Cohen's kappa can be low even when observed agreement is high, one reason it is not commonly used for pass/fail decision consistency](cohens-kappa-paradox-decision-consistency.md) (qualifies) |
+| Wolkowitz 2024 | q1 / q2 · design · r2 | i? | this claim; [Cohen's kappa can be low even when observed agreement is high, one reason it is not common](cohens-kappa-paradox-decision-consistency.md) (qualifies) |
 | Gentile 1971 | q1 · theoretical · r1 | i? | [Grade cutoffs are arbitrary because adjacent scores receiving different grades are not sig](grade-cutoffs-arbitrary-adjacent-scores.md) (supports) |
 | May 2009 | q2 · review · r2 | i? | [Reliability of state test scores is highest near cut-scores or the mean and much lower for](conditional-reliability-low-at-score-tails.md) (qualifies) |
 <!-- synthesis:end -->

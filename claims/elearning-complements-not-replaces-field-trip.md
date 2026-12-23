@@ -49,3 +49,4 @@ Authors' interpretive statement in the Limitations section, not a tested result:
 - [The blended Moodle-plus-field-trip intervention shows a large effect size (Cohen's d = 1.38) on herbal plant identification](moodle-field-trip-cohens-d-1-38.md) — related
 - [Students reported positive satisfaction with the Moodle module, rating self-test exercises (71.4% positive) and review usefulness (71.4%) highest](module-satisfaction-questionnaire-chinese-herbs.md) — related
 - [Students accessed the Moodle module heavily during the 6-day review period, peaking in the last 2 days before assessment, with the herbal plant atlas the most-used activity](moodle-access-patterns-herbal-review.md) — related
+- [Two thirds of students with prior on-site GMP experience agreed the virtual field trip could replace a physical site visit](two-thirds-experienced-students-replacement-agreement.md) — related

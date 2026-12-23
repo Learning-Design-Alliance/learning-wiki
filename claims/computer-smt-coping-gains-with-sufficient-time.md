@@ -72,3 +72,4 @@ Simple main effects of time in the same ≥3-day analysis: the article reports s
 - [Participants who under-used problem-solving or support-seeking showed increased problem-solving or support-seeking coping, and those who used escape-avoidance showed decreased escape-avoidance coping from pre-test to post-test within the reported groups](coping-improved-in-underutilizing-subgroups.md) — related
 - [Use of problem-solving, seeking support, and escape-avoidance coping did not change over the course overall](coping-strategies-unchanged-overall.md) — reports the opposite
 - [Intervention type moderates effects on positive social behavior: SST and CBT are significantly more effective than stress management education](intervention-type-moderates-positive-social-behavior.md) — related
+- [ERTL showed no significant main or interaction effects on the behavioral strategies suppression and engagement](ertl-no-effect-suppression-engagement.md) — related

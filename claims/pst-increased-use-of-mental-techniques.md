@@ -52,3 +52,5 @@ Four-week RCT with 95 competitive athletes randomized to PST, MT, or wait-list; 
 - [Both training forms improved attention control in training and competition, with mixed effects on cognitive interference](shared-attention-control-improvement.md) — related
 - [Both training forms improved action orientation and reduced state orientation after failure, with uncertain magnitudes](both-trainings-improved-action-orientation-after-failure.md) — related
 - [Athletes and their coach reported in interviews that the PST program improved team cohesion and self-confidence and transferred to life beyond sport](pst-qualitative-athlete-coach-themes.md) — related
+- [Trials of combined psychological skills training in adult athletes give mixed results: two of five found no difference from a waiting list](combined-psychological-skills-packages-mixed-trial-results-adult-athletes.md) — related
+- [The four randomised trials of mindfulness training in adult athletes identified by one protocol all report gains, but the evidence is thin and quality limited](mindfulness-trials-adult-athletes-all-report-gains-with-quality-limits.md) — related

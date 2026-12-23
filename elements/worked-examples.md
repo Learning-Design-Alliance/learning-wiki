@@ -13,7 +13,7 @@ generated:
 # Worked Examples
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 43 claims (22 for, 17 mixed, 4 against) · 51 studies (28 causal, 12 review, 5 theoretical, 4 quant-synthesis, 1 associational, 1 design), `q1`–`q4` · 12 of 51 report an effect size · 31 claims rest on one study
+> **Evidence** · 46 claims (24 for, 17 mixed, 5 against) · 52 studies (29 causal, 12 review, 5 theoretical, 4 quant-synthesis, 1 associational, 1 design), `q1`–`q4` · 13 of 52 report an effect size · 34 claims rest on one study
 
 ## Description
 Worked examples are the element in which learners study complete or partial solutions before attempting similar problems independently.
@@ -77,6 +77,9 @@ Worked examples are the element in which learners study complete or partial solu
 - [Prior knowledge moderated the effect of incorrect worked examples: students with low prior knowledge benefited most, and prior knowledge no longer predicted post-test scores in the incorrect examples group](../claims/prior-knowledge-moderates-incorrect-examples.md) [+W] — attached 2026-11-01 from Barbieri et al. (2016), which proposed "Incorrect worked examples worksheets with self-explanation prompts for systems of equations"; tests this page's relationship.
 - [Students taught programming with self-explanation supported by worked examples significantly outperformed traditionally taught students on the technical skills posttest of writing program code](../claims/self-explanation-worked-examples-improve-programming-skills.md) [+W] — attached 2026-11-01 from Riyadh Alhassan (2017), which proposed "Instructional units in Visual Basic Studio integrating self-explanation prompts with worked examples".
 - [Among the upper half of learners in each condition, prompted self-explanation and analogical comparison of worked examples each gave higher multiple-choice conceptual scores than reading worked examples in classroom physics](../claims/self-explanation-analogy-conceptual-gains-classroom-physics.md) [+M] — attached 2026-12-12 from Timothy J. Nokes (2003), which proposed "Rotational kinematics worked-example learning booklets with principle booklet"; tests this page's relationship.
+- [ANCOVA shows a significant posttest advantage in algebra problem-solving for the visualization-based worked example group after controlling for pretest scores (η² = 0.147)](../claims/visualization-worked-examples-ancova-algebra-effect.md) [+W] — attached 2026-12-23 from Windia Hadi et al. (2026), which proposed "Visualization-based worked examples within a deep learning approach (worksheet-based intervention)".
+- [The visualization-based worked-example group's scores held up better than the control group's on understanding the problem and planning strategies](../claims/understanding-problem-indicator-largest-gain.md) [+W] — attached 2026-12-23 from Windia Hadi et al. (2026), which proposed "Visualization-based worked examples within a deep learning approach (worksheet-based intervention)".
+- [Self-reported metacognitive awareness declined in both the worked-example and control groups, with no significant difference in change between them](../claims/metacognitive-awareness-no-significant-gain.md) [-W] — attached 2026-12-23 from Windia Hadi et al. (2026), which proposed "Visualization-based worked examples within a deep learning approach (worksheet-based intervention)".
 
 ## Design Decisions
 <!-- Decision section (2026-09-30 pilot): drafted from the linked claim pages only; every choice

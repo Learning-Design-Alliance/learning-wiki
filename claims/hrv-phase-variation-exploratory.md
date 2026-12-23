@@ -49,3 +49,4 @@ Descriptive HRV analysis across four predefined phases (T0-T3) expressed as RMSS
 - [Heart rate variability indexes (SDNN, RMSSD, LF/HF ratio) showed no statistically significant intra-group or inter-group differences during video learning](hrv-indexes-no-significant-differences.md) — related
 - [Slow-paced breathing shows no significant Time-by-Group effects on perceived stress, RMSSD, SDNN, or verbal fluency in simulated CPR](spb-no-effect-stress-hrv-fluency.md) — related
 - [Physiotherapy students show significant differences in time-domain HRV across OSCE scenarios, indicating a large anticipatory stress response maintained during the entire evaluation](osce-anticipatory-stress-response-physiotherapy-hrv.md) — related
+- [In an exploratory follow-up to a non-significant interaction (p = 0.061), RMSSD rose from set 2 to set 3 of the final putting assessment in the self-talk group but not in the control group](rmssd-increases-final-set-self-talk.md) — related

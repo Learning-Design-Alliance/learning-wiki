@@ -55,3 +55,4 @@ Interview-based observation of students in the TEI Piraeus physics laboratory wh
 - [Vocational students showed uneven mastery after the lab path: most used units correctly but very few handled calorimetry or error propagation](vocational-lab-uneven-measurement-skill-outcomes.md) — related
 - [Prior secondary school type (General vs Vocational Lyceum) showed almost no significant difference in radiation knowledge](lyceum-type-no-significant-knowledge-difference.md) — related
 - [General education students who fear calculations readily accept and learn to emulate the Fermi calculation approach, gaining confidence and reporting they retain more.](gen-ed-students-embrace-fermi-calculations.md) — related
+- [Instructors reported that students gained experiential and conceptual learning about statistical uncertainty by working with random counting fluctuations](facing-randomness-builds-uncertainty-understanding.md) — related

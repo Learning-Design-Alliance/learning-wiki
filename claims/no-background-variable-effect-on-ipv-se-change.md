@@ -47,3 +47,4 @@ Problems in the article itself, found on checking this page against it: The pair
 ## Related Claims
 - [SDL readiness among nurses shows no significant correlation with age, gender, academic status, or marital status](sdl-readiness-no-demographic-correlations.md) — related
 - [Exploratory subgroup analyses find no statistically significant differences in SPICES improvement by field of study, gender, marital status, age group, or GPA](no-subgroup-differences-spices-improvement.md) — related
+- [Gender and educational background showed no significant effects on emotions or self-efficacy as covariates](no-gender-background-covariate-effects.md) — related

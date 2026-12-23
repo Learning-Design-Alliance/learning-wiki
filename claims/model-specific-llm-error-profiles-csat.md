@@ -53,3 +53,4 @@ Authors' comparative characterization of the three models across Experiments 1-3
 - [On the CDLE benchmark, DeepSeek-R1, GPT-5 Thinking, Gemini 2.5 Pro, and OpenAI o3 significantly outperform GPT-4o in overall accuracy, with Gemini 2.5 Pro highest at 91.67%](cdle-four-llms-outperform-gpt4o-overall.md) — related
 - [Perception Errors are the dominant LLM error type under optimized conditions, accounting for 43.06% of errors](perception-errors-dominant-llm-failures.md) — related
 - [Claude, Copilot, and Gemini showed model-specific topic strengths and weaknesses and lower cross-attempt reliability than GPT-4o](claude-copilot-gemini-topic-strengths-reliability.md) — related
+- [AI hallucination scores did not differ between ChatGPT-4o and DeepSeek-R1, and both LLMs exhibited NRP algorithm deviations](llm-hallucination-no-difference-both-deviate.md) — related

@@ -49,3 +49,4 @@ Repeated-measures comparison in the three-group randomized controlled trial foun
 - [The online discussion forum group scored higher on ethical behavior than the electronic portfolio and control groups after the intervention](forum-group-highest-ethical-behavior-scores.md) — related
 - [The control group showed no statistically significant change in professional belonging or ethical behavior across the three test stages](control-group-stable-belonging-ethical-scores.md) — related
 - [The control group scored higher on professional belonging than both intervention groups after the intervention](control-group-higher-professional-belonging-posttest.md) — related
+- [A four-week curriculum-embedded information ethics module improves university students' AI ethical judgment relative to regular coursework immediately after instruction](information-ethics-module-improves-ai-ethical-judgment.md) — related

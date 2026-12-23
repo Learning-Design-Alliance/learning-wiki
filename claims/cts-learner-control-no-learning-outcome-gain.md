@@ -50,3 +50,4 @@ Assessment-quality gains: TG1 mean 0.052 (SD = 0.605) vs CG mean -0.052 (SD = 0.
 ## Related Claims
 - [WritingTutor with high learner control was rated easier to use than static tutoring (TG1 vs CG), but not after Bonferroni correction.](cts-high-learner-control-ease-of-use-tg1-cg.md) — related
 - [High vs low learner control (TG1 vs TG2) showed no significant differences after pair-wise comparison.](cts-learner-control-tg1-tg2-no-significant-differences.md) — related
+- [The UDL-only training group did not differ significantly from the control group in adjusted posttest lesson-plan scores](tg1-udl-only-no-adjusted-gain-over-control.md) — related

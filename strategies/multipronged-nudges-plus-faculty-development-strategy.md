@@ -53,6 +53,7 @@ The article recommends deliberately combining feasible, low-cost nudges—such a
 - [Sustain framework use with rotation-start references, embedded evaluation prompts, and ongoing self-feedback](sustain-narrative-framework-with-references-and-self-feedback.md)
 - [Establish a dedicated medical education centre to sustain faculty development gains and combine workplace-based with conventional assessment](dedicated-medical-education-centre-strategy.md)
 - [Use low-cost nudges to gently push education decisions in the desired direction](low-cost-nudges-education-decisions.md)
+- [Supervisors discuss what competence looks like and train for the feedback conversation](assessor-dialogue-on-competence-standards-and-feedback-training.md)
 
 ## Examples
 -

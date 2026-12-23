@@ -46,12 +46,13 @@ Nonrandomized posttest-only controlled quasi-experiment: 224 undergraduates were
 
 
 ## Related Claims
-- [GenAI-assisted progressive-disclosure CBL improves case-analysis performance with a large effect size](genai-progressive-disclosure-cbl-case-analysis.md) — related
-- [Intervention improves information gathering, hypothesis generation, and differential diagnosis but not treatment planning](genai-cbl-reasoning-dimensions.md) — related
+- [Classes taught with GenAI-assisted progressive-disclosure CBL scored higher on a case-analysis assignment than classes taught with static CBL, a large difference (d = 1.51) in a nonrandomized comparison](genai-progressive-disclosure-cbl-case-analysis.md) — related
+- [Classes taught with GenAI-assisted progressive-disclosure CBL scored higher on information gathering, hypothesis generation and differential diagnosis, but not treatment planning, than static-CBL classes in a nonrandomized comparison](genai-cbl-reasoning-dimensions.md) — related
 - [Intervention group reports higher perceived difficulty, reasoning improvement, engagement, self-efficacy, and course material evaluation](genai-cbl-subjective-experience.md) — related
-- [Intervention increases behavioral engagement: voluntary responses, evidence-referencing, and discussion time](genai-cbl-behavioral-engagement.md) — related
+- [Classes taught with GenAI-assisted progressive-disclosure CBL showed more voluntary responses, evidence-referencing and discussion time than static-CBL classes in a nonrandomized comparison](genai-cbl-behavioral-engagement.md) — related
 - [No reliable evidence that the intervention effect differs by academic major](genai-cbl-subgroup-major.md) — related
 - [Medical cell biology students taught with PBL scored higher on comprehensive questions than students taught with lectures (pooled SMD 0.53, 3 studies)](pbl-comprehensive-question-scores-smd-053.md) — related
 - [TBL students achieve significantly higher post-test final scores than LBL students in medical education](tbl-higher-post-test-scores-than-lbl.md) — related
 - [CBL improved performance at the knowledge level of Bloom's taxonomy, with no differences at comprehension or application levels](cbl-improves-knowledge-level-bloom-performance.md) — related
 - [Web-based Orthotrainer training produced diagnostic performance equivalent to analogue case analysis training across training sessions and the final module exam](orthotrainer-equivalent-diagnostic-performance.md) — related
+- [The intervention produced a small but significant improvement in final exam scores (80.10 vs. 76.57, d = 0.28)](motivation-intervention-improves-exam-scores-small-effect.md) — related

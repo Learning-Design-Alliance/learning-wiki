@@ -79,3 +79,4 @@ Both findings come from one conference-paper synthesis (Guskey & Gates 1985). Th
 - [Non-instructional time averages 23 percent in observed Chicago elementary classrooms, with half of teachers at 14 percent and half at 30 percent](non-instructional-time-23-percent-teacher-split.md) — related
 - [Achievement effects of group-based mastery learning are larger for elementary students than for high school or college students](mastery-effects-larger-elementary.md) — related
 - [Self-paced mastery programs (PSI) reduce college course completion, though not by enough to explain their examination advantage](self-paced-mastery-programs-reduce-college-course-completion.md) — reports the opposite
+- [Over a series of learning tasks, time on task rises for students given extra time and help to mastery and falls for students given none](mastery-learning-time-on-task-rises-conventional-falls.md) — related

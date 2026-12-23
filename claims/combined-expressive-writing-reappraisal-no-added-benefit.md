@@ -50,3 +50,4 @@ Orthogonal contrasts within the field experiment compared the combined condition
 - [The intervention did not affect low-stakes non-exam points, providing discriminant validity](intervention-no-effect-low-stakes-points.md) — related
 - [The test anxiety interventions did not change end-of-course self-declared trait anxiety](test-anxiety-intervention-no-trait-anxiety-change.md) — related
 - [Combined traditional plus simulator training did not improve FAST skills over either training alone, suggesting the US simulator alone may be sufficient](combined-training-no-benefit-simulator-alone-sufficient.md) — related
+- [The cognitive reappraisal intervention failed to reduce test anxiety or improve performance relative to placebo across institutions](reappraisal-intervention-failed-replication.md) — related

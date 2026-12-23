@@ -118,6 +118,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Standardized five-activity one-on-one tutoring lesson plan for early literacy](../designs/spark-five-activity-tutoring-lesson-plan.md)
 - [Tutor-led strategy set for effective adult language lessons: structure, small steps, early success, continuous practice and constant re-use](../designs/tutor-led-strategies-adult-language-lessons.md)
 - [Five-activity lesson structure with short, predictable activities for intervention lessons](../designs/fsi-five-activity-lesson-structure.md)
+- [Structured 20-session remedial spelling program combining explicit rule teaching, phonological awareness, multisensory activities, and immediate corrective feedback](../designs/remedial-spelling-program-20-sessions.md)
 
 ## Key Sources
 - Ariane Baye, Amanda Inns, Cynthia Lake, Robert E. Slavin. (2019). A Synthesis of Quantitative Research on Reading Programs for Secondary Students. Reading Research Quarterly, 54(2). https://doi.org/10.1002/rrq.229

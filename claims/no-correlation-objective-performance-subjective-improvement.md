@@ -45,4 +45,3 @@ Correlational analysis within the study group relating objective test performanc
 
 
 ## Related Claims
-- [Users' ratings of how effective a sign language system was for learning did not correlate significantly with their user experience ratings](no-significant-correlation-effectiveness-ux.md) — related

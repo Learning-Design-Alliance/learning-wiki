@@ -46,3 +46,4 @@ Post hoc exploratory Mann-Whitney U analysis of the 40-item checklist subscores 
 
 ## Related Claims
 - [Case-based learning combined with multidisciplinary team teaching yields superior OSCE clinical skills scores, particularly in treatment planning and doctor-patient communication, but not in physical examination.](cbl-mdt-superior-osce-clinical-skills-treatment-planning-communication.md) — related
+- [The treatment advantage held in direction at every randomized site, but only one site reached significance on its own](vantage-effect-consistent-across-sites.md) — related

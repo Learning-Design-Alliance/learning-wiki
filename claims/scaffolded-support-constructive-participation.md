@@ -72,3 +72,4 @@ Covariate-adjusted within-setting models from Results Section 2.3 of the observa
 - [Trained students engage in more conversational turns with the GenAI tool](trained-students-more-conversational-turns.md) — related
 - [Learning-oriented engagement is recurrent but selective in everyday human–LLM conversations, with cognitive engagement in 31.9% and constructive engagement in 4.9% of user turns](everyday-llm-use-engagement-prevalence.md) — related
 - [In LLM tutoring of a simulated student, higher-scoring prompt-optimization methods kept scaffolding across turns while lower-scoring ones did more of the work for the student](sustained-scaffolding-differentiates-method-performance.md) — related
+- [Concept-map scaffolding produced longer sustained question chains in student–GenAI course-selection conversations while basic engagement metrics remained comparable](concept-map-longer-question-chains-genai.md) — a narrower finding that bears on this claim

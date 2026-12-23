@@ -46,7 +46,6 @@ Quasi-experimental DID on PSM-matched repeated cross-sections of the China Medic
 Problems in the article itself, found on checking this page against it: The article reads coefficients on log personnel (0.087, 0.067) as an 8.7% and 6.7% rise per 1% more personnel; on its own equation the change is about a hundredth of that.
 
 ## Related Claims
-- [Provincial professional-identity scores correlated with deployment counts only after the pandemic](professional-identity-deployment-correlation-post-pandemic-only.md) — related
 - [The association between provinces' medical staff deployment and students' professional identity persisted after controlling for provincial GDP and pandemic severity](prosocial-modelling-effect-robust-to-gdp-and-pandemic-severity.md) — related
 - [Medical staff deployment was significantly associated with professional identity among female but not male medical students, with no test of the gender difference](prosocial-modelling-larger-effect-female-students.md) — a narrower finding that bears on this claim
 - [Among medical students under economic pressure, staff deployment was significantly associated with professional identity only for those in the bottom half academically; subgroup differences were not tested](prosocial-modelling-larger-effect-economically-pressured-students.md) — a narrower finding that bears on this claim

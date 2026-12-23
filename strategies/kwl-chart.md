@@ -130,6 +130,7 @@ KWL charts function as a lightweight [Advance Organizers](../elements/advance-or
 - [Progressively answer three questions while reading: what problem, how addressed, what was found](three-question-paper-reading-scaffold.md)
 - [Integrative reconciliation closing activities to strengthen cognitive structure](integrative-reconciliation-closing-activities.md)
 - [Open each class with a prior-knowledge survey followed by individual and shared reading with instructed strategies](prior-knowledge-survey-then-individual-shared-reading.md)
+- [Use student-generated questions after critical reading as an assessment window on higher-order thinking](student-generated-questions-after-reading-strategy.md)
 
 ## Examples
 - Before a unit on rainforests, students fill the K column with facts ("it rains a lot," "there are monkeys") and W questions ("why are there so many species?"), then complete L after the unit — the classic Ogle (1986) classroom implementation.

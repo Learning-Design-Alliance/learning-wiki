@@ -77,3 +77,4 @@ Problems in the article itself, found on checking this page against it: Some pri
 - [Modality principle: graphics with spoken text beat graphics with printed text for transfer](modality-principle-mayer-2008.md) — related
 - [Verbal redundancy does not facilitate learning when materials include images or animation](images-animation-eliminate-redundancy-benefit.md) — related
 - [Signaling with on-screen text, color, contrast, or symbols improves retention and transfer from animations and video](signaling-improves-retention-transfer-video.md) — related
+- [Adding redundant on-screen printed text to a tutor's spoken dialog does not significantly change learning gains](redundant-onscreen-text-spoken-tutoring-dialog-nonsignificant.md) — related

@@ -53,6 +53,7 @@ The article enumerates five implementable institutional actions: "Recognise AI-d
 - [Institutions should pilot low-stakes, prespecify evaluation indicators, and scale only after governance, faculty capacity, and equity safeguards are in place](phased-low-stakes-pilot-implementation.md)
 - [Target the assessment of applicable knowledge and large-scale implementation as priority research and design moves](assess-applicable-knowledge-strategy.md)
 - [Establish institutional AI governance guidelines and redesign assessments to prioritize critical thinking and oral presentations over the final report](ai-governance-assessment-redesign-strategy.md)
+- [Enhance teaching quality through coherent integration of multiple dimensions rather than isolated interventions](coherent-integration-of-dimensions-strategy.md)
 
 ## Examples
 -

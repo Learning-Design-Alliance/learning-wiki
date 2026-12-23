@@ -75,3 +75,4 @@ Regression models of within-team physics-prestige in-degree (Table 2, Models 7-8
 - [Collaborating with friends perceived as good students predicts mathematics grades but not physics grades](strong-ties-with-prestige-predict-math-not-physics.md) — related
 - [Self-selected (affinity-based) groups show more within-group friendship ties at the end of the semester than randomly assigned groups](self-selected-groups-more-friendship-ties.md) — related
 - [Randomly assigned groups showed higher within-team cooperation than self-selected groups after a semester of group work](randomly-assigned-groups-higher-within-team-cooperation.md) — related
+- [Assigned group-work conditions differed in academic dishonesty, with the collaborative group reporting less than the cooperative group, though gender adjustment attenuated the overall effect](condition-differences-academic-dishonesty-attenuated-by-gender.md) — related

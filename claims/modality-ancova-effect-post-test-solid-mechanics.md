@@ -51,3 +51,4 @@ Primary ANCOVA in this pilot randomized between-subjects study (24 undergraduate
 - [ET and MR conditions produced the highest quiz scores, though no statistical test is reported](et-mr-highest-quiz-scores.md) — related
 - [A mixed-reality holo.lab setting improves undergraduate students' gain in conceptual understanding of heat transfer and thermal conduction, with a small adjusted effect](mr-hololab-improves-heat-conduction-conceptual-gain.md) — related
 - [CCS-based instruction produces more learning than the traditional lecture format and learning of a different, more conceptual kind](ccs-more-different-learning-than-lecture.md) — related
+- [After adjusting for baseline ICT differences, the blended group showed a significant adjusted post-test ICT advantage (partial η2 = 0.048), interpreted cautiously due to baseline non-equivalence](blended-learning-ict-competence-ancova-advantage.md) — related

@@ -91,3 +91,5 @@ Paired-sample test of the experimental class (n=21) comparing pre-test (3.795) a
 - [Pre-service PE teachers using MoE-Trans-MOPPO for 8 weeks score higher on lesson-plan scientificity and structural integrity than control peers](moe-trans-moppo-higher-lesson-plan-scientificity.md) — related
 - [MoE-Trans-MOPPO reduces lesson-plan preparation time and subjective cognitive load in pre-service PE teachers](moe-trans-moppo-reduces-preparation-time-cognitive-load.md) — related
 - [Lesson planning skills rose significantly from pre-test to post-test among pre-service teachers in the chatbot-pedagogy group, in a within-group pre-test–post-test comparison](chatbot-group-pre-post-lesson-planning-gain.md) — related
+- [After structured ADDIE-based professional development, teachers' instructional design competency and their rated lesson plan quality were higher than before, with no control group](addie-pd-prepost-gains-tacs-rubric.md) — related
+- Baseline instructional performance showed no statistically significant differences between the fuzzy logic and traditional aggregation groups — related

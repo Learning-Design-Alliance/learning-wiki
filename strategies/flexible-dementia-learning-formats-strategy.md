@@ -46,6 +46,7 @@ The authors recommend reevaluating traditional training in favor of flexible for
 - [Integrate interactive, competency-based diabetic foot care training into continuing professional development, supported by organizational resources](integrate-interactive-diabetic-foot-training-cpd.md)
 - [Use simulation-based training, digital tools, and interdisciplinary workshops to teach dental trauma management](simulation-digital-interdisciplinary-dental-trauma-training.md)
 - [Incorporate reflective practices, feedback mechanisms, and pre/post ADKS assessment into training to foster accurate self-assessment of dementia knowledge](reflective-practices-accurate-self-assessment-strategy.md)
+- [Scale low-bandwidth, flexible hybrid and digital CPD programs for displaced female teachers](hybrid-digital-cpd-displaced-female-teachers-strategy.md)
 
 ## Examples
 -

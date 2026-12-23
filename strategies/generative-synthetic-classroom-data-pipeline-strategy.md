@@ -45,6 +45,7 @@ A reusable recipe for building synthetic training data for classroom understandi
 - [Automated Grading Workflow: teachers evaluate the model on their own data, set a disagreement threshold, and choose which predictions to review](hybrid-grading-workflow-teacher-control.md)
 - [Involve the course instructor in rating and tuning visualization and model parameters](instructor-in-the-loop-visualization-tuning.md)
 - [Integrate human expertise at each AIG stage in a human-in-the-loop approach](human-in-the-loop-aig-expertise.md)
+- [Use a sequential multi-stage validation pipeline for LLM-generated simulation scenarios, including expert review and NRP skill checklists](llm-scenario-multi-stage-validation-pipeline.md)
 
 ## Examples
 -

@@ -49,3 +49,4 @@ Same preregistered online experiment (56 adults, mixed-effects models with Bonfe
 - [Reading standard, positive, or negative refutation texts yields significantly higher open-ended explanation scores than reading non-refutation texts in adults](refutation-texts-explanation-knowledge-revision-adults.md) — related
 - [Refutation text type shows no significant effect on binary True/False posttest scores](refutation-texts-no-tf-effect.md) — related
 - [Refutation text produces a moderate positive effect on learning compared to non-refutation text conditions](refutation-text-moderate-overall-effect.md) — related
+- [The advantage of a refutational text for fifth graders appears for two of three light phenomena, including light propagation and vision](refutational-text-benefit-varies-across-light-concepts.md) — a narrower finding that bears on this claim

@@ -58,3 +58,4 @@ Implementation finding from the two-study synthesis: teachers "reported curricul
 - [Implementing collaborative argumentation is challenged by time constraints, curriculum fit, teacher training, and system-level support](argumentation-implementation-challenges.md) — related
 - [The review reports that insufficient prep time, curriculum-alignment difficulty, and low teacher confidence with new technologies are barriers to implementing simulations in K-12](teacher-time-confidence-barriers-simulation-implementation.md) — related
 - [Teachers need tailored technical support and time to understand how to use Ecree and integrate it with their instruction](teachers-need-tailored-support-time-ecree-integration.md) — related
+- [Teachers using an international digital health curriculum find their own guidance essential and struggle where technical help and equipment are lacking](immune-patrol-teachers-guidance-essential-technical-support-needed.md) — related

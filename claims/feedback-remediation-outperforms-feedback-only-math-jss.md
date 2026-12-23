@@ -47,3 +47,4 @@ Quasi-experimental study of 240 junior secondary two students in three Nigerian 
 ## Related Claims
 - [Formative testing with feedback alone yields higher mathematics achievement than testing without feedback](feedback-only-outperforms-test-only-control-math-jss.md) — related
 - [Activating prior knowledge raises Mathematics achievement in junior secondary students](prior-knowledge-activation-raises-mathematics-achievement.md) — related
+- [Six weeks of structured after-school mathematics lessons added to regular classes are followed by higher achievement than regular classes alone among low-achieving Nigerian secondary students](after-school-mathematics-low-achieving-secondary-nigeria.md) — related

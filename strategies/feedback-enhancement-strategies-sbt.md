@@ -47,6 +47,7 @@ The review's future-directions section recommends concrete ways to enhance feedb
 - [Add direct observation of the learner's simulated encounter before the coaching session](direct-observation-before-coaching-strategy.md)
 - [Use repeated observational competence assessments to target top-up training and give immediate structured feedback](enact-based-targeted-topup-training-and-feedback.md)
 - [Use AI in BSGs as simulated competitors, targeted failure-feedback providers, and game-experience improvers](ai-intervention-ways-in-bsgs.md)
+- [Enhance distance-learning procedural instruction with step-by-step voiced instructions and peer-observed performance critique](voiced-step-instructions-peer-critique-dl.md)
 
 ## Examples
 -

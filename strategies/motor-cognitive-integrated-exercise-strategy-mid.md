@@ -50,6 +50,7 @@ The article recommends that physical activity programs incorporate both cognitiv
 ## Related Strategies
 
 - [Prioritize daily structured physical activity opportunities beyond regular physical education classes, incorporating aerobic, coordinative, and cognitively engaging tasks](daily-structured-physical-activity-beyond-pe.md)
+- [Add task-switching demands to motor games to target cognitive flexibility](task-switching-motor-games-cognitive-flexibility.md)
 
 ## Examples
 -

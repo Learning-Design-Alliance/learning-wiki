@@ -54,3 +54,4 @@ Two field experiments evaluating the KWiK program in elementary and middle schoo
 - [NBA Math Hoops significantly improves elementary and middle school students' math achievement compared to business-as-usual summer STEM programming (0.19 SD gain)](nba-math-hoops-improves-summer-math-achievement.md) — related
 - [Elementary mathematics tutoring programs produce particularly positive achievement outcomes (ES=+0.20 across 22 studies)](tutoring-programs-elementary-math-es-020.md) — related
 - [By the qualitative criterion of at least one standard deviation improvement, more experimental than control children improved on every measured parameter](qualitative-change-experimental-outperforms-control-all-parameters.md) — related
+- [Assignment to a six-week teacher-guided generative tutoring package raised overall assessment scores by 0.310 SD in resource-limited urban Nigerian secondary schools](generative-tutoring-package-overall-assessment-gain-nigeria.md) — related

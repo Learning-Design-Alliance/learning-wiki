@@ -69,6 +69,7 @@ The conference converts feedback from a one-way written transmission into a dial
 - [Provide immediate individual written and oral corrective feedback the day after a writing task](immediate-individual-written-oral-feedback-strategy.md)
 - [Replace or supplement essay assessment with interactive oral assessments (viva voces) where writing is not the skill being assessed](oral-viva-assessment-replace-essays.md)
 - [Teacher gives individual written feedback on weaknesses at the bottom of each self-assessment checklist](teacher-written-comments-on-self-assessment-checklist.md)
+- [Send each writer a short constructive feedback video with their scanned draft](short-individual-constructive-video-feedback-efl-drafts.md)
 
 ## Related Elements
 - [Coaching](../elements/coaching.md) — the conference is a micro-instance of the coaching cycle: observe, diagnose, act

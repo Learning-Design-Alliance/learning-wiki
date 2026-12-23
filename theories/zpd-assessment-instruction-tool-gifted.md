@@ -18,7 +18,7 @@ sources:
 # Zone of Proximal Development as an assessment and instruction tool
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 19 claims (15 for, 4 mixed) · 14 studies (8 causal, 3 design, 2 theoretical, 1 review), `q1`–`q3` · 2 of 14 report an effect size · 19 claims rest on one study
+> **Evidence** · 21 claims (17 for, 4 mixed) · 15 studies (9 causal, 3 design, 2 theoretical, 1 review), `q1`–`q3` · 2 of 15 report an effect size · 21 claims rest on one study
 
 ## Description
 The ZPD is defined by Vygotsky as "the distance between the actual developmental level as determined by independent problem-solving and the level of potential development as determined through problem-solving under adult guidance or in collaboration with more capable peers." The essay presents it as "an analytical tool necessary to plan instruction and to explain its results," applicable to assessment, individualizing learning, monitoring progress, and addressing gifted children's social and emotional needs.
@@ -58,6 +58,8 @@ The ZPD is defined by Vygotsky as "the distance between the actual developmental
 - [Mediation in dynamic assessment significantly improved the DA group's creative potential on all EPoC subscores compared to the control group](../claims/da-mediation-improves-epoc-creative-potential.md) [+W] — attached 2026-12-02 from Zbainos D et al. (2019), which proposed "Confluence theory of creative potential as the framework relating creative potential to Vygotskian potential"; tests this page's relationship.
 - [Dynamic assessment produced significantly higher speaking posttest scores than conventional assessment for field-dependent EFL learners, with a large effect size](../claims/da-improved-fd-learners-speaking.md) [+W] — attached 2026-12-11 from Kafipour et al. (2023), which proposed "Dynamic assessment as a Vygotskian blend of instruction and assessment with mediation and reciprocity"; tests this page's relationship.
 - [Dynamic assessment produced significantly higher speaking posttest scores than conventional assessment for field-independent EFL learners, with a large effect size](../claims/da-improved-fi-learners-speaking.md) [+W] — attached 2026-12-11 from Kafipour et al. (2023), which proposed "Dynamic assessment as a Vygotskian blend of instruction and assessment with mediation and reciprocity"; tests this page's relationship.
+- [At low prior correctness, feedback benefits are smaller for wrong answers suggesting slips (ZAD) than for answers suggesting partial understanding (within the ZPD)](../claims/feedback-benefit-smaller-zad-slips-than-zpd-partial-understanding.md) [+W] — attached 2026-12-23 from Worden et al. (2026), which proposed "Close–medium–far hypothesis of feedback effectiveness"; tests this page's relationship.
+- [The category of a wrong answer predicts subsequent unassisted performance beyond recent correctness history](../claims/wrong-answer-category-predicts-subsequent-performance.md) [+W] — attached 2026-12-23 from Worden et al. (2026), which proposed "Close–medium–far hypothesis of feedback effectiveness"; tests this page's relationship.
 
 ## Related Theories
 

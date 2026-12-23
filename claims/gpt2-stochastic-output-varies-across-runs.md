@@ -51,3 +51,4 @@ Classroom observation during the GPT-2 paragraph-generation exercise in a Master
 - [Re-sampling the same question against a fixed interaction history produces diverging LLM answers, revealing stochastic flips and trajectory bifurcation](llm-resampling-reveals-stochastic-flips.md) — a narrower finding that bears on this claim
 - [LLM agents repeat prior hypotheses and refine them in model-specific ways, suggesting a confirmation-bias-like tendency](llm-hypothesis-repetition-confirmation-bias.md) — related
 - [GenAI output variability across repeated identical prompts undermines detection software, per the article](genai-output-variability-detection-ineffective.md) — a broader claim this one bears on
+- [Prompt refinement reduced affective-generation variability, with mean generation standard deviation falling from 0.307 to 0.238 on held-out dialogues](prompt-refinement-reduces-affective-generation-variability.md) — related

@@ -53,6 +53,7 @@ Based on its assessment of the evidence base, the review concludes that future r
 - [Future cultural safety training initiatives should include patient-related outcomes and use designs less prone to contamination, such as cluster RCTs](patient-related-outcomes-cluster-rcts-future-cultural-safety.md)
 - [Design future exercise interventions for schizophrenia with adequate weekly dosage, professional supervision, and complete outcome data](future-exercise-intervention-design-recommendations.md)
 - [Funders should commission higher-powered trials and supplement effect sizes and p values with retrospective design analyses when commissioning](funders-retrospective-design-analysis-strategy.md)
+- [Future research should use mixed-method, quasi-experimental, or experimental designs to evaluate the pedagogy's impact on learning outcomes and professional identity](future-research-designs-role-play-gamification.md)
 
 ## Examples
 -

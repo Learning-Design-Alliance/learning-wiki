@@ -94,3 +94,4 @@ Univariate ANOVAs across TEDS continuous variables; the article reports sex expl
 - [Gender differences in AEQ emotions are small and setting-specific, replicating higher female anxiety](aeq-gender-differences-small-setting-specific.md) — a broader claim this one bears on
 - [Females show more mathematics anxiety than males despite similar performance, and mathematics anxiety independently predicts girls' performance after controlling for test anxiety](gender-differences-math-anxiety-girls-performance.md) — related
 - [Single-sex schooling shows mixed academic benefits for girls and no demonstrated advantage in STEM enrollment, advanced course placement, or STEM career choice](single-sex-schooling-mixed-stem-outcomes.md) — related
+- [Female students report higher AI anxiety, while higher income, following AI news and supporting AI courses are associated with lower AI anxiety](predictors-of-ai-anxiety-first-aid-students.md) — related

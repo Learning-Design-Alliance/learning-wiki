@@ -52,3 +52,4 @@ A p x t x m G study in which 186 students were tested on two tasks by each of fo
 - [Students used different procedures to carry out the same investigations on two occasions, with low-to-moderate procedural agreement and generally higher agreement for notebooks](procedures-change-across-occasions.md) — related
 - [Direct observation, notebook, and computer simulation methods converge to about the same degree, while paper-and-pencil methods do not converge with them](do-nb-cs-methods-converge.md) — reports the opposite
 - [Measurement methods do not converge: performance scores depend on the method sampled, with only notebooks a reasonable surrogate for observation](methods-do-not-converge-science.md) — possibly the same claim (merge candidate)
+- A ResNet-50 surrogate fitted to grader scores showed limited agreement, constraining interpretation of its attribution maps — related

@@ -72,3 +72,4 @@ SSQ administered pre-training and after each scenario. The Expert group's increa
 - [Expert firefighters made more errors than novices during the VR scenarios, an unexpected and non-significant difference the authors link to the tutoring system's proximity warnings](vr-error-rate-expert-higher-unexpected.md) — related
 - [Cybersickness was common but mostly mild after VR training, with different estimates from a global question versus the SSQ](vr-training-cybersickness-common-mild.md) — related
 - [Simulator Sickness Questionnaire scores decreased significantly over 24 weekly VR sessions, with the largest decrease on the oculomotor subscale](ssq-simulator-sickness-decreases-repeated-vr-exposure.md) — related
+- [Firefighters reporting more avoidance symptoms report more negative effects from VR training and more negative affect after a stressful scenario](avoidance-symptoms-correlate-with-negative-effects-of-vr-firefighter-training.md) — related

@@ -73,6 +73,7 @@ The model combines two well-supported mechanisms: shifting passive content deliv
 - [Move assignments into the classroom as collaborative, teacher-guided tasks to reduce assignment stress](in-class-collaborative-assignment-strategy.md)
 - [Reinforce student accountability and preparedness in flipped classrooms via in-class review of pre-class formative quizzes, low-stakes readiness quizzes, and trained small-group facilitators](fc-accountability-facilitator-training-strategy.md)
 - [Three-session cooperative learning sequence with topic-assigned concept maps for teaching symptom management](three-session-cooperative-concept-map-sequence.md)
+- [Pair flipped pre-class videos with structured in-class collaborative techniques (station, jigsaw, creative drama, concept mapping, project-based learning)](flipped-preclass-video-in-class-collaborative-techniques.md)
 
 ## Examples
 - **Process-Oriented Guided Inquiry Learning (POGIL)** — [https://pogil.org](https://pogil.org) — students complete pre-class preparation, then work in role-assigned teams on guided-inquiry worksheets; widely used in undergraduate chemistry

@@ -51,3 +51,4 @@ Cross-lagged paths of the one-year panel model in 550 SPLASHY preschool children
 - [Motor competence is highly stable (β = 0.82) and physical activity moderately stable (β = 0.37–0.48) over one year in preschool children](mc-high-stability-pa-moderate-stability-preschool.md) — related
 - [Motor competence shows a significant but weak cross-sectional correlation with total physical activity (r = 0.24) and moderate-to-vigorous physical activity (r = 0.23) in preschool children](mc-pa-weak-cross-sectional-correlation-preschoolers.md) — related
 - [Neither sex nor age group moderates the motor competence–physical activity relationships in preschoolers, and adjustment for SES and BMI does not change the effects](no-sex-age-moderation-mc-pa-preschool.md) — related
+- [Weekly physical education time showed no association with primary children's basic motor competencies after accounting for individual factors](weekly-pe-time-no-association-motor-competencies.md) — related

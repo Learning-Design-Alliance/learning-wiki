@@ -80,6 +80,7 @@ The report defines co-design as "a process in which different stakeholders come 
 - [Human-Centered Design co-design process for developing a departmental-culture survey](../strategies/hcd-co-design-survey-development-strategy.md)
 - [Iterative teacher–researcher focus-group co-design of progress-monitoring tools](../strategies/iterative-teacher-researcher-focus-group-co-design.md)
 - [Use an R&D methodology to incorporate internet-sourced perspectives into an innovative educational program for teacher learning](../strategies/internet-sourced-perspectives-r-and-d-program-development.md)
+- [Pair medical students with cancer survivors as co-educators to scale school cancer education programs](../strategies/student-survivor-co-educator-model.md)
 
 ## Key Sources
 - Cocuzza, B., Noakes, S., Aso, C., Vollavanh, A., Goldschmidt, L., and Bennett, K. (2026, August). From Data Silos to Student Success: The CICS and Innovare Co-Design Approach to AI-Driven Intervention. Digital Promise. https://doi.org/10.51388/20.500.12265/304

@@ -93,3 +93,4 @@ Spearman correlation between SUS score and skill-test completion-time mean diffe
 - [The TV-based home telehealth technology was easy to learn and use, with a mean System Usability Scale score of 94.4](high-usability-tv-based-rehab-technology.md) — related
 - [Pilot participants rated the CAI highly usable and effective for nutritional assessment learning](cai-pilot-high-usability-effectiveness-ratings.md) — related
 - [A redesign can score significantly higher on usability than the old version and still fall short of an acceptable score](marginal-sus-significant-difference-caveat.md) — related
+- [Younger participants reported higher acceptability and realism for the simulator than older participants in this pilot](younger-participants-higher-acceptability-realism.md) — related

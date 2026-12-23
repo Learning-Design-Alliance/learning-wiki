@@ -42,7 +42,7 @@ sources:
 # Autonomy
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 89 claims (49 for, 37 mixed, 3 against) · 78 studies (21 causal, 17 associational, 14 review, 10 theoretical, 6 qualitative, 6 design, 4 quant-synthesis), `q1`–`q4` · 11 of 78 report an effect size · 81 claims rest on one study
+> **Evidence** · 91 claims (49 for, 38 mixed, 4 against) · 79 studies (22 causal, 17 associational, 14 review, 10 theoretical, 6 qualitative, 6 design, 4 quant-synthesis), `q1`–`q4` · 12 of 79 report an effect size · 83 claims rest on one study
 
 ## Conditional relationship
 
@@ -182,6 +182,8 @@ Read against the model on 2026-10-19. Of the eighteen claims that had gathered h
 - [In a pilot experiment, the purpose manipulation increased the personal meaningfulness of tedious academic tasks relative to a neutral control](../claims/purpose-manipulation-increases-task-meaningfulness.md) [+W] — attached 2026-12-13 from Yeager et al. (2014), which proposed "Design purpose interventions to catalyze students' own reflections rather than telling them what their purpose should be".
 - [Autonomy-supportive practices, including homework choice, increase engagement, intrinsic motivation, and test performance](../claims/autonomy-support-choice-engagement-motivation.md) [+W] — attached 2026-12-13 from Lisa Linnenbrink-Garcia et al. (2016), which proposed "Support students' autonomy through opportunities for student decision making and direction"; tests this page's relationship.
 - [Autonomy-supportive climate is positively associated with academic self-efficacy among STEM students in both the overall model and both gender groups](../claims/autonomy-climate-associated-self-efficacy-stem.md) [+W] — attached 2026-12-17 from Navarro Ricardo et al. (2026), which proposed "Supporting STEM students' autonomy and metacognitive strategy use may strengthen academic self-efficacy in both men and women".
+- [Seven weeks of drawing-based modelling with ClassDojo points shows no significant difference from lectures in anatomy students' self-reported autonomous regulation](../claims/gamified-drawing-anatomy-no-autonomous-regulation-difference.md) [~W] — attached 2026-12-23 from Lorena Latre-Navarro (2025), which proposed "Pair point rewards with choice and personal relevance".
+- [Anatomy students taught with drawing and grade-bearing ClassDojo points report higher controlled regulation than lecture students at another university, without a significant difference in change over time](../claims/gamified-drawing-anatomy-higher-controlled-regulation.md) [-M] — attached 2026-12-23 from Lorena Latre-Navarro (2025), which proposed "Pair point rewards with choice and personal relevance".
 
 ## Objective and learner-valued goal
 

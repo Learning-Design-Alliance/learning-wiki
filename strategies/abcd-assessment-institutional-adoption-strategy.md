@@ -58,6 +58,7 @@ The article's recommendation section lays out an implementable adoption recipe f
 - [Phased adoption pathway: practice pilots, mock OSCEs with A/B comparisons, then limited high-stakes use](phased-ai-osce-adoption-pathway.md)
 - [Staged readiness strategy: establish policy clarity and faculty capacity-building before ambitious AI-enabled or online scale-up](staged-readiness-policy-clarity-before-scale-up.md)
 - [Institutional adoption recipe: teacher training, content review, diverse-learner support and mixed evaluation](aigc-teacher-training-and-content-review-strategy.md)
+- [Phased adoption of immersive VR in distance courses](phased-adoption-immersive-vr-distance-courses.md)
 
 ## Examples
 -

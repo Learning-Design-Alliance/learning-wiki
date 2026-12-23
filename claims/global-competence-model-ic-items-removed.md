@@ -68,3 +68,4 @@ Author's interpretation (type e) of why the intercultural adaptation items under
 - [The global civic activism measurement model was fully valid with no items removed, appearing valid across contexts](global-civic-activism-model-fully-valid.md) — related
 - [The social responsibility measurement model required the most item removals, with global justice and personal responsibility items dropped in the Vietnamese context](social-responsibility-model-items-removed-vietnam.md) — related
 - [Intercultural development progress occurred for students in intentionally designed courses regardless of whether study away was a component](idi-progress-regardless-of-study-away.md) — related
+- [Among future educational managers, group work with international colleagues went with a larger change in intercultural competence than in digital or strategic competence](international-group-work-larger-change-intercultural-competence-managers.md) — related

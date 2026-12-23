@@ -48,3 +48,4 @@ Observational report of the first public test of the RSA exhibit at a 2017 Depar
 - [AHaH outreach pilots showed a qualitative increase in public participation, especially among young people](ahah-outreach-participation-increase.md) — related
 - [Adults attending a public outreach workshop showed near-universal support for teaching Einsteinian physics in school, with 100% agreement that everyone should have the chance to know about gravity and light](pow-adults-support-einsteinian-curriculum.md) — related
 - [Teachers trained in the RSA activity built the DIY structure in their own schools before the eBook was published](teachers-built-diy-structures-after-course.md) — related
+- Participants showed high engagement and enthusiasm, exploring tactile models for the entire event — a narrower finding that bears on this claim

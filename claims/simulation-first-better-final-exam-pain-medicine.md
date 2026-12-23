@@ -51,3 +51,4 @@ Prospective randomized study of 35 medical students in an elective pain-medicine
 - [Final NRP test scores did not differ significantly between lecture-then-simulation and simulation-then-lecture training orders](nrp-final-scores-no-order-difference.md) — related
 - [Skills lab training improves medical students' OSCE examination performance compared with classic bedside training alone](skills-lab-training-improves-osce-performance.md) — related
 - [Section 01 performed worse in the skill-based assessment than section 04 despite the same instructor, with lab-before-lecture ordering a suspected cause](lab-before-lecture-ordering-worse-sa-section01.md) — related
+- [Adults who study a text case before a simulated-patient case are more accurate one month later than adults who take the two formats in the reverse order](text-before-simulated-patient-order-higher-delayed-accuracy.md) — reports the opposite

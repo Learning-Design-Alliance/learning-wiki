@@ -120,6 +120,8 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Sequencing Virtual Patients and other educational activities according to complexity, aligned with instruction and assessment](../designs/vp-blended-sequencing-alignment-pattern.md)
 - [A 29-hour inter-professional PBL course pattern for short in-service training, delivered over four consecutive weeks](../designs/pbl-short-in-service-course-pattern.md)
 - [Multi-component BOPPPS-CBL educational programme for occupational therapy clinical placements](../designs/boppps-cbl-ot-clinical-programme-element.md)
+- [ARCS-based “4E” blended course](../designs/arcs-based-4e-blended-nursing-course.md)
+- [Knowledge–skill–application oncology psychology course](../designs/knowledge-skill-application-oncology-psychology-course.md)
 
 ## Key Sources
 - Antonia Blanie, Cécile Shoaleh, Fabien Marquion and Dan Benhamou. (2022). Comparison of multimodal active learning and single-modality procedural simulation for central venous catheter insertion for incoming residents in anesthesiology: a prospective and randomized study. BMC Medical Education 22:357. https://doi.org/10.1186/s12909-022-03437-0

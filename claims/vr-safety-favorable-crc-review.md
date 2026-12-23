@@ -55,3 +55,4 @@ Problems in the article itself, found on checking this page against it: The revi
 - [The 3D VR mode of RiNeo MR caused no simulator sickness: subjects reported discomfort levels of 1 or lower out of 3 on all SSQ symptoms](rineo-3d-no-simulator-sickness.md) — related
 - [Cybersickness was low among VR completers, but motion-sickness and technical exclusions were non-trivial and qualify the safety profile](vrsq-low-completers-attrition-limits-feasibility.md) — related
 - [Delivery of VR fire-safety training was feasible, with only two mild transient adverse-symptom reports and one minor technical issue](vr-fire-safety-delivery-feasible-mild-adverse-events.md) — related
+- [Most healthy students report absent or slight sickness symptoms after about 30 minutes of seated VR memory tasks designed without self-motion](seated-vr-memory-tasks-without-self-motion-few-self-reported-sickness-symptoms.md) — a narrower finding that bears on this claim

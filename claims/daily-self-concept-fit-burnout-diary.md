@@ -58,3 +58,4 @@ The author's own daily diary study (Browman et al., 2025) tracked university stu
 - [A sense of belonging is firmly linked with improved student attainment, increased learners' satisfaction and reduced attrition rates in campus-based learning](sob-linked-attainment-satisfaction-attrition.md) — related
 - [Lower-SES and racially minoritized students use less campus space and fewer public spaces, which is associated with lower belonging](lower-ses-students-use-less-campus-public-space.md) — related
 - [Professional self-concept impacts nursing students' mental health, academic performance and professional values](self-concept-effects-mental-health-academic-values.md) — related
+- [In interviews and focus groups, students in an accessible playful-experiences program described a stronger sense of belonging, less academic anxiety, and stronger peer support](belonging-anxiety-peer-support-qualitative-gains.md) — related

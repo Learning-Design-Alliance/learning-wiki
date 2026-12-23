@@ -48,3 +48,4 @@ Results section of the randomized quasi-experiment (SB-VLS n = 18 vs VLD n = 17)
 - [Blended learning (virtual flipped classroom plus demonstration) achieves higher laboratory OSPE scores than traditional lectures in practical immunohematology training](blended-learning-higher-laboratory-ospe-immunohematology.md) — related
 - [Self-efficacy and performance goal motivation did not change significantly in any of the three groups](no-change-self-efficacy-performance-goal.md) — related
 - [Students using an AI-enhanced virtual laboratory achieved significantly superior post-test knowledge scores compared to traditional laboratory students](ai-virtual-lab-superior-knowledge-scores.md) — related
+- [Grade 9 students in the AI-supported virtual laboratory class reported higher overall and intrinsic physics learning motivation than the VL and PL classes, with no significant difference in extrinsic motivation](ai-vl-motivation-intrinsic-gain-extrinsic-null.md) — related

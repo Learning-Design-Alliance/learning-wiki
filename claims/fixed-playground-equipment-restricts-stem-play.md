@@ -47,3 +47,4 @@ In its conclusions the review states that “playgrounds are not as effective in
 ## Related Claims
 - [PLAYTOD increases the number of different physical activities on preschool playgrounds](playtod-increases-playground-activity-variety.md) — related
 - [The review identifies observing, exploring, building, measuring, counting, and other behaviors that support preschoolers’ STEAM learning in outdoor environments](outdoor-steam-learning-behaviors-taxonomy.md) — related
+- [Children's play episodes were longer and more complex on a nature-based playground than on a contemporary one](nature-based-playgrounds-longer-more-complex-play-episodes.md) — related

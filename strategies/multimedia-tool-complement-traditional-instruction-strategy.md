@@ -54,6 +54,7 @@ The study's implementation assigned Osmosis videos alongside, not instead of, di
 - [Cumulative Review Quizzes](cumulative-review-quizzes.md)
 - [Differentiate Google Classroom use by study year: multimedia library for freshmen, source-supported analysis for second years, complex use for senior students](year-differentiated-google-classroom-uses.md)
 - [Implement E-learning in pharmacology as a blended complement to didactic teaching, attending to self-directed learning dimensions, IT access and user support](blended-elearning-complement-didactic-pharmacology.md)
+- [Assign a short mnemonic video playlist with embedded quizzes before each lecture](pre-lecture-mnemonic-video-playlist-with-embedded-quizzes.md)
 
 ## Examples
 -

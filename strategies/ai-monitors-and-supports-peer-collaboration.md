@@ -55,6 +55,7 @@ The authors recommend that AI in education detect and nurture quality interactio
 - [Combine digital assessment systems with traditional teaching methods rather than replacing them](combine-digital-and-traditional-dental-teaching.md)
 - [Implement AI simulations as complements within a stepped simulation continuum, with layered interaction modes and blended feedback](stepped-ai-simulation-integration-strategies.md)
 - [Position AI chatbots for relatedness as companions that normalize help-seeking and connect students to human communities, not substitutes for them](ai-relatedness-companion-not-substitute-strategy.md)
+- [Use macro-level holistic observational rating to monitor and target collaboration difficulties in classrooms](cps-og-macro-holistic-monitoring-strategy.md)
 
 ## Examples
 -

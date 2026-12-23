@@ -81,3 +81,5 @@ Student focus group data (Theme 3, Subtheme 3.1.3). Participants reported fear o
 - [Cooperative tactical volleyball training reduces both fear of negative evaluation and social avoidance and distress more than standard physical education](cvc-training-reduces-fne-and-sad.md) — related
 - [Qualitative responses attribute unchanged or decreased perceived safety to structural learning barriers (time constraints, material navigation, lack of feedback) and individual factors (prior knowledge, cognitive load)](qualitative-barriers-perceived-safety.md) — related
 - [Qualitative data indicate structured peer interactions supported students' shift from speaking hesitation to confidence in group discussions](tbl-qualitative-interactional-confidence.md) — related
+- [Most students valued anonymous participation in Kahoot!, reporting reduced embarrassment and greater safety](kahoot-anonymity-valued-by-students.md) — a narrower finding that bears on this claim
+- [Students report feeling psychologically safer in a VR presentation role-play than in a real lecture situation](students-report-more-psychological-safety-presenting-in-vr-than-in-real-lecture.md) — related

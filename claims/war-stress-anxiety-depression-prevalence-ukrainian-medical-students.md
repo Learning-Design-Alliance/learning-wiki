@@ -58,3 +58,4 @@ Cross-sectional DASS-21 survey of 776 medical students (180 males, 596 females) 
 - [Overall SCL-90 positive rate was 41.2%, with female students showing higher positive rates for depression and males higher for paranoid ideation and psychoticism](scl90-positive-rate-gender-differences.md) — related
 - [Graduate students report notably higher rates of depression and anxiety symptoms than the general population, and many who seek help feel unsupported](grad-mental-health-unsupported-counseling-need.md) — related
 - [Medical students show substantially higher anxiety prevalence than the general population across screening instruments](medical-student-anxiety-higher-than-general-population.md) — related
+- [Female teachers in conflict-affected settings show high prevalence of PTSD (22–35%), burnout (40–70%) and severe stress (over 70% in Ukraine)](female-teachers-conflict-ptsd-burnout-prevalence.md) — related

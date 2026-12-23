@@ -48,3 +48,4 @@ Multivariate hypothesis test (Table 6) in the same 64-student quasi-experiment; 
 ## Related Claims
 - [Secondary students taught with culturally integrated TEE-model Pancasila and Civic Education materials reported higher cultural literacy than students taught with conventional materials](tee-cultural-materials-improve-cultural-literacy.md) — related
 - [Junior secondary students taught with culturally integrated TEE-model Pancasila and Civic Education materials scored higher on critical thinking than students taught with conventional materials](tee-cultural-materials-improve-critical-thinking.md) — a narrower finding that bears on this claim
+- [One-way MANOVA shows the integrated instructional approach has a simultaneous, statistically significant effect on both critical thinking and literary appreciation](manova-joint-effect-reflective-collaborative.md) — related

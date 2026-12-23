@@ -60,6 +60,7 @@ The study demonstrates a replicable strategy for competency development: an inte
 - [Multi-stage instrument development combining a systematic review, Delphi expert rounds and teacher consultation](ecaq-multi-stage-item-development-strategy.md)
 - [Use a consensus-based Delphi process with piloting and expert feedback to develop and refine an instructional or appraisal instrument](delphi-consensus-instrument-development-strategy.md)
 - [Use the modified Delphi technique as the primary consensus method for developing EPAs for educators](modified-delphi-consensus-epa-development-strategy.md)
+- [Use a synthesized set of 30 developmental approaches as resources for teachers to nurture a growth mindset in themselves and their students](thirty-developmental-approaches-growth-mindset.md)
 
 ## Examples
 -

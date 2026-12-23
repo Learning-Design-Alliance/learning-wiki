@@ -51,6 +51,7 @@ The article recommends specific educommunicative tools for the classroom: the Cr
 
 - [Media Literacy Education](media-literacy-education.md)
 - [Design educators should recognize and study learning in student-generated social media spaces rather than only the formal curriculum](recognize-informal-sns-learning-design-pedagogy.md)
+- [Recommendations for educators and curriculum designers to resist disinformation, clickbait culture, and the commodification of truth](cml-resist-disinformation-recommendations.md)
 
 ## Examples
 -

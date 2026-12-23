@@ -57,3 +57,4 @@ Paired samples T test of the experimental group before and after the 12-week PBL
 - [PBL and traditional teaching do not differ significantly in their effect on pre-service teachers’ critical thinking dispositions](pbl-no-difference-critical-thinking-disposition.md) — related
 - [Within the PBL-FC group all self-directed learning dimensions improve from pre- to post-class, while the traditional group shows no significant within-group change](pbl-fc-within-group-sdl-gains.md) — related
 - [Critical thinking scores changed significantly from pre-test to post-test within all three treatment groups (paired t-tests)](paired-t-ct-gains-all-three-groups.md) — related
+- [Control-group learners taught by traditional teacher-directed instruction showed no statistically significant change in self-rated self-directed learning in either cycle](control-group-no-sdl-change.md) — related

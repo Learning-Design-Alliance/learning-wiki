@@ -48,3 +48,4 @@ Regression analysis with the 19 IT dyads, controlling for pretreatment scores. "
 - [Among toddlers with autism in the immediate treatment group, joint engagement and responsiveness to joint attention did not change from posttreatment to one-year follow-up, while types of functional play acts rose over that period](gains-maintained-one-year.md) — related
 - [Parent-rated adherence and competence and concurrent service hours do not predict treatment outcomes in the caregiver-mediated trial](adherence-services-not-predict-outcomes.md) — related
 - [Caregiver-mediated intervention increases joint engagement and decreases object-focused engagement in toddlers with autism compared to waitlist control](it-greater-joint-engagement-than-waitlist.md) — related
+- [Joint-media engagement with caregivers is reported as a key practice enhancing the efficacy of toddlers' digital learning](joint-media-engagement-toddler-digital-learning.md) — related

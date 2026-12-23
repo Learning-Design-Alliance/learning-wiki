@@ -51,3 +51,4 @@ The article reports, citing De Corte, Verschaffel and De Win (1985), that minor 
 - [Rewording word problems (contextual, conceptual, or combined) significantly reduces seventh-grade students' problem-solving errors compared with a control group](rewording-reduces-word-problem-errors.md) — related
 - [Context-embedded arithmetic problems are solved far more successfully than context-free operations of the same numbers and operations](street-math-context-embedded-superior-context-free.md) — related
 - [Conceptual rewording that makes semantic relations more explicit improves children's word problem performance](conceptual-rewording-improves-wp-performance.md) — a broader claim this one bears on
+- [Linguistically complex wording lowers students' success on real-life linear-function tasks only slightly when the mathematics is held constant](complex-wording-slightly-lowers-success-on-real-life-linear-function-tasks.md) — related

@@ -95,3 +95,4 @@ Human inter-rater reliability measured with Fleiss' κ among three researchers c
 - [Groups of four graders showed low inter-rater reliability when grading the same CS1 programming submissions](low-inter-rater-reliability-grading-cs1.md) — related
 - [Finer rater discriminations make reliability harder to obtain than sharply differentiated binary states](discrimination-fineness-affects-reliability.md) — related
 - [Inter-rater agreement for REFLECT-based reflection assessment was very low despite preliminary harmonization training](very-low-interrater-agreement-reflect-assessment.md) — related
+- [Reflective writing showed stronger cognitive depth than human-AI synergy or transfer, consistent with critical rather than destructive trust](socratic-agent-reflection-cognitive-depth-pattern.md) — related

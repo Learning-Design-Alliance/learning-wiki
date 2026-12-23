@@ -96,3 +96,4 @@ Problems in the article itself, found on checking this page against it: Several 
 - [Participants cited immersion, interactivity, and accessibility as engagement factors in post-test qualitative feedback](immersion-interactivity-accessibility-drivers.md) — related
 - [Qualitative responses attribute unchanged or decreased perceived safety to structural learning barriers (time constraints, material navigation, lack of feedback) and individual factors (prior knowledge, cognitive load)](qualitative-barriers-perceived-safety.md) — related
 - [Primary students qualitatively perceived avatars as credible and relatable characters that evoked emotions](avatars-perceived-credible-relatable-evoked-emotions.md) — related
+- [Students' free-text comments described presence, closer observation, instructor-supported interactivity, and standardization benefits, with minor technical and comfort issues](free-text-comments-benefits-and-minor-issues-immersive-video.md) — related

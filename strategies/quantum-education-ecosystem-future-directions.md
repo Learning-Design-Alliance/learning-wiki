@@ -54,6 +54,7 @@ The review proposes shifting from isolated initiatives to coordinated ecosystem-
 - [Treat the STEM competition landscape as an interconnected ecosystem with multiple entry points rather than as isolated programs](interconnected-competition-ecosystem-entry-points.md)
 - [Future research priorities: adolescents, experimental paradigms, and intervention studies of epistemic stances](epistemic-trust-future-research-priorities.md)
 - [Coordinated institutional implementation: involve students with disabilities in selecting, testing, and evaluating AI against accessibility and inclusion objectives](coordinated-ai-implementation-student-involvement-strategy.md)
+- [Contingent design principles for adapting multi-stakeholder workforce governance: tiered coordination, performance-based policy toolboxes, and graded model adaptation](gsea-contingent-design-principles-strategy.md)
 
 ## Examples
 -

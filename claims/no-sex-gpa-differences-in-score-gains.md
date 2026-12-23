@@ -54,3 +54,4 @@ Secondary analyses using the Mann-Whitney U test (sex) and Kruskal-Wallis test (
 - [In one uncontrolled pre-post study, dental interns' overall competency scores for common orofacial conditions rose from 78% to 91% after a one-hour interactive online lecture and remained 8.5% above baseline at two months](one-hour-lecture-raises-intern-orofacial-competency.md) — related
 - [Lower-GPA ('Satisfactory') students performed worse in the live lecture setting, with trends favoring flipped formats for lower-GPA subgroups](satisfactory-gpa-students-worse-live-lecture.md) — related
 - [TmL scores of engineering candidates did not differ significantly by gender before or after the intervention](no-gender-difference-tml-engineering-candidates.md) — a narrower finding that bears on this claim
+- [No statistically significant gender differences in the magnitude of pre-test–post-test SEL change for any competency](no-gender-differences-sel-change-pbl.md) — related

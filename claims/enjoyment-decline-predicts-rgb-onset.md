@@ -55,3 +55,4 @@ Linear growth curve model of 36 repeated one-item enjoyment ratings was jointly 
 - [Gender is not significantly related to rapid-guessing behavior or its onset](gender-not-significantly-related-rgb.md) — related
 - [Most students who engage in rapid guessing do so late in the test, and a majority show no rapid guessing at all](rgb-late-onset-most-students.md) — related
 - [Items containing representational pictures show less rapid guessing than text-only items, treated as a control factor](picture-items-less-rapid-guessing.md) — related
+- [Repeated play stays enjoyable for people with dementia who have weaker short-term memory but becomes boring for those who remember the content](exergame-repetition-boring-when-dementia-players-remember.md) — related

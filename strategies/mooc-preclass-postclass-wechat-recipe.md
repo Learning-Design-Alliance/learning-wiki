@@ -51,6 +51,7 @@ An implementable recipe used in the experimental group: pre-class video preview 
 
 - [Use blended designs to optimize classroom time in practical courses by delivering theory through self-paced online modules](blended-pe-classroom-time-optimization.md)
 - [Upload more concise pre-class materials and provide presentation tutorial guidance when running the WeChat flipped-TBL blended model](wechat-blended-concise-materials-presentation-guidance.md)
+- [Deploy a flipped-classroom web platform with AI guidance, video games, videos, and pre-class interaction for autonomous mathematics learning](virtualcontext-web-platform-strategy.md)
 
 ## Examples
 -

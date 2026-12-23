@@ -88,3 +88,4 @@ Tutee interview data in the hesitancy and emotional issues subtheme; participant
 - [Focus group interviews confirm that peer tutoring reduced students' learning and evaluation anxiety](focus-groups-confirm-anxiety-reduction.md) — related
 - [Students in the peer-led group reported positive experiences with peer-led simulated teaching, citing a better atmosphere but a lack of professional authority](positive-student-experience-peer-led-debriefing.md) — related
 - [Qualitative data indicate structured peer interactions supported students' shift from speaking hesitation to confidence in group discussions](tbl-qualitative-interactional-confidence.md) — related
+- [Undergraduate nursing students who received structured peer tutoring reported significantly higher academic self-confidence than students receiving lectures only (Cohen's d = 1.05)](peer-tutoring-higher-academic-self-confidence-nursing.md) — related

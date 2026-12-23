@@ -40,6 +40,7 @@ For multi-label coding with large hierarchical codebooks, the article recommends
 
 - [Use two researchers as independent instruments for interpretation instead of one researcher confirming the other's reliability](two-researchers-independent-interpretive-instruments.md)
 - [Team-Based Efforts to Enhance Reliability (TBEER): constructive intercoder consensus during qualitative analysis](tbeer-team-based-reliability-process.md)
+- [Introduce soft scoring mechanisms (e.g., Jaccard similarity) instead of rigid all-or-nothing scoring when evaluating LLM case analysis performance](soft-scoring-jaccard-llm-case-analysis.md)
 
 ## Examples
 -

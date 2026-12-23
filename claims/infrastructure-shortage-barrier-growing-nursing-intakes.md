@@ -47,3 +47,4 @@ Theme 4 (infrastructure and resources) finding from the qualitative descriptive 
 - [Resource mismatch, missing incentives, and discontinuous post-training support constrain the sustainability of training transfer](resource-mismatch-and-support-discontinuity-constrain-transfer.md) — related
 - [Common barriers to pressure injury prevention include staff shortages, high workload, limited resources, and insufficient institutional support.](systemic-barriers-pi-prevention.md) — related
 - [Contextual resource constraints in low- and middle-income settings may limit implementation of structured, feedback-intensive clinical teaching models](resource-constraints-limit-model-transferability.md) — related
+- [During 2021 combined education, teachers repeatedly taught the same lessons three or more times to accommodate rotating subgroups](combined-education-repeated-lessons-workload.md) — related

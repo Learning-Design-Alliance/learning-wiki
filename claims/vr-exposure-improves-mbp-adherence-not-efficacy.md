@@ -69,3 +69,4 @@ Direct comparison of the two mindfulness arms in the RCT was exploratory due to 
 - [A 6-week mindfulness-based programme reduces perceived stress in university students more than relaxation therapy at posttreatment](mbp-reduces-stress-university-students-posttreatment.md) — related
 - [MBPs improve anxiety, affectivity, engagement, burnout, emotion regulation, mindfulness and self-compassion versus relaxation, mostly at follow-up](mbp-secondary-outcomes-versus-relaxation.md) — related
 - [MBP and MBP+VR stress reductions are maintained at 6-month follow-up with moderate-to-large effects](mbp-stress-effects-maintained-6-month-followup.md) — related
+- [In a 5-week home-based VR and telemedicine programme, all 39 people with subjective cognitive decline in the two training arms completed the study and 92% finished every session](ivr-telemedicine-scd-feasibility-retention-adherence.md) — related

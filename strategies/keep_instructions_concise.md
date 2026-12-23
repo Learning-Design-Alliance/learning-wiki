@@ -64,6 +64,8 @@ Concise instructions reduce extraneous cognitive load, freeing limited working-m
 - Pair concise instructions with a visual of the end product so learners hold a goal image, not just a step list
 - Pre-teach key vocabulary before the task so instruction language is already decodable
 - [Design and teaching recommendations for CAMI-based music appreciation instruction](cami-design-and-teaching-recommendations.md)
+- [Design AI-mediated language tasks as component-specific multi-stage actions with multilingual critical comparison](component-specific-ai-task-design-strategy.md)
+- [Deploy health-fitness knowledge cards as a just-in-time toolkit within team task phases](knowledge-cards-just-in-time-team-toolkit.md)
 
 ## Examples
 - **Elementary science lab:** instead of reading all eight steps aloud, the teacher gives the instruction for setting up materials, waits, then gives the instruction for the first measurement — one phase at a time.

@@ -45,7 +45,8 @@ The paper proposes concrete redesigns for each principle: incorporating structur
 - Self Directed Learning Principle Pbl
 
 ## Related Strategies
-- 
+
+- [Redesign engineering courses around structured knowledge mapping, professional simulation, and AI-supported feedback to improve consistency of student outcomes](redesign-courses-knowledge-mapping-simulation-ai-feedback.md)
 
 ## Examples
 -

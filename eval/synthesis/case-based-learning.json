@@ -35,10 +35,6 @@
         [
           "genai-cbl-faculty-guided-conditional-benefits",
           "~"
-        ],
-        [
-          "ai-ambulatory-case-simulations-diagnostic-reasoning",
-          "~"
         ]
       ]
     }

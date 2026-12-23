@@ -67,3 +67,4 @@ Confirmatory factor analysis in a non-duplicate hold-out sample of 321 students 
 - [The SRL-O supports both ten lower-order subscales and two superordinate factors (motivational beliefs and learning strategies)](srl-o-bifactor-two-superordinate-factors.md) — related
 - [No existing online SRL questionnaire covers the breadth of motivational beliefs and learning strategies the SRL-O covers](no-online-srl-measure-covers-breadth.md) — related
 - [Nine of the ten SRL-O subscales showed internal consistency above 0.70, with study environment lower (omega = 0.665)](srl-o-internal-consistency.md) — related
+- [Self-efficacy beliefs and utility beliefs predict university students' self-reported SRL strategy use on the LIST questionnaire](self-efficacy-utility-predict-list-strategy-use.md) — related

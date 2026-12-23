@@ -52,3 +52,4 @@ Cross-sectional survey of 80 internal medicine trainees at Hamad Medical Corpora
 - [Trainees with South Asian medical education backgrounds scored higher on the ACE tool than those from other regions](south-asian-background-higher-ace-scores.md) — related
 - [Most trainees self-rated as beginner or intermediate in overall EBM ability](trainees-self-rate-beginner-intermediate-ebm.md) — related
 - [ACE total scores increase significantly with EBM training level (construct validity)](ace-construct-validity-training-level-scores.md) — related
+- [International accreditation-driven reforms are associated with higher internship performance in structured placement contexts](accreditation-reforms-higher-internship-performance.md) — related

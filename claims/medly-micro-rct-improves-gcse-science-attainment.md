@@ -51,3 +51,4 @@ Multisite individually randomised controlled trial in English secondary schools;
 - [No clear evidence that Medly's effect differed by Pupil Premium disadvantage status](medly-no-differential-impact-pupil-premium.md) — related
 - [Progressively larger treatment estimates among intervention students crossing engagement thresholds are hypothesis-generating only](medly-engagement-threshold-estimates-hypothesis-generating.md) — related
 - [Research-based curriculum materials with curriculum-based PD produce a modest positive effect on high school science achievement relative to business-as-usual](inquiry-approach-modest-positive-achievement-effect.md) — related
+- [Learned, baseline, and manual allocations show no statistically detectable differences in mean attainment across groups (ANOVA p-values 0.39–1.00)](group-attainment-anova-null-all-methods.md) — reports the opposite

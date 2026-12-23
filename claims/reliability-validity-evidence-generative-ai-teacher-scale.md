@@ -57,3 +57,4 @@ Psychometric evaluation across both subsamples assessing internal consistency, c
 - [The five-item PBL collaboration peer-evaluation scale demonstrates strong internal consistency](pbl-collaboration-scale-reliability.md) — a narrower finding that bears on this claim
 - [The job competency evaluation framework comprises 5 primary dimensions, 24 secondary dimensions, and 52 tertiary items with strong psychometric properties](job-competency-framework-five-dimensions-52-items.md) — a narrower finding that bears on this claim
 - [The HTKS demonstrates strong psychometric reliability with little variability across studies](htks-strong-psychometric-reliability.md) — a narrower finding that bears on this claim
+- The FAI and IAI scales show acceptable to strong internal consistency across their subscales and second-order composites — a narrower finding that bears on this claim

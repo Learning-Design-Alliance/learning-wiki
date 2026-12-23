@@ -104,3 +104,4 @@ The author-designed PAESIS, treated as a temporary unvalidated questionnaire, sh
 - [Educators and children with SpLD showed high technology acceptance of the five serious games across two interview sessions](spld-serious-games-high-tam-acceptance.md) — related
 - [Guideline-based VR was rated more usable than commercial CPR VR content (SUS, r = 0.385, medium effect)](guideline-vr-higher-sus-usability.md) — related
 - [Among VR completers, game experience favored VR: higher competence, higher flow, and lower tension versus the Video Group](vr-game-experience-competence-flow-tension-older-adults.md) — related
+- [Positive affect correlated positively with competence, immersion, and flow; competence correlated with better accuracy, less time spent, and lower cybersickness](competence-correlates-positive-affect-accuracy-low-vrsq.md) — related

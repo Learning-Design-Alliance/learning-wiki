@@ -49,3 +49,4 @@ Same randomized pilot and repeated measures ANOVA; the Table 3 arousal row shows
 - [An 8-week blended app-based intervention increased awareness of internal states in competitive tennis players relative to a control group](perform-up-increased-awareness.md) — related
 - [An 8-week blended app-based intervention improved refocusing of attention in competitive tennis players relative to a control group](perform-up-increased-refocusing.md) — related
 - [An 8-week blended app-based intervention reduced cognitive anxiety in competitive tennis players relative to a control group](perform-up-reduced-cognitive-anxiety.md) — related
+- [Pre-service primary teachers who took the ERTL course reported a larger rise in arousal control than a non-randomised comparison group](ertl-increased-arousal-control.md) — related

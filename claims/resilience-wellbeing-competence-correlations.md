@@ -51,3 +51,4 @@ Correlation analysis (Table 4) in the 1,377-teacher survey: the article reports 
 - [Teacher self-efficacy mediates the relationship between teacher resilience and professional well-being](self-efficacy-mediation-resilience-wellbeing.md) — related
 - [Early childhood teachers' resilience significantly and positively predicts their professional well-being](teacher-resilience-positively-predicts-professional-wellbeing.md) — related
 - [Professional well-being and pedagogical competence differ by age and teaching experience, but not by gender or training participation](demographic-differences-teacher-wellbeing-competence.md) — related
+- [Social support is strongly correlated with resilience among internally displaced people in Kenya](social-support-resilience-correlation-idp-kenya.md) — related

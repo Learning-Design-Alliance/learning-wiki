@@ -88,3 +88,4 @@ Single-factor repeated-measures ANOVA for the control group; printed means pre-t
 - [Environmental knowledge scores did not change significantly from post-test to the four-month retention measurement in either group](outdoor-pe-knowledge-retention-four-months.md) — related
 - [Memorization improved from pretest to posttest but declined significantly by the 7-day retention test](poem-recall-gain-then-decline.md) — reports the opposite
 - [Three months after an AI-literacy course, its students still scored above the comparison classes, and the share at the high level had slipped from 34.9% to 30.1%](delayed-post-test-86-percent-retention.md) — related
+- [Four-week retention ordering favors AI Cosmos but is underpowered and inconclusive](ai-cosmos-four-week-retention-inconclusive.md) — related

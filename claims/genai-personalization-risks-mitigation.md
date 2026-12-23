@@ -73,3 +73,4 @@ The review's RQ3 section states that "Privacy and governanceare addressed via ve
 - [The review identifies data privacy, algorithmic fairness, academic integrity, and unequal access as interconnected ethical concerns in AI-supported mathematics education](ai-math-ethical-concerns-interconnected.md) — related
 - [Unconstrained chat interfaces are recurrently associated with solution dumping, reduced productive struggle, integrity concerns, and over-reliance](unconstrained-chat-negative-patterns.md) — a narrower finding that bears on this claim
 - [Science communication in the AI era must actively counteract bias in AI outputs to remain inclusive](ai-bias-inclusive-science-communication.md) — related
+- [Mixed-mode assessment designs combining AI-permitted and AI-restricted components were associated with a reported 30% drop in academic integrity breaches in 2025 case studies](mixed-mode-assessment-integrity-breach-drop.md) — related

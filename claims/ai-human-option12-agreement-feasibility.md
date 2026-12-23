@@ -58,3 +58,4 @@ Validation analysis of 61 chats from the preregistered feasibility study, compar
 - [GenAI-generated driving theory questions show strong model-expert agreement on accuracy and relevancy, with the model slightly outperforming the expert on weighted average](genai-question-accuracy-relevancy-strong-agreement.md) — related
 - [Automated AI scoring shows strong agreement with independent human grading across communication, history taking, clinical reasoning, and total score](ai-consultant-scoring-strong-human-agreement.md) — related
 - [Agreement between software-generated and expert-assigned performance scores was moderate to poor, limiting the system's concurrent validity](software-expert-score-agreement-poor.md) — related
+- [Uptake and engagement in an optional AI-simulated consultation pilot: 292 students completed 2,215 consultations across 24 scenarios with wide variation in individual engagement](medascend-pilot-uptake-engagement.md) — related

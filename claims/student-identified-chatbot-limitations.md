@@ -48,3 +48,4 @@ Inductive content analysis of the same 17 student interviews, under the theme of
 ## Related Claims
 - [First-year AI simulation deployment faced operational challenges: unstable Wi-Fi disrupted sessions, background noise interfered with speech recognition, and missing dynamic nonverbal cues reduced realism](ai-sim-operational-challenges-uae.md) — related
 - [Technical difficulties were the most frequently reported implementation limitation, mentioned in ten of the thirteen studies](pepper-technical-difficulties-most-reported-limitation.md) — a broader claim this one bears on
+- [Language gains from chatbot practice show limited transfer to real-world communication, and collaborative chatbots are hard to extend beyond structured subjects, a review reports](chatbot-gains-limited-transfer-beyond-structured-domains-review.md) — related

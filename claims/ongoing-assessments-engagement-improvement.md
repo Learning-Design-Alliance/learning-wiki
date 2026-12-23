@@ -50,3 +50,4 @@ Figure 3 results on assessment types and curriculum adjustment. The article repo
 - [Teachers use Microsoft Forms for real-time formative assessment to make in-the-moment instructional adjustments](forms-realtime-formative-assessment-uses.md) — related
 - [AI-supported adaptive systems are reported to enhance adult learner engagement, motivation, and outcomes when aligned with learner goals and prior knowledge](ai-adaptive-systems-enhance-adult-engagement.md) — related
 - [Reviewed literature identifies personalisation, adaptive support, rapid feedback, and teacher-facing automation as recurring pedagogical opportunities of AI in mathematics education](ai-math-pedagogical-opportunities-personalisation-feedback.md) — related
+- [Students rated Claude AI highest and educators rated Speak AI highest for personalised feedback in English learning, but no student-educator difference was statistically significant](student-educator-divergence-tool-effectiveness.md) — related

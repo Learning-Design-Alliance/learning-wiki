@@ -44,3 +44,4 @@ Feedback questionnaire from test-group participants in both studies using 5-poin
 ## Related Claims
 - [SAM's chatbot achieved a 97.6% response accuracy rate](sam-chatbot-97-6-accuracy.md) — related
 - [In an 18-participant user study, the system received a 4.00/5 overall recommendation, with hallucination resistance rated 4.44/5 and highest ratings for ease of starting a conversation (4.39/5) and response relevance and accuracy (4.06/5)](user-study-18-participants-recommendation-4-of-5.md) — related
+- [The RAG-enhanced system got the highest user ratings on helpfulness, fluency and ideological appropriateness, and fewer of its answers contained unsupported assertions than the unaugmented model's](rag-system-satisfaction-and-faithfulness.md) — related

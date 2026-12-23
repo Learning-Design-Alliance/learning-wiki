@@ -55,3 +55,4 @@ Burnout meta-analysis from the same random-effects synthesis of 25 studies; the 
 - [Teacher ill-being shows a small negative association with student motivation and achievement (r = –.13)](teacher-ill-being-negative-student-outcomes-r13.md) — related
 - [Individual factors — Big Five personality traits and coping strategies — differentially moderate burnout](individual-factors-moderate-burnout.md) — related
 - [Teacher burnout is associated with more frequent illness in four of six reviewed studies, but the longitudinal study found no association with diagnosed illnesses](teacher-burnout-illnesses.md) — related
+- [Teacher extraversion, conscientiousness, openness and emotional stability have small relations to teacher effectiveness, found mainly for evaluations of teaching](teacher-personality-small-relations-teaching-effectiveness-ratings.md) — related

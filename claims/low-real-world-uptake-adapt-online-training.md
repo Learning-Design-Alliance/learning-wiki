@@ -70,3 +70,4 @@ Completion analysis within the same CRCT uptake data: "only 20 of 37 (54%) of pa
 - [Only 2% of invited GPs accessed an online OSA education module and four completed it over four months](gp-online-osa-module-uptake-2-percent.md) — related
 - [The authors conclude online training options are unlikely to achieve high uptake among rural GPs even with evidence-based recruitment](online-training-low-uptake-conclusion.md) — a broader claim this one bears on
 - [Only 23.3% of rural GPs enrolled and 5.5% completed an online diabetes learning module despite evidence-based recruitment strategies](rural-gps-low-uptake-online-diabetes-alm.md) — related
+- [Outreach events bring only pockets of health professionals into an online training when no national body can adopt it for everyone](outreach-events-yield-pockets-of-uptake-online-gp-training.md) — a broader claim this one bears on

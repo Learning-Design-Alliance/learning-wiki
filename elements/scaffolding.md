@@ -13,7 +13,7 @@ generated:
 # Scaffolding
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 10 claims (5 for, 3 mixed, 2 against) · 9 studies (6 causal, 2 associational, 1 quant-synthesis), `q2`–`q3` · 4 of 9 report an effect size · 10 claims rest on one study
+> **Evidence** · 12 claims (7 for, 3 mixed, 2 against) · 10 studies (7 causal, 2 associational, 1 quant-synthesis), `q2`–`q3` · 4 of 10 report an effect size · 12 claims rest on one study
 
 ## Description
 Scaffolding is the element in which support is added temporarily so learners can perform tasks they could not yet complete independently.
@@ -46,6 +46,8 @@ Scaffolding is the element in which support is added temporarily so learners can
 - [Motivational scaffolding in an e-learning environment produces a large main effect on academic self-efficacy in higher education students](../claims/motivational-scaffolding-raises-academic-self-efficacy-elearning.md) [+W] — attached 2026-11-02 from Nilson Valencia-Vallejo et al. (2017), which proposed "Introductory Course to Mathematics e-learning environment with embedded four-stage motivational scaffolding"; tests this page's relationship.
 - [Novice programmers given personalized Parsons puzzle scaffolding on help requests spend significantly longer practicing write-code problems than those given complete LLM-generated solutions](../claims/parsons-scaffolding-longer-practice-time-than-complete-solutions.md) [+W] — attached 2026-11-21 from Xinying Hou et al. (2025), which proposed "LLM-powered personalized Parsons puzzles as write-code scaffolding".
 - [Bayesian Evaluation and Assessment finds help promotes long-term learning and scaffolds the current problem](../claims/bea-help-promotes-learning-and-scaffolding.md) [+W] — attached 2026-12-04 from Beck et al. (2008), which proposed "Reading Tutor help facilities"; tests this page's relationship.
+- [EFL learners said that individualized AI prompts in AI-assisted dynamic assessment kept them working on difficult reading tasks](../claims/ai-da-scaffolding-persistence.md) [+W] — attached 2026-12-23 from Ding C et al. (2026), which proposed "ChatGPT-4o co-mediator delivering graduated mediation within the ZPD".
+- [EFL learners said they picked up reading strategies from AI mediation in AI-assisted dynamic assessment and used them on their own afterwards](../claims/ai-da-adaptive-coping-strategies.md) [+W] — attached 2026-12-23 from Ding C et al. (2026), which proposed "ChatGPT-4o co-mediator delivering graduated mediation within the ZPD".
 
 ## Related Elements
 - [Fading](fading.md)

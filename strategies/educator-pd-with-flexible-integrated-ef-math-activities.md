@@ -57,6 +57,7 @@ The ONE programme delivered four weekly 30-minute face-to-face workshop-style pr
 - [Implement simulation-based education with targeted interventions, high-intensity low-dose high-frequency training, and strong integration and support](three-features-effective-sbe-programs.md)
 - [Integrate CT activities into weekly mathematics lessons with teacher workshops and reflective cycles](ct-math-integration-workshop-reflection-strategy.md)
 - [Deliver EF training through regular classroom teachers supported by a manual and a brief concurrent in-service course](teacher-delivered-ef-training-implementation-strategy.md)
+- [Embed executive function strategies in literacy sessions via designated cartoon icons (Pay attention, Focus, Wait and Plan response, Verbalize)](embedded-ef-strategy-icons-in-literacy-sessions.md)
 
 ## Examples
 -

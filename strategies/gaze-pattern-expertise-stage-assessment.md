@@ -53,6 +53,7 @@ The authors recommend using the extracted gaze patterns as an expertise-stage as
 - [Use eye tracking and neurophysiological measures to assess expertise and human factors in simulated medical emergencies](eye-tracking-assessment-simulated-emergencies.md)
 - [Integrate AOI-dependent eye-tracking and motion metrics into training sessions for real-time formative feedback and personalized training](eye-tracking-real-time-formative-feedback-laparoscopic-training.md)
 - [Use gaze-based network metrics for real-time self-assessment feedback and personalized learning interventions in visual tasks](gaze-network-metrics-self-assessment-feedback-strategy.md)
+- [Use experienced nurses' gaze patterns to design training for novices](use-expert-gaze-patterns-to-train-novice-nurses.md)
 
 ## Examples
 -

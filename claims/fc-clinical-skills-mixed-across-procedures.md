@@ -73,3 +73,4 @@ Same skills assessment for the remaining items: FC advantages on "pre-hemodialys
 - [SOM-PBL improves monitoring technology application and adverse-event management subdomains but not clinical decision-making or aseptic technique](som-pbl-subdomain-mixed-results.md) — related
 - [Flipped classroom shows mixed effects on undergraduate nursing students' assessment performance, with several studies reporting improvement and others no influence](flipped-classroom-mixed-assessment-performance-nursing.md) — related
 - [VR-assisted peritoneal dialysis exchange training improves PD exchange step performance and is preferred by patients over standard instruction](vr-pd-exchange-training-improves-performance.md) — related
+- [Six months after a plant taxonomy course, the flipped cohort scored higher on a field practical assessment than the previous year's lecture cohort (d = 0.35), but not on specimen collection](flipped-classroom-six-month-skill-retention.md) — related

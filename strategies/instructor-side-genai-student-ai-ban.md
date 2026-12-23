@@ -8,10 +8,10 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-03
 sources:
-  - id: waseem-j-2026
+  - id: su-2026
     resource: "https://doi.org/10.2196/103584"
-    title: "Waseem J, Ritter Nicola L, McMordie J, Su P, Hu M, Chen C, Xu S. (2026). Generative AI–Assisted Progressive-Disclosure Case-Based Learning for Clinical Reasoning in Occupational Medicine: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/103584"
-    author: Waseem J, Ritter Nicola L, McMordie J, Su P, Hu M, Chen C, Xu S
+    title: "Su P, Hu M, Chen C, Xu S. (2026). Generative AI–Assisted Progressive-Disclosure Case-Based Learning for Clinical Reasoning in Occupational Medicine: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/103584"
+    author: Su P, Hu M, Chen C, Xu S
 ---
 
 # Use GenAI on the instructor side only, with students barred from AI tools during reasoning assessments
@@ -38,10 +38,10 @@ The study used GenAI solely on the instructor side for instructional material de
 
 ## Claims
 
-- [GenAI-assisted progressive-disclosure CBL improves case-analysis performance with a large effect size](../claims/genai-progressive-disclosure-cbl-case-analysis.md) [+W]
-- [Intervention improves information gathering, hypothesis generation, and differential diagnosis but not treatment planning](../claims/genai-cbl-reasoning-dimensions.md) [+W]
+- [Classes taught with GenAI-assisted progressive-disclosure CBL scored higher on a case-analysis assignment than classes taught with static CBL, a large difference (d = 1.51) in a nonrandomized comparison](../claims/genai-progressive-disclosure-cbl-case-analysis.md) [+W]
+- [Classes taught with GenAI-assisted progressive-disclosure CBL scored higher on information gathering, hypothesis generation and differential diagnosis, but not treatment planning, than static-CBL classes in a nonrandomized comparison](../claims/genai-cbl-reasoning-dimensions.md) [+W]
 - [Intervention group reports higher perceived difficulty, reasoning improvement, engagement, self-efficacy, and course material evaluation](../claims/genai-cbl-subjective-experience.md) [+W]
-- [Intervention increases behavioral engagement: voluntary responses, evidence-referencing, and discussion time](../claims/genai-cbl-behavioral-engagement.md) [+W]
+- [Classes taught with GenAI-assisted progressive-disclosure CBL showed more voluntary responses, evidence-referencing and discussion time than static-CBL classes in a nonrandomized comparison](../claims/genai-cbl-behavioral-engagement.md) [+W]
 - [All AI-generated case drafts required expert correction, with a mean of 1.65 medical errors and 2.43 logical inconsistencies per case](../claims/genai-cbl-hallucination-audit.md) [~W]
 - [No reliable evidence that the intervention effect differs by academic major](../claims/genai-cbl-subgroup-major.md) [~W]
 
@@ -53,4 +53,4 @@ The study used GenAI solely on the instructor side for instructional material de
 -
 
 ## Key Sources
-- Waseem J, Ritter Nicola L, McMordie J, Su P, Hu M, Chen C, Xu S. (2026). Generative AI–Assisted Progressive-Disclosure Case-Based Learning for Clinical Reasoning in Occupational Medicine: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/103584
+- Su P, Hu M, Chen C, Xu S. (2026). Generative AI–Assisted Progressive-Disclosure Case-Based Learning for Clinical Reasoning in Occupational Medicine: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/103584

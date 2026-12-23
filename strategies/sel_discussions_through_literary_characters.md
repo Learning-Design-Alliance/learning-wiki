@@ -68,6 +68,8 @@ Literature functions as a [Case Study](../elements/case-study.md) of human socia
 - [Case-Based Learning](../strategies/case-based-learning.md) — literature here functions as narrative case material for reasoning about human problems
 - [Use metacognitive characters and teacher follow-up to support transfer of trained inhibition strategies](metacognitive-characters-teacher-followup-transfer.md)
 - [Guided-question and emotional-appreciation routine for narrative text comprehension](guided-questions-emotional-appreciation-routine.md)
+- [Use facilitated micro-movie discussions with real older adults as an emotional catalyst for empathy in LTC courses](micro-movie-discussions-ltc-strategy.md)
+- [Pair emotionally rich literature with guided emotional reflection](pair-emotionally-rich-literature-with-guided-emotional-reflection.md)
 
 ## Examples
 - Using Lois Lowry's *The Giver* to discuss community, conformity, and responsibility; exploring conflict resolution in *From the Mixed-Up Files of Mrs. Basil E. Frankweiler*.

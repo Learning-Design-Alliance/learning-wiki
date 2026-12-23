@@ -56,3 +56,4 @@ Document analysis of teaching-center, library, and initiative pages across the 5
 - [Students in an academic writing course developed a more nuanced understanding of AI's capabilities and limitations, engaging with it as a support tool rather than a substitute for original work](ai-support-tool-nuanced-understanding-academic-writing.md) — related
 - [Students with a better understanding of how AI systems work show higher academic self-efficacy](ai-understanding-higher-self-efficacy.md) — related
 - [Existing generative AI guidance in higher education focuses on policy and academic integrity rather than learning mechanisms](existing-ai-guidance-focuses-policy-integrity.md) — related
+- [AI literacy supports judgement but cannot neutralize strategic misconduct](ai-literacy-necessary-not-sufficient-for-integrity.md) — related

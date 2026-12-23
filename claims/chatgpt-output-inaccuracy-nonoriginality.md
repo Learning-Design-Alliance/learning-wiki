@@ -59,3 +59,4 @@ First-person expert account of asking ChatGPT in early December for an essay on 
 - [Using a black-box LLM for feedback generation limits transparency and explainability](black-box-llm-feedback-transparency-limitation.md) — related
 - [Lesson plans contained both appropriate and inappropriate ChatGPT use cases, including reliance on non-existent video links and visual tasks unsuited to text-based ChatGPT](appropriate-inappropriate-chatgpt-use-cases.md) — related
 - [Students accept GenAI output uncritically, producing work with false information and made-up sources](students-accept-genai-output-uncritically.md) — possibly the same claim (merge candidate)
+- [Unverified AI-generated text contains significant rates of hallucinated or inaccurate references and confidently declared errors](unverified-ai-text-hallucinated-references.md) — possibly the same claim (merge candidate)

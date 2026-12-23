@@ -13,7 +13,7 @@ generated:
 # Mini-CEX (Mini Clinical Evaluation Exercise)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 23 claims (20 for, 3 mixed) · 14 studies (9 causal, 2 associational, 1 review, 1 qualitative, 1 design), `q2`–`q3` · 1 of 14 report an effect size · 23 claims rest on one study
+> **Evidence** · 26 claims (21 for, 5 mixed) · 15 studies (9 causal, 2 associational, 2 design, 1 review, 1 qualitative), `q2`–`q3` · 1 of 15 report an effect size · 26 claims rest on one study
 
 ## Description
 A structured workplace-based clinical assessment tool developed for direct observation of real patient encounters and immediate formative feedback on learners’ clinical performance.
@@ -36,6 +36,7 @@ A structured workplace-based clinical assessment tool developed for direct obser
 - **Mini-CEX evaluation procedure with scenario-based checklists and immediate verbal feedback**: The Mini-CEX as implemented in this study is a multi-step test in which "The Mini-CEX is a test to assess students' clinical skills and provide feedback on their performance at the same time." Students performed three skills (patient mother-child education, IV therapy, medication) from ward scenarios and were scored on checklists; the evaluator then gave verbal feedback on strengths and weaknesses. Each test took 25 minutes, 15 for the student to respond and 10 for verbal feedback and checklist completion, and students could correct mistakes in later steps. (Motefakker S et al. (2022))
 - **Mini-clinical evaluation exercise (mini-CEX) as a workplace-based formative assessment method**: The mini-CEX is a repeatable workplace-based formative assessment method in which "a skilled person observes the traineesâ performance according to a scaled checklist related to the target area and gives them feedback." In this study, anesthesia students were directly observed from patient preparation for general anesthesia to transfer to the recovery room, given verbal feedback recorded on an evaluation form, and assessed once a week for 4 weeks. The article states its repeatable nature increases students' motivation to learn. (Ali Khalafi et al. (2023))
 - **Use mini-CEX as a low-cost formative assessment modality alongside other educational methods in clinical settings**: The article recommends adopting mini-CEX for clinical education because repeated direct observation with immediate feedback improved skills and was well received: "this model is recommended as a low-cost and effective modality along with other educational methods." It is intended for teaching clinical skills, evaluating performance, and better understanding students' strengths and weaknesses in clinical settings, and the authors urge policymakers involved in clinical education to adopt such workplace-based models. (Ali Khalafi et al. (2023))
+- **Mini-CEX for dietetics students in clinical placement**: A short observation form for supervising a student's real patient encounter. The supervisor watches for about 15 minutes, scores six competencies plus overall competence from 1 to 9, and notes strengths and suggestions. "Immediately after the observation, the supervisor and student have a structured feedback conversation based on the scores and comments", ending in a joint action plan. (Anna Kleppe Moe et al. (2025))
 
 ### Claims
 - [Mini-CEX intervention groups achieved significantly higher ward test scores than control groups (Cohen's d = 0.65)](../claims/mini-cex-higher-ward-test-scores.md) [+M]
@@ -61,6 +62,9 @@ A structured workplace-based clinical assessment tool developed for direct obser
 - [Mini-CEX evaluation produced significantly higher post-intervention clinical competency scores than portfolio evaluation in nursing students](../claims/mini-cex-higher-clinical-competency-than-portfolio.md) [+M]
 - [Repeated mini-CEX formative assessment improved nurse anesthesia students' clinical skills more than conventional evaluation](../claims/mini-cex-improves-nurse-anesthesia-clinical-skills.md) [+M]
 - [Nurse anesthesia students reported high satisfaction with mini-CEX formative assessment (76.3 out of 95)](../claims/high-satisfaction-minicex-nurse-anesthesia.md) [+M]
+- [Clinical dietitians using the Mini-CEX distinguish unsatisfactory, satisfactory and superior student consultations on video in line with an expert panel, though exact scores seldom match](../claims/mini-cex-dietitians-distinguish-student-competence-levels-videos.md) [+M]
+- [Dietitians scoring student consultations with the Mini-CEX diverge most on a mid-level performance, giving scores from unsatisfactory to superior](../claims/mini-cex-assessors-diverge-on-mid-level-student-performance.md) [~M]
+- [Mini-CEX scores for separate clinical competencies correlate highly within each student consultation, so they may reflect one overall impression](../claims/mini-cex-competency-scores-highly-intercorrelated-halo.md) [~M]
 
 ## Related Products and Programmes
 
@@ -81,3 +85,4 @@ A structured workplace-based clinical assessment tool developed for direct obser
 - Pelgrim, E. A. M., Kramer, A. W. M., Mokkink, H. G. A., van den Elsen, L., Grol, R. P. T. M., & van der Vleuten, C. P. M. (2011). In-training assessment using direct observation of single-patient encounters: a literature review. Advances in Health Sciences Education, 16, 131–142. https://doi.org/10.1007/s10459-010-9235-6
 - Motefakker S, Shirinabadi Farahani A, Nourian M, Nasiri M, Heydari F. (2022). The impact of the evaluations made by Mini-CEX on the clinical competency of nursing students. BMC Medical Education. https://doi.org/10.1186/s12909-022-03667-2
 - Ali Khalafi, Yasamin Sharbatdar, Nasrin Khajeali, Mohammad Hosein Haghighizadeh, Mahshid Vaziri. (2023). Improvement of the clinical skills of nurse anesthesia students using mini-clinical evaluation exercises in Iran: a randomized controlled study. J Educ Eval Health Prof. https://doi.org/10.3352/jeehp.2023.20.12
+- Anna Kleppe Moe, Helene Dahl, Monika Kvernenes, Aslaug Drotningsvik and Hanne Rosendahl-Riise. (2025). Validating an assessment and feedback instrument for use in dietetics education: construct validity of the mini clinical evaluation exercise (Mini-CEX). BMC Medical Education, 25:1693. https://doi.org/10.1186/s12909-025-08255-8

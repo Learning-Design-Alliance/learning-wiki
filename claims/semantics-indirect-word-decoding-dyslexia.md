@@ -59,3 +59,4 @@ Regression-based mediation analysis (Hayes PROCESS, 5,000 bootstrap cycles) with
 - [Reading deficiencies in higher-education students with dyslexia are most pronounced in speed measures, with smaller but substantial accuracy effects](dyslexia-he-reading-speed-deficit.md) — related
 - [Phonological awareness, rapid automatized naming, and orthographic awareness are negatively associated with dyslexia in multivariate logistic regression](phonological-ran-orthographic-deficits-associated-dyslexia.md) — related
 - [Dyslexic readers show significant deficits in rapid automatized naming and in short-term/working memory](ran-and-wm-deficits-meta-analytic.md) — related
+- [Mean rapid-naming response time shows no statistically significant relationship with phonological awareness scores in Urdu-speaking children with Down syndrome](ran-response-time-no-relationship-pa-ds-urdu.md) — related

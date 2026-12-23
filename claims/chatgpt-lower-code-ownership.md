@@ -70,3 +70,4 @@ Four-item Psychological Ownership Scale (Cronbach's alpha = 0.94) with the targe
 - [Essay quality was highest for AI-generated drafts and lowest with no AI, negatively correlated with ownership, suggesting an ownership-quality tradeoff.](ai-draft-quality-ownership-tradeoff.md) — related
 - [Any AI writing support decreases feelings of ownership compared to no AI support, with ownership following a gradient by stage (highest with no AI, then planning, revision, and AI-generated draft lowest).](ai-support-any-stage-decreases-ownership.md) — related
 - [Experimental-group students framed AI as a flexible writing scaffold supporting their own composing rather than a substitute for authorship](ai-scaffold-authorship-retained-theme1.md) — related
+- [Revising an AI-generated draft causally lowers teachers' psychological ownership of the instructional product compared with independent creation](ai-revision-lowers-ownership-experiment.md) — related

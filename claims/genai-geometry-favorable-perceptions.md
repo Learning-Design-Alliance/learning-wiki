@@ -61,3 +61,5 @@ Descriptive statistics (means and SDs) on the perception subscale, assessed only
 - [The Cognitive Tutor Geometry curriculum showed no statistically significant effects on students' confidence in mathematics, perceived utility of mathematics, or attitudes toward technology](cognitive-tutor-geometry-no-attitude-effects.md) — related
 - [Students receiving AI-mediated formative feedback rated assessment higher on clarity, utility, accessibility, and equity than controls](ai-feedback-higher-perceived-clarity-utility-accessibility-equity.md) — related
 - [Within the GenAI-supported group, overall engagement varied significantly across prior proficiency tiers, with high-proficiency learners reporting the highest engagement](engagement-varies-by-proficiency-tier-genai-group.md) — related
+- [EFL learners said that AI-assisted dynamic assessment made them more confident and more positive about reading challenges](ai-da-confidence-positive-mindset.md) — related
+- [EFL learners said that timely, context-sensitive feedback in AI-assisted dynamic assessment made them feel less nervous about reading difficulties](ai-da-timely-support-reduced-stress.md) — related

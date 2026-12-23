@@ -52,3 +52,5 @@ Wilcoxon signed-rank subgroup analyses by district type and school level in the 
 - [Help-seeking's within-school effect on literacy varies by school location: positive in urban and suburban schools, negative in rural schools](help-seeking-literacy-varies-by-location.md) — related
 - [Technology use in high school physics classrooms is similar across rural, suburban and urban schools and increases with teacher experience and engagement indices](technology-use-similar-across-school-types.md) — related
 - [Intervention effects did not differ significantly by gender or urban–rural residence](legal-publicity-effects-no-demographic-moderation.md) — related
+- [Teachers' self-rated ADDIE competency differs between districts of East Nusa Tenggara and is highest in urban Kupang, which the authors link to access to professional learning](urban-rural-addie-competency-differential-ntt.md) — related
+- [Urban teachers rated their information literacy at significantly higher levels than rural teachers after training](urban-rural-information-literacy-gap.md) — related

@@ -46,4 +46,4 @@ Stepwise regression analysis (n = 543) using MSLQ-derived motivation and learnin
 
 ## Related Claims
 - [Video game engagement is predicted by hours of play, playing with others, gender, and task orientation, with hours of play the strongest predictor](gaming-engagement-regression-predictors.md) — related
-- [Goal setting and strategic planning positively predict attainment of personal course goals in MOOCs](goal-setting-strategic-planning-predict-mooc-goal-attainment.md) — related
+- [Goal setting positively predicts attainment of personal course goals in MOOCs, and strategic planning does so when goal setting is left out of the model](goal-setting-strategic-planning-predict-mooc-goal-attainment.md) — related

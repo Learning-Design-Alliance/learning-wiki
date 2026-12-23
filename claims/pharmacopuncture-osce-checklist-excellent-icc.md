@@ -56,3 +56,4 @@ Retrospective single-center educational study of 109 fourth-year Korean medicine
 - [Inter-rater reliability was high for both Team OSCE (Kappa 0.80 pre, 0.76 post) and TPOT (ICC 0.94 pre, 0.93 post)](ipstar-interrater-reliability.md) — related
 - [Assessment instruments show excellent internal consistency and inter-rater reliability in the feasibility study](simulator-assessment-reliability-excellent.md) — related
 - [Inter-rater agreement across the four practical v-OSCE stations is good to excellent (ICC 0.83–0.93)](vosce-inter-rater-agreement-practical-stations.md) — related
+- The study's simulation-based assessment scales showed strong inter-rater reliability (kappa 0.977 pre, 0.952 post) — related

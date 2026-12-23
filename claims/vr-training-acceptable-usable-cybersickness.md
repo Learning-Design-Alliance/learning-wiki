@@ -55,3 +55,4 @@ Feasibility outcomes (RQ1a) of the pilot trial: IMI motivation 5.6 vs 5.2 (p = 0
 - [Immersive VR is highly feasible for young adults with Down syndrome, with mild and short-lived cybersickness](vr-feasibility-down-syndrome-mild-cybersickness.md) — related
 - [The real-time VR headset tended to be more usable than the 2D monitor (SUS), rated 'good' versus 'fair', though the difference was not statistically significant](vr-headset-higher-sus-usability.md) — related
 - [The VRTS receives acceptable usability (SUS above 70 in both groups), tolerable cybersickness (SSQ 43.5) and high presence (PQ 180.3)](vrts-acceptable-usability-cybersickness-presence.md) — related
+- [In a six-lesson VR course for educators, the final build-your-own-environment lesson is rated least usable and the opening interaction lesson most usable](usability-ratings-lowest-in-most-complex-vr-lesson-for-educators.md) — related

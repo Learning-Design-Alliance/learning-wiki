@@ -62,3 +62,4 @@ Thematic analysis under the ITEM motivation domain of interviews with 11 medical
 - [Virtual patient simulations enhance nursing students' critical thinking and clinical reasoning by enabling independent high-stakes clinical judgments in safe scenarios](virtual-simulations-enhance-clinical-reasoning.md) — related
 - [HMD-based VR training can foster empathy and increase surgical self-confidence](hmd-attitude-empathy-self-confidence.md) — related
 - [Training with AR- and VR-based HMDs is perceived as salient, motivating, and engaging](hmd-training-perceived-motivating-engaging.md) — a broader claim this one bears on
+- [Simulated patient simulation is associated with greater perceived empowerment for clinical decisions and more reported opportunity to practise decision-making](sp-decision-making-confidence-and-practice-opportunity.md) — related

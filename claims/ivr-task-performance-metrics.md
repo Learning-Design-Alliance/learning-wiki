@@ -53,3 +53,4 @@ Performance metrics recorded automatically for each of the 32 participants durin
 - [Median task-completion time was 2.47 minutes for instructors and 1.07 minutes for trainees per QR-code-based recording task](short-task-completion-times-qr-attendance.md) — related
 - [Participants trained with the intelligent AR tutor completed the unassisted physical assembly task significantly faster, with no significant difference in errors](intelligent-ar-faster-unassisted-assembly-no-error-difference.md) — related
 - [Task completion duration did not differ significantly between novice and expert firefighters, though participants appeared faster on their second trial regardless of scenario](vr-task-duration-no-group-difference.md) — related
+- [VR novices complete VR assembly tasks slower than operators with prior VR experience](vr-novices-slower-assembly-completion.md) — related

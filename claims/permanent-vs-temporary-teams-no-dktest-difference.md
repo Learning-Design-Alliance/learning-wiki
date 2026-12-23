@@ -71,3 +71,4 @@ Negative-control analysis of dkTest questions referring to the TBL topic student
 - [The online TBL knowledge benefit was topic-specific, with no difference on untaught-topic test items](tbl-knowledge-benefit-topic-specific-negative-control.md) — related
 - [In online TBL, temporary teams submit discordant tRAT votes more frequently than permanent teams](temporary-teams-more-discordant-trat-votes.md) — related
 - [Temporary teams report a poorer learning climate than permanent teams, with intrinsic motivation similar between team types](temporary-teams-poorer-learning-climate-similar-motivation.md) — related
+- [Team composition does not affect knowledge gain from iRAT to tRAT; the assembly bonus effect appears in both permanent and temporary teams](assembly-bonus-effect-in-unfamiliar-teams.md) — related

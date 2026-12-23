@@ -52,3 +52,4 @@ Random-effects meta-analysis of 66 independent samples, corrected for sampling a
 - [Enjoyment correlates positively (r = .31), and boredom, mathematics anxiety and test anxiety negatively (r = −.23 to −.28), with mathematics achievement](achievement-emotions-and-anxiety-correlate-with-math-achievement.md) — related
 - [Enjoyment of learning shows a moderate positive meta-analytic correlation with academic performance (ρ = .27)](enjoyment-positive-correlation-academic-performance-meta-analysis.md) — related
 - [Frustration shows a near-zero, non-significant meta-analytic correlation with academic performance (ρ = -.02)](frustration-near-zero-correlation-academic-performance.md) — related
+- [Museum boredom is negatively associated with perceived personal and general value of the museum visit](museum-boredom-negative-value-associations.md) — related

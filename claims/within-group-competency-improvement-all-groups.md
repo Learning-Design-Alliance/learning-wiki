@@ -46,3 +46,4 @@ Within-group pretest-posttest paired comparisons using Wilcoxon signed-rank test
 
 ## Related Claims
 - [Self-reported disaster nursing competency rose more in a BOPPPS-based blended disaster-nursing elective than with no disaster-nursing instruction, but not significantly more than in the same elective taught by lecture](boppps-blended-teaching-disaster-nursing-competency-gains.md) — related
+- [Rubric scores rose significantly from pretest to posttest in all five competency dimensions under both PBL and conventional instruction](within-group-gains-both-instructional-approaches.md) — related

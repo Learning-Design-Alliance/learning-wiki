@@ -9,6 +9,7 @@ generated:
   at: 2026-10-11
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-23
 sources:
   - id: jinhee-kim-2026
     resource: "https://doi.org/10.1007/s11423-026-10655-6"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r?` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Adult learners perceived chatbots and conversational AI as supporting problem exploration by surfacing assumptions and anticipating failure points before guidance is given. [→ Jinhee Kim 2026](#jinhee-kim-2026)
@@ -63,4 +64,3 @@ Focus group interviews with 35 graduate students in seven cross-institutional te
 - [Unguided use of AI chatbots lets students complete assignments without engaging critical thinking because chatbots are designed to be helpful, not to promote learning.](unguided-ai-chatbots-bypass-critical-thinking.md) — related
 - [Chatbots can be perceived as safe conversation partners supporting reflection and confession, but may also promote isolation, emotional dependence and deterioration of interpersonal relationships](chatbot-safe-confidant-but-isolation-dependence.md) — related
 - [One author argues that spontaneous, unguided student use of generative chatbots often reduces independent cognitive activity and leads to uncritical copying of ready-made answers](spontaneous-chatbot-use-reduces-independent-activity.md) — related
-- [Through chatbot interaction, students came to perceive AI as a useful tool for learning, career exploration, and everyday problem-solving, and expressed intentions to use AI in the future](chatbot-use-built-ai-perceptions-and-intentions.md) — related

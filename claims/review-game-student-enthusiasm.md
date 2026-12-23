@@ -51,3 +51,4 @@ Post-study survey of participating medical students administered anonymously via
 - [Student satisfaction with voiceovers declined significantly over the study period and across matriculation cohorts during and after the COVID-19 pandemic](voiceover-satisfaction-decline-pandemic.md) — related
 - [Voiceover-plus-review-game pedagogy produces quiz performance statistically equivalent to traditional didactic lecture and significantly better than no prior exposure](voiceover-review-game-quiz-equivalence.md) — related
 - [Teachers observing game-based lessons reported that authentic childhood games motivated and entertained students and eased English learning, but required strong classroom management](teacher-views-authentic-childhood-games.md) — related
+- Students strongly preferred game-based learning over traditional methods, with 94.4% strongly agreeing the activities were more interactive and 61.1% finding all games equally engaging — related

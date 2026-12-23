@@ -51,3 +51,5 @@ Individual-level analysis regressing each participant's connectivity-change simi
 - [World-ranked memory athletes show superior word recall compared to matched controls 20 minutes after encoding](memory-athletes-superior-word-recall.md) — related
 - [Six weeks of method-of-loci training improves 20-minute free recall more than active and passive control conditions](mnemonic-training-improves-20min-recall.md) — related
 - [Six weeks of method-of-loci training improves 24-hour delayed free recall more than active and passive control conditions](mnemonic-training-improves-24h-recall.md) — related
+- [Larger training-period drops in brain activation during order recognition are associated with better word recall four months later](lower-order-recognition-activation-associated-four-month-recall.md) — related
+- [Free recall gains after six weeks of method of loci training remain larger than those of control groups four months later](method-of-loci-training-recall-gain-persists-four-months.md) — related

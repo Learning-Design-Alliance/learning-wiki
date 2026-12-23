@@ -71,3 +71,4 @@ Bonferroni-corrected paired post hoc tests: neither group's decline reached corr
 - [Guidance, immediate feedback, and system-directed control showed unadjusted moderator signals that did not survive multiplicity adjustment, making them hypothesis-generating only](design-moderators-unadjusted-only-hypothesis-generating.md) — related
 - [Mean physics anxiety scores do not change significantly from pre to post in the active-learning course, though individual students shift](no-mean-anxiety-change-pre-post.md) — related
 - [Simulation scenario and a scenario-by-group interaction influence overall performance, with no specific interaction surviving multi-testing correction](scenario-group-interaction-performance.md) — related
+- [No adjusted group × time effect of the instructional conditions on perceptions of success, and ego orientation decreased across all conditions](no-adjusted-effect-perception-of-success.md) — related

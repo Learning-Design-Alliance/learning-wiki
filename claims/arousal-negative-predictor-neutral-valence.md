@@ -54,3 +54,4 @@ GEE model predicting neutral valence monitoring duration from physiological meas
 - [Neutral-valence segments show a significant negative relationship with physiological activation](neutral-valence-negative-relationship-activation.md) — related
 - [Programming with a human teammate produced significantly more positive and more arousing emotional change than programming with the AI teammate](human-teammate-more-positive-arousing-emotion.md) — related
 - [Nine of fourteen studies found a significant relationship between physiological arousal as measured by EDA and learning outcomes, while three reported no significant relations.](nine-of-fourteen-eda-learning-outcome-significant.md) — related
+- [In ancestral-house VR scenes, emotional behaviour brings higher self-rated arousal and larger pupils than neutral behaviour](emotional-behaviour-in-ancestral-house-vr-scenes-raises-rated-arousal-over-neutral-behaviour.md) — related

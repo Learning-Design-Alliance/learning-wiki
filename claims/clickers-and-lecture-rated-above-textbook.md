@@ -60,6 +60,17 @@ Same perception ANOVA follow-up: "There was no signi ﬁcant difference in perce
 
 > "There was no signi ﬁcant difference in perceptions of clicker questions and standard lecture/discussion in the combined sample."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*How do learners receive vote-and-discuss routines?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **2 distinct studies** (1 causal, 1 qualitative), `q2`–`q3`, 1 of 2 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Deborah K. Anderson 2023](https://doi.org/10.1128/jmbe.00151-22) | q3 · causal · r2 | i2; i? | this claim; [Students rate clicker questions and lecture as more helpful than the textbook](clickers-and-lecture-rated-above-textbook.md) (supports) |
+| Miller 2013 | q2 · qualitative · r2 | i? | [In one instructor's classes, students perceived clickers' greatest course impact as lesson](clickers-fun-variation-over-learning.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 ## Related Claims

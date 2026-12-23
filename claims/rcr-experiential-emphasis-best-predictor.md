@@ -9,7 +9,6 @@ generated:
   at: 2026-10-19
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-12-23
 sources:
   - id: johannes-katsarov-2021
     resource: "https://doi.org/10.1007/s10648-021-09630-9"
@@ -33,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · quant-synthesis `r3` · `q3`
-> **Currency** · newest study 2022 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2022 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In meta-regression, a practical, experiential engagement with concrete ethical problems significantly predicted judgment-related learning (coefficient 1.10, p < .001). [→ Johannes Katsarov 2021](#johannes-katsarov-2021)
@@ -47,7 +46,7 @@ Johannes Katsarov, Roberto Andorno, André Krom, Mariëtte van den Hoven. (2021)
 
 `q3 · i?` · `quant-synthesis · r?`
 
-Meta-regression of judgment-related effect sizes from the 30 included RCR studies; the best model explained 98% of between-groups variance (F = 20.70, p = 0.000). The article reports "a practical, experiential engagement with concrete ethical problems" as a significant positive predictor; Table 4 prints its coefficient as 1.10*** [0.79, 1.41], a meta-regression coefficient rather than a standardized effect size.
+Meta-regression of judgment-related learning in a meta-analysis of 30 RCR studies; the judgment model rests on 23 (Table 4, "No. of Studies"), and the best model explained 98% of between-groups variance (F = 20.70, p = 0.000). The article reports "a practical, experiential engagement with concrete ethical problems" as a significant positive predictor; Table 4 prints its coefficient as 1.10*** [0.79, 1.41], a meta-regression coefficient rather than a standardized effect size.
 
 > "A significant positive effect was found for a practical, experiential engagement with concrete ethical problems related to RCR. A significant negative effect was found for the number of teaching methods that were employed."
 

@@ -48,3 +48,4 @@ System validation via external IOP accreditation of the new programme, quoted fr
 ## Related Claims
 - [Faculty consider their courses in broader departmental and accountability contexts, including program-level assessment and accreditation-driven pressures.](broader-context-program-assessment-accreditation-pressures.md) — related
 - [Students said interlinking physics, mathematics and computational content across modules helped them see connections between areas of physics; the authors, citing unquantified staff and student feedback, judged that it sped up understanding](cross-module-integration-accelerates-understanding.md) — related
+- [International accreditation-driven reforms are associated with higher internship performance in structured placement contexts](accreditation-reforms-higher-internship-performance.md) — related

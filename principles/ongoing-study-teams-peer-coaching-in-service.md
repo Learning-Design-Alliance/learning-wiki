@@ -39,7 +39,7 @@ sources:
 # Teacher professional development should include ongoing activities like study teams and peer coaching rather than only occasional large-group sessions
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 67 claims (45 for, 18 mixed, 4 against) · 47 studies (10 causal, 10 review, 10 design, 8 qualitative, 6 associational, 2 quant-synthesis, 1 theoretical), `q1`–`q3` · 2 of 47 report an effect size · 64 claims rest on one study
+> **Evidence** · 69 claims (47 for, 18 mixed, 4 against) · 48 studies (11 causal, 10 review, 10 design, 8 qualitative, 6 associational, 2 quant-synthesis, 1 theoretical), `q1`–`q3` · 2 of 48 report an effect size · 66 claims rest on one study
 
 ## Conditional relationship
 
@@ -160,6 +160,8 @@ Read against the model on 2026-10-19. Of the 25 claims that had gathered here in
 - [Training and mentoring were valued as continuous professional development that boosted educators’ confidence, despite initial fears that mentorship was supervisory](../claims/educator-mentoring-cpd-confidence-emonc.md) [+M] — attached 2026-12-11 from Shikuku DN et al. (2024), which proposed "Provide continuous professional development specific to educators for effective delivery of a competency-based pre-service curriculum".
 - [CPD programs extending beyond short-term interventions, with follow-up sessions and embedded support, are more likely to impact teaching practices](../claims/cpd-long-term-engagement-impact.md) [+W] — attached 2026-12-12 from Merino C et al. (2025), which proposed "Design CPD formative trajectories in scientific education as a strategic combination of pedagogical innovation, expert collaboration, technological integration, and research orientation"; tests this page's relationship.
 - [Time constraints are among the most frequently cited barriers to CPD implementation](../claims/cpd-time-constraints-barrier.md) [~W] — attached 2026-12-12 from Merino C et al. (2025), which proposed "Design CPD formative trajectories in scientific education as a strategic combination of pedagogical innovation, expert collaboration, technological integration, and research orientation".
+- [Head Start teachers given practice-based coaching and communities of practice show faster growth in observed Pyramid Model practices and faster decline in incongruent practices than waitlist teachers](../claims/pyramid-model-coaching-communities-of-practice-teaching-practices.md) [+W] — attached 2026-12-23 from Bulotsky-Shearer RJ et al. (2025), which proposed "Practice-based coaching plus monthly communities of practice after introductory training"; tests this page's relationship.
+- [Preschool teachers receiving coaching and communities of practice report faster growth in classroom management self-efficacy than waitlist teachers](../claims/pyramid-model-coaching-teacher-self-reported-efficacy-growth.md) [+W] — attached 2026-12-23 from Bulotsky-Shearer RJ et al. (2025), which proposed "Practice-based coaching plus monthly communities of practice after introductory training".
 
 ## Objective and learner-valued goal
 
@@ -232,6 +234,7 @@ Observed practice, student achievement, teacher satisfaction and maintenance aft
 - [Three-stage 50-hour professional development program preparing teachers to plan, implement, and reflect on STEM activities](../strategies/three-stage-stem-teacher-pd-strategy.md)
 - [Two-hour facilitated peer support session scheduled mid-way through team teaching](../strategies/mid-way-facilitated-team-teaching-support-session.md)
 - [Plan in-service professional development with distributed multiple learning opportunities and ongoing supports rather than one or a few sessions](../strategies/pd-distributed-learning-opportunities-strategy.md)
+- [Extend professional development with structural follow-up: coaching, peer-learning groups, experiential learning, longer duration, and institutional embedding](../strategies/structural-follow-up-for-lasting-pdp-impact.md)
 
 ## Key Sources
 - Ferraro, Joan M. (2000). Reflective Practice and Professional Development. ERIC Digest. https://eric.ed.gov/?id=ED449120

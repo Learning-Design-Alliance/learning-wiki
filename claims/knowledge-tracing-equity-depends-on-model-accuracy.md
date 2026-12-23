@@ -55,3 +55,4 @@ For an adaptive course that uses [mastery-based progression](../elements/adaptiv
 - [Optimal AI allocation concentrates resources on components above a common residual-gap threshold, yielding over 14% greater gain than proportional allocation](optimal-ai-allocation-exceeds-proportional.md) — related
 - [Fitting knowledge-tracing parameters per KC indicated 58% of practices and 31% of exercise questions occurred after students had reached mastery](post-mastery-practice-58-percent-of-practices.md) — related
 - [AI tools risk widening care-quality gaps because performance in one population does not transfer to populations under-represented in training data](ai-benefits-unevenly-distributed-population-transfer.md) — related
+- [Small differences in a student model’s predictive accuracy can go with sizeable differences in how much students over- or under-practise](small-predictive-differences-change-student-practice-amount.md) — related

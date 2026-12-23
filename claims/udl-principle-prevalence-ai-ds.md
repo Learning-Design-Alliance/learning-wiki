@@ -45,4 +45,4 @@ UDL coding of the eleven included interventions by two coders (Cohen's kappa 0.6
 
 
 ## Related Claims
--
+- [Action and Expression was the UDL principle with the most persistent implementation challenges in lesson plans](action-expression-implementation-gap.md) — related

@@ -53,3 +53,4 @@ Problems in the article itself, found on checking this page against it: The arti
 - [MBIs show mixed effects on young children's emotion regulation, with significant pre/post gains but small between-group effects in some studies](mbi-mixed-effects-emotion-regulation-young-children.md) — related
 - [The intervention reduces hyperactivity/inattention (SDQ) in an exploratory secondary analysis](soroban-intervention-reduces-hyperactivity-inattention-sdq.md) — related
 - [Teacher-rated peer relationship problems (SDQ) fell more in the motor-games and soroban group than in controls but stayed higher at post-test (exploratory)](soroban-intervention-reduces-peer-relationship-problems-sdq.md) — related
+- [Children's emotion regulation did not significantly differ between intervention and control groups after RoR.](ror-no-effect-children-emotion-regulation.md) — related

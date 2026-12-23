@@ -56,6 +56,7 @@ The authors recommend designing learning environments that make evaluation an ex
 - [Embed teacher-guided, verification-focused AI routines into blended PBL nursing courses](teacher-guided-verification-ai-pbl-nursing.md)
 - [Prompt LLM chatbots for explicit justification and source-linked verification so learners use them as metacognitive scaffolds rather than answer keys](llm-scaffold-justification-verification-prompting.md)
 - [Practical recommendations for integrating Gen-AI into primary science reading](gen-ai-science-reading-integration-recommendations.md)
+- [Supplement AI-supported group tasks with explicit metacognitive scaffolds if improved judgement accuracy is a goal](metacognitive-scaffolds-alongside-ai-group-tasks.md)
 
 ## Examples
 -

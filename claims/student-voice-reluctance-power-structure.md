@@ -48,3 +48,4 @@ Qualitative finding from field notes, reflections, and post-survey free response
 ## Related Claims
 - [Teachers of large virtual classes in Ghana faced environmental constraints, inadequate institutional support, learner reluctance to participate, inability to monitor attentiveness, and delayed feedback due to class size](large-virtual-class-challenges-ghana-covid.md) — related
 - [Facilitation challenges in team-based design activities include dominant members, reluctant contributors, late arrivals, and uneven background knowledge](team-facilitation-challenges-design-activities.md) — related
+- [Adaptation to the VS-PBL approach was uneven: approximately 15% of student responses reflected uncertainty during early implementation, especially in group discussion](medifa-uneven-early-adaptation.md) — related

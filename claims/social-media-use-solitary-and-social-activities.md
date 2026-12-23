@@ -48,3 +48,4 @@ Network structure results from the EBICglasso network: "Social network use was p
 ## Related Claims
 - [Age is a central network node: older participants read more and watch more TV, younger participants use social networks and study more](age-central-node-free-time-activities.md) — related
 - [Reading pleasure shows a weak negative direct connection with social network use](reading-pleasure-negative-social-network-link.md) — related
+- [Higher-quality outdoor spaces, with varied and well-distributed resources, are associated with more sustained social proximity and less solitary behaviour](outdoor-quality-social-proximity.md) — related

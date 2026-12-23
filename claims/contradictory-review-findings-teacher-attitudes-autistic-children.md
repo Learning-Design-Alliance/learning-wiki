@@ -68,3 +68,4 @@ Narrative summary of the Han and Cumming (2024) review of 33 studies on teachers
 
 - [Reported teacher self-efficacy for teaching autistic children differs across countries, with relatively high levels in Ireland and the opposite conclusion for German teachers](country-differences-teacher-self-efficacy-autistic-children.md) — related
 - [Almost all reviewed instruments target general knowledge about autism rather than teachers' knowledge of autism-specific evidence-based practices, for which only two quantitative studies were found](knowledge-practices-gap-autism-teacher-instruments.md)
+- [Targeted professional development enhances teachers' theoretical knowledge and self-efficacy for inclusive practices, but effects on attitudes are mixed with small effect sizes for strongly held concerns](teacher-pd-boosts-inclusion-knowledge-self-efficacy.md) — related

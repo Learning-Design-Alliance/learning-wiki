@@ -65,3 +65,4 @@ Discussion-section finding from an interview study of 10 Jordanian secondary-sch
 - [Embedded reflective writing in e-learning fostered metacognitive engagement and transformative learning beyond formal objectives](reflective-writing-elearning-metacognitive-transformative.md) — related
 - [After deep explanation of recoil, 18 students reported learning something new and benefiting from the discussion](post-instruction-students-receptive-recoil-discussion.md) — related
 - [Interviewed teachers reported no increase in DI implementation but greater conscious, intentional use of existing differentiated practices and stronger collaboration orientation](pdp-qualitative-awareness-collaboration.md) — related
+- [Qualitative data from interviews and observations indicated learners developed increased agency, goal setting, self-monitoring and independent learning during the TSCL intervention](tscl-qualitative-agency-emergence.md) — related

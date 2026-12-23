@@ -46,3 +46,4 @@ Multilevel modeling results (Table 3) from the cluster-randomized trial of 370 f
 - [Fourth graders receiving any of the three writing interventions showed higher writing quality than students in the comparison condition](writing-intervention-groups-beat-comparison-h1.md) — related
 - [Growth trajectories differed by condition: week-journal gains rose slowly, SRSD-based groups accelerated steadily, and the comparison group showed no upward trend](condition-specific-writing-growth-trajectories.md) — related
 - [No statistically significant difference in writing quality between SRSD instruction alone and SRSD plus the SRL story-tool](srsd-vs-srsd-story-tool-null-h3.md) — related
+- [Whether debating comes before or after SRSD writing lessons makes no significant difference to ninth graders' argumentative text quality](debate-before-or-after-srsd-no-difference-in-text-quality.md) — related

@@ -73,3 +73,4 @@ MPEX-II survey administered in Fall 2008 to about 600 students in two CLASP A co
 - [MPEX scores showed a significant increase in the coherence cluster with no decrease in any cluster](mpex-coherence-cluster-increase.md) — related
 - [Student attitudes (MPEX) showed very little change over the semester in the algebra-based PI course, while instructor evaluation scores dropped significantly in that course](pi-mpex-attitudes-little-change.md) — related
 - [PBL did not significantly change 10th-grade students' attitudes and beliefs toward physics measured by the CLASS](pbl-no-significant-class-attitude-change.md) — related
+- [Intervention students reported significantly improved attitudes toward science and astronomy while non-intervention students' attitude scores significantly dropped](attitudes-significant-small-effect-intervention.md) — related

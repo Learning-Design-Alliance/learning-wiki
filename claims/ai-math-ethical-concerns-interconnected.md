@@ -110,3 +110,4 @@ Review synthesis on the digital access gap [S21, G26]: without measures to broad
 - [Assessment across five prespecified AI-concern domains identifies no major concerns except student-reported preparation time burden](custom-gpt-concern-domains-time-burden.md) — related
 - [AI-enabled personalized learning pathways in the metaverse raise ethical dilemmas, notably biometric data privacy and algorithmic biases](metaverse-ai-ethical-dilemmas-privacy-bias.md) — related
 - [Eight of 43 reviewed EFL chatbot studies raise ethical concerns about data privacy, algorithmic bias, and digital equity](ai-chatbot-efl-ethical-concerns-privacy-bias-equity.md) — related
+- [Instructors reported mixed preparedness to assess AI-assisted work and prominent fairness, transparency, and bias concerns](instructor-preparedness-fairness-concerns-ai-assessment.md) — related

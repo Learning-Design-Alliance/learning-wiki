@@ -51,3 +51,4 @@ Kruskal-Wallis test on ordinal MAKE survey data for affective and cognitive atti
 - [Attitudes toward TDM courses differed significantly across majors, with clinical pharmacy students valuing them more](tdm-course-attitudes-differ-by-major.md) — related
 - [Focus group interviews indicated higher engagement in GBL and gamification conditions than in traditional teaching](fgi-higher-engagement-gbl-gamification.md) — related
 - [Students taught with flipped learning reported more positive learning attitudes (cognition, affection, behavioral tendency) than students taught traditionally](flipped-learning-increases-learning-attitude-components.md) — related
+- [Statistically significant differences favoured students taught with non-digital games over a non-randomised control group on both a knowledge test and self-reported attitudes and motivation](gbl-multidimensional-outcomes-significant.md) — related

@@ -85,6 +85,7 @@ The review recommends treating CPR education as an ongoing, reinforcement-based 
 - [Combine structured Active learning with spaced reinforcement to support longer-term retention](active-learning-spaced-reinforcement-strategy.md)
 - [Provide long-term post-training support mechanisms such as online forums or booster sessions to maintain parents' mediation skills](post-training-booster-support-for-parents.md)
 - [Dual approach: strengthen CRM integration in ALS curricula and add longitudinal, simulation-based reinforcement with deliberate practice, debriefing, and periodic refresher sessions](simulation-crm-reinforcement-lmic-strategy.md)
+- [Embed ultrasound content longitudinally with spaced retrieval practice, spiral-curriculum revisiting, and interprofessional training](spiral-ultrasound-curriculum-longitudinal-integration-strategy.md)
 
 ## Examples
 -

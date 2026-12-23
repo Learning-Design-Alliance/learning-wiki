@@ -65,6 +65,7 @@ Background noise is a classic source of *extraneous* processing: it consumes wor
 - [Play background music at a moderate sound pressure level (~70 dB) during novice laparoscopic skills training](moderate-spl-background-music-during-skills-training.md)
 - [Replace time-consuming searching for ambient study aids with AI-generated personalized audio and visuals](ai-generated-personalized-study-aids-strategy.md)
 - [Assess surgical team skill by measuring the team's resistance to acoustic distraction](acoustic-distraction-resistance-team-assessment-strategy.md)
+- [Lyric-free, tempo-matched music in esports practice, and music only between games in tournaments](lyric-free-tempo-matched-music-esports-practice.md)
 
 ## Examples
 - A middle-school teacher establishes a "silent reading" block with a visual noise-level indicator, reserving group discussion for a separate phase of the lesson.

@@ -136,3 +136,4 @@ The chapter reports, citing one earlier book chapter co-written by one of its au
 - [Secondary physics students in a class using VR simulations reported higher motivation than a class doing conventional laboratory work](vr-instruction-higher-learner-motivation.md) — related
 - [A VR-based avatar video does not produce significantly better retention scores than a schematic voice-over-slides video](vra-video-retention-no-difference.md) — a narrower finding that bears on this claim
 - [A VR-based avatar video leads to significantly better transfer scores on work-process problem solving than a schematic voice-over-slides video](vra-video-better-transfer-than-vos.md) — reports the opposite
+- [Students reported cognitive overload from processing multiple simultaneous cues, HMD adaptation difficulties, and a realism gap as challenges of the IVR simulation](ivr-ctg-challenges-cognitive-overload-adaptation-realism-gap.md) — related

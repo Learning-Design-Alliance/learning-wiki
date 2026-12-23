@@ -78,3 +78,4 @@ R3STEP results (Table 5) show a scope limit: digital literacy failed to separate
 - [Only-child status, living situation and work experience were associated with caring perception profile membership](only-child-living-situation-work-experience-associated-with-caring-profile-membership.md)
 - [The instrument differentiates students' digital literacy skills between low and high academic ability levels](instrument-discriminates-academic-ability.md) — related
 - [Years of digital tool use is associated with perceived environmental support profile membership; gender, age, and educational level are not](digital-tool-use-years-associated-support-profile-membership.md) — related
+- [Two students with little computer experience and negative attitudes to technology struggled to use an AI-supported mathematics platform](ai-literacy-barriers-to-benefit.md) — related

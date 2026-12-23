@@ -35,7 +35,7 @@ sources:
 # Self-Regulated Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 211 claims (97 for, 103 mixed, 11 against) · 149 studies (62 causal, 27 review, 23 associational, 18 quant-synthesis, 13 theoretical, 5 design, 1 qualitative), `q1`–`q4` · 43 of 149 report an effect size · 198 claims rest on one study
+> **Evidence** · 215 claims (100 for, 104 mixed, 11 against) · 153 studies (66 causal, 27 review, 23 associational, 18 quant-synthesis, 13 theoretical, 5 design, 1 qualitative), `q1`–`q4` · 43 of 153 report an effect size · 202 claims rest on one study
 
 ## Conditional relationship
 
@@ -175,6 +175,10 @@ Claims read against the model above that do not bear on its relationship, steps 
 - [Learners misapprehend the benefits of spacing: most perform better with spaced presentation but believe massed presentation helped more](../claims/spacing-benefits-misapprehended.md) [+W] — attached 2026-12-13 from Nate Kornell et al. (2007), which proposed "Teach students how to learn, since most improvise study methods and are misled by subjective indices of learning".
 - [Students given metacognitive support by a pedagogical agent in a flipped classroom reported significantly higher self-regulation than students without it](../claims/pedagogical-agent-metacognitive-support-raises-self-regulation.md) [+M] — attached 2026-12-22 from Karaoğlan Yılmaz et al. (2017), which proposed "Support self-regulation directly when learning depends on it, rather than assuming students already possess the skill"; tests this page's relationship.
 - [Training in Wolters' motivational regulation strategies modestly raises control of learning beliefs, with borderline support due to low subscale reliability and weak robustness checks](../claims/motivational-regulation-training-raises-control-learning-beliefs.md) [+W] — attached 2026-12-23 from Mahboobeh Fouladchang (2026), which proposed "Universities may offer brief group-based motivational regulation training through counseling and student development services for students troubled by test anxiety, pending replication"; tests this page's relationship.
+- [Explicit self-regulation support for watching instructional videos significantly improved learning gains in flipped classroom over unsupported flipped classroom, but FCS did not significantly differ from traditional teaching](../claims/fcs-vs-fcn-significant-learning-gain.md) [+W] — attached 2026-12-23 from Wiesner P et al. (2026), which proposed "Support students' self-regulation when flipping the K-12 classroom: simply flipping instruction with videos at home is not enough"; tests this page's relationship.
+- [Number-sense gains during a co-developed self-regulated learning programme were not found in every school: near zero in two schools and 1.2 to 2.0 points on a 12-point test in the other three](../claims/no-overall-knowledge-progression-srl-material.md) [~W] — attached 2026-12-23 from Balan A et al. (2025), which proposed "Involve teachers in developing SRL material and integrate it into regular instruction, with teachers linking back to the material between modules"; tests this page's relationship.
+- [AI-based Socratic scaffolding outperformed traditional digital tools only under metacognitive training, not under placebo training](../claims/ai-socratic-advantage-only-with-metacognitive-training.md) [+W] — attached 2026-12-23 from Zhang WL et al. (2026), which proposed "Pair AI-supported reflective practice with explicit metacognitive strategy training"; tests this page's relationship.
+- [A freshman class taught a self-regulatory reading method scored higher on goal-setting and on reflecting and adjusting than a comparison class](../claims/self-regulatory-reading-class-higher-goal-setting-reflection-scores-yunnan.md) [+W] — attached 2026-12-23 from Jiaoying Ji et al. (2025), which proposed "Train teachers to guide students in setting goals, monitoring progress and adjusting strategies"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 
@@ -338,6 +342,7 @@ Gains in strategy knowledge, self-reported regulation, self-efficacy, study time
 - [Support SRL in the clinical context with a dual approach: improve individuals' goal setting, reflection skills and SRL confidence while creating a learning environment that lets students use their skills](../strategies/dual-approach-srl-clinical-context.md)
 - [Integrate task-specific feedback on self-monitoring accuracy into regular progress test reports](../strategies/feedback-on-self-monitoring-in-progress-test-reports.md)
 - [Embed SRL scaffolds inside the XR environment rather than as external questionnaires only](../strategies/in-environment-srl-scaffolds-xr-strategy.md)
+- [Supplement AI-supported group tasks with explicit metacognitive scaffolds if improved judgement accuracy is a goal](../strategies/metacognitive-scaffolds-alongside-ai-group-tasks.md)
 
 ## Key Sources
 - Zimmerman, B. J. (2002). Becoming a self-regulated learner: An overview. *Theory Into Practice, 41*(2), 64-70. [https://doi.org/10.1207/s15430421tip4102_2](https://doi.org/10.1207/s15430421tip4102_2)
@@ -381,7 +386,7 @@ Self-regulated learning improves when instruction makes planning, monitoring, an
 # Metacognition
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 4 studies (2 theoretical, 1 causal, 1 review), `q3` · 0 of 4 report an effect size
+> **Evidence** · 9 claims (5 for, 3 mixed, 1 against) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 9 claims rest on one study
 
 ## Description
 Metacognition is the principle of helping learners monitor, evaluate, and regulate their own thinking. It matters when learners need to notice what they understand, where they are confused, and what strategy or support they should use next.
@@ -434,7 +439,7 @@ Metacognition improves learning when learners can compare their current understa
 # Self-Regulation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 1 claim (1 unmarked) · 2 studies (1 review, 1 theoretical), `q3` · 0 of 2 report an effect size
+> **Evidence** · 9 claims (5 for, 3 mixed, 1 against) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 9 claims rest on one study
 
 ## Description
 Self-regulation is the short-form canonical target for instructional designs that help learners plan, monitor, and adjust behavior, effort, and strategy over time.
@@ -477,7 +482,7 @@ Self-regulation becomes more likely when learners have clear goals, usable feedb
 # Scale SRL Support With Web-Based Training Supplemented by Peer Feedback Groups
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 9 claims (5 for, 3 mixed, 1 against) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 9 claims rest on one study
 
 ## Description
 The authors recommend web-based SRL training where many students need support: "we advocate its application in educational settings in which large groups of students require support in their self-regulated learning, particularly in distance learning environments that prevent face-to-face training." They add that peer feedback "appears to be a useful supplement to WBT, and its organizational costs are comparably low", and name future refinements such as teaching feedback criteria and rubrics.
@@ -520,7 +525,7 @@ The authors recommend web-based SRL training where many students need support: "
 # Integrate Self-Regulation Instruction with Scientific Reasoning Instruction
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 1 claim (1 mixed) · 1 study (1 associational), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 9 claims (5 for, 3 mixed, 1 against) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 9 claims rest on one study
 
 ## Description
 Process data from computer-based scientific inquiry shows that students rarely self-regulate (plan or monitor) spontaneously, and that when they do, it co-occurs with more connected, correct scientific-reasoning behavior and higher-quality argumentation. Because the two skill sets are naturally entangled in students' actual inquiry behavior but are typically taught in separate curricular strands (scientific method vs. study-skills/metacognition), this principle recommends designing instruction and support tools that address both together — e.g., video models that narrate monitoring alongside correct reasoning steps, planning prompts at the start of inquiry, and real-time monitoring prompts during it.
@@ -563,7 +568,7 @@ Process data from computer-based scientific inquiry shows that students rarely s
 # Make students' problem-solving and metacognition explicit during inquiry introductions to improve performance and retention
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 1 claim (1 for) · 3 studies (1 causal, 1 quant-synthesis, 1 review), `q2`–`q4` · 1 of 3 report an effect size
+> **Evidence** · 9 claims (5 for, 3 mixed, 1 against) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 9 claims rest on one study
 
 ## Description
 During the inquiry introduction, facilitators should make students conscious of their use of critical-thinking skills and of prior knowledge they will reuse. The article states: "This metacognition of their learning and use of problem solving will not only help them perform better at the task, but it will also help retention of those skills." The introduction is also the place to explain that astronomy relies on spectra and images rather than laboratory experiments, and to suggest organizing data with graphs and tables.

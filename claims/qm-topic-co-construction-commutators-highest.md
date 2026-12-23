@@ -69,3 +69,4 @@ Topic-level aggregation found "The rates of co -construction were lowest for dim
 - [Advanced students confuse the dimension of Hilbert space with the dimension of position space before instruction on addition of angular momentum](hilbert-space-vs-position-space-difficulty.md) — related
 - [Upper-level students hold specific difficulties with commutators, stationary states, and eigenstates of non-energy operators in Larmor precession contexts](student-difficulties-time-dependence-expectation-values.md) — related
 - [Many graduate students incorrectly describe a stationary state as an eigenstate of any operator corresponding to an observable rather than an eigenstate of the Hamiltonian](stationary-state-misconception-eigenstate-of-any-operator.md) — related
+- [A topic's pedagogical role in QM instruction is not intrinsic to the topic but depends on its sequencing and cross-dimensional contextualization](qm-topic-role-depends-on-contextualization.md) — related

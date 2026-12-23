@@ -52,3 +52,4 @@ Authors' interpretation in the Strengths and limitations section, offered as a p
 - [Switching from long-form videos to LLM-generated reels did not increase cognitive load](reelsed-no-cognitive-load-increase.md) — related
 - [The authors hypothesize that the cognitive load of complex procedures dilutes the additional visual repetitions of Peyton's 4-step approach](cognitive-load-hypothesis-peyton-complex-procedures.md) — related
 - [Focus group participants identified attention switches and cognitive overload from caption designs as key disruptions, with needs depending on situation and learner](focus-group-caption-disruption-requirements.md) — related
+- [In immersive generative AI systems, excessive explanations may interrupt immersion, increase cognitive load or create only superficial understanding](excessive-ai-explanations-may-interrupt-immersion-and-add-load.md) — related

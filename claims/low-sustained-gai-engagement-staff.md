@@ -66,3 +66,4 @@ Authors' interpretation (type e) in the Discussion: because free versions are ra
 - [Academic integrity and professional-development concerns about AI spanned all surveyed units, though interpreted differently, and several respondents raised equity concerns](integrity-equity-concerns-span-all-units.md) — related
 - [User engagement with GAI tools is filtered through imagined affordances rather than direct encounter with software functionalities](imagined-affordances-filter-gai-engagement.md) — related
 - [Few surveyed students knew of or had experienced simulation-based education, and low fidelity was raised as a concern](low-familiarity-with-simulation-education-among-undergraduates.md) — related
+- [Only about a third of surveyed teaching staff reported working with links between specialist courses, although most judged their teaching materials adequate and used digital tools regularly](only-third-of-staff-work-with-course-links.md) — related

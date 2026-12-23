@@ -59,6 +59,7 @@ The article recommends that simulation-based training with VR platforms "may be 
 - [Begin neurointerventional training with simulator sessions before patient contact](simulator-first-neurointerventional-onboarding.md)
 - [Introduce VR-based preparation before physical lab sessions to build procedural familiarity and reduce errors](vr-prelab-preparation-before-physical-lab.md)
 - [Use VR as a procedural practice environment combined with lecture instruction and follow-up written reinforcement tasks](vr-as-complement-blended-fidic-sequence.md)
+- [Four-phase ET-VR training initiation protocol: Description, Calibration, Tolerance Testing, Monitoring](four-phase-etvr-initiation-protocol.md)
 
 ## Examples
 -

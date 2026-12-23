@@ -49,3 +49,4 @@ Results-section item-set analysis of FCI scores: for "the 10 items not associate
 - [Individual FCI learning gains were highly heterogeneous across students, for both intervention-related and non-intervention items](heterogeneous-individual-fci-gains-comics-intervention.md) — related
 - [Students show a statistically significant pre-to-post gain on the FCI as a whole, with a low normalised gain of 0.20](fci-significant-prepost-gain-low-normalised-gain.md) — related
 - [Normalised gains on the six force-identification FCI questions are low, ranging from 13% to 30%](low-gain-force-identification-questions.md) — related
+- [Normalised gain after the intervention was low (g = 0.23), indicating improvement remained small relative to the maximum possible score](low-normalised-gain-hake-g-023.md) — related

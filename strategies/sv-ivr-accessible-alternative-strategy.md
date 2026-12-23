@@ -59,6 +59,7 @@ The article recommends SV-IVR over 3D model-based VR for courses needing situate
 - [Use virtual field trips as a substitute for actual field trips when time, cost, or safety constraints prevent site visits, pairing them with real visits where possible](vft-substitute-when-constrained.md)
 - [Use 360° video rather than 3D object modeling to produce VR education for procedural skills cheaply and quickly](360-video-production-over-3d-modeling.md)
 - [Select VR modality by pedagogical criteria and design for cognitive load management](modality-by-context-and-load-design-strategy.md)
+- [Use VR and simulation field trips to increase student access to restricted sterile manufacturing sites while balancing physical visits](virtual-field-trips-for-restricted-manufacturing-access.md)
 
 ## Examples
 -

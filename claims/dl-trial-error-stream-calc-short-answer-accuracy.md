@@ -62,3 +62,4 @@ The Conclusion states that "the accuracy improvement of the proposed DL-based in
 ## Related Claims
 - [Experimental-group students' multiple-choice accuracy was higher than the control group's after DL-based integrated trial-error + STREAM teaching](dl-trial-error-stream-higher-mcq-accuracy.md) — related
 - [Group differences in accuracy were significant for multiple-choice questions 1, 2, 4, and 5 (P < 0.01) but not for questions 3 and 6 (P > 0.05)](per-item-significance-mcq-hyperbola-test.md) — related
+- [No statistically significant group differences on multiple-choice and calculation test items, while terminology translation, case analysis and documentation questions showed significant advantages for the experimental group](clil-reform-gains-higher-order-not-foundational-items.md) — related

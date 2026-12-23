@@ -66,3 +66,4 @@ Questionnaire items on digital wallet awareness (Study 1). 44.15% had no knowled
 
 ## Related Claims
 - [Young new farmers show high acceptance and proficiency with digital technologies and platforms.](young-new-farmers-digital-technology-acceptance.md) — related
+- [First-time users' self-reported confidence and awareness in using blockchain applications were higher after training videos, in one group with no comparison group](self-reported-dapp-confidence-higher-after-training-videos.md) — related

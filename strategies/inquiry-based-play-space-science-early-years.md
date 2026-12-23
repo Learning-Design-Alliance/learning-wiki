@@ -43,6 +43,7 @@ The article recommends that "early science learning activities targeting space s
 ## Related Strategies
 
 - [Engage students early in physics-related activities such as science fairs, demonstrations, and model building to develop physics identity and interest](early-physics-activities-build-physics-identity.md)
+- [Integrate science concepts with environmental activities in contextual early-childhood learning](integrate-science-environmental-contextual-activities-ecd.md)
 
 ## Examples
 -

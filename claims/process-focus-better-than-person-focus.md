@@ -52,3 +52,4 @@ The review attributes this to Mueller and Dweck's laboratory experiment in which
 - [Praise for intelligence (person praise) induces a fixed mindset and helpless reactions compared with process praise](person-praise-induces-fixed-mindset.md) — possibly the same claim (merge candidate)
 - [Peer praise and support centered on effort framed setbacks as aspects of learning overcome with persistence](peer-effort-praise-frames-setbacks-as-learning.md) — related
 - [Error framing is expected to induce differential mastery and performance-avoid orientations, shaping self-efficacy and intrinsic motivation](error-framing-induces-goal-orientations.md) — related
+- [The link between perceived competence and enjoyment was no weaker after a failure-focused workshop than in a control group](failure-workshop-ineffective-decoupling.md) — related

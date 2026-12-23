@@ -56,3 +56,4 @@ Reliability analysis prior to outcome analysis, with two trained independent obs
 - [Simulation scoring of diagnostic performance is objective with high inter-rater agreement](simulation-scoring-objectivity-icc.md) — related
 - [Procedure duration does not differ significantly between neonatologists and medical students in simulated preterm airway endoscopy](no-duration-difference-experts-students-endoscopy.md) — related
 - [Blinded dual-rater scoring of assessments showed excellent inter-rater consistency (ICC = 0.938)](dual-rater-scoring-icc-0938.md) — related
+- The study's simulation-based assessment scales showed strong inter-rater reliability (kappa 0.977 pre, 0.952 post) — related

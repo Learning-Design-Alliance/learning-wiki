@@ -49,3 +49,4 @@ Controlled trial of 95 medical students in a VR brain-death examination course, 
 - [Low baseline hand disinfection in audiovisual-only VR may reflect impoverished sensory cues rather than true noncompliance](low-baseline-hygiene-impoverished-vr-cues.md) — a narrower finding that bears on this claim
 - [Glove use was not significantly affected by the olfactory intervention](olfactory-cue-no-effect-glove-use.md) — related
 - [The olfactory cue increased postcontact (final) hand disinfection but not initial disinfection](olfactory-cue-selective-postcontact-disinfection.md) — related
+- [Medical students given realistic virtual hands put on gloves more often in a VR skin cancer screening than students given green hands, while hand disinfection and door closing do not differ significantly](realistic-virtual-hands-more-glove-use-vr-skin-cancer-screening.md) — related

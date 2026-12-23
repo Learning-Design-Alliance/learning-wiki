@@ -57,3 +57,4 @@ Semi-experimental two-group comparison of 168 tenth-grade students (84 experimen
 - [Experimental-group students scored higher on creative thinking skill posttest than control-group students (mean 67.84 vs 58.8)](treffinger-rme-higher-creative-thinking-posttest.md) — related
 - [Immersive VR instruction produces significantly higher creative thinking disposition than non-VR instruction in 11th-grade chemistry students](vr-raises-creative-thinking-disposition-chemistry.md) — related
 - [Students taught with QR-supported PBL produced higher expert-rated creative performance on an individual task](pbl-qr-codes-raised-creative-performance.md) — related
+- [Creativity and innovation showed no statistically significant difference between hybrid-PBL and conventional instruction at posttest or in gains](hybrid-pbl-creativity-non-significant.md) — related

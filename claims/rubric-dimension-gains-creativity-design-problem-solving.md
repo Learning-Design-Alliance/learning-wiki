@@ -77,3 +77,4 @@ Null results for two rubric dimensions in the same historical-cohort comparison:
 - [GPT feedback in VR markedly improved problem-solving and critical thinking but had limited impact on creativity](gpt-feedback-hots-problem-solving-critical-thinking-limited-creativity.md) — reports the opposite
 - [Generative AI use shows divergent effects on creativity: weakened creative writing but increased creative problem-solving and idea quality](generative-ai-creativity-divergent-effects.md) — a broader claim this one bears on
 - [On a post-intervention self-report survey, students in QIMS inquiry-based classes rated their self-directed learning and creative thinking higher than students in a non-QIMS class](qims-lessons-increase-self-directed-learning-creative-thinking.md) — related
+- [No significant improvement in problem-solving ability was observed from the gamified immersive intervention](no-significant-problem-solving-improvement.md) — reports the opposite

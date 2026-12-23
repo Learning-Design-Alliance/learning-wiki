@@ -72,3 +72,6 @@ Same 5000-resample bootstrap analysis. The indirect path through basic psycholog
 - [Teacher support indirectly relates to psychological well-being through the chain basic psychological needs → learning motivation, with a small supplementary effect](chain-mediation-teacher-support-wellbeing.md) — related
 - [The effect of gamification on involvement and flow was mediated by specific positive emotions (interest, enthusiasm, inspiration, attentiveness)](positive-emotions-mediate-gamification-engagement.md) — related
 - [Basic psychological needs do not significantly mediate the effect of developmental feedback on learning engagement](no-significant-bpn-mediation-feedback-engagement.md) — related
+- [Perceived competence statistically accounted for part of the association between AI-supported teaching and student engagement](competence-mediation-ai-teaching-engagement.md) — related
+- [Perceived autonomy did not significantly mediate the AI-supported teaching–engagement association in this structured vocational context](autonomy-mediation-non-significant-vocational.md) — related
+- [Learning engagement mediated the association between AIT and project practice performance, but the indirect pathway to final composite performance included zero](engagement-mediation-project-practice.md) — related

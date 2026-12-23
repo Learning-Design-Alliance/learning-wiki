@@ -192,6 +192,7 @@ A related developmental mechanism is **private speech**: children's habit of tal
 - [Multidisciplinary conceptual framework of child development, intercultural communication, and culturally sustaining pedagogy for robot-mediated interaction](../designs/multidisciplinary-framework-robot-mediated-interaction.md)
 - [Use group interaction, peer evaluation and shared productions in task-based grammar teaching](../strategies/group-interaction-peer-evaluation-task-based-grammar.md)
 - [Seven-task dynamic-norms intervention combining reading and writing tasks to scaffold parents' internalization of sportspersonship norms](../strategies/seven-task-dynamic-norms-intervention.md)
+- [Run interactive workshops integrating co-assessment, peer-assessment, and self-assessment with collaborative problem-solving](../strategies/interactive-workshops-multiaspect-assessment-strategy.md)
 
 ## Key Sources
 - Vygotsky, L. S. (1978). *Mind in society: The development of higher psychological processes*. Harvard University Press.

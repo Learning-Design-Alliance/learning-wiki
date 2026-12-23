@@ -55,3 +55,4 @@ Narrative review of the mathematical cognition literature, citing LeFevre et al.
 - [The quality of retrieval errors changed over the year: operand errors increased while operation and operand-repetition errors nearly disappeared, and errors shifted toward the multiplication odd-even pattern](retrieval-error-quality-shift-multiplication.md) — related
 - [Linguistic and numerical complexity may draw on shared working memory resources, producing overadditive difficulty](shared-working-memory-overadditive-wp-difficulty.md) — related
 - [Chunking effects arise during complex physics problem solving, with solution stages matching model-predicted chunks](physics-circuit-diagram-chunk-stages.md) — related
+- [Differences linked to math anxiety appear in complex arithmetic, not in overlearned single-digit addition and multiplication, the review reports](math-anxiety-complexity-effect-complex-arithmetic.md) — a narrower finding that bears on this claim

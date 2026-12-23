@@ -71,3 +71,4 @@ Questionnaire evaluation within the field test, using six Likert-scale usability
 - [Students rated the graphical vector field tool as intuitive and user-friendly, with a usability and design scale mean of 0.76 (N = 125)](vector-field-tool-high-usability-ratings.md) — related
 - [Teachers reported the game elicited graph reflections rarely surfacing in traditional lessons and expressed interest in adopting it](missionmotion-teacher-feedback.md) — related
 - [First-year students evaluated the DETerminator learning experience positively, with interest in learning mathematics averaging 3.64 and enjoyment of mathematics 3.26 on a 5-point scale](determinant-gbl-student-attitudes-questionnaire.md) — related
+- [Teachers rate the usability of a UDL-based design chatbot as moderate, highest for usefulness and lowest for reliability and security](udl-chatbot-usability-rated-moderate-highest-usefulness-lowest-reliability-security.md) — related

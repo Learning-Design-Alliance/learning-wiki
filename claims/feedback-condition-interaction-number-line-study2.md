@@ -56,3 +56,5 @@ Study 2 randomly assigned 51 fifth graders to the game intervention or to 30 tri
 - [Both numerical training conditions improve magnitude processing more than a story-understanding control condition](numerical-magnitude-training-beats-control.md) — related
 - [Recall of exact fractions and filler information did not change, providing discriminant validity for the magnitude-knowledge interpretation](recall-discriminant-validity-exact-filler.md) — related
 - [App training produced significant pre/post gains in number line estimation in both experimental groups while the control group's mean slightly decreased](app-training-number-line-estimation-gains.md) — related
+- [Number-line estimation training with trial-by-trial feedback reduces preschoolers' percentage of absolute error more than regular preschool instruction alone](number-line-training-reduces-pae-preschoolers.md) — related
+- [Number-line training gains in estimation accuracy are specific to the experimental group, whose PAE fell about 32% while controls remained stable](pae-reduction-experimental-only.md) — possibly the same claim (merge candidate)

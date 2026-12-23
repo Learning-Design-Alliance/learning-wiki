@@ -65,6 +65,7 @@ Unaddressed abusive language signals tacit acceptance, degrades psychological sa
 - [Restorative Practices](restorative-practices.md) — the follow-up framework that turns incidents into repair rather than punishment
 - [Bystander Intervention Training](bystander_intervention_training.md) — extends the strategy from teacher-only to community-owned enforcement
 - [Instructors decide whether to intervene in tense small-group moments by weighing whether the escape hatch reopens or squelches discussion](instructor-facilitation-of-escape-hatch-moments.md)
+- [Teach parents and teachers about cognitive biases so they can create perspective-checking moments for children](teach-parents-teachers-bias-to-prompt-childrens-perspective-checks.md)
 
 ## Examples
 - **Teaching Tolerance / Learning for Justice** ([learningforjustice.org](https://www.learningforjustice.org)) publishes "Speak Up at School" protocols giving teachers scripted responses to biased language, distinguishing interrupt–question–educate–echo moves.

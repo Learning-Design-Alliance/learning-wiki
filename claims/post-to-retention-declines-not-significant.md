@@ -66,3 +66,4 @@ McNemar tests comparing post-test and retention-test benchmark attainment in the
 - [BSE skill scores converged between AIAS and SPS groups at one-month follow-up](aias-sps-skill-convergence-one-month.md) — related
 - [At one-month follow-up, 82.4% of participants reported performing BSE with no significant difference between groups](82-percent-performed-bse-at-follow-up.md) — related
 - [BSE knowledge rose after both AI-assisted and standardized-patient training and stayed higher at one month](both-interventions-sustained-bse-knowledge-gains.md) — related
+- [The advantage of BL-BOPPPS training over traditional training in electric operating bed skill and self-efficacy was still present three months later, slightly smaller](bl-boppps-gains-retained-three-months.md) — related

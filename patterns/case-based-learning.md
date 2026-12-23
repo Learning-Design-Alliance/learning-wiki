@@ -37,7 +37,7 @@ sources:
 # Case-Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 108 claims (61 for, 45 mixed, 2 against) · 83 studies (47 causal, 15 quant-synthesis, 9 review, 5 design, 3 associational, 3 qualitative, 1 theoretical), `q1`–`q4` · 25 of 83 report an effect size · 102 claims rest on one study
+> **Evidence** · 110 claims (62 for, 46 mixed, 2 against) · 84 studies (48 causal, 15 quant-synthesis, 9 review, 5 design, 3 associational, 3 qualitative, 1 theoretical), `q1`–`q4` · 25 of 84 report an effect size · 104 claims rest on one study
 
 ## Description and scope
 
@@ -185,6 +185,8 @@ Claims this page cited before it was rewritten as a conditional model. Both clai
 - [BOPPPS-CBL training yields significantly higher total and ECG-interpretation (application) scores than LBL one week after training](../claims/boppps-cbl-higher-total-application-scores-post-training.md) [+W] — attached 2026-12-11 from Wen H et al. (2023), which proposed "BOPPPS-CBL lesson structure for ECG teaching: staged session carrying real clinical cases through student-led discussion"; tests this page's relationship.
 - [BOPPPS-CBL retention advantage at six months: higher total and application scores than LBL, while the LBL group's application score showed no significant gain over baseline](../claims/boppps-cbl-retention-advantage-six-months.md) [+W] — attached 2026-12-11 from Wen H et al. (2023), which proposed "BOPPPS-CBL lesson structure for ECG teaching: staged session carrying real clinical cases through student-led discussion"; tests this page's relationship.
 - [Midwifery students taught benign breast disease through real cases scored higher than a lecture-taught class section on medium and hard questions after baseline adjustment, while the result for easy recall questions is reported inconsistently](../claims/cbl-advantage-higher-order-bloom-questions-midwifery.md) [~W] — attached 2026-12-23 from Sareh Dashti et al. (2026), which proposed "Facilitated real-case session pattern: case presentation, individual reflection, group discussion, instructor-led debriefing, linkage to theory"; tests this page's relationship.
+- [Case-based otolaryngology teaching that integrates ideological and political education shows no significant difference from lectures in final theory exam or total course scores](../claims/case-based-ideological-education-otolaryngology-exam-scores-null.md) [~W] — attached 2026-12-23 from Shen Y et al. (2025), which proposed "Clinical case lesson that carries professional values content"; tests this page's relationship.
+- [A medical class taught otolaryngology with cases integrating ideological and political content had higher process evaluation scores than a class taught by lecture](../claims/case-based-ideological-education-otolaryngology-process-scores.md) [+W] — attached 2026-12-23 from Shen Y et al. (2025), which proposed "Clinical case lesson that carries professional values content".
 
 ## Illustrative design instance and observation record
 

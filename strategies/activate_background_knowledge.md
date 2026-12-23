@@ -87,6 +87,7 @@ New learning is stored in relation to existing knowledge structures; when releva
 - [Instructors can facilitate activation and sharing of known shared resources when students do not spontaneously activate them](facilitate-activation-of-shared-resources.md)
 - [Integrative reconciliation closing activities to strengthen cognitive structure](integrative-reconciliation-closing-activities.md)
 - [Activate prior knowledge with open-ended questions, discussion, and predictions](open-ended-questions-prior-knowledge-science.md)
+- [Cognitively guided physics lesson with an advance organiser](cognitively-guided-physics-lesson-advance-organiser.md)
 
 ## Examples
 - **KWL charts ([Ogle, 1986](https://doi.org/10.1598/rt.39.6.11))** — Learners record what they *Know*, what they *Want* to know, and later what they *Learned*; widely used in reading instruction to structure activation before and reflection after a text.

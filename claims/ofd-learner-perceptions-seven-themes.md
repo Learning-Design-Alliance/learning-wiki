@@ -61,3 +61,4 @@ Qualitative semi-structured interviews with four OFD participants (S1–S4), ana
 - [In interviews, students said PBL gave them skills for their thesis projects, more autonomy and independence, and more respect and status](pbl-thesis-skills-autonomy-dignity-interviews.md) — related
 - [Students and teachers reported improved autonomous learning, participation, and peer interaction in interviews after the integrated course](wfc-boppps-interviews-autonomous-learning.md) — related
 - [EFL learners report positive attitudes toward chatbot-assisted vocabulary learning, citing autonomy, motivation, and reduced boredom](efl-learner-attitudes-chatbot-vocabulary.md) — related
+- [Teachers reported implementation difficulties alongside perceived gains in confidence, classroom organization, and student vocabulary and comprehension](golden-triangle-teacher-perceptions.md) — related

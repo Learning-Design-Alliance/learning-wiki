@@ -57,3 +57,4 @@ Application of the MCSA pipeline (optimal matching plus Ward's clustering) to 24
 - [Module analysis of FCI responses identified 13 student subgroups, with three normative groups differing in accuracy (77%, 73%, 53%) and in conceptual coherence](module-analysis-13-student-groups-fci.md) — related
 - [K-means cluster analysis of 66 research-based physics activities from eleven curricula yields three design clusters](three-clusters-physics-activities-kmeans.md) — related
 - [Small groups of three or four students were perceived as optimal for collaboration because of the level of responsibility felt](small-group-size-three-or-four-responsibility.md) — related
+- [Four decision-trajectory profiles differ in their association with analytical problem-solving success](trajectory-profiles-associated-with-problem-solving-success.md) — related

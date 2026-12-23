@@ -57,3 +57,4 @@ Thai-version UEQ administered post-training to the 20 residents; results were be
 - [Against the UEQ benchmark, attractiveness, novelty, perspicuity, and stimulation scored excellent and dependability and efficiency scored good](esnpnsd-ueq-benchmark-comparison.md) — related
 - [Nursing students rated the ESNPNSD positively on all six UEQ dimensions](esnpnsd-positive-ueq-scores-all-dimensions.md) — related
 - [The PediAppRREST app received positive usability evaluations across all six UEQ scales in a simulation pilot with pediatric residents](pediaprrrest-positive-usability-ueq-pilot.md) — related
+- [User experience ratings of an English learning app prototype were slightly higher after redesign on all six UEQ dimensions, most of all novelty (1.55 to 1.90)](ueq-dimensions-enhanced-average-1-92.md) — related

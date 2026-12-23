@@ -65,4 +65,5 @@ Table 2 row for easy questions: bootstrap B = 0.32, p = 0.003, 95% CI 0.051–2.
 Problems in the article itself, found on checking this page against it: Table 2 cannot be right: the total-score coefficient B = 1.00 lies outside its own CI (1.38-5.81), the easy-question row pairs bootstrap p = 0.003 with group-effect p = 0.747 and partial eta squared 0.335, and observed power is about 0.05 for effects reported at p = 0.001-0.026.
 
 ## Related Claims
--
+- [No significant CBL-control difference on two examination items (easy and hard detection-knowledge questions)](cbl-null-items-q3-q5-no-difference.md) — related
+- [Literature students' lower-order outcomes such as factual recall rose from pre-test to post-test, while higher-order analytical skills showed minimal growth, in the control group receiving traditional lectures](lecture-gains-limited-lower-order-outcomes.md) — related

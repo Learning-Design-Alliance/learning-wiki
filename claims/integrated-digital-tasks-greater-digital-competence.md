@@ -47,3 +47,4 @@ Problems in the article itself, found on checking this page against it: Not retr
 ## Related Claims
 - [Of three digital-competence components, integrated collaborative digital tasks showed the largest advantage over conventional tasks in students' operational use of digital tools](strongest-effects-independent-purposeful-digital-tool-use.md) — related
 - [Kazakhstani master's students' self-reported digital competence rose across all dimensions (η2 = 0.46) after a 14-week technology-enhanced educational model, most in content creation and problem-solving](quasi-experimental-dc-gains-eta2-046.md) — related
+- [Rural teachers' self-rated digital and instructional competence rose more in a course with coaching and between-session tasks than in conventional training with the same content](coached-cpd-self-rated-teacher-competence-gain-vs-conventional-training.md) — related

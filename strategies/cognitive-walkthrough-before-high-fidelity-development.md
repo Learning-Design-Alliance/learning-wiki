@@ -46,6 +46,8 @@ The article recommends evaluating interface design at an early stage of developm
 
 - [Use combined cognitive walkthrough and heuristic evaluation to locate and diagnose cyberlearning usability problems](combined-walkthrough-heuristic-evaluation-strategy.md)
 - [Use heuristic evaluation by multiple independent experts to quickly identify and prioritize interface problems in computer-mediated health education programs](heuristic-evaluation-iterative-health-education-design.md)
+- [Combine a cognitive walkthrough with usability questionnaires before redesigning an AI learning assistant](cognitive-walkthrough-plus-usability-questionnaires-before-redesigning-ai-learning-assistant.md)
+- [Test a learning platform prototype with the same users in two rounds, then with experts](two-iteration-usability-evaluation-of-learning-platform-prototypes.md)
 
 ## Examples
 -

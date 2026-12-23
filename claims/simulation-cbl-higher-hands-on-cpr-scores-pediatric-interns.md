@@ -47,3 +47,4 @@ Randomized controlled pilot study of 100 pediatric interns at an academic teachi
 ## Related Claims
 - [Situational simulation with CBL produces higher bag-valve-mask ventilation skill scores than traditional teaching in pediatric interns](simulation-cbl-higher-bag-valve-mask-ventilation-scores.md) — related
 - [PBL significantly improves clinical skill scores compared with lecture-based learning in medical education](pbl-improves-clinical-skill-scores-versus-lbl.md) — related
+- [Self-reported learning burden did not differ significantly between interns taught CPR by case-based scenario simulation and lecture-based peers](case-scenario-simulation-no-extra-learning-burden.md) — related

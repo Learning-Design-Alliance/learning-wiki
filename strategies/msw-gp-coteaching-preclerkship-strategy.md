@@ -50,6 +50,7 @@ The article recommends pairing an MSW with a GP so students encounter both clini
 ## Related Strategies
 
 - [Orient PHC-based supervisors to the skills laboratory program before hosting preclinical students for early clinical experiences.](orient-phc-supervisors-to-skills-lab-standards.md)
+- [Pair medical students with cancer survivors as co-educators to scale school cancer education programs](student-survivor-co-educator-model.md)
 
 ## Examples
 -

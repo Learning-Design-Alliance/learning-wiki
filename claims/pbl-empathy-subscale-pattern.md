@@ -56,3 +56,4 @@ Sub-scale paired t-tests in the same pre/post study of 45 students; Table 1 prin
 - [Perspective taking, empathic concern, and personal distress did not change significantly after simulation problem-based learning](no-significant-empathy-subscale-change-after-spbl.md) — a broader claim this one bears on
 - [Biofeedback training improved the more sophisticated MAIA sub-abilities (Not Distracting, Attention regulation, Emotional awareness, Self-regulation) but not precursor sub-abilities such as Noticing and Body listening](bf-maia-subscale-differential-improvement.md) — related
 - [SEE Learning improved perspective-taking, empathic concern, self-compassion, and intrinsic prosocial motivation relative to wait-list control](see-learning-improved-empathy-self-compassion-prosocial-motivation.md) — related
+- The two systemic-technique groups differed in self-reported empathic concern and personal distress before adjustment — related

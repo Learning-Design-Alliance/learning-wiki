@@ -70,3 +70,5 @@ The same ANOVA found no significant difference in wordiness of recorded ideas ac
 - [Paste-only note-taking recorded more total words, more ideas, and wordier key ideas than the other tools](paste-increased-note-quantity-and-wordiness.md) — related
 - [Paste-only note-taking was the most learning-efficient tool in the study](paste-most-learning-efficient-note-tool.md) — related
 - [Typing took significantly longer than pasting as a note-taking method](typing-slower-than-pasting-time-on-task.md) — related
+- [Allowing copy-paste in an online note-taking tool is associated with greater forgetting on free-response questions over one week](copy-paste-notes-greater-one-week-free-response-forgetting.md) — related
+- [Learners using a note-taking tool with copy-paste record more words and more verbatim text than learners on paper or in the same tool without paste](copy-paste-notes-longer-more-verbatim.md) — related

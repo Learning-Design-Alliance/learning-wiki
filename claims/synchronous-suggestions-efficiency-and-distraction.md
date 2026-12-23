@@ -86,3 +86,4 @@ Interview data from the same user study showed synchronous pop-up suggestions di
 - [Focus group participants identified attention switches and cognitive overload from caption designs as key disruptions, with needs depending on situation and learner](focus-group-caption-disruption-requirements.md) — related
 - [Digital reading introduces disorientation and cognitive overload that can hinder comprehension relative to paper reading](digital-reading-disorientation-cognitive-overload.md) — related
 - [Learners report that familiarity with the digital self motivates exploration but can also trigger social discomfort](digital-self-familiarity-motivation-discomfort.md) — related
+- [Interviewed students said that writing prompts for an AI co-writer shifted their effort from grammar to strategy and required clear thinking](students-report-prompting-ai-cowriter-shifts-effort-grammar-to-strategy.md) — related

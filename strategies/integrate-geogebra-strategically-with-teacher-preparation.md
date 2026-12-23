@@ -52,6 +52,7 @@ The article recommends that GeoGebra® be integrated "strategically into mathema
 - [Use dynamic mathematics software with guided discovery for math topics students find difficult](dynamic-software-guided-discovery-difficult-topics.md)
 - [Prepare GSP activities beyond geometry and train teachers in dynamic geometry pedagogy](gsp-teacher-training-and-extension-strategy.md)
 - [Use GeoGebra-supported pair work with teacher-as-facilitator scaffolding in circle lessons](geogebra-pairwork-facilitator-strategy.md)
+- [Adopt dynamic visualization tools like GeoGebra for parabolic and algebraic topics with teacher training, learner-centered group work, and adequate ICT facilities](integrate-geogebra-dynamic-visualization-mathematics-strategy.md)
 
 ## Examples
 -

@@ -81,3 +81,4 @@ The review attributes to Makransky et al. (2025) that a chatbot prompting studen
 - [Chatbot users transition from a 'Chatbot as Machine' mental model to 'Chatbot as Human' after initial prompts](chatbot-mental-model-shift-machine-to-human.md) — related
 - [Intelligent tutoring systems show generally positive effects on learning, whereas naive chatbots delivering pre-digested answers limit reflection and critical engagement](pedagogically-aligned-ai-enhances-outcomes.md) — related
 - [Structured CRISPE-framework prompts elicited more complete and in-depth ChatGPT answers than free-style unstructured prompts](crispe-prompts-beat-freestyle.md) — related
+- [The cognitive pause mechanism was observed to encourage reflection: students discussed alternative solutions and reconsidered previous answers rather than responding impulsively](cognitive-pause-encourages-reflection-observation.md) — a narrower finding that bears on this claim

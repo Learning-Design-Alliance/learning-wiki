@@ -32,7 +32,7 @@ Generative processing means learners actively construct connections between new 
 
 ## Subclaims
 
-`q4 i2` Prompting learners to self-explain — a canonical generative strategy that forces selecting, organizing, and integrating information — produces a moderate learning benefit over passive study or problem-solving without such prompts, across a wide range of instructional conditions. [→ Bisra et al. 2018](#bisra-et-al-2018)
+`q4 i2` Prompting learners to self-explain — a generative strategy in which learners produce inferences about causal connections or conceptual relationships — produces a moderate learning benefit over passive study or problem-solving without such prompts, across a wide range of instructional conditions. [→ Bisra et al. 2018](#bisra-et-al-2018)
 
 `q4 i2` Across 69 effect sizes from 64 research reports meeting inclusion criteria, participants who received self-explanation prompts while studying or solving problems showed better learning outcomes, with a random-effects weighted mean g = .55. [→ Bisra 2018](#bisra-et-al-2018)
 

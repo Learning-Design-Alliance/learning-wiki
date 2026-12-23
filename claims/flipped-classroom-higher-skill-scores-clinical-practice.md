@@ -55,3 +55,4 @@ Meta-analysis of 10 studies evaluating practical skills (898 participants, 449 p
 - [The flipped classroom has two components: direct video instruction outside class and active face-to-face learning inside class](flipped-classroom-two-components.md) — related
 - [Flipped classroom significantly improves Chinese nursing students' skill scores compared to lecture-based learning](fc-improves-skill-scores-china.md) — related
 - [Flipped classroom learning is associated with significantly higher examination scores than lecture-based learning in higher education (pooled SMD 0.468)](fc-better-examination-scores-than-lb.md) — related
+- [Plant taxonomy students in a smart-platform-supported flipped classroom scored higher on the practical exam than the previous year's lecture cohort (d = 0.50), a larger difference than on the theory exam](flipped-classroom-practical-exam-advantage-plant-taxonomy.md) — related

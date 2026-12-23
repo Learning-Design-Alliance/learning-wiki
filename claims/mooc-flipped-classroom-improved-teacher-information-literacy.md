@@ -81,3 +81,4 @@ Wilcoxon signed rank test on paired pretest and posttest scores of the 810 teach
 - [Age and teaching experience relate to small differences in teachers' digital competence](age-seniority-small-effect-digital-competence.md) — related
 - [A six-week MOOC-based flipped learning course produced no significant change in students' self-efficacy or self-regulated learning](mbfl-no-change-se-srl.md) — related
 - [Students in a MOOC-based flipped classroom achieved significantly higher post-test scores than students in a traditional classroom in an undergraduate inorganic chemistry course](mbfl-higher-posttest-than-traditional-classroom.md) — related
+- [Primary teachers in all three UGELs of Lambayeque rated their information and digital literacy higher after Flipped Classroom MOOC training than before it (no control group)](flipped-classroom-mooc-improved-teacher-information-literacy.md) — possibly the same claim (merge candidate)

@@ -60,3 +60,4 @@ Chi-square tests across four role groups (127 replacement-tool, 59 enhancement-t
 - [Human–GenAI collaborative interactions show promise for supporting metacognition and sociometacognition, based on an exploratory expert case study](genai-collaboration-supports-metacognition-feasibility.md) — related
 - [Learners supported by ChatGPT, a human expert, checklist tools, or no support show no significant difference in post-task intrinsic motivation](genai-support-no-intrinsic-motivation-difference.md) — related
 - [Checklist tool use significantly increases Evaluation processes, an effect not observed in the ChatGPT and human-expert groups](checklist-tools-increase-evaluation-processes.md) — related
+- [Metacognitively trained AI users generated a substantially larger proportion of higher-order prompts than placebo-trained AI users](metacognitive-training-higher-order-prompts-logs.md) — related

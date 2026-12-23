@@ -49,3 +49,4 @@ A null relative-weight result for competence in predicting engagement, the sole 
 - [Competence need satisfaction is the strongest psychological-need predictor of students' self-determined motivation types](competence-strongest-need-predictor-student-motivation.md) — related
 - [Competence is the strongest independent psychological predictor of AI literacy performance, followed by autonomy; relatedness has no significant independent effect](competence-strongest-predictor-relatedness-null.md) — related
 - [In agentic AI-supported online learning, perceived autonomy, competence, and relatedness are each positively associated with learning motivation](sdt-needs-positive-learning-motivation-agentic-ai.md) — related
+- [Basic psychological need satisfaction predicted intrinsic motivation in AI-mediated vocabulary learning, with competence the strongest predictor](sdt-needs-predict-intrinsic-motivation-ai-vocabulary.md) — related

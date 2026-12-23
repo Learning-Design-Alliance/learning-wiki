@@ -58,3 +58,5 @@ Study 1 discussion of the engagement response surface (N = 643): when the peer-t
 - [Dynamic visualizations compensate vocational-school students with low general reasoning when learning with analogies](dynamic-visualizations-compensate-low-general-reasoning-vs-students.md) — related
 - [Self-concept and global value interact synergistically and positively in predicting achievement, effort, and teacher-rated engagement](synergistic-self-concept-global-value-interaction.md) — related
 - [MU students experienced tutor absence as most detrimental in the junior years, with group learning compensating for the tutor's absence in the clinical years](tutor-absence-junior-years-most-detrimental.md) — related
+- [Children reporting low relatedness to more of their social partners (parents, teachers, peers) show lower classroom engagement](low-relatedness-to-more-partners-lower-engagement.md) — related
+- [Children with low relatedness to teachers are less engaged than children high with all partners, even when close to parents and peers](low-teacher-relatedness-not-offset-by-parents-and-peers.md) — related

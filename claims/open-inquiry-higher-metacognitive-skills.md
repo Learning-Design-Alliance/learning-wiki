@@ -56,3 +56,5 @@ Quasi-experimental equivalent post-test only control group study of 60 eleventh-
 - [Structured inquiry improves students' analyzing competence more than conventional teaching](structured-inquiry-improves-analyzing-competence.md) — related
 - [Eighth-graders in classes using metacognitive questioning scored higher on a post-intervention biology test than those in conventional classes](metacognitive-questioning-biology-comprehension-gains.md) — related
 - [Grade 10 biology students taught with the INSPIRE learning model had higher posttest problem-solving scores than students taught with discovery learning or guided inquiry (p < 0.05)](inspire-higher-problem-solving-posttest.md) — related
+- [GIEB students rated their own metacognitive self-regulation significantly higher after instruction than the traditional-lecture group, adjusting for pretest](gieb-greater-msr-gains.md) — related
+- [GIEB students showed significantly greater improvement in physics achievement than traditional-lecture students receiving oral metacognitive strategy instruction](gieb-greater-physics-achievement-gains.md) — related

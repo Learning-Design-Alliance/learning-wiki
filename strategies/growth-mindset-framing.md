@@ -69,6 +69,7 @@ Mindset framing works as a small but real motivational lever: brief intervention
 - [School-based interventions promoting growth math mindset and academic grit](school-based-growth-mindset-grit-interventions.md)
 - [Top up intelligence interventions with process feedback when students receive grades](process-feedback-top-up-strategy.md)
 - [Infuse mindset messages into mathematics content rather than delivering mindset interventions separately from subject teaching](infuse-mindset-messages-into-math-content.md)
+- [Design dimension-specific mindset interventions rather than generic growth-mindset messaging](dimension-specific-mindset-intervention-strategy.md)
 
 ## Examples
 - **National Study of Learning Mindsets ([Yeager et al., 2019](https://doi.org/10.1038/s41586-019-1466-y))** — A preregistered, nationally representative experiment in 65 US high schools; a 25-minute online module framing ability as malleable raised GPA among lower-achieving students ([https://mindsetscholarsnetwork.org](https://mindsetscholarsnetwork.org)).

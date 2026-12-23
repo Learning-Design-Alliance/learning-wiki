@@ -63,3 +63,4 @@ In the same assessor-blinded randomized trial, the OSCE comparison favored the e
 - [Residents in the integrated MES and DOPS programme scored higher on the 100-point practical examination than residents receiving traditional apprenticeship training](mes-dops-programme-higher-practical-examination-score.md) — related
 - [RTCi students scored significantly higher on the OSCE clinical skills examination than OSBC students](rtci-higher-osce-scores-than-osbc.md) — related
 - [Eight-year medical program students taught with RTCi had a significantly higher on-schedule graduation rate than those taught with OSBC](rtci-higher-on-schedule-graduation-than-osbc.md) — related
+- [The reform cohort achieved significantly higher graduation skills exam scores in all six components, with the largest differences in emergency nursing and surgical skills](graduation-skills-exam-higher-all-components-reform-cohort.md) — related

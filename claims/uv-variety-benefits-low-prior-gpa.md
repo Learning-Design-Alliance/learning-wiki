@@ -53,3 +53,4 @@ In the dummy-coded replication analyses comparing effect sizes with prior biolog
 - [Among students with low performance expectations, self-first variety (a self-focused essay followed by other-focused letters) produced higher grades than other-first variety](uv-self-first-variety-low-expectations.md) — related
 - [Timing of a single UV essay is moderated by prior performance: early UV essays help low performers, late UV essays help high performers](uv-timing-moderated-by-prior-gpa.md) — related
 - [The utility-value intervention was most effective for students with the lowest prior GPAs, but moderation by low performance expectations was not replicated](uv-intervention-most-effective-low-prior-gpa.md) — related
+- [Exploratory moderation indicated larger agentic gains among first-year students and larger cognitive gains among students with lower prior GPA](edubot-moderation-first-year-lower-gpa.md) — related

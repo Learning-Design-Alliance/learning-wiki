@@ -56,6 +56,7 @@ The article recommends matching SEL approaches to children's developmental stage
 - [Sequence SEL intervention content by developmental stage, targeting skills most salient to each grade or age that serve as building blocks for later complex skills](developmentally-sequenced-sel-skills.md)
 - [Tailor SEL assessment and intervention programmes to the cultural context of Arab communities in Israel](culturally-tailored-sel-arab-communities.md)
 - [Sequence ASD intervention design so that behavioral and emotional pattern understanding precedes skill development](sequential-behavioral-understanding-before-skill-development-asd.md)
+- [Context-responsive teacher recommendations: tailor supports to classroom conditions and learner needs, use deliberate peer-focused social strategies for autistic students, and embed students' intense interests to support engagement](context-responsive-teacher-inclusion-strategies.md)
 
 ## Examples
 -

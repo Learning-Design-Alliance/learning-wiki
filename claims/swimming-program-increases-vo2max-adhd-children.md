@@ -52,3 +52,4 @@ Cluster-randomized trial with 40 children with ADHD (20 per group) assessed pre 
 - [Swimming training reduces parent-rated internalizing behavior problems in children with ADHD](swimming-reduces-internalizing-behavior-adhd.md) — related
 - [Swimming training reduces error scores on the inhibition condition of the Hayling test in children with ADHD](swimming-reduces-hayling-part-b-error-scores.md) — related
 - [The physical activity group showed additional within-group gains in VO2 max beyond age-related increases, with no group × time interaction](vo2max-gains-pa-group-marginal.md) — related
+- [200-m freestyle performance improved in both groups over 10 weeks, with no significant group × time interaction attributable to the intervention](swim-performance-both-groups-no-interaction.md) — related

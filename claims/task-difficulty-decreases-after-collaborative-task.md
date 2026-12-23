@@ -53,3 +53,4 @@ Paired-sample t-test on 64 upper elementary students' situated self-reports acro
 - [Prior knowledge and intervention condition predict repeated cognitive load and interest measures: prior knowledge lowers effort and difficulty and raises interest and understanding, and prompting groups perceive tasks as more difficult](prior-knowledge-and-prompting-moderate-load-and-interest.md) — related
 - [Learners' self-reported cognitive load decreased after the group approach intervention, from 'quite difficult' to 'easy' ratings](group-approach-reduced-self-reported-cognitive-load.md) — related
 - [Perceived difficulty of physics showed the greatest pre-post shift in the interactive multimedia group](perceived-difficulty-greatest-shift-esa.md) — related
+- [Collaborative homework yielded higher perceived learning than individual homework for case-oriented tasks (d = 0.50)](collaborative-homework-perceived-learning-case.md) — related

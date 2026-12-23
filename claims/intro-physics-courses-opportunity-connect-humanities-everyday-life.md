@@ -52,3 +52,4 @@ The authors' interpretive statement (type e) from the introduction, grounded in 
 - [Students valued the open-ended generative task for connecting physics to real contexts but reported unfamiliarity with making assumptions](student-perceptions-of-generative-task.md) — related
 - [Students remained cautious about relying on GenAI throughout the creative process, citing imperfect outputs and perceived loss of ownership](student-cautions-genai-ownership-and-output-quality.md) — related
 - [Life-science students rarely think of or talk about physics in everyday life yet make a variety of connections to the real world](life-science-students-rarely-think-physics-but-connect.md) — related
+- Using the instructor's personal art humanizes the physics teacher on the first day of class — related

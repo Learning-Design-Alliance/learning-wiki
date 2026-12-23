@@ -57,3 +57,4 @@ Delayed-posttest administered eight weeks after the application to measure reten
 - [No significant difference between the experimental group's post-test and its 21-day retention test scores](poster-group-posttest-retention-no-difference.md) — related
 - [Knowledge retention after eight weeks does not differ between eModule and Wikipedia-like webpage learning](no-retention-difference-eight-weeks-emodule-vs-wiki.md) — related
 - [Retention of achievement after 2 weeks showed no difference for students learning with the application](place-value-app-two-week-retention-no-difference.md) — related
+- Digital storytelling did not produce a statistically significant vocabulary advantage over printed-story instruction, despite a higher adjusted mean — related

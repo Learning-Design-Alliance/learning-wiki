@@ -76,3 +76,4 @@ The review reports, citing included studies, that W-Pal lesson activity "decreas
 - [Lack of learning (wheel-spinning) is connected to negative student behaviors such as gaming and disengagement](wheel-spinning-linked-gaming-disengagement.md) — related
 - [Self- and teacher feedback in plenary class (Group 2) produced significant declines in cognitive, emotional, and total engagement](plenary-self-feedback-engagement-declines.md) — related
 - [SDL effectiveness depends on student engagement, time management, and cultural context, with observed group tensions and pacing problems](sdl-effectiveness-moderators-engagement-culture.md) — related
+- [Bonus-task participation in a gamified course fell across chapters when the tasks required moving to an external platform](bonus-task-participation-fell-with-external-platform-gamified-course.md) — related

@@ -53,3 +53,4 @@ Qualitative analysis of students' crossroads definitions in the TLS. The authors
 - [Interventions that prematurely curb learners' linguistic or conceptual use of incorrect ontologies might be detrimental to learners' progress](premature-ontology-correction-may-be-detrimental.md) — related
 - [The AQA GCSE exemplar statement that the Universe started from one place is a common misconception, since with no matter there could be no place to define](universe-started-from-one-place-misconception.md) — related
 - [Gravitational definitions of weight leave students with misconceptions about weight and weightlessness](gravitational-weight-definitions-mislead-students.md) — related
+- [Students taught the Big Bang with non-digital games scored higher on the topic than a non-randomised control group, with a large effect size (ηp2 = 0.17)](gbl-big-bang-topic-effect.md) — related

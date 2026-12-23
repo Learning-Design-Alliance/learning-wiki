@@ -59,3 +59,4 @@ Authors' stated limitations of the study: results reflect a specific simulated c
 - [Long-term effects of peer-teaching during medical school remain poorly understood due to short follow-up durations](peer-teaching-long-term-effects-unknown.md) — related
 - [The evidence for PBL plus skeletal simulation is preliminary: single-center, short-term, with unvalidated self-designed scales](pbl-skeletal-simulation-evidence-preliminary-limits.md) — a narrower finding that bears on this claim
 - [Evidence on IVR in health sciences education is limited from low- and middle-income countries, and few studies evaluate long-term retention or transfer to clinical practice](ivr-lmic-and-retention-transfer-evidence-gaps.md) — related
+- [Studies of evidence-based practice teaching rarely test whether learning lasts or whether patients benefit](ebp-teaching-studies-rarely-test-long-term-or-patient-outcomes.md) — related

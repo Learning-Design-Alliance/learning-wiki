@@ -49,3 +49,4 @@ Hand disinfection, not specifically taught in either arm, was added as a seconda
 - [Glove use was not significantly affected by the olfactory intervention](olfactory-cue-no-effect-glove-use.md) — related
 - [Student paramedics who followed blended learning made fewer PPE doffing errors, and faster doffing correlated with more errors](blended-peyton-fewer-doffing-errors.md) — related
 - [Video training produced significantly lower accuracy than VR and face-to-face training on four doffing steps](video-group-inferior-doffing-accuracy.md) — related
+- [Medical students given realistic virtual hands put on gloves more often in a VR skin cancer screening than students given green hands, while hand disinfection and door closing do not differ significantly](realistic-virtual-hands-more-glove-use-vr-skin-cancer-screening.md) — related

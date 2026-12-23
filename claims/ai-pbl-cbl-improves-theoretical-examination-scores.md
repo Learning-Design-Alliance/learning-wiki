@@ -65,3 +65,4 @@ Single-center RCT with 120 interns randomized 1:1 (n = 60 each) at the Affiliate
 - [AI-enabled supervised case-based teaching is associated with higher theory, technical-skill and clinical-reasoning domain scores than lecture-based learning](ai-supervised-case-teaching-higher-domain-scores.md) — related
 - [PBL-CBL-RISE integrated teaching raised post-internship theoretical knowledge scores significantly higher than traditional instruction in pharmacy interns](pbl-cbl-rise-higher-theoretical-scores-pharmacy-interns.md) — related
 - [Student satisfaction was generally higher in the AI-assisted 2024 class than in the 2023 lecture-based group](chatbot-cohort-higher-satisfaction.md) — related
+- [Emergency residents taught with the \"Script Killing\" method scored significantly higher on theoretical knowledge and practical skills examinations than those taught with traditional lectures](script-killing-higher-exam-scores-residents.md) — related

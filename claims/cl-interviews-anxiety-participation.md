@@ -58,3 +58,4 @@ Qualitative interviews conducted throughout the semester with experiment-class s
 - [Most students in the CL class held positive attitudes toward cooperative learning, including perceived listening gains](cl-questionnaire-positive-attitudes.md) — related
 - [The authors report that humorous instruction changed students' mood, encouraged oral participation and reduced hesitation in speaking English](humour-instruction-improves-classroom-mood-and-speaking-confidence.md) — related
 - [Cooperative learning significantly reduces foreign language writing anxiety compared with solitary writing](cooperative-writing-reduces-efl-writing-anxiety.md) — related
+- [Some EFL learners reported that Siri's availability outside class gave them low-stress, self-paced speaking practice, including for shy students](siri-autonomous-low-anxiety-speaking-practice.md) — related

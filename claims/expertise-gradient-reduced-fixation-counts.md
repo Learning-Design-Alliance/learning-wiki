@@ -52,3 +52,4 @@ The review reports this observational cadaveric interscalene block cohort study 
 - [Experts show fewer and longer fixations than residents during ECG interpretation, indicating more targeted visual search](experts-fewer-longer-fixations-ecg.md) — related
 - [Visual search time generally decreases with increasing levels of expertise in radiological image viewing, though some studies found no significant difference](search-time-decreases-with-expertise-radiology.md) — related
 - [Fixation count correlates with checklist-assisted procedural performance in cadaveric interscalene block (r=−0.60 steps, r=0.64 errors)](fixation-count-correlates-checklist-performance.md) — related
+- [Physicians made slightly fewer fixations on a second run with telemedical GUIs after a short training session, with no significance test reported (n=9)](eye-tracking-repeated-exposure-training-effect.md) — related

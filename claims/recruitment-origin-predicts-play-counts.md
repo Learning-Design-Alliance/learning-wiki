@@ -9,6 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2014
+source_checked: 2026-12-23
 sources:
   - id: andreas-lieberoth-2014
     resource: "https://doi.org/10.15346/hc.v1i2.11"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Play counts per active day differ significantly across the four registration origin groups, with Voluntary by talks and Forced by talks both differing significantly from Online/Media and Unknown, and from each other. [→ Andreas Lieberoth 2014](#andreas-lieberoth-2014)

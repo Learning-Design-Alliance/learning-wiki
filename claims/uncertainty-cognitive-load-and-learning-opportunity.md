@@ -68,3 +68,4 @@ Positive facet of the same theme: the article reports that “uncertainty was no
 - [Teachers perceived that making students feel stressed during simulations is nonbeneficial for developing nursing students' critical thinking, favouring exciting and fun learning opportunities.](stress-free-motivating-climate-ct-nursing-sbl.md) — related
 - [Low environment-change beliefs lead students to allocate cognitive resources to monitoring for breakdowns, creating extraneous load](low-environment-change-beliefs-extraneous-load.md) — related
 - [Subjective aversiveness of outcomes rises with difficulty only when potential motivation is high](aversive-appraisal-difficulty-expectancy-interaction.md) — related
+- [Students report higher test anxiety when tests seem difficult, are presented as consequential, or are of an unfamiliar kind](perceived-difficulty-evaluative-tests-higher-test-anxiety-meta.md) — related

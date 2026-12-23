@@ -58,3 +58,4 @@ Narrative review synthesis in the brief: asthma attacks are more likely triggere
 - [RJ implementation is associated with improved attendance, including lower chronic absenteeism relative to non-RJ schools](rj-implementation-associated-with-improved-attendance.md) — related
 - [An evaluation of the New York City community schools initiative found increased graduation rates, increased elementary and middle school mathematics achievement, and reductions in chronic absenteeism.](nyc-community-schools-evaluation-promising-results.md) — related
 - [The intervention is associated with lower chronic absenteeism but not with a statistically significant retention difference](synergistic-intervention-absenteeism-retention-vocational.md) — related
+- [Among New York community schools, offering a school-based health center was associated with lower high school chronic absenteeism](school-based-health-centers-lower-high-school-chronic-absenteeism.md) — related

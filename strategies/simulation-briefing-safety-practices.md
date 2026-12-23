@@ -53,6 +53,7 @@ The article describes concrete facilitator practices for establishing safety: po
 - [Integrate anxiety management and psychological-safety practices into simulation planning](anxiety-management-in-simulation-planning.md)
 - [Structured pre-simulation briefing, hands-on practice, and model-based debriefing sequence](briefing-practice-debriefing-sequence-sbl.md)
 - [Use a pre-brief that explicitly establishes psychological safety and equal voice before interprofessional peer feedback](pre-brief-psychological-safety-equal-voice.md)
+- [Create a facilitating testing environment and screen for test anxiety](educator-practices-facilitating-testing-environment.md)
 
 ## Examples
 -

@@ -53,3 +53,4 @@ Content analysis of the 50-message primary sample from open-ended AI access with
 - [Middle school students in GenAI-supported STEAM modules predominantly interact for STEAM knowledge/information retrieval, with minimal evaluation and reflection interactions](genai-steam-interactions-dominated-by-information-retrieval.md) — a narrower finding that bears on this claim
 - [Sustained interactive dialogue with generative AI over 14 weeks may catalyze rather than constrain learner agency, unlike shorter one-way automated feedback](sustained-ai-dialogue-catalyzes-agency.md) — related
 - [Collaborative and iterative GenAI use correlates with better learning outcomes than supplementary or passive use](collaborative-genai-use-better-outcomes.md) — related
+- [Only a minority of AI-enhanced students used AI strategically, and engagement profiles differed in project outcomes](ai-engagement-profiles-gradient-outcomes.md) — related

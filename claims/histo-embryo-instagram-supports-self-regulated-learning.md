@@ -54,4 +54,3 @@ Thematic analysis of open-ended survey responses and informal laboratory feedbac
 - [Adult learners perceive AI as supporting consolidation-phase comparison, knowledge reorganization, and transfer](ai-supports-consolidation-comparison-reorganization-transfer.md) — related
 - [Static quiz-based posts dominate engagement on an educational histology Instagram account, indicating a preference for active recall formats](histo-embryo-static-quiz-posts-dominate-engagement.md) — related
 - [Reinforcement learning through in-class revision and an excursion benefited Class 1, indicating longer programs are needed for consolidation](reinforcement-learning-consolidates-einsteinian-concepts.md) — related
-- [Medical students perceive AI as supporting clinical knowledge development through rapid access to updated information and conceptual integration](ai-supports-clinical-knowledge-development-perceived.md) — related

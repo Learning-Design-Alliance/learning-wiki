@@ -48,3 +48,4 @@ Quasi-experiment in which 76 pre-service teachers were randomly divided into two
 ## Related Claims
 - [Pre-service teachers who used a design thinking approach in a makerspace rated their design thinking higher than those who used a traditional design approach](dt-makerspace-design-thinking-skills.md) — related
 - [Early-stage IDC growth shows simplification, linearity, and dogmatism, with focal points shifting from format to content to technology across rounds](novice-idc-growth-simplification-linearity-dogmatism.md) — related
+- [Rubric assessment showed a significantly higher proportion of advanced digital research products in the experimental group than in the control group (Cramer's V = .38)](advanced-digital-research-products-rubric-group-difference.md) — related

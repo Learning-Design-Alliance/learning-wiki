@@ -50,3 +50,4 @@ Narrative review attribution, not this review's own synthesis: the review report
 - [GenAI shows a dual-mechanism profile: meta-analytic learning benefits coexist with dependence-related costs to critical thinking](genai-dual-mechanism-amplifier-substitute.md) — related
 - [Intelligent tutoring systems with dynamic student modeling increase learning gains over regular instruction](its-dynamic-modeling-effective.md) — related
 - [KERMIT observes students' actions and adapts to their knowledge and learning abilities](kermit-adapts-to-student-actions.md) — a narrower finding that bears on this claim
+- [AI-enabled assessment and AI-assisted instruction show positive average effects on language learning that vary with design, duration and learners, a narrative review reports](ai-enabled-language-assessment-positive-average-effect-varies.md) — related

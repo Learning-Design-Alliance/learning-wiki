@@ -55,3 +55,4 @@ Pre/post calculus transfer assessment in General Physics II; Table 1 shows women
 - [Students' physics self-efficacy decreases significantly over a semester of Modeling Instruction introductory physics](mi-course-physics-self-efficacy-decrease.md) — related
 - [Calculus proficiency and calculus self-efficacy are inversely correlated for women but not for men](gender-modulated-calculus-proficiency-selfefficacy-correlation.md) — related
 - [Women display larger gains than men on applied calculus questions across a calculus-emphasized introductory physics semester](women-larger-applied-calculus-gains-em-physics.md) — possibly the same claim (merge candidate)
+- [With generative AI in active learning, writing gains were larger among women than men, while under textbook instruction only men gained significantly](genai-active-learning-writing-gains-by-gender-pakistan.md) — related

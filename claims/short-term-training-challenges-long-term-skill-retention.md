@@ -80,3 +80,4 @@ This is the protocol's discussion-section synthesis (authors' interpretation) of
 - [Frequent clinical practice, refresher sessions and structured longitudinal training are associated with better ultrasound skill retention](reinforcement-associated-with-retention.md) — a narrower finding that bears on this claim
 - [Enhanced supervision and longitudinal formats improved POCUS technical skills, autonomy, and long-term retention](pocus-training-intensity-supervision-drive-outcomes.md) — a narrower finding that bears on this claim
 - [Long-term evidence of VR intervention effectiveness remains scarce, with novelty effects and insufficient durations as named gaps](vr-long-term-evidence-scarce.md) — a narrower finding that bears on this claim
+- [Studies of evidence-based practice teaching rarely test whether learning lasts or whether patients benefit](ebp-teaching-studies-rarely-test-long-term-or-patient-outcomes.md) — a narrower finding that bears on this claim

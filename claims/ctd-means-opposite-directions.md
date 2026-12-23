@@ -75,3 +75,4 @@ Descriptive statistics from the quasi-experiment (Table 3): control group M 51.6
 - [The chatbot class's average normalized gain in critical thinking was 37.8%, against 29.6% in the conventionally taught class, over four sessions](chatbot-group-moderate-n-gain-critical-thinking.md) — related
 - [English students in one listening and speaking class rated their own critical thinking higher after voice-chatbot speaking tasks than before](vbc-significant-prepost-critical-thinking-gain.md) — related
 - [Preschool-education students' critical thinking (PENCRISAL) scores rose from pre-test to post-test in both a direct-teaching and a semi-directed workshop, but not in a non-randomised control cohort](workshops-significantly-improved-critical-thinking-prepost.md) — related
+- [The effect of pre-class condition on critical thinking awareness was marginal and not statistically significant](critical-thinking-awareness-marginal-nonsignificant.md) — related

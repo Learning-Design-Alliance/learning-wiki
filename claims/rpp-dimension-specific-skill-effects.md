@@ -51,3 +51,4 @@ Dimension-level analysis of the 32-item nasogastric feeding checklist in the qua
 - [Digital platform-based reciprocal peer practice improves operational skills more than traditional small-group practice in nursing students](rpp-digital-platform-operational-skills-gains.md) — a broader claim this one bears on
 - [Both groups gained self-efficacy, but the digital RPP group improved more and more consistently](rpp-digital-platform-self-efficacy-gains.md) — related
 - [Digital RPP improves critical thinking disposition more than traditional group practice](rpp-digital-platform-critical-thinking-gains.md) — related
+- [Item-level self-efficacy analyses showed differential improvement in patient communication, technology utilization, critical thinking, and management skills favoring RITBE](ritbe-item-level-self-efficacy-improvements.md) — related

@@ -48,3 +48,4 @@ Frequency analysis of connection types in rubric-coded CPDEs from the 14 teams, 
 - [Connections involving computational thinking were least frequent, yet SBT–CT and MBT–CT connections were predominantly substantial across all performance levels](ct-connections-rare-but-substantial.md) — related
 - [Substantial-level integrative thinking was not limited to academically higher-performing teams](substantial-it-not-limited-to-high-performers.md) — related
 - [Integrative thinking in engineering design-based physics essays can be operationalized as three levels of depth: superficial, intermediate, and substantial](three-level-integrative-thinking-rubric-cpde.md) — a broader claim this one bears on
+- [Engineering-thinking indicators were observed in 75.0–91.7% of experimental-group students, with engineering design the most frequent](engineering-thinking-indicators-observed-frequencies.md) — related

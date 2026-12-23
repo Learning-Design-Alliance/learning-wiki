@@ -49,3 +49,4 @@ Controlled Stage-1 ablation on ASSIST15 L=10 (3 seeds, Table 3) comparing greedy
 - [Under deployment-free inference, at least one EVOL variant achieves the best test EP in every dataset–length setting across three datasets and eight baselines](evol-best-ep-every-dataset-length-setting.md) — related
 - [Final LPR performance is governed by the quality of evolutionary experts rather than by the particular imitation objective](expert-quality-over-imitation-objective.md) — related
 - [Sequencing rather than concept selection explains most of the EVOL–PPO-vanilla EP gap on ASSIST15 L=10](sequencing-explains-evol-ppo-gap.md) — related
+- [On small graphs solved exactly with readers held fixed, a wrong reader model costs more than a one-step-lookahead questioning policy](wrong-model-costs-more-than-one-step-lookahead.md) — related

@@ -69,3 +69,4 @@ Paired t-test on the intention scale: scores rose from "MI = 3.01 (SDI = 0.57)" 
 - [A guided asynchronous online training course produced a large increase in pre-service biology teachers' self-efficacy for using digital incremental scaffolds (d = 1.33)](online-training-raises-pst-self-efficacy-digital-scaffolds.md) — related
 - [The online training significantly increased pre-service teachers' TPACK (d = 0.70) and subjective norm (d = 0.55), the latter with the smallest effect of the five constructs](online-training-raises-pst-tpack-and-subjective-norm.md) — related
 - [Teachers' attitudes toward GenAI tools significantly predict their behavioural intention to integrate them](attitude-predicts-intention-genai.md) — related
+- [Participants in the Conociéndonos service-learning project showed significant intragroup pre-to-post attitude gains across all scale factors (d = 0.34–0.57)](conociendonos-intragroup-attitude-gains.md) — related

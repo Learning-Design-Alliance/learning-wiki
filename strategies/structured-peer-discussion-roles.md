@@ -75,6 +75,9 @@ Role assignment converts unstructured "discussion" — which often devolves into
 - [Use varied in-class group-work techniques (structured/unstructured discussion, circle of voices, fishbowl) to implement flipped learning](group-work-techniques-flipped-inclass-strategy.md)
 - [Use structured Cooperative Learning activities — Think-Pair-Share, Numbered Heads Together, Jigsaw, and Circle the Sage — to maximize learner interaction](cl-activity-structures-strategy.md)
 - [Rotate defined group roles around a single shared telescope, including a skeptic-checker role](telescope-role-rotation-skeptic-checker.md)
+- [Assign defined roles in collaborative advanced-math tasks to channel engagement productively](assign-roles-collaborative-advanced-math-tasks.md)
+- [Embed reflective journals, guided self-assessment, peer review, group debates, literary circles, and collaborative annotations in literature curricula](reflective-collaborative-curriculum-strategies.md)
+- [Structure preclinical collaborative learning with fixed teams, rotating functional roles, and interdependent case-based tasks to support professional identity formation](fixed-teams-rotating-roles-interdependent-tasks-strategy.md)
 
 ## Examples
 - **[Reciprocal Teaching](reciprocal_teaching.md)** ([Palincsar & Brown, 1984](https://doi.org/10.1207/s1532690xci0102_1)) — students rotate through summarizer, questioner, clarifier, and predictor roles when reading expository text; one of the best-validated comprehension interventions.

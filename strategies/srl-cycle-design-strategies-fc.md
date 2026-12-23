@@ -46,7 +46,7 @@ A set of implementable strategies for the SRL cycle aspect of the framework. Eac
 
 - [SRL support modules (progress dashboard and reflection prompts) in a flipped unit produced higher SRL skills, engagement, and learning performance than control](../claims/yoon-2021-srl-modules-fc-benefits.md) [+W]
 - [Interviewed students reported that the SRL intervention elicited self-regulated learning behaviors across goal setting, strategic planning, self-observation, and self-reflection](../claims/srl-intervention-elicited-srl-behaviors.md) [+W]
-- [Goal setting and strategic planning positively predict attainment of personal course goals in MOOCs](../claims/goal-setting-strategic-planning-predict-mooc-goal-attainment.md) [+W]
+- [Goal setting positively predicts attainment of personal course goals in MOOCs, and strategic planning does so when goal setting is left out of the model](../claims/goal-setting-strategic-planning-predict-mooc-goal-attainment.md) [+W]
 - [Self-regulated learning improves achievement](../claims/self-regulated-learning-improves-achievement.md) [+S]
 
 ## Related Strategies

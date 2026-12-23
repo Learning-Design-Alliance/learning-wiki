@@ -49,3 +49,4 @@ Planned contrasts and global fixed-effect tests from the mixed-effects models co
 - [Connection-making gains from scaffolding do not persist at delayed post-test, while metacognition gains persist only in the control group](connection-gains-not-persistent-metacognition-mixed.md) — related
 - [Gains from CPT-oriented support show limited transfer to a delayed post-test without scaffolding](limited-transfer-delayed-post-test-reflection.md) — related
 - [Theory-guided five-step prompting of AI interaction improves open-ended explanation performance in construction education review, while unprompted AI access alone does not](structured-prompting-improves-open-ended-ai-learning.md) — related
+- [The metacognition × tool interaction was strongest for higher-order reflection dimensions and weakest for basic description and report structure](interaction-strongest-higher-order-reflection-dimensions.md) — related

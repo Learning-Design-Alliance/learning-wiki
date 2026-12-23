@@ -71,3 +71,5 @@ Problems in the article itself, found on checking this page against it: The gend
 - [Male students showed a larger descriptive effect size (ES = +0.36) than female students (ES = +0.22), but the difference was not statistically significant](air-reading-gender-difference-not-significant.md) — related
 - [The intervention affected girls' intrinsic motivation but not boys'; girls reported significantly lower interest with computer-aided consolidation (CALC) than with teacher-assisted consolidation (CALT).](girls-intrinsic-motivation-affected-by-treatment.md) — related
 - [Eighth-grade boys and girls did not differ significantly in achievement, motivation or classroom climate after a simulation study](simulations-no-gender-differences.md) — related
+- [No significant gender differences in AI use or learning motivation](no-gender-differences-ai-use-motivation.md) — related
+- [The pre–post increase in intrinsic motivation did not differ significantly between boys and girls (no significant time × gender interaction)](no-time-gender-interaction-intrinsic-motivation.md) — related

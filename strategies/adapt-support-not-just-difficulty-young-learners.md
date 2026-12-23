@@ -47,6 +47,7 @@ Drawing on their null findings, the authors recommend that "future adaptive syst
 - [Apply a developmental perspective when investigating or designing around ability self-concept formation in young learners](developmental-perspective-self-concept-formation.md)
 - [Refine educational toys to adapt to individual learning styles through adjustable difficulty levels and personalized sensory outputs](personalize-sensory-outputs-adjustable-difficulty-strategy.md)
 - [Record self-regulation deficits during learning to intervene adaptively with scaffolds or an adapted degree of system regulation](adaptive-scaffolding-fading-guidance-strategy.md)
+- [Fade visual guidance as movement accuracy rises and add support where a learner struggles](fade-vr-movement-guidance-as-accuracy-rises.md)
 
 ## Examples
 -

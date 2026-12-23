@@ -49,3 +49,5 @@ Section 3 of the week-16 online survey (68 respondents) addressed teamwork. The 
 - [91% of students reported improved confidence working in a team and 90% reported teamwork developed interpersonal skills](el-teamwork-confidence-gains-91-percent.md) — related
 - [Questionnaire surveys in most included studies indicate positive PBL effects on learning interest, scope of knowledge, team spirit, and oral expression](pbl-questionnaire-positive-outcomes-radiology.md) — a broader claim this one bears on
 - [PBL improves technical competencies and engineer-essential skills such as teamwork and communication in engineering students (review-reported)](review-pbl-improves-engineering-competencies.md) — related
+- Most experimental-group students reported realizing their team roles after the project: 84.7% reported increased role awareness, communication and contact, and 77% reported ability to perform tasks together — related
+- Most students reported that collaborative work and role-play supported their understanding and wanted similar approaches on other topics — related

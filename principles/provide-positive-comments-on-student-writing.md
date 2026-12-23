@@ -160,6 +160,7 @@ Writers' reported confidence, whether they read the comments, what changed in th
 - [Structured Peer Review](../patterns/structured-peer-review.md)
 - [Teachers read student journals and give regular individual feedback on them](../strategies/teacher-feedback-on-science-journals.md)
 - [Whole-class critiquing of the strengths and weaknesses of simulations](../strategies/whole-class-critiquing-simulation-strengths-weaknesses.md)
+- [Send each writer a short constructive feedback video with their scanned draft](../strategies/short-individual-constructive-video-feedback-efl-drafts.md)
 
 ## Key Sources
 - Shvidko, Elena. (2020). Taking into Account Interpersonal Aspects of Teacher Feedback: Principles of Responding to Student Writing. Journal on Empowering Teaching Excellence, Vol. 4, Iss. 2, Article 7. https://doi.org/10.26077/936a-72f7

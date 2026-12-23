@@ -55,3 +55,4 @@ Secondary ONSD outcome of the randomized trial: participant measurements on four
 - [Trainees in the study were genuine novices, averaging 11.5 prior ultrasounds and minimal ocular ultrasound experience](onsd-trainees-novice-baseline.md) — related
 - [A one-hour simulation training session on needle visualization improved residents' clinical UGRA success rate compared to no simulation training](simulation-training-improves-ugra-clinical-success.md) — related
 - [Structured ultrasound training produces immediate improvements in knowledge and practical skills across healthcare learner populations](ultrasound-training-immediate-gains.md) — related
+- [Fifth-year medical students scored higher on an ultrasound knowledge post-test after three short simulation sessions than a waitlist group (3.27 versus 2.25 out of 10)](ultrasound-simulation-knowledge-gain-mandatory-curriculum.md) — related

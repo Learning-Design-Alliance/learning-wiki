@@ -49,3 +49,4 @@ In-depth telephone interviews with 23 randomly contacted, stratified course part
 - [Self-rated knowledge, skills, and confidence improved across all domains and were sustained at 3 months](pr-training-self-rated-gains-sustained-3-months.md) — related
 - [First-year doctors report transferring the ABCDE, ACCEPT and SBAR algorithms from simulation training to clinical practice, with SBAR followed less rigorously by staff](algorithms-transferred-to-clinical-praxis.md) — related
 - [Participants report that knowledge and behaviour gains from SBTT decline without frequent training, describing learning as fresh produce](sbtt-frequency-needed-for-sustained-transfer.md) — related
+- [Six months after training, participants reported integrating evidence-based assessment and treatment approaches into clinical practice](six-month-integration-evidence-based-stroke-practice.md) — related

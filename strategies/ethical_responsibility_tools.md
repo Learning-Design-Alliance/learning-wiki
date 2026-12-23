@@ -67,6 +67,7 @@ Structured ethical analysis works because it forces learners beyond intuition in
 - [Debate](../patterns/debate.md) — a format for the justification phase of ethical analysis
 - [Cognitive apprenticeship](../patterns/cognitive-apprenticeship.md) — experts can model how they work through an ethical judgment before learners use the tools themselves
 - [Use consequence analysis grounded in social science concepts to make ethical administrative choices concrete](consequence-analysis-for-ethical-administrative-choices.md)
+- [Use process-structured group discussions with visual scaffolds to foster dispositions for participation in SSI debates](process-structured-ssi-discussions-for-dispositions.md)
 
 ## Related Elements
 - [Class Discussion](../elements/class-discussion.md) — the deliberation structure where ethical reasoning is tested against peers

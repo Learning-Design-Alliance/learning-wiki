@@ -47,6 +47,7 @@ A strategy the authors recommend for embedding empathy education within knowledg
 
 - [Integrate family-centered and empathic care into delirium education](family-centered-delirium-education.md)
 - [Integrate EI into health sciences curricula through structured experiential methods such as reflective journaling, simulation, peer mentoring, and structured debriefing](ei-experiential-curriculum-integration-strategy.md)
+- [Linking cultural cognition to practical inquiry through extracurricular cultural transmission activities](practical-cultural-inquiry-pathway-strategy.md)
 
 ## Examples
 -

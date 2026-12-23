@@ -47,6 +47,5 @@ Non-randomized controlled study in which 30 healthy young adults (15 per group) 
 
 ## Related Claims
 - [The group × intervention period interaction on absolute IP was significant, with improvement confined to the flow group](group-by-period-interaction-absolute-ip.md) — possibly the same claim (merge candidate)
-- [The WM–change association was substantially attenuated after adjusting for baseline absolute IP](wm-change-association-attenuated-by-baseline-adjustment.md) — related
 - [Letting learners pace instruction helped on complex material in one experiment, while learner control in general showed almost no effect across 18 studies](learner-paced-beats-system-paced-complex-material.md) — a broader claim this one bears on
 - [Visuospatial WM was associated with changes in imagined walking time but not consistently with actual walking time](wm-associated-with-mwt-changes-not-awt.md) — related

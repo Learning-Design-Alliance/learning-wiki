@@ -17,7 +17,7 @@ sources:
 # Six-week home-based method-of-loci training regimen with adaptive list length and weekly supervised sessions
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 2 studies (2 causal), `q3` · 1 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 An implementable mnemonic training recipe: after a 2-hour introductory course, participants trained "30 minutes of training per day for 40 days at home via a web-based training platform", building and memorizing several loci routes, with daily logfile compliance checks, weekly supervised laboratory sessions, and word-list length increasing as individual performance improves.

@@ -75,3 +75,4 @@ This is a single-site design-based study (evidence tier q2) without a comparison
 - [Qualitative analysis found shifts from uncritical deference to technical experts toward well-justified inclusion of public actors](cl-qualitative-shift-toward-justified-public-inclusion.md) — related
 - [Productive reflective discussion about teaching is anchored in specific observed practices and in connections between concrete examples and general principles of teaching and learning](contextual-and-conceptual-anchors-productive-reflection.md) — related
 - [NITARP educators' self-described motivations span a whole inward-to-outward range and shift along the continuum during the program year](educators-shift-inward-outward-motivation-continuum.md) — related
+- [A literature synthesis identifies three shortcomings of current media literacy approaches: emotional avoidance, structural silence, and lack of ideological critique](cml-current-approach-three-shortcomings.md) — related

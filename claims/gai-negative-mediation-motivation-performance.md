@@ -48,3 +48,4 @@ Simple mediation analysis with percentile bootstrapping (10,000 samples) in the 
 - [Motivation](../learner-variables/motivation.md) — outcome: instruction changes it
 
 ## Related Claims
+- [In a quasi-experiment, change in self-reported integrative motivation statistically accounted for about 18% of the oral proficiency difference between ChatGPT practice and pair work](motivation-partially-mediates-chatgpt-gains.md) — related

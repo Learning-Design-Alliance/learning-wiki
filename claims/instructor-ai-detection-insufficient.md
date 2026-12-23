@@ -70,3 +70,4 @@ The same survey experiment's participant-level results: the study reports substa
 - [The AI text classifier flagged more ChatGPT-group essays as likely AI-generated, but also produced false positives in the control group](ai-classifier-flags-more-gpt-essays-false-positives.md) — related
 - [A detector can achieve high aggregate accuracy while producing materially different over-detection rates across author groups](aggregate-accuracy-group-fairness-detectors.md) — related
 - [Similarity-based detection of AI-generated code (MOSS, JPlag) is weak when few submissions are AI-generated and significantly more accurate when AI submissions reach 50%](similarity-detection-depends-on-ai-submission-rate.md) — related
+- [The Gen-AI detector classifies assisted responses robustly within and across semesters and flags 20.87% of post-Gen-AI responses as potentially assisted](gen-ai-detector-detection-rates.md) — related

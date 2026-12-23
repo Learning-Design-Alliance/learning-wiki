@@ -41,7 +41,8 @@ The article's instructional procedure organizes storybook teaching into three se
 - [English vocabulary test performance rose from pre-test to post-test among five-year-old Iranian kindergarten children in a one-group pre-test post-test study of storytelling instruction](../claims/storytelling-improves-kindergarten-english-vocabulary.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Integrate native-culture digital storytelling into an existing foreign-language course as a three-stage pre-class, in-class, post-class cycle](dstnca-three-stage-cycle-strategy.md)
 
 ## Examples
 -

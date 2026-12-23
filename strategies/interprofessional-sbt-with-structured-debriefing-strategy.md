@@ -65,6 +65,7 @@ A session recipe for in situ simulation in clinical environments: keep the simul
 - [Pair VR scenario training with structured group and panel discussions to consolidate learning](vr-training-with-group-panel-discussions.md)
 - [Implement XR case simulations with a simulation checklist, fiction contract, structured debriefing, and a competence-oriented approach delivered by a competent simulation faculty](xr-simulation-checklist-fiction-contract-debriefing-strategy.md)
 - [Derive PBL problems and simulation scenarios from learners' pre-test performance and self-identified concerns, then deliver a low-resource simulation model without high-fidelity equipment](needs-driven-low-resource-pbl-simulation-strategy.md)
+- [AI rehearsal of interviews limited to bounded tasks and fictional scenarios with structured debriefing](ai-rehearsal-limited-task-fictional-scenario.md)
 
 ## Examples
 -

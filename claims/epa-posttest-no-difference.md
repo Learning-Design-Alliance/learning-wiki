@@ -49,3 +49,4 @@ One-way ANOVA on the EPA test, built from the control group's web portal end-of-
 - [All three GPA-based groups retained significantly more science knowledge than the control group six months after instruction](gpa-science-retention-six-months-advantage.md) — reports the opposite
 - [On the EPA retention test, only the group taught concepts during the activities significantly outperformed the control group](epa-retention-during-activities-advantage.md) — related
 - [WebQuest instruction shows no significant immediate effect on ninth-grade mathematics achievement at posttest](webquests-no-immediate-achievement-effect.md) — related
+- [Fifth graders using the Bloom-aligned gamified BilimQuest portal showed significantly better motivational, content, and practical outcomes than controls](bilimquest-significant-gains-three-components.md) — related

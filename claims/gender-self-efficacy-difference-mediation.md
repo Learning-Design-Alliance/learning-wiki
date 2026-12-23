@@ -75,3 +75,4 @@ Bootstrap mediation in the Study 3 experiment: "the indirect effect of gender on
 - [Medical students who perceive a numerus clausus policy in their department report lower mastery goals than those who do not, mediated by self-efficacy (Study 2)](perceived-numerus-clausus-medical-students-mastery-goals.md) — related
 - [Women reported lower self-efficacy and higher test anxiety than men in an active-learning introductory physics course](women-lower-self-efficacy-higher-test-anxiety.md) — related
 - [Perceived usefulness of feedback was unexpectedly unrelated to self-efficacy and to achievement](usefulness-unrelated-to-self-efficacy-and-achievement.md) — related
+- [Female participants report higher epistemic expansion than male participants after a transformative experience](gender-difference-epistemic-expansion-te.md) — related

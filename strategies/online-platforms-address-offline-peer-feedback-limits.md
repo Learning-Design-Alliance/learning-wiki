@@ -17,7 +17,7 @@ sources:
 # Use online peer feedback platforms and supports to address offline peer feedback limitations
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 review), `q3` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 2 studies (1 review, 1 theoretical), `q2`–`q3` · 0 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 The review recommends leveraging online platforms and instructional supports when implementing peer feedback, because online settings address limitations of offline practice. It states that "online platforms, such as Peergrade, FeedbackFruits, and Eli Review, could provide students with greater flexibility to engage in the feedback process without any limitation on time and location" and that online platforms can "integrate diverse instructional supports (e.g., scripting and guidance) tailored for specific courses, tasks, or student needs." The digital environment also streamlines the process and alleviates teacher workload, especially in larger class sizes.

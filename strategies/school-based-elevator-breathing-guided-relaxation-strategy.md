@@ -47,6 +47,7 @@ This strategy trains children in two brief relaxation techniques: elevator breat
 
 - [Breathing Exercises](breathing_exercises.md)
 - [Screen students for elevated simulation anxiety with STAI and pupillometry, then support predisposed learners with pre-visit, presession-viewing, and breathing-relaxation interventions](anxiety-screening-and-support-strategy-simulation.md)
+- [Teach muscle relaxation, rehearse it in a personalised VR scene, then practise by recalling the scene](teach-relaxation-then-personalised-vr-then-self-led-recall.md)
 
 ## Examples
 -

@@ -49,3 +49,4 @@ Covariate results from the same MANCOVA in the randomized 2 × 2 experiment: pri
 - [Prior knowledge correlates with transfer performance and metacognitive competencies correlate negatively with recall](pk-transfer-mc-recall-correlations.md) — related
 - [Pretest scores strongly predict posttest essay performance in the planning experiment](pretest-covariate-strong-effect-essay-posttest.md) — related
 - [Pre-test achievement significantly predicted post-test outcomes, F(1, 180) = 33.43, p < .001, partial η2 = .157](pre-test-covariate-predicts-achievement.md) — a narrower finding that bears on this claim
+- Baseline civic competence strongly predicted post-intervention civic competence — related

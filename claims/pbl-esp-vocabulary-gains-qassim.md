@@ -91,3 +91,4 @@ Eta Square computed from the t value for differences between means; the reported
 - [Task-based teaching of technical vocabulary produces significantly better post-test performance than traditional translation-based teaching in Iranian ESP courses](tblt-beats-traditional-esp-vocabulary.md) — related
 - [Cooperation between English instructors and subject-matter instructors in co-teaching supports ESP project work](team-teaching-esp-project-work-qassim.md) — related
 - [An intact class taught with the DCI model scored higher on an ESP post-test than an intact class taught conventionally, with a very large difference (Cohen's d = 1.93)](dci-model-improves-esp-posttest-scores.md) — related
+- [A vocational secondary class taught English vocabulary through Community of Inquiry based blended learning scored higher on the post-test than a class taught face to face](coi-blended-learning-higher-vocabulary-scores-vocational-efl.md) — related

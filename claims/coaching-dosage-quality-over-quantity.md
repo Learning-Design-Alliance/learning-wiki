@@ -75,3 +75,4 @@ The review reports that for "more comprehensive coaching," a common theme is gre
 - [Tier 2 dosage and scheduling findings are mixed: more frequent kindergarten sessions helped, but first-grade studies found no outcome differences across 16-hour and 32-hour schedules](tier2-dosage-scheduling-mixed-findings.md) — related
 - [Delivery of the coaching programme varied considerably across the four schools in format, frequency, duration, and coach training and supervision](perry-beeches-coaching-delivery-variation-across-schools.md) — related
 - [Moderator effects are mixed, with intervention quality appearing more crucial than length](intervention-quality-more-crucial-than-length.md) — related
+- [More sessions of psychological skills training were associated with better-sustained effects in college student-athletes](more-psychological-skills-sessions-associated-with-sustained-effects-athletes.md) — a narrower finding that bears on this claim

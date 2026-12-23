@@ -50,3 +50,4 @@ Adherence monitoring in the pilot cohort of 59 course starters. The article repo
 ## Related Claims
 - [An 8-session online group course for parents with mental illness significantly improved parenting skills, with moderate effects on laxness (d = 0.52) and overreactivity (d = 0.48)](koppouders-improved-parenting-skills-pilot.md) — related
 - [Fidelity of implementation of early language curricula varies widely across teachers and studies](wide-variability-foi-early-language-curricula.md) — a broader claim this one bears on
+- [Half of the parents assigned to a weekly face-to-face media-reduction programme withdrew, and those who stayed were more likely to be highly educated](half-of-parents-withdraw-from-weekly-face-to-face-programme.md) — related

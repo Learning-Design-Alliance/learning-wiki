@@ -50,3 +50,4 @@ Instagram Insights analytics over a 90-day period. The authors note a marked dis
 - [Static quiz-based posts dominate engagement on an educational histology Instagram account, indicating a preference for active recall formats](histo-embryo-static-quiz-posts-dominate-engagement.md) — reports the opposite
 - [Middle school students in GenAI-supported STEAM modules predominantly interact for STEAM knowledge/information retrieval, with minimal evaluation and reflection interactions](genai-steam-interactions-dominated-by-information-retrieval.md) — related
 - [Interactive engagement requires both partners' utterances to be primarily constructive and a sufficient degree of turn taking](interactive-requires-constructive-turn-taking.md) — related
+- A crowd-sourced practitioner-led Instagram account run by a large research group reaches over 140,000 unique accounts with a 7% engagement rate in half a year — related

@@ -55,6 +55,7 @@ The article recommends preserving the conference-style paper as the culminating 
 - [Project-Based Learning (PBL)](project-based-learning-pbl.md)
 - [Calibrated Peer Review](calibrated_peer_review.md)
 - [Task Management for Writing](task_management_for_writing.md)
+- [Staged engineering projects with mentor support during planning](stepwise-project-load-with-mentor-feedback-engineering.md)
 
 ## Examples
 -

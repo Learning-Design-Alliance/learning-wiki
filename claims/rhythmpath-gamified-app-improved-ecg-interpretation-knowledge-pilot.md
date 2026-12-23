@@ -45,3 +45,4 @@ Quasi-experimental pretest–posttest study without a control group of 13 sevent
 Problems in the article itself, found on checking this page against it: The printed t(12) = 2.45 does not fit the printed means, SDs and r = 0.874, which give t of about 3.4.
 
 ## Related Claims
+- [Fifth-grade students' self-reported social skills scores rose significantly from before to after five weeks of gamified learning, in one group with no control](gamification-pretest-posttest-social-skills-gain.md) — related

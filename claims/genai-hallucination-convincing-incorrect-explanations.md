@@ -120,3 +120,4 @@ Observation from the WBA transcripts (e.g. a developmental psychology question i
 - [The article identifies inconsistent, potentially inaccurate ChatGPT answers and overreliance as challenges that may hinder critical thinking and communication skills](chatgpt-inconsistent-answers-overreliance-challenges.md) — related
 - [Lay readers overtrust fluent AI-generated medical text, rating it as accurate as physicians' own responses](lay-readers-overtrust-fluent-ai-medical-text.md) — related
 - [One author argues that spontaneous, unguided student use of generative chatbots often reduces independent cognitive activity and leads to uncritical copying of ready-made answers](spontaneous-chatbot-use-reduces-independent-activity.md) — related
+- [Unverified AI-generated text contains significant rates of hallucinated or inaccurate references and confidently declared errors](unverified-ai-text-hallucinated-references.md) — possibly the same claim (merge candidate)

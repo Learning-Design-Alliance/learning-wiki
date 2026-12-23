@@ -69,3 +69,4 @@ Step 2 of the first-year hierarchical regression: previous AP was the only signi
 - [GPA was the only significant predictor of clinical skill level, and game time correlated with clinical competencies](gpa-predicts-skill-game-time-correlates.md) — related
 - [Adding Conscientiousness to high school GPA yields only marginal incremental validity for predicting university grades, so its admission benefit is fairly small](conscientiousness-small-incremental-validity-over-school-gpa.md) — related
 - [Prior general academic motivation and engagement significantly predicts real-time motivation and engagement in every factor and truncates between-student variance by about half](prior-general-me-predicts-real-time-me.md) — related
+- [Board readability remains the only significant predictor of the composite survey score after controlling for class size, course grade and study year](readability-unique-predictor-after-covariates.md) — related

@@ -48,4 +48,3 @@ Pilot cluster-randomized controlled trial with 96 first-to-fourth graders; repea
 - [No significant change in teacher-rated executive function scores between the SEL intervention and control groups](sel-program-teacher-rated-ef-no-effect.md) — related
 - [The intervention group showed significantly greater improvement in behavioral regulation (BRI) than controls, contrary to the authors' hypothesis](aol-greater-bri-improvement.md) — related
 - [Parent-rated EF behavior and general problem behavior improved significantly over time in all conditions, without differing between treatment conditions](bgb-ef-and-problem-behavior-nonspecific-gains.md) — reports the opposite
-- [The authors interpret the caregiver-rated executive function improvements as mediated learning within structured social contexts, following Vygotsky](vygotskian-mediated-learning-interpretation-sel-ef.md) — related

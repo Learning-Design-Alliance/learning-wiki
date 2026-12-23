@@ -55,3 +55,4 @@ Pilot RCT questionnaire analysis using the ARCS Learning Motivation Questionnair
 - [VRS teaching produced significantly higher posttest learning attention than traditional teaching, with no between-group differences in overall motivation or relevance and satisfaction](vrs-higher-learning-attention-posttest.md) — related
 - [VR-trained physicians show significantly smaller implant placement deviations than conventionally trained peers across mesiodistal, buccolingual, depth, and angle dimensions](vr-dental-implant-training-lower-placement-deviations.md) — related
 - [Students in GBL and gamification conditions reported higher motivation than traditional teaching students across ARCS components](gbl-gamification-higher-motivation-arcs.md) — related
+- [AI-GAME students reported significantly higher confidence than GAME students, with a smaller effect than other ARCS dimensions](ai-game-higher-confidence-arcs.md) — related

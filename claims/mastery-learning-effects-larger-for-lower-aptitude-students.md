@@ -53,7 +53,7 @@ Thirteen evaluations reported examination effects separately for students of dif
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Kulik et al. 1990](https://doi.org/10.3102/00346543060002265) | q4 · quant-synthesis · r? | i2 · medium effect, ES = 0.61 SD low-aptitude vs 0.40 SD high-aptitude | this claim |
-| Guskey 1985 | q3 · quant-synthesis · r2 | i2 | [Achievement effects of group-based mastery learning are larger for elementary students tha](mastery-effects-larger-elementary.md) (qualifies); [In one synthesis, mastery learning effects were smaller in science than in mathematics, social studies and language arts, contrary to theory, which the authors think may be due mainly to the higher grade levels of the science studies](mastery-science-smaller-effects.md) (qualifies) |
+| Guskey 1985 | q3 · quant-synthesis · r2 | i2 | [Achievement effects of group-based mastery learning are larger for elementary students tha](mastery-effects-larger-elementary.md) (qualifies); [In one synthesis, mastery learning effects were smaller in science than in mathematics, so](mastery-science-smaller-effects.md) (qualifies) |
 | Guskey 1982 | q2 · causal · r1 | i? | [Female students show stronger academic self-confidence, more positive attitudes, higher ac](sex-advantage-diminishes-under-mastery-learning.md) (supports) |
 <!-- synthesis:end -->
 

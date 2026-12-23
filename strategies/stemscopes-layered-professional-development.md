@@ -68,6 +68,7 @@ Implementation is supported through multiple professional development formats ra
 - [Use professional development workshops that pair hands-on curriculum activities with a summary of classroom trial results to build teacher support](pdw-showcase-with-research-evidence-strategy.md)
 - [Two-day didactic training plus webinars and monthly consultation delivered by program developers to support CAI implementation](teachtown-training-consultation-strategy.md)
 - [Integrate IPV communication training transversally and as an ongoing initiative rather than a single session](ongoing-transversal-ipv-curriculum-integration.md)
+- [Pair teacher workshops with ongoing in-school mentoring during implementation of the embodied–digital module](teacher-workshops-in-school-mentoring.md)
 
 ## Examples
 -

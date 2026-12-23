@@ -68,3 +68,4 @@ The article reports, citing Droop and Verhoeven (2003), that bilingual Turkish-D
 - [Code-related skills remain important predictors throughout development even as oral language gains importance for comprehension](code-related-skills-remain-important-throughout.md) — related
 - [No evidence of an increasing role for oral language across time relative to code-related skills](no-increasing-oral-language-role-over-time.md) — related
 - [Foundational literacy components remain essential in bilingual contexts when coordinated across languages and supported by oral language development and cross-linguistic transfer](foundational-literacy-essential-in-bilingual-contexts.md) — related
+- [In English-speaking children learning Chinese, early pinyin reading predicts oral Chinese proficiency four months later, while early oral proficiency does not predict later pinyin reading](early-pinyin-reading-predicts-chinese-oral-proficiency-four-months.md) — related

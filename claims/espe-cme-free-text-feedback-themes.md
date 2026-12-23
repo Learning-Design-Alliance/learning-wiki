@@ -62,3 +62,4 @@ Two authors independently coded free-text feedback into four categories by conse
 - [Deductive content analysis of students' free-description responses identified four themes: expertise and collaboration, learning strategies, clinical skills, and medical systems](four-themes-free-description-content-analysis.md) — related
 - [Medical students named interactivity and the visual format as the main strengths of a tabletop disaster game, and groups too large for everyone to have an active role as its main weakness](masscas-qualitative-strengths-weaknesses.md) — related
 - [Students noted more strengths in their open comments during the video-assisted debriefing than after the scenario, while the frequency of weaknesses was very similar](vad-qualitative-deeper-reflection-categories.md) — related
+- [Users of an online ADHD training most often criticise it for dwelling on the negative consequences of ADHD](adhd-training-users-criticise-negative-framing.md) — related

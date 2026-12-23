@@ -52,3 +52,6 @@ Narrative literature review attributing this finding to Pascarella and Terenzini
 - [Summer Bridge participants at a Hispanic-serving community college outperformed non-participants in gatekeeper course pass rates, with gains growing across cohorts](summer-bridge-gatekeeper-pass-rates-hispanic-community-college.md) — a narrower finding that bears on this claim
 - [Bridging showed mixed attitude effects: a possible buffering of attitude slippage in year one, but no attitude, enjoyment, or rating differences in year two](bridging-attitude-effects-mixed.md) — related
 - [Most programs measuring GPA reported success, but seven compared bridge students to others without controlling for prior academic ability](bridge-gpa-outcomes-methodological-variation.md) — related
+- [UASP participants earn higher first-year GPAs and pass rates, with medium effects](uasp-higher-gpa-pass-rates.md) — a narrower finding that bears on this claim
+- [UASP participation is associated with higher first-year retention (81.3% vs. 67.4%) at a Chilean commuter university](uasp-higher-first-year-retention.md) — related
+- [UASP participation is associated with higher second-year retention (72.4% vs. 57.5%)](uasp-higher-second-year-retention.md) — a narrower finding that bears on this claim

@@ -61,3 +61,4 @@ Post-test comparison of SCAT competitive trait anxiety between the intervention 
 - [An 8-week blended app-based intervention reduced cognitive anxiety in competitive tennis players relative to a control group](perform-up-reduced-cognitive-anxiety.md) — related
 - [Attentional bias correction training reduces self-rated pre-competition anxiety in high-level basketball athletes, whereas a neutral star-search control does not](abmt-reduces-pre-competition-anxiety-basketball.md) — related
 - [Attentional bias correction training does not significantly change athletes' attentional bias toward positive-neutral face pairs](abmt-no-change-positive-neutral-bias.md) — related
+- [Mindfulness meditation improves performance-relevant outcomes and psychological state in athletes, but not subjective wellbeing](mindfulness-meditation-improves-performance-relevant-outcomes-athletes.md) — related

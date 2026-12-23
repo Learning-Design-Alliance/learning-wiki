@@ -71,3 +71,4 @@ The mechanism is illustrated through two carefully transcribed, representative e
 - [Case complexity was rated as a comparatively underdeveloped aspect of the SCL session](scl-case-complexity-underdeveloped-aspect.md) — related
 - [The QED teaching sequence, applied dialogically, produced high engagement and indicators of scientific literacy in a public-school case study](qed-sequence-engagement-literacy-case-study.md) — related
 - [Three interrelated factors contribute to interdisciplinary competence at the middle school level: disciplinary grounding, attitudes towards interdisciplinary approaches, and opportunities for interdisciplinary learning](three-factors-interdisciplinary-competence.md) — related
+- [Two mathematics teachers noticed pairs that were not collaborating but did not intervene when a single student in a small group stayed silent](teachers-notice-silent-pairs-overlook-silent-student-small-group.md) — related

@@ -42,6 +42,7 @@ Because gaze data alone do not reveal why teachers draw their attention to speci
 - [Triangulate implicit gaze-proportion measures of teacher priority with established explicit self-report measures in future research](triangulate-gaze-proportions-explicit-priority-measures.md)
 - [Future research should measure both explicit stereotypes and implicit bias toward students with learning problems](measure-explicit-and-implicit-teacher-bias.md)
 - [Use multi-method triangulation combining eye-tracking, verbal data, and questionnaires to assess professional vision](multi-method-triangulation-professional-vision.md)
+- [Use multiple informants (teacher ratings and peer assessments) alongside self-report to triangulate social skills measurement and reduce self-report bias](multiple-informants-triangulate-social-skills-measurement.md)
 
 ## Examples
 -

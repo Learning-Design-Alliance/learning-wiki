@@ -70,3 +70,5 @@ Adapted SUS administered to clinician testers after each testing round of the te
 - [Participants rated the Metaverse Lanna Dance platform as acceptable and good in usability, with an average SUS score of 77](metaverse-lanna-sus-usability.md) — related
 - [The VR education system scores statistically significantly higher on the System Usability Scale than traditional paper-based education, though the total is only average](vr-system-usability-scale-superior-but-average.md) — related
 - [The contextual VR condition was rated far more usable than the non-contextual condition on a modified SUS-style scale](contextual-vr-usability-4-62-noncontextual-2-96.md) — related
+- [A tablet AR lesson on the Arduino board gets a very low usability rating, and every tester reports trouble reading its text](ar-tablet-arduino-lesson-lowest-usability-rating-and-reading-problems.md) — related
+- [Students' usability ratings of a VR chemistry laboratory rose from before to after a redesign adding a tutorial, tool descriptions and undo, in one group with no comparison group](vr-chemistry-lab-usability-ratings-rise-after-tutorial-tool-labels-and-undo-are-added.md) — related

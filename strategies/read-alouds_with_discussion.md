@@ -65,6 +65,7 @@ The strategy works because narrative supplies concrete, emotionally engaging cas
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — pre-reading activation determines whether students can connect the story to their own social experience
 - [Acting-Role Play](../strategies/acting-role-play.md) — enacting alternative story endings converts discussed responses into rehearsed behavior
 - [Transform Mesnevî stories into structured classroom activities ending with homework](mesnevi-stories-activity-transformation-strategy.md)
+- [Use facilitated micro-movie discussions with real older adults as an emotional catalyst for empathy in LTC courses](micro-movie-discussions-ltc-strategy.md)
 
 ## Related Elements
 - [Assigned Readings](../elements/assigned-readings.md) — the text selection function

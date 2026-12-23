@@ -60,3 +60,4 @@ A single-group pretest-posttest study of 57 nursing students. Paired-samples t-t
 - [Tutors' self-reported confidence in responding to students experiencing potential inequities increased significantly from pretest to posttest](tutor-confidence-increase-equity-training.md) — related
 - [Educators' self-rated confidence in simulation, scenario teaching, and peer teaching and support rose from pre-test to post-test after the workshop, in one uncontrolled pre-post study](workshop-increased-confidence-participatory-pedagogies.md) — related
 - [OFC+CBL students' self-reported confidence in conducting a neurotrauma primary survey increased significantly after the intervention](ofc-cbl-confidence-increase-self-reported.md) — related
+- [Enjoyment, self-confidence and resilience also increased from pre-test to post-test after the parkour-based Adventure Education program](ae-program-enjoyment-confidence-resilience-increase.md) — related

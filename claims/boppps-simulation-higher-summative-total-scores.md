@@ -56,3 +56,4 @@ Controlled comparison of 38 experimental versus 38 control students in a randomi
 - [VR group's total teaching quality score was significantly higher than the control group's](vr-group-higher-total-teaching-quality-score.md) — related
 - [No significant difference in summative assessment scores between groups in either year](cleims-summative-assessment-null.md) — related
 - [Formative OSCE-based training yields higher overall summative OSCE performance on the RA diagnostic strategy than lecture-based training in sixth-year medical students](formative-osce-higher-summative-osce-ra.md) — related
+- [Medical students trained with formative OSCE-based simulation scored higher across all five summative OSCE communication domains than students receiving traditional lecture instruction (pilot, non-randomised)](osce-simulation-higher-communication-domain-scores.md) — related

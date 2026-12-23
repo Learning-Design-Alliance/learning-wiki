@@ -51,3 +51,4 @@ Problems in the article itself, found on checking this page against it: Some pri
 - [CLE classes showed more frequent learning behaviors, emotional-intelligence behaviors, and student-centered teacher behaviors than traditional classes, by Chi-Square comparison](cle-blind-study-behaviors-chi-square.md) — related
 - [CLE Model III instruction significantly improves English creative writing ability in eleventh-grade Thai students](cle-model-iii-improves-creative-writing.md) — a narrower finding that bears on this claim
 - [Students taught with the interactive P&E method achieved higher didactic test scores than students taught traditionally](2010-posttest-means-experimental-vs-control.md) — related
+- [Grade 11 students taught astronomy through inquiry with a VBA model scored much higher on research-skill tasks than a traditionally taught class (d = 1.35)](vba-modeling-large-effect-research-skills.md) — related

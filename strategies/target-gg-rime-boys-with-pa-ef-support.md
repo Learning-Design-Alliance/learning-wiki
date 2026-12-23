@@ -47,6 +47,7 @@ The authors' forward-looking recommendation is that supplementary use of GG Rime
 
 - [Supplement ongoing classroom literacy instruction with solo GraphoGame Rime play for struggling Year 2 readers](gg-rime-supplementary-solo-play-strategy.md)
 - [Integrate explicit executive function stimulation into early phonological-awareness and literacy instruction](integrate-executive-functions-into-early-literacy-instruction.md)
+- [Embed executive function strategies in literacy sessions via designated cartoon icons (Pay attention, Focus, Wait and Plan response, Verbalize)](embedded-ef-strategy-icons-in-literacy-sessions.md)
 
 ## Examples
 -

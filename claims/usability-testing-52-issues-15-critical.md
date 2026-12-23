@@ -50,3 +50,4 @@ Formative usability evaluation of a telemedicine maternal care simulation with 1
 - [The virtual physical examination was the most difficult simulation step, receiving the lowest Single Ease Question rating (median 4.50)](seq-virtual-physical-exam-hardest-step.md) — a narrower finding that bears on this claim
 - [During initial testing, issues were identified in 9 of 40 simulations, generally minor, and testers still rated the simulator favourably](initial-testing-minor-issues-9-of-40.md) — related
 - [Multistakeholder CBPR representation (caregivers, clinicians, lived experience) identified design considerations that single-partner approaches overlook](multistakeholder-design-requirements-tbi.md) — related
+- Think-aloud usability testing with eight users identified interface and assessment issues in AidX that were corrected before the pilot — related

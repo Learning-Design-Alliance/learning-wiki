@@ -53,3 +53,5 @@ Exploratory Spearman rank correlation analysis across the whole sample, reported
 - [Reading efficacy correlated positively but weakly to moderately with reading achievement in blended learning settings](reading-efficacy-weak-moderate-correlation-blended.md) — related
 - [The online FCM group scored higher than the control group on hand hygiene and sterile glove donning/doffing, but neither difference remained significant after Bonferroni correction](online-fcm-hand-hygiene-glove-scores-preliminary.md) — related
 - [Satisfaction scores correlated moderately positively with post-test knowledge scores](satisfaction-correlates-with-posttest-knowledge.md) — related
+- [Prospective teachers' infographic design proficiency correlates weakly with their error-evaluation ability before an infographic design course, and no significant correlation appears after it](correlations-among-infographic-outcomes-weaken-post-intervention.md) — related
+- [Multiple-choice scores were only weakly to moderately correlated with students' structural knowledge in essays (r = 0.17 for VR, 0.25 for PP, 0.44 for LD)](mc-scores-weakly-correlate-structural-knowledge.md) — related

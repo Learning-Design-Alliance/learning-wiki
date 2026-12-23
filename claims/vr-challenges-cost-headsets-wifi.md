@@ -97,3 +97,4 @@ Focus-group findings (Further development theme, 11 codes). Teachers cited Wi-Fi
 - [Immersive VR was unfamiliar to most participating biology teachers and grade 10 students in the surveyed Hanoi schools](low-prior-vr-exposure-hanoi-secondary.md) — related
 - [DCI implementation faced barriers of unstable connectivity, device limitations, and an initial cognitive-load 'heaviness' requiring scaffolding](dci-implementation-barriers-friction-cognitive-load.md) — related
 - [VR-trained farmers faced mainly technical adaptation challenges while conventionally trained farmers perceived lack of interaction and time restrictions as their main obstacles](vr-vs-conventional-training-challenge-profiles.md) — related
+- [Coaches and lecturers see technical complexity as a barrier to adopting VR training and coach involvement as necessary for its use](coaches-see-simple-interface-and-coach-guidance-as-adoption-conditions.md) — related

@@ -57,3 +57,4 @@ Arguing a position one disagrees with forces deeper processing of the opposing v
 - [Use structured classroom Debate with mandatory speaking roles to build ESL learners' willingness to communicate](structured-debate-mandatory-speaking-roles.md)
 - [Use the Meeting-House Debate strategy to instruct critical thinking skills in EFL reading classes](meeting-house-debate-strategy.md)
 - [Adopt debate as a teaching method alongside other methods for controversial, consensus-lacking topics](debate-recommendation-alongside-other-methods.md)
+- [Turn a debate into an argumentative text, or the reverse](turn-a-debate-into-an-argumentative-text.md)

@@ -60,9 +60,11 @@ Art integration works when the artistic task forces learners to represent, trans
 6. Close with peer critique focused on content accuracy.
 
 ## Related Strategies
+
 - [Act It Out](../strategies/act_it_out.md) — dramatic enactment, a performing-arts variant of integration
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — analyzing artworks is an effective activation task in history and science lessons
 - [Acting-Role-Play](../strategies/acting-role-play.md) — embodied perspective-taking that pairs well with historical content
+- [Cross-curricular literacy instruction delivered by special area (visual art) teachers within regular art-class time](special-area-teacher-literacy-integration-strategy.md)
 
 ## Examples
 - **Gyotaku fish printing** in marine biology units: learners print a specimen, then label external anatomy; the print's fidelity depends on observation of real structures.

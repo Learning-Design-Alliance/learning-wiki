@@ -73,3 +73,4 @@ Problems in the article itself, found on checking this page against it: Printed 
 - [Simulation-based training benefits are greater for residents under 26 years old](simulation-benefit-younger-residents-under-26.md) — related
 - [HF and LF simulation training produce equivalent gains in theoretical ALS knowledge in fourth-year medical students](hf-lf-simulation-equivalent-knowledge-gains.md) — related
 - [Third-to-fourth year and final year nursing students generally show higher pressure injury knowledge than first- or second-year students, though scores remain variable](cl-final-year-higher-pi-knowledge-variable.md) — related
+- [Senior medical students favour a timed diagnostic card game for reasoning practice, while first- and second-year students prefer morning rounds for foundational knowledge](diagnostic-reasoning-game-preferred-by-senior-not-junior-medical-students.md) — related

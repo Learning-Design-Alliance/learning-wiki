@@ -51,3 +51,4 @@ Concurrent functional linear regression linking semester GPA to daily sleep func
 - [The sleep–GPA association follows a U-shaped temporal pattern: strongest in freshman year (54 minutes/GPA point), weakest in junior year (5 minutes), and recovering in senior year (48 minutes)](u-shaped-sleep-gpa-temporal-pattern.md) — related
 - [Sleep regularity (SRI) is positively correlated with academic performance (GPA) in undergraduates, independent of sleep duration](sleep-regularity-index-positive-gpa-correlation.md) — related
 - [College students' average sleep duration increases significantly across the four undergraduate years, with pronounced seasonal fluctuations tied to the academic calendar](sleep-duration-increases-across-college-years-seasonal-fluctuations.md) — related
+- [Late-night play is common (42.4%) and sleep is identified as the highest-value addition to follow-up work](late-night-gaming-sleep-pathway-unmeasured.md) — related

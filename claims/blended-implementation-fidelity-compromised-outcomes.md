@@ -45,3 +45,4 @@ Classroom observations by researchers and BELA staff identified fidelity failure
 
 
 ## Related Claims
+- [The intervention achieved high engagement, adherence, and fidelity in authentic school settings, with structured governance functioning as intended](intervention-engagement-fidelity-school-settings.md) — reports the opposite

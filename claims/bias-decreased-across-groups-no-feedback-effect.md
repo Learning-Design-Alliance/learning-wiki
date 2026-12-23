@@ -59,3 +59,4 @@ Conditional linear mixed model on absolute monitoring accuracy showed measuremen
 - [Trained ninth-graders became more critical toward less reliable links than controls, with the effect persisting three weeks for the least reliable (bad) links](sourcing-intervention-lower-ratings-less-reliable-links.md) — related
 - [In Study 1, GenAI feedback shifted monitoring bias from overestimation toward underestimation without improving absolute monitoring accuracy](genai-feedback-monitoring-bias-underestimation.md) — reports the opposite
 - [Math performance improved from pretest to posttest in all conditions, with no condition differences in progression](math-gains-all-conditions-no-condition-differences.md) — related
+- [AI-supported and non-AI-supported conditions did not differ significantly in calibration bias or absolute calibration error, despite the performance difference](no-condition-difference-cognitive-calibration.md) — related

@@ -50,3 +50,4 @@ Editorial summary of the paper 'Embedding diagnostic mechanisms in a digital gam
 ## Related Claims
 - [Difficult math exercises impair elementary children's motivational, cognitive and affective task experiences relative to easier exercises](difficult-math-tasks-impair-motivation-engagement.md) — related
 - [Learners using an adaptive diagnostic ITS with automated real-time feedback showed greater progression on a SOLO-based mathematics assessment than learners using the same system without it](real-time-feedback-its-solo-progression-advantage.md) — related
+- [A meta-analysis reviewed in the paper found that digital games alone had a negligible effect on mathematics anxiety](digital-games-alone-negligible-effect-math-anxiety-review.md) — related

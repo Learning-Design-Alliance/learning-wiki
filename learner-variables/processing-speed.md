@@ -13,7 +13,7 @@ generated:
 # Processing Speed
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 155 claims (92 show a difference, 40 mixed, 23 no difference) · 114 studies (56 causal, 34 associational, 15 quant-synthesis, 6 review, 2 qualitative, 1 theoretical), `q1`–`q4` · 42 of 114 report an effect size · 152 claims rest on one study
+> **Evidence** · 156 claims (92 show a difference, 40 mixed, 24 no difference) · 115 studies (56 causal, 35 associational, 15 quant-synthesis, 6 review, 2 qualitative, 1 theoretical), `q1`–`q4` · 42 of 115 report an effect size · 153 claims rest on one study
 
 ## Description
 Processing speed (the LVN calls it speed of processing) is how quickly a learner perceives and processes information and formulates a response. Reading and mathematics both require it constantly: a reader takes in letters, words, punctuation and layout, a mathematics learner numbers, shapes and symbols, and each has to choose and apply the right skills fast enough to keep the whole task in view. It grows quickly in the early years and keeps improving through adolescence, may dip during puberty, and declines with age in older adults. It is measured with timed tasks, such as pattern-matching and cancellation subtests of cognitive batteries and rapid automatised naming, though naming tasks also draw on vocabulary. It is related to [working memory](working-memory.md), since faster processing lets more be rehearsed and held, and to fluid reasoning in [general cognitive ability](general-cognitive-ability.md). Slow processing is also reported in learners with hearing loss and with dyslexia, which overlaps [learning disabilities](learning-disabilities.md).
@@ -191,6 +191,7 @@ Processing speed (the LVN calls it speed of processing) is how quickly a learner
 - [A combined prismatic-adaptation plus cognitive-training intervention significantly improves the processing speed index in adolescents with dyscalculia relative to waitlist](../claims/pa-ct-improves-processing-speed-index-adolescents-dd.md) [+M] — measured as an outcome of the instruction studied
 - [After six months of VR exergames, students had lower complex reaction time than controls (d = −0.60), significant only on a one-tailed test](../claims/vr-exergames-lower-complex-reaction-time-posttest.md) [+M] — measured as an outcome of the instruction studied
 - [After six months of VR exergames, students had lower simple reaction time than controls (d = −0.71), clearly significant only on a one-tailed test](../claims/vr-exergames-lower-simple-reaction-time-posttest.md) [+M] — measured as an outcome of the instruction studied
+- [Mean rapid-naming response time shows no statistically significant relationship with phonological awareness scores in Urdu-speaking children with Down syndrome](../claims/ran-response-time-no-relationship-pa-ds-urdu.md) [-M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Woodcock-Johnson Tests of Cognitive Abilities** (Schrank, Mather, & McGrew, 2014): includes number-pattern matching, pair cancellation and letter-pattern matching subtests of processing speed.

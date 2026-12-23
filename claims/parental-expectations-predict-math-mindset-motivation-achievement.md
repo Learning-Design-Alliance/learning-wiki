@@ -54,3 +54,4 @@ Multilevel path analysis of baseline survey and achievement data from 507 third-
 - [Learners' task-specific self-efficacy beliefs predict whether they initiate, persist through, and recover from difficulty on academic tasks.](self-efficacy-predicts-academic-persistence.md) — related
 - [Students' fixed mindsets mediate the links between socializers' beliefs and students' math motivation and behavioural outcomes at the student level](student-mindsets-mediate-socializer-belief-effects.md) — related
 - [Learning self-efficacy is positively related to academic achievement and predicts learning motivation and effectiveness](learning-self-efficacy-predicts-motivation-achievement.md) — related
+- [Parents' anxiety about their child's mathematics education predicts lower mathematics achievement in third graders, beyond parents' general and mathematics anxiety](parental-mathematics-education-anxiety-predicts-lower-child-achievement.md) — related

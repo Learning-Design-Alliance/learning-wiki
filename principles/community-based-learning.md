@@ -31,7 +31,7 @@ sources:
 # Community-Based Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 32 claims (21 for, 11 mixed) · 28 studies (7 causal, 6 qualitative, 5 review, 4 associational, 2 quant-synthesis, 2 design, 2 theoretical), `q1`–`q4` · 4 of 28 report an effect size · 30 claims rest on one study
+> **Evidence** · 34 claims (23 for, 11 mixed) · 29 studies (8 causal, 6 qualitative, 5 review, 4 associational, 2 quant-synthesis, 2 design, 2 theoretical), `q1`–`q4` · 4 of 29 report an effect size · 32 claims rest on one study
 
 ## Conditional relationship
 
@@ -122,6 +122,8 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Post-test SEC results did not differ significantly between the two service-learning intervention modalities despite EGI's higher descriptive results](../claims/sl-sec-no-posttest-difference-between-modalities.md) [~W] — attached 2026-12-10 from Capella-Peris C et al. (2021), which proposed "Use service-learning in physical education teacher education to develop student teachers' social entrepreneurship competency".
 - [Postgraduate nursing students in a service-learning project rated their scientific awareness higher than matched controls did on every dimension except doubting awareness](../claims/slp-coihps-higher-scientific-awareness.md) [+W] — attached 2026-12-11 from Sun Ting et al. (2023), which proposed "Service learning based on intelligent health should link to reality, provide web-based coaching, enable mistake avoidance, and expand knowledge"; tests this page's relationship.
 - [Preservice teachers' self-reported attitudes towards sustainable development were higher after a service-learning project than before it, most of all on the environment dimension](../claims/sl-project-improves-asd-all-dimensions.md) [+W] — attached 2026-12-12 from María Diez-Ojeda et al. (2025), which proposed "Create institutional frameworks that incorporate service-learning into university educational programs beyond a single subject"; tests this page's relationship.
+- [Not knowing the local language and limited interaction time were the major barriers to student-community interactions during PRA field implementation](../claims/pratham-language-barrier-limited-time.md) [+W] — attached 2026-12-23 from Shrivastava SR et al. (2026), which proposed "Prioritize language and cultural orientation while preserving the participatory and experiential nature of PRA".
+- [Community members responded positively to students' friendly approach, local-language communication, and sharing of personal contact numbers](../claims/pratham-community-positive-perceptions.md) [+W] — attached 2026-12-23 from Shrivastava SR et al. (2026), which proposed "Prioritize language and cultural orientation while preserving the participatory and experiential nature of PRA".
 
 ## Objective and learner-valued goal
 

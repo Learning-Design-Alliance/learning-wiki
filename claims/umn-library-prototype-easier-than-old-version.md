@@ -50,3 +50,5 @@ Problems in the article itself, found on checking this page against it: abstract
 - [Expert review of a library website before user testing led to clearer menu labels, a home link placed first and the same menu on every page](ucd-lis-site-iterative-redesign.md) — related
 - [Usability tests with ten UNLV students found the library website was not as conducive to discovery of resources and services as hoped](unlv-student-usability-tests-site-hindered-discovery.md) — related
 - [After the Double Diamond redesign, the Digilib Unsri website prototype reached a webuse satisfaction score of 0.85, at the excellent usage level](digilib-unsri-redesign-satisfaction-085.md) — related
+- [Users rated the Open Library Telkom University interface prototype as more usable after a User-Centered Design redesign (SUS 79.5, Good) than the original interface (47.5, Poor)](open-library-sus-79-5-good-after-ucd-redesign.md) — related
+- [A redesigned prototype of a flight-attendant education website scored higher on usability than the existing site (effectiveness 94.29% vs 74.29%, efficiency 95.57% vs 74.19%, SUS 86 vs 59)](redesigned-prototype-improved-usability-scores.md) — related

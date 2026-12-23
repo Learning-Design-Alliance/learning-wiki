@@ -13,7 +13,7 @@ generated:
 # Attention
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 308 claims (197 show a difference, 65 mixed, 46 no difference) · 227 studies (97 causal, 47 associational, 38 review, 18 quant-synthesis, 11 qualitative, 10 design, 6 theoretical), `q1`–`q4` · 54 of 227 report an effect size · 296 claims rest on one study
+> **Evidence** · 315 claims (202 show a difference, 66 mixed, 47 no difference) · 236 studies (104 causal, 47 associational, 39 review, 18 quant-synthesis, 11 qualitative, 11 design, 6 theoretical), `q1`–`q4` · 55 of 236 report an effect size · 302 claims rest on one study
 
 ## Description
 How long a learner can sustain focus, and how readily something else takes it. Distinct from [working memory](working-memory.md): attention governs what *reaches* the store, capacity governs what it holds. It converts into segment length, distractor design, and how much a page may hold in one uninterrupted run. The design lever is mostly subtractive — the strongest findings here are about what to remove [-M].
@@ -342,6 +342,13 @@ How long a learner can sustain focus, and how readily something else takes it. D
 - [Within the experimental group, mind wandering scores decreased significantly from pre-test to post-test after the counseling program](../claims/mind-wandering-decrease-pre-to-post-experimental-group.md) [+M] — measured as an outcome of the instruction studied
 - [Teacher-rated sustained attention rose in the game group and not in the control group, but the groups did not differ after adjusting for pretest](../claims/game-intervention-sustained-attention-gain.md) [+M] — measured as an outcome of the instruction studied
 - [Sustained attention (CPT-IP T scores) increased significantly over 24 weeks of VR-SST in psychiatric day-care patients](../claims/cpt-ip-t-score-increase-24-week-vr-sst.md) [+M] — measured as an outcome of the instruction studied
+- [AI-monitored attention and self-ratings did not line up consistently across three programs: steady attention went with self-rated gains in one, falling attention with no change in another, and the highest attention with no change in the third](../claims/aida-objective-subjective-group-level-convergence.md) [~M] — learners who differ on it differ in outcomes
+- [ERTL showed no significant effect on distraction use over time](../claims/ertl-no-effect-distraction.md) [-W] — measured as an outcome of the instruction studied
+- [Students report that P4C sessions support sustained attention, understanding of textual coherence, and willingness to listen to peers](../claims/p4c-qualitative-listening-experiences.md) [+W] — measured as an outcome of the instruction studied
+- [Sustained visual attention in the lesson concentrated on assessment elements and the navigation bar, which together accounted for roughly 62% of sustained dwell](../claims/assessment-navigation-sustained-attention-concentration.md) [+W] — measured as an outcome of the instruction studied
+- [Children given visual-search training showed greater gains in visual attention span than controls, particularly on the Arabic partial-report task](../claims/intervention-improved-vas-partial-report.md) [+M] — measured as an outcome of the instruction studied
+- [Preferred background music is associated with slightly faster reactions on a sustained-attention task, a mini-review reports](../claims/preferred-background-music-vigilance-small-gain-review.md) [+W] — measured as an outcome of the instruction studied
+- [Second graders given structured motor skills sessions self-report better sustained attention, working memory, and planning and initiation than controls](../claims/motor-skills-sessions-self-reported-attention-memory-planning.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does making material more interesting with details that do not carry the target cost learning?* [Interesting but irrelevant details can impair comprehension and transfer, with effects that vary with the material and the learner](../claims/seductive-details-effect.md) [+S]

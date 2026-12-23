@@ -13,7 +13,7 @@ generated:
 # Executive Function
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 236 claims (140 show a difference, 52 mixed, 44 no difference) · 148 studies (55 causal, 45 associational, 23 review, 18 quant-synthesis, 6 theoretical, 1 design), `q1`–`q4` · 44 of 148 report an effect size · 230 claims rest on one study
+> **Evidence** · 242 claims (144 show a difference, 53 mixed, 45 no difference) · 152 studies (59 causal, 45 associational, 23 review, 18 quant-synthesis, 6 theoretical, 1 design), `q1`–`q4` · 48 of 152 report an effect size · 236 claims rest on one study
 
 ## Description
 Executive function covers inhibitory control, updating working memory, and shifting between tasks or rules. It is measured by performance tasks (such as the Stroop, Flanker and dimensional card-sort tasks) and by teacher or parent ratings. It develops through childhood and adolescence, predicts school readiness and achievement, moderates designs that load self-direction on learners, and is the target of training programmes, whose effects rarely transfer beyond the trained tasks. It underlies [self-regulation](self-regulation.md) and [attention](attention.md) and overlaps with [working memory](working-memory.md).
@@ -272,6 +272,12 @@ Executive function covers inhibitory control, updating working memory, and shift
 - [Music intervention produces smaller and less robust gains in preschool cognitive flexibility than in inhibitory control or working memory](../claims/music-intervention-modest-cognitive-flexibility-gains.md) [~M] — measured as an outcome of the instruction studied
 - [Inhibitory control and cognitive flexibility reaction times were better after 12 weeks in all three PE programs than before, and cognitive flexibility gains were largest in the interdisciplinary program](../claims/pe-improved-ic-cf-ig-cf-gains.md) [+W] — measured as an outcome of the instruction studied
 - [The nursery rhyme group showed a significant inhibitory-control advantage over control only at follow-up, possibly reflecting its simple, repetitive rhythmic structure](../claims/nursery-rhyme-inhibitory-control-follow-up-effect.md) [~M] — measured as an outcome of the instruction studied
+- [The class taught a Fiqh unit on jurisprudential differences rated itself higher than the control class on all four cognitive flexibility dimensions (d = 2.02 to 2.41)](../claims/fiqh-unit-all-four-flexibility-dimensions-improved.md) [+M] — measured as an outcome of the instruction studied
+- [Undergraduates using GenAI with design-thinking scaffolds reported higher cognitive flexibility than those using GenAI without scaffolds](../claims/dt-genai-scaffold-cognitive-flexibility.md) [+M] — measured as an outcome of the instruction studied
+- [Self-reported inhibitory control and emotion regulation favour a motor skills group at post-test, but the time by group interaction is not significant](../claims/motor-skills-inhibitory-control-emotion-regulation-mixed.md) [~M] — measured as an outcome of the instruction studied
+- [Ten weeks of structured fundamental motor skills sessions lead second graders to self-report better overall executive function than regular activity alone](../claims/motor-skills-sessions-better-self-reported-executive-function.md) [+M] — measured as an outcome of the instruction studied
+- [Ten weeks of structured motor skills sessions show no significant group difference in second graders' self-reported cognitive flexibility or theory of mind](../claims/motor-skills-no-difference-cognitive-flexibility-theory-of-mind.md) [-M] — measured as an outcome of the instruction studied
+- [Tenth-grade girls in a class given 12 metamemory training sessions report higher cognitive flexibility than an untrained class, after adjusting for pre-test](../claims/metamemory-training-class-reports-higher-cognitive-flexibility-than-untrained-class-tenth-grade-girls.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does a child's executive function predict achievement, and through what?* [Children's executive function at the beginning of pre-kindergarten predicts growth in mathematics achievement across the pre-kindergarten year](../claims/ef-predicts-preschool-math-growth.md) [+M]

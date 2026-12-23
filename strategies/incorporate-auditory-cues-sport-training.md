@@ -51,6 +51,7 @@ Based on their findings, the authors recommend that "training programs intention
 - [Design auditory-cognitive trainings with natural, relatable speech material and multisensory presentation to target far transfer to real-world listening](naturalistic-multisensory-act-design-strategy.md)
 - [Develop and adopt AI feedback systems that integrate visual and auditory feedback and automatically adapt students' practice plans](integrate-visual-auditory-adaptive-ai-feedback-systems.md)
 - [Offer computer-based self-guided speechreading training as a low-cost complement to hearing aids in aural rehabilitation for middle-aged and older adults](speechreading-training-rehabilitation-complement-strategy.md)
+- [Targeted visual training tailored to skill level to reduce redundant preparatory fixations and strengthen cue recognition](skill-level-targeted-visual-training-strategy.md)
 
 ## Examples
 -

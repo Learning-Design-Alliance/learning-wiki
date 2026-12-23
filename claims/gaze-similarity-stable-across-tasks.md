@@ -51,3 +51,4 @@ Cross-task correlations comparing the physical poster phase with the digital gam
 - [Dyads with high gaze similarity during poster reading attain high average first posttest scores in informal learning](gaze-similarity-poster-learning-gain.md) — related
 - [Speech episodes strengthen the relation between gaze similarity and posttest scores in both poster and game phases](speech-episodes-moderate-gaze-learning.md) — related
 - [Power-up use in the game correlates positively with gaze similarity and with team score](power-ups-gaze-similarity-score.md) — related
+- [Gaze changes learned during virtual search practice do not show up as group differences in a new virtual search task](trained-gaze-changes-not-evident-in-vr-transfer-task.md) — related

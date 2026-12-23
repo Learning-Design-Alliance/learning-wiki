@@ -48,6 +48,7 @@ Reflecting on the coaching modality's superior results, the authors recommend th
 - [Select the EITP delivery modality according to the resources and possibilities available in each situation](select-ei-training-modality-by-resources.md)
 - [Integrate EI into health sciences curricula through structured experiential methods such as reflective journaling, simulation, peer mentoring, and structured debriefing](ei-experiential-curriculum-integration-strategy.md)
 - [Embed EI skills explicitly in the MD curriculum or target them through professional development training](embed-ei-skills-md-curriculum.md)
+- [Embed explicit self-determination development and structured peer interaction in inclusive university curricula](self-determination-and-peer-interaction-strategies-inclusive-university.md)
 
 ## Examples
 -

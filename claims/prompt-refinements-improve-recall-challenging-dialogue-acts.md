@@ -51,3 +51,4 @@ Error analysis of the highest-performing models using confusion matrices. The ar
 - [Provide-Info, Request-Info, and Other are the dialogue act labels most commonly confused by both GPT-4 and T5 classifiers.](provide-info-request-info-other-most-confused-labels.md) — related
 - [Zero-shot GPT-4 with iterative prompt engineering achieves 77.30% dialogue act recognition accuracy, outperforming fine-tuned T5, CRF, and BLSTM baselines on a held-out test set.](gpt4-zero-shot-dialogue-act-recognition-outperforms-t5-baselines.md) — a broader claim this one bears on
 - [Fine-tuned Flan-T5 models perform very poorly on held-out Socratic debugging dialogues](flan-t5-finetuning-poor-socratic-debugging.md) — related
+- [Refined prompts raised multi-label Bloom's Taxonomy micro-F1 from 0.687 to 0.893 on 1,000 held-out learning outcomes](prompt-refinement-raises-bloom-micro-f1.md) — related

@@ -52,3 +52,4 @@ Quasi-experimental GLM repeated-measures analysis in 903 secondary students (472
 - [Anxiety-state levels increased significantly in the experimental group — an unexpected, unfavorable result](happy-12-16-anxiety-state-increase.md) — related
 - [After learning, the experimental group's happiness decreased and frustration and boredom increased significantly, while the control group's emotions did not change significantly.](post-learning-emotion-declines-after-funny-video-induction.md) — related
 - [The article claims constant use of the interactive tool enhances student motivation and the learning process](happy-12-16-motivation-learning-claim.md) — related
+- [Students at risk of educational exclusion reported higher identified regulation after an accessible gamified program (η² = .27)](identified-regulation-gains-accessible-gamification.md) — related

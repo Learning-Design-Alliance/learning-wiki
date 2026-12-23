@@ -77,3 +77,4 @@ Same bootstrapped mediation analysis: the two simple-mediation pathways had conf
 - [Motivation did not mediate the effect of audio-learning on exam grades](motivation-does-not-mediate-exam-grade-effect.md) — related
 - [Academic engagement did not mediate the relationship between feedback format and students’ decisions to access and review feedback](no-engagement-mediation-feedback-access.md) — related
 - [Music type indirectly affected task performance through sequential flow–engagement mediation](sequential-flow-engagement-mediation-music.md) — related
+- [Immersive involvement relates to perceived retention indirectly through gamified motivation and through the serial engagement-to-motivation pathway](serial-mediation-motivation-retention-ai-vr.md) — related

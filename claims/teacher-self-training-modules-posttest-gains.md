@@ -49,3 +49,5 @@ One-group pretest-posttest evaluation of the first project in this R&D study: a 
 - [Knowledge test performance rose significantly from pre- to post-VR training (46.7% to 86.7%) in one uncontrolled pre-post study](vr-chest-tube-knowledge-gains-significant.md) — related
 - [Pre-service teachers who completed a 30-h online emotional intelligence training program achieved significantly higher academic achievement at the end of their bachelor's degree than control students](ei-training-improved-final-academic-achievement.md) — related
 - [Blended learning raises medical students' communication knowledge by roughly 17 points over a face-to-face lecture alone](blended-learning-raises-communication-knowledge-rct.md) — related
+- [Fourteen teachers scored higher on a learning outcome test after an online self-training program than before it](teacher-learning-outcome-test-significant-gains.md) — related
+- [Nine teachers' coaching-skills test scores rose significantly from before to after the Teacher Self-Development Project, meeting the 90/90 standard](coach-program-teachers-meet-90-90-standard.md) — related

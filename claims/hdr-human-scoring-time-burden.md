@@ -73,3 +73,7 @@ Time analysis (Table 8): five graders spent 138 minutes scoring 117 responses pl
 - [Grading one efficient-design unit test takes about 6 minutes or less, about 3 hours for a class of about 30 students](six-minutes-grading-per-student-test.md) — related
 - [Once trained, the ML models annotate student responses far faster than manual application of the measurement scheme (under 1 minute versus about 5 hours per ~100 responses for one problem)](ml-annotation-faster-than-manual-coding.md) — related
 - [An LLM prompted with the DASH framework produced a complete structured evaluation across all 6 DASH elements for 100% of 30 real postsimulation debriefings](llm-dash-debriefing-analysis-feasibility.md) — related
+- [Automated evaluation of a 10-question assessment cost $0.00275 per student using GLM 4.7 Flash](edhivo-evaluation-unit-cost.md) — related
+- [Edhivo's automated evaluation is projected to save over 8 hours of open-ended grading for a 200-student assessment, assuming 5 minutes per student by hand](edhivo-grading-latency-reduction.md) — related
+- All surveyed pilot students agreed or strongly agreed that the interface was easy and that instant feedback improved their learning — related
+- [A pilot deployment of Edhivo supported high-frequency formative pre/post assessments across a full semester with a 36-student cohort](edhivo-pilot-high-frequency-formative-assessment.md) — related

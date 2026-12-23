@@ -81,3 +81,5 @@ Linguistic similarity analysis comparing each final training answer with the cha
 - [Chatbot messaging dominated usage of the Educational AI Hub, and most student queries concerned software help and conceptual/theory help](ai-hub-chatbot-dominant-usage-query-topics.md) — related
 - [AI-mediated dialogue was most traceable to assessed reports when students used it around concrete artefacts and local decisions, as in the V0536 Peg observing-plan case](genai-traceability-concrete-artefacts.md) — related
 - [When the AI assistant generated an incorrect answer, 92% of affected students accepted it, and 61% copied and pasted the erroneous response directly into the answer field](students-accept-incorrect-ai-answers-92-percent.md) — related
+- [Calculus students scored higher on a take-home optimization problem done with ChatGPT than on a near-identical problem done in class without AI](ai-supported-homework-higher-scores-calculus.md) — related
+- [Most higher education students now use generative AI in some form, with a minority incorporating AI-generated text directly into assignments](hepi-2025-nearly-all-students-use-ai.md) — related

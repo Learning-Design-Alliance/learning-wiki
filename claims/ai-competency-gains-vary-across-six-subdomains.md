@@ -66,3 +66,4 @@ Descriptive statistics for the pre-test group (N = 79) on the six competency sub
 ## Related Claims
 - [Largest professional development gains occur in practical application (+27%) and critical evaluation (+26%), with ethical awareness showing the smallest gain (+18%)](pd-gains-largest-application-evaluation-smallest-ethics.md) — related
 - [Professional accuracy showed the smallest improvement among the five dimensions, with some students scoring lower due to uncritical adoption of AI-generated content.](professional-accuracy-gains-smallest-among-dimensions.md) — related
+- [Domain-specific post-test gains favored the experimental group across all four DigComp domains (d = 0.52–1.34), with content creation largest and safety smallest](pbl-domain-specific-digcomp-gains.md) — related

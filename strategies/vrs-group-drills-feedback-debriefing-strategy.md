@@ -67,6 +67,8 @@ The article's VRS session recipe combines collaborative drills with structured r
 - [Implement XR case simulations with a simulation checklist, fiction contract, structured debriefing, and a competence-oriented approach delivered by a competent simulation faculty](xr-simulation-checklist-fiction-contract-debriefing-strategy.md)
 - [Structure each VR history session as orientation, guided exploration, scenario interaction, and reflective debriefing](vr-history-session-four-phase-structure.md)
 - [Small-group turn-taking IVR session structure with post-activity worksheet discussion](small-group-turn-taking-ivr-session-strategy.md)
+- [AI rehearsal of interviews limited to bounded tasks and fictional scenarios with structured debriefing](ai-rehearsal-limited-task-fictional-scenario.md)
+- [Explore more structured implementation models — weekly teaching themes, staged scenario release, faculty-led debriefing, and curriculum integration — to support consistent engagement](structured-implementation-models-ai-consultation.md)
 
 ## Examples
 -

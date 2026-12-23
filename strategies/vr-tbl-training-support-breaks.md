@@ -49,6 +49,7 @@ A delivery strategy for VR-based TBL in which instructors resolve technical prob
 - [Prioritize enjoyment and usability when selecting and implementing VR anatomy software, including pre-session practice and technical support](prioritize-enjoyment-usability-vr-anatomy-implementation.md)
 - [Pair TBL courses with faculty development sessions and student orientation on TBL objectives](faculty-development-and-orientation-for-tbl.md)
 - [Support IVR refresher implementation with device orientation, instructional user guide videos, and reinforced safety measures and maximum usage times](ivr-refresher-orientation-support-strategy.md)
+- [Running headset VR in small groups with a shared monitor](small-group-headset-vr-shared-monitor.md)
 
 ## Examples
 -

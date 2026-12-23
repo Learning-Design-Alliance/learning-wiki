@@ -47,3 +47,4 @@ Qualitative 'social aspects' category from the systematic text condensation of t
 ## Related Claims
 - [Participants with disabilities reported that SonoUno allowed them to explore data and choose options at will, an autonomy they said few research tools offer](sonouno-choice-needs-autonomy.md) — related
 - [Participants became much more confident using SonoUno in the second session, indicating a fast learning curve, but requested training in both the tool and the sonification technique](sonouno-fast-learning-curve-training-needs.md) — related
+- [Workshop experts reported that uneven music literacy among students makes sonification activities harder to run and potentially discriminatory](uneven-music-literacy-challenges-sonification-activities.md) — related

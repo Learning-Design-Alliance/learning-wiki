@@ -63,3 +63,4 @@ ANCOVA on post-test mock scores in a 16-week quasi-experiment with intact classe
 - [Instructor-designed AI innovations improved student learning in applied STEM classes, by 0.32 SD at the student level and 0.26 SD at the class level](instructor-designed-ai-improves-learning-rct.md) — related
 - [Undergraduate data science students receiving structured AI feedback showed higher post-test critical thinking than matched controls receiving instructor feedback (adjusted difference 5.64 points)](structured-ai-feedback-higher-critical-thinking-psm.md) — related
 - [University students given AI-mediated formative feedback gained more on assessment scores over eight weeks than a non-equivalent control group (19.8 versus 9.0 points)](ai-formative-feedback-raises-assessment-scores-quasi-experiment.md) — related
+- Post-test mean was 74.44% ± 16.17% on a higher-order, non-parallel assessment, interpreted descriptively — related

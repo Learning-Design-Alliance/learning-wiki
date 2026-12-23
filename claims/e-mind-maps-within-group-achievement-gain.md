@@ -46,3 +46,4 @@ Within-group Wilcoxon test on the 15-student experimental group's achievement ra
 
 ## Related Claims
 - [The experimental group showed statistically significant pre-to-post achievement gains in the EFL teaching methods course after Blackboard-based instruction](blackboard-instruction-significant-prepost-gains-efl-methods.md) — related
+- [A significant difference favoring the mind-mapping group already emerged at the Week 3 mid-test](mind-mapping-mid-test-significant-week3.md) — related

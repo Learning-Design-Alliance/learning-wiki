@@ -65,3 +65,4 @@ Descriptive statistics from the SRL ANCOVA in the RCT (TG N = 31, CG N = 30); Ta
 - [The flipped classroom significantly increased instrumental, integrative and intrinsic motivation factors](flipped-classroom-raises-other-motivation-factors.md) — related
 - [ChatGPT-based writing instruction improved learners' writing skills and motivation, and in one program teacher self-efficacy, relative to controls](chatgpt-instruction-improves-writing-skills-motivation.md) — reports the opposite
 - [AI-supported PBL students reported significantly higher intrinsic motivation than traditional PBL students](ai-supported-pbl-motivation-effect.md) — related
+- [Self-reported amotivation falls more in a writing section with AI feedback than with teacher feedback, while extrinsic motivation does not differ](amotivation-falls-more-extrinsic-motivation-unchanged-ai-feedback-section-academic-writing.md) — related

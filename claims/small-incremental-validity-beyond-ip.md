@@ -55,3 +55,4 @@ Meta-analytic covariate-combination results from the German samples quantify inc
 - [Adding placement test scores as baseline covariates yields only a small gain in explained outcome variance, similar to adding survey covariates](cc-placement-tests-small-r2-gain.md) — a narrower finding that bears on this claim
 - [Pretests and sociodemographics explain incremental variance over and above each other, with the largest gains in elementary school at classroom and school levels](incremental-variance-pretest-plus-sociodemographics.md) — related
 - [Pretest scores explain substantial variance in achievement at all levels, with larger proportions at classroom and school levels in secondary than elementary school](pretest-explained-variance-german-grades.md) — related
+- [The four moderation interactions are statistically significant but small, adding only 0.34–0.49% of explained variance](moderation-incremental-effects-small.md) — related

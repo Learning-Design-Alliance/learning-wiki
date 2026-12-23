@@ -102,3 +102,4 @@ ANOVA across majors (English, Journalism, Education, Arabic, Others) in the expe
 - [Male and female students did not differ significantly in any of the questions about students' views towards early clinical exposure](ece-attitudes-no-gender-differences.md) — related
 - [Group differences in perceived scientific inquiry competence did not vary by gender in this study](dmg-stem-pbl-no-gender-moderation.md) — related
 - [Perceptions of the VR environment do not differ significantly between educational-technology majors and non-technical majors](no-major-differences-vr-perceptions.md) — related
+- [No disciplinary differences emerged in any trust dimension across administrative/economics, humanities, and scientific majors](no-disciplinary-differences-trust-ai-content.md) — related

@@ -54,3 +54,4 @@ Classification of the 84 studies using the Bond et al. (2024) typology found "AI
 - [Chatbots were the most frequently used AI application type for supporting SRL, followed by evaluation systems](chatbots-most-common-ai-srl-application.md) — related
 - [Mobile devices enable just-in-time adaptive interventions that flexibly adapt support to students' changing internal and contextual states](jitai-just-in-time-mobile-support.md) — related
 - [AI in psychomotor ITS is used predominantly for feedback construction rather than for task recommendation or adaptation](its-ai-feedback-over-recommendation.md) — related
+- [Systematic review identifies AI-supported learning designs structured through activation, demonstration, application, problem-centred learning, and integration](ai-supported-learning-design-five-principles-weng-chiu.md) — related

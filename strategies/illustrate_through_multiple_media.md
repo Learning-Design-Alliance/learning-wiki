@@ -89,6 +89,8 @@ Multimedia works when the combination reduces extraneous load and enables refere
 - [Integrate expert-narrated videos as pre-session material within a blended neuroangiography curriculum combining case-based learning, discussion, and simulation practice](blended-video-neuroangiography-curriculum.md)
 - [Integrate animated video education into pre-procedural patient education](animated-video-preprocedural-education-strategy.md)
 - [Introduce modern physics concepts through conceptually accurate visual models such as Feynman diagrams, suited to animated ICT presentation](feynman-diagram-visual-models-strategy.md)
+- [Design demonstration videos with textual and visual cues and pair them with supplementary explanatory videos](cued-supplemented-demonstration-video-design.md)
+- [Integrating dynamic knowledge visualization with structured learning pathways when designing online learning environments](integrate-knowledge-visualization-with-structured-pathways-strategy.md)
 
 ## Examples
 - **PhET Interactive Simulations** (https://phet.colorado.edu) — research-validated science simulations paired with guided inquiry activities; studies show simulation-plus-guided-activity outperforms simulation alone [~M]

@@ -48,3 +48,4 @@ Kolmogorov-Smirnov tests on the treatment group's two SSRS measurements found ea
 - [A 4-week structured playful activity program during schoolyard breaks improves kindergarten children's total social skills](structured-playfulness-program-improves-kindergarten-social-skills.md) — a broader claim this one bears on
 - [Behavioral problem scores (externalizing, internalizing, hyperactivity) decreased after the playful program](playful-program-reduces-behavioral-problem-scores.md) — related
 - [Combined intervention significantly increased playfulness across all domains (extent, intensity, skill) with significant group, time, and group by time effects.](combined-play-mindfulness-increases-playfulness.md) — related
+- [Classroom participation rises significantly (p < .001) in experimental-group students during the accessible playful-experiences program](classroom-participation-increase-playful-program.md) — related

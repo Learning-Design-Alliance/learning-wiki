@@ -50,3 +50,4 @@ Moderator analysis of the 11 pooled studies by scientific discipline. The articl
 - [Grade level (JHS vs SHS) does not significantly moderate PBL’s effect on science achievement, though the SHS effect size is descriptively larger](pbl-grade-level-moderator-no-significant-difference.md) — related
 - [Stratified teaching positively affects all seven studied subjects, with larger effects in English, physics, and geography than in chemistry, biology, and mathematics](stratified-teaching-subject-effects-english-physics-geography.md) — related
 - [Effect of PBL on attitude does not vary significantly by scientific field (science, mathematics, social sciences)](pbl-attitude-scientific-field-moderator-null.md) — related
+- [Applied-science students report higher UX scores than social-science students, but layout-related evaluation patterns do not differ by discipline](discipline-ux-difference-layout-null.md) — related

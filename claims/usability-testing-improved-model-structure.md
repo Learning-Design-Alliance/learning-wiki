@@ -60,3 +60,4 @@ Internal validation through model usability tests with the instructional design 
 - [Pilot participants recommended revising the lecture-heavy session format and revisiting content to remove redundancies across sessions](sattaa-pilot-feedback-redesign.md) — related
 - [The authors report that cycles of refinement made a set of activities in a secondary-school quantum course effective at a local level, with no comparison group described](refinement-cycles-local-effectiveness-quantum-course.md) — related
 - [Small-scale iterative testing can improve usability: two questionnaire cycles showed improvement after design changes in one reviewed study](two-cycle-testing-improved-usability.md) — related
+- [Iterative usability testing of SMARTCLOTH web prototypes showed error rates and required guidance decreasing as prototypes evolved](smartcloth-errors-guidance-decreased-iterations.md) — related

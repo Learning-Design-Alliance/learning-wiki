@@ -13,7 +13,7 @@ generated:
 # Gender
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 784 claims (412 show a difference, 208 mixed, 164 no difference) · 562 studies (308 associational, 162 causal, 32 review, 23 quant-synthesis, 17 design, 12 theoretical, 8 qualitative), `q1`–`q4` · 80 of 562 report an effect size · 773 claims rest on one study
+> **Evidence** · 787 claims (413 show a difference, 209 mixed, 165 no difference) · 565 studies (309 associational, 164 causal, 32 review, 23 quant-synthesis, 17 design, 12 theoretical, 8 qualitative), `q1`–`q4` · 80 of 565 report an effect size · 776 claims rest on one study
 
 ## How to read this page
 
@@ -822,6 +822,9 @@ Gender is recorded in most education studies, usually as a binary category taken
 - ['Clever' words for scientists were less common after a role model show than before it, with a larger drop among girls](../claims/show-reduced-clever-perception.md) [+M] — an instructional effect differs by group
 - [No significant gender or Group × Gender effects on SGTM outcomes, with limited power for interactions](../claims/sgtm-no-gender-moderation-low-power.md) [-M] — an instructional effect differs by group
 - [Intervention effects on preschoolers' motor skills and self-regulation did not significantly differ by sex](../claims/pl-intervention-effects-not-differ-by-sex.md) [-M] — an instructional effect differs by group
+- [Girls reported using more of the taught self-regulated learning strategies in mathematics than boys, while knowledge progression showed no significant gender difference](../claims/girls-report-more-strategy-use-than-boys.md) [~M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [The group association did not differ by baseline performance or sex (exploratory interactions non-significant)](../claims/sit-reach-group-interactions-null.md) [-W] — an instructional effect differs by group
+- [In the soccer-based unit, girls showed a larger normalized gain than boys, while gains in the comparison group were similar](../claims/soccer-stem-unit-larger-normalized-gain-girls-than-boys.md) [+M] — an instructional effect differs by group
 
 ## The evidence by question
 - *Do girls and boys differ in mathematics and reading achievement, by how much, and where in the distribution?* [Across nations, boys outperform girls in mathematics by a small average margin while girls outperform boys in reading by a margin three times larger](../claims/pisa-sex-differences-math-small-reading-three-times-larger.md) [+M]

@@ -51,3 +51,4 @@ Six-week randomized controlled trial in which 75 freshmen wore Xiaomi 8 bracelet
 - [Twelve-year-olds in a 10-week play-based after-school program improved 20-m sprint performance relative to regular physical education (group×time interaction, F(1,46) = 11.03, p < 0.002)](play-based-program-improved-20m-sprint.md) — related
 - [A 15-week gamification-based physical activity program improves college students' cardiorespiratory fitness more than traditional lectures](gamification-program-improves-crf-college-students.md) — related
 - [Flipped classroom intervention significantly increases college students' total physical activity and moderate-to-vigorous physical activity compared with traditional instruction immediately post-course.](fc-increases-total-pa-and-mvpa-post-course.md) — related
+- [Changes in BMI and 50-meter run time within the intervention were not statistically significant](sem-pfpm-bmi-50m-run-nonsignificant.md) — reports the opposite

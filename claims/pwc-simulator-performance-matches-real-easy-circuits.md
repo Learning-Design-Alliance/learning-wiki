@@ -50,3 +50,4 @@ Randomized controlled pilot study of 31 expert PWC users with neurological disor
 - [Wheelchair Skill Test scores do not differ between real and virtual driving conditions](wst-scores-no-difference-real-virtual.md) — related
 - [Higher NASA-TLX mental load is associated with longer completion times and more collisions in VR](mental-load-predicts-time-and-collisions-vr.md) — related
 - [Mental load is higher in the VR simulator than in real conditions on all three circuits, and does not increase with circuit difficulty](mental-load-higher-vr-all-circuits.md) — related
+- [Collisions do not differ significantly between experienced and first-time wheelchair users driving a virtual power wheelchair, who all complete the indoor tasks correctly](experienced-and-new-wheelchair-users-no-difference-simulator-collisions.md) — related

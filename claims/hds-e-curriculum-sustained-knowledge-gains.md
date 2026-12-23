@@ -50,3 +50,4 @@ Repeated-measures analysis of long-term follow-up surveys from clinicians who co
 - [A case-based e-learning course on patient safety significantly increased medical students' technical knowledge, and the gains persisted one year later](elpas-knowledge-gains-retained-one-year.md) — a broader claim this one bears on
 - [Long-term improvements did not differ by curriculum delivery strategy](hds-delivery-strategy-no-effect-long-term.md) — related
 - [Effects of computer-tailored interventions peak at 4-12 months post baseline and decline significantly after intervention completion](tailored-effects-peak-4-12-months-then-decline.md) — reports the opposite
+- [Clinicians' knowledge scores on liver cyst management rose after a guideline-based e-learning module and stayed above baseline at three months](elearning-knowledge-gains-liver-cyst.md) — related

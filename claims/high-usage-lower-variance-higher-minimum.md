@@ -71,3 +71,4 @@ Regression and descriptive comparison of students grouped by total utterances (b
 - [Chatbot usage improves tenth-grade students' knowledge quality in physics self-study](chatbot-usage-improves-physics-knowledge-quality.md) — related
 - [Habitual everyday AI-chatbot use was positively associated with the number of exams taken and passed, but not with course grades](everyday-ai-use-more-exams-not-better-grades.md) — related
 - [Chatbot-assisted students showed larger gains or engagement with more frequent interaction, instant feedback and more professional task contexts](three-moderators-chatbot-intervention-effect.md) — related
+- [In the standard AI condition only, infrequent chatbot users reported lower User Adoption and Learning Management ratings than frequent users, while no significant frequency-related comparison was reported for VCC](rare-chatbot-users-lower-ratings-standard-ai.md) — related

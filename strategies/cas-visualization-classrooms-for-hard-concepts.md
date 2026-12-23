@@ -49,6 +49,7 @@ The authors recommend using technology to concretize mathematical concepts that 
 - [Prepare conceptual change texts enriched with metaconceptual activities for mathematics and science topics containing abstract concepts](prepare-metaconceptual-cct-abstract-topics.md)
 - [Use computer simulations and software visualizations extensively to build students' visualization of quantum mechanics concepts](computer-simulations-visualize-quantum-concepts.md)
 - [Adopt GeoGebra software for classroom mathematics teaching to develop student abilities](geogebra-classroom-adoption-strategy.md)
+- [Adopt dynamic visualization tools like GeoGebra for parabolic and algebraic topics with teacher training, learner-centered group work, and adequate ICT facilities](integrate-geogebra-dynamic-visualization-mathematics-strategy.md)
 
 ## Examples
 -

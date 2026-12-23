@@ -51,6 +51,7 @@ The authors distill lessons from a study whose execution was disrupted by ICU st
 
 - [Future ISS research and evaluation should include detailed demographic and contextual data, develop valid data collection tools, and identify optimal frequency and length of simulations](iss-future-research-recommendations.md)
 - [Prioritize longitudinal studies tracking trainees from simulation to real-world surgical performance](longitudinal-simulation-to-or-tracking-studies.md)
+- [Repeat VR trauma team training every six months with rotating roles](repeat-vr-trauma-team-training-rotating-roles.md)
 
 ## Examples
 -

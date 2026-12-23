@@ -52,3 +52,4 @@ Narrative synthesis across 16 studies in a systematic review of PBL in pre-regis
 - [Students perceive case-based learning as developing early clinical reasoning and critical thinking in the preclinical years](cbl-perceived-clinical-reasoning-development.md) — related
 - [In an RCT, pharmacy students taught with PBL rated their own problem-solving and self-directed learning significantly higher on a questionnaire than LBL students did](pbl-rct-higher-problem-solving-self-directed-learning.md) — a narrower finding that bears on this claim
 - [PBL is associated with improved communication, discussion, and teamwork skills in pharmacy students](pbl-strengthens-communication-teamwork-pharmacy.md) — related
+- [Cognitive competencies are the most prominent domain developed through NbS learning](nbs-cognitive-competencies-most-prominent.md) — related

@@ -51,3 +51,4 @@ Quasi-experimental study with 42 kindergarten children aged four to six in two H
 - [No significant differences in emotional manifestation scores were found between intervention and control groups.](null-emotion-scores-combined-play-mindfulness.md) — related
 - [Post-intervention expressive suppression scores were significantly higher in the Happy Sport group than the control group](happy-sport-expressive-suppression-post-difference.md) — related
 - [Loose parts play and relaxation programs each increase preschoolers' positive emotion expression relative to a waitlist control over 12 weeks](lpp-relaxation-increase-positive-emotion-expression.md) — related
+- [Bush School students reported more happiness in nature than waitlist students before the programme began and stayed high at follow-up, while the waitlist group rose to 72%; the group × time interaction does not show a gain from Bush School](nature-happiness-significant-effects-bush-school.md) — related

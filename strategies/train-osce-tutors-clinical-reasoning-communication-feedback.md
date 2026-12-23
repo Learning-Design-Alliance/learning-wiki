@@ -49,6 +49,8 @@ The authors recommend that feedback training for OSCE tutors go beyond teaching 
 
 - [Implement formal peer tutor training programs under faculty supervision within simulation curricula](formal-peer-tutor-training-faculty-supervision.md)
 - [Match the feedback format to the educational goal: short immediate direct-observation feedback for busy clinics, delayed video-based feedback for professionalism, communication and clinical reasoning](match-feedback-format-to-educational-goal.md)
+- [Embed formative OSCE-based communication modules in professionalism curricula with format-matched control comparators, faculty development, and exploration of virtual/tele-simulation adjuncts](formative-osce-dispute-prevention-curricular-strategy.md)
+- [Pair professionalism education with faculty development and experiential strategies targeting clinical barriers](pair-professionalism-teaching-with-environment-interventions.md)
 
 ## Examples
 -

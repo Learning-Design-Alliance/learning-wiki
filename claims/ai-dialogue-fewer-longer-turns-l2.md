@@ -56,3 +56,4 @@ Paired comparison of 78 learners' human-human vs. AI dialogues in a counterbalan
 - [In the pilot data, high-progress and low-progress students had similar numbers of dialogue turns per session, but high-progress students produced longer utterances (15.3 vs 11.5 words per turn)](hp-longer-utterances-similar-turn-counts.md) — related
 - [Turn-taking differed sharply across quality groups and modalities: HQ-PP dyads showed balanced contributions while AI sessions showed extreme asymmetry and transactional student responses](turn-taking-asymmetry-ai-transactional.md) — related
 - [Dialogue-based CALL practice has a significant medium effect on L2 proficiency development (d = 0.59)](dialogue-based-call-medium-overall-effect.md) — related
+- [AI Cosmos produces a turn-rich, more iterative interaction pattern at equal total input volume](ai-cosmos-turn-rich-interaction-structure.md) — reports the opposite

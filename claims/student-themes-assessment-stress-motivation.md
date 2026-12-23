@@ -97,3 +97,4 @@ Under the effort-outcome alignment theme, students reported disconnects between 
 - [Students preferred frequent, low-stakes assessments in online courses, citing feedback, low anxiety, and flexibility](frequent-low-stakes-assessments-preferred.md) — related
 - [Poor motivation and expectation are barriers to e-learning in health sciences education](poor-motivation-expectation-barrier-e-learning.md) — related
 - [In the one course where the online cohort earned fewer A grades, some students said the assessment did not match the course materials and the expectations were unclear](ics-ii-online-underperformance-misaligned-assessment.md) — a narrower finding that bears on this claim
+- [In end-of-course reflections, students said the narrative raised the stakes of their projects, describing work to satisfy their client and represent their company](narrative-raised-stakes-motivation-engagement.md) — related

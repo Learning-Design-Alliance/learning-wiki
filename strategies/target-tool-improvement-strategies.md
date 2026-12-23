@@ -46,6 +46,7 @@ Based on the evaluation, the authors recommend concrete improvements to the TARG
 
 - [Complement existing writing instruction with a pre-class textual simulation plus curated reading materials and mentor forums](simulation-complement-to-writing-instruction-workflow.md)
 - [Improve the board game via an assisting app, progressive knowledge sequencing, and added character-card scenarios](board-game-improvement-strategies.md)
+- [Improve eLearning uptake and completion via profession-tailored module assignment, CPD-aligned certificates, and targeting early-career transition points](cpd-certificates-and-tailored-assignment-strategies.md)
 
 ## Examples
 -

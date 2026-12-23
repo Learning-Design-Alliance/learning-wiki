@@ -56,3 +56,4 @@ Paired-samples t-tests (N=84) comparing pre-post CT Self-Perception Scale scores
 - [Workshop participation yields large gains in self-reported AI knowledge and understanding of AI training, a medium gain in understanding of bias, and a small gain in confidence](workshop-gains-ai-knowledge-confidence.md) — related
 - [One-day AI literacy workshops significantly increase secondary students' recognition of AI in algorithmic recommendation platforms such as Netflix, TikTok and Spotify](workshops-increase-ai-recognition-recommendation-platforms.md) — related
 - [Optimism about AI feedback is largely perception-driven: 70% of included studies are Tier C/D designs while Tier A/B designs yield more cautious, mixed evidence](perception-driven-optimism-evidence-imbalance.md) — a broader claim this one bears on
+- [CT test performance improved significantly after the eight-week Socratic agent intervention](socratic-agent-ct-test-improvement.md) — related

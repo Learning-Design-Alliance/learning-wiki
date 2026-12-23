@@ -67,3 +67,4 @@ Correlational analyses in the same field study (N = 358) showed all achievement 
 - [Adolescents' negative math emotions (anger, anxiety, shame, boredom, hopelessness) negatively predict subsequent math grades](negative-math-emotions-predict-subsequent-grades.md) — related
 - [Boredom relates negatively to students' academic performance, including perceived current progress and subsequent course grades](boredom-negatively-related-academic-performance.md) — related
 - [A more negative emotional climate went with poorer LEGO task performance in both leadership conditions, while a more positive climate went with better performance only in the transformational condition](emotional-climate-performance-correlation.md) — related
+- [Being in a high-achieving group lowers students' self-confidence and perceived control and worsens their achievement emotions](high-achieving-group-lowers-control-and-worsens-emotions.md) — related

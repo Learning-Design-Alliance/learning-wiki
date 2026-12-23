@@ -131,6 +131,7 @@ Belonging uncertainty — doubt about whether one fits in a setting — dispropo
 - [Transform the culture of physics so it signals to female students that they belong, alongside boosting science capital and utility value](../strategies/transform-physics-culture-signal-belonging.md)
 - [Interventions that strengthen belonging, academic confidence, and social connection—particularly for women in male-dominated STEM fields](../strategies/belonging-confidence-connection-interventions.md)
 - [Support diverse authentic self-expression and foster interpersonal peer connections to cultivate belonging in physics courses](../strategies/support-expression-foster-peer-connections-belonging.md)
+- [Build classroom belonging for early adolescents at school, class and teacher level](../strategies/school-class-teacher-level-belonging-supports-early-adolescents.md)
 
 ## Key Sources
 - Walton, G. M., & Cohen, G. L. (2011). A brief social-belonging intervention improves academic and health outcomes of minority students. *Science, 331*(6023), 1447–1451. [doi:10.1126/science.1198364](https://doi.org/10.1126/science.1198364)

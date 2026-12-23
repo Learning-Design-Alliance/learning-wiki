@@ -47,6 +47,7 @@ A design recommendation the article reports for constructing cases: the ideal ca
 - [Authentic Learning Tasks](authentic_learning_tasks.md)
 - [Derive simulation scenarios from real clinical events and pitch them to the learners' background at the edge of their comfort zone](real-event-scenarios-at-comfort-zone-edge.md)
 - [Select case studies aligned with practitioners' daily activities, rich in complexity and stakeholder diversity](case-study-selection-for-practitioners-strategy.md)
+- [Engage students as co-creators of real clinical scenarios within a mobile learning platform](student-co-creation-of-clinical-scenarios.md)
 
 ## Examples
 -

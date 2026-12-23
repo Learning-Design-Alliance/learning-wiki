@@ -72,3 +72,4 @@ Problems in the article itself, found on checking this page against it: The abst
 - [Positive relationships with professors, community partners, and peer mentors are associated with increased intention to be civically engaged](positive-relationships-increase-civic-engagement-intention.md) — related
 - [Professor-student relationship quality correlates with multiple civic engagement outcomes in both directions](professor-relationship-quality-civic-engagement-bidirectional.md) — related
 - [Positive SLAM-student relationship qualities correlate with civic action](slam-relationship-quality-correlates-civic-action.md) — related
+- [Service-learning meta-analysis of 62 studies finds significant gains in civic engagement, social skills, academic performance, and attitudes](service-learning-civic-gains-celio.md) — related

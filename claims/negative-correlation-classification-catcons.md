@@ -53,3 +53,4 @@ Interpretability analysis (RQ4) correlating Bloom-level classification accuracy 
 - [High-utility questions are weakly related to exam-question similarity and Bloom's cognitive depth, suggesting they are not paraphrases of exam questions](high-utility-questions-not-exam-paraphrases.md) — related
 - [Chain-of-thought prompting modestly improves case consistency and completeness but reduces controlled disclosure](cot-prompting-reduces-controlled-disclosure.md) — related
 - [Question categories relate differently to performance, though no significant overall score differences by category were detected](question-categories-performance-relation.md) — related
+- [Exact-match subset accuracy for six-level Bloom classification rose from 0.418 to 0.636 in one single-group pre-test/post-test evaluation of held-out outcomes](prompt-refinement-raises-bloom-subset-accuracy.md) — related

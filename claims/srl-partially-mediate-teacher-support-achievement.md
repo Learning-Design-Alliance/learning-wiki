@@ -49,3 +49,4 @@ Mediation model analysis showed "the predictive effect of perceived teacher supp
 
 ## Related Claims
 - [SRL activity only partially mediates the effect of SRL interventions on achievement in higher education](srl-partial-mediation-achievement-higher-ed.md) — related
+- [SRL gains partially mediated intervention effects on academic and engagement-related outcomes, with a compensatory equity pattern favoring lower-resource students](srl-mediation-compensatory-moderation.md) — related

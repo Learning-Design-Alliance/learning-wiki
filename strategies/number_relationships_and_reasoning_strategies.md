@@ -61,8 +61,10 @@ Strategy-based fact instruction produces better retention and transfer than dril
 7. Extend the relationship to new domains — Make-a-Whole for 0.7 + 0.4, compensation for 3.98 + 2.17 — to build transfer.
 
 ## Related Strategies
+
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — strategy instruction builds directly on secured relationships (doubles, benchmarks), so activating them before new facts is essential
 - [Analogies](../strategies/analogies.md) — Making 10 in whole numbers is the analogy for Make-a-Whole in fractions and decimals
+- [Replace recall-heavy tests in foundational sciences with tasks that reward reasoning](replace-recall-heavy-tests-with-reasoning-tasks-foundational-sciences.md)
 
 ## Examples
 - **Making 10:** 8 + 5 → take 2 from the 5 to make 10, leaving 10 + 3 = 13. Later: 0.8 + 0.5 → 1 + 0.3 = 1.3.

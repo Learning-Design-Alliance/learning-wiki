@@ -46,7 +46,7 @@ sources:
 # Motivation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 176 claims (114 for, 60 mixed, 2 against) · 151 studies (47 causal, 33 review, 30 associational, 13 quant-synthesis, 12 theoretical, 10 qualitative, 6 design), `q1`–`q4` · 30 of 151 report an effect size · 161 claims rest on one study
+> **Evidence** · 177 claims (115 for, 60 mixed, 2 against) · 152 studies (48 causal, 33 review, 30 associational, 13 quant-synthesis, 12 theoretical, 10 qualitative, 6 design), `q1`–`q4` · 30 of 152 report an effect size · 162 claims rest on one study
 
 ## Conditional relationship
 
@@ -258,6 +258,7 @@ Read 2026-10-19 and left here because they do not change the model. Claims attac
 - [Attribution retraining and growth mind-set instruction improve perceived control, emotions, persistence, and academic performance](../claims/attribution-retraining-growth-mindset-benefits.md) [+W] — attached 2026-12-13 from Lisa Linnenbrink-Garcia et al. (2016), which proposed "Support competence through well-designed instruction, challenging work, and informational and encouraging feedback"; tests this page's relationship.
 - [Prior perceived control in math positively predicts subsequent enjoyment and negatively predicts subsequent anger and boredom, with no significant reverse effects](../claims/control-appraisals-predict-subsequent-math-emotions.md) [+W] — attached 2026-12-14 from Lara Forsblom et al. (2021), which proposed "Promote students' positive perceptions of control and value to foster positive emotional experiences and achievement in math".
 - [Prior perceived value of math positively predicts subsequent enjoyment and negatively predicts subsequent anger and boredom, with value effects on enjoyment and boredom significant only from Time 1 to 2](../claims/value-appraisals-predict-subsequent-math-emotions.md) [+W] — attached 2026-12-14 from Lara Forsblom et al. (2021), which proposed "Promote students' positive perceptions of control and value to foster positive emotional experiences and achievement in math".
+- [Career calling amplifies the negative effect of AI-assisted revision on psychological ownership and on the indirect path to state pride](../claims/calling-amplifies-ai-ownership-cost-task.md) [+W] — attached 2026-12-23 from Ma et al. (2026), which proposed "Design educational AI systems and institutional AI policy to protect teachers' psychological ownership, especially for high-calling teachers".
 
 ## Objective and learner-valued goal
 
@@ -349,6 +350,7 @@ Starting, effort, voluntary persistence, enjoyment, reported motivation and lear
 - [Communicate course structure and expectations early to support students' self-efficacy at course start](../strategies/early-structure-communication-supports-self-efficacy.md)
 - [Improve equity and inclusion in introductory physics, including interventions to boost self-efficacy, growth mindset and sense of belonging](../strategies/equity-inclusion-interventions-introductory-physics.md)
 - [Raise attainment value for low-expectancy students and foster expectancy for low-value students, using task-value activities and messages with caution](../strategies/task-value-activities-messages-buffer-low-expectancy.md)
+- [Build confidence and lower the perceived cost of study time within self-regulated learning training](../strategies/srl-training-target-self-efficacy-and-opportunity-cost.md)
 
 ### Illustrative
 
@@ -447,7 +449,7 @@ Motivation matters because learners do not invest effort purely because instruct
 # Target Each Expectancy-Value Component in Policy and Teacher Training for AI
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 5 claims (5 for) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The paper's concluding recommendation: educational policies and teacher training programs for AI integration should address every component of Expectancy-Value Theory. It "highlighted the importance of increasing teachers' expectations, attainment values, utility values, and intrinsic/interest values regarding the use of AI applications", and discussed strategies for reducing cost perceptions, repeating in each section that such programs are "of great importance".
@@ -489,7 +491,7 @@ The paper's concluding recommendation: educational policies and teacher training
 # Foster learners' enjoyment and accumulated L2 learning experience to motivate effort
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 5 claims (5 for) · 7 studies (3 review, 1 causal, 1 quant-synthesis, 1 associational, 1 theoretical), `q1`–`q4` · 1 of 7 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 From the finding that the L2 learning experience and intrinsic motivation were the strongest predictors of intended effort, the authors draw a pedagogical conclusion: "learners' accumulated L2 learning experience and their enjoyment in L2 learning are crucial in motivating themselves." Teachers should design learning experiences that build positive engagement with the immediate learning context rather than relying mainly on future-self visions or external pressure.
@@ -531,7 +533,7 @@ From the finding that the L2 learning experience and intrinsic motivation were t
 # Growth Mindset
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 13 claims (6 for, 4 mixed, 3 against) · 17 studies (6 review, 4 causal, 3 theoretical, 1 quant-synthesis, 1 associational, 1 qualitative, 1 design), `q1`–`q4` · 1 of 17 report an effect size · 8 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 Growth mindset is the belief that intellectual and performance abilities are malleable and can be developed through effort, effective strategies, and help-seeking. As a design principle, it recommends (a) explicitly teaching learners about the malleability of ability and how the brain changes with learning, and (b) aligning feedback, task design, and grading practices so that effort, strategy use, and progress — not innate talent — are what get noticed and rewarded.
@@ -663,7 +665,7 @@ Mindset interventions are best understood as small motivational levers, not stan
 # Foster Growth Mindset
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 3 claims (3 for) · 5 studies (2 causal, 2 review, 1 theoretical), `q2`–`q3` · 0 of 5 report an effect size · 1 claim rests on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 Fostering a growth mindset means designing instruction so that effort, revision, and strategic improvement are treated as normal parts of learning rather than as signs of low ability. In practice, this principle is less about slogans and more about the surrounding message system: what gets praised, how errors are discussed, whether progress is made visible, and whether learners are given a credible path to improve. Growth-mindset-oriented environments help learners interpret difficulty as information about strategy and support needs instead of as proof that they cannot succeed.

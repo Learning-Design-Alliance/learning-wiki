@@ -50,6 +50,7 @@ The article recommends teacher education students be encouraged to identify wher
 - [Map and audit existing teacher education courses across disciplines against the TDC framework to identify competency-building opportunities](tdc-course-mapping-audit-strategy.md)
 - [Embed research methods and creative activity across physics studies to strengthen competency formation](embed-research-methods-across-physics-studies.md)
 - [Integrate pedagogic-didactic competence, content knowledge and socio-emotional skills in authentic teaching practice within health education teacher education](integrated-authentic-practice-he-teacher-education.md)
+- [Teacher training to identify socio-emotional demands embedded in project work and transform them into intentional learning opportunities](teacher-training-sel-demands-pbl.md)
 
 ## Examples
 -

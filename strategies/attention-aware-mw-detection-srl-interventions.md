@@ -52,6 +52,7 @@ The review recommends that automated, unobtrusive mind-wandering detection via m
 
 - [Use multimodal data and time-sensitive analyses to capture situational motivational processes](multimodal-data-time-sensitive-analyses-motivation.md)
 - [Teach students a set of attentiveness strategies, including digital detox, to increase classroom attentiveness](attentiveness-strategies-digital-detox-strategy.md)
+- [Time feedback or prompts from changes in keystroke rhythm, once validated as a trigger](keystroke-rhythm-triggered-feedback-timing.md)
 
 ## Examples
 -

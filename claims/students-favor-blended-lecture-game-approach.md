@@ -54,3 +54,4 @@ Preference question in the end-of-course gamer survey (n=30), with first, second
 - [Most teaching staff easily adapted to TBL and preferred blended learning after the pandemic, but few favored TBL for all activities](staff-adapted-tbl-prefer-blended.md) — related
 - [Most surveyed medical students preferred pre-class online videos with in-class case discussion over traditional lecture](students-prefer-flipped-video-case-format.md) — related
 - [Blended learning is the second most preferred CPD format, and most countries offer both e-learning and face-to-face lifelong learning formats](blended-and-elearning-formats-pharmacist-cpd.md) — related
+- [After taking both lessons, most engineering students said they would prefer a blend of VR and traditional instruction over VR alone](students-prefer-blended-vr-traditional-instruction.md) — related

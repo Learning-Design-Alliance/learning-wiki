@@ -69,3 +69,4 @@ Illustrative example from the surveyed literature: Mun et al.'s Scientific Imagi
 - [The finalized 72-item scale shows excellent internal consistency and factorability (Cronbach's α = 0.928, KMO = 0.884)](scale-excellent-internal-consistency-0928.md) — related
 - [The survey instrument's nine constructs show convergent and discriminant validity in this sample](genai-motivation-survey-measurement-validity.md) — related
 - [The post-interaction reflection instrument showed satisfactory internal consistency (Cronbach's α = .863)](ai-reflection-instrument-alpha-863.md) — related
+- The study's environmental knowledge, affect, and behavior instruments showed excellent internal consistency — related

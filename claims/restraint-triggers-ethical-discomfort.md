@@ -50,3 +50,4 @@ Students reported feeling distressed witnessing restrained patients struggling a
 - [Observing nurse role models shapes nursing students' clinical behavior, communication, and professional values during delirium care](nurse-role-models-shape-student-development.md) — related
 - [Nursing students struggle to label observed changes as delirium and often misinterpret them as other conditions](students-misattribute-delirium-symptoms.md) — related
 - [Experiential learning material triggered emotional experiences of loss and bereavement, and some nursing students felt guilty about becoming emotionally involved](emotional-experiences-eol-experiential-learning.md) — related
+- [Playing patients and relatives drew some nursing students' attention to patients' feelings, but others felt awkward at first and focused on performing correctly](role-switching-simulation-nursing-students-perspective-initial-discomfort.md) — related

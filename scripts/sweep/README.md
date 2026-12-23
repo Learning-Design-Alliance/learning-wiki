@@ -49,6 +49,19 @@ the full text of every load-bearing claim's sources again (about 4,800 lookups, 
 Then triage each batch at its hold, as below. A run that does not finish carries over: the queues are
 rebuilt from committed data, so the next month's run reads what is left before its own additions.
 
+### Running batches in parallel (2026-12-23)
+
+    git worktree add ../lw-c -b refresh-c && cp -r eval/corpus/cache ../lw-c/eval/corpus/   # or symlink the cache
+    # in each worktree: a batch with its own label and its own slice of the queue, then the agents' check, then --post-only
+    # settle its failures, run lint, commit on its branch (never pushed)
+    python3 scripts/merge_batches.py refresh-c refresh-d refresh-e                          # in the main tree, clean
+    # then the header lines and build_indexes.py, find_title_duplicates.py, judge_claim_merges.py --judge --titles, lint, the tests
+
+Agents share the reading: about 15 studies each, one packet per study (`check_claims_with_agents.py export`), and one agent per
+worktree to settle load-bearing failures. Three or four batches at once is what one container's memory and the proxy carry. After a
+container restart compare each batch's `HTTPS_PROXY` with the shell's: on 2026-12-23 the port moved and three batches failed every
+model call for half an hour while reporting progress.
+
 ## Size budget and pruning (2026-12-17)
 
 GitHub Pages fails a site over 1 GB; the deploy warns at 850 MB and fails at 1,000 MB

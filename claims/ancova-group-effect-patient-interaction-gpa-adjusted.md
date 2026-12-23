@@ -47,3 +47,4 @@ One-way between-subjects ANCOVA of post-test patient interaction scores with GPA
 ## Related Claims
 - [Group assignment retains a significant effect on total suturing scores after ANCOVA adjustment for GPA (partial eta squared = 0.248)](ancova-group-effect-suturing-gpa-adjusted.md) — related
 - [GPA shows no significant main effect or interaction with group on patient interaction or suturing scores, though post-hoc power was moderate (0.648)](gpa-no-significant-effect-or-interaction-moderate-power.md) — related
+- [After adjusting for pre-test scores, physics post-test scores differed between a class taught with projects, simulations and ChatGPT and a class taught traditionally, by a margin that only just reached significance (p = 0.049)](ancova-group-effect-integrated-pbl-physics.md) — related

@@ -55,3 +55,4 @@ Cross-sectional survey of 342 ICU nurses in five Chinese hospitals using the 28-
 - [Oncology nurses fall into three distinct latent profiles of palliative care core competency: low (27%), moderate (45%), and high (28%).](three-latent-profiles-palliative-care-competency-oncology-nurses.md) — related
 - [Univariate analyses show core competency total scores differ by sex, hospital classification, palliative care working duration, training experience, and recent bereavement.](univariate-competency-differences-demographics.md) — related
 - [ICU nurses in Timor‐Leste showed low palliative care knowledge, with almost none having received formal palliative care training](low-palliative-knowledge-no-training-timor-icu-nurses.md) — related
+- [Students' overall self-perceived dementia care competency was moderate, lowest for palliative care and highest for professional caregiver self-care](students-moderate-competency-palliative-care-lowest.md) — related

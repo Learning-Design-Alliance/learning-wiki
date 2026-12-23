@@ -46,6 +46,7 @@ The article recommends that efforts to support student wellbeing through the cur
 - [Integrate IPV communication training transversally and as an ongoing initiative rather than a single session](ongoing-transversal-ipv-curriculum-integration.md)
 - [Integrate mandatory, longitudinal mental health literacy, self-care and reflective practice curricula throughout medical education rather than as isolated end-of-programme options.](longitudinal-mental-health-curriculum-medical-education.md)
 - [Embed brief experiential wellness activities longitudinally within existing health professions curricula](embed-longitudinal-experiential-wellness-activities.md)
+- [Enhance teaching quality through coherent integration of multiple dimensions rather than isolated interventions](coherent-integration-of-dimensions-strategy.md)
 
 ## Examples
 -

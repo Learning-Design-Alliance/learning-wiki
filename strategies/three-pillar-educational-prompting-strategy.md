@@ -58,6 +58,7 @@ The article's implementable recipe for educational prompting: "a prompt was craf
 - [Give students a starter pack of topic-specific guiding questions plus a prompting guide with role assignment before pre-class ChatGPT use](chatgpt-starter-pack-guiding-questions-prompting-guide.md)
 - [Prompt-engineering measures for raising the cognitive level and accuracy of AI-generated MCQs](prompt-engineering-higher-order-ai-mcqs.md)
 - [Iteratively optimize a knowledge base document and use the improved version as a reusable template](iterative-document-optimization-template.md)
+- [Give students prompt templates that fix the chatbot's role, language level and feedback format](chatbot-prompt-templates-fix-role-language-level-feedback-format-speaking-practice.md)
 
 ## Examples
 -

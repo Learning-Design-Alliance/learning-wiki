@@ -61,3 +61,4 @@ The claim rests on one narrative review read from its abstract, and the abstract
 - [Noticing formulaic sequences without production practice does not yield spontaneous use, per the reviewed literature](noticing-fs-without-practice-insufficient.md) — a narrower finding that bears on this claim
 - [Weaving TBLA into vocabulary classes may help learners notice gaps in their developing foreign-language vocabulary](tbla-helps-notice-vocabulary-gaps.md) — related
 - [Connected speech is a natural feature of native-speaker English that contributes to speech naturalness and intelligibility](connected-speech-naturalness-importance.md) — related
+- [Ethiopian learners use past simple habitual expressions less frequently than native speakers, with particularly limited interrogative use of used to and overuse of would in negative contexts](ethiopian-learner-corpus-frequency-patterns.md) — related

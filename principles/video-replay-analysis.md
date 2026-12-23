@@ -30,7 +30,7 @@ sources:
 # Video Replay Analysis
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 39 claims (28 for, 11 mixed) · 39 studies (11 qualitative, 7 causal, 6 quant-synthesis, 6 review, 4 design, 3 theoretical, 2 associational), `q1`–`q4` · 6 of 39 report an effect size · 35 claims rest on one study
+> **Evidence** · 40 claims (29 for, 11 mixed) · 40 studies (11 qualitative, 8 causal, 6 quant-synthesis, 6 review, 4 design, 3 theoretical, 2 associational), `q1`–`q4` · 6 of 40 report an effect size · 36 claims rest on one study
 
 ## Conditional relationship
 
@@ -144,6 +144,7 @@ Claims this page cited before it was rewritten, or found in the search, that bea
 - [Video tagging was rated most helpful for detecting repeated activities (100% of students), while the feedback report was the least favorably evaluated intervention](../claims/video-tagging-detecting-repeated-activities-100-percent.md) [+W] — attached 2026-11-08 from Lira Ricardo; Salas-Morales Juan; Leiva Luis; de la Fuente Rene; Fuentes Ricardo; Delfino Alejandro; Hurtado Nazal Claudia; Sepúlveda Marcos; Arias Michael; Herskovic Valeria; Munoz-Gama Jorge (2019), which proposed "Three-action process-oriented feedback intervention: reference model explanation, self-tagging, and feedback report".
 - [Video-based self-reflection helped some medical students identify mistakes in communication and technical skills of which they were previously unaware](../claims/video-self-reflection-reveals-unnoticed-mistakes.md) [+W] — attached 2026-11-09 from Hunukumbure Agra Dilshani et al. (2017), which proposed "Holistic feedback session pattern: video-recorded performances, self-reflection, peer videos and open peer discussion under teacher supervision".
 - [Students rate video-based feedback favourably: most in the VBF group wanted it extended to other wards and most controls regretted not receiving personalized debriefing](../claims/students-favour-vbf-perceptions.md) [+W] — attached 2026-12-01 from Schmidt M et al. (2014), which proposed "Use repeated video-based feedback with formal, empathetic debriefing after oral presentations to reduce student anxiety".
+- [Video-based feedback specifically improves static and dynamic fluorescein evaluation, the visually demanding components of OK lens fitting](../claims/video-feedback-improves-fluorescein-evaluation.md) [+W] — attached 2026-12-23 from Xu F et al. (2026), which proposed "Record-then-review lesson pattern for OK lens fitting: recorded paired practice, immediate video review, and structured instructor feedback on three fitting patterns"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

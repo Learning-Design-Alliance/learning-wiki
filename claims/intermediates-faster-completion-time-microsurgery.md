@@ -55,3 +55,4 @@ Analysis of completion time (MΔT) across four task segments for six novice and 
 - [A sensor-based objective metric framework differentiates novice from intermediate microsurgeons in line with ALI-based subjective assessment](sensor-metrics-differentiate-microsurgery-proficiency.md) — a broader claim this one bears on
 - [On the simulator's first exercise, expert and intermediate surgeons completed the trajectory faster than inexperienced interns and novices](experts-intermediates-faster-exercise1.md) — related
 - [Task completion duration did not differ significantly between novice and expert firefighters, though participants appeared faster on their second trial regardless of scenario](vr-task-duration-no-group-difference.md) — related
+- [Expert ICSI operators complete microinjection significantly faster than novices and stably from the first trial](experts-faster-stable-icsi-task-times.md) — related

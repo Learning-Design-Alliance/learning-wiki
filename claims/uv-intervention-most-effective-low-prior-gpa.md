@@ -69,3 +69,4 @@ Partial-replication test in the same model: the low-performance-expectancy moder
 - [Timing of a single UV essay is moderated by prior performance: early UV essays help low performers, late UV essays help high performers](uv-timing-moderated-by-prior-gpa.md) — related
 - [Persistence benefits held regardless of disadvantaged students' prior performance, but GPA gains were greatest among students who struggled most in their first semester.](belonging-gains-greatest-among-struggling-students.md) — related
 - [Prior achievement moderates the effect of individual performance feedback on behavioral engagement](prior-achievement-moderates-feedback-engagement-effect.md) — related
+- [Among students reporting low to average prior use of SRL strategies, those who watched a modeling video reported a larger increase in strategy use than controls; students reporting high prior use did not](prior-srl-use-moderates-intervention-benefit.md) — related

@@ -48,3 +48,4 @@ Survey of 86 valid responses from students attending the Fall 2024 career fair a
 ## Related Claims
 - [About half of CS students at a career fair learn about new career paths or technologies, spanning technical, government/defense, and management roles](career-fair-new-career-path-discovery.md) — related
 - [CS students prepare lightly to moderately for career fairs, most commonly by updating resumes, and none sought advice from faculty or career offices](cs-career-fair-preparation-resume-updating.md) — related
+- [Studies from 2015–2025 regularly report that internships boost university students' employability, per a systematic review](internships-boost-university-student-employability.md) — related

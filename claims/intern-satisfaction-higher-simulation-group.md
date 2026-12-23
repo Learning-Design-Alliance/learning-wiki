@@ -52,3 +52,4 @@ Self-report satisfaction questionnaire on a 5-point scale administered to both r
 - [Case-based learning combined with multidisciplinary team teaching yields significantly higher satisfaction rates across learning interest, clinical thinking, team collaboration, and communication skills dimensions.](cbl-mdt-higher-satisfaction-rates-competency-domains.md) — related
 - [M-learning group rates learning process items more positively than control group](m-learning-group-higher-process-ratings.md) — related
 - [Most hybrid BOPPPS trainees reported improved self-study ability and stimulated interest in learning](boppps-gyn-interest-selfstudy-satisfaction.md) — related
+- [Students in the cloud laboratory group reported more favorable self-assessed competency-related learning outcomes across all five questionnaire dimensions (Cronbach's α = 0.87)](cloud-lab-self-reported-competency-outcomes.md) — related

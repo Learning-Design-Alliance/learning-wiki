@@ -80,3 +80,4 @@ Theme 3 (professional identity) of the qualitative analysis. Students reported s
 - [A committed professional subgroup inspired less-motivated colleagues and triggered self-efficacy through shared learning spaces](committed-subgroup-inspires-colleagues.md) — related
 - [SPs feel well prepared for their first student teaching assignment but fear privacy invasion and inauthentic examination situations](sp-dre-assignment-privacy-authenticity-fears.md) — related
 - [Clinical simulation allows student nurses to gain self-confidence to perform community work](simulation-confidence-community-work.md) — related
+- [In end-of-course reflections, students described the narrative framework as making them feel like real engineers](narrative-fostered-professional-identity.md) — related

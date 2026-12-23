@@ -55,3 +55,4 @@ Post-course single evaluation question on a seven-point Likert scale administere
 - [Participants rated CBT Trainer moderately favorably against traditional peer role-play (mean 5.90/10)](cbt-trainer-moderate-favorability-vs-role-play.md) — related
 - [Students using the multisensory SV-IVR system reported significantly higher learning model satisfaction than students in the traditional teaching group](sv-ivr-higher-learning-model-satisfaction.md) — related
 - [Trainees in the humanism-centered group report higher satisfaction across all assessed aspects of the training program](humanism-curriculum-trainee-satisfaction.md) — related
+- [Interns in the PDCA-CBL group reported significantly higher overall teaching satisfaction than those taught traditionally](pdca-cbl-higher-teaching-satisfaction.md) — related

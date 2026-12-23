@@ -63,3 +63,4 @@ Reliability analysis of all pretest and posttest Ottawa CRM GRS scores assigned 
 - [Checklists showed superior interrater reliability to global rating scales in a high-fidelity pediatric simulation assessment](checklists-superior-interrater-reliability-global-ratings.md) — related
 - [AXIS deliberately provides no numerical quality scale, on the argument that checklist outputs are not linear and difficult to sum or weight](axis-no-numerical-quality-scale.md) — related
 - [Agreement between trained near-peer examiners in the brief OSCE is moderate to good, but falls from good to moderate after organ means are subtracted](near-peer-examiner-agreement-moderate-to-good.md) — related
+- The study's simulation-based assessment scales showed strong inter-rater reliability (kappa 0.977 pre, 0.952 post) — related

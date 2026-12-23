@@ -78,6 +78,7 @@ The article recommends that the demand for modern teaching methods observed amon
 - [Use self-instructed learning forms for complex theoretical subjects in modern medical curricula, after checking scope](self-instructed-methods-for-complex-theoretical-subjects.md)
 - [Integrate real case-based teaching into midwifery curricula, with hybrid CBL-lecture approaches as a balanced option](integrate-real-case-based-teaching-midwifery-curricula.md)
 - [Integrate CBPD-CM alongside other active learning methods: before or after lectures, during early clinical exposure, and as revision before assessments](integrate-cbpd-cm-active-learning.md)
+- [Integrate remote MDT teaching with supervised hands-on procedural training rather than replacing it](remote-mdt-complementary-to-hands-on-training.md)
 
 ## Examples
 -

@@ -48,3 +48,4 @@ A theme from the inductive content analysis of reflective summaries, complementi
 - [The supplemental model risks students skipping online work and course overload](supplemental-model-challenges.md) — related
 - [Availability of online lecture resources did not reduce attendance at scheduled sessions; most students reported never or rarely skipping sessions because resources were available online](online-resources-no-attendance-drop.md) — reports the opposite
 - [Students disengage at a 'skipping threshold', and data logs triangulate self-reported skipping with actual skipping behaviour](vp-skipping-threshold-triangulated.md) — related
+- [Direct academic disruption from gaming is rare: 92.2% of surveyed students never skipped class because of gaming](gaming-rarely-disrupts-class-attendance.md) — related

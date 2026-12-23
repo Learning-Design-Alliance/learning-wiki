@@ -47,3 +47,4 @@ Two-Way ANOVA subject-effect test of post-test HOTS scores in a quasi-experiment
 ## Related Claims
 - [A significant group-by-ability interaction on the Three-Dimensional Geometry HOTS test, with post hoc comparisons showing higher-ability students scoring above lower-ability peers](kara-module-hots-group-ability-interaction.md) — related
 - [No significant interaction between teaching group and gender on either HOTS or mathematics learning motivation](kara-no-group-gender-interaction-hots-motivation.md) — related
+- [Kindergarteners taught with embodied mathematics modules scored significantly higher than a comparison kindergarten in geometry, but not in numeracy, at post-test](embodied-math-modules-geometry-advantage-numeracy-null.md) — related

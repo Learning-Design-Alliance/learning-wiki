@@ -72,3 +72,4 @@ The review reports the 3-year longitudinal comparison of PRiSE participants agai
 - [PRiSE participation moderately increases physics aspirations and confirms or maintains already-high STEM aspirations, with 80 ± 8% of students reporting positive influence](prise-aspirations-physics-stem.md) — related
 - [PRiSE students undertake physics and STEM degrees at significantly higher rates than national statistics for A-Level physics students](prise-physics-stem-degree-destinations.md) — a narrower finding that bears on this claim
 - [After 6-month PRiSE projects, students' confidence in relevant scientific topics and methods substantially and statistically significantly increases](prise-student-confidence-increases.md) — related
+- [Students randomly assigned to a multi-day hands-on STEM programme report higher STEM motivation than students in the regular curriculum, after it and three months later](multi-day-stem-program-between-group-motivation.md) — related

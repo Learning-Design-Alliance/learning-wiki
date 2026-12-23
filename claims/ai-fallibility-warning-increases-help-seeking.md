@@ -69,3 +69,5 @@ Classroom experiment at a secondary school in Tokyo with 252 seventh-grade stude
 - [Student model changes can modify a tutoring system beyond problem selection, driving the creation of new problems and hint messages](student-model-changes-drive-tutor-content.md) — related
 - [Children who requested help for early unsolved puzzles solved more later puzzles on their own](early-help-seeking-predicts-later-independent-solving.md) — related
 - [No recorded behavioral-log measure differed significantly among three agent conditions and a no-agent control](behavioral-logs-nonsignificant-across-conditions.md) — related
+- [Errors by an AI tutor make some eighth graders anxious and unsure whether the mistake is theirs or the tool's](ai-tutor-errors-student-anxiety-algebra-interviews.md) — related
+- [Some eighth graders say private practice with an AI tutor lets them admit confusion they would hide from teacher and classmates](private-ai-tutor-practice-less-shyness-algebra-interviews.md) — related

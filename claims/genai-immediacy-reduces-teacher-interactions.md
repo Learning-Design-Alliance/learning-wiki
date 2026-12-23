@@ -68,3 +68,4 @@ Authors' conclusion to the teacher-role theme of the interview study. A student 
 - [Professional identity, working culture, and a habit of problem-solving on patients’ behalf made implementing self-management approaches difficult for some clinicians](professional-identity-barrier-self-management-facilitation.md) — related
 - [The authors observed a qualitative shift toward self-driven, on-the-spot data analysis during experimentation after introducing computation](on-the-spot-data-analysis-engagement.md) — related
 - [ChatGPT-4o and ChatGPT o1 complemented each other in TA-led sessions, with 4o supporting routine tasks and o1 excelling at complex reasoning](chatgpt-4o-o1-complementary-roles.md) — related
+- [Students perceived GenAI as reducing stress through four roles: task alignment, immediate feedback, autonomy support, and reduced cognitive load](genai-four-stress-reduction-roles.md) — related

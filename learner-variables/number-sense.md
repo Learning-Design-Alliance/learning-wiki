@@ -13,7 +13,7 @@ generated:
 # Number Sense
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 187 claims (124 show a difference, 39 mixed, 24 no difference) · 85 studies (37 associational, 36 causal, 4 review, 2 quant-synthesis, 2 qualitative, 2 design, 2 theoretical), `q1`–`q4` · 34 of 85 report an effect size · 177 claims rest on one study
+> **Evidence** · 193 claims (127 show a difference, 42 mixed, 24 no difference) · 89 studies (40 causal, 37 associational, 4 review, 2 quant-synthesis, 2 qualitative, 2 design, 2 theoretical), `q1`–`q4` · 35 of 89 report an effect size · 182 claims rest on one study
 
 ## Description
 Number sense is a learner's grasp of how large numbers are and how they relate to one another. It is measured with magnitude comparison (which of two numbers or dot arrays is larger), number line estimation (placing a number on a line with labelled ends) and similar tasks. These measures correlate with mathematics achievement and predict later mathematics learning, and they can be improved by instruction such as number board games and number line activities. It is a domain-specific part of [prior knowledge](prior-knowledge.md) in mathematics.
@@ -222,6 +222,12 @@ Number sense is a learner's grasp of how large numbers are and how they relate t
 - [Students with MLD also show poorer mapping precision between ANS representations and number words (higher cv) than all peer groups](../claims/mld-poorer-ans-number-word-mapping-cv.md) [+M] — learners who differ on it differ in outcomes
 - [The preschool ANS-to-mathematics association holds among children performing above chance on the ANS task](../claims/ans-math-link-above-chance-subgroup.md) [~W] — learners who differ on it differ in outcomes
 - [The w group effect persists when six longitudinal domain-general covariates are controlled, whereas the cv effect does not](../claims/w-persists-cv-diminishes-with-domain-general-covariates.md) [~M] — learners who differ on it differ in outcomes
+- [Number-line estimation training with trial-by-trial feedback reduces preschoolers' percentage of absolute error more than regular preschool instruction alone](../claims/number-line-training-reduces-pae-preschoolers.md) [+M] — measured as an outcome of the instruction studied
+- [Number-line training gains in estimation accuracy are specific to the experimental group, whose PAE fell about 32% while controls remained stable](../claims/pae-reduction-experimental-only.md) [+M] — measured as an outcome of the instruction studied
+- [Number-sense gains during a co-developed self-regulated learning programme were not found in every school: near zero in two schools and 1.2 to 2.0 points on a 12-point test in the other three](../claims/no-overall-knowledge-progression-srl-material.md) [~M] — measured as an outcome of the instruction studied
+- [Number-sense progress during a self-regulated learning programme differed significantly between schools, with School E progressing more than Schools A and B and School D more than School B](../claims/school-differences-knowledge-progression-srl.md) [~M] — measured as an outcome of the instruction studied
+- [Post-hoc analyses suggest, but do not establish, that early nonsymbolic skill predicted later symbolic skill more strongly in number-line-trained preschoolers than in controls (interaction p = 0.090)](../claims/stronger-ans-sns-pathway-in-trained-group.md) [~M] — learners who differ on it differ in outcomes
+- [One year after a three-month one-to-one numeracy programme, at-risk Swedish pupils still show better conceptual number knowledge than pupils taught as usual](../claims/numeracy-tutoring-conceptual-knowledge-advantage-lasts-one-year.md) [+M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

@@ -47,3 +47,4 @@ Independent-samples t-test comparing phasic activation frequency over the two pe
 - [Skin conductance is higher during low-interest lecture segments than high-interest segments](low-interest-elevated-skin-conductance.md) — related
 - [Heart rate did not differ between VR and 2D video groups, but skin conductance responses were significantly more frequent in the 2D video group](scr-higher-in-2d-video-group-hr-no-difference.md) — related
 - [During relaxation training, DeLight biofeedback lowered heart rate and skin conductance responses to baseline levels while graphic biofeedback did not](delight-lower-hr-and-arousal-than-graphic.md) — related
+- [Skin conductance responses increased during the first 30 minutes of VRAPT-ID sessions, indicating rising sympathetic arousal](scr-increases-during-vrapid-id-sessions.md) — related

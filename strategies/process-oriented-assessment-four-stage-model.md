@@ -75,6 +75,9 @@ The paper proposes a concrete process-oriented assessment model in which "Studen
 - [Trajectory-oriented assessment using prompt histories as process evidence](prompt-trajectory-assessment-rubric.md)
 - [Sampled oral code interviews over accepted solutions](sampled-oral-code-interviews.md)
 - [Replace prohibition with transparent declaration of GAI use and redesign assessment tasks toward deep reflection and critical analysis](transparency-declaration-gai-use-strategy.md)
+- [Process-oriented evaluation requiring documented AI-work trails (prompts, outlines, drafts) to reduce shortcutting](process-oriented-ai-work-trail-strategy.md)
+- [Design AI-mediated language tasks as component-specific multi-stage actions with multilingual critical comparison](component-specific-ai-task-design-strategy.md)
+- [Mandate a structured GenAI use protocol that forbids direct AI output as a final deliverable and requires documented critique](structured-genai-critique-protocol-strategy.md)
 
 ## Examples
 -

@@ -14,7 +14,7 @@ grain_size: unit
 # Belief-Reframing Intervention (Wise Psychological Intervention)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (20 for, 9 mixed, 1 against) · 20 studies (12 causal, 3 review, 3 design, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 8 of 20 report an effect size · 29 claims rest on one study
+> **Evidence** · 33 claims (23 for, 9 mixed, 1 against) · 21 studies (13 causal, 3 review, 3 design, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 9 of 21 report an effect size · 32 claims rest on one study
 
 ## Description and scope
 
@@ -117,8 +117,12 @@ This pattern is scoped to belief change within a unit. It does not replace instr
 4. **Reinforce** (consolidate): an element the wiki does not have yet (reinforcement-cue). Follow-up cues such as teacher notes, personalized messages, or spaced prompts reiterate the reframe over time.
 
 ## Further evidence, not yet read against this model
+
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [In Study 1, the revised intervention reduced hypothetical choice of the easy math assignment from 60% to 51% relative to the original (d=.19)](../claims/revised-mindset-intervention-hypothetical-challenge-choice.md) [+M]
+- [A single-session growth mindset intervention reduced the occurrence of cheating on a subsequent test among Chinese university students](../claims/growth-mindset-intervention-reduces-cheating-occurrence-rct.md) [+W] — attached 2026-12-23 from Chang S et al. (2026), which proposed "Use brief, scalable growth mindset interventions as an internal-motivation strategy to reduce academic cheating in higher education"; tests this page's relationship.
+- [The growth mindset intervention reduced the magnitude of cheating on the subsequent test](../claims/growth-mindset-intervention-reduces-cheating-magnitude.md) [+M] — attached 2026-12-23 from Chang S et al. (2026), which proposed "Use brief, scalable growth mindset interventions as an internal-motivation strategy to reduce academic cheating in higher education"; tests this page's relationship.
+- [The single-session intervention significantly increased growth mindset levels compared with the active control](../claims/brief-online-intervention-increases-growth-mindset-chinese-students.md) [+M] — attached 2026-12-23 from Chang S et al. (2026), which proposed "Use brief, scalable growth mindset interventions as an internal-motivation strategy to reduce academic cheating in higher education"; tests this page's relationship.
 
 ## Related Patterns
 - [Self-Regulated Learning](../patterns/self-regulated-learning.md): builds planning, monitoring and strategy skills over time, whereas this pattern targets the beliefs that shape whether students use those skills.

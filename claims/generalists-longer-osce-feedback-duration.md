@@ -48,3 +48,4 @@ Timing result from the objective analysis of the 140 audiotaped direct-observati
 - [Generalist tutors use more learner-centered feedback process skills during formative OSCEs than specialist tutors](generalist-tutors-more-learner-centered-feedback-osce.md) — related
 - [Generalist tutors elaborate more on communication and professionalism issues during formative OSCE feedback than specialist tutors](generalists-elaborate-communication-professionalism-feedback.md) — related
 - [Students rate formative OSCE feedback as highly useful regardless of tutor profile, but report generalists involve them more actively](student-perceptions-osce-feedback-useful-generalists-active.md) — related
+- [Socratic tutoring took nearly twice as long as the other feedback conditions, averaging 13.3 minutes versus 6.8–7.3 minutes](socratic-tutoring-doubles-practice-time.md) — related

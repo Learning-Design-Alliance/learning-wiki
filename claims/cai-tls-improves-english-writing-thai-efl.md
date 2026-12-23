@@ -48,3 +48,4 @@ Repeated measures ANOVA on writing scores of 32 ninth grade students in a one-gr
 ## Related Claims
 - [Ninth grade Thai EFL students' English reading scores rose significantly across a one-group time series of CAI based on the TLS method, with no comparison group](cai-tls-improves-english-reading-thai-efl.md) — related
 - [CAI based on the TLS method significantly increases ninth grade Thai EFL students' interest in learning English](cai-tls-increases-interest-learning-english.md) — related
+- [After the TLS, students internalized the experimental logic underlying Griffith's work and recognized the importance of creativity and imagination in scientific practice.](post-tls-experimental-logic-creativity-recognition.md) — related

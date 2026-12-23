@@ -53,3 +53,4 @@ Problems in the article itself, found on checking this page against it: The text
 - [The program improved autonomy, relatedness and the psychological mediators index, but not competence](active-values-improved-bpn-except-competence.md) — related
 - [The ACTIVE VALUES program significantly improved personal and social responsibility and teacher climate in the experimental group](active-values-improved-responsibility-teacher-climate.md) — related
 - [The ACTIVE VALUES program significantly increased intrinsic motivation and the self-determination index in the experimental group relative to the control group](active-values-increased-intrinsic-motivation-sdi.md) — related
+- [In hierarchical regressions, enjoyment was the variable most strongly statistically associated with intrinsic motivation, followed by self-confidence and resilience, at both measurement points and for both genders](enjoyment-strongest-regression-predictor-intrinsic-motivation.md) — related

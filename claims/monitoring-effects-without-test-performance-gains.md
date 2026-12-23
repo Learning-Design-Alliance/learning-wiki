@@ -60,3 +60,4 @@ In Experiment 1, conditions did not differ in mean performance on any of the tes
 - [Neither metacognitive support (performance threshold or self-assessment) enhanced learning outcomes](metacognitive-supports-no-effect-istart.md) — related
 - [In Study 1, self-explanation alone did not improve critical reading comprehension relative to reading-only control](self-explanation-alone-no-comprehension-gain.md) — related
 - [Spontaneous typed self-explaining produced no learning advantage over a time-controlled read-only condition](no-learning-benefit-spontaneous-typed-self-explaining.md) — related
+- [A short self-paced rereading phase does not significantly improve 7th graders' text comprehension, with or without a prior control-raising task](control-value-intervention-no-rereading-gain-difference-grade-7.md) — related

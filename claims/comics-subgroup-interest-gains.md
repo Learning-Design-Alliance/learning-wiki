@@ -67,3 +67,5 @@ Subgroup analysis of the same quasi-experimental sample by class and gender. The
 - [Using comics as a literary-didactic method did not significantly improve primary pupils' reading comprehension or ability to perceive text incoherence compared to control instruction](comics-no-effect-reading-literacy.md) — related
 - [The comics programme did not reduce gender differences in reading literacy or reading motivation](comics-no-gender-gap-reduction.md) — related
 - [Comics use showed significant interaction effects with class, and with gender and class, on attitude towards reading, with better results for older girls](comics-subgroup-attitude-effects.md) — related
+- [No significant gender difference in reading competence after the second schoolyear among Icelandic children](no-gender-gap-icelandic-second-grade-literacy.md) — related
+- [Gender differences in how fifth graders' scientific thinking and science attitudes changed were few, mostly favored boys in both classes, and were often not statistically significant](gender-change-differences-scarce-favor-boys.md) — related

@@ -46,3 +46,4 @@ In-person administration (N=23) showed large Cohen's d values on free-response q
 
 ## Related Claims
 - [A research-validated clicker question sequence on measurement uncertainty improved post-test scores for nearly every question in both online and in-person advanced QM courses](cqs-improves-measurement-uncertainty-posttest.md) — related
+- [Five minutes of reviewing notes before a delayed retest is followed by higher free-response scores whichever way the notes were taken](note-review-free-response-gain-no-tool-condition-interaction.md) — related

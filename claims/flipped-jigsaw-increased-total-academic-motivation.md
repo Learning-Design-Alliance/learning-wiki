@@ -49,3 +49,4 @@ Within-group paired t-test comparison in the flipped-jigsaw arm of a quasi-exper
 - [Both intrinsic and extrinsic dimensions of academic motivation increased significantly in the flipped-jigsaw group (p = 0.003 and p = 0.031)](flipped-jigsaw-intrinsic-extrinsic-dimensions-increased.md) — related
 - [Synchronous online classes produced no significant change in intrinsic or extrinsic academic motivation before and after the intervention](synchronous-online-no-motivation-change.md) — related
 - [Cooperative learning produced significantly higher overall learning motivation than lecture-based teaching in a nine-week Vietnamese higher education course](cooperative-learning-higher-motivation-vietnamese-higher-ed.md) — related
+- [Students in a mentored flipped jigsaw anatomy class reported higher satisfaction on six of seven dimensions than students in an unmentored class](peer-mentorship-added-to-flipped-jigsaw-higher-student-satisfaction.md) — related

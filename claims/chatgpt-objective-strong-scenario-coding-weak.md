@@ -50,3 +50,4 @@ Blinded rubric-based marking of AI-generated quiz submissions versus deidentifie
 - [ChatGPT performs poorly on health database SQL programming tasks, with the best AI version scoring 56% against a top student score of 100%](chatgpt-sql-programming-weak.md) — related
 - [ChatGPT scores 100% on most database-course labs but fails UML/ER diagram tasks, scoring 28.5/30 on midterm 1 and 17/30 on midterm 2](chatgpt-database-course-variable-performance.md) — related
 - [GPT-4 performs exceptionally well on coding tasks and simple single-step problems, but poorly on multi-step problems, longer prose, and interdisciplinary problems.](gpt4-strong-coding-weak-multistep-prose.md) — related
+- [The legal-reasoning advantage concentrates descriptively in objective scenario-based items, with no significant condition-by-item-type interaction](ai-cosmos-advantage-concentrated-in-objective-items.md) — related

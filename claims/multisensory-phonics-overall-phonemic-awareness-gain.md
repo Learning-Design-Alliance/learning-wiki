@@ -59,3 +59,5 @@ One-group pre-post quasi-experiment with 40 fourth-year kindergarten pre-service
 - [Phonics instruction significantly improved EFL reading comprehension in three of four reviewed comparisons, with printed effect sizes of 2.35, 1.05, and 0.50](comprehension-phonics-favoring-efl-mixed.md) — related
 - [Onset-rime-level phonological training did not improve lexical tone awareness or orthographic knowledge](no-training-gains-tone-awareness-orthographic-knowledge.md) — related
 - [Several commonplace practices—decodable text use, multisensory approaches, and sustained silent reading—lack generalizable empirical support](common-practices-lack-generalizable-support.md) — related
+- [Phoneme identification scores rose from 2.95 to 14.05 in the multisensory phonics class and from 3.05 to 11.35 in the textbook-taught class](multisensory-group-phoneme-identification-within-gain.md) — a narrower finding that bears on this claim
+- [Phoneme segmentation scores rose from 2.10 to 14.15 in the multisensory phonics class and from 2.05 to 11.40 in the textbook-taught class](multisensory-group-phoneme-segmentation-within-gain.md) — a narrower finding that bears on this claim

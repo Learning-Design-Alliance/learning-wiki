@@ -52,3 +52,4 @@ Study of 16 groups of college students (n = 77) using an immersive astronomy sim
 - [Mann–Whitney U-test results show statistically significant differences in mean T/ONA scores between high- and low-learning groups.](mann-whitney-significant-differences-tona-scores.md)
 - [3D printed models served as an additional modality helping learners connect knowledge across different sources and knowledge types](3d-printed-models-connecting-knowledge.md) — related
 - [Recall networks differed by condition: ENA showed stronger connections in the high-embodied group centering on the hand-turning gesture](ena-recall-networks-differ-embodiment.md) — related
+- [Epistemic Network Analysis showed concept-map users linked motivational factors more frequently, including cross-dimensional academic-career connections](ena-cross-dimensional-integration-concept-map.md) — related

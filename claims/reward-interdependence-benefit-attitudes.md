@@ -72,3 +72,4 @@ One experiment is recorded (Brewer & Klein 2003); the outcome is self-reported a
 - [Traditional group work without structured interdependence was followed by falling learning and achievement goals and rising social reinforcement goals](unstructured-group-work-shifts-goals-social-reinforcement.md) — related
 - [Four themes affect social interdependence in online collaborative learning: communication, task-sharing process, perception of other groups, and working facilities](four-themes-social-interdependence-ocl.md) — related
 - [Positive interdependence and individual accountability within Cooperative Learning structures support active participation and student self-management](cl-pe-team-participation-elements.md) — related
+- [Classes taught the same sensor content without defined roles or a mission story are observed to have scattered group work and to adapt code and prototypes less](classes-without-roles-or-mission-story-show-scattered-group-work.md) — related

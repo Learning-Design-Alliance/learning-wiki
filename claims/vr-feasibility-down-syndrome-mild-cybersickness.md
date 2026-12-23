@@ -72,3 +72,4 @@ Cybersickness was assessed by a simple pictorial self-report sheet; the research
 - [Simulator sickness was low (median SSQ 1.9) with no serious adverse events](ncpr-vr-low-simulator-sickness.md) — related
 - [Immersion in the virtual classroom did not induce unwanted negative side effects (cybersickness)](vr-immersion-no-cybersickness.md) — related
 - [Cybersickness was common but mostly mild after VR training, with different estimates from a global question versus the SSQ](vr-training-cybersickness-common-mild.md) — related
+- [VR-induced symptoms were low during gamified VR ALS training and did not deter completion](vr-als-training-low-symptom-burden.md) — related

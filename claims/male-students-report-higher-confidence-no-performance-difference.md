@@ -62,3 +62,4 @@ A linear mixed-effects model for confidence as the dependent variable found male
 - [Male students report higher self-efficacy than female students despite similar simulator performance](gender-self-efficacy-gap-simulator.md) — possibly the same claim (merge candidate)
 - [Orient-COVID's benefit did not vary significantly with participant sex, age, university grades, or prior COVID-19 case experience](orient-covid-factor-analysis-nulls.md) — related
 - [Male and female engineering students differ in self-efficacy and perceived difficulty despite equivalent exam performance](gender-belief-gap-without-performance-gap-engineering-cs1.md) — related
+- [Female medical students initially self-assess dermatological knowledge and diagnostic skills significantly lower than male students despite comparable objective performance](female-students-initially-lower-dermatology-self-assessment.md) — a narrower finding that bears on this claim

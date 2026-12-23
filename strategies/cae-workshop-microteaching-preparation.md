@@ -52,6 +52,8 @@ Both faculty instructors attended NASA Center for Astronomy Education two-day wo
 - [Three-hour paired-development Python workshop introducing the rubric through peer review and pair-programming sprints](pair-programming-python-workshop-fizzbuzz-sprints.md)
 - [Sequence professional development for lecturing faculty: show active classrooms and establish that pedagogy choice exists before offering training](address-powerlessness-before-pd-sequence.md)
 - [Instructor workshop plus research-team-supported module redesign to implement culturally responsive differentiated LMS courses](cr-ddl-instructor-workshop-module-redesign.md)
+- [Insert Peer Instruction-style question-discussion-debrief episodes into existing lectures after a few hours of specialist-led preparation and peer rehearsal](brief-preparation-pi-episodes-graduate-summer-school.md)
+- [Use a first-day art-age ranking task from the instructor's own collection to introduce ranking tasks, whiteboards, and small-group work](first-day-art-age-ranking-task.md)
 
 ## Examples
 -

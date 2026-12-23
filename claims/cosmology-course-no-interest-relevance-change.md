@@ -54,3 +54,4 @@ Same pre-post affective instrument (N = 70); the article reports interest "not s
 - [Personal Interest and Real World Connection categories shift differently across courses in response to instruction](personal-interest-and-real-world-shift-differently-by-course.md) — related
 - [Preservice teachers in inquiry-based courses slightly but significantly increased their perceptions of the relevance of science](hos-inquiry-increases-perceived-relevance.md) — reports the opposite
 - [A semester-long cosmology and GR course for non-specialist upper secondary students produces very large conceptual learning gains (overall d = 2.78)](gr-cosmology-course-large-conceptual-gains.md) — related
+- [Dimension-level attitude shifts after the science fiction intervention were small and non-significant, including a slight non-significant increase in interest in mathematics](small-non-significant-dimension-shifts-math.md) — related

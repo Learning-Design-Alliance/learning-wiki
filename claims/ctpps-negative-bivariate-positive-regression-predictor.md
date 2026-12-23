@@ -67,3 +67,4 @@ The multiple regression model in the same 386 students reversed the bivariate si
 - [M21Css Total Negative Career Awareness Positive Correlations Ndmi](m21css-total-negative-career-awareness-positive-correlations-ndmi.md)
 - [Critical thinking skills correlate strongly and positively with personal and professional competency perceptions among earthquake-exposed teacher candidates](ct-competency-strong-correlation-earthquake-candidates.md) — related
 - [21st-century skill sub-dimensions explained 52.4% of the variance in clinical decision-making, with career awareness the strongest independent positive predictor and social responsibility/leadership non-significant](m21css-subdimensions-explain-52-percent-decision-making-variance.md) — related
+- [Students' critical thinking scores correlated strongly and positively with their ODE achievement (r = 0.746)](ct-ode-achievement-correlation.md) — related

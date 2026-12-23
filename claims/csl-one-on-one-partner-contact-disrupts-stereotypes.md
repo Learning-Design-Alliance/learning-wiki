@@ -54,3 +54,4 @@ Autoethnographic narrative from the community partner describing direct email an
 - [Students reported that SP simulation practice helped them see patients as people and validated their feelings, supporting rapport building](sp-simulation-supports-rapport-and-patient-personhood.md) — related
 - [Half of the preservice teachers reported that service learning changed their perceptions of stereotypes and personal values](sl-changed-stereotype-perceptions-half.md) — related
 - [Participants enjoyed communication across diverse backgrounds while recognizing the difficulty of understanding different values](enjoyed-communication-recognizing-value-difficulty.md) — related
+- [Community members responded positively to students' friendly approach, local-language communication, and sharing of personal contact numbers](pratham-community-positive-perceptions.md) — related

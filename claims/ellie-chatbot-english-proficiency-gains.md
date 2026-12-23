@@ -49,3 +49,5 @@ The review reports, citing Kim et al. (2022), that 'A survey involving 137 Korea
 - [Non-native information workers heavily rely on LLM-based chatbots for work-related English tasks, most commonly for look-up, translation, and proofreading](efl-workers-rely-llm-chatbots-language-queries.md) — related
 - [Qualitative studies describe distress, relational disruption, and meaningful companion loss when chatbot use becomes emotionally significant](qualitative-distress-companion-loss-emotionally-significant-use.md) — related
 - [Gender, age and English proficiency show nuanced group differences in chatbot attitudes and concerns](gender-age-proficiency-chatbot-differences.md) — related
+- [Korean college students who chat with an English chatbot report higher motivation, interest and confidence in vocabulary learning than students who do not](chatbot-chat-higher-self-reported-motivation-vocabulary-korean.md) — related
+- [Korean college students who chat with an English chatbot as homework score higher on a standardized listening test than classmates who do not](chatbot-homework-higher-toeic-listening-korean-college.md) — related

@@ -74,3 +74,4 @@ The review reports language effects: "Their performance in other languages was h
 - [GPT-4 performed comparably to average human NMLE examinees, DeepSeek slightly exceeded them, and no tested LLM reached the top-10% human threshold](llm-nmle-performance-versus-human-examinees.md) — related
 - [ChatGPT-3.5 underperformed its human counterparts on several exams but performed comparably on others](chatgpt-underperformed-human-counterpart-some-exams.md) — a narrower finding that bears on this claim
 - [GPT-4 outperformed ChatGPT-3.5 on medical exams, while ChatGPT-3.5 outperformed earlier GPT models](gpt-4-outperformed-chatgpt-35-medical-exams.md) — a narrower finding that bears on this claim
+- [LLM accuracy on case analysis questions falls to approximately 50% while basic knowledge accuracy exceeds 80%, with a significant negative question-type effect](llm-case-analysis-accuracy-cliff-chinese-dental-exam.md) — a narrower finding that bears on this claim

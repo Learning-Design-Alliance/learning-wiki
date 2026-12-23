@@ -13,7 +13,7 @@ generated:
 # Self-Efficacy Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 198 claims (128 for, 65 mixed, 5 against) · 150 studies (62 associational, 49 causal, 23 review, 7 quant-synthesis, 6 design, 2 qualitative, 1 theoretical), `q1`–`q4` · 39 of 150 report an effect size · 196 claims rest on one study
+> **Evidence** · 199 claims (128 for, 66 mixed, 5 against) · 151 studies (63 associational, 49 causal, 23 review, 7 quant-synthesis, 6 design, 2 qualitative, 1 theoretical), `q1`–`q4` · 40 of 151 report an effect size · 197 claims rest on one study
 
 ## Description
 Self-efficacy is "people's beliefs in their ability to perform a course of action required to achieve a specific task" ([Bandura, 1977](https://doi.org/10.1037/0033-295x.84.2.191)). The theory's central claim is specificity: self-efficacy is not a general trait like self-confidence or self-concept, and it is not the same as documented ability. A learner's self-efficacy for "correctly subtracting fractions" is a distinct belief from their self-efficacy for "writing a persuasive essay," even though both might contribute to a broader (and much less predictive) sense of being "good at school" ([Seifert & Sutton, 2018](https://edtechbooks.org/lidtfoundations/motivation_theories_on_learning)). Because self-efficacy beliefs are self-constructed rather than measured, they can diverge from true capability in either direction; the most functional level is at or slightly above actual capacity (Bandura, 1997).
@@ -245,6 +245,7 @@ High self-efficacy for a task produces three effects, each with an upside and a 
 - [Nursing students in BOPPPS-based blended classes reported higher academic self-efficacy than those in lecture-based classes, for both learning ability and learning behavior](../claims/boppps-blended-higher-academic-self-efficacy.md) [+W] — attached 2026-12-23 from Yehua Dai et al. (2026), which proposed "Bandura's Social Cognitive Theory account of self-efficacy sources in BOPPPS-based blended learning".
 - [App-recorded mastery experiences statistically mediated the association between the app programme and children's self-efficacy and motor skill change](../claims/mastery-experiences-mediate-app-effects.md) [+W] — attached 2026-12-23 from Wang YL et al. (2026), which proposed "Bandura's social cognitive theory: mastery experiences as the strongest source of self-efficacy, instantiated through gamification"; tests this page's relationship.
 - [Kindergarten robotics participants report higher problem-solving confidence than control-group peers](../claims/robotics-kindergarten-problem-solving-confidence.md) [+W] — attached 2026-12-23 from Rina Zviel-Girshin et al. (2025), which proposed "Educational robotics as a context for Bandura's four self-efficacy sources".
+- [Secondary school students' critical reading self-efficacy correlates strongly and positively with their reading culture (r = 0.630)](../claims/reading-culture-correlates-critical-reading-self-efficacy.md) [~W] — attached 2026-12-23 from Maden et al. (2026), which proposed "Bandura's social cognitive theory: reading culture as a source of mastery experiences supporting critical reading self-efficacy".
 
 ## The evidence by question
 
@@ -275,6 +276,7 @@ High self-efficacy for a task produces three effects, each with an upside and a 
 - [Support self-efficacy through positive reinforcement, peer modeling, constructive feedback, and early mastery experiences](../strategies/self-efficacy-support-strategies-clinical-skills.md)
 - [Base clinical teacher training on Bandura's four sources of self-efficacy to enhance physicians' teaching self-efficacy and their ability to detect student competencies](../strategies/teacher-training-self-efficacy-sources-strategy.md)
 - [Design palliative care interventions to target Bandura's four sources of self‐efficacy alongside knowledge building](../strategies/four-sources-selfefficacy-palliative-care-training.md)
+- [Build confidence and lower the perceived cost of study time within self-regulated learning training](../strategies/srl-training-target-self-efficacy-and-opportunity-cost.md)
 
 ## Key Sources
 - Bandura, A. (1977). Self-efficacy: Toward a unifying theory of behavioral change. *Psychological Review, 84*, 191–215. [doi:10.1037/0033-295x.84.2.191](https://doi.org/10.1037/0033-295x.84.2.191)

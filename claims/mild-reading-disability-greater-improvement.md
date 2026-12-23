@@ -53,3 +53,4 @@ Subgroup analysis of reading performance by severity of reading disability acros
 - [Phonics instruction is the only treatment approach whose effectiveness on reading performance in children and adolescents with reading disabilities is statistically confirmed](phonics-instruction-only-confirmed-reading-treatment.md) — related
 - [Disability severity affects screening performance mainly in vocabulary (test 2); mild intellectual disability resembles other SEN](disability-severity-only-test2-significant.md) — related
 - [Disabilities are little studied in physics education research despite affecting many students](disabilities-little-studied-per.md) — related
+- Children with the most severe disabilities may be exempted from third-grade testing, so the study's findings are most relevant for students with mild to moderate disabilities — related

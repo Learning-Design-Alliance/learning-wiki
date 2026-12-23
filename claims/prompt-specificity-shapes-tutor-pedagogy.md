@@ -54,3 +54,4 @@ Simulation study replaying a stratified sample of 150 impasse turns (n=50 per ty
 - [Model scale alone does not induce Socratic behavior: unaligned Qwen-72B achieves 0% scaffolding effectiveness and 96.7% keyword leakage](scale-alone-does-not-induce-socratic-behavior.md) — related
 - [The quality and accuracy of ChatGPT's output on a lab activity varies significantly with the detail and specificity of the prompts](prompt-detail-determines-chatgpt-lab-output-quality.md) — a narrower finding that bears on this claim
 - [Prompt quality was significantly correlated with the effectiveness of CodeTutor's responses](prompt-quality-correlates-response-effectiveness.md) — related
+- [Synthetic survey responses showed reduced variation and sensitivity to prompts and models (article reports Bisbee et al. 2024)](synthetic-survey-responses-reduced-variation-bisbee-2024.md) — related

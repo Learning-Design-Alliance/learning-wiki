@@ -68,3 +68,5 @@ Post hoc t-tests indicated "significantly higher self-rating performance scores 
 - [A 7-week MAIC mindfulness training program raises attention (MAAS) in male college basketball athletes](mindfulness-training-raises-attention-college-basketball.md) — related
 - [A 7-week MAIC mindfulness training program raises mindfulness (FFMQ) in male college basketball athletes, with significant between-group, within-group, and time-by-group interaction effects](mindfulness-training-raises-ffmq-mindfulness-college-basketball.md) — related
 - [A 7-week MAIC mindfulness training program improves free-throw shooting performance in male college basketball athletes](mindfulness-training-improves-free-throw-shooting-college-basketball.md) — related
+- [Mindfulness positively predicts self-efficacy in sports training and training competition satisfaction among CUBA athletes](mindfulness-predicts-sports-self-efficacy-and-competition-satisfaction-cuba.md) — related
+- [Eight-week mindfulness training significantly increased CUBA athletes' self-efficacy in sports training relative to control](mindfulness-training-increases-sports-training-self-efficacy.md) — related

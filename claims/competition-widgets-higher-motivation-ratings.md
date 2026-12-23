@@ -51,3 +51,4 @@ Follow-up questionnaire of 96 students (Table 3, 0-10 ratings): motivation 8.6 v
 - [Participants found the leaderboard competitive, enjoyed gaining positions, and wanted it in other platforms' user interfaces](participants-found-leaderboard-competitive-enjoyable.md) — related
 - [Competition widgets in e-learning quiz modules produce significantly higher post-test and follow-up test scores than modules without competition](competition-widgets-higher-post-followup-scores.md) — related
 - [Competition-widget modules increase engagement: more time in the training module and more tests taken, with less self-reported outside study time](competition-widgets-increase-module-engagement.md) — related
+- [After peer productivity scores were recalibrated closer to participants' own performance, simulation testers reported stronger motivation to compete](calibrated-peer-scores-required-for-motivating-comparison.md) — related

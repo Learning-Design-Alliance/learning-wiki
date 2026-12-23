@@ -52,3 +52,4 @@ The editorial summarizes special-issue literacy education findings, describing h
 - [Dialogic Reading Improves Language Outcomes](dialogic-reading-improves-language-outcomes.md) — related
 - [AI-supported project-based learning at YCHS produced authentic student-designed products through iterative prompting and refinement](ai-supported-pbl-authentic-student-products.md) — related
 - [Coursera's AI-powered learning path personalization is reported to enable higher course completion rates and superior learner outcomes](coursera-ai-personalization-higher-completion-reported.md) — related
+- [AI and assistive technologies can support skills, motivation and independence for students in special needs schools, a descriptive review argues](ai-assistive-tech-special-schools-skills-motivation-review.md) — related

@@ -14,7 +14,7 @@ grain_size: lesson
 # Embodied Concept Enactment
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 24 claims (20 for, 2 mixed, 2 against) · 18 studies (7 qualitative, 5 causal, 4 design, 1 associational, 1 theoretical), `q1`–`q3` · 1 of 18 report an effect size · 23 claims rest on one study
+> **Evidence** · 26 claims (22 for, 2 mixed, 2 against) · 19 studies (7 qualitative, 6 causal, 4 design, 1 associational, 1 theoretical), `q1`–`q3` · 2 of 19 report an effect size · 25 claims rest on one study
 
 ## Description and scope
 
@@ -96,12 +96,15 @@ This pattern is scoped to a lesson in which one concept is enacted and connected
 3. **Connect and reflect** (consolidating): [Reflection](../elements/reflection.md). Students link the bodily experience back to formal representations via discussion, journaling, or data analysis.
 
 ## Further evidence, not yet read against this model
+
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [ABM students engage more frequently in embodied reasoning strategies—first-to-third-person perspective shifts, causal inference making, and gestures—than video students, who rely more on third-person perspectives and information retrieval](../claims/abm-students-more-embodied-reasoning-strategies.md) [+M]
 - [In a 7-student narrative-to-graph study, conceptual actions 4–7 were not achieved and only two students moderately achieved the central action 5](../claims/narrative-graphic-actions-not-achieved.md) [~M]
 - [Drawing physical terms helps students develop deeper understanding of the concepts behind the terms](../claims/drawing-terms-deepens-physics-concept-understanding.md) [+W]
 - [Once students communicate concepts pictorially, they move beyond definitions and use everyday examples to convey terms to their group](../claims/pictorial-communication-prompts-everyday-examples.md) [+W]
 - [Recall networks differed by condition: ENA showed stronger connections in the high-embodied group centering on the hand-turning gesture](../claims/ena-recall-networks-differ-embodiment.md) [+M]
+- [Preservice primary teachers who built embodied models of the solar system scored higher on delayed astronomy questions than a lecture group, most clearly on parallax](../claims/embodied-modeling-group-higher-astronomy-explanations.md) [+W] — attached 2026-12-23 from Jordi Solbes et al. (2025), which proposed "Inquiry-based modeling with embodiment (IBME)"; tests this page's relationship.
+- [Preservice primary teachers who acted out particle models scored higher on delayed states-of-matter questions than a lecture group](../claims/embodied-modeling-group-higher-states-of-matter-explanations.md) [+M] — attached 2026-12-23 from Jordi Solbes et al. (2025), which proposed "Inquiry-based modeling with embodiment (IBME)"; tests this page's relationship.
 
 ## Related Patterns
 - [Experiential Learning Cycle](experiential-learning-cycle.md): a more general cycle of experience and reflection; this pattern is specific to whole-body enactment and fixes an order of formal presentation, enactment and connection.
@@ -113,6 +116,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Weekly dance-first-then-physics cycle with dual experimental and experiential records](../designs/dance-first-physics-weekly-cycle-dual-record.md)
 - [Three functions of (inter)actions between digitized and physical space in classroom meaning-making](../designs/digitized-physical-space-meaning-making-functions.md)
 - [Particle Dance workshop: particle physics introduced through dance in the dance studio](../designs/particle-dance-workshop.md)
+- [Three-unit module with three embodied classroom lessons followed by one coordinating digital lesson per unit](../designs/three-units-four-lesson-module-structure.md)
 
 ## Key Sources
 - Kontra, C., Lyons, D. J., Fischer, S. M., & Beilock, S. L. (2015). Physical Experience Enhances Science Learning. *Psychological Science, 26*(6), 737–749. [doi:10.1177/0956797615569355](https://doi.org/10.1177/0956797615569355)

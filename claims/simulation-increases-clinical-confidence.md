@@ -51,3 +51,4 @@ Pre/post paired Likert-scale surveys (1-5) in the same single-group study. Table
 - [Providers reported increased skill, knowledge, and confidence after training interventions](provider-confidence-knowledge-skill-increased-after-training.md) — related
 - [Simulation increased participants' self-efficacy in overdose response and was experienced as positive, confidence-building and identity affirming](simulation-self-efficacy-overdose-bystanders.md) — a narrower finding that bears on this claim
 - [Instructor-led online NCD training increased health professionals' knowledge, as in the Catalonian EMS stroke course](instructor-led-online-ncd-knowledge-gains.md) — related
+- [Self-perceived knowledge of stroke assessment scales and outcome measures rose significantly from pre- to post-in-person training](stroke-assessment-scales-knowledge-gains-myanmar.md) — related

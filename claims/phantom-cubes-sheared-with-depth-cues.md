@@ -45,3 +45,4 @@ Design experiment from section 2.1: modifying the scene to add perception-in-dep
 
 
 ## Related Claims
+- [Missing physical cues make collaboration harder in virtual environments, so designers add maps, visual clues and directional sound](missing-physical-cues-hinder-virtual-collaboration-navigation-aids.md) — related

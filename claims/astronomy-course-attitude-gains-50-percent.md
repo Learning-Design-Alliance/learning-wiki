@@ -51,3 +51,4 @@ Pre/post matched survey in the author's general education astronomy course, with
 - [The playlist intervention showed no significant difference in post-implementation science attitudes on the Emerging STEM Learning Activation Survey](hero-elementary-playlists-no-significant-science-attitude-effect.md) — related
 - [Substantial content-knowledge gains are achievable for non-science majors in courses built on research-verified, active-engagement curricula](active-engagement-content-gains-non-majors.md) — related
 - [Discussing Riccioli encouraged physics students and opened skeptical non-science-major astronomy students up to science](riccioli-discussion-student-reactions.md) — related
+- [Intervention students reported significantly improved attitudes toward science and astronomy while non-intervention students' attitude scores significantly dropped](attitudes-significant-small-effect-intervention.md) — related

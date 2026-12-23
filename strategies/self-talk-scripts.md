@@ -61,9 +61,11 @@ Self talk scripts convert tacit self-regulation into explicit, rehearsed languag
 6. Check in periodically to see which scripts learners actually use and revise wording with them.
 
 ## Related Strategies
+
 - [Think-Aloud Modeling](think-aloud-modeling.md) — the modeling phase from which self talk scripts are typically drawn
 - [Goal Setting](../elements/goal-setting.md) — scripts often operationalize the monitoring of self-set goals
 - [Positive Self-Talk Reframing](positive-self-talk-reframing.md) — the emotional-regulation variant focused on attribution and anxiety
+- [Use the ST-IMPACT-based self-talk practice progression: researcher-assigned cues first, then self-selected preferred cues, with a practice card specifying what, when and why](st-impact-cue-selection-progression.md)
 
 ## Examples
 - **Meichenbaum's self-instructional training** — children learning handwriting or impulse control first watch an adult verbalize the steps, then perform while speaking them aloud, then whisper, then internalize them.

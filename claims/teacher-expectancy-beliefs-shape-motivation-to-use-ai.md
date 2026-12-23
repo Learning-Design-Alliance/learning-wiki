@@ -68,7 +68,7 @@ Theoretical argument in the same section, offered as an example with no data: th
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| [Yurt 2024](https://doi.org/10.48550/arxiv.2206.03217) | q1 · theoretical · r2 | i? | this claim |
+| Yurt 2024 | q1 · theoretical · r2 | i? | this claim |
 | [mmr-model2](https://doi.org/10.1145/3761843.3761881) | q2 · associational · r2 | i? | [Teacher confidence strongly predicts favorable attitudes toward AI adoption, while the dir](confidence-predicts-ai-attitudes-support-direct-effect-null.md) (supports); [Teacher confidence fully mediates the relationship between institutional support and attit](confidence-fully-mediate-support-attitude-relationship.md) (supports); [Institutional support significantly and positively predicts teacher confidence in adopting](institutional-support-predicts-teacher-ai-confidence.md) (qualifies) |
 | [Guillén-Gámez 2026](https://doi.org/10.1007/s11423-026-10647-6) | q2 · associational · r2 | i3 | [Teacher self-efficacy significantly predicts perceived usefulness and perceived ease of us](self-efficacy-predicts-usefulness-ease-genai.md) (supports); [Teacher self-efficacy is most strongly associated with perceived enjoyment of GenAI tools](self-efficacy-drives-perceived-enjoyment-genai.md) (supports) |
 | [Feng 2026](https://doi.org/10.1016/j.chbah.2026.100402) | q2 · associational · r2 | i? | [Pedagogical AI competence is positively associated with teachers' AI use](pedagogical-ai-competence-associated-with-ai-use.md) (supports) |
@@ -122,3 +122,5 @@ Theoretical argument in the same section, offered as an example with no data: th
 - [Educator attitudes and self-efficacy significantly predicted whether educators instigated engagement with the intervention's online professional development](educator-attitudes-self-efficacy-predict-instigation-engagement.md) — related
 - [Identity acts as a selective filter on role expectations; conflict arises from perceived obligation rather than lack of competence](identity-selective-filter-role-expectation-internalization.md) — related
 - [Teacher engagement in HPE is influenced by individual, institutional, student, and relationship factors](hpe-teacher-engagement-four-factor-categories.md) — related
+- [Two students with little computer experience and negative attitudes to technology struggled to use an AI-supported mathematics platform](ai-literacy-barriers-to-benefit.md) — a narrower finding that bears on this claim
+- [Post-test acceptance beliefs predict self-rated competency but show no significant positive association with instructor-assessed performance](acceptance-beliefs-predict-self-rating-not-performance.md) — related

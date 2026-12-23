@@ -48,3 +48,4 @@ Pairwise document similarity was computed in R Studio with the Textreuse package
 ## Related Claims
 - [LLMs and instructors agree broadly on where feedback belongs but diverge on exact sentence spans, with span overlap strongly goal-dependent and LLMs highlighting more of each essay](llm-instructor-span-overlap-goal-dependent.md) — related
 - [Cooccurrence network analysis found that students' AI-ethics thinking changed from fragmented clusters at pretest to integrated networks at posttest in one single-group pre-post study](cooccurrence-network-structural-transformation.md) — related
+- [On the 22 hardest case analysis questions, model-standard answer overlap ranged from 0.30 to 0.83 Jaccard similarity, revealing three error patterns](jaccard-error-patterns-case-analysis.md) — related

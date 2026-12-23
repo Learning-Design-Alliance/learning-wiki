@@ -54,3 +54,4 @@ Anonymous qualitative feedback collected from each participant after the module 
 - [VR simulation training is well tolerated, with most participants reporting no or only mild adverse symptoms](vr-training-mild-or-no-adverse-reactions.md) — related
 - [The mixed reality device was well tolerated, with most participants reporting no symptoms](mr-device-well-tolerated-few-adverse-events.md) — related
 - [No significant safety issues arose in VR-IWS use; one young participant reported minor dizziness in one session only](vr-iws-no-significant-safety-issues.md) — related
+- [Dizziness during XR exposure was most frequent during therapist-guided 360° videos depicting movement through the environment](dizziness-most-frequent-360-movement-videos.md) — related

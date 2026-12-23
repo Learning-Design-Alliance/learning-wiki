@@ -57,6 +57,7 @@ This strategy builds a scoring system by drafting steps and definitions from the
 - [Use a Delphi panel with predefined inclusion and stopping criteria to build cross-institution consensus on procedure steps](delphi-consensus-for-procedure-breakdown.md)
 - [Two-step process for defining surgical expertise in future expertise-based trials: choose a learning-curve proxy, then assess surgeons against predefined criteria](two-step-surgical-expertise-criteria.md)
 - [Use a consensus-based Delphi process with piloting and expert feedback to develop and refine an instructional or appraisal instrument](delphi-consensus-instrument-development-strategy.md)
+- [Run a multi-round Delphi with a mixed student-and-expert panel to build consensus on a contested construct](three-round-delphi-mixed-panel-consensus.md)
 
 ## Examples
 -

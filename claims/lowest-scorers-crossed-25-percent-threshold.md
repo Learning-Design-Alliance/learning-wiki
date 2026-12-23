@@ -52,3 +52,5 @@ Post-test comparison of the lowest-scoring band in the experimental class, repor
 - [Active learning narrowed the performance gap between top-75% and lowest-25% students by 16.56% (from 38.64 to 32.24 points)](active-learning-mena-performance-gap-narrowed.md) — related
 - [After the programme, the share of students at the Initial achievement level fell from 95.3% to 1.6% and 65.6% reached the Achieved level](achievement-level-shift-initial-to-achieved.md) — related
 - [The post-test achievement distribution shifted upward in the VR group, with fewer students in weak/average bands and more reaching good or excellent performance levels](bio-vr-posttest-distribution-shift.md) — related
+- [Students shifted from lower achievement levels at pretest to higher achievement levels at posttest in research competencies.](achievement-level-shift-pre-post.md) — related
+- [Fewer students fell below the passing mark in an e-commerce writing class using a VR and generative AI platform than in a conventionally taught class](vr-genai-writing-platform-lower-failure-rate-intact-classes.md) — related

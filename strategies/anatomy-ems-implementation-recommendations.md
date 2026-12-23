@@ -65,6 +65,7 @@ The authors provide practical recommendations for anatomy educators implementing
 - [Structure mentorship with clear expectations, regular feedback, and a supportive environment](mentorship-practices-undergraduate-research-training.md)
 - [Foster deep learning approaches in teacher education through problem-based learning, peer mentoring, and self-efficacy training](pbl-mentoring-selfefficacy-teacher-candidates-strategy.md)
 - [Adopt mentorship as a supplementary strategy in resource-constrained perioperative education, adapted to institutional needs, with peer mentoring as a promising model](peer-mentoring-supplementary-strategy-resource-constrained-perioperative.md)
+- [Provide structured mentoring, feedback mechanisms, and role clarity during internships to reduce evaluation-context variation](structured-mentoring-feedback-role-clarity-internships.md)
 
 ## Examples
 -

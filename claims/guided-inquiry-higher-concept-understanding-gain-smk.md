@@ -52,3 +52,4 @@ Problems in the article itself, found on checking this page against it: The firs
 - [Normalized gain for the VR class was 0.5 (medium category) and was low for the conventional class, printed as 0.2 in the text and 0.02 in the table](vr-medium-n-gain-medium-vs-control-low.md) — related
 - [High school students using a physics chatbot had a higher normalized gain on global warming (0.87) than a control group (0.60), but they started far ahead and gained fewer raw points](aiil-chatbot-higher-normalized-gain-global-warming.md) — related
 - [A vocational class taught wireframing with project-based blended learning scored higher than a conventionally taught class, but it already had higher wireframe scores beforehand](pjbl-improves-wireframe-learning-outcomes.md) — related
+- [Far more experimental-group students reached high normalized gain (41% vs 8%), and fewer fell in the low category (10% vs 28%).](n-gain-high-category-radec-virtual-lab.md) — related

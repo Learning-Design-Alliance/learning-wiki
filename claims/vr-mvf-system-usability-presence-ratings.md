@@ -48,3 +48,4 @@ Post-session questionnaires in the twenty-participant testing: the SUS usability
 ## Related Claims
 - [The VR system received a mean System Usability Scale score of 76.68, indicating good usability](vr-als-system-sus-76-good-usability.md) — related
 - [The system achieves Good usability, scoring 73.75 on average (SD=14.66) on the SUS](sus-good-usability-73-75.md) — related
+- [In a six-lesson VR course for educators, the final build-your-own-environment lesson is rated least usable and the opening interaction lesson most usable](usability-ratings-lowest-in-most-complex-vr-lesson-for-educators.md) — related

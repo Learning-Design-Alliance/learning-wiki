@@ -64,3 +64,4 @@ Review-based claim from the Shing and Brod article as summarized here. The intro
 - [Delaying school start times substantially delays students' wake time and increases total sleep duration](later-start-times-increase-adolescent-sleep-duration.md) — related
 - [Delaying high school start times by 55 min increased median school-day sleep duration by 34 min, measured objectively with wrist actigraphy](later-start-34-min-sleep-increase-school-days.md) — related
 - [Delaying school start times significantly reduced adolescent social jet lag (difference in sleep timing between school and nonschool days)](later-start-reduces-social-jet-lag.md) — related
+- [Late-night play is common (42.4%) and sleep is identified as the highest-value addition to follow-up work](late-night-gaming-sleep-pathway-unmeasured.md) — related

@@ -70,3 +70,4 @@ Problems in the article itself, found on checking this page against it: Printed 
 - [Adding face-to-face Peyton's four-step teaching to a gamified e-learning module increased correct PPE doffing sequences in student paramedics](blended-peyton-higher-correct-doffing-paramedics.md) — related
 - [About half of student paramedics performed hand disinfection incorrectly, with no significant difference between groups](hand-disinfection-errors-common-paramedic-students.md) — related
 - [VR and face-to-face training each significantly outperformed video training on practical skills test scores](vr-face-to-face-outperform-video-ppe-score.md) — a broader claim this one bears on
+- [Memory for the order of putting on and removing protective equipment does not differ significantly between a VR game and an instructional video watched in a headset](no-significant-difference-ppe-order-memory-vr-game-vs-video-in-headset.md) — related

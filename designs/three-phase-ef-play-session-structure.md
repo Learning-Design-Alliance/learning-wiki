@@ -58,3 +58,4 @@ Each intervention session followed a fixed three-phase structure. As printed, "W
 
 ## Key Sources
 - Rosas R, Espinoza V, Porflitt F and Ceric F (2019) Executive Functions Can Be Improved in Preschoolers Through Systematic Playing in Educational Settings: Evidence From a Longitudinal Study. Front. Psychol. 10:2024. https://doi.org/10.3389/fpsyg.2019.02024
+- Arabacı M, Göle MO, Uzun AM, Kaya ÜÜ and Karaca NH (2026) Outcomes associated with participation in a sustainability environmental education program: preschool children's life skills and computational thinking. Front. Psychol. 17:1820824. https://doi.org/10.3389/fpsyg.2026.1820824

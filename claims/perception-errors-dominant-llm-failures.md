@@ -50,3 +50,4 @@ Qualitative error analysis of the 36 incorrect cases from Experiment 3 (15 from 
 - [Even under optimized multimodal input eliminating OCR errors, a large performance gap persists between LLMs on CSAT Earth Science I](optimized-input-persistent-llm-gap-csat.md) — related
 - [Four process-level error categories account for roughly nine in ten attributed failures in VCoT geometry solving](four-process-error-categories-dominate-failures.md) — related
 - [An exploratory LLM-judge audit labels knowledge gaps (39.1%) and reasoning errors (26.9%) as the most frequent failure modes among incorrect frontier-model responses](llm-judge-audit-failure-modes.md) — related
+- Conceptual relations are the most frequently targeted misconception type (43%, n = 98), followed by conceptual definitions (41%) and modelling/visualization (16%) — related

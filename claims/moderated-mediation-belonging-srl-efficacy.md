@@ -74,3 +74,5 @@ Same Model B path analysis: the direct belonging-to-mastery effect was significa
 - [Mastery orientation, value, belonging, self-efficacy, and SRL show small demographic differences by gender, ethnicity, and grade](demographic-correlates-identity-motivation.md) — related
 - [School belonging shows small-to-moderate positive correlations with motivational, social-emotional and behavioural outcomes (r between .30 and .39)](school-belonging-motivational-social-behavioural-correlations.md) — related
 - [The interaction of academic self-efficacy and condition did not increase mastery goal orientation](self-efficacy-condition-interaction-no-mastery-effect.md) — related
+- [Learning environment significantly moderates the sense of belonging pathways but not the self-efficacy or engagement-to-persistence paths](learning-environment-moderates-belonging-paths.md) — related
+- [In the a priori partial mediation model, sense of belonging is associated with persistence both directly and through engagement, whereas academic self-efficacy's direct path is not significant](partial-mediation-belonging-direct-selfefficacy-indirect.md) — related

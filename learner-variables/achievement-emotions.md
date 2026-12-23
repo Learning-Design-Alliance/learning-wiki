@@ -13,7 +13,7 @@ generated:
 # Achievement Emotions
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 338 claims (232 show a difference, 74 mixed, 32 no difference) · 217 studies (79 associational, 71 causal, 20 review, 18 qualitative, 15 design, 10 theoretical, 4 quant-synthesis), `q1`–`q4` · 50 of 217 report an effect size · 334 claims rest on one study
+> **Evidence** · 352 claims (244 show a difference, 75 mixed, 33 no difference) · 225 studies (80 associational, 76 causal, 21 review, 18 qualitative, 16 design, 10 theoretical, 4 quant-synthesis), `q1`–`q4` · 55 of 225 report an effect size · 348 claims rest on one study
 
 ## Description
 Achievement emotions are the emotions learners feel about learning activities (enjoyment, boredom, frustration) and about their outcomes (pride, shame, hope, hopelessness). In control-value theory they arise from how much control a learner feels over an activity and how much they value it. Positive activating emotions such as enjoyment go with engagement and achievement, deactivating ones such as boredom with disengagement, and the relationship runs both ways. Anxiety is an achievement emotion with its own page, [academic anxiety](academic-anxiety.md); enjoyment overlaps with [interest](interest.md).
@@ -373,6 +373,20 @@ Achievement emotions are the emotions learners feel about learning activities (e
 - [VR participants reported high satisfaction and praised hands-on interactivity, but were frustrated by weak knowledge reinforcement and initial control difficulties](../claims/vr-qualitative-satisfaction-frustration-firefighter-vrle.md) [~M] — measured as an outcome of the instruction studied
 - [VR elicited significantly higher frustration than the physical lab, attributed to navigation challenges and motion discomfort](../claims/vr-higher-frustration-composite-lab.md) [+M] — measured as an outcome of the instruction studied
 - [VR-based instruction lowered NASA-TLX frustration relative to traditional lecture](../claims/vr-lower-frustration-nasa-tlx.md) [+M] — measured as an outcome of the instruction studied
+- [A VR-based transformative experience elicits larger increases in self-transcendent positive emotions (awe and hope) than an audio-based TE in young adults](../claims/vr-te-increases-awe-and-hope.md) [+M] — measured as an outcome of the instruction studied
+- [Career calling amplifies the negative effect of AI-assisted revision on psychological ownership and on the indirect path to state pride](../claims/calling-amplifies-ai-ownership-cost-task.md) [+M] — measured as an outcome of the instruction studied
+- [Effects of a VR-based transformative experience on perceived epistemic expansion and positive emotions remain after controlling for baseline mindful attention and engagement with beauty](../claims/vr-te-effects-independent-of-mindful-attention-and-beauty.md) [+M] — measured as an outcome of the instruction studied
+- [Museum boredom is negatively associated with knowledge acquired during the visit, controlling for prior knowledge (Study 2)](../claims/museum-boredom-negative-knowledge-acquisition.md) [+W] — learners who differ on it differ in outcomes
+- [Museum boredom is negatively associated with perceived personal and general value of the museum visit](../claims/museum-boredom-negative-value-associations.md) [+M] — learners who differ on it differ in outcomes
+- [Museum boredom is positively associated with feeling overchallenged and underchallenged, consistent with control-value theory](../claims/museum-boredom-over-underchallenge-associations.md) [+M] — learners who differ on it differ in outcomes
+- [Revising an AI-generated draft lowers teachers' state pride, partially through reduced psychological ownership](../claims/ai-revision-lowers-state-pride-mediated.md) [+M] — measured as an outcome of the instruction studied
+- [Achievement emotions and academic achievement are reciprocally linked within individual students over time](../claims/emotion-achievement-links-reciprocal-within-person.md) [+M] — learners who differ on it differ in outcomes
+- [Adolescents rated a session combining physical education, motor imagery and English as more enjoyable than any other combination, and motor imagery alone as least enjoyable](../claims/self-reported-enjoyment-highest-combined-pe-imagery-english-lowest-imagery-alone.md) [+M] — measured as an outcome of the instruction studied
+- [Being in a high-achieving group lowers students' self-confidence and perceived control and worsens their achievement emotions](../claims/high-achieving-group-lowers-control-and-worsens-emotions.md) [+M] — measured as an outcome of the instruction studied
+- [Eighth graders learning algebra with an AI tutor report less anxiety and boredom than students at another school taught without it](../claims/flexi-ai-algebra-self-reported-anxiety-boredom-grade-8.md) [+M] — measured as an outcome of the instruction studied
+- [Emotional validation may suit shame and sadness better than fear and anxiety, where exposure may help more](../claims/emotional-validation-fit-depends-on-emotion.md) [~W] — an instructional effect differs with it
+- [Using an AI tutor in algebra shows no significant difference in eighth graders' self-reported pride, anger or shame once multiple tests are corrected](../claims/flexi-ai-algebra-no-difference-pride-anger-shame-grade-8.md) [-M] — measured as an outcome of the instruction studied
+- [Young adults rate seated immersive VR memory tasks as mentally demanding but low in frustration](../claims/seated-vr-memory-tasks-rated-mentally-demanding-but-not-frustrating.md) [+W] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

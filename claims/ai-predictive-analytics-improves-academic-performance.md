@@ -95,3 +95,4 @@ A PRISMA 2020 systematic review with a narrative (not meta-analytic) synthesis. 
 - [The intervention substantially reduced the need for remedial teaching and grade retention](reduced-remedial-teaching-grade-retention.md) — related
 - [Coursera's AI-powered learning path personalization is reported to enable higher course completion rates and superior learner outcomes](coursera-ai-personalization-higher-completion-reported.md) — a narrower finding that bears on this claim
 - [Faculty reported the SLP enabled automated grading, learning-trajectory tracking, early identification of at-risk students and a shift toward personalized tutoring](slp-faculty-feedback-monitoring-efficiency.md) — a narrower finding that bears on this claim
+- [Nine of 53 Gulf higher-education experts advocated AI and predictive analytics for early identification of gifted university students beyond traditional nomination](experts-ai-predictive-analytics-early-identification.md) — related

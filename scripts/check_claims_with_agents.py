@@ -78,6 +78,14 @@ Final reply, nothing else: "<studies> studies, <claims> claims: <ok> ok, <fix> f
 """
 
 
+def asked_for_claims():
+    """Slugs of claims from sources a person or the simulator asked for (prune_tier_b's exemption)."""
+    import okf_lib
+    from prune_tier_b import EXEMPT_SOURCE
+    return {Path(p).stem for e in okf_lib.load_manifest() if EXEMPT_SOURCE.match(str(e.get("id") or ""))
+            for p in e.get("pages") or [] if str(p).startswith("claims/")}
+
+
 def write(path: Path, text: str):
     tmp = path.with_name(path.name + ".tmpw")
     tmp.write_text(text, encoding="utf-8")
@@ -243,7 +251,13 @@ def cmd_apply(args):
                     if line not in t and "\n## Discussion" in t:
                         write(p, re.sub(r"\n## Discussion *\n+", lambda m: f"\n## Discussion\n{line}\n\n", t, count=1))
                         stated += 1
-        (d / "remove.txt").write_text("".join(f"claims/{s}\n" for s in dict.fromkeys(remove)))
+        # A source a person or the simulator registered keeps its claims even where no designer would use
+        # them: the simulator points at them by slug. Remove one by hand only when the article refutes it.
+        asked = asked_for_claims()
+        held = [s for s in dict.fromkeys(remove) if s in asked]
+        for s in held:
+            print(f"HELD (registered source, not in remove.txt): {s}")
+        (d / "remove.txt").write_text("".join(f"claims/{s}\n" for s in dict.fromkeys(remove) if s not in asked))
         (d / "validity.json").write_text(json.dumps(validity, ensure_ascii=False))
         (d / "lost.json").write_text(json.dumps(lost, ensure_ascii=False, indent=1))
         print(f"{len(retitled)} retitled, {relabel(retitled)} link labels; study notes on {stated} claims")

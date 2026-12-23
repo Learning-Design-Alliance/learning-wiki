@@ -53,3 +53,5 @@ Problems in the article itself, found on checking this page against it: The prin
 - [PBL meta-analytic results show a lack of homogeneity (Q = 954.27), indicating moderating factors need examination](pbl-outcomes-heterogeneity-q-954.md) — a broader claim this one bears on
 - [Effect sizes across the included studies are highly heterogeneous (I² = 91.37%), indicating moderating factors](high-heterogeneity-innovative-models-critical-thinking.md) — a broader claim this one bears on
 - [Controlled experiment: STEM–PjBL and control groups did not differ at pre-test but did at post-test, with a large effect (d = 1.27)](stem-pjbl-solar-experiment-post-test-difference.md) — related
+- [Meta-analytic evidence indicates project-based learning improves achievement, attitudes, and thinking skills, with effects conditional on design factors](pbl-meta-analytic-gains-conditional.md) — related
+- [In an exploratory meta-regression of 15 STEM-oriented studies, interactive digital tools and fully applied formats (PBL/PjBL/real-world) were associated with larger effects](meta-regression-moderators-atomic-physics-stem.md) — related

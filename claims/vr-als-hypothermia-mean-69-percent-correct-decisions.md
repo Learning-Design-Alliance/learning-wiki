@@ -52,3 +52,4 @@ Cross-sectional observational study with an analytical component; 101 health pro
 - [No significant differences in evaluation were observed by participants' previous VR experience](no-differences-by-prior-vr-experience.md) — related
 - [Simulated education and training improved nursing students' disaster evacuation knowledge, skills, and preparedness across all subcategories](simulated-education-improved-evacuation-competencies.md) — related
 - [A competency-based multiactor emergency preparedness training curriculum improved cognitive knowledge, self-assessed skill, and scenario performance after video debriefing](competency-based-multiactor-ept-improved-performance.md) — related
+- [Immersive competence scores rose from before to after both general and specific VR training sessions of about 25 minutes](ic-training-effectiveness-gains.md) — related

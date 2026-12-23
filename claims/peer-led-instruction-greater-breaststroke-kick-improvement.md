@@ -61,3 +61,4 @@ Within-group paired comparisons in the same quasi-experiment showed both groups 
 Problems in the article itself, found on checking this page against it: Printed kick times are inconsistent: the overall baseline means are 42.3 s and 41.9 s, but the men and women who make up each group average 34.5 s and 36.0 s, so one set must be wrong. The kept effect-size claim rests on the overall figures.
 
 ## Related Claims
+- [200-m freestyle performance improved in both groups over 10 weeks, with no significant group × time interaction attributable to the intervention](swim-performance-both-groups-no-interaction.md) — related

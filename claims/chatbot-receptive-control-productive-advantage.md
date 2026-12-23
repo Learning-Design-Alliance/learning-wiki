@@ -51,3 +51,4 @@ In the same randomized four-week study of sixty Omani learners, the findings sec
 - [Both chatbot-supplemented and control learners progressed in receptive and productive vocabulary knowledge over the four-week study](both-groups-progressed-receptive-productive-vocabulary.md) — related
 - [The study found a statistically significant improvement in ESP vocabulary acquisition from chatbot use](chatbot-use-significant-esp-vocabulary-gains.md) — related
 - [Using the Dialogflow AI chatbot significantly improves ESP vocabulary acquisition compared with instruction without the chatbot](dialogflow-chatbot-improves-esp-vocabulary.md) — related
+- [Weekly chatbot conversation gives no statistically significant advantage over no chatbot on adjective vocabulary](chatbot-chat-no-significant-adjective-advantage-korean-college.md) — related

@@ -61,6 +61,7 @@ Organize undergraduate training of invasive dental procedures by deconstructing 
 - [Phased training sequence: prepare and peer-evaluate a standard tooth, then practice with a colored tooth and iterative digital feedback before the exam](phased-colored-tooth-digital-feedback-sequence.md)
 - [Use a clinical skills checklist to document achievements and set clear, achievable stepwise goals](clinical-skills-checklist-stepwise-goals-strategy.md)
 - [Establish an Austrian-wide Competency Catalog for clinical training with supervisor accountability](competency-catalog-clinical-training-strategy.md)
+- [A stepwise preclinical learning flow: begin with high-frequency, higher-evidence formulas, progress to specialty-prevalent cases, then teach Sho-based theoretical foundations](kampo-stepwise-learning-flow-strategy.md)
 
 ## Examples
 -

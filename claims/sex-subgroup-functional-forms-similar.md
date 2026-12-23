@@ -57,3 +57,4 @@ Sex subgroup analyses on the full PSID-CDS age range: cubic fit best for both se
 - [Gender differences in optimal sleep duration: girls need slightly longer sleep than boys in most subjects, except mathematics](gender-differences-optimal-sleep-subjects.md) — related
 - [Sex does not moderate sleep–outcome associations](sex-no-moderation-sleep.md) — related
 - [Gender differences in grade mean and variability are already present in childhood and do not increase during adolescence](grade-gender-gap-present-in-childhood-not-adolescent-growth.md) — related
+- No significant sex-based differences in subjective or objective outcomes within either group — related

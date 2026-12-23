@@ -66,3 +66,4 @@ Total-effect analysis reported alongside the mediation results: the total effect
 - [Chinese EFL learners' positive perceptions of GenAI-based pronunciation feedback are positively associated with their English pronunciation self-efficacy](genai-pronunciation-feedback-associated-with-pronunciation-self-efficacy.md) — related
 - [Trust in AI and academic self-efficacy serially mediate the literacy-to-continued-use association (literacy → trust → self-efficacy → use)](serial-mediation-literacy-trust-efficacy-use.md) — related
 - [Vocabulary mediates the association between academic self-efficacy and listening comprehension](vocabulary-mediates-self-efficacy-listening-comprehension.md) — related
+- [Self-efficacy in sports training partially mediates the relationship between mindfulness and training competition satisfaction, with an indirect effect of 0.210 accounting for 45.3% of the total effect](self-efficacy-partially-mediates-mindfulness-satisfaction.md) — related

@@ -50,3 +50,4 @@ Narrative review statement reporting multiple meta-analyses (Cheng et al. 2019; 
 - [Better online learning outcomes in a flipped course tend to produce better in-class readiness, which further leads to better after-class performance and exam grades](spencer-2022-accumulative-fc-achievements.md) — related
 - [Blended Learning Improves Outcomes](blended-learning-improves-outcomes.md) — related
 - [Blended learning and flipped classroom formats are more effective than face-to-face teaching, but reported effect sizes are predominantly small](blended-flipped-small-advantage-over-presence.md) — a broader claim this one bears on
+- [Seven meta-analyses of K-12 flipped-classroom research all report positive effects compared with traditional teaching, with effect sizes from g = 0.21 to d = 1.89](seven-meta-analyses-positive-fc-effects-k12.md) — related

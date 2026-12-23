@@ -58,8 +58,10 @@ Pair talk is one of the most widely used structures for increasing student parti
 6. Rotate or re-pair on a set schedule or when a pairing is consistently unproductive; build in a fallback partner for absences.
 
 ## Related Strategies
+
 - [Think-Pair-Share](../patterns/think-pair-share.md) — the most common talk-partner activity; pre-arranged partners remove its set-up cost
 - [Establish Group Roles](establish-group-roles.md) — extends the same structure to larger groups with assigned responsibilities
+- [Pair learners as accountability partners with milestone badges to sustain long-term vocabulary learning effort](learning-pal-peer-accountability-strategy.md)
 
 ## Related Elements
 - [Peer Discussion](../elements/peer-discussion.md) — the core activity that talk partners enable

@@ -64,3 +64,4 @@ In this RCT, baseline MRT and anatomical knowledge tests showed no significant c
 - [Mental rotation accuracy and response time do not predict science achievement in this age range, unlike mental folding](mental-rotation-not-predicting-children-science.md) — related
 - [Metabook enables novice users to create 3D books with high usability, and usability and time satisfaction are uncorrelated with education level and waiting time](metabook-high-usability-novice-creation.md) — related
 - [Mental rotation ability does not significantly moderate the accuracy or cognitive-load benefits of DCN visualization](mra-no-moderator-effect-dcn.md) — related
+- [Spatial ability positively predicts VR aircraft inspection accuracy, accounting for about 38% of variance](spatial-ability-predicts-vr-inspection-accuracy.md) — related

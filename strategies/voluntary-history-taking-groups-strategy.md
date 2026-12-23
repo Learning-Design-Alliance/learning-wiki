@@ -43,6 +43,7 @@ The article describes an optional format in which small groups of students meet 
 ## Related Strategies
 
 - [Combine simulated-patient practice with lecturer instruction and role-play with peer-tutor instruction in history-taking courses](combine-sp-lecturer-with-rp-tutor-strategy.md)
+- [Single-station simulated-patient conversation with structured feedback for psychology undergraduates](single-station-simulated-patient-conversation-psychology.md)
 
 ## Examples
 -

@@ -79,3 +79,4 @@ Participants envisioned applying abstract concepts in realistic scenarios, such 
 - [Software analyses are presented as illuminating advantages of the reorganizer view for new visions of computers' cognitive benefits](software-analyses-illuminate-reorganizer-advantages.md) — related
 - [Students integrate educational Instagram content into self-regulated learning strategies including rapid revision, self-assessment, and consolidation](histo-embryo-instagram-supports-self-regulated-learning.md) — related
 - [Students' knowledge of the computer (the notional machine) surfaced when simulations ran slowly or crashed, prompting data-structure reorganization](notional-machine-knowledge-simulation-performance.md) — related
+- [EFL learners said they picked up reading strategies from AI mediation in AI-assisted dynamic assessment and used them on their own afterwards](ai-da-adaptive-coping-strategies.md) — related

@@ -47,3 +47,4 @@ Case-by-case MANOVAs relating Symptoms fixation duration to diagnosis success/fa
 ## Related Claims
 - [The Symptoms area of interest is the most fixated zone across all medical cases in terms of fixation duration](symptoms-aoi-most-fixated-medical-cases.md) — related
 - [No statistically significant differences in mean fixation duration across areas of interest, despite large differences in total fixation duration](no-mean-fixation-duration-differences-aois.md) — related
+- [Preservice teachers fixate longer on low-scope spelling errors than on the same words in correct form, but high-scope errors receive no extra fixation](low-scope-errors-attract-longer-fixation.md) — related

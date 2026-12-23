@@ -58,6 +58,7 @@ The article's conclusions recommend concrete steps for low-resource settings: "i
 - [Spend limited resources on faculty training, flexible technology-free spaces, and instructional staffing rather than embedding expensive classroom technology](invest-faculty-training-flexible-spaces-over-embedded-tech.md)
 - [Use SLMs to assist under-resourced teachers with curriculum design, problem sets, and text simplification](slm-teacher-curriculum-assistant.md)
 - [Low-technology flipped writing instruction using printed pre-class materials and structured in-class guided writing](low-tech-flipped-writing-strategy.md)
+- [Emphasize resourceful adaptation of evidence-based techniques using locally available materials in low-resource rehabilitation training](resourceful-adaptation-low-resource-rehab-techniques.md)
 
 ## Examples
 -

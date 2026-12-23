@@ -62,3 +62,4 @@ A single anecdotal test reported in the dialogue: a paper written without AI was
 - [Immediate per-trial feedback improves accuracy in distinguishing human-written from AI-generated texts](feedback-improves-ai-text-detection-accuracy.md) — related
 - [Markers cannot reliably distinguish AI-produced student work from student-authored work, even with authentic assessment formats](markers-cannot-detect-genai-assessments.md) — related
 - [Machine translation of human-written text lowers detection accuracy relative to original human-written text](machine-translation-reduces-ai-detector-accuracy.md) — related
+- [Video-based authentication of written assignments assesses ownership of thinking more equitably than detector-led judgment, per the author's practice](video-authentication-assesses-ownership-not-conformity.md) — related

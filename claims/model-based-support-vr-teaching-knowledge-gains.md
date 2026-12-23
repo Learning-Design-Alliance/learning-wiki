@@ -51,3 +51,4 @@ An experimental study with 57 preservice teachers found that the model-based sup
 - [Only the model-based support group showed a significant within-group improvement in teaching self-efficacy from pre- to post-test](model-based-support-within-group-self-efficacy-gain.md) — related
 - [Trainee teachers who receive voice training with VR classroom simulations show greater improvement in communication self-efficacy in noise than those receiving an information session only](vr-voice-training-greater-self-efficacy-gains-than-information-only.md) — related
 - [In Year 2, intervention teachers improved on the self-report measure but not the numerical cognition test, with some evidence of student numeration gains](year2-pd-mixed-effects.md) — related
+- [Pre-service teachers who chose chatbot simulation gained more on a pedagogical knowledge test than self-selected no-treatment controls (η²p = 0.18)](chatbot-sim-pedagogical-knowledge-gain.md) — related

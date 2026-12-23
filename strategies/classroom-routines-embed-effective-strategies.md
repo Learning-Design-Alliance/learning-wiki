@@ -51,6 +51,7 @@ A tips box of teacher suggestions distilled from the review: give a low-stakes q
 - [Frequent, Low-Stakes Quizzes](frequent-low-stakes-quizzes.md)
 - [Implement weekly low-stakes spaced recall quizzes cycling fundamental concepts monthly, with a plan to address student frustration](weekly-spaced-recall-quiz-strategy-fundamental-concepts.md)
 - [Pair automated online problem-set quizzes with lectures, with rapid scored feedback and immediate posting of solutions](automated-online-quiz-rapid-feedback-strategy.md)
+- [Replace re-reading with recall: embedded questions, end-of-class quizzes and cumulative exams](embed-recall-questions-and-cumulative-exams-course-review.md)
 
 ## Examples
 -

@@ -97,6 +97,7 @@ The review recommends that immersive technologies like VR and AR be used as supp
 - [Integrate VR and video-based materials into hybrid, self-directed medical procedural training rather than as stand-alone replacements](hybrid-vr-video-procedural-training-strategy.md)
 - [Incorporate iVR experiences into biochemistry instruction as an interactive complement or alternative to video study aids](ivr-biochemistry-instruction-strategy.md)
 - [Adopt VR as a supplement and consolidation course alongside iCST, potentially blended with medium-sized iCST to reduce facilitator load](vr-supplement-consolidation-blended-strategy.md)
+- [Integrate gamified VR training as a complement to, not a replacement for, hands-on resuscitation training within existing curricula](vr-as-complement-in-resuscitation-curricula.md)
 
 ## Examples
 -

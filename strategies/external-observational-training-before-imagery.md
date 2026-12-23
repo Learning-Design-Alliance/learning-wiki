@@ -52,6 +52,7 @@ The article recommends that when a surgeon is not familiar with a procedure and 
 - [Three-step motor imagery training sessions (external then internal imagery with video priming) after regular workouts](three-step-motor-imagery-session-protocol.md)
 - [Use brief standardized one-on-one mental imagery sessions as a low-technology preoperative preparation for novice procedural trainees](brief-standardized-mental-imagery-preoperative-sessions.md)
 - [Scheduled simulation- or cadaver-based rehearsal at defined intervals plus brief preoperative warm-up before infrequently performed procedures](scheduled-rehearsal-preoperative-warm-up-strategy.md)
+- [Teach first-time users of an unfamiliar application with short task videos before they transact](task-videos-before-first-blockchain-transaction.md)
 
 ## Examples
 -

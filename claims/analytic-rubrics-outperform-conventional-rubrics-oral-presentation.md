@@ -54,3 +54,4 @@ Repeated-measures mixed ANOVA with 158 first-year Dutch secondary students rando
 - [Experimental group outperformed control group on oral presentation of text](sct-tblt-oral-presentation-outperformed.md) — possibly the same claim (merge candidate)
 - [Using an analytic rubric lowers students' overall portfolio scores compared with a numeric rating scale](analytic-rubric-lowers-overall-scores.md) — related
 - [Pooled over three academic years, students using artistic expression tools scored significantly higher than control students on Idea, Presentation, Feasibility and Rating, but not on Design](artistic-expression-higher-scores-pooled-t-test.md) — related
+- [Rubric assessment showed a significantly higher proportion of advanced digital research products in the experimental group than in the control group (Cramer's V = .38)](advanced-digital-research-products-rubric-group-difference.md) — related

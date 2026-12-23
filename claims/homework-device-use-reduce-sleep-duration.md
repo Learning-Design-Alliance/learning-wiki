@@ -59,3 +59,4 @@ Regression predicting sleep duration (Table 6): homework time −0.335, device u
 - [Sleep duration the night before a test positively predicts test scores in both samples](test-eve-sleep-predicts-performance.md) — related
 - [Time spent on homework is a poor predictor of achievement, and effective instruction can cut the slow-to-fast learner time ratio from about 6 to 1 to perhaps 3 to 1](homework-time-weak-predictor-ratio-reducible.md) — related
 - [Junior high achievement plateaued once homework exceeded 1–2 hours a night, and the homework–performance line was flat for young children (earlier synthesis)](cooper-1989-junior-high-homework-plateau-1-2-hours.md) — related
+- [Late-night play is common (42.4%) and sleep is identified as the highest-value addition to follow-up work](late-night-gaming-sleep-pathway-unmeasured.md) — related

@@ -46,3 +46,4 @@ Grounded-theory coding of transcripts from 25 participants in interviews (n = 2)
 
 ## Related Claims
 - [Focus groups identified ten codes, with increased preparation effort and learner autonomy capturing the flipped classroom learning process](flipped-classroom-ten-codes-effort-autonomy.md) — related
+- [Participants perceived the biomimetic model as helpful for understanding abstract concepts and associated co-design with greater autonomy and active participation](hercules-vr-qualitative-biomimicry-codesign-perceptions.md) — related

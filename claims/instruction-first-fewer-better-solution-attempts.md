@@ -70,3 +70,5 @@ ANCOVA on quality of the best solution attempt (scored on four functional compon
 - [Providing contrasting cases reduces the number of solution attempts students generate, both before and after instruction](contrasting-cases-reduce-solution-attempt-quantity.md) — related
 - [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — related
 - [PF students outperformed direct-instruction students on conceptual understanding and transfer without compromising procedural fluency](pf-outperformed-di-variance-conceptual-transfer.md) — related
+- [Asking for a method instead of an answer does not significantly change how many solution attempts students generate before instruction](goal-type-does-not-change-number-of-solution-attempts.md) — related
+- [Students who generate more solution attempts, and more relevant ones, before instruction score higher on conceptual knowledge afterwards](quantity-relevance-solution-attempts-correlate-conceptual-knowledge.md) — related

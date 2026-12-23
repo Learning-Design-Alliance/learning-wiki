@@ -92,6 +92,7 @@ Multimodal composition leverages the productive overlap of verbal and visual rep
 6. Revise, publish to the audience, and reflect on mode choices in a written or recorded designer's statement.
 
 ## Related Strategies
+
 - Peer feedback and critique cycles — multimodal drafts need structured response before revision
 - Process portfolio assessment — makes the composition process visible and gradable
 - Remix and translation tasks — a lower-floor entry point into multimodal reasoning
@@ -101,6 +102,7 @@ Multimodal composition leverages the productive overlap of verbal and visual rep
 - [Design composite STEAM tasks that jointly evidence technical fluency, ethical reasoning, collaborative practice and design iteration](composite-tasks-jointly-evidence-technical-ethical-collaborative-design.md)
 - [Annotating](../principles/annotating.md) — analyzing others' multimodal texts builds the critical vocabulary learners need for their own compositions
 - [Chunking](../principles/chunking.md) — segmenting multimodal content manages the high processing demands of combined modes
+- [Use visual supports and gestural brainstorming to make collaborative storytelling accessible to learners with attention or processing challenges](visual-supports-gestural-brainstorming-strategy.md)
 
 ## Examples
 - **[National Writing Project](https://www.nwp.org)** — extensive practitioner work on digital and multimodal composition in K–12 and adult classrooms, including the *Digital Is* collection of classroom cases.

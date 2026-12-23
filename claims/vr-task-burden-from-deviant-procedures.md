@@ -9,6 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-23
 sources:
   - id: loeb-daniel-2025
     resource: "https://doi.org/10.2196/65886"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` A fluid bolus administration task intentionally simplified for VR programming feasibility frustrated experienced nurses and produced disproportionate task fixation, excessive focus on technical skills that may have impeded uptake of core learning objectives. [→ Loeb Daniel 2025](#loeb-daniel-2025)

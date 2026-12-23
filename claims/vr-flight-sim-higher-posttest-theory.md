@@ -53,3 +53,5 @@ Between-group posttest comparison in a quasi-experimental pretest–posttest stu
 - [VR, desktop simulation, and hands-on activities produced no significant differences in immediate post-test learning about Moon phases](no-learning-difference-vr-desktop-hands-on-moon-phases.md) — reports the opposite
 - [Immersive VR assembly training produced significantly higher delayed post-test scores than desktop virtual and physical assembly training among novices](vr-assembly-training-higher-posttest.md) — related
 - [Immersive and desktop VR produce no statistically significant difference in knowledge acquisition](no-modality-difference-knowledge-acquisition-vr.md) — reports the opposite
+- [Chemistry undergraduates using VR molecular modelling show larger gains on spatial reasoning tests than a group taught with lectures, model kits and desktop software](chemistry-undergraduates-vr-molecular-modelling-larger-spatial-test-gains-than-kits-and-desktop.md) — related
+- [Theory questionnaire scores rise significantly after a classroom session but not after a VR flight session among student pilots](theory-scores-rise-after-classroom-not-vr-flight-session.md) — related

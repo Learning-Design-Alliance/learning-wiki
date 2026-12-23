@@ -79,3 +79,4 @@ Mixed quantitative–qualitative expert review with seven experts in teacher edu
 - [Iterative expert content validation produced strong content validity for QISCIT, with average CVI rising to 0.97 and expert accuracy to 91% in the final 31-item version](qiscit-content-validity-cvi-097.md) — related
 - [Face and content validity of the C-Scale-I reached perfect indices (S-FVI/Ave = 1.00; S-CVI/Ave = 1.00)](c-scale-i-face-content-validity-perfect-indices.md) — related
 - [Expert panels rated the questionnaire's content validity as good, with S-CVI of 0.98 (knowledge) and 0.93 (attitude)](content-validity-s-cvi-knowledge-attitude.md) — related
+- [After revision, 11 of 12 REALTM activity stations met the Round 3 retention criterion; The Drama of Life was removed after uniformly unfavourable ratings (I-CVI = 0.00)](realtm-round3-eleven-retained-drama-removed.md) — related

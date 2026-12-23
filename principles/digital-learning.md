@@ -253,6 +253,7 @@ Access, use, assisted success, unaided immediate performance, delayed retention 
 - [Web-based training platform with incremental contribution and persistent container environments](../strategies/web-based-hep-training-platform-strategy.md)
 - [Use immediate online feedback, shared materials, and online discussion during clinical practice to support self-management and satisfaction](../strategies/blended-coaching-immediate-feedback-strategy.md)
 - [Social media-assisted graphic design course with online tutorial-posting assignments](../designs/social-media-assisted-graphic-design-course.md)
+- [Blend AI-supported activities with predominantly instructor-led, face-to-face instruction at roughly a 30–40% AI share](../strategies/blended-ai-time-allocation-strategy.md)
 
 ### Illustrative
 

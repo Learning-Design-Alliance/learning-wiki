@@ -66,3 +66,4 @@ Second laboratory experiment with 61 participants reading the target text on DBS
 ## Related Claims
 - [Higher perceived conflict between texts decreases laypeople's perception of the scientific credibility of reported findings](perceived-conflict-decreases-scientific-credibility.md) — related
 - [Higher perceived conflict between texts leads laypeople to detect tentativeness of scientific findings more strongly](perceived-conflict-increases-tentativeness-detection.md) — related
+- [Laypeople rate an unfamiliar expert on three distinguishable dimensions, shifting most on the one a description targets](laypeople-rate-expert-trustworthiness-expertise-integrity-benevolence.md) — related

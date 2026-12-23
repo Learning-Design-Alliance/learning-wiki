@@ -55,3 +55,4 @@ This is the authors' interpretation of their single trial's recruitment experien
 - [Recent referral of a patient for diagnostic investigation of OSA did not significantly influence GPs' uptake of the online module](recent-osa-referral-no-uptake-effect.md) — related
 - [CME availability did not affect recruitment or case performance but increased completion among enrolled physicians](cme-credit-no-recruitment-or-performance-effect.md) — related
 - [Real-world uptake of the online training during the ADAPT CRCT was low: 12.9% of active portal users accessed it, and only 54% of those who accessed it completed the modules](low-real-world-uptake-adapt-online-training.md) — a narrower finding that bears on this claim
+- [Outreach events bring only pockets of health professionals into an online training when no national body can adopt it for everyone](outreach-events-yield-pockets-of-uptake-online-gp-training.md) — a narrower finding that bears on this claim

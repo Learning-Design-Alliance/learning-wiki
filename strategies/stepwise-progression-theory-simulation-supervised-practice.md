@@ -81,6 +81,8 @@ The article recommends a structured, stepwise progression integrating theoretica
 - [Introduce new surgical techniques through centralised care, a validated learning curriculum, mandatory simulation training and dual-console supervised procedures](centralised-care-curriculum-simulation-dual-console-strategy.md)
 - [Introduce new endoscopic techniques through structured national training programmes with competency-based assessment, accreditation and error/near-miss analysis](structured-competency-based-endoscopy-training-programmes.md)
 - [Implement integrated preservice teacher training through a three-stage progression: theoretical foundation, skills development, and integrated classroom practice](three-stage-integrated-teacher-training-strategy.md)
+- [A stepwise preclinical learning flow: begin with high-frequency, higher-evidence formulas, progress to specialty-prevalent cases, then teach Sho-based theoretical foundations](kampo-stepwise-learning-flow-strategy.md)
+- [Adopt interactive multi-guideline knowledge graph platforms with case simulations in CAP curricula, adding progressively complex cases](kg-platform-case-simulation-strategy.md)
 
 ## Examples
 -

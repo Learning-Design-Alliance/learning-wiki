@@ -52,3 +52,4 @@ Qualitative analysis of 24 first-year TAs' worksheets and discussion in a TA tra
 - [TAs notice few of the example-solution features that the literature identifies as supportive of expert-like problem solving](tas-notice-few-research-recommended-solution-features.md) — related
 - [The solution-checking feature (F14) is underrated or ignored by most TAs: only 4 noticed it and none performed an answer check in their own solutions](tas-underrate-solution-checking-feature.md) — related
 - [TAs value initial problem analysis features (diagram, knowns/unknowns list), and diagrams appear in all TA-written solutions while knowns lists appear in about half](tas-value-initial-problem-analysis-features.md) — related
+- [Students valued organizational features consistently, with the calendar universally recognized as the most useful feature](calendar-most-useful-feature-tiria.md) — related

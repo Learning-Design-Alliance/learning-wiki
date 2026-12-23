@@ -70,3 +70,4 @@ Same questionnaire-based comparison, reporting the control group's percentages f
 - [Experimental participants report positive attitudes toward timed reading, citing better concentration, confidence, and motivation to read more](timed-reading-positive-attitudes.md) — related
 - [Imagining the Ideal L2 self evoked pride and other positive emotions that participants reported as motivating their study of English](magid-2014-pride-ideal-l2-self-motivation.md) — related
 - [Exploratory analysis: all guideline-group participants improved versus 45% (knowledge) and 75% (performance) in the comparison group](guideline-vr-consistent-improvement-exploratory.md) — related
+- [Chinese English majors taught with DSTNCA digital storytelling reported higher Ideal L2 Self motivation afterwards than conventionally taught classes](dstnca-ideal-l2-self-motivation.md) — related

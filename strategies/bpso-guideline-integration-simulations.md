@@ -54,6 +54,7 @@ The article describes integrating six BPSO guidelines into eight core courses th
 - [Six-step implementation guideline for integrating collaborative simulation-based learning into health sciences curricula](collaborative-sbl-implementation-guidelines.md)
 - [Sequence clinical learning experiences deliberately from skill-based through integrative experiences in the nursing curriculum](deliberate-sequencing-clinical-experiences.md)
 - [Four-step situated simulation teaching course for NPWT continuing education](four-step-situated-simulation-npwt-course.md)
+- [Explore more structured implementation models — weekly teaching themes, staged scenario release, faculty-led debriefing, and curriculum integration — to support consistent engagement](structured-implementation-models-ai-consultation.md)
 
 ## Examples
 -

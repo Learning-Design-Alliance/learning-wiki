@@ -50,7 +50,8 @@ The review offers an implementation framework intended to help educators deploy 
 - [VR laboratories enhance learning experiences and knowledge levels, and can match traditional laboratory outcomes](../claims/vr-laboratories-enhance-learning.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Five-stage plan for bringing virtual learning environments into a secondary school](five-stage-plan-virtual-learning-environments-secondary-school.md)
 
 ## Examples
 -

@@ -69,3 +69,4 @@ Comparison against 170 post-secondary students (average age 22.81) from a wester
 - [o1-preview slightly surpassed human accuracy on the LogiQA logical reasoning benchmark](o1-preview-logiqa-accuracy.md) — related
 - [o1-preview significantly outperformed undergraduates on systematic thinking, with the largest advantage on feedback-loop identification](o1-preview-systematic-thinking-luv-advantage.md) — related
 - [o1-preview outperformed undergraduate and postgraduate human benchmarks on the EWCTET critical thinking essay test](o1-preview-exceeds-human-ewctet-benchmarks.md) — related
+- Post-test mean was 74.44% ± 16.17% on a higher-order, non-parallel assessment, interpreted descriptively — related

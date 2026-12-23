@@ -78,3 +78,4 @@ Correlational analysis over two years of conceptual physics courses relating pre
 - [Incorrect vision is a stronger predictor of incorrect TUG-K answers than incorrect reasoning in a logistic regression](incorrect-vision-predicts-incorrect-answers.md) — related
 - [Hidden-variable correlations with normalized gain are small relative to the effect of interactive engagement](hidden-variables-small-versus-ie-effect.md) — related
 - [Post-test knowledge scores correlated with 5th-year obstetrics theoretical grades, more strongly at the 2nd post-test, while pre-test scores did not](posttest-scores-correlate-theoretical-grades-labour-delivery.md) — related
+- Baseline civic competence strongly predicted post-intervention civic competence — related

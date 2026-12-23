@@ -46,6 +46,7 @@ From their experiences running ten HMDs simultaneously in two time slots, the au
 
 - [Provide VR user support, adjustable display settings, and built-in breaks when running virtual TBL sessions](vr-tbl-training-support-breaks.md)
 - [Use a simple, non-photorealistic IVR model for layout-knowledge learning experiences](simple-non-photorealistic-ivr-model-strategy.md)
+- [Introduce VR lessons in short sessions that lengthen over time](introduce-vr-lessons-in-short-sessions-that-lengthen-over-time.md)
 
 ## Examples
 -

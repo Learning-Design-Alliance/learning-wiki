@@ -55,6 +55,7 @@ The paper recommends that students submit "process logs, AI prompt records, or o
 - [Create transparency through detailed electronic logging of work and learning processes rather than repairing the deficiencies of graded theses](log-work-learning-processes-portfolio.md)
 - [Use process-tracing assessments, such as annotated portfolios of AI dialogues, to capture epistemic growth in agent-mediated learning](process-tracing-ai-dialogue-assessment-strategy.md)
 - [Weekly AI-writing reflection portfolio combining a draft, a ChatGPT-informed revision, and a reflective log](weekly-ai-writing-reflection-portfolio.md)
+- [Process-oriented evaluation requiring documented AI-work trails (prompts, outlines, drafts) to reduce shortcutting](process-oriented-ai-work-trail-strategy.md)
 
 ## Examples
 -

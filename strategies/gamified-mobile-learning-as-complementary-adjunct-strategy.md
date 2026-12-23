@@ -55,6 +55,7 @@ The authors recommend integrating gamified mobile-based learning "as a complemen
 - [Use VR simulation as a supplement to, not a replacement for, traditional audiology training](vr-as-supplement-to-traditional-audiology-training.md)
 - [Incorporate digital games as a supplement in clinical education and workplace-based training](supplement-clinical-education-with-digital-games.md)
 - [Integrate low-cost gamified smartphone indirect vision training as an adjunct in undergraduate preclinical dental curricula](low-cost-gamified-indirect-vision-curriculum-integration.md)
+- [Use gamified clinical case resolution with immediate feedback videos as a complementary tool for reinforcing previously acquired knowledge](gamified-clinical-case-feedback-video-strategy.md)
 
 ## Examples
 -

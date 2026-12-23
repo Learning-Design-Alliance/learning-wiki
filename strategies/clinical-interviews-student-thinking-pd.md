@@ -49,7 +49,8 @@ During PD sessions, teachers administered established numerical cognition measur
 - [Number naming and number comparison are better predictors of kindergarten arithmetic than number line estimation](../claims/number-naming-comparison-better-predictors-than-number-line-estimation.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Task-design professional development model for kindergarten teachers to design and refine embodied mathematics modules](sustainable-task-design-pd-model-strategy.md)
 
 ## Examples
 -

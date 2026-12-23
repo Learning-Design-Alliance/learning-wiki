@@ -78,3 +78,4 @@ Semi-structured interviews with eight purposively selected respondents, each las
 - [Qualitative: RL-condition participants valued initial failure before AI access, while Always-condition participants reported laziness and dependence](qualitative-themes-initial-failure-vs-dependence.md) — related
 - [Qualitative analysis found students shifted from rule-based reasoning toward recognition of legal ambiguity, structured evidence-based argumentation, and deeper perspective-taking](qualitative-thematic-shifts.md) — related
 - [Students in the AI-assisted model reported anxiety about loss of epistemic authority, heightened cognitive load, and difficulty interpreting chatbot responses](chatbot-cognitive-epistemic-concerns.md) — related
+- Thematic analysis of reflective essays corroborated the expert ratings, with practical applicability and confidence with digital tools most frequently noted — related

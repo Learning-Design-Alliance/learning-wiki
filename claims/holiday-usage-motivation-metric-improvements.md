@@ -53,3 +53,4 @@ An observational pattern reported in the discussion section without supporting s
 - [Voluntary StatBot use was highly uneven and deadline-driven, with about 27% of students never using the chatbot](uneven-zero-inflated-statbot-usage-patterns.md) — related
 - [Telegram-based chatbot use declined after initial novelty, with platform friction cited as a barrier](telegram-chatbot-use-declined-novelty-platform-friction.md) — related
 - [Voluntary engagement with CBT Trainer exceeded prespecified targets during a 1-month access period](cbt-trainer-voluntary-engagement-exceeded-targets.md) — related
+- [Early learning gains from chatbots may be inflated by novelty, and whether they last beyond the initial period is unclear, a review argues](chatbot-learning-gains-may-reflect-novelty-review.md) — related

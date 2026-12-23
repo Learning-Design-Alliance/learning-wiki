@@ -70,3 +70,4 @@ Subgroup analysis for 30–60 minute sessions found a significant small effect (
 - [Virtual simulation sessions longer than 30 minutes show greater skills demonstration effects than shorter sessions](virtual-simulation-duration-over-30-minutes-skills.md) — related
 - [Psychological skills training effects on archery players do not differ significantly between less than 60 min and more than 60 min sessions](pst-archery-session-duration-null-moderator.md) — reports the opposite
 - [Intervention programs with ≥60 minutes of exercise activities significantly improved overall mental health compared to programs of less than 60 minutes.](60-minute-exercise-programs-improve-mental-health-compared-to-less-than-60-minutes.md) — related
+- [Visualization/imagery practice enhances athletes' sport performance, with strongest gains from regular short sessions](visualization-imagery-enhances-athletic-performance.md) — reports the opposite

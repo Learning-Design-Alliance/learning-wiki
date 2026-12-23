@@ -74,3 +74,4 @@ Null finding on the path-length measure from the same observational intergroup a
 - [Median vascular pedicle dissection time is significantly shorter for surgeons in higher CAT score tertiles in laparoscopic colorectal resections](vpdt-shorter-higher-cat-tertile.md) — a narrower finding that bears on this claim
 - [Simulation speeds task completion, with time-to-task-completion 3.95 times faster under simulation](simulation-speeds-task-completion-neurosurgery.md) — related
 - [Objective kinematic measures differentiated expert from novice performance across robotic surgical tasks](kinematic-parameters-differentiate-novice-expert.md) — reports the opposite
+- [Expert ICSI operators complete microinjection significantly faster than novices and stably from the first trial](experts-faster-stable-icsi-task-times.md) — related

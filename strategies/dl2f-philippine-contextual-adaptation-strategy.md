@@ -49,6 +49,7 @@ The article prescribes a concrete adaptation recipe for implementing DL2F in Phi
 - [Implement active learning grassroots-style in developing-country universities using open educational resources, local context-rich editing, and students' smartphones](grassroots-active-learning-open-resources-smartphones-strategy.md)
 - [Offer a flexible primary language of instruction with a secondary support language in multilingual EdTech](primary-language-secondary-support-multilingual-edtech.md)
 - [Adapt enrichment programme resources so they are fully aligned to the national curriculum in content, sequence and language](adapt-mep-resources-to-national-curriculum.md)
+- [Emphasize resourceful adaptation of evidence-based techniques using locally available materials in low-resource rehabilitation training](resourceful-adaptation-low-resource-rehab-techniques.md)
 
 ## Examples
 -

@@ -58,3 +58,4 @@ Content validity index assessment by six experts in healthcare decision-making, 
 - [AS-NTS dimensions achieve excellent content validity indexes (0.9, 0.95, 0.8)](as-nts-content-validity-indexes-excellent.md) — related
 - [Expert panels rated the questionnaire's content validity as good, with S-CVI of 0.98 (knowledge) and 0.93 (attitude)](content-validity-s-cvi-knowledge-attitude.md) — related
 - [Expert review panels for judging alignment need at least five members with content expertise, and substantial training to produce valid findings](expert-review-panel-minimum-five-members.md) — a broader claim this one bears on
+- [After revision, 11 of 12 REALTM activity stations met the Round 3 retention criterion; The Drama of Life was removed after uniformly unfavourable ratings (I-CVI = 0.00)](realtm-round3-eleven-retained-drama-removed.md) — related

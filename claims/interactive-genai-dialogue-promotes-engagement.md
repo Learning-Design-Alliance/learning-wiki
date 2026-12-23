@@ -65,3 +65,4 @@ Cross-site finding from focus groups, surveys, and School C observations; the in
 - [Uptake of AI assistance in peer feedback was low, with just 9% of AI suggestions leading to revisions](low-uptake-ai-assistance-peer-feedback.md) — related
 - [Feedback content steers student inquiry: highlighted rubric components are far more likely to be discussed in follow-up questions](highlighted-feedback-steers-student-inquiry.md) — related
 - [Personalized learning experiences lead to increased student engagement, motivation, and deeper understanding of the material](personalized-learning-experiences-lead-to-increased-engagement-motivation-and-understanding.md) — related
+- [Experimental-group students revised far more often (4.7 vs 1.8 iterations per assignment) and 67.3% of revisions addressed syntactic features highlighted by the automated feedback](revision-behavior-automated-feedback-engagement.md) — related

@@ -51,6 +51,7 @@ The article recommends that educators give students structured guidance on regul
 - [Blend collaborative, technological, and self-regulated learning strategies in middle-school math instruction](blend-collaboration-technology-self-regulation-math.md)
 - [Teacher education institutions should provide structured or conjunct SRL strategy courses](structured-srl-course-in-teacher-education.md)
 - [Explicitly introduce diverse SRL strategies and give students structured opportunities to apply them](explicit-introduction-of-diverse-srl-strategies.md)
+- [Scaffold effort regulation early, before content demands peak](early-effort-regulation-scaffolding.md)
 
 ## Examples
 -

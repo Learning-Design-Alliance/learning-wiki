@@ -57,3 +57,4 @@ Controlled experiment with 75 undergraduate teacher students in a 2×2 design (o
 - [PS-I instructional designs can improve conceptual understanding and transfer when design principles are met](ps-i-improves-conceptual-understanding-transfer.md) — reports the opposite
 - [A Bayesian problem-selection strategy produced problems better tailored to students' knowledge than the default strategy](bayesian-problem-selection-better-tailored.md) — related
 - [Only a subset of prior productive failure studies varied instruction order while varying nothing else](prior-pf-studies-confounded-order.md) — related
+- [Performance did not differ reliably between the COLL-PS and COLL-I variants of the 4F model, but equivalence tests gave mixed results](coll-ps-coll-i-performance-equivalence.md) — related

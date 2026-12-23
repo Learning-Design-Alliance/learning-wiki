@@ -75,6 +75,7 @@ The authors recommend treating AI-enhanced simulation as an augmenting strategy 
 - [Implement VR orientation experiences within the pharmacy curriculum as a standardized complement or precursor to experiential site visits](vr-orientation-in-pharmacy-curriculum-strategy.md)
 - [Use the VR simulator as a safe, repeatable complement to real-circuit PWC driving training, preferring real-life practice first](simulator-complement-pwc-training-strategy.md)
 - [Integrate AI formally into medical curricula with faculty training and hybrid learning models](formal-ai-integration-medical-curriculum-strategy.md)
+- [Faculty-controlled AI as a preparation and review aid within remote MDT teaching](faculty-controlled-ai-preparation-aid-mdt.md)
 
 ## Examples
 -

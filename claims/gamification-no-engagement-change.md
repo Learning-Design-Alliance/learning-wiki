@@ -54,3 +54,4 @@ Wilcoxon matched pairs signed-rank tests (n = 44) on five engagement items showe
 - [In BA courses, gamified practice tests showed no significant differences from non-gamified practice tests in course engagement, practice-test performance, or course performance](ba-gamified-practice-tests-no-significant-differences.md) — related
 - [Both the gamified and control groups improved attention significantly from pretest to post-test, with no significant between-group difference](amonglish-attention-prepost-improvement-both-groups.md) — related
 - [Seven nursing students' self-rated leadership practice did not change significantly after an online leadership module](eg-quapeel-changes-not-significant.md) — related
+- [Four of five self-perceived SEL competencies show no statistically significant pre-test–post-test change after PBL participation without explicit SEL instruction](pbl-no-sel-change-four-competencies.md) — related

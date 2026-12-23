@@ -51,6 +51,7 @@ The review's future research section recommends that, because most existing stud
 - [Design future Serious Game versus traditional teaching trials as randomised studies with pre-tests and learning-time data](randomised-pretest-design-for-serious-game-trials.md)
 - [Design serious-game interventions through a structured, theory-based development process](serious-game-design-process-strategy.md)
 - [Deploy evidence-based serious games as a health promotion tool for disseminating national dietary guidelines, with classroom implementation research](serious-games-dietary-guideline-dissemination-strategy.md)
+- [Adopt rigorous designs and validated instruments in future gamification research](future-gamification-research-validated-instruments-strategy.md)
 
 ## Examples
 -

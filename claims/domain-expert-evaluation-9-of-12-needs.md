@@ -50,3 +50,4 @@ Qualitative deductive content analysis of feedback from five semi-structured int
 - [Dataset 1 identified challenges in current teaching (resources, knowledge, digital tools) alongside opportunities for emerging technologies to clarify complex concepts and teach critical skills](dataset1-challenges-and-opportunities-themes.md)
 - [The empirical evidence for claimed pedagogical benefits of virtual characters is weak and inconclusive](virtual-character-pedagogical-benefits-weak-evidence.md) — related
 - [Five semi-structured expert interviews validated the prototype framework, yielding 28 text fragments that drove its finalization](expert-interview-validation-mbpa-framework.md) — related
+- [Thematic analysis of gameplay interviews identifies three core characteristics of AI virtual characters in intangible cultural heritage serious games: anthropomorphism, interactivity, and cultural authenticity](ai-virtual-character-three-core-characteristics.md) — related

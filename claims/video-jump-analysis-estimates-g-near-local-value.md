@@ -58,3 +58,4 @@ Numerical analysis of videotaped vertical jump data shown in figure 2, with velo
 - [Constructing timelike geodesics on a spacetime sector model shows that free-fall geodesics produce the expected up-and-down motion in space](sector-model-timelike-geodesics-free-fall.md) — related
 - [Not explicitly defining the system boundary leads to double-counting errors such as erroneously deriving v = √(4gh) for a falling apple](undefined-system-boundary-double-counting-error.md) — related
 - [Student free-fall measurements with conventional clocks frequently yield poor g-values, leading many students to reject their data](free-fall-clock-measurement-poor-g-values.md) — reports the opposite
+- Audience members' median sketch-tool estimate of a falling beach ball's slope (−1.31 m/s²) closely matched the curve's measured slope (−1.39 m/s²) in a live number poll with graph-measuring tools — related

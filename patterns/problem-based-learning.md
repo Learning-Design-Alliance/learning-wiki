@@ -29,7 +29,7 @@ grain_size: unit
 # Problem-Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 201 claims (98 for, 88 mixed, 15 against) · 120 studies (49 causal, 33 quant-synthesis, 13 review, 8 qualitative, 8 theoretical, 7 design, 2 associational), `q1`–`q4` · 31 of 120 report an effect size · 196 claims rest on one study
+> **Evidence** · 207 claims (103 for, 89 mixed, 15 against) · 123 studies (52 causal, 33 quant-synthesis, 13 review, 8 qualitative, 8 theoretical, 7 design, 2 associational), `q1`–`q4` · 32 of 123 report an effect size · 202 claims rest on one study
 
 ## Description and scope
 
@@ -190,6 +190,12 @@ The twelve claims listed here before that wave were read against the model on 20
 - [Improved PBL advantages for rubber dam isolation concentrate in interpersonal domains, with no significant operational-capability difference](../claims/improved-pbl-rdi-interpersonal-advantages.md) [~M] — attached 2026-12-17 from Jiang Wen et al. (2026), which proposed "Improved PBL four-phase model integrating collaborative inquiry, instructor-guided synthesis, discussion, and immediate supervised clinical practice"; tests this page's relationship.
 - [PBL supported by QR codes raised sixth-graders' intellectual over-excitability on a situational test and a teacher observation card](../claims/pbl-qr-codes-raised-intellectual-over-excitability.md) [+W] — attached 2026-12-23 from Daha (2025), which proposed "Design learning situations around real problems supported by stimulating technological tools to activate over-excitability and creativity"; tests this page's relationship.
 - [Students taught with QR-supported PBL produced higher expert-rated creative performance on an individual task](../claims/pbl-qr-codes-raised-creative-performance.md) [+W] — attached 2026-12-23 from Daha (2025), which proposed "Design learning situations around real problems supported by stimulating technological tools to activate over-excitability and creativity"; tests this page's relationship.
+- [Among future special educators, more participation in problem-based learning and pedagogical simulations best predicted self-rated competence gains, while participation in mobile learning was not a significant predictor](../claims/regression-format-contributions-competence.md) [+W] — attached 2026-12-23 from Toktarbekova K et al. (2026), which proposed "Systematically include problem-based and simulation-based active learning methods in special education teacher preparation programs".
+- [GeoGebra-supported problem-based learning leads to higher 3D geometry post-test scores than lecture-based teaching among in-service primary mathematics teachers at one Ugandan college](../claims/geogebra-pbl-inservice-primary-teachers-3d-geometry-uganda.md) [+W] — attached 2026-12-23 from Kirabo E et al. (2025), which proposed "GeoGebra-supported problem-based lesson sequence for 3D geometry"; tests this page's relationship.
+- [Observed GeoGebra-supported problem-based geometry lessons show teachers questioning one another and testing shapes, while the lecture group follows explanations and seatwork](../claims/geogebra-pbl-lessons-observed-interaction-3d-geometry.md) [+W] — attached 2026-12-23 from Kirabo E et al. (2025), which proposed "GeoGebra-supported problem-based lesson sequence for 3D geometry".
+- [Vocational students rate their positive psychological qualities higher after a term phase of well-being-oriented problem-based learning than after traditional teaching](../claims/perma-pbl-vs-traditional-self-rated-positive-psychological-qualities.md) [+W] — attached 2026-12-23 from Yiming Lu et al. (2025), which proposed "Problem-based learning built around the PERMA well-being elements".
+- [Vocational students report higher interest, motivation and learning attitude in Mechanical Drawing after well-being-oriented problem-based learning than after traditional teaching](../claims/perma-pbl-vs-traditional-self-rated-learning-interest-motivation.md) [+W] — attached 2026-12-23 from Yiming Lu et al. (2025), which proposed "Problem-based learning built around the PERMA well-being elements"; tests this page's relationship.
+- [Self-rated course comprehension and professional literacy do not differ significantly between well-being-oriented problem-based learning and traditional teaching at mid-course](../claims/perma-pbl-vs-traditional-course-comprehension-no-difference.md) [~W] — attached 2026-12-23 from Yiming Lu et al. (2025), which proposed "Problem-based learning built around the PERMA well-being elements"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 
@@ -550,7 +556,7 @@ The course used a hybrid form of the 7-step Maastricht PBL model in which a case
 ### Claims
 
 - [Prepare And Assess Pbl Process Reflection](../strategies/prepare-and-assess-pbl-process-reflection.md) [+M]
-- [Approximately half of students' analysed texts showed collaborative learning meeting co-regulation and co-construction descriptors](../claims/half-of-texts-showed-collaborative-learning.md) [+W]
+- [About half of students' analysed assignment texts on problem-based learning showed collaborative learning, but only a quarter of their final journal reflections did](../claims/half-of-texts-showed-collaborative-learning.md) [+W]
 - [Students made minimal reference to higher-level cognitive or metacognitive processing benefits of group work, departing from prior PBL research](../claims/minimal-reference-higher-level-processing-benefits.md) [~W]
 - [Teacher education students in PBL identified valuing others' perspectives, interdependence, and learning about self as attitudes necessary for collaborative learning](../claims/pbl-attitudes-valuing-interdependence-self.md) [+W]
 - [Students described knowledge gained through PBL group work in terms of generation, application, and dissemination of knowledge, plus pedagogical knowledge for future teaching](../claims/pbl-knowledge-generation-application-dissemination.md) [+W]

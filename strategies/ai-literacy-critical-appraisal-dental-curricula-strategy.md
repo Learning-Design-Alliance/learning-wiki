@@ -67,6 +67,7 @@ The article recommends building AI literacy and critical appraisal into dental e
 - [Use masked ChatGPT responses in spot-the-bot activities to foster students' critical evaluation of scientific accuracy](spot-the-bot-chatgpt-evaluation-activity.md)
 - [Higher education institutions should improve curricula to leverage AI benefits, build AI literacy, and foster responsible ChatGPT use](hei-curriculum-ai-literacy-chatgpt.md)
 - [Design educational chatbots as solutions to specific educational problems rather than one-size-fits-all tools](chatbot-for-specific-educational-problem.md)
+- [Teach prompt literacy and critical reflection for academic writing with chatbots](teach-prompt-literacy-and-critical-reflection-with-clear-ai-rules-for-academic-writing.md)
 
 ## Examples
 -

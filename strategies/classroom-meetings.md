@@ -64,6 +64,7 @@ Classroom meetings operationalize the classroom as a community of practice, buil
 - [Restorative Circles](restorative-circles.md) — a conflict-repair variant of the meeting format
 - [Cooperative Learning](cooperative-learning.md) — meetings build the norms that make group work function
 - [Structured facilitation of virtual meetings: preparation, ground rules, equitable turn-taking, and post-meeting reflection](structured-facilitation-virtual-promotions-meetings.md)
+- [Build classroom belonging for early adolescents at school, class and teacher level](school-class-teacher-level-belonging-supports-early-adolescents.md)
 
 ## Examples
 - **[Responsive Classroom](https://www.responsiveclassroom.org)** Morning Meeting — daily greeting, sharing, group activity, and news-and-announcements; supported by a three-year longitudinal study linking implementation fidelity to reading and math gains ([Rimm-Kaufman et al., 2007](https://doi.org/10.1016/j.jsp.2006.10.003)).

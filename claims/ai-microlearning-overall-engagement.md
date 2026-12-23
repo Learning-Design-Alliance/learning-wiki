@@ -48,3 +48,5 @@ Problems in the article itself, found on checking this page against it: Printed 
 - [AI-assisted CBL+FC residents significantly outperform lecture-based controls on post-course theoretical knowledge tests](ai-assisted-cbl-fc-higher-theoretical-scores.md) — related
 - [Female college students trained by microlearning reported higher post-test digital self-efficacy than students taught traditionally (d = 0.86)](microlearning-higher-digital-self-efficacy.md) — related
 - [Female college students taught electronic visual note-taking by microlearning scored higher on an observed practical performance checklist than students taught traditionally (d = 0.63)](microlearning-higher-practical-performance-note-taking.md) — related
+- [Students using GEN Dance in dance classes reported higher engagement than students taught with traditional multimedia instruction](gen-dance-increases-engagement.md) — related
+- [Using GEN Dance enhanced university students' learning motivation more effectively than traditional multimedia instruction](gen-dance-increases-learning-motivation.md) — related

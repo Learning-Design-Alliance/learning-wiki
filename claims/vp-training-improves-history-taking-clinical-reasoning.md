@@ -77,3 +77,4 @@ Pre-post intervention analysis of the 50-resident single-group cohort using pair
 - [Virtual patient training raised medical students' communication skills mean score from 36.74 to 74.2 (out of 100) across system revisions](vp-communication-skills-mean-score-74-2.md) — related
 - [Clinical reasoning and history-taking performance shows the most consistent favorable direction, with 7 of 8 studies (88%) favoring AI-enhanced virtual patients](ai-vp-history-taking-performance-favor-ai.md) — related
 - [AI-assisted platform training was followed by a substantial pre-to-post diagnostic score gain in the experimental resident group (P = 0.002, Cohen’s d=-1.44)](ai-platform-breast-ultrasound-experimental-gain.md) — related
+- [Nine students' self-rated originality rose from 5.89 to 11.22 after an AI-based program, with no comparison group](originality-dimension-gain-pilot.md) — related

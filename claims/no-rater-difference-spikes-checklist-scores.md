@@ -48,3 +48,4 @@ Rater-comparison analysis in the Results section, after Shapiro-Wilk tests indic
 ## Related Claims
 - [The adapted SPIKES-Based Performance Evaluation Checklist showed a reliability coefficient of 0.82, with positive correlations between the SPIKES subgroups and the measurement tool](spikes-checklist-reliability-alpha-082.md) — related
 - [SPIKES checklist scores increased significantly over time in both groups, with no significant difference between control and intervention groups](vf-spikes-scores-increase-over-time-not-between-groups.md) — related
+- [Anesthesia practitioners' checklist-scored difficult-conversation skills rose after a SPIKES/NURSE simulation curriculum in both immediate and delayed training groups](spikes-nurse-simulation-improves-checklist-skills.md) — related

@@ -47,6 +47,7 @@ The article's third recommendation treats the affective toll of AI-era grading a
 - [Provide universal schoolwide supports for educator wellbeing through peer-to-peer structures, leader actions, and shared community norms](universal-schoolwide-educator-wellbeing-supports.md)
 - [Co-design AI policies with students through open dialogue rather than enforcement and surveillance](codesign-ai-policies-open-dialogue.md)
 - [Institutional design review to reduce pressure transmitted through assessment, communication, and workload systems](need-supportive-system-design-review.md)
+- [Address gamification barriers through coherent education policy and cultural legitimization of play](two-front-barrier-policy-strategy.md)
 
 ## Examples
 -

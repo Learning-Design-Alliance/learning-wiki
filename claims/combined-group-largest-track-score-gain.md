@@ -45,3 +45,4 @@ Descriptive comparison of pre-/post-test track total score differences (Table 6)
 ## Related Claims
 - [Track finishing time improved most in the combined motor skill + imagery group (−07:47:24 ± 03:48:16), with the control group slowing, and the combined group's post-test time differed significantly from the control group](combined-group-largest-finishing-time-improvement.md) — related
 - [After eight weeks of motor skill, imagery, combined or no training, post-test scores differed significantly between groups on six of eight skill-track stations in 13-year-old boys](motor-imagery-between-group-station-score-differences.md) — related
+- [Adolescents rated a session combining physical education, motor imagery and English as more enjoyable than any other combination, and motor imagery alone as least enjoyable](self-reported-enjoyment-highest-combined-pe-imagery-english-lowest-imagery-alone.md) — related

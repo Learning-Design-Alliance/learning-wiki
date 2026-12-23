@@ -77,10 +77,6 @@
           "~"
         ],
         [
-          "engineering-rubric-low-scoring-reliability",
-          "+"
-        ],
-        [
           "rubrics-improve-peer-feedback-quality",
           "~"
         ]

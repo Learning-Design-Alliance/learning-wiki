@@ -61,9 +61,11 @@ Real-World Reframes operationalize two well-supported mechanisms: cognitive reap
 6. **Follow up briefly.** Later, name what the student did ("You reread the problem instead of giving up") to reinforce the strategy [Action-oriented feedback.](../strategies/action-oriented-feedback.md).
 
 ## Related Strategies
+
 - [Active Listening](../strategies/active-listening.md) — the validation step depends on it; without accurate reflection, redirection feels dismissive
 - [Action-oriented feedback](../strategies/action-oriented-feedback.md) — the follow-up that consolidates the reframe into a habit
 - [Activating prior knowledge](../strategies/activating-prior-knowledge.md) — "reread the instructions" and "check with a friend" are retrieval-based first steps that re-engage existing knowledge
+- [Speak–Think–Feel–Verify sequence: express independently, reason, consider others' emotions, then verify AI output](speak-think-feel-verify-sequence.md)
 
 ## Related Elements
 - [Check-In](../elements/check-in.md) — the affective read that tells the teacher when a reframe is needed

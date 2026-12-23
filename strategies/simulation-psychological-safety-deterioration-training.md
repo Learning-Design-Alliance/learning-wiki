@@ -59,6 +59,7 @@ The review's implications recommend embedding non-technical skill development fo
 - [Integrate structured debriefing into simulation curricula with systematic teacher training and multi-method evaluation](debriefing-integration-strategy-nursing-education.md)
 - [Use innovative, technology-based teaching methods—simulation, role-playing, videos, case studies, and debriefings—to train psychological safety competencies](innovative-methods-psychological-safety-training.md)
 - [Embed simulation-based scenarios into the curriculum as structured learning modules with guided debriefings and reflective exercises](simulation-modules-debriefing-strategy.md)
+- [Repeat deterioration simulations and reflect on video recordings](repeated-simulation-video-reflection-deterioration-recognition.md)
 
 ## Examples
 -

@@ -48,3 +48,4 @@ Joint display analysis and side-by-side comparison integrating quantitative traj
 ## Related Claims
 - [SDL-R in preclinical medical students declines modestly in M1 Spring and then recovers through year two, with gains concentrated at curricular transition points](sdlr-transient-m1-spring-decline-recovery.md) — related
 - [Relative PSD shows stage- and task-specific band patterns, including higher high-beta in Stage 3 of labs and quizzes](relative-psd-band-stage-patterns.md) — related
+- [Mixed methods integration showed convergence for overall and faculty usability gains, role-based divergence for administrative staff, and expansion revealing implementation conditions not captured by SUS](mixed-methods-integration-convergence-divergence-expansion.md) — related

@@ -43,6 +43,7 @@ Drawing on the counter-design literature, PAUSE recommends concrete practices us
 - [Describe AI instructional role and learner–AI interaction design in detail (prompts, scaffolds, modality, dialogue structures)](describe-ai-role-and-interaction-design-in-detail.md)
 - [Design AI configurations that preserve generative work: feedback-only audiences, generate-then-compare, and calibrated teaching interactions](preserve-generative-work-ai-configurations.md)
 - [Use LLMs to improve and proofread your own writing while keeping your voice, define prompts carefully, and treat all LLM output as a draft to edit critically](llm-assisted-proposal-writing-strategy.md)
+- [Voice-preserving AI use: treat AI as an editor with constraints rather than a content generator](voice-preserving-ai-as-editor-with-constraints.md)
 
 ## Examples
 -

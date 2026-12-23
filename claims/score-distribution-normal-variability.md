@@ -66,3 +66,4 @@ Descriptive comparison of score dispersion between cohorts: "The control group h
 ## Related Claims
 - [Preventive medicine undergraduates in a MOOC-based flipped classroom cohort achieved higher mean final examination scores than the lecture-based cohort](mooc-flipped-higher-mean-exam-score.md) — related
 - [Examination results in the digital-teaching semester were significantly worse than in prior face-to-face semesters, though the authors attribute part of the difference to normal fluctuation and pandemic conditions](e-visite-semester-exam-results-worse.md) — related
+- MCQ score distributions deviated significantly from normality, but nonparametric testing found no difference between testing periods — related

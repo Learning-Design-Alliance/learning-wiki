@@ -65,6 +65,8 @@ The article's implementable recipe runs: instructors prepare PowerPoint, cases a
 - [PBL-CBL session structure: pre-class preparation, in-class group case analysis, post-class independent learning](pbl-cbl-icd-encoding-classroom-process.md)
 - [Implement BOPPPS-PBL with authentic clinical case problem chains, pre-class materials and quizzes, group problem-solving, and structured summary](boppps-pbl-implementation-strategy.md)
 - [Derive PBL problems and simulation scenarios from learners' pre-test performance and self-identified concerns, then deliver a low-resource simulation model without high-fidelity equipment](needs-driven-low-resource-pbl-simulation-strategy.md)
+- [Integrate native-culture digital storytelling into an existing foreign-language course as a three-stage pre-class, in-class, post-class cycle](dstnca-three-stage-cycle-strategy.md)
+- [Implement PBL in hybrid modality through five sequential phases articulating face-to-face sessions with autonomous virtual work](five-phase-hybrid-pbl-sequence-strategy.md)
 
 ## Examples
 -

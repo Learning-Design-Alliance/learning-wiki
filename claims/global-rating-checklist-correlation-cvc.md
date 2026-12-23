@@ -55,3 +55,4 @@ Secondary correlational analysis across all pre-training assessments in the tria
 - [OSAUS scores correlate strongly with a Global Rating Scale (r = 0.970) for ultrasound HMD performance](osaus-grs-convergent-validity-r-0970.md) — related
 - [Outcome measures validated via learning curves and correlations with expert ratings and end-user satisfaction](intent-quality-measures-validated.md) — related
 - [Checklist scores converge strongly with Global Rating Scale ratings (ρ = 0.838; ρ = 0.794 between independent raters)](checklist-grs-convergent-validity-rho.md) — related
+- [DOPS checklist scores correlated strongly with global expert impression, while subjective competence correlated only weakly with objective performance](dops-global-impression-correlation-subjective-objective-weak.md) — possibly the same claim (merge candidate)

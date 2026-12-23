@@ -60,3 +60,4 @@ Multivariable multinomial logistic regression (table 4) in the 605-nurse survey;
 - [No demographic, attitudinal or experience variable assessed differentiated the three teletherapy skill latent profiles](no-predictors-of-teletherapy-skill-profiles.md) — reports the opposite
 - [Age, marital status, educational level, and professional title did not significantly affect PCC competence in the multiple regression](demographics-nonsignificant-in-regression.md) — reports the opposite
 - [Global competence profiles of the physics instructors concentrate at the Intermediate level, depicting a teaching community in transition](intermediate-profile-concentration-physics-instructors.md) — related
+- [Teaching experience is negatively associated with all five self-reported competence dimensions, while sex and professional title show no significant associations](teaching-experience-negative-association-digital-competence.md) — reports the opposite

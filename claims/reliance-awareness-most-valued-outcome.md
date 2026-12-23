@@ -73,3 +73,4 @@ Interview accounts from unrestricted-condition students who were "satisfied with
 - [Easy access to AI-generated answers may reduce learners' motivation to engage deeply with material](ai-over-reliance-reduces-deep-engagement.md) — a broader claim this one bears on
 - [AI availability led some students to question the long-term value of programming skills, while others saw programming as equally or more valuable](ai-availability-questions-programming-skill-utility.md) — related
 - [Motivational Disengagement, reported by 270 participants, captures reduced initiative and eroding confidence linked to AI reliance](motivational-disengagement-ai-reliance.md) — related
+- [Students in an AI-supported writing course report that weekly reflection prompts helped them notice when they relied too much on AI suggestions](weekly-ethical-reflection-prompts-students-notice-ai-overreliance.md) — related

@@ -77,3 +77,4 @@ Parallel-group randomized controlled study over five fall semesters (2020–2024
 - [University biology students assigned to virtual laboratories were rated higher on three research skills, but not on teamwork, than students in traditional laboratories](virtual-labs-positive-impact-biology-study.md) — related
 - [Blended learning produced no significant difference in practical skills scores or teaching satisfaction versus traditional teaching](blended-learning-no-difference-practical-skills-satisfaction.md) — reports the opposite
 - [Blended laboratory instruction improves laboratory report quality versus traditional teaching, especially discussion depth](blended-lab-instruction-improves-report-quality.md) — related
+- [In a large controlled K-12 mathematics study, flipped classroom with instructional videos but no self-regulation support did not significantly improve learning gains over traditional teaching](fcn-vs-tt-no-significant-learning-gain.md) — related

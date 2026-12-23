@@ -50,3 +50,4 @@ Exploratory endpoints in the pilot randomized trial reported in Table 1: procedu
 - [Simulation training reduces fluoroscopy time and cumulative air kerma but not dose area product in resident angiography procedures](st-reduces-fluoroscopy-time-and-radiation-dose.md) — reports the opposite
 - [Procedure time did not differ significantly between simulation and control groups](procedure-time-no-significant-difference.md) — possibly the same claim (merge candidate)
 - [Dose measures and procedure time correlated negatively with the number of patients treated (accumulating operator experience)](pae-dose-negative-correlation-experience.md) — related
+- [Operating room staff may be trained to use fluoroscopy without specific training in radiation safety](operating-room-staff-trained-in-fluoroscopy-often-lack-radiation-safety-training.md) — related

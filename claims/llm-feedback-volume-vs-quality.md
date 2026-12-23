@@ -63,3 +63,4 @@ The review tallies feedback-quality comparisons separately from grading comparis
 - [Interview participants reported that low-stakes AI speaking practice improved communicative confidence, though automated feedback was sometimes too general for academic content](eap-talk-low-stakes-confidence-theme.md) — related
 - [ChatGPT-produced writing differs significantly from human content, with limited responses](chatgpt-writing-limited-compared-to-human-content.md) — related
 - [ChatGPT can support academic performance in higher education, especially for second-language learners and students needing writing support, while sometimes increasing technostress](chatgpt-supports-performance-second-language-learners.md) — related
+- [Personalization scored below 3 in the non-AI condition, and students judged AI proposals as sometimes too general, insufficiently context-sensitive, or ethically shallow](personalization-low-without-ai-proposals-too-general.md) — related

@@ -43,6 +43,7 @@ The article recommends against undifferentiated anxiety reduction: because resid
 - [Universities combine responsible AI use guidelines, accessible technical support, AI literacy training, and assessment-embedded critical evaluation activities to address AI learning anxiety](institutional-support-package-for-ai-learning-anxiety.md)
 - [Explicate, Validate, and Address Negative Emotions](explicate-validate-and-address-negative-emotions.md)
 - [Target calibrated trust and anxiety alongside AI literacy instruction when supporting existing generative AI users](calibrated-trust-and-anxiety-support-strategy.md)
+- [Create a facilitating testing environment and screen for test anxiety](educator-practices-facilitating-testing-environment.md)
 
 ## Examples
 -

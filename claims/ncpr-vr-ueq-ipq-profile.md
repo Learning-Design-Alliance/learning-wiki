@@ -57,3 +57,6 @@ Descriptive UEQ and IPQ results from the feasibility study (n = 32), scored per 
 - [Sense of presence in the 3D mode was moderate (involvement, realism, and spatial presence below 5 out of 7) with no differences between groups, attributed to a static virtual world](rineo-3d-presence-moderate-static-world.md) — related
 - [Personalization did not improve Attractiveness ratings, and no significant effects were found on the Stimulation subscale](personalization-no-enjoyment-benefit.md) — related
 - [The IVR application performed better than average on all IPQ subscales compared to igroup database reference data](ivr-ipq-above-average-presence.md) — reports the opposite
+- [Background scent shows no significant effect on self-reported involvement or experienced realism in a VR vocabulary task](background-scent-no-effect-vr-involvement-realism.md) — related
+- [Audio and visual format did not significantly change simulator sickness or most presence ratings in a virtual classroom; only experienced realism differed](virtual-classroom-format-presence-sickness-null.md) — related
+- [Interaction technique makes no significant difference to students’ reported presence, hedonic quality or errors when working with a chart in VR](vr-chart-interaction-technique-no-detected-difference-presence-hedonic-errors.md) — related

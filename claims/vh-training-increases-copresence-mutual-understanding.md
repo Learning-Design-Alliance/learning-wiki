@@ -51,3 +51,5 @@ Post-session paper-and-pencil questionnaire measuring perceived system quality, 
 - [Visual-haptic (WYFIWIF) training improves dyadic needle manipulation performance compared with paper-instruction and visual-only training](vh-training-improves-needle-manipulation-performance.md) — related
 - [Perceived presence and co-presence in a collaborative setting were higher in XRCL than in computer-based collaborations](presence-copresence-higher-xrcl-than-computer.md) — related
 - [Measures of presence, enjoyment, entitativity, and realism increased over a 10-week networked-VR course, suggesting XRCL advantages may grow as participants adapt](xrcl-advantages-increase-with-adaptation.md) — related
+- [Touch (haptic) feedback is reported to support dialogue and collaboration in shared virtual environments, even when partners see different views](haptic-feedback-supports-collaboration-virtual-environments-review.md) — related
+- [Network delays and disturbances can weaken the shared understanding that partners need for tasks in collaborative virtual environments](network-latency-impairs-shared-understanding-virtual-collaboration.md) — related

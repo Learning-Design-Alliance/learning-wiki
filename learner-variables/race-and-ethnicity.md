@@ -13,7 +13,7 @@ generated:
 # Race and Ethnicity
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 313 claims (238 show a difference, 52 mixed, 23 no difference) · 240 studies (124 associational, 48 causal, 36 review, 13 theoretical, 8 qualitative, 8 design, 3 quant-synthesis), `q1`–`q4` · 16 of 240 report an effect size · 311 claims rest on one study
+> **Evidence** · 316 claims (240 show a difference, 52 mixed, 24 no difference) · 243 studies (124 associational, 51 causal, 36 review, 13 theoretical, 8 qualitative, 8 design, 3 quant-synthesis), `q1`–`q4` · 17 of 243 report an effect size · 314 claims rest on one study
 
 ## How to read this page
 
@@ -350,6 +350,9 @@ Race and ethnicity are social categories, recorded in most education research fr
 - [A utility-value writing intervention in introductory biology benefited all students and especially first-generation underrepresented minority students](../claims/utility-value-intervention-intro-biology-first-gen-urm.md) [+M] — an instructional effect differs by group
 - [Both Indigenous and non-Indigenous elementary students showed learning gains after VR360 instruction, with the non-Indigenous group showing greater improvement](../claims/vr360-learning-gains-both-groups-non-indigenous-greater.md) [+M] — an instructional effect differs by group
 - [In the delayed-intervention RCT with all District B students, neither cohort assignment nor other covariates had statistically significant coefficients, with the exception of SBAC math score and Latino ethnicity](../claims/rampup-district-b-all-students-nonsignificant.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [A utility value writing assignment does not affect course grades differently for underrepresented minority students and other students in online upper-level biology](../claims/utility-value-writing-no-differential-grade-benefit-urm-online-biology.md) [-M] — an instructional effect differs by group
+- [In mostly Hispanic elementary schools, Black students were less likely to change schools by third grade when their school was assigned to FAST](../claims/fast-family-program-reduced-school-changes-black-students.md) [+M] — an instructional effect differs by group
+- [The graduation advantage of New York community schools appeared for Black, Hispanic and economically disadvantaged students](../claims/community-schools-graduation-advantage-black-hispanic-disadvantaged.md) [+M] — an instructional effect differs by group
 
 ## The evidence by question
 - *For whom: does it narrow gaps for underrepresented and low-income students?* [Active learning narrows achievement gaps for disadvantaged and underrepresented students](../claims/active-learning-narrows-achievement-gaps.md) [+S]

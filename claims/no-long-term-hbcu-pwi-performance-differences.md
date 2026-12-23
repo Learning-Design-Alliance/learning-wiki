@@ -46,3 +46,4 @@ Mann-Whitney U test on 18 IMSD graduates (11 PWI-trained, 7 HBCU-trained) compar
 
 ## Related Claims
 - [Undergraduate GPA is a stronger predictor of graduate outcomes than GRE scores](undergrad-gpa-stronger-predictor-than-gre.md) — related
+- [Black students at predominantly white institutions reported significantly higher trait test anxiety than Black students at HBCUs](black-students-pwis-higher-trait-anxiety-than-hbcus.md) — related

@@ -73,3 +73,4 @@ Omnibus 2 × 3 × 6 mixed model ANOVA across RT, MT, EHC and TPED at pre, post a
 - [Serious video game training is statistically non-inferior to mannequin-based simulator training for basic cardiac POCUS hand-eye coordination skills in medical novices](serious-game-noninferior-simulator-cardiac-pocus.md) — related
 - [Collegiate soccer athletes given six weeks of VIST gained more than a non-randomised control group on seven of nine VR exercises](vist-training-effects-seven-of-nine-exercises.md) — related
 - [MQ training improves task-quotient motor skills: arm-up squat, hand-eye coordination, behavior imitation, specialized skills and reaction capability](mq-training-improves-task-quotient-motor-skills.md) — related
+- [An eight-week non-immersive VR exergame protocol did not significantly improve gross motor coordination in children aged 5–9, whatever their nutritional status](nivr-exergame-no-significant-motor-coordination-effect.md) — related

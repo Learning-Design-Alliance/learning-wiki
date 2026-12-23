@@ -75,3 +75,4 @@ Study 2 randomized between-subjects experiment (N=113) comparing scaffolded, sta
 - [Theory-guided five-step prompting of AI interaction improves open-ended explanation performance in construction education review, while unprompted AI access alone does not](structured-prompting-improves-open-ended-ai-learning.md) — related
 - [In Study 1, self-explanation alone did not improve critical reading comprehension relative to reading-only control](self-explanation-alone-no-comprehension-gain.md) — related
 - [Self-monitoring during illustration inspection was higher for prompted comparison, with no condition differences during reading or drawing](self-monitoring-during-illustration-inspection.md) — related
+- [GBL scaffolding improves learning outcomes (g = 0.43) but with high heterogeneity across studies (reported by Cai et al., 2022)](cai-2022-gbl-scaffolding-g-0-43-heterogeneity.md) — related

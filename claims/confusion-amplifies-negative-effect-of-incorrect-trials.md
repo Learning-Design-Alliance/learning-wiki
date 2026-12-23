@@ -56,3 +56,4 @@ Exploratory affect modeling within the PFA-based logistic regression: confusion 
 - [In a model of retrieval practice, earlier unsuccessful attempts predicted later success less strongly than earlier successful ones, and the gap was wider for short-answer and applied questions](unsuccessful-retrieval-smaller-benefit-than-successful.md) — related
 - [Error correction may support learning when it requires substantive cognitive work such as explanation and reconstruction](error-correction-effort-supports-learning.md) — related
 - [Retrieval Failure Reduces Benefit](retrieval-failure-reduces-benefit.md) — related
+- [Within the Socratic condition, each resolved error was associated with better learning and motivation, though its association with learning was smaller than that of a first-attempt success](resolved-errors-associate-better-outcomes-socratic.md) — related

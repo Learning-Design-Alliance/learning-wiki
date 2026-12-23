@@ -50,3 +50,4 @@ Game-experience questionnaire (10-point scale) administered only to the SG: Tabl
 - [Experimental-group students reported very high satisfaction with the scenario-based simulation course, averaging above 4.4 of 5 across 11 items](simulation-course-high-satisfaction.md) — related
 - [Experimental-group students reported enjoying learning Newton's Laws through game-based projects and wanted the method used in other lessons](pbl-game-student-enjoyment-interviews.md) — related
 - [Students showed high engagement and positive learning experiences during the board game lessons, including students with special needs](board-gbl-high-engagement-positive-experiences.md) — related
+- Bilingual-course students reported high satisfaction, perceived English-proficiency improvement, and willingness to recommend the course — related

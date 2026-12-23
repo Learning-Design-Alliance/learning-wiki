@@ -48,3 +48,4 @@ Synthesis of the 31 reviewed studies in the results section produced a STEAM beh
 - [Arts-related behaviors such as making art, music, language and literacy, and learning signs and symbols enrich STEM into STEAM in outdoor settings](arts-behaviors-extend-stem-to-steam.md) — related
 - [Fixed playground equipment restricts children’s freedom to explore, making playgrounds less effective for STEM-related play](fixed-playground-equipment-restricts-stem-play.md) — related
 - [Teachers and caregivers play the most important moderator role in nature-based early STEAM concept formation, and misconceptions about nature limit its inclusion](teachers-moderate-nature-based-steam-learning.md) — related
+- [Children's play episodes were longer and more complex on a nature-based playground than on a contemporary one](nature-based-playgrounds-longer-more-complex-play-episodes.md) — related

@@ -53,6 +53,7 @@ The authors propose a hypothesis-generating, three-phase developmental pathway: 
 
 - [Use the diverse e-learning activity repertoire (microlearning, gamification, adaptive quizzes, virtual patients) matched to learning needs](elearning-activity-repertoire-medical-education.md)
 - [Tiered ECE implementation: virtual and case-based learning first, then simulated patient interaction, then supervised real patient contact](tiered-ece-implementation-strategy.md)
+- [Graded case library from basic training to research innovation](graded-case-library-basic-training-to-research-innovation.md)
 
 ## Examples
 -

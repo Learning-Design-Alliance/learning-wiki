@@ -49,6 +49,7 @@ The article recommends tracking group-level physiological activation as a way to
 
 - [Triangulate physiological data with other CSCL data streams ( such as video or logfile traces ) to uncover otherwise unidentifiable psychophysiological reactions](triangulate-physiological-data-with-video-or-logs.md)
 - [Integrate physiological, dialog, video, and self-report data to analyze collaboration at individual and group levels](multimodal-data-integration-collaborative-learning.md)
+- [Use learning management system trace data to identify binding moments where multiple presences converge](trace-data-binding-moments.md)
 
 ## Examples
 -

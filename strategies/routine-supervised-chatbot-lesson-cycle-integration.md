@@ -52,6 +52,9 @@ The article recommends planned school implementation in which "routine, supervis
 - [Use AI chatbots as supportive, non-autonomous supplements in dental education and practice, with expert oversight](ai-as-supplementary-non-autonomous-dental-tool.md)
 - [Integrate ChatGPT or Gemini AI chatbot sessions into secondary mathematics lessons under teacher supervision to build independence and critical thinking](chatbot-integrated-math-lessons-supervision-strategy.md)
 - [Use chatbots as a supplementary medium for independent and classroom-integrated pronunciation practice](chatbot-supplementary-pronunciation-practice.md)
+- [Teacher-supervised AI integration emphasizing feedback and competence-supportive task design in vocational instruction](teacher-supervised-competence-supportive-ai-strategy.md)
+- [Integrate drill-and-practice chatbots into teacher-educator morphology instruction](integrate-drill-chatbots-morphology-instruction-strategy.md)
+- [Chatbot conversations as homework alongside an English course](chatbot-conversation-homework-english-course.md)
 
 ## Examples
 -

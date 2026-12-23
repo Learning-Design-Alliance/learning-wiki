@@ -53,3 +53,4 @@ Quasi-experimental non-randomised pretest–posttest study with two intact Pre-I
 - [AI-mediated language instruction produces significantly greater English learning achievement gains than traditional instruction among EFL learners](ai-instruction-greater-efl-achievement-gains.md) — related
 - [Traditional classroom listening instruction produced significantly higher post-test achievement than online learning after one month](traditional-classroom-outperformed-online-listening-post-test.md) — related
 - [EFL learners in a game-based class reported stronger directed motivational currents after 8 weeks than a traditionally taught class did](gbl-raises-dmc-levels.md) — related
+- [Self-reported classroom attitudes rose more in an IRS-supported university EFL class than in a traditionally taught class on all eight dimensions, in a non-randomised comparison of two intact classes](irs-supported-instruction-greater-attitudinal-improvement-efl.md) — related

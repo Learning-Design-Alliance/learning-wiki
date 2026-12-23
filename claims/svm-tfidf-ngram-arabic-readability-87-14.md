@@ -51,3 +51,4 @@ Experimental evaluation (type b) in the Results section: five classifiers were c
 - [Classifier performance depends on the match between data representation and algorithm: SVM does better with TF-IDF, Multinomial Naïve Bayes with Count Vectors.](representation-algorithm-match-readability-classification.md) — related
 - [Combining unigram and bigram features gives better classification accuracy than either n-gram length alone for all classifiers.](unigram-bigram-combination-beats-single-grams.md) — related
 - [SVM with RoBERTa sentence embeddings was the most accurate automatic scoring method (κ = .82) among the four tested combinations](roberta-svm-most-accurate-scoring-pisa.md) — related
+- [On one educational reading dataset, a Text CNN classified texts more accurately than BERT, LSTM, GRU, SVM and Naive Bayes models](text-cnn-vs-bert-lstm-reading-text-classification-accuracy.md) — related

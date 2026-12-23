@@ -18,7 +18,7 @@ sources:
 # Keep the learner in control of the information flow with on-demand tools and supports
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 25 claims (11 for, 12 mixed, 2 against) · 25 studies (11 causal, 4 quant-synthesis, 3 review, 2 associational, 2 design, 2 theoretical, 1 qualitative), `q1`–`q3` · 3 of 25 report an effect size · 23 claims rest on one study
+> **Evidence** · 26 claims (12 for, 12 mixed, 2 against) · 26 studies (11 causal, 4 quant-synthesis, 3 review, 3 design, 2 associational, 2 theoretical, 1 qualitative), `q1`–`q3` · 3 of 26 report an effect size · 24 claims rest on one study
 
 ## Conditional relationship
 
@@ -129,6 +129,7 @@ Every claim the earlier page cited is used in the model above (the annotated vid
 - [K-12 learners preferred incremental hints and multiple attempts over immediately revealed solutions](../claims/learners-prefer-incremental-hints-over-solutions.md) [+W]: a participatory design study of a programming tutor; a preference, not an outcome.
 - [Students and teachers respond favorably to embedded aids: approximately 90% of students reported no difficulty understanding or using the aids, and over 75% wanted similar aids throughout the book.](../claims/embedded-aids-are-acceptable-to-students-and-teachers.md) [+W]: acceptability of aids built into a textbook; says nothing about whether they were taken on demand or what was learned.
 - [Marginal glosses, dictionary use, and repeated occurrence of unknown words each positively affect incidental vocabulary learning](../claims/marginal-glosses-dictionary-recurrence-improve-incidental-learning.md) [+M]: a review's report of one randomised study with advanced university learners of French; dictionary use is the closest the wiki comes to a gloss the learner chooses to look up, but it is not compared with marginal glosses here.
+- [Most readers find gaze-triggered translation pop-ups too frequent when they appear after a very short look at a word](../claims/readers-find-very-sensitive-gaze-triggered-translation-pop-ups-too-frequent.md) [+W] — attached 2026-12-23 from Dimosthenis Minas et al. (2025), which proposed "Let readers adjust when, where and how much translation help appears".
 
 ## Objective and learner-valued goal
 
@@ -165,6 +166,7 @@ Use of a help, assisted performance, unaided immediate performance, delayed rete
 - [Let learners select the words and texts they want to learn from Wikipedia](../strategies/learner-word-selection-from-wikipedia.md)
 - [Incorporate CALL-based glossing technology into EFL reading instruction and materials](../strategies/incorporate-call-glossing-in-reading-instruction.md)
 - [Use computer textual glosses as a short-term, autonomous vocabulary episode supplemented with pushed-output tasks for retention](../strategies/textual-gloss-interim-plus-pushed-output.md)
+- [Give every immersive lesson a stated goal, a control tutorial, undo and hints](../strategies/state-goal-tutorial-undo-hints-in-every-immersive-lesson.md)
 
 ## Key Sources
 - Gale, Larrie E.; Brown, Bruce L. (1985). A Theory of Learning and Skill-Acquisition Applied to Interactive Video: Activities at the David O. McKay Institute, Brigham Young University. In Gillespie, Junetta B., Ed. Video and Second Language Learning. Urbana, Language Learning Laboratory, University of Illinois at Urbana-Champaign. https://eric.ed.gov/?id=ED278252

@@ -60,6 +60,7 @@ The authors propose adaptations for settings with larger classes or limited facu
 - [Key considerations and proposed strategies for better CBL implementation in applied physiology](cbl-implementation-improvement-strategies-applied-physiology.md)
 - [Introduce CBL after foundational lecture-based instruction, with adequate preparation of both students and faculty](cbl-introduction-after-foundational-instruction.md)
 - [Scale the combined OMP/FC model to other medical specialties and run multicenter trials to test broader applicability](omp-fc-scale-to-other-specialties.md)
+- [Adapt the experiential networking cycle to flipped and blended designs by moving theoretical explanation to pre-class materials and combining virtual and physical practice](flipped-blended-experiential-networking-strategy.md)
 
 ## Examples
 -

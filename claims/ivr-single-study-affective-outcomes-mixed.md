@@ -50,3 +50,4 @@ Narrative synthesis of affective outcomes assessed by one or two studies each, n
 ## Related Claims
 - [School meditation programmes foster small improvements in well-being, more consistently reducing negative outcomes than promoting positive ones](meditation-small-wellbeing-gains-negative-outcomes.md) — related
 - [Work context, via acute stress and cognitive load, is a major moderator of emotional competence's impact on clinical reasoning](work-context-acute-stress-moderates-ec-cr.md) — related
+- [Pupils' self-assessed digital confidence increased more in the experimental group than the control group (Δ = 1.42 vs 0.54, d = 1.25)](pbl-digital-confidence-selfassessment-gain.md) — related

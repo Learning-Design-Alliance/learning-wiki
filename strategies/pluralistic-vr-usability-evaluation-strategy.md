@@ -47,6 +47,7 @@ In its conclusions and other considerations sections, the article recommends ble
 - [Assess VR physical performance through lag time, synchronization, and demanding precision tasks](vr-physical-performance-evaluation-strategy.md)
 - [Evaluate VR user interfaces across no-VR, semi-VR, and full-VR tool integrations to balance immersion and usability](vr-user-interface-evaluation-strategy.md)
 - [Collect post hoc questionnaires and interviews after VR interaction, gathering VR experience demographics to interpret feedback](vr-post-hoc-questionnaire-strategy.md)
+- [Combine a cognitive walkthrough with usability questionnaires before redesigning an AI learning assistant](cognitive-walkthrough-plus-usability-questionnaires-before-redesigning-ai-learning-assistant.md)
 
 ## Examples
 -

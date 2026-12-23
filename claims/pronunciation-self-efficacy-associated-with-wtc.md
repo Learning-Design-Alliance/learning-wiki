@@ -72,3 +72,4 @@ Direct path estimated in the same CB-SEM path analysis with bias-corrected boots
 - [Culture-based activities increase student willingness to participate](culture-activities-increase-participation.md) — related
 - [Self-efficacy strongly and positively predicts Chinese EFL learners’ classroom engagement](self-efficacy-predicts-efl-classroom-engagement.md) — related
 - [Past English learning performance is positively related to self-efficacy among management students](past-english-performance-positively-predicts-self-efficacy.md) — related
+- [Among adults who had only read about a VR learning activity, expected comfort correlated strongly with stated willingness to take part, with social and physical comfort carrying the unique associations](expected-comfort-predicts-willingness.md) — related

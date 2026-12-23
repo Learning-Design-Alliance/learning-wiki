@@ -78,3 +78,4 @@ Grade-moderated transfer from the same summarized laboratory study: third and fo
 - [Explicit instruction plus practice in controlling variables transfers to new materials seven months later, with stronger transfer in older children](control-of-variables-instruction-transfers-seven-months.md) — related
 - [Strategy probes provide a valid index of underlying strategy use during skill acquisition](strategy-probe-validity.md) — related
 - [Concept-only instruction produced the greatest procedural transfer in a laboratory equivalence study](concept-only-instruction-greatest-procedural-transfer.md) — related
+- [Taking part in earlier physics lessons or CVS training did not reliably improve later learning, but how much students knew did: physics knowledge predicted larger gains from CVS training, and CVS skills predicted magnetism learning](cross-fertilization-knowledge-amount-not-participation.md) — related

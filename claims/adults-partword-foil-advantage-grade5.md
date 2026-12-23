@@ -70,3 +70,4 @@ Simple-effect analysis of the Grade 5 versus adult interaction: the adult advant
 - [Nonword foils were recognized more accurately than partword foils across all age groups](nonword-foils-easier-than-partword-foils.md) — related
 - [Recognition accuracy was higher for Remember responses than for Guess responses across age groups and foil types, indicating metacognitive sensitivity in all groups](confidence-accuracy-gradient-sl.md) — related
 - [The developmental trajectory of statistical learning across age is not a robust phenomenon, though statistical learning itself occurs at all ages](age-trajectory-statistical-learning-not-robust.md) — a broader claim this one bears on
+- [The cognitive advantage of higher skilled athletes does not differ significantly between late childhood, adolescence and adulthood](athlete-cognitive-skill-difference-no-significant-age-group-moderation.md) — related

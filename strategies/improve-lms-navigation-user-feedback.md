@@ -52,6 +52,7 @@ The article proposes guidelines to improve Moodle's usability based on user feed
 
 - [User-Friendly Library Website Practices](user-friendly_library_website_practices.md)
 - [Redesign the Home Page around a clear value proposition, task-oriented navigation, and accordion-organized getting-started instructions](home-page-value-proposition-task-oriented-redesign.md)
+- [Include senior teachers, younger teachers and administrators together in LMS redesign participation](mixed-age-stakeholder-participation-lms-redesign.md)
 
 ## Examples
 -

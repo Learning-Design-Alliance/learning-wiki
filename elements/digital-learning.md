@@ -13,7 +13,7 @@ generated:
 # Digital Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 91 claims (53 for, 33 mixed, 5 against) · 74 studies (39 causal, 9 review, 8 quant-synthesis, 6 associational, 5 qualitative, 4 theoretical, 3 design), `q1`–`q4` · 12 of 74 report an effect size · 89 claims rest on one study
+> **Evidence** · 93 claims (55 for, 33 mixed, 5 against) · 75 studies (40 causal, 9 review, 8 quant-synthesis, 6 associational, 5 qualitative, 4 theoretical, 3 design), `q1`–`q4` · 12 of 75 report an effect size · 91 claims rest on one study
 
 ## Description
 Digital learning is the element in which instruction, resources, or interaction are mediated through digital tools, platforms, or networks. It is useful when learners need flexible access, interactive media, or non-linear exploration.
@@ -127,6 +127,8 @@ Digital learning is the element in which instruction, resources, or interaction 
 - [Eighth graders taught vocabulary with printed Instagram captions gained more on a vocabulary test than a traditionally taught group](../claims/instagram-captions-improve-grade-eight-vocabulary-mastery.md) [+W] — attached 2026-12-22 from Rosdiani et al. (2022), which proposed "Instagram captions as media for teaching English vocabulary"; tests this page's relationship.
 - [The DYKV blended learning group achieved significantly greater improvement in gymnastics floor routine performance than the traditional approach group](../claims/dykv-greater-motor-performance-gains-gymnastics.md) [+M] — attached 2026-12-23 from Ghorbel A et al. (2026), which proposed "Private Facebook group delivering synchronized micro-learning gymnastics reels"; tests this page's relationship.
 - [Eighth graders who practised vocabulary with Instagram captions gained more on a vocabulary test than a class that did not](../claims/instagram-caption-improves-eighth-grade-vocabulary-mastery.md) [+W] — attached 2026-12-23 from Artanti et al. (2025), which proposed "Instagram captions as instructional media for vocabulary mastery".
+- [An experimental group working with Duolingo, Padlet, Flip and Zoom achieved significantly higher communicative competence scores than a control group](../claims/online-platforms-raise-communicative-competence-scores.md) [+W] — attached 2026-12-23 from Iryna Trubenko et al. (2027), which proposed "Duolingo, Padlet, Flip and Zoom as online platforms for developing communicative and intercultural competence".
+- [An experimental group working with Duolingo, Padlet, Flip and Zoom scored significantly higher than a control group on the Intercultural Sensitivity Scale](../claims/online-platforms-raise-intercultural-competence-scores.md) [+W] — attached 2026-12-23 from Iryna Trubenko et al. (2027), which proposed "Duolingo, Padlet, Flip and Zoom as online platforms for developing communicative and intercultural competence".
 
 ## Related Elements
 

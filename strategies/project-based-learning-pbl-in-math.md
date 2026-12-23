@@ -75,6 +75,7 @@ PBL enacts [Active Learning](../principles/active-learning.md) by placing learne
 - [Teachers apply project-based learning to other mathematics topics, optionally combined with technology-assisted learning](apply-pbl-other-math-topics-technology.md)
 - [Develop challenging mathematics teaching materials that trigger cognitive conflict alongside PBL implementation](challenging-materials-trigger-cognitive-conflict.md)
 - [Adopt a hybrid teaching model and develop practice-oriented mathematics textbooks with interdisciplinary cases and computing-tool guides](hybrid-teaching-and-practice-oriented-math-textbooks.md)
+- [Formative research projects structured by Pólya's four phases](polya-structured-formative-research-projects.md)
 
 ## Examples
 - **[High Tech High](https://www.hightechhigh.org)** (San Diego) — project-based charter schools where mathematics is integrated into interdisciplinary projects (e.g., calculating dimensions, materials, and costs to build geodesic greenhouses).

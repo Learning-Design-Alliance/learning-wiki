@@ -81,3 +81,4 @@ Same regression models predicting teacher-rated learning-related behaviors; "Inc
 - [The researcher observed social-skill gains (communication, responsibility, motivation) in the jigsaw group](observed-social-skill-gains-jigsaw-preschool.md) — related
 - [Controlling teachers rated as more competent despite poorer learner performance](controlling-teacher-competence-perception-bias.md) — related
 - [Teachers' perceptions of students' social skills and behavior problems predicted their ratings of academic competence, and social skills perceptions predicted mathematics but not reading gains](teacher-perceptions-social-skills-behavior-ratings-and-math-gains.md) — related
+- [During the intervention, slow learners showed greater persistence and willingness to revise incorrect responses after receiving adaptive scaffolding prompts](scaffolding-prompts-increase-persistence-observation.md) — a narrower finding that bears on this claim

@@ -46,3 +46,4 @@ Mann–Whitney U between-group comparison in a quasi-experimental mixed-methods 
 
 ## Related Claims
 - [Bush School participation showed no significant between-group difference in Year One reading scores](bush-school-reading-no-significant-difference.md) — related
+- [A 10-week Bush School nature play intervention was associated with significant pre–post mathematics gains and a significant post-intervention between-group difference in Year One students, while reading showed no between-group difference](bush-school-math-gains-quasi-experiment.md) — possibly the same claim (merge candidate)

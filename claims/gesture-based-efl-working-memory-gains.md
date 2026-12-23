@@ -9,6 +9,7 @@ generated:
   at: 2026-12-23
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-23
 sources:
   - id: wei-chang-and-amhara-aberash-2026
     resource: "https://doi.org/10.1186/s40359-026-04089-1"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Wei Chang and Amhara Aberash 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
@@ -54,3 +55,4 @@ Independent-samples t-test comparison at posttest (Table 3) in a quasi-experimen
 - [Dual n-back task training has a positive and significant effect on the expansion of phonological memory capacity in adult beginner-level EFL learners](dual-n-back-training-expands-pmc-adult-efl-beginners.md) — related
 - [A 4-week VWM intervention produced significantly greater verbal working memory capacity gains in students with SLD than no intervention](vwm-intervention-greater-vwm-capacity-gains-sld.md) — related
 - [EFL learners' open-ended responses described perceived effectiveness, increased motivation, engagement, growing confidence, and challenges after gesture-based instruction.](gesture-based-efl-qualitative-perceptions.md) — related
+- [Six weeks of working memory training did not produce a significant improvement in word-list memory](working-memory-training-no-word-recall-transfer.md) — related

@@ -42,7 +42,8 @@ This visuomotor manipulation increases working memory demands by displaying the 
 - [Imposing a visuospatial working-memory load during peg-transfer practice did not impair practice performance or retention test performance at the group level.](../claims/working-memory-load-during-practice-does-not-impair-acquisition-or-retention.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Observation–execution cycle with stimulus removal during execution to force reliance on an internalized movement representation](xarnold-observation-execution-cycle-stimulus-removal.md)
 
 ## Examples
 -

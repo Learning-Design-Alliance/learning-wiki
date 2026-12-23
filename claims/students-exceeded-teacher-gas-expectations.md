@@ -50,3 +50,4 @@ Secondary outcome measure: the Goal Attainment Scale, completed by teachers at b
 - [Students taught with the Self-Determined Learning Model of Instruction gain in self-determination, but not significantly more than a delayed-treatment control group](self-determined-learning-model-of-instruction-improves-self-determination.md) — related
 - [Teacher performance goals are often focused on attaining measurable student achievement or learning targets](teacher-goals-focused-on-measurable-student-targets.md) — related
 - [All students in the self-determination skill intervention achieved their goals at better than average levels](students-achieved-goals-better-than-average.md) — possibly the same claim (merge candidate)
+- [Goal attainment scaling put Participant A at the expected level overall, with one of two goals below it, and Participant B above the expected level on a single goal](sdlmi-goal-attainment-scaling-outcomes.md) — related

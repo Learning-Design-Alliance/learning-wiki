@@ -61,3 +61,4 @@ PLS-SEM path analysis of cross-sectional questionnaire data from 1,198 undergrad
 - [Digital technology use, emotional intelligence, and learning engagement are each significantly positively correlated with English academic performance](correlations-digital-technology-ei-engagement-english-performance.md) — related
 - [High school science achievement, but not science interest, directly predicted AI use at age 24 (β = .18, p < .001)](science-achievement-predicts-adult-ai-use.md) — related
 - [All paths in the Technology Acceptance Model-based mediation chain from AI competence through relevance to study use were statistically significant](tam-mediation-chain-significant-paths.md) — related
+- [AI use for learning is positively correlated with learning motivation among Israeli secondary students (r = 0.41)](ai-use-learning-motivation-positive-correlation.md) — related

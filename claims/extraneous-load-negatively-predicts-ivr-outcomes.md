@@ -73,3 +73,4 @@ PLS-SEM structural model for the NSRL group; f² values were 0.329 for high-leve
 - [Cognitive load mediates the effect of personalized paths on learning outcomes, with motivation and self-efficacy as complementary mediators](cognitive-load-mediation-pathway.md) — related
 - [An immersive virtual reality classroom in Primary Education significantly improved students’ academic performance and motivation while reducing cognitive load](ivr-classroom-primary-science-motivation-performance.md) — related
 - [Interest, motivation and self-regulation correlate with knowledge acquisition in IVR-integrated teaching](camil-factors-knowledge-acquisition.md) — related
+- [Students in the virtual laboratory and AI-supported virtual laboratory classes reported lower extraneous cognitive load than the physical laboratory class, with no significant difference between the two](vl-ai-vl-lower-extraneous-load-vs-pl.md) — related

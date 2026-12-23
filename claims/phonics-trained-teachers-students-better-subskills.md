@@ -50,3 +50,4 @@ Ordinary Classes 125 3.01 4.48"
 
 ## Related Claims
 - [Students taught by phonics-trained EFL teachers scored significantly higher in overall English achievement than students taught by untrained teachers](phonics-trained-teachers-students-higher-overall-achievement.md) — a broader claim this one bears on
+- [AI-intervention effects on English subskills were largest for speaking and writing and smallest for reading and listening](ai-subskill-effects-largest-speaking-writing.md) — related

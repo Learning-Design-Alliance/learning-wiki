@@ -48,3 +48,4 @@ Verification record for the first 31 August build (0.0.4-dev.20260831+source.92e
 - [A deployment-hardening rehearsal with 50 distinct learner accounts recorded 50 completed sessions, 50 successful board pulls and 50 denials of student analytics access, with a median API session time of 3.064 s](hardening-rehearsal-50-sessions-and-access-denials.md) — related
 - [A planned and tested keyboard-shortcut change still required correction after real use](loopcat-keyboard-correction-episode.md) — related
 - [A frozen synthetic rehearsal of 120 serial project episodes passed all 3,990 recorded checks with zero unexpected failures](praxis-120-episode-rehearsal-all-checks-passed.md) — related
+- [A pre-flight rehearsal of the quiz chain caught defects, including thirteen stale test windows that would have zeroed the following week's quiz for every student](depthstem-preflight-caught-quiz-defects.md) — related

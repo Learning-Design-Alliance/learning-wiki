@@ -84,3 +84,4 @@ Questionnaire measures of self-efficacy and practical experience in and outside 
 
 ## Related Claims
 - [The study hypothesized that SoS teachers would show higher engineering pedagogical content knowledge and self-efficacy than comparison teachers and significant pre-to-post gains](sos-hypothesized-teacher-knowledge-efficacy-gains.md) — related
+- [A school-based service-learning project makes no significant difference to student-teachers' tested knowledge of classroom management and motivation](project-service-learning-no-difference-classroom-management-knowledge.md) — related

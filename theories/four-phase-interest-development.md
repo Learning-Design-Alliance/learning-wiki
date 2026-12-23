@@ -13,7 +13,7 @@ generated:
 # Four-Phase Model of Interest Development
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 30 claims (17 for, 12 mixed, 1 against) · 30 studies (18 causal, 5 associational, 4 theoretical, 1 quant-synthesis, 1 review, 1 design), `q1`–`q3` · 9 of 30 report an effect size · 29 claims rest on one study
+> **Evidence** · 33 claims (20 for, 12 mixed, 1 against) · 33 studies (20 causal, 5 associational, 4 theoretical, 2 quant-synthesis, 1 review, 1 design), `q1`–`q3` · 10 of 33 report an effect size · 31 claims rest on one study
 
 ## Description
 Interest, distinct from effort, is a source of intrinsic motivation: when students learn from interest rather than pure effort, they devote more attention to the topic and tend to use more thoughtful learning strategies ([Hidi & Renninger, 2006](https://doi.org/10.1207/s15326985ep4102_4); Hidi, 2001). The distinction between interest and effort is often artificial in practice — the two commonly blend, as when a student works hard at a skill they also genuinely enjoy — but the useful instructional target is to draw on interest as much as possible so that required effort stays within a reasonable, sustainable range.
@@ -84,6 +84,9 @@ The model is widely cited but only partially validated: it has received limited 
 - [Situational interest declines significantly during independent VPs sessions after a lecture, with the lowest score at the end of the session](../claims/independent-vps-si-declines-after-lecture.md) [+W] — attached 2026-11-07 from Fuoad Sura Ali et al. (2022), which proposed "Knowledge-deprivation and trigger-maintenance accounts of situational interest development during learning sessions".
 - [Collaborative VPs sessions show no significant change in situational interest across time points, and interest was higher than in lecture and independent VPs sessions at 10, 30 and 40 minutes but not at 20](../claims/collaborative-vps-si-stable-higher.md) [~W] — attached 2026-11-07 from Fuoad Sura Ali et al. (2022), which proposed "Knowledge-deprivation and trigger-maintenance accounts of situational interest development during learning sessions".
 - [Situational interest (SI) factors were mainly influenced by the activity context rather than by II, with exceptions in the PE test sequences](../claims/si-context-over-individual-interest-regressions.md) [~W] — attached 2026-12-11 from Benoit Tonnetti et al. (2023), which proposed "Three-factor situational interest and three-factor individual interest theory of motivation".
+- [Elementary students given tasks set in their own interests reported more interest in the learning content than students given magnetism tasks, a difference accounted for by interest in the task context](../claims/context-personalization-increases-interest-learning-content.md) [+W] — attached 2026-12-23 from Laufs A-K et al. (2026), which proposed "Four-phase model of interest development (Hidi and Renninger)".
+- [Readers' personal interest in a topic is modestly related to how much they learn from a text about it](../claims/personal-topic-interest-text-learning-correlation-27.md) [+M] — attached 2026-12-23 from Schiefele (1999), which proposed "Personal interest as feeling and value beliefs about a topic".
+- [Texts or passages that readers rate as more interesting are learned better](../claims/text-interestingness-text-learning-correlation-33.md) [+M] — attached 2026-12-23 from Schiefele (1999), which proposed "Personal interest as feeling and value beliefs about a topic".
 
 ## Related Theories
 - [ARCS Model of Motivational Design](arcs-model.md) — Keller's Attention category operationalizes the triggering and maintaining of situational interest as design tactics

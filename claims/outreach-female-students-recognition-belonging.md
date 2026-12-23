@@ -64,3 +64,5 @@ Qualitative interview analysis; the article states the framework did not seek to
 - [Mentored participants' computing identity narratives show stronger connections among interest, competence, recognition, and sense of belonging](mentorship-integrated-identity-network.md) — related
 - [Psychosocial outcomes (interest, belonging, preparedness, self-efficacy, networking) were measured by few programs and mostly reported positively, with one self-efficacy decrease](bridge-psychosocial-outcomes-review.md) — related
 - [The mentoring intervention benefited men and women nearly identically across all eight outcomes](peer-mentoring-benefits-similar-for-men-and-women.md) — related
+- [In interviews and focus groups, students in an accessible playful-experiences program described a stronger sense of belonging, less academic anxiety, and stronger peer support](belonging-anxiety-peer-support-qualitative-gains.md) — related
+- [In open-ended feedback on hands-on CPR practice, exploratory variation between women and men appeared as differences in emphasis within shared themes, not as distinct themes](gender-differences-in-emphasis-shared-themes-mr-cpr.md) — related

@@ -51,3 +51,4 @@ The authors' summary interpretation of the intensive longitudinal study of 189 f
 - [Vocabulary engagement measured by app logs varies mostly within students across days](app-log-engagement-mostly-within-person-variability.md) — related
 - [Subjective task value and cost emerge as two distinct factors in daily motivational appraisals of vocabulary learning](value-cost-two-distinct-factors-daily-appraisals.md) — related
 - [Within-person correlations between log-based vocabulary engagement and appraisals and subjective engagement are positive but very small](small-within-person-links-engagement-appraisals-subjective.md) — a narrower finding that bears on this claim
+- [Within the platform condition, no measured platform variable reliably predicted post-training self-efficacy, and use-intensity/engagement associations with learning were weak (model R² = 5.0%, omnibus p = 0.063)](within-platform-predictors-weak-exploratory.md) — related

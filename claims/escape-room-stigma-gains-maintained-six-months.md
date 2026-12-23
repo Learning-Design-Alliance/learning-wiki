@@ -65,3 +65,4 @@ Problems in the article itself, found on checking this page against it: The gend
 
 ## Related Claims
 - [Nursing students who played a digital escape room on severe mental illness reported less stigmatizing attitudes afterwards than classes taught by lecture, with large effect sizes](escape-room-reduces-stigma-nursing-students.md) — related
+- [Post-intervention outcomes were sustained at the six-month follow-up within the intervention group, except co-regulation teaching.](ror-gains-sustained-six-month-followup.md) — related

@@ -46,6 +46,7 @@ The article describes a procedure in which the teacher introduces concept maps t
 
 - [Mind Mapping](mind_mapping.md)
 - [Run pre-writing strategy instruction as alternating treatments across sessions, with an essay after each strategy](alternate-three-prewriting-activities-sessions.md)
+- [Teach focal words before, during and after a read-aloud, then map how they connect](teach-focal-words-before-during-after-read-aloud-concept-map.md)
 
 ## Examples
 -

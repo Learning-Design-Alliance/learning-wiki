@@ -53,6 +53,7 @@ The article recommends formal training initiatives, "such as structured mentorsh
 - [Use team-based training approaches so clinical leadership development transfers skills while building teams and reducing resistance to change](team-based-clinical-leadership-training-strategy.md)
 - [Provide formal training and accreditation for surgical trainers to support effective feedback delivery, and evaluate such interventions robustly](formal-trainer-training-effective-feedback.md)
 - [Improve leadership skills of nurse coordinators to foster an evidence-based practice culture in primary health care](nurse-coordinator-leadership-training-ebcp-strategy.md)
+- [Build a sustained peer learning community and mentorship network to support professional development beyond the formal program](peer-learning-community-sustains-cpd.md)
 
 ## Examples
 -

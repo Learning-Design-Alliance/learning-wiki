@@ -49,3 +49,4 @@ Problems in the article itself, found on checking this page against it: Knowledg
 - [Knowledge, attitude, and practice scores for ANE management are positively intercorrelated, with attitude most strongly linked to practice](kap-domain-correlations-ane.md) — related
 - [Knowledge, attitude and practice scores for enteral nutrition are positively correlated](positive-kap-correlations-enteral-nutrition.md) — related
 - [Nurses' frailty-management knowledge, attitudes, and practices show weak positive correlations with one another](weak-positive-kap-correlations-frailty-nurses.md) — related
+- [Sustainability integration, modelling perception, and teaching confidence are positively and significantly correlated, with the strongest association between modelling perception and teaching confidence](sustainability-modelling-confidence-correlations.md) — related

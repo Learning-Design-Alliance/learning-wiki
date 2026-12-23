@@ -65,7 +65,6 @@ Wilcoxon signed-rank within-group pre–post tests in both IVR subgroups found n
 
 
 ## Related Claims
-- [Exploratory post-intervention between-group differences favouring IVR on single-item motivation, experience and accessibility items appeared among students with prior clinical experience, but not in within-group tests](ivr-motivation-likert-between-group-experienced.md) — related
 - [IVR plus guided reflection showed no between-group post-intervention differences on primary IRI outcomes among students without prior clinical experience](ivr-primary-outcomes-inexperienced-null-between-group.md) — related
 - [Perspective-taking outcomes diverged between the two completers: a statistically reliable increase for Steve and a statistically reliable decrease for Aron.](street-temptations-perspective-taking-divergent-routes.md) — related
 - [Social work students in a class using a 15-minute immersive VR home-visit scenario rated their perspective-taking higher afterwards than students in a class reading the same case as text](vr-training-greater-perspective-taking-gains.md) — related

@@ -54,3 +54,5 @@ Problems in the article itself, found on checking this page against it: Printed 
 - [The most frequently cited ethical concerns about GenAI in research were hallucinated facts, fabricated references, and misleading content](hallucinated-facts-fabricated-references-top-concerns.md) — related
 - [Interviews revealed six themes: enhanced efficiency, improved quality, facilitated reflection, increased interaction, improved collaboration, and concerns about over-reliance](gai-dst-interview-six-themes.md) — related
 - [Teachers' diaries reported student improvement in critical thinking and metacognitive skills, while contradictions in texts were often missed by students](teacher-diaries-engagement-and-missed-contradictions.md) — related
+- [In students' open-ended comments, non-AI case work was linked to autonomous ethical deliberation and AI-mediated work to critical judgement of AI proposals](ethics-framework-reanalysis-dual-ethical-deliberation.md) — related
+- [Non-AI collaborative case work was perceived as fostering intellectual autonomy, deeper analysis, empathy and emotional engagement](non-ai-case-work-fosters-autonomy-empathy.md) — related
