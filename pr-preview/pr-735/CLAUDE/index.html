@@ -2442,6 +2442,15 @@ reasons and the numbers (moved there 2026-10-09, when this file had reached 272 
   automated clients) with the subject-only rescreen. Never widen a frozen universe's query in place. A month
   reads the whole refresh queue, syntheses first (<code>order_refresh.py</code>), with no batch cap, stops at 850 MB of site, and
   <strong>ends with Tier B pruning</strong> (maintainer, 2026-12-23; <code>prune_tier_b.py</code>).</li>
+<li><strong>New claims are checked against the full article before the paid judges see them</strong> (2026-12-23). Read by agents, about one new
+  claim in three needed a correction and one in six had to go, and the batch's own judges had passed most of them.
+  <code>scripts/check_claims_with_agents.py</code> (export, apply, import) runs between ingest and <code>--post-only</code>; its docstring has the order.</li>
+<li><strong>Batches may run side by side in git worktrees</strong>, one branch each, merged with <code>scripts/merge_batches.py</code> (2026-12-23). Never
+  prune, or read <code>reverse-index.json</code>, on the merged tree before <code>build_indexes.py</code> has run: until then a claim a new page cites
+  looks unused.</li>
+<li><strong><code>remove_pages.py</code> drops the whole bullet that opened with a removed page</strong> (2026-12-23). It used to keep the words after the link,
+  and 40,737 bullets on 24,047 pages still stated removed claims. A sentence or table row on a principle or pattern page that rested
+  on a removed claim is read and reworded, never left standing without its evidence.</li>
 <li><strong>Interface and interaction design is in when it bears on learning</strong> (maintainer, 2026-12-21; <code>INCLUSION.md</code>).
   No separate folder: such sources settle into principles, elements, strategies and theories through the ledger,
   and their results are coded <code>usability</code> or <code>accessibility</code> (outcome values) where that is what was measured, never
