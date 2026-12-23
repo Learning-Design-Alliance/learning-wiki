@@ -58,6 +58,22 @@ APPROACHES = {
     "behaviour-support": "Behaviour support and special education", "concept-mapping": "Concept mapping and graphic organisers",
     "arts-music": "Arts and music", "health-education": "Health education programmes",
     "other": "Other approaches"}
+# How the page groups the approaches: a reader scans seven headings, not 45 names.
+THEMES = {
+    "Practice, memory and study": ("retrieval-practice", "spacing", "interleaving", "worked-examples", "self-explanation",
+                                   "metacognition-srl", "concept-mapping", "cognitive-training"),
+    "Teaching, guidance and feedback": ("explicit-instruction", "scaffolding", "feedback", "formative-assessment", "tutoring",
+                                        "inquiry-learning", "problem-based-learning", "project-based-learning", "simulation"),
+    "Learning with others": ("collaborative-learning", "team-based-learning", "peer-tutoring", "peer-assessment"),
+    "Technology and media": ("ai-tutors-chatbots", "flipped-classroom", "blended-online-learning", "mobile-learning",
+                             "virtual-augmented-reality", "games-gamification", "multimedia-design", "embodied-learning",
+                             "educational-technology"),
+    "Subjects": ("reading-instruction", "writing-instruction", "vocabulary-language", "mathematics-instruction",
+                 "stem-instruction", "arts-music"),
+    "Motivation, wellbeing and behaviour": ("motivation-mindset", "social-emotional-learning", "mindfulness-wellbeing",
+                                            "physical-activity", "behaviour-support", "health-education"),
+    "Programmes and everything else": ("early-childhood", "teacher-development", "other")}
+assert sorted(a for v in THEMES.values() for a in v) == sorted(APPROACHES)
 OUTCOMES = {
     "knowledge": "Knowledge or achievement", "skills": "Skills or performance", "retention": "Delayed retention",
     "transfer": "Transfer", "thinking": "Critical thinking, problem solving or creativity",
@@ -265,22 +281,68 @@ def direction(r: dict) -> str:
     return "for" if (r["e"]["value"] > 0) != r["lower"] else "against"
 
 
+def tally_line(rs: list) -> str:
+    """What the closed row says about an approach: how much there is, and which way it points."""
+    d = collections.Counter(direction(r) for r in rs)
+    n = len({r["study"] for r in rs})
+    parts = [f"{d['for']} favour it" if d["for"] else "", f"{d['unclear']} unclear" if d["unclear"] else "",
+             f"{d['against']} favour the comparison" if d["against"] else "", f"{d['none']} without an interval" if d["none"] else ""]
+    return (f"{n} review{'s' * (n != 1)}, {len(rs)} estimate{'s' * (len(rs) != 1)}: " + ", ".join(p for p in parts if p))
+
+
+SPLIT = 10          # an approach with more estimates than this opens to a list of outcomes, not to every line
+
+
+def fold(name: str, rs: list, body: list, anchor: str = "") -> list:
+    """A closed section. The id keeps #feedback links working: Material opens a section a link points at."""
+    return [f'<details{f" id={chr(34)}{anchor}{chr(34)}" if anchor else ""} markdown="1">',
+            f'<summary><strong>{name}</strong> <span style="font-weight:400">· {tally_line(rs)}</span></summary>', "",
+            *body, "</details>", ""]
+
+
+def line(r: dict) -> str:
+    """One estimate: the number, what it was against, and the claim it comes from."""
+    e = r["e"]
+    m = {"ES": "ES", "SMD": "SMD"}.get(e["metric"], f"*{e['metric']}*")
+    title = r["title"] if len(r["title"]) <= 150 else r["title"][:147].rsplit(" ", 1)[0] + "…"
+    against = {"unsettled": "comparison: see the claim page", "unstated": "comparison not stated on the page",
+               "pre-post": COMPARISONS["pre-post"]}.get(r["comparison"], f"compared with {COMPARISONS[r['comparison']]}")
+    bits = [f"{fmt(e['ci'][0])} to {fmt(e['ci'][1])}" if e["ci"] else "no interval", against]
+    bits += [f"k = {r['k']}"] if r["k"] else []
+    bits += ["lower is better"] if r["lower"] else []
+    bits += [f"also read as {OUTCOMES[x][0].lower()}{OUTCOMES[x][1:]}" for x in r["outcomes"][1:]]
+    return (f"- {m} = **{fmt(e['value'])}**{' †' if abs(e['value']) > 2 else ''} ({'; '.join(bits)})<br>"
+            f"[{cell(title)}](claims/{r['claim']}.md), {cell(who(r))}")
+
+
+def section(a: str, rs: list) -> list:
+    groups = collections.defaultdict(list)
+    for r in rs:
+        groups[r["outcomes"][0]].append(r)
+    body = []
+    for o in sorted(groups, key=list(OUTCOMES).index):
+        lines = [line(r) for r in sorted(groups[o], key=lambda r: (list(COMPARISONS).index(r["comparison"]),
+                                                                  -r["e"]["value"], r["claim"]))] + [""]
+        body += fold(OUTCOMES[o], groups[o], lines) if len(rs) > SPLIT and len(groups) > 1 else [f"**{OUTCOMES[o]}**", "", *lines]
+    return fold(APPROACHES[a], rs, body, ok.slugify(APPROACHES[a]))
+
+
 def build() -> str:
     ents = entries()
     rs, tally = rows(ents)
     by = collections.defaultdict(list)
     for r in rs:
         by[r["approach"]].append(r)
-    order = sorted(by, key=lambda a: (a == "other", APPROACHES[a]))
     L = ["# Published Pooled Estimates", "",
-         "What published meta-analyses report, side by side, for each teaching or learning approach. Every number is on "
-         "the claim page it links to, as the review prints it. **Nothing here is averaged or converted.**", "",
-         f"**{len(rs):,} estimates** from **{len({r['study'] for r in rs})} meta-analyses** across {len(order)} approaches; "
-         f"{sum(bool(r['e']['ci']) for r in rs)} of them with a confidence interval on the claim page.", "",
-         "## How to read this", "",
+         "What published meta-analyses report for each teaching or learning approach, side by side and as the review prints "
+         "it. **Nothing here is averaged or converted.** Pick a theme, then click an approach to open its estimates.", "",
+         f"**{len(rs):,} estimates** from **{len({r['study'] for r in rs})} meta-analyses** across {len(by)} approaches; "
+         f"{sum(bool(r['e']['ci']) for r in rs)} of them have a confidence interval on the claim page.", "",
+         "*Favour it*: the interval lies on the approach's side of 0. *Unclear*: it includes 0, so the review did not "
+         "establish a difference. The counts are not votes: reviews overlap, and one review can give several.", "",
+         '<details markdown="1">', "<summary><strong>How to read the numbers</strong></summary>", "",
          "- **Effect** is a standardised mean difference as the review prints it (*d*, *g* or SMD), with its confidence "
-         "interval. An interval that includes 0 means the review did not establish a difference. *No interval* means "
-         "none was found on the claim page; the review may print one.",
+         "interval. *No interval* means none was found on the claim page; the review may print one.",
          "- **Look at what it was compared with.** An effect against no treatment and an effect against another active "
          "method answer different questions. *See the claim page* means the two labelling models read the comparison "
          "differently.",
@@ -289,35 +351,18 @@ def build() -> str:
          "- **Large is not the same as sound.** Estimates above 2 are marked †: a difference of two standard deviations is "
          "rare in education, so read how the review got it. The claim page gives its design tier, rigour and heterogeneity.",
          "- **k** is the number of studies or effect sizes behind the estimate, where the claim page gives it.",
+         "- **Lower is better** (anxiety, errors, time): a negative effect is counted as favouring the approach, and the "
+         "printed sign is kept.",
          "- **Coverage is what the wiki has read,** not every meta-analysis that exists. An approach missing here has no "
          "standardised mean difference on a claim page yet.",
          "- Which of a review's numbers is its main result was labelled by two language models, and only numbers they "
-         "agreed on are shown. No person has checked the labels.", "",
-         "## At a glance", "",
-         "Of the estimates with an interval, how many favour the approach, how many are unclear (the interval includes 0) and "
-         "how many favour the comparison. They are not votes: overlapping reviews and several outcomes from one review are "
-         "all counted.", "",
-         "| Approach | Meta-analyses | Estimates | Favour it | Unclear | Favour the comparison | No interval |",
-         "|---|---|---|---|---|---|---|"]
-    for a in order:
-        d = collections.Counter(direction(r) for r in by[a])
-        L.append(f"| [{APPROACHES[a]}](#{ok.slugify(APPROACHES[a])}) | {len({r['study'] for r in by[a]})} | {len(by[a])} | {d['for']} | "
-                 f"{d['unclear']} | {d['against']} | {d['none']} |")
-    L += ["", "Where lower is better (anxiety, errors, time), a negative effect is counted as favouring the approach; the tables "
-          "below keep the printed sign.", ""]
-    for a in order:
-        L += [f"## {APPROACHES[a]}", "", "| Outcome | Compared with | Effect | k | Finding | Review |", "|---|---|---|---|---|---|"]
-        for r in sorted(by[a], key=lambda r: (list(OUTCOMES).index(r["outcomes"][0]), list(COMPARISONS).index(r["comparison"]),
-                                              -r["e"]["value"], r["claim"])):
-            e = r["e"]
-            m = {"ES": "ES", "SMD": "SMD"}.get(e["metric"], f"*{e['metric']}*")
-            title = r["title"] if len(r["title"]) <= 130 else r["title"][:127].rsplit(" ", 1)[0] + "…"
-            shown = f"{fmt(e['ci'][0])} to {fmt(e['ci'][1])}" if e["ci"] else "no interval"
-            big = " †" if abs(e["value"]) > 2 else ""
-            L.append(f"| {' / '.join(OUTCOMES[o] for o in r['outcomes'])}{' (lower is better)' if r['lower'] else ''} | {COMPARISONS[r['comparison']]} | "
-                     f"{m} = {fmt(e['value'])} ({shown}){big} | {r['k'] or '–'} | "
-                     f"[{cell(title)}](claims/{r['claim']}.md) | {cell(who(r))} |")
-        L.append("")
+         "agreed on are shown. No person has checked the labels.", "", "</details>", ""]
+    for theme, approaches in THEMES.items():
+        have = [a for a in approaches if by.get(a)]
+        if have:
+            L += [f"## {theme}", ""]
+            for a in have:
+                L += section(a, by[a])
     L += ["## What is left out", "",
           f"{tally['both not main']} printed estimates that both models labelled a subgroup, sensitivity or non-teaching result, "
           f"and {tally['disagree']} they labelled differently"
