@@ -53,3 +53,4 @@ Pre-test t-test comparison of the two groups' mean scores on the science process
 - [Both the flipped-learning group and the lecture-based control group showed statistically significant within-group gains from pre-test to post-test](within-group-significant-gains-both-groups.md) — related
 - [Differences between the paired experimental groups and between the paired control groups are not statistically significant on achievement or retention tests](synectics-groups-homogeneous-no-within-condition-differences.md) — related
 - [The ADI group showed significant within-group gains on demonstrated scientific literacy from pre- to post-test, while the structured-inquiry group did not](adi-within-group-sla-d-gain-comparison-null.md) — related
+- [In the LLM-chatbot cohort, both experimental and control groups improved significantly over time, but post-test outcomes did not differ between groups](llm-chatbot-no-posttest-difference-both-groups-improved.md) — related

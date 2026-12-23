@@ -71,3 +71,4 @@ Pearson and Spearman correlation analyses (Table 4) among 208 adolescents relate
 - [Pre-adolescents in the higher-fitness cluster show higher academic performance than those in the lower-fitness cluster](higher-fitness-cluster-higher-academic-performance.md) — related
 - [Higher self-reported physical activity, grip strength, and VO2 max are independently associated with better concentration performance in disadvantaged children](fitness-activity-associated-concentration-performance.md) — related
 - [VO2max correlates with D2 attention scores in age-specific patterns, with large positive correlations at age 15](vo2max-d2-age-specific-correlations.md) — related
+- [Physical fitness correlates positively with working memory, while motor cognition shows a negative association with it](pf-positive-mc-negative-wm-correlations.md) — related

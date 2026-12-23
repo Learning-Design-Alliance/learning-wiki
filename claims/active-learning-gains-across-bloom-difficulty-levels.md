@@ -52,3 +52,4 @@ One-way ANOVA comparison of correct answers by question difficulty (knowledge, c
 - [RAG provides greater benefits on difficult questions, with the largest gains on hard questions](rag-bigger-gains-hard-questions.md) — related
 - [In a physiology course, student performance declined as exam-question Bloom's level rose (80% knowledge, 70% comprehension, 55% application points earned)](physiology-exam-performance-declines-with-bloom-level.md) — related
 - [Students gain the most from peer instruction when questions are difficult and higher-order rather than easy recall questions](pi-difficult-questions-greatest-gains.md) — related
+- [Gains are largest on application/analysis questions, with smaller but significant gains in comprehension and knowledge/recall](mcq-generation-largest-application-analysis-gains.md) — related

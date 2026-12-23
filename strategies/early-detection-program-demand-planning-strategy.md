@@ -50,7 +50,8 @@ Based on their trial experience, the authors recommend that implementers of comm
 - [Populations served by training intervention health centers had higher incidence of hospital visits for breast concerns than control populations](../claims/rwanda-breast-training-hospital-visit-incidence.md) [+M]
 
 ## Related Strategies
-- 
+
+- [Deploy 'Tuberculosis Alert' beyond classrooms in community outreach, awareness campaigns, and screening-related educational activities](tb-alert-community-outreach-deployment.md)
 
 ## Examples
 -

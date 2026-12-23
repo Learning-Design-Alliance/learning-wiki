@@ -52,6 +52,7 @@ Based on both quantitative and qualitative results, the authors recommend that V
 - [Integrate simulation as a curriculum-embedded component with trained instructors and technological infrastructure](embed-simulation-in-curriculum-strategy.md)
 - [Embed simulation tools into official curricula as standardized preclinical modules and pursue multi-institutional validation](curricular-integration-of-rpd-simulation.md)
 - [Integrate VR technology into the higher-education renewable energy curriculum](integrate-vr-into-renewable-energy-curriculum.md)
+- [Integrate gamification holistically across all aspects of teaching rather than partially, to produce engagement gains](holistic-gamification-integration-strategy.md)
 
 ## Examples
 -

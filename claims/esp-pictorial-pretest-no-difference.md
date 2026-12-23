@@ -56,3 +56,4 @@ Independent t-test on pretest scores of the two groups (experimental M=18.04, SD
 - No significant difference existed between the two groups on the word knowledge pretest — related
 - [Experimental and control groups were equivalent in speaking achievement before the intervention](abl-speaking-pretest-equivalence.md) — related
 - [Bush School participation showed no significant between-group difference in Year One reading scores](bush-school-reading-no-significant-difference.md) — related
+- [LOA and control groups were equivalent in reading comprehension and speaking before the intervention](loa-groups-equivalent-at-pretest.md) — related

@@ -66,3 +66,4 @@ The position paper asserts this in its education section, citing Al-Obaydi & Pik
 - [Simply tracking or punishing non-attendance does not resolve poor engagement and low achievement](attendance-tracking-not-effective.md) — related
 - [Learners commonly become dependent on AI tools without developing their own metacognitive capabilities](ai-dependency-undermines-metacognition.md) — a narrower finding that bears on this claim
 - [GenAI assistance can create a performance paradox: it helps students perform better while supported, but removing the support significantly lowers their performance](genai-performance-paradox-removing-support-lowers-performance.md) — a narrower finding that bears on this claim
+- [Short-term 'learning by doing' without timely feedback was insufficient to promote significant critical thinking development](learning-by-doing-insufficient-without-feedback.md) — related

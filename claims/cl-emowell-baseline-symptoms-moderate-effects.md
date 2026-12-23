@@ -64,3 +64,4 @@ A parallel moderation model with baseline anxiety as moderator found "the experi
 - [Compared with control, the emoWELL group reduced expressive suppression, emotional rejection, emotional lack of control, and global emotion dysregulation](cl-emowell-reduced-suppression-rejection-control-dysregulation.md) — related
 - [Improved emotion regulation indirectly improved self-acceptance and environmental mastery, with no direct effects on well-being](cl-emowell-mediation-wellbeing-indirect.md) — related
 - [Participants rated emoWELL positively, most often selecting 4 of 5, and most frequently praised its psychoeducational content](cl-emowell-positive-user-feedback.md) — related
+- [The intervention's change over time was significantly moderated by students' baseline knowledge scores, with weaker baseline dependence than in the control group](baseline-score-moderation-knowledge-change.md) — related

@@ -54,3 +54,4 @@ PCA on matched pre- and post-instruction responses using R; the Guttman-Kaiser c
 - [PLIC is not a single-construct assessment: PCA requires six components and Cronbach's α is low](plic-multidimensional-structure.md) — related
 - [NALS clusters closely resemble PCA components (F-measure 0.75) but reveal differences, such as component I dividing into two clusters](nals-pca-comparison-f-measure-075.md) — related
 - [Change leaders and executive sponsors in a quality improvement collaborative exhibit six learning profiles, with Collaborative/Competitive the most common](niatx200-six-learning-profiles-qic.md) — related
+- [Factor analysis condenses the five competency dimensions into two principal components — \"design thinking and spatial construction capability\" and \"technical expression capability\" — explaining 76.8% of total variance](two-competency-clusters-factor-analysis.md) — related

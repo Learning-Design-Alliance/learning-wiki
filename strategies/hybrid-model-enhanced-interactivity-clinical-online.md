@@ -55,6 +55,7 @@ Because online teaching could not fully replace face-to-face teaching for clinic
 - [Add virtual simulation to the online platform of blended clinical skills courses](virtual-simulation-in-blended-skills-platform.md)
 - [Improve platform technical support and academic-related interactions, and use blended learning with virtual simulation for students in higher learning phases](platform-support-interactions-virtual-simulation-strategy.md)
 - [Precede non-obligatory e-learning with face-to-face education that explains the subject's importance to enhance autonomous motivation and participation](face-to-face-rationale-before-elearning.md)
+- [Integrate disaster medicine into the fifth-year medical curriculum with a blended e-learning plus F2F practical-sessions design](blended-disaster-medicine-fifth-year-integration-strategy.md)
 
 ## Examples
 -

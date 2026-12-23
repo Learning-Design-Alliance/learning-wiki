@@ -70,3 +70,4 @@ Repeated-measures follow-up on the derived efficiency index (EFFIN = Performance
 - [Mediation shifted children across the four clinical subgroups, with control-group impulsive children most likely to remain impulsive](sti-r-clinical-subgroup-shifts.md) — related
 - [Explicit instruction plus practice in controlling variables transfers to new materials seven months later, with stronger transfer in older children](control-of-variables-instruction-transfers-seven-months.md) — related
 - [Planning measurements increased after teaching but fell back toward transfer, with the group difference confined to the post-teaching phase](sti-r-nmes-gain-not-maintained-at-transfer.md) — related
+- [Mediated seriation teaching within computerized dynamic assessment improves seriation performance more than unmediated practice in kindergarten and Grade 1 children](mediation-cda-improves-seriation-kindergarten-grade1.md) — related

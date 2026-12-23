@@ -73,3 +73,4 @@ Paired pre-post t-tests within each group of 30 teachers showed significant impr
 - [Both the experimental and control groups showed significant intragroup score gains from pretest to post-test](intragroup-digital-competence-gains-both-groups.md) — related
 - [The traditionally taught control group showed only modest pre-post improvements with generally small effect sizes](control-group-modest-gains-small-effects.md) — related
 - [Pre-service EFL teachers receiving structured triadic AI training reported significantly greater gains than controls across all four Intelligent-TPACK dimensions, with moderate to large effect sizes](structured-ai-training-intelligent-tpack-gains.md) — related
+- [A 30-hour outcome-based pedagogical intervention significantly improved instructional English competence scores of pre-service physical education teachers from pretest to posttest](outcome-based-intervention-improved-instructional-english-competence.md) — related

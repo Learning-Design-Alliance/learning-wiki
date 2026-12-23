@@ -49,3 +49,4 @@ Mixed design ANOVA on TSCI scores across five measurements in the two-team quasi
 - [Athletes and their coach reported in interviews that the PST program improved team cohesion and self-confidence and transferred to life beyond sport](pst-qualitative-athlete-coach-themes.md) — related
 - [A six-week PST program produced no significant reduction in youth basketball players' anxiety levels](pst-no-anxiety-effect-youth-basketball.md) — related
 - [A 6-week model-based mental toughness training program produced a significant Group × Time interaction effect on basketball sports school students' mental toughness skills](rm-manova-group-time-interaction-mental-toughness.md) — related
+- [The program increased mental toughness confidence more than regular team training alone](basketball-skills-program-increases-mt-confidence.md) — related

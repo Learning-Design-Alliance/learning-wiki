@@ -54,3 +54,4 @@ Prospective observational study of 55 senior medical students undergoing a 30-mi
 - [Systolic and diastolic blood pressure show no significant change after 3 or 6 months of either education intervention](blood-pressure-unchanged-education.md) — related
 - [Acute stress response in simulated emergencies is measured with multiple cardiovascular, endocrine, immune and psychological markers because no gold standard exists](multimarker-acute-stress-measurement-simulation.md) — related
 - [Sympathetic stress parameters parallel self-reported test anxiety, with salivary cortisol rising before both exams](sympathetic-parameters-parallel-self-reported-test-anxiety.md) — related
+- [Heart rate decreased across the 20-minute VR learning session while blood pressure remained stable, indicating the session was well tolerated](hr-decreased-stable-bp-vr-session.md) — related

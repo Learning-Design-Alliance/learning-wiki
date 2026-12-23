@@ -13,7 +13,7 @@ generated:
 # Civic Mindedness
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 70 claims (50 show a difference, 9 mixed, 11 no difference) · 41 studies (24 causal, 7 associational, 3 review, 3 qualitative, 3 theoretical, 1 quant-synthesis), `q1`–`q4` · 12 of 41 report an effect size · 66 claims rest on one study
+> **Evidence** · 73 claims (52 show a difference, 10 mixed, 11 no difference) · 42 studies (25 causal, 7 associational, 3 review, 3 qualitative, 3 theoretical, 1 quant-synthesis), `q1`–`q4` · 13 of 42 report an effect size · 69 claims rest on one study
 
 ## Description
 Civic mindedness is a learner's orientation toward their community: seeing themselves as someone who can contribute, being informed about and attentive to the needs and goals of others (including needs that differ from their own), and joining with others to pursue shared aims. It includes thinking critically about civic content and social movements and about the democratic systems that govern communities, including the inequities those systems can produce and how they might be addressed. Prosocial behaviour, acting with others in mind, is described as one of its foundations. It is measured with sets of civic-outcome instruments for elementary classrooms (knowledge, thinking, dispositions and participation) and with critical-consciousness scales for older adolescents and adults.
@@ -113,6 +113,9 @@ It is related to [social awareness and relationship skills](social-awareness-and
 - [Social justice was a notable exception among the constructs, with significant differences both pretest–post-test in the experimental group and between groups at post-test](../claims/social-justice-exception-significant-gains.md) [+M] — measured as an outcome of the instruction studied
 - [AI-enhanced civic character education outperformed traditional instruction on civic character and digital citizenship over an 18-session semester](../claims/ai-civic-character-education-outperforms-traditional.md) [+M] — measured as an outcome of the instruction studied
 - [Book-sharing training increases infant prosocial helping in the Help Task](../claims/book-sharing-training-increases-prosocial-helping.md) [+M] — measured as an outcome of the instruction studied
+- [ANCOVA controlling for pretest and age shows service-learning has a modest, domain-specific effect on Civic Action and Interpersonal Skills](../claims/sl-ancova-modest-domain-specific-effect.md) [+M] — measured as an outcome of the instruction studied
+- [Item-level analysis shows Civic Action gains reflect intentions for future civic activity rather than current participation, and Social Justice shifts concern structural inequality](../claims/sl-gains-driven-by-future-civic-intentions.md) [~W] — measured as an outcome of the instruction studied
+- [Service-learning students differ from controls in Civic Action, Political Awareness and Social Justice Attitudes, with small effect sizes](../claims/sl-control-differences-civic-action-political-awareness.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Civic Outcomes for Elementary School** (Chi et al., 2006): instruments for civic knowledge, thinking, dispositions and participation in elementary classrooms.

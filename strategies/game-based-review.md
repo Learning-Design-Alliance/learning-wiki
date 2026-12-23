@@ -69,6 +69,7 @@ Game based review works primarily because it forces repeated retrieval of prior 
 - [Use a gamified quiz platform (Kahoot!) as a playful learning check after the calculation tasks](kahoot-quiz-learning-check-strategy.md)
 - [Use a prepared Kahoot! quiz as a playful learning check with per-question and per-student answer visibility](kahoot-quiz-learning-control.md)
 - [Phase gamified activities from simple knowledge-retrieval games to complex platform-integrated tasks](phased-gamified-activity-progression.md)
+- [Use gamified tools for retrieval-based strategy practice, feedback-driven diagnosis, and formative comparison rather than entertainment](quizizz-formative-translation-use-strategy.md)
 
 ## Examples
 - **[Kahoot!](https://kahoot.com)** — multiple-choice quiz game with simultaneous responses, music, and scoring; widely used for unit review. Its self-paced sibling mode removes the speed advantage.

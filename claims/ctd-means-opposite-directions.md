@@ -74,3 +74,4 @@ Descriptive statistics from the quasi-experiment (Table 3): control group M 51.6
 - [Control-group critical thinking remained at a medium level after the experiment, with high-level numbers increasing but not significantly](control-group-cctdi-remained-medium.md) — related
 - [The share of experimental-group students at a low critical thinking level decreased by 22.3% by the experiment's end, versus a change of 11.2 in the control group](low-level-cctdi-decrease-experimental-22-3.md) — related
 - [Social justice was a notable exception among the constructs, with significant differences both pretest–post-test in the experimental group and between groups at post-test](social-justice-exception-significant-gains.md) — related
+- [The AI-assisted experimental group improved significantly from pre-test to post-test on critical thinking dispositions (Wilcoxon p < 0.001)](ai-group-significant-pre-post-gain.md) — related

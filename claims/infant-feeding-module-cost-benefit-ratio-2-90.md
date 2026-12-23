@@ -48,3 +48,4 @@ Projected cost–benefit analysis of the pilot setting, assuming lower OSCE fail
 - [Total intervention costs per participant were an estimated €53, comprising tailored feedback software costs of €28 and participant time valued at €25.](alcoholic-alert-intervention-costs.md) — related
 - [Post-intervention OSCE scores and smoking-knowledge scores do not differ significantly between the SP module and the peer role-play module](no-difference-between-sp-and-role-play-osce-knowledge.md) — related
 - [Redshirting kindergartners likely carries costs that outweigh its academic benefits](redshirting-costs-outweigh-academic-benefits.md) — a broader claim this one bears on
+- [The blended-delivery intervention had an estimated annual cost of US $245.79 per child and a benefit-cost ratio of 12.3](blended-reach-up-cost-benefit-ratio-12-3.md) — related

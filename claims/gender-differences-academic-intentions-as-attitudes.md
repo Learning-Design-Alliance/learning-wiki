@@ -51,3 +51,4 @@ In the 416-participant ANOVA, girls scored higher than boys on academic intentio
 - [Imagined contact improves academic behavioural intentions towards a hypothetical peer with Asperger syndrome, especially when combined with combined information](imagined-contact-improves-academic-intentions-as-peer.md) — related
 - [Imagined contact shows no effect on recreational intentions towards a hypothetical peer with Asperger syndrome](imagined-contact-no-effect-recreational-intentions.md) — related
 - [Imagined contact improves young adolescents' social behavioural intentions towards a hypothetical peer with Asperger syndrome](imagined-contact-improves-social-intentions-as-peer.md) — related
+- [Girls scored significantly higher than boys on all attitude dimensions after the intervention](girls-higher-awareness-all-dimensions.md) — related

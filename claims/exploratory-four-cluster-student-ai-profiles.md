@@ -102,3 +102,4 @@ Exploratory K-means clustering among students only (n = 961, nine features, fixe
 - [University students report heterogeneous retrospectively perceived GenAI skill-development trajectories, with rapid-early-improvement-then-plateau the most frequent pattern](heterogeneous-perceived-genai-skill-trajectories.md) — related
 - [Two types of effective learners can be identified: anticipative reasoners and principle-based explorers](two-types-effective-learners.md) — related
 - [K-means clustering of platform-recorded learning behavior data classified students into comprehensive, interactive, and passive types with distinct behavior profiles](kmeans-three-learning-behavior-types.md) — related
+- [Log-derived clustering of AMTES users identifies low- and high-intensity practice patterns differing in practice quantity and quality](amtes-two-practice-intensity-clusters.md) — related

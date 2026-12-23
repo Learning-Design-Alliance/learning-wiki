@@ -49,6 +49,7 @@ The teacher collected journals at the start of each lesson, commented on them, a
 - [Formative Assessment to Gauge Student Progress and Guide Instruction](formative_assessment_to_gauge_student_progress_and_guide_instruction.md)
 - [Learning Logs](learning-logs.md)
 - [Teacher gives individual written feedback on weaknesses at the bottom of each self-assessment checklist](teacher-written-comments-on-self-assessment-checklist.md)
+- [Provide structured written feedback on journal entries within 48 hours using a feed-up–feedback–feedforward cycle](structured-feedback-reflective-journaling-strategy.md)
 
 ## Examples
 -

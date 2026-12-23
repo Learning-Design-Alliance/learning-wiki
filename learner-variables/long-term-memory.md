@@ -13,7 +13,7 @@ generated:
 # Long-Term Memory
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 365 claims (210 show a difference, 90 mixed, 65 no difference) · 242 studies (136 causal, 51 review, 20 quant-synthesis, 16 theoretical, 11 associational, 5 design, 3 qualitative), `q1`–`q4` · 69 of 242 report an effect size · 354 claims rest on one study
+> **Evidence** · 366 claims (211 show a difference, 90 mixed, 65 no difference) · 243 studies (137 causal, 51 review, 20 quant-synthesis, 16 theoretical, 11 associational, 5 design, 3 qualitative), `q1`–`q4` · 69 of 243 report an effect size · 355 claims rest on one study
 
 ## Description
 Long-term memory holds information, such as words, facts, events, concepts and procedures, so that it can be retrieved and used later, over spans from hours to decades, and in principle indefinitely. Skills and knowledge get there through repeated practice and use, and stay accessible while they continue to be used. It matters for learning because what is stored there is the base for everything that follows: the [prior knowledge](prior-knowledge.md) and vocabulary that support reading and writing, and the arithmetic facts and procedures that free a learner to work on new mathematics problems. It develops through childhood and adolescence as the brain systems supporting it mature, and older learners lean more on memory-based strategies, for example in mathematics. It is measured with standardised memory batteries that ask learners to recall stories, lists or figures after a delay. It is distinct from [working memory](working-memory.md), which holds information briefly while it is being used; rehearsal and use move material from one to the other.
@@ -415,6 +415,7 @@ Long-term memory holds information, such as words, facts, events, concepts and p
 - [Desktop-based VR social platforms did not notably impact long-term knowledge retention in online synchronous learning](../claims/vr-social-platforms-no-longterm-retention-effect.md) [-M] — measured as an outcome of the instruction studied
 - [The article frames VR-based learning as an experiential cognitive tool aligned with the Information Processing Learning Theory and describes encoding, working-memory activation, and long-term retention](../claims/information-processing-theory-vr-alignment.md) [+W] — measured as an outcome of the instruction studied
 - [Immersive VR may introduce extra cognitive demands, including higher cognitive load, which can negatively shape long-term retention](../claims/ivr-extraneous-load-harms-retention.md) [+M] — measured as an outcome of the instruction studied
+- [Listening to normal-speed speech improves delayed cued recall by 27% relative to time-compressed (2x) speech in university students](../claims/normal-speed-beats-2x-compressed-delayed-cued-recall.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Wechsler Memory Scale (WMS)** (Wechsler, 2010): its logical memory subtest asks for details of a story heard once, as a measure of declarative memory.

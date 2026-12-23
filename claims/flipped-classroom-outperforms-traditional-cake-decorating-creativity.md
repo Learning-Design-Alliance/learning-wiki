@@ -83,3 +83,4 @@ Effect-size computation in the quasi-experiment of 27 club members, calculated a
 - [Experimental-group students' self-regulated learning skills scores rose significantly from pre-test to post-test under the flipped classroom strategy](fcrs-pre-post-srls-gain.md) — related
 - [Experimental-group students' achievement scores rose significantly from pre-test to post-test under the flipped classroom strategy](fcrs-pre-post-achievement-gain.md) — related
 - [First-year nursing students taught with a flipped classroom scored significantly higher on knowledge post-test and persistence tests than students taught by traditional lecture](fcm-higher-knowledge-posttest-persistence-nursing.md) — related
+- [Experimental students far more often constructed accurately labeled circular cake models (93.3% vs 33.3%), while creative problem-solving differences did not reach significance](ai-sbl-artifact-model-construction.md) — related

@@ -27,7 +27,7 @@ sources:
 # Personalization
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 131 claims (78 for, 43 mixed, 10 against) · 133 studies (42 causal, 35 review, 13 theoretical, 12 qualitative, 11 associational, 11 design, 9 quant-synthesis), `q1`–`q4` · 10 of 133 report an effect size · 123 claims rest on one study
+> **Evidence** · 132 claims (79 for, 43 mixed, 10 against) · 134 studies (42 causal, 35 review, 13 theoretical, 12 associational, 12 qualitative, 11 design, 9 quant-synthesis), `q1`–`q4` · 10 of 134 report an effect size · 124 claims rest on one study
 
 ## Conditional relationship
 
@@ -197,6 +197,7 @@ Claims this page cited that were re-read against the model (on 2026-10-15, and a
 - [No spacing variation was universally optimal at the group level, but individual students read significantly faster in their spacing fit than clash (82 WPM difference), and no spacing was more likely a fit or clash](../claims/no-universal-spacing-individual-spacing-gains.md) [+W] — attached 2026-12-11 from Day et al. (2024), which proposed "Individuate format readability in digital learning environments rather than applying one-size-fits-all text formatting"; tests this page's relationship.
 - [Post-test empowered learning scores were significantly higher in the differentiated instruction group than in the control group](../claims/di-post-test-empowered-learning-exceeds-control.md) [+W] — attached 2026-12-12 from Titus (2025), which proposed "Integrate differentiated instructional strategies into teacher education curricula so teachers can plan individualised differentiation"; tests this page's relationship.
 - [Personalized math problems increase effort and performance, with the largest benefits for struggling students and those low in individual interest](../claims/personalized-math-problems-improve-performance.md) [+W] — attached 2026-12-13 from Harackiewicz Judith M. et al. (2016), which proposed "Personalization interventions vary along three design dimensions: depth, grain size, and ownership"; tests this page's relationship.
+- [Exploratory aptitude-treatment interaction: benefits of high-intensity AMTES practice appear concentrated among students with higher baseline ability](../claims/ati-baseline-ability-moderates-amtes-intensity-benefit.md) [+W] — attached 2026-12-23 from Brini Stefano et al. (2026), which proposed "Align AI-supported practice design (case diversity, adaptive difficulty, feedback scaffolding) with learners' baseline competence for precision education"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 
@@ -283,6 +284,7 @@ Engagement, immediate achievement on an aligned test, time saved, delayed retent
 - [Tailor lecture content to the background of the local student cohort](../strategies/tailor-lectures-to-local-background.md)
 - [Align AI tutor response style with learners' personal learning preferences, e.g., via presets or learning preferences over time](../strategies/align-ai-tutor-style-with-learner-preferences.md)
 - [Use learner preferences as inputs for engagement optimization in adaptive systems, rather than as static styles for improving grades](../strategies/preferences-as-engagement-optimization-inputs.md)
+- [Use AI to tailor microlearning content to individual learning styles and knowledge gaps](../strategies/strategy-ai-tailored-microlearning-content.md)
 
 ### Validated
 - [Contingent scaffolding improves learning.](../claims/contingent-scaffolding-improves-learning.md) [+M] — Walkington (2013) personalized algebra word problems to individual learners' out-of-school interests (sports, music, gaming) and found improved performance relative to standard contexts, with the largest gains for struggling learners.
@@ -469,7 +471,7 @@ Personalization works primarily by keeping instruction within each learner's zon
 # Assess children's AAC system preferences as part of the AAC decision-making process
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 5 claims (4 for, 1 mixed) · 2 studies (1 review, 1 associational), `q2` · 0 of 2 report an effect size · 5 claims rest on one study
 
 ## Description
 The article recommends that practitioners build preference assessment into AAC selection. It reports that "Giving children the opportunity to select their most preferred AAC system positively influences progress in learning to communicate and maintain the acquired skills," and that acquisition of requesting skills was faster when learning a preferred system for some children. Because preference varies by individual, assessment should be conducted at the level of the individual child rather than assumed from system type.
@@ -506,7 +508,7 @@ The article recommends that practitioners build preference assessment into AAC s
 # Structure curriculum for continuous pupil progress so each student advances at his own rate
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · no claims cited
+> **Evidence** · 5 claims (4 for, 1 mixed) · 2 studies (1 review, 1 associational), `q2` · 0 of 2 report an effect size · 5 claims rest on one study
 
 ## Description
 The guide's preface promotes individualized instruction through a curriculum structure rather than staffing. It states that "a continuous progress curriculum enables each student to progress at his own rate," fostering success that reinforces positive self-concept and personal, social, and occupational effectiveness. It clarifies that "This concept does not imply a one-to-one teaching ratio, but does offer a curriculum structure which allows for instruction prescribed to meet the needs of the individual" in large-group, small-group, or individual learning situations.

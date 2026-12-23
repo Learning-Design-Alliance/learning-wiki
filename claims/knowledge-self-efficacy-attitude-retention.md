@@ -104,3 +104,5 @@ In the 32-intern study, knowledge (8.7 ± 1.4 to 8.4 ± 1.3), self-efficacy (36.
 - [A 4-8 week interval is sufficient to reliably assess knowledge retention because much of the 3-month decline already appears by 4 weeks](four-to-eight-week-retention-assessment-window.md) — related
 - [Within-group knowledge scores improved significantly from pre- to post-test in both the intervention and control groups, while self-efficacy did not change significantly](within-group-knowledge-gains-both-conditions.md) — related
 - [Affective gains from VR-based emergency nursing training attenuate at follow-up, from three weeks to six months post-intervention](vr-affective-gain-attenuation-follow-up.md) — related
+- [The intervention did not significantly change the affective dimension of attitudes toward disability](awareness-intervention-no-affective-change.md) — related
+- [In the experimental group, control-skill scores kept rising slightly after the intervention ended, while in the control group they slightly declined, with neither change statistically significant](constraints-gains-maintained-control-declined-dcd.md) — related

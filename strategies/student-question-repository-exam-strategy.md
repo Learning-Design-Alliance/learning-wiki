@@ -51,6 +51,7 @@ Tell students up front that good questions they author may be used to set part o
 ## Related Strategies
 
 - [Run the PhysioPursuit review game with instructor-balanced teams, chapter-grouped question decks, and exam-linked incentives in the last week of class](physiopursuit-team-game-run-recipe.md)
+- [Implement MCQ generation after instruction with templates, distractor guidelines, 90–120 minutes of moderated discussion, and a question repository](mcq-generation-implementation-recommendations-dental-materials.md)
 
 ## Examples
 -

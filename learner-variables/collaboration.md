@@ -13,7 +13,7 @@ generated:
 # Collaboration
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 240 claims (183 show a difference, 37 mixed, 20 no difference) · 208 studies (81 causal, 34 review, 28 qualitative, 23 associational, 21 design, 13 quant-synthesis, 8 theoretical), `q1`–`q3` · 24 of 208 report an effect size · 238 claims rest on one study
+> **Evidence** · 241 claims (184 show a difference, 37 mixed, 20 no difference) · 209 studies (82 causal, 34 review, 28 qualitative, 23 associational, 21 design, 13 quant-synthesis, 8 theoretical), `q1`–`q3` · 24 of 209 report an effect size · 239 claims rest on one study
 
 ## Description
 Collaboration is the ability to work with a diverse group toward a common goal: putting forward one's own ideas, listening to others' thoughts and needs, being flexible and compromising, and sharing responsibility for the result. It is measured in several ways, including observation, self-report, rating scales, standardised measures and performance tasks.
@@ -296,6 +296,7 @@ It overlaps with [social awareness and relationship skills](social-awareness-and
 - [Team communication and active participation functioned as mechanisms for collaborative problem-solving in action learning teams](../claims/team-communication-collaborative-problem-solving-action-learning.md) [+M] — learners who differ on it differ in outcomes
 - [SVVR training does not significantly improve teamwork among inexperienced volunteers compared with no training](../claims/svvr-no-teamwork-improvement.md) [-M] — measured as an outcome of the instruction studied
 - [Collaboration develops through a four-phase process: relationship initiation, partnership consolidation, collaborative implementation, and outcome optimization](../claims/four-phase-collaboration-process.md) [+M] — measured as an outcome of the instruction studied
+- [Instructor-rated learning performance differed among the three groups in course engagement, teamwork collaboration, problem-solving ability, and overall performance](../claims/mdtbl-instructor-rated-engagement-teamwork-problem-solving-differences.md) [+W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Measuring Student Collaboration** (Evans et al., 2020): a guide to collaboration measures of several types: observation, self-report, rating scales, standardised measures and performance assessments.

@@ -51,3 +51,4 @@ Intergroup independent t-test comparisons from the Results section (Table 2) of 
 
 ## Related Claims
 - [Test anxiety scores significantly decreased within the OSCE simulation video group after the intervention, while the control group showed no significant change](osce-simulation-video-within-group-anxiety-decrease.md) — related
+- [Immersive and non-immersive video groups showed no significant difference on OSCE or written examination scores before clinical placement](no-group-difference-osce-written-exam.md) — related

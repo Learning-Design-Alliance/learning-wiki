@@ -52,7 +52,8 @@ A lesson-orchestration recipe the review distils from EFL/ESL classroom studies:
 - [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out Pre-assessment, Post-assessment
 
 ## Related Strategies
-- 
+
+- [Use gamified tools for retrieval-based strategy practice, feedback-driven diagnosis, and formative comparison rather than entertainment](quizizz-formative-translation-use-strategy.md)
 
 ## Examples
 -

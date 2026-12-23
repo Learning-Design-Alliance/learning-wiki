@@ -86,6 +86,7 @@ Mindfulness training targets the attentional control system: regular practice st
 - [Attentional training interventions may improve public speaking performance for speech-anxious individuals](attentional-training-public-speaking.md)
 - [Set up learning environments encouraging mind and body balance by implementing wellness techniques such as meditation, yoga, and exercise in daily instruction, and use Zoom Cafés for social presence](wellness-techniques-zoom-cafes-daily-instruction.md)
 - [Adapted 8-week mindfulness-based stress reduction practice with 15 minutes of daily practice, adjustable to teachers' life situations](adapted-mbsr-15-minute-daily-practice-strategy.md)
+- [Integrate brief pre-training mindfulness sessions (breathing regulation, body awareness, attentional focus) into regular swim training](pre-training-mindfulness-sessions-swim-training.md)
 
 ## Examples
 - **MindUP** (https://mindup.org) — evidence-informed school curriculum with daily 3-minute "brain breaks" embedded in the school day.

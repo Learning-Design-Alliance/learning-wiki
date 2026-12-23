@@ -73,3 +73,4 @@ The review reports cross-language evidence, citing Portuguese and Hebrew studies
 - [The bidirectional relation between letter-name knowledge and phonological awareness was independent of maturation and correlated developmental trajectories](bidirectional-relation-independent-of-maturation.md) — related
 - [Prephonological spellers produce letter strings that statistically resemble the writing of their language rather than random strings](prephonological-spellers-match-language-letter-statistics.md) — related
 - [Silent-letter omission and insertion errors together comprise 55 per cent of real spelling errors](silent-letter-errors-55-percent.md) — related
+- [Preschool children used letters from their own names and significant others' names as anchors for analogical reasoning about spelling within peer discussion](name-letters-anchor-spelling-analogies.md) — related

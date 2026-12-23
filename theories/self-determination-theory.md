@@ -19,7 +19,7 @@ moved_from: [principle/self-determination-theory]
 # Self-Determination Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 189 claims (142 for, 43 mixed, 4 against) · 126 studies (53 associational, 26 causal, 15 review, 11 quant-synthesis, 11 qualitative, 6 theoretical, 4 design), `q1`–`q4` · 32 of 126 report an effect size · 182 claims rest on one study
+> **Evidence** · 190 claims (143 for, 43 mixed, 4 against) · 127 studies (53 associational, 27 causal, 15 review, 11 quant-synthesis, 11 qualitative, 6 theoretical, 4 design), `q1`–`q4` · 33 of 127 report an effect size · 183 claims rest on one study
 
 ## Description
 Self-Determination Theory (SDT) explains motivation in terms of the degree to which behavior is experienced as autonomous, competent, and socially connected. Developed by Edward Deci and Richard Ryan, the theory argues that learners are more likely to engage deeply and persist when three basic psychological needs are supported: autonomy, competence, and relatedness.
@@ -246,6 +246,7 @@ These tactics are not unconditionally beneficial, however. Offering choice can h
 - [Basic psychological need satisfaction is negatively associated with academic motivation in this sample, contrary to the SDT-based hypothesis](../claims/bpn-satisfaction-negatively-predicts-academic-motivation.md) [-W] — attached 2026-12-17 from Maska et al. (2026), which proposed "SDT-based moderated mediation model of perceived employability, basic psychological needs, motivation, and academic outcomes"; tests this page's relationship.
 - [Gender moderates the effect of basic psychological need satisfaction on academic motivation (β = −0.123, p < .001)](../claims/gender-moderates-bpn-motivation-link.md) [~W] — attached 2026-12-17 from Maska et al. (2026), which proposed "SDT-based moderated mediation model of perceived employability, basic psychological needs, motivation, and academic outcomes"; tests this page's relationship.
 - [Autonomy-supportive climate is positively associated with academic self-efficacy among STEM students in both the overall model and both gender groups](../claims/autonomy-climate-associated-self-efficacy-stem.md) [+W] — attached 2026-12-17 from Navarro Ricardo et al. (2026), which proposed "Self-determination theory and social cognitive theory account for autonomy-supportive climate effects on self-efficacy".
+- [The STEAM-RB curriculum yields a small-to-moderate increase in autonomous motivation for physical activity](../claims/steam-rb-autonomous-motivation-gain.md) [+W] — attached 2026-12-23 from Zhang D (2026), which proposed "SDT-based mechanism account: need-supportive features of STEAM-PE explain motivational gains".
 
 ## The evidence by question
 

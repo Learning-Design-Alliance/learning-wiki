@@ -64,6 +64,7 @@ The article recommends that institutions develop policies and formal guidance on
 - [Higher education institutions should improve curricula to leverage AI benefits, build AI literacy, and foster responsible ChatGPT use](hei-curriculum-ai-literacy-chatgpt.md)
 - [Institutions should implement AI literacy training, ethical guidelines, and curriculum redesign for generative AI adoption](institutional-ai-literacy-ethics-curriculum-strategies.md)
 - [Academic institutions should develop LLM-use guidelines, subscribe to detection tools, provide training, and favor assessment for learning](institutional-guidelines-training-llm-use.md)
+- [Establish institutional AI governance guidelines and redesign assessments to prioritize critical thinking and oral presentations over the final report](ai-governance-assessment-redesign-strategy.md)
 
 ## Examples
 -

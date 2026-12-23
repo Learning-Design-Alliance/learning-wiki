@@ -87,3 +87,4 @@ Main effect of strategy type in the same ANOVA: "the behavioral frequency gains 
 - [The ability-gain advantage of the picture-book intervention held in all four emotion-regulation ability dimensions, with a significant dimensions × group interaction](picture-book-ability-dimension-group-interaction.md) — related
 - [A structured picture-book intervention produced significantly greater gains in emotion-regulation ability than passive exposure in 4–5-year-old preschoolers](picture-book-intervention-ability-gain-advantage.md) — related
 - [Only cognitive reconstruction, alternative activities, and self-comfort showed significant between-group differences among the strategy sub-dimensions](picture-book-positive-strategy-subdimension-differences.md) — related
+- [A 12-week traditional culture picture book intervention improves preschool children's emotional regulation indicators versus routine teaching](picture-book-intervention-improves-emotion-regulation.md) — related

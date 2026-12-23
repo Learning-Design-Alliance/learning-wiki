@@ -54,6 +54,7 @@ The authors recommend that hospitals and antenatal services adopt simulator-assi
 - [Schedule repeated simulation sessions across the psychiatric attachment and extend the program to other clinicians](repeated-psychiatric-simulation-sessions-strategy.md)
 - [Extend competency-driven procedural training to other under-taught clinical skills and resource-limited settings](extend-competency-driven-training-to-other-procedures.md)
 - [Extend Snaid® extrication device training to civilian emergency settings and diverse rescue scenarios](extend-snaid-training-civilian-scenarios.md)
+- [Use small-group, simulation-based prenatal training sessions to teach newborn care to expectant mothers](small-group-prenatal-simulation-training-sessions.md)
 
 ## Examples
 -

@@ -50,3 +50,4 @@ Randomized experiment with 51 low-skilled PE students assigned to internal (G1),
 - [In the 24-hour delayed retention test, proximal and distal external focus were similarly effective: the distal group outperformed the internal group, but the two external focus groups did not differ](proximal-distal-similar-delayed-retention.md) — related
 - [A significant group × training-period interaction on stroke accuracy, with no main effect of group, in low-skilled table tennis players](group-period-interaction-stroke-accuracy.md) — related
 - [Six sessions of immersive VR training improve forehand and backhand return performance in novice table tennis players](vr-training-improves-forehand-backhand-novices.md) — related
+- [The authors interpret the rally improvement as indirect evidence that instructional self-talk facilitates shifting of attention between sequential stimuli](self-talk-attention-shifting-interpretation.md) — related

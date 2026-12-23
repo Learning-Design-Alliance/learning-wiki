@@ -83,6 +83,7 @@ The review recommends treating CPR education as an ongoing, reinforcement-based 
 - [Investigate whether empathy training spread over a period of time is more effective and sustainable than one-time training](investigate-distributed-vs-one-time-empathy-training.md)
 - [Schedule recurring, posting-targeted IPC refresher training throughout internship rather than a single entry-level session](recurring-posting-targeted-ipc-refresher-training.md)
 - [Combine structured Active learning with spaced reinforcement to support longer-term retention](active-learning-spaced-reinforcement-strategy.md)
+- [Provide long-term post-training support mechanisms such as online forums or booster sessions to maintain parents' mediation skills](post-training-booster-support-for-parents.md)
 
 ## Examples
 -

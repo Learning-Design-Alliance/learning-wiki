@@ -73,3 +73,4 @@ Mann-Whitney U comparisons in the control group (13 female, 8 male); post-test m
 - [Retention scores of mastery learning students fall significantly below their posttest scores in circle geometry](mastery-learning-retention-decline-circle-geometry.md) — related
 - [In the e-textbook control group, neither gender showed a significant pre-to-post improvement and post-test scores did not differ by gender](etextbook-gender-differences-non-significant.md) — related
 - [Grade 4 students taught geometry with the OLM method achieve significantly higher post-test scores than students taught conventionally, with no pre-test difference](olm-improves-geometry-achievement.md) — related
+- [Grade 5 students taught circle geometry via AI-enhanced cultural storytelling scored significantly higher on a posttest than traditionally taught controls (d = 1.18)](ai-sbl-posttest-cognitive-gains.md) — related

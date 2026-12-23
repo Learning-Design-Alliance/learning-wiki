@@ -49,6 +49,7 @@ The article recommends that meta-debriefers use published debriefing frameworks 
 - [Use the GAS (Gather, Analyze, Summarize) structured debriefing model after simulated emergency scenarios](gas-structured-debriefing-model.md)
 - [Use a validated debriefing framework such as the 'Diamond' framework and extend debriefing to the operating room to support NTS skill retention](validated-debriefing-framework-diamond-nts.md)
 - [PEARLS-based structured debriefing after each pathophysiology simulation](pearls-debriefing-pathophysiology-simulation.md)
+- [Run structured interprofessional co-debriefing with the gather, analyze, summarize model after simulation](gather-analyze-summarize-co-debriefing.md)
 
 ## Examples
 -

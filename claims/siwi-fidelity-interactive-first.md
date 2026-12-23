@@ -70,3 +70,5 @@ The article cites a previous study of the 3-year SIWI professional development p
 - [Teachers actively synthesize professional-development practices with their own context rather than transferring them intact](teachers-synthesize-pd-practices-with-context-not-just-transfer-them.md) — related
 - [Research in the teaching-method-centered paradigm does not support its premises that using more named methods, or implementing them faithfully, is more effective](method-centered-paradigm-premises-lack-research-support.md) — related
 - [SIWI PD increased deaf education teachers' reported frequency of evidence-based writing instruction and reduced their use of practices not aligned with SIWI](siwi-pd-increased-evidence-based-writing-practices.md) — related
+- [First-year SIWI teachers implemented the framework with moderate fidelity, averaging about 71% for recount and 70% for information report instruction](siwi-first-year-fidelity-around-seventy-percent.md) — related
+- [SIWI raises deaf students' genre-specific writing motivation for both recounts and information reports](siwi-raises-writing-motivation.md) — related

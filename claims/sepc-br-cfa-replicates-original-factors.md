@@ -57,3 +57,4 @@ Psychometric analysis of data from 111 third-year students at one Brazilian medi
 - [Confirmatory factor analysis supports the three-factor structure (Communication, Motor, Maladaptive Behavior) of the sCPEP-3 Performance Test, though RMSEA (0.16) exceeded the stated cutoff](scpep3-factorial-validity-cfa.md) — related
 - [The AIMS three-subscale measurement structure fits the data and yields reliable Rasch measures for middle school students](aims-three-subscale-structure-validated.md) — related
 - [The confirmatory factor analysis of GRAS-DK did not replicate the original three-factor model of personal reflection](gras-dk-cfa-fails-three-factor-model.md) — reports the opposite
+- [The LDSS two-factor model (visual and phonetic spelling) achieved acceptable fit and significant factor loadings, supporting the scale's reliability](ldss-two-factor-structure-validated.md) — a narrower finding that bears on this claim

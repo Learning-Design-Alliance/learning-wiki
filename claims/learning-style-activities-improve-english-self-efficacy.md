@@ -50,3 +50,4 @@ One-way ANCOVA on post-test total Self-Efficacy Scale for English scores, contro
 - [English reading comprehension achievement correlates moderately and positively with English self-efficacy before and after instruction](reading-comprehension-self-efficacy-moderate-correlation.md) — related
 - Explicit strategy instruction alone did not significantly improve learners' English self-efficacy. — related
 - [Using LingoQ for three weeks significantly increased EFL workers' self-efficacy in English skills (9.5% average gain, p < 0.001)](lingoq-self-efficacy-gain-deployment.md) — a narrower finding that bears on this claim
+- [Microlearning-based training produced higher post-test digital self-efficacy than traditional instruction (moderate-to-large effect d = 0.86)](microlearning-higher-digital-self-efficacy.md) — related

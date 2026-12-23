@@ -61,3 +61,4 @@ Non-randomized controlled trial comparing 19 control-grade students (2015–2016
 - [BOPPPS teaching model improves theoretical scores in Fundamentals of Nursing compared with traditional teaching](boppps-improves-theoretical-scores-fundamentals-nursing.md) — related
 - [Students in a problem-based learning class showed higher academic achievement in a postgraduate research methods course than students in a lecture-based learning class](pbl-higher-achievement-research-methods-quasiexperiment.md) — related
 - [Online feedback practice yielded higher average final exam scores than face-to-face practice in engineering laboratory courses](online-feedback-practice-higher-final-scores.md) — related
+- [BOPPPS-based blended teaching yields higher total semester performance than conventional lecture-based teaching in undergraduate nursing students](boppps-blended-higher-semester-performance.md) — related

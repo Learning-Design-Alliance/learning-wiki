@@ -73,3 +73,4 @@ In the 32-intern longitudinal study, extremity skill scores (max 20) fell from 1
 - [Procedural skill performance declines significantly from immediately after simulation to 12 or more months after training](skill-decay-12-months-after-simulation.md) — related
 - [Confidence declined between post-course and 6 months for flexible bronchoscopy and cortical mastoidectomy but not for rigid bronchoscopy or tracheostomy](confidence-decay-bronchoscopy-mastoidectomy-6-months.md) — a narrower finding that bears on this claim
 - [Confidence gains from the simulation course remained significantly above baseline at 6 months for all five procedures](ohns-simulation-confidence-sustained-6-months.md) — related
+- [TB knowledge scores at 3–5-month follow-up remained above baseline, though not all follow-up comparisons reached statistical significance](tuberculosis-alert-knowledge-retention-follow-up.md) — related

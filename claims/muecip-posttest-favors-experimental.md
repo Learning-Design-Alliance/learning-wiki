@@ -54,3 +54,4 @@ Between-group comparison of final test scores of the 14-child experimental and 1
 - [A ten-week therapeutic recreational gymnastic programme is reported to produce significant developments in most gross motor skills of hearing-impaired children aged 6-9](therapeutic-gymnastics-gross-motor-gains-hearing-impaired.md) — related
 - [The SEL intervention group scored significantly higher than the control group in all three skills at the final session](sel-pe-intervention-outperformed-control.md) — related
 - [Fifteen of 19 studies showed statistically significant posttest differences favoring AI groups, with effect sizes ranging from g = –0.244 to g = 6.470](ai-effect-sizes-favor-experimental-groups-forest-plot.md) — a broader claim this one bears on
+- [Blended delivery of the Reach Up program improved children's fine motor ability (effect size 0.19 SD)](blended-reach-up-improved-fine-motor.md) — related

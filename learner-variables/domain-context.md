@@ -13,7 +13,7 @@ generated:
 # Domain Context
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 166 claims (109 show a difference, 41 mixed, 16 no difference) · 142 studies (37 causal, 31 qualitative, 24 review, 23 design, 13 associational, 8 theoretical, 6 quant-synthesis), `q1`–`q4` · 19 of 142 report an effect size · 160 claims rest on one study
+> **Evidence** · 168 claims (110 show a difference, 42 mixed, 16 no difference) · 144 studies (39 causal, 31 qualitative, 24 review, 23 design, 13 associational, 8 theoretical, 6 quant-synthesis), `q1`–`q4` · 20 of 144 report an effect size · 162 claims rest on one study
 
 ## Description
 The sector, role or setting a scenario must be placed in before a learner recognises it as theirs. This is the course-specific dimension: what counts as a recognisable case differs by subject in a way the other dimensions do not. It changes who appears in a scenario and what a task is *about*, not how hard it is — and it is the dimension most likely to be filled with the designer's own context by default.
@@ -208,6 +208,8 @@ The sector, role or setting a scenario must be placed in before a learner recogn
 - [Students experienced SLI-based experiments as making chemistry more relevant by connecting classroom theory to daily-life contexts.](../claims/sli-experiments-made-chemistry-relevant.md) [+M] — measured as an outcome of the instruction studied
 - [Generic-domain AI tasks broaden divergent thinking while domain-specific tasks scaffold expertise but constrain creative exploration](../claims/domain-genericity-divergent-thinking-scaffolding.md) [~M] — an instructional effect differs with it
 - [Learning-curve literature suggests a certain number of repetitions is required for proficiency, favouring trainees with a workplace to themselves](../claims/learning-curve-repetitions-favour-solo-workplace.md) [+W] — learners who differ on it differ in outcomes
+- [ANCOVA controlling for pretest and age shows service-learning has a modest, domain-specific effect on Civic Action and Interpersonal Skills](../claims/sl-ancova-modest-domain-specific-effect.md) [+W] — an instructional effect differs with it
+- [The control group showed negative normalized gains on some course-relevance items (Q14: -9.1%; Q17: -36.4%), suggesting traditional breadboard labs may not convey the course's broader significance](../claims/control-group-negative-normalized-gains.md) [~W] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does setting problems in contexts drawn from learners' interests raise engagement and performance?* [An IES practice-guide presentation recommends personalized problem contexts, asserting without cited studies that students engage more actively and perform better in them](../claims/personalized-problem-contexts-boost-engagement-grades-4-8.md) [+W]

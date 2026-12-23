@@ -72,3 +72,5 @@ Pre/post questionnaire study pooling five intern groups at RBWH; the article rep
 - [Post-test percentage correct ranged from 63% to 89% on every item, up from widely varying pre-test scores of 8% to 60%](interferometry-test-item-difficulty-63-89-post.md) — related
 - [The module improved high-prior-knowledge learners' efficiency (SCORE/TIME) in answering questions correctly from pre-test to post-test](score-time-efficiency-improved-pre-to-post.md) — related
 - [Moulage shows minimal improvement in knowledge, with varied results across pre-post-test studies](moulage-minimal-knowledge-improvement.md) — related
+- [Mean correct response rate on the 13-item test rose from 46.6% to 66.3% after the educational video](correct-response-rate-46-6-to-66-3.md) — related
+- [Post-intervention TB knowledge scores rose across overall, basic, and specific domains, with correct take-home-message answers reaching 70%](tuberculosis-alert-post-knowledge-gains.md) — related

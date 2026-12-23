@@ -93,3 +93,4 @@ Reliability analysis in Study One (N = 293) using Cronbach's alpha on the finali
 - [The German-language DTI shows good total-score reliability but meagre subscale reliability in this sample](german-dti-reliability-total-good-subscale-meagre.md) — related
 - [The C-SCCS shows high internal consistency (Cronbach's alpha .93, .92, .89) and split-half reliability of .84](c-sccs-internal-consistency-alphas-split-half.md) — related
 - [The German collective orientation questionnaire is reliable and applicable to fourth-year medical students](co-questionnaire-applicable-fourth-year-medical-students.md) — related
+- [The CASQ shows acceptable overall reliability and sampling adequacy in this sample, but the Diversity dimension is psychometrically weak and factors overlap](casq-reliability-diversity-dimension-weak.md) — related

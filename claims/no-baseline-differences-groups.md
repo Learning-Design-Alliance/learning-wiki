@@ -48,3 +48,5 @@ Baseline characteristics of the 20 final-course participants (Table 1) were comp
 - [Baseline characteristics and prior laparoscopic experience did not differ significantly between the structured VRST and control groups](no-baseline-differences-vrst-groups.md) — related
 - [Baseline characteristics and baseline outcome scores did not differ significantly between the experimental and comparison groups](snpcohs-baseline-equivalence-no-significant-differences.md) — related
 - [Virtual and face-to-face teaching produce similar performance on MISTELS and SUTT measures other than peg transfer time](virtual-f2f-similar-mis-performance.md) — related
+- [The 2024 and 2025 cohorts showed no significant baseline differences in prior programming experience or in AI-free foundational homework scores](a3-cohort-baseline-equivalence-null.md) — related
+- [WBVE and F2F groups had comparable pretest knowledge scores (mean difference –0.17, P=.70), confirming baseline equivalence](wbve-f2f-comparable-pretest-knowledge.md) — a narrower finding that bears on this claim

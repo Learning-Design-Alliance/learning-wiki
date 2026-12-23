@@ -72,3 +72,4 @@ RQ4 theme on concerns about overreliance and degradation of core scientific abil
 - [Overreliance on AI-generated content could attenuate learners' critical thinking and deep cognitive engagement if not carefully scaffolded](ai-overreliance-attenuates-critical-thinking.md) — a broader claim this one bears on
 - [Teachers express support for improved PBL, with over 83.3% reporting improved clinical teaching quality and student autonomous learning](faculty-support-improved-pbl.md) — related
 - [Critical thinking and clinical judgment are identified as central indicators of readiness for autonomous dental hygiene practice](critical-thinking-clinical-judgment-readiness-indicator.md) — related
+- [Thematic analysis of student reflections shows independence-in-learning growing sharply while new concerns about overreliance, foundational erosion, and superficial understanding emerged](a3-thematic-shift-independence-vs-overreliance.md) — related

@@ -155,3 +155,4 @@ Baseline check in the quasi-experimental study: the teacher-made 40-item idiom p
 - [Before treatment, the experimental and control groups showed no significant differences in self-efficacy or achievement](pbl-pretest-no-group-differences-jordan.md) — related
 - [The two groups were statistically homogeneous in low knowledge of the target words before the experiment](pretest-homogeneity-semantic-mapping-rote-groups.md) — related
 - [The two groups were equivalent in overall prior knowledge before the experiment, but their baseline component scores differed significantly in knowledge and skills](prior-knowledge-equivalent-overall-component-differences.md) — related
+- [Post-test knowledge scores of experimental group teachers were significantly higher than control group teachers, after baseline equivalence was established](dildav-pilot-posttest-between-group-difference.md) — related

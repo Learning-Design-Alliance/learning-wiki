@@ -54,3 +54,4 @@ Repeated-measures GLM on 151 Italian in-service teachers (OWC n = 72, control n 
 - [Teaching experience predicted gains in socio-emotional competence but not changes in self-efficacy or perceived stress](teaching-experience-predicted-sec-gains-only.md) — related
 - [Gains in socio-emotional competence did not uniquely predict or mediate the reduction in teachers’ perceived stress](sec-gains-did-not-mediate-stress-reduction.md) — related
 - [In one small non-randomised waitlist-controlled study, MBSR reduced teachers' self-reported strain with large effects, with smaller and mixed effects on wellbeing and self-regulation competences](mbsr-improves-teacher-self-regulation-wellbeing.md) — related
+- [Changes in all five outcome measures over the trial were explained by a significant Group-by-Time interaction favoring the treatment group](pa-ct-group-by-time-interaction-all-outcomes.md) — related

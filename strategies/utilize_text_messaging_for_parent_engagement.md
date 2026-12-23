@@ -81,6 +81,7 @@ Texting works because it lowers the behavioral cost of engagement: parents act o
 - [Send text-message educational content at optimal times with repetition and keep messages concise](optimal-timing-repetition-concise-text-messages.md)
 - [Use brief scripted weekly check-in calls to enhance parental engagement without providing therapeutic advice](weekly-scripted-check-in-calls-engagement.md)
 - [Deliver weekly SMS numeracy problems supplemented by live 15–20 minute phone-call walkthroughs to parents during school disruption](weekly-sms-plus-live-phone-call-walkthrough-strategy.md)
+- [Combine in-person and remote delivery to scale early childhood development parenting programs through government health systems](blended-delivery-scaling-ecd-parenting-programs.md)
 
 ## Examples
 - **[READY4K](https://ready4k.parentpowered.com)** (Stanford-developed, now ParentPowered) — weekly texted literacy tips matched to classroom curriculum; a large randomized trial in San Francisco showed gains in early literacy [~S].

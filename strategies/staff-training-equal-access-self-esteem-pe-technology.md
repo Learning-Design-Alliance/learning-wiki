@@ -54,6 +54,7 @@ The article's stated practical priorities for Chinese physical education institu
 - [Pursue inclusive digital strategies, educator professional development, and ethical AI governance for AI in adult education](inclusive-digital-strategies-ai-adult-education-policy.md)
 - [Layered educator support: coaching, curated resources, low-lift entry points, and community engagement](layered-educator-support-ai-labs.md)
 - [Institutional recommendations: continuous teacher training, robust technology infrastructure and digital literacy as a priority](continuous-teacher-digital-training-recommendations-unasam.md)
+- [Scaling elective PE in high schools: teacher development, resource matching, cross-class scheduling, and fidelity supports](scaling-epe-implementation-strategy.md)
 
 ## Examples
 -

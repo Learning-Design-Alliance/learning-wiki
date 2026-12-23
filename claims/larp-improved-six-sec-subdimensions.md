@@ -72,3 +72,4 @@ Table 7 repeated-measures ANOVA row for Assertiveness: time × group ηp² = 0.1
 - [Fourth-grade students gained in child-reported self-regulation and teacher-reported emotional control, but teacher-reported sociability favored the comparison group](fourth-grade-self-regulation-emotional-control-gains.md) — related
 - [Third-grade students in the program gained in child-reported assertiveness and teacher-reported sociability](third-grade-assertiveness-sociability-gains.md) — related
 - [No intervention effects were found for most self-regulation and communication dimensions across student, family, and teacher reports, and none on peer relations for third graders](no-effects-most-ses-dimensions.md) — related
+- [Subdimensions deep look, personal development and effective communication improve, but the teamwork subdimension shows no significant change](teamwork-subdimension-no-significant-change.md) — related

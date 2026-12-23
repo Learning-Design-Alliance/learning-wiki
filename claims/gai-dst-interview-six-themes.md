@@ -99,3 +99,4 @@ Qualitative thematic analysis of 30-minute semi-structured interviews with 10 ra
 - [Experimental-group students reported improved efficiency, reduced stress and stronger engagement with the integrated model](mcd-pbl-student-feedback-benefits.md) — related
 - [Metaverse-enhanced learning produced 110% more peer interactions and higher quality group projects](metaverse-110-percent-more-peer-interactions.md) — related
 - [Interviews with ChatBot-group students highlighted increased confidence, motivation, and engagement, alongside concerns about over-reliance and plagiarism](chatbot-interviews-confidence-motivation-engagement.md) — possibly the same claim (merge candidate)
+- [Faculty focus groups identified AI's benefits (personalised, multimodal, efficient learning) alongside concerns about credibility, overreliance, and limits in practical medical training](faculty-fgd-themes-ai-learning.md) — related

@@ -62,3 +62,5 @@ The review reports Strout et al.'s interprofessional mass casualty incident simu
 - [Pre-clinical medical students' overall knowledge of disaster response medicine rose from mean 6.99 to 13.31 of 20 after ELITE-DR self-learning videos, in one uncontrolled pre-post study](elite-dr-video-increases-drm-knowledge.md) — related
 - [Simulation-group residents reported increased self-confidence after training](simulation-training-self-confidence-gains.md) — related
 - [All 32 participants expressed favorable thoughts, feelings, and attitudes toward learning MCI triage via telesimulation](telesimulation-learner-favorability.md) — related
+- [Confidence levels were similar across modalities overall, but F2F training produced higher confidence in practical skills like triaging](f2f-higher-confidence-triage-skills.md) — related
+- [VR-trained trainees report greater confidence and perceived competence in mass casualty tasks, but not higher ratings of session structure or overall management understanding](vr-training-questionnaire-confidence-mixed.md) — related

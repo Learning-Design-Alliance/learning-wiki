@@ -49,3 +49,4 @@ Comparison of accelerometer-measured mean daily MVPA by randomization status acr
 - [Grade 4 school-day MVPA does not predict Grade 5 Fall course grades in residualized longitudinal analyses](mvpa-longitudinal-null-grade5.md) — related
 - [A 10-minute increase in daily school-day MVPA has a significant positive indirect association with math, writing, and spelling grades through cardiorespiratory fitness](mvpa-indirect-positive-cardiorespiratory-fitness.md) — related
 - [Family-based tailored counseling significantly decreased objectively measured MVPA in children compared to control over 12 months](family-counseling-decreased-mvpa-children.md) — related
+- [Learning to Lead Peers' school-based MVPA and cardiorespiratory fitness improved significantly versus control (d = 0.10 and d = 0.14)](l2l-peer-mvpa-and-fitness-improved.md) — related

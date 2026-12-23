@@ -53,3 +53,4 @@ Within-group comparison in the randomized crossover trial at two-month follow-up
 - [Management competency improved by 13.5% immediately after the lecture but declined by 6% at the two-month follow-up](management-competency-gain-declines-at-follow-up.md) — related
 - [Within-group knowledge, confidence, and skills improve significantly after the blended training in each group when it receives the intervention](within-group-pivc-gains-after-training.md) — related
 - [Waiting-list control children showed no significant changes in outcome variables across follow-ups except a decline in physical activity knowledge at 6 months](abc-control-group-no-significant-change.md) — related
+- [TB knowledge scores at 3–5-month follow-up remained above baseline, though not all follow-up comparisons reached statistical significance](tuberculosis-alert-knowledge-retention-follow-up.md) — related

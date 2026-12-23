@@ -50,3 +50,4 @@ Web-based, triple-blind randomized controlled trial among employees of long-term
 - [Willingness across specific IPC domains showed no group differences in six domains, but control participants scored higher on workplace disinfection, face mask handling, and protection from asymptomatic people](ipc-domain-willingness-mixed-control-higher-three-domains.md) — related
 - [Most participants unwilling to change IPC behavior answered that they were already applying all the guidelines](refusal-reason-already-applying-guidelines.md) — related
 - [No overall difference between groups in intention to change use of specific personal protective equipment items](no-difference-ppe-use-intention.md) — related
+- [Playing 'Tuberculosis Alert' is associated with significantly higher odds of being in a higher TB knowledge score category (OR = 19.76)](tuberculosis-alert-higher-score-category-odds.md) — related

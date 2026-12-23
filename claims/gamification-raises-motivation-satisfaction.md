@@ -89,3 +89,4 @@ The review reports, citing Yu (2023), a mixed-methods study of university studen
 - [Gamified VR environments enhance extrinsic motivation while AR fosters intrinsic and socially supported motivation in ESL learners](gamified-vr-extrinsic-ar-intrinsic-motivation-esl.md) — related
 - [Students report gamified EFL/ESL activities as enjoyable and motivating, with low-to-moderate anxiety](students-report-enjoyment-low-moderate-anxiety-gamified-efl.md) — related
 - [Immersion enhances learning effectiveness through dual-path synergistic effects of flow state and intrinsic motivation in VR gamification teaching](immersion-dual-path-flow-intrinsic-motivation-vr.md) — related
+- [Using Quizizz in the translation classroom significantly improves EFL learners' translation proficiency compared with traditional non-gamified instruction](quizizz-improves-translation-proficiency.md) — a narrower finding that bears on this claim

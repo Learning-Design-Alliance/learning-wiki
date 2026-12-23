@@ -106,6 +106,7 @@ Phonics instruction is one of the most consistently supported findings in educat
 - [Vocabulary Instruction](explicit-vocabulary-instruction.md) — the comprehension-side partner that phonics alone cannot supply
 - [Use systematic, direct phonics instruction delivered one-to-one when teaching decoding to students with intellectual disability](systematic-direct-phonics-one-to-one-strategy-id.md)
 - [Use self-directed phonics applications for constrained knowledge to free teacher time for higher-order learning](self-directed-phonics-apps-free-teacher-time.md)
+- [Sequence literacy intervention so stable decoding is established first in the primary instructional language, then targeted support in the second language](sequential-bilingual-literacy-intervention-model.md)
 
 ## Examples
 - **[Letters and Sounds](https://www.gov.uk/government/publications/letters-and-sounds)** (England) — a national six-phase synthetic phonics program with a fixed teaching sequence and decodable text requirements.

@@ -64,3 +64,4 @@ Correlation analysis (Pearson and Spearman) of the total sample of 210 adolescen
 - [Pre-adolescents in the higher-fitness cluster score better on selective attention and concentration than those in the lower-fitness cluster](higher-fitness-cluster-better-selective-attention-concentration.md) — related
 - [Students with better aerobic fitness present better-processed elements and smaller omission errors, and girls and older students show better cognitive functioning scores](better-fitness-better-attention-scores.md) — related
 - [VO2max correlates with D2 attention scores in age-specific patterns, with large positive correlations at age 15](vo2max-d2-age-specific-correlations.md) — related
+- [Life Kinetik training significantly improves attention, concentration, psychomotor speed, and error rates on the d2 test relative to regular physical education](life-kinetik-d2-attention-improvements-mid.md) — related

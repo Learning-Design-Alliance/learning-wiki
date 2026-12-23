@@ -67,3 +67,4 @@ Stratified randomized controlled trial with 24 participants per group (12 underg
 - [Students in the experimental group achieved higher post-test scores than those in the control group in the 3D modeling course](experimental-group-higher-posttest-than-control.md) — related
 - [Pre-test academic achievement showed no statistically significant difference between the AI-assisted experimental group and the traditionally taught control group](pretest-no-significant-difference-ai-assisted-versus-traditional-groups.md) — related
 - [DeepSeek-R1 assistance significantly improved junior anesthesiologists' decision scores versus unassisted juniors across accuracy, comprehensiveness, and safety](deepseek-r1-improved-junior-decision-scores.md) — related
+- [I3E intervention improves comprehensive clinical assessment and theoretical examination scores](i3e-intervention-improves-clinical-performance-and-theoretical-scores.md) — related

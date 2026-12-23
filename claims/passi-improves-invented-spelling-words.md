@@ -50,3 +50,4 @@ Complex samples GLM analysis of the cluster randomized trial (124 children, clas
 - [PASSI showed no significant effect on invented spelling of numbers, drawing, or visual-motor integration, confirming its domain specificity](passi-null-effects-numbers-drawing-vmi.md) — related
 - [Invented spelling instruction also improves kindergarteners' conventional spelling](invented-spelling-intervention-improves-conventional-spelling.md) — related
 - [Invented spelling intervention increases kindergarten writing motivation on a behavioral challenge task](invented-spelling-intervention-writing-motivation.md) — related
+- [Teacher-mediated cooperative invented spelling activities produce significantly greater improvement in preschoolers' invented spelling than the standard preschool curriculum](cooperative-invented-spelling-improves-spelling.md) — related

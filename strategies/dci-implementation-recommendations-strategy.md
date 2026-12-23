@@ -1,0 +1,62 @@
+---
+type: strategy
+id: dci-implementation-recommendations-strategy
+title: Implement corpus-based ESP instruction via BYOD smartphones, instructor corpus-literacy training, and bite-sized DDL micro-tasks
+description: "The article's conclusion gives three actionable recommendations for implementing DCI in resource-constrained contexts: institutions should \"leverage students' existing smartphones as primary learning tools, using ligh..."
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-23
+sources:
+  - id: misnawati-m-2026
+    resource: "https://doi.org/10.3389/feduc.2026.1773277"
+    title: "Misnawati M, Bin Tahir SZ, Masriadi M, Hidayahni Amin F and Sibali A (2026) Bridging the usability gap in ESP: enhancing engagement and lexical competence through digital corpus-based instruction. Front. Educ. 11:1773277. https://doi.org/10.3389/feduc.2026.1773277"
+    author: Misnawati M, Bin Tahir SZ, Masriadi M, Hidayahni Amin F and Sibali A
+---
+
+# Implement corpus-based ESP instruction via BYOD smartphones, instructor corpus-literacy training, and bite-sized DDL micro-tasks
+
+> **Strategy** · [All strategies](index.md)
+> **Evidence** · 6 claims (5 for, 1 against) · 2 studies (2 causal), `q2`–`q3` · 1 of 2 report an effect size · 4 claims rest on one study
+
+## Description
+The article's conclusion gives three actionable recommendations for implementing DCI in resource-constrained contexts: institutions should "leverage students' existing smartphones as primary learning tools, using lightweighttechnologieslikeQRcodestodelivercontenteﬃciently" rather than waiting for computer labs; they should invest in corpus-literacy training so instructors can curate data and scaffold the initial cognitive struggle; and they should design "Bite-Sized" DDL tasks, introducing corpus exploration gradually through micro-tasks such as checking a single collocation via a mobile link instead of raw-data analysis in early stages.
+
+## Design Implications
+
+### Context
+#### Requirements
+- Instructors trained in corpus literacy to curate relevant data and scaffold students
+- Students owning internet-enabled smartphones as the delivery device
+- QR-code-linked lightweight content prepared in advance
+#### Constraints
+- Efficacy is partially contingent on institutional infrastructure and digital readiness
+
+### Target Learners
+- non-English-major undergraduates in ESP courses in developing or resource-constrained contexts
+
+### Target Learning Goals
+- professional English lexical competence and corpus-based independent language verification
+
+### Affordances
+- [Dci Discovery Connection Creation Model](../designs/dci-discovery-connection-creation-model.md)
+
+## Claims
+
+- [DCI implementation faced technical friction from unstable connectivity and a steep corpus-literacy learning curve students experienced as increased workload](../claims/dci-implementation-barriers-friction.md) [-M]
+- [DCI fostered metalinguistic lexical sensitivity and reduced foreign-language anxiety by letting students validate choices with corpus data](../claims/dci-lexical-sensitivity-and-confidence.md) [+M]
+- [The DCI model produced a statistically significant between-group difference in ESP post-test scores over conventional instruction, with a very large effect size (Cohen's d = -1.933)](../claims/dci-model-improves-esp-posttest-scores.md) [+W]
+- [The DCI experimental group showed greater score homogeneity (lower coefficient of variation) than the control group, narrowing the gap between high and low achievers](../claims/dci-reduces-achievement-gap-cv.md) [+W]
+- [DCI shifted classroom engagement from passive reception to active, data-driven inquiry](../claims/dci-shifts-passive-to-active-inquiry.md) [+W]
+- [Paired pre-to-post analysis showed a statistically significant overall gain with Cohen's d = 2.25, though the authors note gains were driven disproportionately by the experimental group](../claims/paired-within-group-gain-dci-study.md) [+W]
+
+## Related Strategies
+
+- [Use classroom action research and teacher–researcher collaboration to bridge the DDL research–practice gap](ddl-classroom-action-research-recommendation.md)
+- [Integrate corpus consultation into EFL teacher training and collocation teaching](integrate-corpus-consultation-efl-teacher-training.md)
+
+## Examples
+-
+
+## Key Sources
+- Misnawati M, Bin Tahir SZ, Masriadi M, Hidayahni Amin F and Sibali A (2026) Bridging the usability gap in ESP: enhancing engagement and lexical competence through digital corpus-based instruction. Front. Educ. 11:1773277. https://doi.org/10.3389/feduc.2026.1773277

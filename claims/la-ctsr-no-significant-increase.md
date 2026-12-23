@@ -53,3 +53,4 @@ Pre-post CTSR administered to the eight recruited LAs during 2009-2010. The arti
 - [Only a modest fraction of elementary education students enter the program as formal reasoners on the CTSR](modest-fraction-formal-reasoners-education-majors.md) — related
 - [Modeling and Simulation Practices showed no measurable growth, attributed to a ceiling effect from students' high prior knowledge](msp-no-growth-ceiling-effect.md) — related
 - [After the LA-supported class experience, four students were interested in declaring a middle school science specialty, and LAs' role modeling helped recruit the next LA cohort](la-experience-supports-stem-teaching-recruitment.md) — related
+- [Students without clinical experience showed more significant improvement than students with clinical experience, attributed to a ceiling effect](clinical-experience-subgroup-improvement-ceiling-effect.md) — related

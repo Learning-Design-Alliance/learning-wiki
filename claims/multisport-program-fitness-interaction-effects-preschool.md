@@ -65,3 +65,6 @@ Mixed-model 2 (group) × 2 (time) ANOVA in a quasi-experimental pre–post study
 - [The MOGBA group showed declining muscular fitness relative to control, with negative effect sizes for standing jump and plank](mogba-rct-muscular-fitness-decline.md) — related
 - [Eduball and traditional PE produced comparable gains in cardiorespiratory endurance and agility, with no post-test between-group differences](no-between-group-difference-shuttle-run-eduball.md) — related
 - [Both the yoga and physical exercise groups showed significant increases in BMI and in the number of sit-ups in 30 seconds over three months](bmi-situps-increased-both-groups.md) — related
+- [An 11-week '11 for Health' football program produced greater baseline-adjusted gains than standard physical education in balance, jump, and agility among Turkish fifth-graders](11-for-health-physical-performance-gains-turkish-children.md) — related
+- [Conventional PE produced significant improvement in only four of six fitness indicators, with no significant change in sit-and-reach or balance beam](conventional-pe-four-of-six-gains.md) — related
+- [Learning to Lead produced no statistically significant effects on Peers' object control motor competence or muscular fitness](l2l-no-effects-peer-motor-and-muscular-fitness.md) — related

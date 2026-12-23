@@ -92,3 +92,4 @@ Chi-square test on the 2×4 contingency table of group by van Hiele level (VHL 0
 - [Students in the experimental group responded at heuristic, innovative and creative levels while control-group students repeated lecture content](experimental-group-independent-thinking-beyond-lectures.md) — related
 - [No significant pre-intervention difference in creative thinking scores between the experimental and control groups](pjbl-tps-pretest-no-significant-difference.md) — related
 - [No significant pre-test difference in basic knowledge between the spaced and conventional groups](pretest-no-difference-spaced-conventional-anesthesia.md) — related
+- [Post-test knowledge scores of experimental group teachers were significantly higher than control group teachers, after baseline equivalence was established](dildav-pilot-posttest-between-group-difference.md) — related

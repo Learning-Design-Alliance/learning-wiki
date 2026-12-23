@@ -79,3 +79,4 @@ Randomized trial of 87 residents (43 control, 44 experimental) over a four-week 
 - [PBL combined with CBL yielded higher ICD encoding examination scores than traditional lecture-based teaching](pbl-cbl-higher-icd-encoding-exam-scores.md) — related
 - [AI-enabled mentor-supervised case-based teaching is associated with a higher composite end-of-rotation assessment score than lecture-based learning in neurosurgery residency training](ai-collaborative-teaching-adjusted-composite-association.md) — related
 - [Standardized residency trainees' knowledge scores rose from 74.47 +/- 7.99 to 92.80 +/- 5.19 over a 2-week integrated hematology rotation, in one single-group pre-post study](srt-knowledge-gain-integrated-hematology-package.md) — related
+- [I3E intervention improves comprehensive clinical assessment and theoretical examination scores](i3e-intervention-improves-clinical-performance-and-theoretical-scores.md) — related

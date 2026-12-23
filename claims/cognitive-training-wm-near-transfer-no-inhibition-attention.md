@@ -73,3 +73,4 @@ Meta-analysis of laboratory outcomes across the 16 RCTs (8 trials verbal WM, 5 v
 - [Stroop-task training in elderly improves trained-task performance but shows no transfer](stroop-training-no-transfer-elderly.md) — related
 - [The authors conclude that near-transfer gains from working memory training largely represent a narrow task-specific training effect rather than an increase in working memory as a cognitive function](wm-near-transfer-narrow-task-effect-interpretation.md) — related
 - [Working memory training showed no far transfer to other neuropsychological domains (attention, learning, memory) in children with ADHD](wm-training-no-far-transfer-np-domains-adhd.md) — related
+- [Traditional culture picture book intervention improves preschool children's cognitive function indicators including sustained attention, working memory and Stroop reaction time](picture-book-intervention-improves-cognitive-functions.md) — related

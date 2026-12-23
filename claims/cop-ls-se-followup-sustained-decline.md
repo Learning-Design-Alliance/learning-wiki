@@ -70,3 +70,4 @@ Wilcoxon signed-ranks comparison of post-test and 8-week follow-up self-efficacy
 - [Within the experimental group, self-efficacy rose significantly from pretest to posttest and follow-up, with no significant drop from posttest to follow-up](experimental-group-within-group-self-efficacy-gain.md) — related
 - [Friedman test indicated significant differences in self-efficacy across pre-test, post-test, and follow-up in the CoP plus LS group](cop-ls-se-friedman-omnibus.md) — related
 - [Self-efficacy increased significantly from pre-test to post-test within the CoP plus LS group](cop-ls-se-increase-pre-post.md) — related
+- [TB knowledge scores at 3–5-month follow-up remained above baseline, though not all follow-up comparisons reached statistical significance](tuberculosis-alert-knowledge-retention-follow-up.md) — related

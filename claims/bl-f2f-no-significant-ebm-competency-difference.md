@@ -54,3 +54,4 @@ Follow-up competency assessments within the randomized trial, measured with the 
 - [Focus groups identified student preference for blended-learning EBM delivery because it linked theory to bedside practice](focus-groups-prefer-blended-ebm-theory-practice-link.md) — related
 - [OTPD participation increases teachers' self-efficacy in many studies, but the proportion varies and one f2f-versus-BL comparison found higher increases in the f2f format](otpd-self-efficacy-gains-vary-by-format.md) — related
 - [Competency score change differed between the three training arms, with a significant F2F-versus-DGT difference but no significant F2F-versus-DGT+ difference](welch-anova-competency-change-three-arms.md) — related
+- [WBVE-delivered TBL produced postclass anesthesia knowledge similar to F2F delivery in a cluster-randomized trial (mean difference 0.88, P=.12)](wbve-tbl-knowledge-equivalent-f2f.md) — related

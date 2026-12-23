@@ -1,0 +1,68 @@
+---
+type: claim
+title: Cognitive mental skills improved more in the mindfulness group than controls after baseline-adjusted analysis, but controls also improved substantially
+description: Cognitive mental skills improved more in the mindfulness group than controls after baseline-adjusted analysis, but controls also improved substantially
+id: mindfulness-cognitive-skills-ancova-swimmers
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-23
+evidence_strength: mixed
+newest_evidence: 2026
+sources:
+  - id: sifi-2026
+    resource: "https://doi.org/10.1038/s41598-026-48457-8"
+    title: "Sifi, M. A., Marzouki, H., Selmi, O., Sdira, B., Cherni, B., Hagan, J. E., Alexe, D. I., Băltean, A. I., Geantă, V. A., Douzi, W. & Bouassida, A. (2026). A three-week mindfulness intervention on mental skills, internal-load regulation, and performance in youth swimmers: a randomized controlled trial. Scientific Reports. https://doi.org/10.1038/s41598-026-48457-8"
+    author: "Sifi, M. A., Marzouki, H., Selmi, O., Sdira, B., Cherni, B., Hagan, J. E., Alexe, D. I., Băltean, A. I., Geantă, V. A., Douzi, W. & Bouassida, A."
+    q: 3
+    i: "?"
+    kind: causal
+    rigour: 2
+  - id: sifi-2026-2
+    resource: "https://doi.org/10.1038/s41598-026-48457-8"
+    title: "Sifi, M. A., Marzouki, H., Selmi, O., Sdira, B., Cherni, B., Hagan, J. E., Alexe, D. I., Băltean, A. I., Geantă, V. A., Douzi, W. & Bouassida, A. (2026). A three-week mindfulness intervention on mental skills, internal-load regulation, and performance in youth swimmers: a randomized controlled trial. Scientific Reports. https://doi.org/10.1038/s41598-026-48457-8"
+    author: "Sifi, M. A., Marzouki, H., Selmi, O., Sdira, B., Cherni, B., Hagan, J. E., Alexe, D. I., Băltean, A. I., Geantă, V. A., Douzi, W. & Bouassida, A."
+    q: 3
+    i: "?"
+    kind: causal
+    rigour: 2
+---
+
+# Cognitive mental skills improved more in the mindfulness group than controls after baseline-adjusted analysis, but controls also improved substantially
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q3 i?` ANCOVA adjusting for baseline differences showed higher adjusted post-test cognitive skills scores in the experimental group compared with the control group. [→ Sifi 2026](#sifi-2026)
+`q3 i?` The control group also showed a large improvement in cognitive skills (p < 0.001, d = 1.52), which the authors attribute to normal experiential learning. [→ Sifi 2026 (2)](#sifi-2026-2)
+
+## Evidence
+
+### Sifi 2026
+
+Sifi, M. A., Marzouki, H., Selmi, O., Sdira, B., Cherni, B., Hagan, J. E., Alexe, D. I., Băltean, A. I., Geantă, V. A., Douzi, W. & Bouassida, A. (2026). A three-week mindfulness intervention on mental skills, internal-load regulation, and performance in youth swimmers: a randomized controlled trial. Scientific Reports. https://doi.org/10.1038/s41598-026-48457-8
+
+`q3 · i?` · `causal · r2`
+
+ANCOVA in the randomized trial (n = 15 per group), with post-test cognitive skills as the dependent variable and pre-test cognitive skills as covariate, used because a marked pre-test difference existed between groups (p < 0.001, d = 2.15). The EG scored "higher adjusted post-test scores" than the CG.
+
+> "For cognitive skills, ANCOVA adjusting for baseline differences showed higher adjusted post-test scores in the EG compared with the CG (p < 0.001; Fig. 2)."
+
+### Sifi 2026 (2)
+
+Sifi, M. A., Marzouki, H., Selmi, O., Sdira, B., Cherni, B., Hagan, J. E., Alexe, D. I., Băltean, A. I., Geantă, V. A., Douzi, W. & Bouassida, A. (2026). A three-week mindfulness intervention on mental skills, internal-load regulation, and performance in youth swimmers: a randomized controlled trial. Scientific Reports. https://doi.org/10.1038/s41598-026-48457-8
+
+`q3 · i?` · `causal · r2`
+
+Within-group paired comparisons reported as supplementary descriptive analyses in the same trial: the control group showed a large cognitive-skills improvement (d = 1.52), "no significant changes in basic or psychosomatic skills"; the authors suggest this reflects normal experiential learning.
+
+> "However, CG showed no significant changes in basic or psychosomatic skills and only large improvement in cognitive skills (p < 0.001, d = 1.52)."
+
+## Discussion
+
+
+## Related Claims
+- [A three-week pre-swim mindfulness program produced larger pre-to-post gains in basic and psychosomatic mental skills than standard training in youth swimmers](mindfulness-gains-basic-psychosomatic-skills-swimmers.md) — related
+- [A three-week mindfulness intervention did not produce between-group differences in 400-m freestyle swim time or mean velocity in youth swimmers](mindfulness-no-short-term-400m-performance-gain.md) — related

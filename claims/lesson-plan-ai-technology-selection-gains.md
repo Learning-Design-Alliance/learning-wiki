@@ -87,3 +87,4 @@ Same lesson-plan analysis; for Curriculum goals & AI technologies and Instructio
 - [Pre-service teachers struggle with instructional design and lesson planning despite existing standards and coursework](pre-service-teachers-struggle-lesson-design.md) — a broader claim this one bears on
 - [Lesson designers report LLM-generated lessons save substantial time drafting scenarios and multiple-choice questions](llm-lessons-time-saving-scenario-drafting.md) — related
 - [Pre-service EFL teachers receiving structured triadic AI training reported significantly greater gains than controls across all four Intelligent-TPACK dimensions, with moderate to large effect sizes](structured-ai-training-intelligent-tpack-gains.md) — related
+- [Pre-service PE teachers using MoE-Trans-MOPPO for 8 weeks score higher on lesson-plan scientificity and structural integrity than control peers](moe-trans-moppo-higher-lesson-plan-scientificity.md) — related

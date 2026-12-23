@@ -58,3 +58,4 @@ Standardized questionnaire on attitudes administered to 895 final‐year student
 - [Pre-course, most final-year students lacked confidence and felt unprepared for the final OSCE](pre-course-osce-confidence-low.md) — related
 - [GPs/FPs in all four countries lacked the knowledge, skills and attitude to optimize therapy decision-making, including confidence with new treatments and insulin therapy](therapy-decision-making-gaps-all-four-countries.md) — related
 - [Only 46% of respondents felt their education prepared them for career writing, and over 60% wanted a course or formal training](minority-feel-prepared-majority-want-formal-writing-training.md) — related
+- [Dental students reported high satisfaction with the prescription application, with page organization drawing the most 'NO' responses](high-satisfaction-dental-prescription-app.md) — related

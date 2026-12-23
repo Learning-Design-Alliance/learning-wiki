@@ -13,7 +13,7 @@ generated:
 # Affect Regulation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 426 claims (290 show a difference, 86 mixed, 50 no difference) · 286 studies (107 associational, 85 causal, 36 review, 21 qualitative, 17 quant-synthesis, 10 design, 10 theoretical), `q1`–`q4` · 69 of 286 report an effect size · 413 claims rest on one study
+> **Evidence** · 430 claims (294 show a difference, 86 mixed, 50 no difference) · 288 studies (107 associational, 87 causal, 36 review, 21 qualitative, 17 quant-synthesis, 10 design, 10 theoretical), `q1`–`q4` · 70 of 288 report an effect size · 417 claims rest on one study
 
 ## Description
 What a learner does with frustration, anxiety and failure while the work is still in front of them. It decides whether a hard check needs a recoverable framing and how failure is surfaced. Anxiety is not only unpleasant — it consumes the same working memory the task needs, so it degrades performance through a mechanism entirely separate from motivation [-M]. Naming an emotion measurably reduces its grip, which is why the strategies here look unexpectedly linguistic.
@@ -484,6 +484,10 @@ What a learner does with frustration, anxiety and failure while the work is stil
 - [VR elicited significantly higher frustration than the physical lab, attributed to navigation challenges and motion discomfort](../claims/vr-higher-frustration-composite-lab.md) [+M] — measured as an outcome of the instruction studied
 - [Test anxiety remained static across time points and did not differ between VR and control groups](../claims/test-anxiety-static-no-vr-effect.md) [-M] — measured as an outcome of the instruction studied
 - [Within the VR group, state and trait anxiety decreased significantly from pre-test to post-test, while the control group showed no significant change](../claims/vr-group-within-group-anxiety-decrease-control-null.md) [+M] — measured as an outcome of the instruction studied
+- [Emotional regulation indicators correlate positively with cognitive function indicators in preschool children (association, not causation)](../claims/emotion-regulation-cognition-correlation-preschoolers.md) [+M] — learners who differ on it differ in outcomes
+- [Interactive multimedia legal publicity improves positive coping strategies more than traditional legal publicity](../claims/multimedia-legal-publicity-improves-positive-coping.md) [+M] — measured as an outcome of the instruction studied
+- [Interactive multimedia legal publicity reduces negative coping strategies more than traditional legal publicity](../claims/multimedia-legal-publicity-reduces-negative-coping.md) [+M] — measured as an outcome of the instruction studied
+- [Positive coping strategies completely mediate the intervention's effect on anxiety reduction](../claims/positive-coping-completely-mediates-anxiety-reduction.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 

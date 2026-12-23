@@ -57,3 +57,4 @@ Cross-sectional survey of 431 dental students (92.1% response rate) at one colle
 - [Students' attitudes towards online learning are negatively correlated with their perceived learning achievement during COVID-19](attitudes-toward-online-learning-negatively-correlated-achievement.md) — related
 - [Negative perceptions of online CBL centered on technology issues, and in one comparison study most facilitators and half of students rated online CBL much worse than in-person](cl-005-online-cbl-negative-perceptions.md) — reports the opposite
 - [FUS teachers reported satisfied implementation of the 40 writing activities despite COVID-19 disruption](fus-teacher-fidelity-satisfaction-covid.md) — related
+- [Dental students reported high satisfaction with the prescription application, with page organization drawing the most 'NO' responses](high-satisfaction-dental-prescription-app.md) — related

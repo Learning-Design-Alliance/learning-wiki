@@ -55,3 +55,4 @@ Within-group repeated measures mixed-model ANOVA in the randomized cohort of 49 
 - [Students show significant short-term knowledge gains in integrated laboratory classes covering liver function tests and adrenal function](ilc-significant-pre-posttest-gains.md) — a narrower finding that bears on this claim
 - [Both groups improved significantly from pretest to posttest, with no significant baseline difference between groups](grs-pretest-no-difference-both-improved.md) — related
 - [Knowledge scores increased significantly from pre- to post-test within each of the three study groups](within-group-knowledge-gains-all-three-groups.md) — possibly the same claim (merge candidate)
+- [A short answer-explanation video significantly increases commercial divers' OSH knowledge scores immediately after viewing (mean correct answers 6.1 to 8.6, p < 0.0001)](correct-response-rate-46-6-to-66-3.md) — related

@@ -57,3 +57,4 @@ MANOVA on the five log variables across four clusters; the article reports "73.2
 - [Cluster analysis identified four medical student subgroups with significantly different final exam scores, ranging from 75.1 to 85.8](four-academic-performance-profiles-medical-students.md) — related
 - [Cluster analysis of lab discourse moves identifies four student discourse styles differing significantly on all five codes with large effects](four-discourse-styles-inquiry-labs.md) — related
 - [K-means clustering yields four imagery-ability profiles that differ significantly in athletic achievement composition](four-cluster-imagery-profiles-achievement.md) — related
+- [Log-derived clustering of AMTES users identifies low- and high-intensity practice patterns differing in practice quantity and quality](amtes-two-practice-intensity-clusters.md) — related

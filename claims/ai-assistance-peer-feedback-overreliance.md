@@ -66,3 +66,4 @@ The review reports, citing Darvishi et al. (2024), a controlled study in which "
 - [Students at all performance levels sought peer feedback on their own, facilitated by prior knowledge of learning objectives, though lower performers preferred tutor feedback](feedback-seeking-objectives-and-tutor-preference.md) — related
 - [Over-reliance on genAI led to false model assumptions, wasted time, and skipped learning of modeling fundamentals](genai-over-reliance-risks-modeling-fundamentals.md) — related
 - [GenAI assistance can create a performance paradox: it helps students perform better while supported, but removing the support significantly lowers their performance](genai-performance-paradox-removing-support-lowers-performance.md) — related
+- [Short-term 'learning by doing' without timely feedback was insufficient to promote significant critical thinking development](learning-by-doing-insufficient-without-feedback.md) — related

@@ -56,4 +56,4 @@ Meta-thematic content analysis of participant views in 8 studies; problem codes 
 - [Resident doctors in child and adolescent psychiatry experienced VR-SIMI as an appropriate method for training non-technical skills during residency](vr-simi-experienced-appropriate-nons-technical-skill-training-residents.md) — related
 - [Reported challenges of applying immersive learning environments include headset discomfort, inadequate tracking, lack of tutorials, inadequate vision, and difficulty handling equipment](ile-review-usability-challenges.md) — related
 - [Uptake of immersive VR training is limited by health-related headset unsuitability while AR achieves full uptake](immersive-vr-uptake-health-limits.md) — related
-- [Later meta-analysis finds small positive effect of headset immersive VR versus non-immersive instruction, moderated by learner level and domain](immersive-vr-small-average-benefit-wu-2020.md) — related
+- Later meta-analysis finds small positive effect of headset immersive VR versus non-immersive instruction, moderated by learner level and domain — related

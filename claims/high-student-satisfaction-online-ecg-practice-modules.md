@@ -55,3 +55,4 @@ End-of-course survey of respondents among the 314 consenting students in the obs
 - [Most students express positive attitudes and willingness toward virtual simulation training, but a substantial minority doubt it can match real clinical practice](student-attitudes-virtual-simulation-survey.md) — related
 - [Teachers evaluated the e-learning resource's utility very positively, with 97% reporting they would recommend it to others](elearning-resource-utility-rated-positively.md) — related
 - [Most students reported benefiting from the strategy and recommended it for future cohorts](students-report-benefit-and-recommend-strategy.md) — related
+- [Students in the SLP cohort reported high engagement and satisfaction, with 79.8% using the platform in every class and 93.3% satisfied or very satisfied](slp-high-engagement-satisfaction-2022-cohort.md) — related

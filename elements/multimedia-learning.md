@@ -13,7 +13,7 @@ generated:
 # Multimedia Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 75 claims (52 for, 23 mixed) · 68 studies (39 causal, 8 review, 6 quant-synthesis, 6 associational, 5 design, 3 qualitative, 1 theoretical), `q1`–`q4` · 16 of 68 report an effect size · 68 claims rest on one study
+> **Evidence** · 76 claims (53 for, 23 mixed) · 69 studies (40 causal, 8 review, 6 quant-synthesis, 6 associational, 5 design, 3 qualitative, 1 theoretical), `q1`–`q4` · 16 of 69 report an effect size · 69 claims rest on one study
 
 ## Description
 Multimedia learning is the element in which learners engage with coordinated combinations of words, visuals, audio, animation, or interactive media. It is useful when multiple representations clarify structure, process, or relationship more effectively than a single mode alone.
@@ -116,6 +116,7 @@ Multimedia learning is the element in which learners engage with coordinated com
 - [Using virtual reality in 6th-grade cell-topic teaching has a significant effect on students' academic achievement, per the authors' conclusion](../claims/vr-cell-topic-significant-achievement-effect.md) [+W] — attached 2026-12-22 from Sarıoğlu et al. (2020), which proposed "Researcher-adapted virtual reality applications for the 6th-grade cell topic".
 - [Focus group participants reported the virtual tour felt game-like and immersive and helped them understand the manufacturing process](../claims/vt-focus-group-motivation-immersion-comprehension.md) [+W] — attached 2026-12-22 from Mónica Hernández-Campos et al. (2023), which proposed "Virtual Tour application of a car-seat assembly line built in Unity 3D".
 - [VR-assisted patient education improved recall of procedure information compared with standard oral education before EGD](../claims/vr-education-egd-recall-improvement.md) [+W] — attached 2026-12-22 from Siripongsaporn Surachet et al. (2024), which proposed "Standalone VR headset patient education program for patients undergoing unsedated EGD".
+- [In one single-group pre-post study with no comparison group, overall EFL writing scores of eighth graders rose significantly from pre-test to post-test after a single 10-minute interactive video session (t(24) = 4.72, p < .001)](../claims/interactive-video-improved-efl-writing-overall-t24.md) [+W] — attached 2026-12-23 from Najla AlNehabi (2026), which proposed "H5P interactive video on 'The Fisherman and the Goldfish' with quizzes, branching scenarios, and adaptive feedback paths".
 
 ## The evidence by question
 

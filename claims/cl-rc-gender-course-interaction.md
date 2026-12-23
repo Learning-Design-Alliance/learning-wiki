@@ -72,3 +72,5 @@ Scheffe post-hoc comparisons on reading-comprehension gains; "female participant
 - [Vocabulary gains differed across course-gender groups, with flipped-course males improving most while within-group gender differences were not significant](cl-voc-gender-course-interaction.md) — related
 - [Flipped BBCALL participants made statistically outstanding progress in reading comprehension compared with non-flipped participants (d = 0.55)](cl-flipped-bbcall-reading-comprehension-outperformance.md) — related
 - [Male and female experimental and control students were homogeneous in reading comprehension before the treatment](pretest-homogeneity-blog-reading-study.md) — related
+- [Male secondary students showed higher critical thinking N-gain than female students in both experimental and control groups](gender-gap-critical-thinking-n-gain.md) — related
+- [Training type interacted with gender on choice reaction time: females in the experimental group improved more than males](gender-moderates-crt-improvement.md) — related

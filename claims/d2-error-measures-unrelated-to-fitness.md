@@ -60,3 +60,4 @@ Correlation analysis of the full sample (Table 2) found the accuracy/consistency
 - [Students with better aerobic fitness present better-processed elements and smaller omission errors, and girls and older students show better cognitive functioning scores](better-fitness-better-attention-scores.md) — reports the opposite
 - [VO2max correlates with D2 attention scores in age-specific patterns, with large positive correlations at age 15](vo2max-d2-age-specific-correlations.md) — reports the opposite
 - [Body fat percentage shows no significant association with performance in any tested cognitive domain or with academic performance](body-fat-no-association-cognitive-academic.md) — related
+- [Life Kinetik training significantly improves attention, concentration, psychomotor speed, and error rates on the d2 test relative to regular physical education](life-kinetik-d2-attention-improvements-mid.md) — related

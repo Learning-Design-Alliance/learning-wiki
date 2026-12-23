@@ -71,3 +71,4 @@ In a 2 x 2 x 2 factorial design with college students solving simultaneous equat
 - [Pretest scores strongly predicted posttest performance and there was no expertise-reversal effect of context](no-expertise-reversal-context.md) — related
 - [In Experiment 1, Algebra I students randomly assigned to worked-example assignments outscored control students on the posttest](worked-examples-classroom-exp1-main-effect.md) — related
 - [Prior knowledge moderates how regulation agency and scaffolding affect comprehension, replicating an expertise reversal pattern](prior-knowledge-moderates-scaffolding-comprehension.md) — related
+- [Worked examples benefit low-prior-knowledge primary students more, supporting the expertise reversal effect](worked-examples-advantage-low-prior-knowledge-students.md) — related

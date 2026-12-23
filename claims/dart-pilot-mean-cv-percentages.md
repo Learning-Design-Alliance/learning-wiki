@@ -49,3 +49,4 @@ Descriptive statistics from the pilot study in which eight faculty raters (media
 - [Dart Tr Iq Is Ratio Lowest Variance](dart-tr-iq-is-ratio-lowest-variance.md)
 - [Dart Transcript Lower Variance Than Video](dart-transcript-lower-variance-than-video.md)
 - [Instructor questions are tallied more consistently than instructor statements or trainee responses with the DART](dart-iq-lower-variance-than-is-tr.md) — a narrower finding that bears on this claim
+- [Mean research-study quality scores rose from 37.15 to 46.92 in the AI-trained group, with dispersion narrowing (CV from 11.79% to 6.97%) and 64.1% of students reaching higher quality rankings](descriptive-gains-eg-means-cv.md) — related

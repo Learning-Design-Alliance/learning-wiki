@@ -55,3 +55,4 @@ Psychometric analysis of the scanned, machine-readable DTI questionnaires from t
 - [The BBKS and its three subscales show satisfactory internal consistency and two-week test-retest stability](bbks-reliability-alpha-icc.md) — related
 - [The MAKQ dimensions show acceptable internal consistency across both studies (alphas 0.77-0.93)](makq-reliability-alphas.md) — related
 - [Curricula with the greatest amount of PBL and practical clinical experience show the highest self-assessed clinical reasoning scores](pbl-and-clinical-experience-amounts-track-dti-scores.md) — related
+- [The CASQ shows acceptable overall reliability and sampling adequacy in this sample, but the Diversity dimension is psychometrically weak and factors overlap](casq-reliability-diversity-dimension-weak.md) — related

@@ -127,3 +127,4 @@ Meta-analysis of questionnaire surveys (yes/no items, pooled as odds ratios) fro
 - [Residents report generally positive perceptions of improved PBL, especially theoretical understanding and clinical skills](resident-positive-perceptions-improved-pbl.md) — a narrower finding that bears on this claim
 - [Mastery-based instruction and a multimodal problem-oriented teaching strategy outperformed standard formats](cognitive-enrichment-pocus-formats-superior.md) — related
 - [Combined holography-CBL teaching outperformed CBL-only teaching on teaching satisfaction, self-directed learning ability, and seven further post-training competency ratings](holography-cbl-higher-satisfaction-self-directed-learning.md) — related
+- [Instructor-rated learning performance differed among the three groups in course engagement, teamwork collaboration, problem-solving ability, and overall performance](mdtbl-instructor-rated-engagement-teamwork-problem-solving-differences.md) — related

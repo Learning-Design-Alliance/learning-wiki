@@ -62,3 +62,4 @@ Paired samples t-test on the control group (n=21); means were 4.56 pre-test and 
 - [S-PBL significantly improved nursing students' critical thinking, while the control group's critical thinking did not change](s-pbl-improves-critical-thinking-nursing.md) — related
 - [Critical thinking scores changed significantly from pre-test to post-test within all three treatment groups (paired t-tests)](paired-t-ct-gains-all-three-groups.md) — related
 - [A 14-week structured critical thinking course raised first-year nursing students' CTDS critical thinking disposition scores relative to a control elective group](ct-course-raises-ctds-nursing-students.md) — related
+- [The AI-assisted experimental group improved significantly from pre-test to post-test on critical thinking dispositions (Wilcoxon p < 0.001)](ai-group-significant-pre-post-gain.md) — related

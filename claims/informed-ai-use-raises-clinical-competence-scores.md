@@ -53,3 +53,4 @@ Quasi-experimental pre-post crossover study of 326 physicians who took a precour
 - [Diagnosis, treatment planning, and patient counseling scores rose from pre-test to post-test after informed AI use, in one uncontrolled pre-post study](ai-informed-gains-across-three-skill-domains.md) — a narrower finding that bears on this claim
 - [Mean clinical decision-making scores increased pre to post in both groups, with the intervention group scoring higher at posttest (52.24 vs 48.09).](atls-simulation-prepost-score-gains-intervention-vs-control.md) — related
 - [Student mean scores and overall passing rates rose from before to after the faculty development intervention in one single-group pre-post study](fdp-associated-student-performance-gains.md) — related
+- [Clinical decision-making accuracy rose more than sevenfold from pre-test to post-test among students, indicating improvement over the intervention period](vpar-pre-post-odds-gain-734.md) — related

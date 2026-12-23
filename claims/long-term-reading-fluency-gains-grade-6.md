@@ -52,3 +52,4 @@ Long-term follow-up of the FR-data subsample of the randomized-controlled trial.
 ## Related Claims
 - [The MSDS structured decoding curriculum produced a small but significant effect on adult learners' pseudoword decoding (WJR Word Attack) relative to control instruction](msds-small-significant-word-attack-effect.md) — related
 - [Reading is the strongest predictor of spelling across all word types, while sublexical knowledge predicts pseudoword spelling only and is negatively associated with irregular word spelling](reading-strongest-predictor-sublexical-pseudoword-only.md) — related
+- [Welsh-language literacy instruction transfers short-term to English word reading at posttest in children with reading difficulties (d = 0.20)](cross-language-transfer-welsh-english-posttest.md) — related

@@ -59,3 +59,4 @@ Logistic regression analysis of the 124 ACLS trainees comparing males with femal
 - [Male UK medical students are more likely to hold leadership roles and deliver oral presentations, but gender differences are absent in publication rates](gender-leadership-presentations-not-publications-uk-medical-students.md) — related
 - [Gender, interest in nursing, satisfaction and learning difficulties were associated with metacognition alongside the intervention](demographic-factors-metacognition-nursing.md) — reports the opposite
 - [In exploratory adjusted analyses, male and non-Kuwaiti PCPs had higher odds of reporting adequate self-perceived knowledge and diagnostic confidence, and males higher treatment confidence](sex-nationality-odds-ipi-knowledge-confidence.md) — related
+- [Male and female students showed no statistically significant difference in diagnostic decision-making accuracy in the VPAR study](no-gender-difference-vpar-accuracy.md) — reports the opposite

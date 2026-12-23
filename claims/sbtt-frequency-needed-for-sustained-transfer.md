@@ -56,3 +56,4 @@ Focus group interview 2 (six months after SBTT). Participants reported mixed tra
 - [Training effects persisted to an extent in clinical practice, with candidates recalling applications of learning months after the course](simulation-sustained-practice-effects.md) — related
 - [Six months after training, 65% of interviewed participants reported implementing EBM skills, with implementation levels varying by subgroup](ebm-skills-implementation-six-months.md) — related
 - [Students reported moderate-to-high transfer of simulation-learned communication skills to clinical practice at 6 months](sp-simulation-skills-transfer-clinical-practice-8-17.md) — related
+- [In the real ED workplace, interprofessional performance scores showed a small but significant rise from pre-test to post-test 10 days to 2 months after ER-VIPE in one single-group pre-post study, with communication showing the greatest gain](er-vipe-ed-workplace-mtpot-gain.md) — related

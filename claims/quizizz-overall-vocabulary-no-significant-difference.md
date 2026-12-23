@@ -54,3 +54,4 @@ Quasi-experimental comparison of 100 first-year Thai EFL undergraduates in exper
 - [Quizizz practice scores correlated significantly and favorably with in-class vocabulary test scores](quizizz-practice-test-score-correlations.md) — related
 - [The review reports that students learning with serious games often perform better on content knowledge assessments than those in traditional settings](serious-games-better-content-knowledge-than-traditional.md) — a broader claim this one bears on
 - [University freshmen learning academic vocabulary via SMS show no significant short-term advantage over freshmen learning the same words with a dictionary](sms-vs-dictionary-no-posttest-difference.md) — related
+- [Using Quizizz did not significantly improve engagement in the translation classroom relative to traditional instruction between groups](quizizz-no-between-group-engagement-effect.md) — related

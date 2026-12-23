@@ -13,7 +13,7 @@ generated:
 # Digital Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 90 claims (52 for, 33 mixed, 5 against) · 73 studies (38 causal, 9 review, 8 quant-synthesis, 6 associational, 5 qualitative, 4 theoretical, 3 design), `q1`–`q4` · 11 of 73 report an effect size · 88 claims rest on one study
+> **Evidence** · 91 claims (53 for, 33 mixed, 5 against) · 74 studies (39 causal, 9 review, 8 quant-synthesis, 6 associational, 5 qualitative, 4 theoretical, 3 design), `q1`–`q4` · 12 of 74 report an effect size · 89 claims rest on one study
 
 ## Description
 Digital learning is the element in which instruction, resources, or interaction are mediated through digital tools, platforms, or networks. It is useful when learners need flexible access, interactive media, or non-linear exploration.
@@ -129,6 +129,7 @@ Digital learning is the element in which instruction, resources, or interaction 
 - [A 7-day Instagram intervention of daily positive messages about aging reduced negative stereotypes towards aging, as measured by lower CENVE scores post-intervention](../claims/instagram-positive-aging-psychoeducation-reduces-cenve.md) [+W] — attached 2026-12-12 from Fuente-Hernández L et al. (2025), which proposed "La Etapa Plateada: a week-long Instagram account posting daily positive messages about aging".
 - [CAI and F2F instruction show no statistically significant difference in knowledge outcomes for learning physical examination (MD = 5.39 favoring CAI, 95% CI: −2.05 to 12.84)](../claims/cai-f2f-no-significant-knowledge-difference-pe.md) [-W] — attached 2026-12-13 from Tomesko Jennifer et al. (2017), which proposed "Systematic review and meta-analysis of CAI versus F2F for teaching physical examination (7 studies, 436 students)".
 - [Using Instagram captions significantly improves vocabulary mastery of grade eight EFL students at SMPN 4 Tanantovea Donggala](../claims/instagram-captions-improve-grade-eight-vocabulary-mastery.md) [+W] — attached 2026-12-22 from Rosdiani et al. (2022), which proposed "Instagram captions as media for teaching English vocabulary"; tests this page's relationship.
+- [The DYKV blended learning group achieved significantly greater improvement in gymnastics floor routine performance than the traditional approach group](../claims/dykv-greater-motor-performance-gains-gymnastics.md) [+M] — attached 2026-12-23 from Ghorbel A et al. (2026), which proposed "Private Facebook group delivering synchronized micro-learning gymnastics reels"; tests this page's relationship.
 
 ## Related Elements
 

@@ -13,7 +13,7 @@ generated:
 # Social Awareness and Relationship Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 370 claims (236 show a difference, 78 mixed, 56 no difference) · 264 studies (110 causal, 53 review, 50 associational, 21 quant-synthesis, 18 qualitative, 7 design, 5 theoretical), `q1`–`q4` · 70 of 264 report an effect size · 361 claims rest on one study
+> **Evidence** · 372 claims (238 show a difference, 78 mixed, 56 no difference) · 265 studies (111 causal, 53 review, 50 associational, 21 quant-synthesis, 18 qualitative, 7 design, 5 theoretical), `q1`–`q4` · 71 of 265 report an effect size · 363 claims rest on one study
 
 ## Description
 Social awareness is the ability to take another person's perspective, read their feelings and understand the social norms of a setting; relationship skills are the ability to make and keep positive relationships, cooperate, communicate clearly and handle conflict. They are usually measured by parent, teacher and self-report rating scales of social-emotional competence, and by self-report scales of empathy and of how well a learner feels they fit in.
@@ -425,6 +425,8 @@ The page overlaps with [emotional intelligence](emotional-intelligence.md), whic
 - [Overall 21st-century skills correlated negatively with clinical decision-making while career awareness, entrepreneurship/innovation, and social responsibility/leadership correlated positively](../claims/m21css-total-negative-career-awareness-positive-correlations-ndmi.md) [+M] — learners who differ on it differ in outcomes
 - [Lack of social interaction and emotional support in digital environments hinders online learning](../claims/socio-communicative-limits-hinder-online-learning.md) [+M] — learners who differ on it differ in outcomes
 - [Self-location, narrative transportation, and emotional engagement sequentially predict affective empathy, with indirect effects of platform and perspective; VR's direct effect on affective empathy is not significant](../claims/sequential-mediation-affective-empathy-vr.md) [~M] — measured as an outcome of the instruction studied
+- [ANCOVA controlling for pretest and age shows service-learning has a modest, domain-specific effect on Civic Action and Interpersonal Skills](../claims/sl-ancova-modest-domain-specific-effect.md) [+W] — measured as an outcome of the instruction studied
+- [Higher education students' interpersonal and problem-solving skills scores rose significantly from pretest to posttest in the experimental group after service-learning, in a within-group pretest–posttest comparison (r = .343)](../claims/sl-improves-interpersonal-problem-solving-skills.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Devereux Student Strengths Assessment (DESSA)** (LeBuffe, Naglieri & Shapiro, 2012): parent or teacher rating of social-emotional competencies, including social awareness and relationship skills, from kindergarten to grade 8, with a short screening form (DESSA-mini).

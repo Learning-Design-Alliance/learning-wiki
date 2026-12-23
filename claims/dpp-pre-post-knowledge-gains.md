@@ -54,3 +54,4 @@ Paired-samples tests of pre- and post-test Java scores in the 48-student evaluat
 - [Structured collaboration did not influence assignment completion time compared to free collaboration](structured-dpp-no-completion-time-effect.md) — related
 - [Both e-lecturing and eHistoLab instruction significantly improved histology knowledge from pre-test to post-test](both-methods-improved-histology-knowledge.md) — related
 - [Physics learning increased significantly within both the control and experimental groups, but normalized learning gains did not differ significantly between groups](learning-gains-both-groups-no-between-group-difference.md) — related
+- [In the LLM-chatbot cohort, both experimental and control groups improved significantly over time, but post-test outcomes did not differ between groups](llm-chatbot-no-posttest-difference-both-groups-improved.md) — related

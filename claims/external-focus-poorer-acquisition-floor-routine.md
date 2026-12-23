@@ -63,3 +63,4 @@ The review reports, citing Lawrence et al. (2011), that in the same trial of 40 
 - [Across the mapped evidence base, external-focus cueing was not associated with a uniform performance or learning advantage in gymnastics skill execution](external-focus-not-uniform-advantage-gymnastics.md) — a broader claim this one bears on
 - [No clear group differences in ring-carrying performance at one-week retention: novice and expert groups were Bayes-equivalent, and the mixed group did not differ from control](no-clear-retention-differences-one-week.md) — related
 - [Cathodal tDCS to M1 during interleaved practice weakens encoding, producing poorer performance across training and at all retention tests](ctdcs-m1-impairs-encoding-during-ip.md) — related
+- [The DYKV blended learning group achieved significantly greater improvement in gymnastics floor routine performance than the traditional approach group](dykv-greater-motor-performance-gains-gymnastics.md) — related

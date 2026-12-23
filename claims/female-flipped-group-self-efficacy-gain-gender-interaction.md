@@ -75,3 +75,4 @@ The same gender subgroup analysis found that male students in the flipped group 
 - [A retracted study examined the effectiveness of using a flipped classroom strategy on academic achievement and self-efficacy among education students of Princess Nourah bint Abdulrahman University](retracted-flipped-classroom-achievement-self-efficacy-study.md) — related
 - [Male residents reported larger hands-on skill self-efficacy gains than female residents across all three stations](gender-difference-se-gains-hands-on-stations.md) — related
 - [Vocabulary gains differed across course-gender groups, with flipped-course males improving most while within-group gender differences were not significant](cl-voc-gender-course-interaction.md) — related
+- [Training type interacted with gender on choice reaction time: females in the experimental group improved more than males](gender-moderates-crt-improvement.md) — related

@@ -117,3 +117,4 @@ Youth focus group accounts in Section II.C; one student said breath to focus hel
 - [Peer mentoring for students with disabilities facilitates transition to higher education by reducing stress and supporting academic and social engagement for mentees](mentoring-transition-benefits-mentees-disabilities.md) — related
 - [Post-intervention qualitative evaluation suggested the intervention promoted social competencies and positive identity, plus anger management, family communication and assertiveness](qualitative-evaluation-sel-positive-effects.md) — related
 - [Students in grades 5-9 reported generally positive experiences with Brain Agents, citing improvements in self-awareness, focus, and emotional regulation](brain-agents-positive-student-experience.md) — related
+- [Qualitative analysis identified improvement of the classroom climate that transferred from Baskin sessions to other disciplines](baskin-climate-transfer-other-subjects.md) — related

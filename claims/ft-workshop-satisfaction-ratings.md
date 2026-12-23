@@ -63,3 +63,4 @@ Post-workshop evaluation surveys from the phase-2 scale-up facilitator training 
 - [Participants rated the MEJC sessions positively, from good to excellent, across eight assessed aspects](mejc-high-satisfaction-ratings.md) — related
 - [Participants rated the virtual workshop series positively, with more than 90% rating organization, presentation and discussion quality, and relevance as Excellent/Good](virtual-rws-positive-participant-feedback.md) — related
 - [Mentors perceived a moderate impact of the training program across thematic areas and overall](mentors-perceived-moderate-training-impact.md) — related
+- [Teachers rated the DilDav program highly on a 13-item satisfaction survey, with an overall mean of 4.33 on a five-point scale](dildav-pilot-satisfaction-survey-4-33.md) — related

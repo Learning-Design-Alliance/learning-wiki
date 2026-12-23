@@ -53,3 +53,4 @@ Narrative synthesis of gut microbiota-related pathways across included studies. 
 - [Sleep quality and Verrucomicrobia are not independently associated with Stroop Word performance](sleep-quality-verrucomicrobia-not-independent-stroop-word.md) — related
 - [Poorer sleep quality is associated with poorer Stroop Word and Color-Word performance in healthy older adults after controlling for hypertension and carbohydrate intake](poorer-sleep-quality-associated-poorer-stroop-word-color-word-performance.md) — related
 - [Higher Verrucomicrobia proportion is associated with better Stroop Word performance after controlling for carbohydrate intake and hypertension](verrucomicrobia-proportion-associated-stroop-word-performance.md) — related
+- [Mechanisms of feedback-enhanced journaling (self-monitoring, self-evaluation, behavioral adjustment) were not directly measured](journaling-feedback-mechanisms-untested.md) — related

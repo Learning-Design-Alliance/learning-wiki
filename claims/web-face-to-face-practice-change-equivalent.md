@@ -47,3 +47,4 @@ Kirkpatrick level 3 outcome measured by self-report (factor scale 0-30, Cronbach
 ## Related Claims
 - [Self-reported practice changes differed in content by delivery mode: Web-based participants most often reported motivational interviewing changes (8/22) while face-to-face participants reported none (0/21)](practice-change-content-differs-by-mode.md) — related
 - [Web-based and face-to-face delivery of a falls-prevention short course produced comparable learning outcomes in an RCT](web-f2f-comparable-learning-outcomes-rct.md) — a broader claim this one bears on
+- [WBVE-delivered TBL produced postclass anesthesia knowledge similar to F2F delivery in a cluster-randomized trial (mean difference 0.88, P=.12)](wbve-tbl-knowledge-equivalent-f2f.md) — related

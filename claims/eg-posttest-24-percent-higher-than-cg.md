@@ -67,3 +67,4 @@ Discussion comparison of average pre-test and post-test scores (Figure 15): the 
 - [Project Ibl Intel Posttest Significant Advantage](project-ibl-intel-posttest-significant-advantage.md)
 - [Post-test scores of the project-based INTe-L experimental group were significantly better than those of the traditionally taught control group in 9th-grade physics](intel-project-posttest-significantly-higher.md) — related
 - [Experimental-group students improved significantly from pretest to follow-up while control-group improvement was not significant](eg-significant-pretest-followup-gain.md) — related
+- [At post-test, Spaced Learning classes significantly outperformed traditionally taught control classes at both grade levels](sl-posttest-outperforms-control-both-grades.md) — related

@@ -65,3 +65,4 @@ Review synthesis of frequency-domain HRV findings; the LF/HF ratio was the most 
 - [Teacher burnout is associated with higher sympathetic and lower parasympathetic activity but not heart rate variability](teacher-burnout-heart-function.md) — related
 - [Heart rate variability indexes (SDNN, RMSSD, LF/HF ratio) showed no statistically significant intra-group or inter-group differences during video learning](hrv-indexes-no-significant-differences.md) — related
 - [An elevated LF/HF ratio between the 5th and 10th minute seemed to be inversely associated with a high hedonic stimulation score after adjusting for video module](lfhf-ratio-inverse-hedonic-stimulation.md) — a narrower finding that bears on this claim
+- [CT produced the largest increases in HRV frequency-domain indices, with all three interventions exceeding control in police cadets](ct-greatest-hrv-frequency-domain-gains.md) — related

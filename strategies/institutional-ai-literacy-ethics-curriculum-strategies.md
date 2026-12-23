@@ -53,6 +53,7 @@ The study proposes institutional responses to generative AI in higher education:
 - [Build ethical AI integration on four coordinated levels: faculty professional development, ethics curricula, clear institutional guidelines, and interdisciplinary updating](four-level-ethical-ai-integration-strategy.md)
 - [Develop student AI literacy and institutional GenAI policies, guidelines and safeguards for responsible integration](genai-literacy-and-institutional-policy-strategy.md)
 - [Higher education institutions should improve curricula to leverage AI benefits, build AI literacy, and foster responsible ChatGPT use](hei-curriculum-ai-literacy-chatgpt.md)
+- [Establish institutional AI governance guidelines and redesign assessments to prioritize critical thinking and oral presentations over the final report](ai-governance-assessment-redesign-strategy.md)
 
 ## Examples
 -

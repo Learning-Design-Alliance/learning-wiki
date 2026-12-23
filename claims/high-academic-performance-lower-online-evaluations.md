@@ -47,3 +47,4 @@ Regression on self-reported academic performance groups in the 99,559-student su
 ## Related Claims
 - [SDL-R shows a consistent performance-linked gradient across perceived class rank and self-reported GPA terciles, most pronounced in planning and implementation](sdlr-performance-linked-gradient-rank-gpa.md) — related
 - [Medical students in higher learning phases give lower evaluations of and express lower satisfaction with online education than students in general education](higher-learning-phase-lower-online-perceptions.md) — related
+- [Students in the top academic ranking quartile show higher anxiety and lower positive coping](top-ranking-students-higher-anxiety-lower-coping.md) — related

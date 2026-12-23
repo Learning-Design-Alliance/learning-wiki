@@ -47,3 +47,4 @@ Correlational analysis of UMI self-perceived MI scores and CGPA entered into SPS
 ## Related Claims
 - [Self-perceived multiple intelligences correlate positively with polytechnic students' CGPA, with correlations the authors describe as significant, positive, moderate or weak](all-mi-types-correlate-with-achievement.md) — a broader claim this one bears on
 - [Polytechnic students' self-perceived intelligence strengths lie in Interpersonal, Visual-Spatial and Verbal-Linguistic intelligences](polytechnic-students-strengths-interpersonal-visual-verbal.md) — related
+- [The Advanced Polytechnic School shows significantly lower self-perceived interpersonal competence after the intervention](polytechnic-school-interpersonal-decline.md) — related

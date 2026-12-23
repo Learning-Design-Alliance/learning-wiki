@@ -54,3 +54,4 @@ Preliminary t-tests and Pearson correlations between sociodemographic variables 
 - [Six SCL-90 factors show dose-dependent relationships with poor academic performance in female students only](scl90-dose-response-females-six-factors.md) — related
 - [Overall SCL-90 positive rate was 41.2%, with female students showing higher positive rates for depression and males higher for paranoid ideation and psychoticism](scl90-positive-rate-gender-differences.md) — related
 - [Demographic factors relate to SWB and outcomes: female gender and native residency associate with higher SWB, advancing semester with lower SWB](demographics-swb-gender-semester-residency.md) — related
+- [Intervention effects did not differ significantly by gender or urban–rural residence](legal-publicity-effects-no-demographic-moderation.md) — related

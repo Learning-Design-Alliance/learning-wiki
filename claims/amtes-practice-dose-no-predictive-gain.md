@@ -52,3 +52,4 @@ Null result from the same repeated 5-fold cross-validation analysis (n=471). The
 - [Adding the AMTES platform score to two prior physical-examination course scores increases cross-validated prediction of OSCE scores (ΔR2=0.096)](amtes-incremental-prediction-prior-exams.md) — related
 - [Adding Casper to GPA improves prediction of OSCE and fieldwork performance over GPA alone (change in R2 = 3.2%) in one occupational therapy cohort](casper-incremental-validity-over-gpa-osce-fieldwork.md) — related
 - [Both admission tests show substantial incremental validity over high-school GPA for predicting preclinical performance, whereas GPA adds little beyond admission test scores](admission-tests-incremental-validity-over-gpa.md) — related
+- [High-intensity AMTES practice did not yield a statistically significant advantage in final examination scores or excellence rate over low-intensity practice](high-intensity-practice-no-significant-gain.md) — related

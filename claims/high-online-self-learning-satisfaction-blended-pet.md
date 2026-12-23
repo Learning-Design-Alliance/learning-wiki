@@ -71,3 +71,4 @@ Descriptive analysis of the 10-item survey (Cronbach's alpha = .914, KMO = .846)
 - [Students valued combining digital and conventional resources, with 19 of 21 strongly agreeing the combination enriched their learning experience](digital-conventional-resource-combination-valued.md) — related
 - [Participants rated the educational materials favorably, with about a third reporting the information was confusing](participant-feedback-material-ratings.md) — related
 - [Instructors’ checking of automated feedback is suggestively linked to higher student assignment completion and course satisfaction](automated-feedback-student-completion-satisfaction.md) — related
+- [Students in the SLP cohort reported high engagement and satisfaction, with 79.8% using the platform in every class and 93.3% satisfied or very satisfied](slp-high-engagement-satisfaction-2022-cohort.md) — related

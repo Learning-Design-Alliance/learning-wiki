@@ -13,7 +13,7 @@ generated:
 # Academic Self-Concept
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 270 claims (186 show a difference, 59 mixed, 25 no difference) · 138 studies (69 associational, 39 causal, 15 review, 8 quant-synthesis, 3 qualitative, 3 design, 1 theoretical), `q1`–`q4` · 36 of 138 report an effect size · 267 claims rest on one study
+> **Evidence** · 271 claims (186 show a difference, 59 mixed, 26 no difference) · 139 studies (69 associational, 40 causal, 15 review, 8 quant-synthesis, 3 qualitative, 3 design, 1 theoretical), `q1`–`q4` · 36 of 139 report an effect size · 268 claims rest on one study
 
 ## Description
 Academic self-concept is a learner's self-perception of ability in a domain ("I am good at maths"). It is domain-specific: mathematics self-concept and verbal self-concept are only weakly related, because learners compare their own subjects with one another as well as with other learners (the internal/external frame of reference model). It is formed partly by comparison with classmates, so the same learner may report a lower self-concept in a high-achieving class (the big-fish-little-pond effect). Self-concept and achievement affect each other over time. It is related to but distinct from [self-efficacy](self-efficacy.md), which is confidence about succeeding at specific tasks.
@@ -308,6 +308,7 @@ Academic self-concept is a learner's self-perception of ability in a domain ("I 
 - [Negative effects of school-average achievement on math self-concept (BFLPE)](../claims/bflpe-school-average-achievement-negative-msc.md) [+M] — measured as an outcome of the instruction studied
 - [Reciprocal effects between math self-concept and math achievement over five secondary school years (REM)](../claims/reciprocal-effects-msc-achievement-german-secondary.md) [+M] — learners who differ on it differ in outcomes
 - [Students perceive themselves as similar to their slightly more capable comparison targets, evidencing cognitive upward assimilation](../claims/perceived-similarity-upward-targets.md) [+M] — measured as an outcome of the instruction studied
+- [AMPPS-1:1 participants showed minimal change in math self-concept from pre-baseline to post-intervention](../claims/ampps-11-math-self-concept-unchanged.md) [-M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

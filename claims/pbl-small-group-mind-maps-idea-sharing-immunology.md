@@ -51,3 +51,5 @@ Structured feedback survey of the PBL–scaffolding intervention in the Immunity
 - [Interns highly accepted the formative OSCE, with 97% agreeing it was valuable and 94% agreeing it should continue](osce-high-acceptance-interns-valuable-continue.md) — related
 - [Supplementary questionnaire responses from the experimental group indicate perceived gains in learning experience, problem-solving, cooperation, communication, and commitment](boppps-rain-classroom-supplementary-questionnaire-perceptions.md) — related
 - [Most ANZMSC participants rated the course materials as valuable for their learning, with 64.3% strongly agreeing and 30.8% agreeing.](anzmsc-course-materials-rated-valuable.md) — related
+- [F2F delivery rated significantly higher on interaction-related satisfaction items: encouraging class discussion and inviting the sharing of ideas](f2f-higher-discussion-and-idea-sharing-satisfaction.md) — related
+- [Students rated the MCQ-generation activity positively, with about 87% reporting enhanced understanding of dental materials concepts](student-mcq-generation-positive-feedback.md) — related

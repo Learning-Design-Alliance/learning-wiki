@@ -69,3 +69,4 @@ Multivariate linear regression on the matched sample (n=80) adjusting for baseli
 - [Training frequency was positively associated with SEGUE score improvement (r = 0.41, P = 0.012)](vsp-training-frequency-correlates-with-score-gain.md) — related
 - [The flipped classroom score advantage remained significant after adjusting for baseline covariates, and gender was independently associated with examination scores](mooc-flipped-adjusted-score-advantage.md) — related
 - [The association between the humanism-centered approach and higher humanistic competence remains significant after adjustment for baseline characteristics](adjusted-regression-humanism-hpas-hsp.md) — related
+- [In multivariable regression, group membership remained a significant positive predictor of post-test scores on five of six outcomes after demographic covariates](regression-confirms-group-predictor.md) — related

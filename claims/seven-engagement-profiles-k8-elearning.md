@@ -75,3 +75,4 @@ Observational log analysis of anonymized activity data from 67,686 students in 2
 - [Latent representations cluster into interpretable behavior types at question level, with less distinguishable task-switching clusters at student level](process-bert-representations-cluster-behavior-types.md) — related
 - [Unsupervised clustering of grading data shows Classical Mechanics problems are graded differently from other physics topics](clustering-classical-mechanics-graded-differently.md) — related
 - [K-means clustering of platform-recorded learning behavior data classified students into comprehensive, interactive, and passive types with distinct behavior profiles](kmeans-three-learning-behavior-types.md) — related
+- [Log-derived clustering of AMTES users identifies low- and high-intensity practice patterns differing in practice quantity and quality](amtes-two-practice-intensity-clusters.md) — related

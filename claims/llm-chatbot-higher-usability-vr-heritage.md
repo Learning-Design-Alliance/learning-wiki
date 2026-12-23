@@ -49,3 +49,4 @@ Between-subjects user study with 36 participants randomly assigned to ChatGPT (n
 - [Users rate chatbots easy to use with clear, relevant, largely accurate responses, but the intrusive pop-up design is the largest annoyance](chatbot-ux-clear-relevant-popup-annoyance.md) — related
 - [Students rate the AISP chatbot highly usable, with robotic conversational style the most common concern](aisp-cortex-usability-cuq-findings.md) — related
 - [Students rated the chatbot highly for cultural content learning, engagement and usability, but only 48% were positive about using it for foreign-language learning](chatbot-learner-experience-ratings.md) — related
+- [LLM-chatbot students reported higher engagement and conversational satisfaction but judged the system more critically on usability than decision-tree-chatbot students](llm-chatbot-engagement-critical-usability.md) — reports the opposite

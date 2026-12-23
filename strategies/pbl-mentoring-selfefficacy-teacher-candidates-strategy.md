@@ -48,6 +48,7 @@ Based on the finding that deep approaches and strong support profiles accompany 
 - [University strategy of mentoring, training, and trial online exams to enrich the e-learning environment and foster engagement](elearning-training-mentoring-implications.md)
 - [Treat noncognitive domains (self-efficacy, personality, behavior problems) as plausible candidates for intervention to support educational achievement](noncognitive-domains-intervention-candidates.md)
 - [Implement self-efficacy-enhancing interventions and avoidance-reduction discussions to support high school achievement](self-efficacy-enhancing-interventions-strategy.md)
+- [Institutionalize weekly curricular inclusive-sport hours, teacher training modules and territorial school networks for Baskin](institutionalize-baskin-curriculum-networks-strategy.md)
 
 ## Examples
 -

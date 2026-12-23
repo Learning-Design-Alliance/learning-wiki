@@ -18,7 +18,7 @@ sources:
 # Vygotsky's sociocultural theory: development is historically situated, culturally determined, and proceeds through internalization of social interaction
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 5 claims (5 for) · 5 studies (2 causal, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q3` · 1 of 5 report an effect size · 5 claims rest on one study
+> **Evidence** · 6 claims (6 for) · 6 studies (3 causal, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q3` · 1 of 6 report an effect size · 6 claims rest on one study
 
 ## Description
 The article presents Vygotsky's core theoretical position: unlike Piaget's focus on biological and structural development, Vygotsky "stressed the contribution of culture, social interaction and the historical dimension of mental development" (Ivic 2000, as cited). The article explains that because children learn mainly through interactions with people in their immediate social world, everything they learn is colored by the expectations and norms of their social and cultural contexts. Development proceeds through internalization of social interactions, with language as the fundamental medium.
@@ -45,6 +45,7 @@ The article presents Vygotsky's core theoretical position: unlike Piaget's focus
 - [Students' appropriation of class interaction practices was mediated by prior sociohistorical educational experiences](../claims/prior-practices-mediate-class-interaction-appropriation.md) [+W]
 - [Grade-7 students taught algebra through Vygotsky's social constructivist approach achieved statistically significantly better posttest outcomes than students taught through traditional one-way teaching](../claims/social-constructivist-algebra-posttest-significant.md) [+W] — attached 2026-11-01 from Bhutto Muhammad Ilyas et al. (2013), which proposed "Vygotsky's social constructivist learning theory with three phases of learning".
 - [Culturally familiar mathematics word problems produce significantly higher problem-solving accuracy than culturally unfamiliar problems in multilingual Ghanaian classrooms](../claims/culturally-familiar-word-problems-higher-math-performance.md) [+W] — attached 2026-12-12 from Simon Ntumi et al. (2026), which proposed "Dual theoretical lens: Vygotsky's Sociocultural Theory and Self-Determination Theory explain cognitive and affective benefits of culturally responsive assessment"; tests this page's relationship.
+- [During cooperative invented spelling sessions, teacher open questions and scaffolding turned spelling into a shared problem-solving task in which children with varying knowledge levels helped each other](../claims/open-question-scaffolding-shared-problem-solving.md) [+W] — attached 2026-12-23 from Liliana Salvador et al. (2026), which proposed "Socioconstructivist model of teacher-mediated cooperative invented spelling as a pathway to the alphabetic code".
 
 ## Related Theories
 

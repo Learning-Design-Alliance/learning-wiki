@@ -51,6 +51,7 @@ The protocol's implementation recipe has regular PE teachers facilitate the inte
 - [Implement Reading Edge with two days of initial teacher training plus monthly in-class coaching and peer support structures](reading-edge-training-coaching-rollout.md)
 - [Provide comprehensive professional development and ongoing coaching when implementing a structured literacy program](spellread-professional-development-support.md)
 - [Extend TPSR implementation to a full school year with early teacher training to stabilise behavioural gains](full-year-tpsr-implementation-strategy.md)
+- [Use a three-phase peer-led delivery model: teacher professional development, teacher-led Leader lessons, then Leader-led Peer sessions](three-phase-peer-leader-delivery-strategy.md)
 
 ## Examples
 -

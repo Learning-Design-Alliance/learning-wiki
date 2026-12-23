@@ -56,3 +56,4 @@ The article cites the expertise reversal effect (Kalyuga, 2007) as background fo
 - [Instructional support that reduces extraneous load for novices can increase extraneous load for more proficient learners (expertise reversal effect), so support should fade gradually](expertise-reversal-support-should-fade.md) — a narrower finding that bears on this claim
 - [The review reports that worked examples benefit inexperienced learners but become redundant with increased experience, when problem solving proves superior](expertise-reversal-worked-examples-review.md) — a narrower finding that bears on this claim
 - [Worked-example guidance becomes less effective as learner expertise increases.](worked-examples-less-effective-with-expertise.md) — related
+- [Worked examples benefit low-prior-knowledge primary students more, supporting the expertise reversal effect](worked-examples-advantage-low-prior-knowledge-students.md) — a narrower finding that bears on this claim

@@ -61,3 +61,4 @@ In the same randomized trial, 81% of participants (n=138) completed both tests, 
 - [PB-ARS shows no statistically significant effect on long-term (10-week) retention of orthodontic knowledge](pb-ars-no-significant-long-term-retention.md) — related
 - [No statistically significant differences between the four teaching methods at the five-to-seven-week long-term memory test](no-long-term-memory-differences-four-methods.md) — related
 - [Knowledge/retention outcomes favored AI-enhanced virtual patients in all studies measuring them (3/3), though based on few studies](ai-vp-knowledge-retention-favor-ai.md) — reports the opposite
+- [AI-enhanced videos produced significantly higher short-term knowledge acquisition than standard faculty-recorded videos (7.3 percentage points, d = 0.76)](ai-enhanced-videos-higher-knowledge-acquisition.md) — related

@@ -89,3 +89,4 @@ Safety outcome from the feasibility study (n = 32), with SSQ administered before
 - [Immersive VR is highly feasible for young adults with Down syndrome, with mild and short-lived cybersickness](vr-feasibility-down-syndrome-mild-cybersickness.md) — related
 - [VR sickness symptoms at a 'significant' level (SSQ total score 11.43) occur after VR/MR paramedic team training](vr-sickness-significant-ssq-paramedic-training.md) — reports the opposite
 - [VR interventions showed a favourable safety profile with only three mild motion sickness cases among 388 CRC participants](vr-safety-favorable-crc-review.md) — related
+- [Heart rate decreased across the 20-minute VR learning session while blood pressure remained stable, indicating the session was well tolerated](hr-decreased-stable-bp-vr-session.md) — related

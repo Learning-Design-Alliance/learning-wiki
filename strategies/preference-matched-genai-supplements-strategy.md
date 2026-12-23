@@ -53,6 +53,7 @@ The article's third contribution is a design guideline for AI-driven educational
 - [Customizing Display of Information](customizing_display_of_information.md)
 - [Customizable Display of Information](customizable_display_of_information.md)
 - [Include relevant textbook-based visuals alongside textual explanations in conversational AI for visually rich STEM domains](textbook-visuals-alongside-text-in-stem-conversational-ai.md)
+- [Use AI to tailor microlearning content to individual learning styles and knowledge gaps](strategy-ai-tailored-microlearning-content.md)
 
 ## Examples
 -

@@ -52,3 +52,4 @@ Descriptive N-gain analysis (Table 4): experimental I gained 56% (problem-solvin
 - [Within the PBL-with-simulation group, gains varied by indicator: generation of alternatives (83%) and fluency (63%) improved most, while solution implementation/verification and elaboration improved least (39% each)](pbl-simulation-indicator-level-n-gain-variation.md) — related
 - [PBL combined with computer simulation significantly improves students’ creative thinking skills compared with PBL only and conventional instruction](pbl-simulation-improves-creative-thinking-physics.md) — related
 - [Post-hoc comparisons show the PBL-with-simulation group outperformed both the PBL-only and conventional groups on posttest scores](pbl-simulation-posthoc-outperformed-both-groups.md) — related
+- [Five competencies showed large effects and four medium effects by conventional benchmarks after the simulated-patient program](large-medium-effect-sizes-competencies.md) — related

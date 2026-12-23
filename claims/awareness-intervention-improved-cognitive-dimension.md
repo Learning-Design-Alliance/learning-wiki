@@ -1,0 +1,49 @@
+---
+type: claim
+title: "A 10-hour disability awareness intervention significantly improved primary pupils' cognitive dimension of attitudes (r = .31)"
+description: "A 10-hour disability awareness intervention significantly improved primary pupils' cognitive dimension of attitudes (r = .31)"
+id: awareness-intervention-improved-cognitive-dimension
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-23
+evidence_strength: moderate
+newest_evidence: 2026
+sources:
+  - id: uria-olaizola-n-2026
+    title: Uria-Olaizola N 2026
+    q: 2
+    i: 2
+    kind: causal
+    rigour: 1
+---
+
+# A 10-hour disability awareness intervention significantly improved primary pupils' cognitive dimension of attitudes (r = .31)
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i2` Post-intervention cognitive dimension scores were significantly higher than pre-test scores, with a moderate effect size. [→ Uria-Olaizola N 2026](#uria-olaizola-n-2026)
+
+## Evidence
+
+### Uria-Olaizola N 2026
+
+Uria-Olaizola N, Yurrebaso Atutxa G and León-Guereño P (2026) Raising awareness about people with disabilities among primary school pupils: impact of an educational intervention. Front. Educ. 11:1765627. https://doi.org/10.3389/feduc.2026.1765627
+
+`q2 · i2` · `causal · r1`
+
+Quasi-experimental pre–post study (no control group) of 287 pupils in Years 4–6 from six Basque schools, analysed with the Wilcoxon signed-rank test. The article reports "a moderate effect size (r = .31)" for the cognitive gain from pre-test 3.61 to post-test 3.81.
+
+> "Post-test scores were considerably higher than pre-test scores (pre-test mean = 3.61; post-test mean = 3.81; W = 9,539, p < .001), with a moderate effect size (r = .31)"
+
+## Discussion
+
+
+## Related Claims
+- [The intervention produced a statistically significant but small increase in overall disability awareness (r = .19)](awareness-intervention-small-overall-gain.md) — related
+- [The intervention did not significantly change the affective dimension of attitudes toward disability](awareness-intervention-no-affective-change.md) — related
+- [The intervention did not significantly change the behavioural dimension of attitudes, with scores slightly decreasing](awareness-intervention-no-behavioural-change.md) — related
+- [Only children scored higher than pupils with siblings in the behavioural dimension after the intervention, interpreted cautiously](only-children-higher-behavioural-awareness.md) — related

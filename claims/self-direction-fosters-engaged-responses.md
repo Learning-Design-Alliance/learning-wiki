@@ -50,3 +50,4 @@ Qualitative finding from reflexive thematic analysis of evaluator open-ended fee
 - [Students remained cautious about relying on GenAI throughout the creative process, citing imperfect outputs and perceived loss of ownership](student-cautions-genai-ownership-and-output-quality.md) — related
 - [Positive LLM tutor perceptions do not necessarily translate to learning gains, creating an over-reliance risk](llm-scaffolding-over-reliance-paradox.md) — related
 - [Adult learners expect AI to foster involvement by sparking questions, tapping interests, and providing continuous feedback and effort acknowledgment](ai-fosters-adult-learner-involvement.md) — related
+- [Students reported three mechanisms by which AI-supported feedback fostered critical thinking: cognitive participatory evaluation, feedback-driven reflection, and scaffolded analytical reasoning](ai-feedback-mechanisms-three-themes.md) — related

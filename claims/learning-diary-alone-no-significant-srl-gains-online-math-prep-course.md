@@ -107,3 +107,5 @@ Planned pre-to-post gain contrasts in the randomized four-group trial: "Groups C
 - [The increase in self-regulation after online learning is not statistically significant](online-learning-self-regulation-non-significant-increase.md) — related
 - [SRL competency improved more in the textbook group than in the AR group after a four-week SRL-based anatomy intervention](srl-competency-textbook-beats-ar-pilot-rct.md) — related
 - [Metacognitive instruction improved performance on a novel self-guided learning activity (preparation for future learning)](metacognitive-instruction-preparation-future-learning.md) — related
+- [Feedback-enhanced reflective journaling produced higher post-test perceived performance beliefs than journaling alone](feedback-enhanced-journaling-perceived-performance-taekwondo.md) — related
+- [Feedback-enhanced reflective journaling produced higher post-test self-regulation than reflective journaling alone among Taekwondo athletes](feedback-enhanced-journaling-self-regulation-taekwondo.md) — related

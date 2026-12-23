@@ -72,3 +72,4 @@ Mini-CEX assessment after eight subspecialty rotations in the randomized trial. 
 - [The ADDIE-based flipped classroom group outperformed the traditional-teaching group on all seven Mini-CEX clinical competence domains](addie-flipped-classroom-mini-cex-all-domains-neurology-residents.md) — related
 - [The experimental group earned significantly higher grades in all four clinical skills tested in the OSCE than the control group](formative-assessment-osce-score-advantage.md) — related
 - [AI-enabled mentor-supervised case-based teaching is associated with a higher composite end-of-rotation assessment score than lecture-based learning in neurosurgery residency training](ai-collaborative-teaching-adjusted-composite-association.md) — related
+- [I3E intervention improves comprehensive clinical assessment and theoretical examination scores](i3e-intervention-improves-clinical-performance-and-theoretical-scores.md) — related

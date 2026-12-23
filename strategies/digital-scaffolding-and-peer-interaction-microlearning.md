@@ -49,6 +49,7 @@ Based on the age-group difference and the reported lack of peer interaction, the
 - [Prepare and test technology before launch, scaffold the learning curve, and leverage tech-savvy students as peer resources](prepare-test-technology-before-launch-scaffold.md)
 - [Enhance digital training platforms with interactivity, supervision, and expanded content coverage](optimize-digital-platforms-engagement-supervision-content.md)
 - [Improve AI-assisted microlearning tools with transparency, instructor review, and navigation and note-taking features](reelsed-design-improvement-strategies.md)
+- [Adopt microlearning-based training to support digital skill acquisition and learner autonomy in higher education](adopt-microlearning-training-digital-skills-higher-education.md)
 
 ## Examples
 -

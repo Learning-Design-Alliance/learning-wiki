@@ -57,3 +57,4 @@ Interaction-test analysis (Multimedia Appendix 4) of the matched GM-ITE 2022 coh
 - [Subgroup analysis finds no interaction between intervention and subgroup, though benefit appears uneven across sex and handedness](sa-training-subgroup-no-interaction.md) — related
 - [Baseline communication ratings did not differ significantly by PGY level or gender](no-baseline-communication-difference-pgy-gender.md) — related
 - [No significant difference in DBS knowledge scores by resident sex or age](no-sex-age-difference-dbs-knowledge.md) — related
+- [Educational benefits of AI-enhanced videos held across training levels, with no significant interaction between video condition and training level](ai-enhanced-benefits-consistent-across-training-levels.md) — reports the opposite

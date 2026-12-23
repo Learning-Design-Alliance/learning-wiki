@@ -111,3 +111,4 @@ Post-test between-group comparisons in the same study no longer showed the large
 - [Twelve weeks of pom cheerleading training improves preschool children's speed and agility more than routine exercise](pom-cheerleading-improves-speed-agility-preschool.md) — related
 - [Wearable IoT device use showed minimal effects on explosive leg strength and small effects on upper-body and core strength measures in college freshmen](wearable-iot-strength-measures-minimal-effects.md) — related
 - [Eduball and traditional PE produced comparable gains in cardiorespiratory endurance and agility, with no post-test between-group differences](no-between-group-difference-shuttle-run-eduball.md) — related
+- [An 11-week '11 for Health' football program produced greater baseline-adjusted gains than standard physical education in balance, jump, and agility among Turkish fifth-graders](11-for-health-physical-performance-gains-turkish-children.md) — reports the opposite

@@ -58,6 +58,7 @@ This strategy packages the eight best practices Digital Promise identified for d
 - [Distinguish academic AIED from the commercial sector and develop ways to hold the sector to account](distinguish-academic-aied-from-commercial-sector.md)
 - [Engage both data professionals and teaching professionals, and involve students, in LA data use](engage-data-and-teaching-professionals-involve-students.md)
 - [Educators can adopt MITE incrementally, starting with an independent TPACK-informed Phase 1 investigation before any technical development](mite-incremental-adoption-phase1-first.md)
+- [Teacher recommendations for scaling AI-mediated cultural storytelling: experiment time, shared prompt banks, data guidelines, and incremental start](ai-sbl-teacher-recommendations-strategy.md)
 
 ## Examples
 -

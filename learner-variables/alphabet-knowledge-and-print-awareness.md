@@ -13,7 +13,7 @@ generated:
 # Alphabet Knowledge and Print Awareness
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 101 claims (56 show a difference, 20 mixed, 25 no difference) · 62 studies (40 causal, 10 quant-synthesis, 7 associational, 3 review, 1 qualitative, 1 design), `q1`–`q4` · 31 of 62 report an effect size · 98 claims rest on one study
+> **Evidence** · 102 claims (57 show a difference, 20 mixed, 25 no difference) · 63 studies (41 causal, 10 quant-synthesis, 7 associational, 3 review, 1 qualitative, 1 design), `q1`–`q4` · 31 of 63 report an effect size · 99 claims rest on one study
 
 ## Description
 Alphabet knowledge is knowing the names, written forms and sounds of letters, including letter combinations that represent a single sound. Print awareness is the understanding that print carries meaning and has different functions, and of how it works on the page (that text is read in a set direction, that words are separated by spaces, and so on), something experienced readers forget they had to learn. Both are measured in early childhood: alphabet knowledge by asking children to name and sound out randomly ordered upper- and lower-case letters, print awareness by informal assessments in which a child handles a book.
@@ -142,6 +142,7 @@ Both factors come from the LVN's PK-3 literacy area. They lead into [phonologica
 - [REDI significantly improved children's vocabulary, phonological awareness (blending and elision), and print knowledge showed a non-significant trend, but no effects emerged on grammatical understanding or sentence imitation](../claims/redi-language-emergent-literacy-gains.md) [~W] — measured as an outcome of the instruction studied
 - [Improvements in task orientation partially mediate REDI intervention effects on phonological sensitivity, print knowledge, and observer-rated social competence and aggression](../claims/task-orientation-mediation.md) [+W] — measured as an outcome of the instruction studied
 - [L1 orthographic, phonological, and morphological awareness each significantly predict the corresponding L2 skill (construct-level transfer facilitation), with PA showing the largest path coefficient](../claims/construct-level-transfer-metalinguistic-awareness.md) [+M] — learners who differ on it differ in outcomes
+- [Preschool children used letters from their own names and significant others' names as anchors for analogical reasoning about spelling within peer discussion](../claims/name-letters-anchor-spelling-analogies.md) [+W] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Concepts About Print (CAP)** (Clay, 2000): informal assessment of print awareness for kindergarten and first-grade children.

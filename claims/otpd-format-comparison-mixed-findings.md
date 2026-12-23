@@ -53,3 +53,4 @@ Synthesis of comparative studies (n = 11) examining multiple delivery modalities
 - [Studies of OTPD report positive effects on students' learning performance, and no study reported lower effectiveness, lack of effects, or negative influences on student learning](otpd-student-learning-outcomes-positive.md) — reports the opposite
 - [A single oTPD course can influence teacher knowledge but is unlikely to have a strong impact on student outcomes](single-otpd-course-teacher-knowledge-limited-student-impact.md) — related
 - [Course format and major field of study can have an impact on the development of pre-service teachers' professional knowledge](course-format-and-major-impact-ck-development.md) — related
+- [F2F delivery rated significantly higher on clear explanations, well-prepared materials, teaching methods, content coverage, and other satisfaction items](f2f-higher-explanations-materials-teaching-methods-satisfaction.md) — related

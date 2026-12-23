@@ -69,3 +69,4 @@ Within-group comparison in the unpretested Intervention Group Two: posttest 24.4
 - [FC through NPE did not improve patient safety knowledge retention relative to conventional teaching over 2 months](fcnpe-no-retention-advantage.md) — related
 - [The study could not determine whether integrated FC through NPE outperforms flipped classroom or near-peer education alone](integration-vs-components-untested.md) — related
 - [Unpretested groups showed no significant difference between their own post-test and retention test scores](7e-unpretested-posttest-retention-stability.md) — related
+- [Precourse assessment introduced no pretest sensitization effects in the Solomon 4-group design](no-pretest-sensitization-solomon-design.md) — reports the opposite

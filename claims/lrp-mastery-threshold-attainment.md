@@ -47,3 +47,4 @@ Descriptive mastery analysis of the pilot cohort (n=24) against a strict 100% OS
 ## Related Claims
 - [All four OSCE clinical domains showed statistically significant pre–post improvements (p<0.001) after LRP training](lrp-osce-four-domain-gains.md) — related
 - [Midwives' antenatal PPFP/PPIUD counseling skill improved during follow-up while doctors' declined slightly](midwives-antenatal-counseling-skill-gain.md) — related
+- [Postnatal skill performance favored the intervention group step-by-step, including hand warming, breastfeeding position and hold, and cloth-diaper preparation](ptm-skill-steps-favor-intervention.md) — related

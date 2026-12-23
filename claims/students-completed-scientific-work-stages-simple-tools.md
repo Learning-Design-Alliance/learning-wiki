@@ -66,3 +66,4 @@ At the conclusion stage, students communicated outcomes through scientific work 
 - [Creative problem-solving learning through open-ended experiments improved vocational students' understanding of separation of mixtures more than conventional learning](cps-open-ended-experiment-improved-understanding.md) — related
 - [More experimental-class students reached the very good category for scientific work (72%) than control-class students (53%)](scientific-work-very-good-72-versus-53.md) — related
 - [Students in the Maker Lab completed two successive open-inquiry projects under pandemic restrictions, with the second round observed to run more smoothly than the first](maker-lab-two-round-projects-second-round-smoother.md) — related
+- [The strongest digital-competence effects appeared in students' ability to independently and purposefully use digital tools within collaborative scientific inquiry](strongest-effects-independent-purposeful-digital-tool-use.md) — related

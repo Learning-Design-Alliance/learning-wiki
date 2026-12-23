@@ -54,3 +54,4 @@ Mixed-model ANOVA on d2 Test of Attention scores in the quasi-experimental study
 - [Both experimental and control groups improved on D2 attention performance over time, with the greater gain in the experimental group once pretest levels were controlled](both-groups-improved-d2-gain-greater-experimental.md) — related
 - [A 10-week fancy rope-skipping intervention improved total KTK motor coordination in children aged 7–9 years compared with a control group](rope-skipping-improves-ktk-total-coordination.md) — related
 - [Concentration task performance improved after acute coordinative exercise relative to a normal sports lesson](coordinative-exercises-attention-advantage.md) — related
+- [Life Kinetik training significantly improves attention, concentration, psychomotor speed, and error rates on the d2 test relative to regular physical education](life-kinetik-d2-attention-improvements-mid.md) — related

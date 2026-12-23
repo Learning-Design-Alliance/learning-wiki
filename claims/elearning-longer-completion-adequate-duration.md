@@ -72,3 +72,4 @@ Same trial's secondary outcome: quiz completion time (median 38 vs 35 minutes in
 - [Video training consumed roughly one-third of the time of instructor-led training in this trial](video-training-one-third-time-instructor.md) — related
 - [Tailored-group students needed less working time on longer bonus exercises than the untailored group, though not significantly](tailored-bonus-exercise-working-time-tendency.md) — related
 - [Intervention students spent longer completing the Phase 2 tutorial and quiz than control students](3d-ear-model-group-spent-more-time-on-tutorial.md) — related
+- [Students with non-immersive videos spent significantly longer viewing the material than students with immersive videos (142.27 vs 47.63 minutes)](non-immersive-longer-viewing-time.md) — related

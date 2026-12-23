@@ -51,3 +51,4 @@ Satisfaction measured on day 10 with a 10-item Likert questionnaire (Cronbach's 
 - [Course satisfaction for the hybrid genomics series was comparable to or above school-wide averages, with the fundamentals course rated lowest](hybrid-genomics-course-satisfaction-comparable-to-school-average.md) — related
 - [VSP trainees report higher training satisfaction than academic-study controls](vsp-higher-training-satisfaction.md) — related
 - [Students reported high satisfaction with the simulated-patient bad-news training, rating feedback from simulated patients 4.88 ± 0.50](students-high-satisfaction-spikes-bad-news-training.md) — related
+- [Participants reported high satisfaction with and perceived effectiveness of the outcome-based training curriculum](high-learner-satisfaction-outcome-based-curriculum.md) — related

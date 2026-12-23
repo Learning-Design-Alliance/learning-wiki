@@ -51,3 +51,4 @@ Simple effects tests on video-coded cooperation strategies in role-playing games
 - [A 12-week cooperative constructive play intervention based on Anji Play significantly improves cooperation scores of 5–6-year-old children in a truck racing task, with a significant time × group interaction](ccp-improves-cooperation-truck-racing.md) — related
 - [Multisport enriched PE improves peer-rated prosocial behavior (cooperation and empathy) relative to traditional PE in fifth graders](multisport-enriched-pe-improves-peer-rated-prosocial-behavior.md) — related
 - [The intervention had no effect on prosocial behaviors for girls or boys](minipally-no-effect-prosocial.md) — related
+- [Control-group students declined significantly from pre-test to post-test in Awareness, Advocacy, and CCPS Total, while the intervention group improved in Health and Climate, CCPS Total, and Willingness to Act](within-group-change-contrasting-cohorts.md) — related

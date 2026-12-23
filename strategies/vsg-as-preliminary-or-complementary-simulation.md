@@ -91,6 +91,7 @@ The authors recommend integrating well-designed VSGs into nursing education as p
 - [Use metaverse-based simulation as a partial supplement replacing limited clinical psychiatric practice](metaverse-simulation-partial-clinical-practice-replacement.md)
 - [Use virtual training as a complement or alternative to in-person training for staff who cannot attend face-to-face courses](virtual-training-complement-for-non-attenders.md)
 - [Use needs-based, leveled, personalized e-learning as a complementary tool for continuous training of operating room nurses](needs-based-elearning-complementary-continuous-education.md)
+- [Embed AR-based virtual patient tools as supplementary clinical reasoning modules within relevant courses](embed-vpar-supplementary-module-strategy.md)
 
 ## Examples
 -

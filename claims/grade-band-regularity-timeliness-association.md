@@ -71,3 +71,4 @@ Same pilot study, timeliness metric by final grade band. A-band students "access
 - [Probability of notable grades is substantially higher under flipped classroom methodology](flipped-classroom-notable-grade-odds.md) — related
 - [No significant difference in distinction grades by teaching methodology](no-methodology-difference-distinction-grades.md) — related
 - [GPA band remains a significant negative predictor of active AI engagement, positive affect, perceived learning impact, and AI-related disengagement when controlling for age, gender, and year category](regression-gpa-predictor-controls.md) — related
+- [GPA distributions differed significantly between the intervention and control cohorts at baseline and were therefore adjusted for in analysis](baseline-gpa-imbalance-covariate.md) — related

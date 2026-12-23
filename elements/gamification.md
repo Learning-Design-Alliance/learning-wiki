@@ -13,7 +13,7 @@ generated:
 # Gamification
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 130 claims (97 for, 26 mixed, 7 against) · 83 studies (58 causal, 8 quant-synthesis, 8 review, 6 design, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 24 of 83 report an effect size · 129 claims rest on one study
+> **Evidence** · 131 claims (98 for, 26 mixed, 7 against) · 84 studies (59 causal, 8 quant-synthesis, 8 review, 6 design, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 24 of 84 report an effect size · 130 claims rest on one study
 
 ## Description
 Gamification is the element in which points, progress indicators, challenges, or other game-like structures are used to shape participation and persistence.
@@ -159,6 +159,7 @@ Gamification is the element in which points, progress indicators, challenges, or
 - [Gamified mobile-based learning raises learning satisfaction among medical laboratory students compared with routine internship training](../claims/gamified-mobile-learning-higher-satisfaction-medical-laboratory-students.md) [+W] — attached 2026-12-17 from Sadeh Maryam (2026), which proposed "Gamified mobile-based microbiology learning application with simulated specimen-processing workflows".
 - [No between-group benefit of gamified mobile-based learning on key-feature examination performance](../claims/gamified-mobile-learning-no-key-feature-examination-benefit.md) [-W] — attached 2026-12-17 from Sadeh Maryam (2026), which proposed "Gamified mobile-based microbiology learning application with simulated specimen-processing workflows".
 - [Few first-year students voluntarily participated in the gamified online learning activities despite being nudged toward them](../claims/low-voluntary-gamified-participation.md) [-W] — attached 2026-12-22 from Byrne et al. (2022), which proposed "Gamified online language learning tool with quiz-based activities".
+- [Two weeks of using the RhythmPath gamified mobile app is associated with a statistically significant improvement in nursing students' cardiac rhythm interpretation knowledge (single-group pilot, no control group)](../claims/rhythmpath-gamified-app-improved-ecg-interpretation-knowledge-pilot.md) [+W] — attached 2026-12-23 from Aalaei S et al. (2026), which proposed "RhythmPath: a gamified Android mobile application for teaching cardiac rhythm interpretation to nursing students".
 
 ## Examples
 

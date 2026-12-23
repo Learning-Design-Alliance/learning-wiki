@@ -74,3 +74,4 @@ The review's own synthesis (attributed to Khalil et al. 2022 and Nigam et al. 20
 - [Students identified education, transparency, standards, verification, copyright, source credibility, and data privacy as key ethical concerns, and saw AI as a tool rather than a total alternative](students-ethical-concerns-ai-publishing.md) — related
 - [Existing LLM-based educational innovations reach at most Tier 1 transparency, with none transparent to educators and parents](llm-education-innovations-low-transparency.md) — related
 - [Privacy issues of LLM-based educational innovations were rarely addressed, with no study explaining consenting strategies for student data](llm-education-innovations-privacy-rarely-addressed.md) — a narrower finding that bears on this claim
+- [Ethical concerns about AI did not reduce students' willingness to adopt AI-based learning despite students reporting strong ethical concerns](ethical-dissonance-ai-adoptability.md) — related

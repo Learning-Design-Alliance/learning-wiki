@@ -223,6 +223,10 @@ def anova_rows(text):
             # variation (those read "Between Groups", "Within Groups")
             if re.match(r"\s*Groups?\s*\d+\b", row, re.I):
                 continue
+            # a negative fourth number is a t, never an F: the row is "mean n SD t p" under a header the
+            # extraction ran together ("Pre-survey 79.846 52 8.445 −1.482", oa-w7154157600)
+            if re.match(r"\D*\d*\.?\d+\s+\d+\s+\d*\.?\d+\s+[-−–]\s?\d*\.\d+", row):
+                continue
             # df written as arithmetic ("2-1=1", "200 - 2 = 198"): keep only the result
             row = re.sub(r"(?<![\w.])\d+\s*[-−–]\s*\d+\s*=\s*(\d+)(?![\w.])", r"\1", row)
             nums = re.findall(r"(?<![\w.])(\d+\.\d+|\d+|\.\d+)(?![\w.])", row)   # ".398": APA drops the leading zero

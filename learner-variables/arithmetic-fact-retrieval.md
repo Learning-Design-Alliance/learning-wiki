@@ -13,7 +13,7 @@ generated:
 # Arithmetic Fact Retrieval
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 70 claims (46 show a difference, 11 mixed, 13 no difference) · 37 studies (22 causal, 13 associational, 2 review), `q2`–`q3` · 11 of 37 report an effect size · 67 claims rest on one study
+> **Evidence** · 71 claims (47 show a difference, 11 mixed, 13 no difference) · 38 studies (23 causal, 13 associational, 2 review), `q2`–`q3` · 12 of 38 report an effect size · 68 claims rest on one study
 
 ## Description
 Arithmetic fact retrieval is the ability to pull basic number combinations (3 + 4, 6 × 7) from long-term memory efficiently, accurately and flexibly, rather than working them out each time, so that they can be used inside larger calculations. It is usually assessed by having learners solve simple problems while their strategy is observed or self-reported (did they retrieve the answer or count it out?), and, for a fuller picture of accuracy, flexibility and efficiency, through interviews, observations and short untimed quizzes.
@@ -117,6 +117,7 @@ Facts are usually in place by the end of primary school, but the Learner Variabi
 - [Simple addition fact retrieval predicted early word reading scores, the only mathematical cognition predictor of reading](../claims/addition-retrieval-predicts-word-reading.md) [+M] — learners who differ on it differ in outcomes
 - [Effects of both practice forms on arithmetic are partially mediated by increased reliance on retrieval, but only speeded practice helps at-risk children compensate for weak reasoning ability](../claims/retrieval-mediation-speeded-compensates-weak-reasoning.md) [~M] — measured as an outcome of the instruction studied
 - [TA children's advantage in correct retrieval of simple addition facts widened across grades, and an LA advantage over MLD emerged from third grade](../claims/retrieval-gap-widening-mld-la.md) [+W] — measured as an outcome of the instruction studied
+- [A calculation strategy intervention improved calculation fluency on multi-digit, derived-fact problems in children with comorbid fluency problems](../claims/calculation-intervention-improves-calculation-fluency-comorbid.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Open-ended formats** (Kling & Bay-William, 2014): Using a range of measures including student interviews, observations, writing prompts, and short, untimed quizzes around solving simple arithmetic problems can help capture students' accuracy, flexibility, and efficiency which are core components of Arithmetic Fact Retrieval.

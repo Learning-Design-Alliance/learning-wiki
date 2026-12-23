@@ -51,3 +51,4 @@ Mixed-design repeated-measures ANOVA on gain scores in the quasi-experimental pr
 - [Preschool PATHS increases emotion knowledge and parent- and teacher-rated social competence in Head Start children](paths-preschool-improves-emotion-knowledge-social-competence.md) — related
 - [When controlling for picture book experience, 3-year-olds who read a book modelling distraction showed increased distraction compared to children who read an unrelated control book](picture-book-distraction-increase-controlled-book-experience.md) — related
 - [Dialogic picture book reading did not produce larger increases in distraction than simple text reading in 3-year-olds](dialogic-reading-no-differential-distraction-effect.md) — related
+- [A 12-week traditional culture picture book intervention improves preschool children's emotional regulation indicators versus routine teaching](picture-book-intervention-improves-emotion-regulation.md) — related

@@ -53,6 +53,7 @@ The article recommends practicing emergency scenarios in VR before real-world tr
 - [Simulations](simulations.md)
 - [Use risk-free high-fidelity VR simulation to complement physical training for hazardous clinical procedures](risk-free-vr-pretraining-for-hazardous-procedures.md)
 - [Use RCDP with immediate directive feedback at scene interruptions, reserving debriefing for consolidation](rcdp-immediate-feedback-with-consolidation-debriefing.md)
+- [Adapt rare, high-risk clinical scenarios into self-paced VR training modules for continuing nursing education](rare-high-risk-scenario-vr-modules-strategy.md)
 
 ## Examples
 -

@@ -55,3 +55,4 @@ Anonymous voluntary survey distributed at the conclusion of each of the three ed
 - [Participants rated the educational board game extremely positively on satisfaction, enjoyment, usefulness and willingness to recommend it.](board-game-high-satisfaction-ratings.md) — related
 - [Participants reported high satisfaction with the micro-feedback workshop, rating all 22 workshop feedback items at 4 or higher on a 5-point scale](workshop-high-satisfaction-kirkpatrick-level-1.md) — related
 - [Learner satisfaction was uniformly high across all IPO domains (item means 4.92–4.99 of 5.00), with phantom fidelity the only meaningfully lower endorsement](pharmacopuncture-osce-satisfaction-ceiling.md) — related
+- [Teachers rated the DilDav program highly on a 13-item satisfaction survey, with an overall mean of 4.33 on a five-point scale](dildav-pilot-satisfaction-survey-4-33.md) — related

@@ -53,3 +53,4 @@ The multivariable logistic regression table of the census study (n = 426) report
 - [Limited instructor feedback and inadequate clinical supervision were associated with clinical skill anxiety](feedback-and-supervision-associated-with-csa.md) — related
 - [Instructor supervision during procedures is associated with higher clinical practice competency (AOR = 2.97)](instructor-following-procedure-associated-competency-ethiopia.md) — related
 - [Lack of prior experience wearing protective clothing in isolation wards was the strongest determinant of failing qualification](prior-protective-clothing-experience-predicts-qualification.md) — related
+- [Students in the top academic ranking quartile show higher anxiety and lower positive coping](top-ranking-students-higher-anxiety-lower-coping.md) — related

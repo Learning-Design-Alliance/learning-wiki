@@ -54,6 +54,7 @@ The article recommends incorporating reliability evaluation and quality evaluati
 - [Mitigate LLM hallucination in generated hint pathways by generating 30 responses per question and selecting the response closest to the centroid embedding](centroid-selection-hallucination-mitigation-strategy.md)
 - [Extend the validation-agent approach and refine prompt engineering and multi-agent design to further improve automatic feedback quality](validation-agent-and-prompt-engineering-strategy.md)
 - [Use LLMs as neutral mediators in peer learning through bias-mitigated feedback, structured-feedback scaffolding, and rubric-driven peer assessment](llm-peer-learning-mediator-strategy.md)
+- [Restrict generative AI processing in educational videos to background enhancement, preserving all authentic presenter features with expert validation](background-only-ai-enhancement-preserve-presenter-authenticity.md)
 
 ## Examples
 -

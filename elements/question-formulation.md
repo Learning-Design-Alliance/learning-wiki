@@ -13,7 +13,7 @@ generated:
 # Question Formulation
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 11 claims (7 for, 4 mixed) · 17 studies (5 review, 3 quant-synthesis, 3 design, 2 causal, 2 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 2 of 17 report an effect size · 7 claims rest on one study
+> **Evidence** · 13 claims (9 for, 4 mixed) · 18 studies (5 review, 3 causal, 3 quant-synthesis, 3 design, 2 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 3 of 18 report an effect size · 9 claims rest on one study
 
 ## Description
 Question Formulation asks learners to generate, refine, and prioritize their own questions about a topic before or during inquiry, rather than responding only to instructor-posed questions. The questions learners produce become the driving agenda for research, discussion, or investigation, positioning them as owners of the inquiry process.
@@ -59,6 +59,8 @@ Generating questions forces learners to surface gaps in their own understanding,
 - [The PBL assumption that student-generated learning issues guide self-directed learning had never been empirically tested before this study](../claims/pbl-learning-issues-assumption-untested.md) [~W]
 - [Self-generation of learning issues improves studied materials, self-study time, and reporting time in PBL](../claims/self-generated-learning-issues-benefit-pbl.md) [+W]
 - [Chatbot instruction appeared effective for participants lacking prior knowledge of posing questions for improvement (path J, n = 16)](../claims/path-j-chatbot-instruction-effective-questions.md) [~W]
+- [Student MCQ generation after a didactic lecture yields higher post-test scores than additional study time in dental restorative composites (Phase 1)](../claims/student-mcq-generation-higher-posttest-phase1.md) [+M] — attached 2026-12-23 from Pankaj Gupta et al. (2026), which proposed "Structured student MCQ-generation activity with faculty-moderated discussion"; tests this page's relationship.
+- [Gains are largest on application/analysis questions, with smaller but significant gains in comprehension and knowledge/recall](../claims/mcq-generation-largest-application-analysis-gains.md) [+M] — attached 2026-12-23 from Pankaj Gupta et al. (2026), which proposed "Structured student MCQ-generation activity with faculty-moderated discussion"; tests this page's relationship.
 
 ## The evidence by question
 - *Do annotations that make the reader generate questions, explanations or summaries improve comprehension?* [Self-questioning improves comprehension](../claims/self-questioning-improves-comprehension.md) [+S]

@@ -55,6 +55,7 @@ Each workshop session lasted approximately 60 minutes and "followed a standardiz
 - [Run art/science workshops as short scientific presentations followed by hands-on animation activities, refined through participant feedback](astro-animation-workshop-recipe.md)
 - [Standardized small-group skills-lab course structure: theory, demonstration, and hands-on practice with teacher feedback](small-group-demo-practice-feedback-skills-course.md)
 - [Sequence small-group tutorials from supervised peer examination to independent peer examination to supervised patient examination](three-step-peer-to-patient-tutorial-sequence.md)
+- [Structure simulated clinical sessions with a dedicated post-session supervision and accompaniment phase](simulated-session-supervision-accompaniment-phase-strategy.md)
 
 ## Examples
 -

@@ -50,6 +50,7 @@ The authors recommend considering VR in intervention design for community settin
 
 - [Deploy evidence-based serious games as a health promotion tool for disseminating national dietary guidelines, with classroom implementation research](serious-games-dietary-guideline-dissemination-strategy.md)
 - [Use immersive VR headset training as a feasible, accessible option for robotic set-up training in resource-limited settings](ivr-resource-limited-robotic-setup-training-strategy.md)
+- [Deploy 'Tuberculosis Alert' beyond classrooms in community outreach, awareness campaigns, and screening-related educational activities](tb-alert-community-outreach-deployment.md)
 
 ## Examples
 -

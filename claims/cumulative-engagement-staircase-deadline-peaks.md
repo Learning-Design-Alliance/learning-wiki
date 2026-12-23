@@ -50,3 +50,4 @@ Cumulative platform engagement analysis (Figure 4a) of the pilot cohort's longit
 - [Explicit API interception from a pilot cohort of 19 students yielded 1,880 events over about 57 active student-hours](vismatic-pilot-cohort-1880-events.md) — related
 - [GenAI Tutor adoption was widespread but usage intensity was highly skewed, with adoption peaking early in the semester while intensity rose steadily](genai-tutor-adoption-usage-skew.md) — related
 - [Students used the rDSA system extensively during formative assessment, with usage peaking the day before the exam](rdsa-usage-peaks-before-exams.md) — related
+- [Students in the intensive learning model showed significantly higher overall engagement than traditional-model students, driven mainly by assignment submission rates](intensive-model-higher-engagement-manova.md) — related

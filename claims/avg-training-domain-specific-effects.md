@@ -57,3 +57,4 @@ Pooled domain-level meta-analyses across the 20 included studies; the article al
 - [Classic cognitive training tasks improved reaction time, processing speed, working memory, executive function, memory, visual spatial ability, and attention in older adults](classic-cognitive-training-improves-multiple-domains.md) — related
 - [AVG training produces a moderate overall cognitive benefit in healthy adults (d = 0.58)](avg-training-moderate-overall-cognition-healthy-adults.md) — related
 - [Information-processing domain moderates video-game effects, with auditory and visual processing showing larger effects than other domains](domain-moderates-video-game-effects.md) — related
+- [Cognitive outcomes of physical activity and working memory interventions in individuals with intellectual disabilities are highly variable across the existing literature](cognitive-outcomes-id-interventions-variable-literature.md) — related

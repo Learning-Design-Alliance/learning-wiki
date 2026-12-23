@@ -51,3 +51,4 @@ Descriptive analysis of help-seeking rates by semester (Table 3: e.g., 834 Piazz
 - [Students predominantly recommended future students use office hours and formal course staff, with LLMs positioned as a supplement](students-recommend-office-hours-over-llms.md) — related
 - [Students reported significantly higher perception of instructor Caring on the MUSIC Inventory in Fall 2025 after DURA course updates](dura-updates-higher-music-caring-perception.md) — related
 - [Workshop participation was sustained across 2 academic years, with an overall occupancy rate of 61.1%](sustained-participation-occupancy-rate.md) — related
+- [The AI upgrade shifted top-ranked help-seeking from classmates (2024) to experimenting on one's own (2025), with online-resource and AI consultation rising and instructor help falling to last place](a3-help-seeking-shift-toward-autonomy.md) — related

@@ -54,3 +54,4 @@ Quasi-experimental classroom study with 60 low-proficiency Vietnamese EFL studen
 - [PBI and TBI groups show more learning gains than a control group in formulaic-sequence retention, especially on the delayed test](pbi-tbi-outperform-control-formulaic-sequences.md) — related
 - The mean FS test score gap between lower- and higher-proficiency learners narrowed from pre-test to post-test and delayed post-test after explicit instruction, in one uncontrolled pre-post study. — related
 - Explicit instruction on academic formulaic sequences significantly improved EFL college learners' FS test performance from pretest to posttest. — related
+- [Using Quizizz in the translation classroom significantly improves EFL learners' translation proficiency compared with traditional non-gamified instruction](quizizz-improves-translation-proficiency.md) — related

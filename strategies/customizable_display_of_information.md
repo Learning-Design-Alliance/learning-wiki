@@ -66,6 +66,7 @@ Adjusting display parameters changes how much working-memory capacity is consume
 - [Tailor AI-generated supplementary material format to individual learner preferences](preference-matched-genai-supplements-strategy.md)
 - [Offer CS1 course materials in multiple formats to accommodate different learner preferences](multiple-format-cs1-materials-strategy.md)
 - [Turn on same-language captions whenever videos are shown in classrooms and higher education](turn-on-captions-in-classrooms-strategy.md)
+- [Embed GenAI-generated visual supports into reading comprehension instruction for students with dyslexia](embed-genai-visual-supports-reading-instruction-strategy.md)
 
 ## Examples
 - **[CAST UDL Guidelines](https://udlguidelines.cast.org)** — "Multiple Means of Representation" includes customizable display as a named checkpoint, with concrete options (text size, contrast, captions, text-to-speech).

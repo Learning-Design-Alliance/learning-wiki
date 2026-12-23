@@ -545,7 +545,7 @@ def run(args) -> None:
         # About $0.0006 an entry; the budget stops a runaway, not a normal batch.
         print(f"\n=== coding evidence kind and rigour for new entries ===", flush=True)
         _run_chained_step([sys.executable, "-u", "scripts/code_kind_rigour.py", "--code", "--apply",
-                           "--new", "--budget", "2"], SCRAPE_CONSOLE_LOG_PATH)
+                           "--new", "--budget", "8", "--concurrency", "16"], SCRAPE_CONSOLE_LOG_PATH)
         # The dimensions each new entry reports (learners, goal, conditions, the
         # contrast, outcome, direction, design; evidence-dimensions.json), coded
         # from the same article as cells, then each new contrast named. A separate
@@ -554,7 +554,7 @@ def run(args) -> None:
         # eval/runs/evidence-axes/cells/ (evidence_cells.py). About $0.0025 an entry.
         print(f"\n=== coding the dimensions of new evidence entries ===", flush=True)
         _run_chained_step([sys.executable, "-u", "scripts/code_evidence_axes.py", "--new", "--code",
-                           "--budget", "3"], SCRAPE_CONSOLE_LOG_PATH)
+                           "--budget", "12", "--workers", "16"], SCRAPE_CONSOLE_LOG_PATH)
         _run_chained_step([sys.executable, "-u", "scripts/code_evidence_axes.py", "--contrasts"],
                           SCRAPE_CONSOLE_LOG_PATH)
         for step in (["scripts/sync_evidence_codes.py", "--apply"],
@@ -564,7 +564,7 @@ def run(args) -> None:
                           SCRAPE_CONSOLE_LOG_PATH)
         # Which of a new meta-analysis's printed effects are its main results, for pooled-estimates.md.
         print(f"\n=== labelling new pooled estimates ===", flush=True)
-        _run_chained_step([sys.executable, "-u", "scripts/build_pooled_estimates.py", "--code", "--budget", "1"],
+        _run_chained_step([sys.executable, "-u", "scripts/build_pooled_estimates.py", "--code", "--budget", "3"],
                           SCRAPE_CONSOLE_LOG_PATH)
         # A page this batch edited can leave its contract view quoting a passage or a marker it no longer
         # has (eval/contracts/, issue #715): re-draft those, or remove one that cannot be, so CI stays green.
@@ -577,9 +577,13 @@ def run(args) -> None:
         # batch's new pages can make a claim load-bearing far down the ranking. Only entries
         # whose page or source text changed are judged, so this costs cents. It writes to no
         # page and cannot fail the batch: its failures are for a person.
+        # The budgets are ceilings against a runaway, not a cap on coverage: a step that stops at
+        # one leaves the rest of the batch's entries unread, and --new never returns to them once
+        # the pages are committed (2026-12-23: the study-validity judge was stopping at $1).
         print(f"\n=== judging the most-cited claims' evidence ===", flush=True)
         _run_chained_step([sys.executable, "-u", "scripts/check_load_bearing.py",
-                           "--top", "5000", "--min-designs", "3", "--budget", "2"], SCRAPE_CONSOLE_LOG_PATH)
+                           "--top", "5000", "--min-designs", "3", "--budget", "8",
+                           "--concurrency", "16"], SCRAPE_CONSOLE_LOG_PATH)
         _run_chained_step([sys.executable, "-u", "scripts/check_load_bearing.py", "--report"],
                           SCRAPE_CONSOLE_LOG_PATH)
         # Can the batch's sources be believed, and do its causal claims rest on studies
@@ -594,7 +598,8 @@ def run(args) -> None:
         _run_chained_step([sys.executable, "-u", "scripts/check_source_validity.py", "--report"],
                           SCRAPE_CONSOLE_LOG_PATH)
         print(f"\n=== study validity of the batch's causal claims ===", flush=True)
-        _run_chained_step([sys.executable, "-u", "scripts/judge_study_validity.py", "--new", "--budget", "1"],
+        _run_chained_step([sys.executable, "-u", "scripts/judge_study_validity.py", "--new",
+                           "--budget", "8", "--concurrency", "16"],
                           SCRAPE_CONSOLE_LOG_PATH)
         # Limits both judges agree on (no comparison group, a bundled intervention, students
         # analysed where classes were assigned) are stated on the claim; a claim whose outcome
@@ -610,7 +615,7 @@ def run(args) -> None:
         # judge, whose verdicts it reads; the indexes are rebuilt by the steps below.
         print(f"\n=== rewording causal titles on pre-post claims ===", flush=True)
         _run_chained_step([sys.executable, "-u", "scripts/retitle_causal_prepost.py",
-                           "--apply", "--new", "--budget", "1"], SCRAPE_CONSOLE_LOG_PATH)
+                           "--apply", "--new", "--budget", "4", "--concurrency", "16"], SCRAPE_CONSOLE_LOG_PATH)
         # Sort the batch's new claims by how a design decision could depend on them
         # (sort_claims.py --all asks only about claims not yet sorted). Nothing here did
         # until 2026-10-30, when 9,862 claims were found unsorted: the research-practice

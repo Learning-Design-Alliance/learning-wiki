@@ -48,3 +48,4 @@ Repeated measures analysis of 84 crossover students using the non-parametric Fri
 - [Daily 20-minute use of Nintendo DS handheld game consoles with Dr Kawashima's Brain Training produced significantly greater improvement in mental-maths automaticity than traditional classroom instruction over a 10-week term](hgc-brain-training-improves-mental-maths-automaticity.md) — a broader claim this one bears on
 - [The HGC intervention group significantly outperformed the comparison group on each of the four Basic Number Facts sub-tests (addition, subtraction, multiplication, division)](hgc-gains-across-all-four-operations.md) — related
 - [Gender was not a significant moderator of the HGC intervention effect on mental-maths gains](gender-no-moderating-effect-hgc-intervention.md) — related
+- [The MCQ-generation advantage replicates in Phase 2 on glass ionomer cements after crossover (d = 1.22)](student-mcq-generation-higher-posttest-phase2.md) — related

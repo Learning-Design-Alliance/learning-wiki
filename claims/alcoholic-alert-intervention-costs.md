@@ -56,3 +56,4 @@ Costing analysis for running the Alcoholic Alert intervention. Tailored feedback
 - [1-group in grade 2 is the most cost-effective intervention variant, with per-pupil costs from $392 to $1273 across arms](1-group-grade2-most-cost-effective.md) — related
 - [Rheumates@Work was developed and run at low cost, with total direct costs under €1,500 and about 30 minutes of staff time per week](raw-low-development-costs.md) — related
 - [Projected cost–benefit analysis found the intervention module's cost outweighed its benefit (ratio 2.90)](infant-feeding-module-cost-benefit-ratio-2-90.md) — related
+- [The blended-delivery intervention had an estimated annual cost of US $245.79 per child and a benefit-cost ratio of 12.3](blended-reach-up-cost-benefit-ratio-12-3.md) — related

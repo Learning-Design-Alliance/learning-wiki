@@ -49,3 +49,4 @@ Of 34 clinicians who signed up, 22 completed the baseline questionnaire and enro
 - [Participants engaged with embedded resource links in 67% of the SMS microlearning messages](sms-microlearning-link-engagement-67-percent.md) — related
 - [Pilot students reported the MiLeMed microlearning app as a valuable complement to obstetrics teaching and supportive of exam preparation](milemed-pilot-positive-feedback.md) — related
 - [The brief QStream pilot had a 13% attrition rate among clinicians who commenced, which the authors judged acceptable for this cohort](qstream-pilot-attrition-rate.md) — related
+- [All experimental-group participants completed the full 11-module microlearning series, viewing each module at least twice](full-completion-and-repeat-viewing-microlearning-modules.md) — related

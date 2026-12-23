@@ -76,3 +76,6 @@ Same follow-up analysis of checklist and TEMA-3 effect sizes. The author notes t
 - [An 8-week digital story intervention produced significantly higher post-test TEMA-3 scores than direct instruction control in kindergarten children with mild intellectual disabilities](ds-posttest-tema3-higher-control.md) — related
 - [Cognitive achievement gains were maintained at one-month follow-up, with no significant difference between post-test and follow-up scores](qr-cooperative-learning-retention-one-month.md) — related
 - [Chemical kinetics learning gains persisted to the final exam but diminished in magnitude, with a 28.4% decrease in experimental-group mean scores](kinetics-concept-retention-diminished-final-exam.md) — related
+- [The intervention produced a statistically significant but small increase in overall disability awareness (r = .19)](awareness-intervention-small-overall-gain.md) — related
+- [In the experimental group, control-skill scores kept rising slightly after the intervention ended, while in the control group they slightly declined, with neither change statistically significant](constraints-gains-maintained-control-declined-dcd.md) — related
+- [The experimental group's spelling scores showed no statistically significant change from post-test to the two-month follow-up](spelling-gains-maintained-followup.md) — related

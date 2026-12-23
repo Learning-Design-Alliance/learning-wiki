@@ -54,3 +54,5 @@ In-app tracking data analysis of the 74 treatment children's usage over the 16-w
 - [Math gains from the CAL program occur in classrooms with at least an average of 35 minutes of practice per week](cal-gains-require-35-minutes-weekly-practice.md) — related
 - [Students used their assigned ed-tech tools far below recommended levels, and usage declined over the summer](low-declining-summer-edtech-usage.md) — related
 - [Over 16 weeks, Japanese seven- and eight-year-olds who used the ABCmouse English app improved significantly more than control children on an app-aligned listening and speaking test (d = 1.11).](abcmouse-english-app-test-gains-d-1-11.md) — related
+- [Participants engaged actively with RhythmPath, logging in an average of 32 times with a mean total usage of 7.2 ± 1.8 hours, with the practice module most accessed](rhythmpath-usage-32-logins-7-2-hours-practice-module-most-accessed.md) — related
+- [Participants used the prescription application an average of 4.24 hours over the three-week period](usage-time-prescription-app-4-24-hours.md) — related

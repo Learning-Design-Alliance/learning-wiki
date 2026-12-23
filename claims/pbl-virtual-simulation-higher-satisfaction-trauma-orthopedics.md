@@ -112,3 +112,4 @@ Same assessor-blinded RCT of 50 clinical medical students. Teaching effectivenes
 - [Teaching satisfaction was much higher with AI-enabled supervised case-based teaching, but the authors treat this as descriptive and hypothesis-generating](teaching-satisfaction-higher-ai-case-teaching-descriptive.md) — related
 - [CBL combined with scenario simulation showed favourable short-term acceptability among intervention-group interns](cbl-ss-favourable-short-term-acceptability.md) — related
 - [PBL combined with skeletal simulation training yields higher comprehensive teaching assessment scores than conventional PBL among orthopedic interns](pbl-skeletal-simulation-higher-teaching-assessment.md) — related
+- [AI-based learning produced higher assessment scores than traditional-resource-based learning among undergraduate medical students](ai-based-learning-higher-scores-than-traditional-resources.md) — related

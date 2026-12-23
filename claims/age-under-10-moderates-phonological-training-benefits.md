@@ -58,3 +58,4 @@ Post-hoc split of the experimental group (16 children younger than 10, 12 older)
 - [BSLA Tier 1 teaching significantly improved phonological awareness at post-test, with the effect significant only for the younger age group](bsla-tier1-phonological-awareness-effect.md) — related
 - [Age moderated intervention effects: younger children (7–9 years) gained more cognitive flexibility while older children (10–12 years) gained more working memory](age-moderation-ef-pa-effects.md) — related
 - [Developmental stage (younger vs. older) does not significantly moderate within- or cross-language metalinguistic awareness relations, though one path difference emerged descriptively](developmental-stage-no-significant-moderation.md) — related
+- [Age moderated the intervention effect on the Decision Performance Index: younger participants were more responsive to individualised training](age-moderates-decision-performance-gains.md) — related

@@ -13,7 +13,7 @@ generated:
 # Communication Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 230 claims (157 show a difference, 43 mixed, 30 no difference) · 183 studies (71 causal, 32 review, 26 associational, 21 quant-synthesis, 15 design, 10 qualitative, 8 theoretical), `q1`–`q4` · 29 of 183 report an effect size · 227 claims rest on one study
+> **Evidence** · 231 claims (158 show a difference, 43 mixed, 30 no difference) · 184 studies (72 causal, 32 review, 26 associational, 21 quant-synthesis, 15 design, 10 qualitative, 8 theoretical), `q1`–`q4` · 29 of 184 report an effect size · 228 claims rest on one study
 
 ## Description
 Communication is expressing one's thoughts, ideas and emotions and understanding those of others. Language is its main medium (spoken and signed language, reading and writing, listening), but it also includes gesture, drawing, numbers and technology, and the use of more than one language. Using several modes, and mixing languages when a learner's vocabularies do not overlap, is described as extending thinking and making ideas easier for others to engage with. It is measured through vocabulary and language tests, self-assessments of oral competence, and, in mathematics, by coding the detail and soundness of students' spoken explanations and their participation in discussion.
@@ -293,6 +293,7 @@ It overlaps with [reading and language](reading-and-language.md) and [English-le
 - [Three sessions of public-speaking practice, in VR or alone in a classroom, significantly reduce high-school students' self-assessed anxiety at post-training](../claims/vr-or-classroom-practice-reduces-speaking-anxiety.md) [+M] — measured as an outcome of the instruction studied
 - [VR shows potential to decrease language learning anxiety, particularly public speaking anxiety, though students in one reviewed study felt anxious using it](../claims/vr-decreases-language-anxiety-public-speaking.md) [~M] — measured as an outcome of the instruction studied
 - [The most frequently trained communication and social skills in VR studies for children with communication disorders are functional communication/pragmatic skills and speech recognition/receptive vocabulary](../claims/vr-slt-most-trained-skills.md) [+M] — measured as an outcome of the instruction studied
+- [In the real ED workplace, interprofessional performance scores showed a small but significant rise from pre-test to post-test 10 days to 2 months after ER-VIPE in one single-group pre-post study, with communication showing the greatest gain](../claims/er-vipe-ed-workplace-mtpot-gain.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Expressive One-Word Picture Vocabulary Test, Fourth Edition (EOWPVT-4)** (Martin & Brownell, 2011): expressive vocabulary across all age groups.

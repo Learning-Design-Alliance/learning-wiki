@@ -69,3 +69,4 @@ Cohort-level comparison of final course grades (Table 2) across the baseline and
 - [Students received significantly higher homework scores during GenAI-evaluation periods, but this advantage did not transfer to downstream exams](genai-homework-advantage-no-transfer.md) — reports the opposite
 - [Student generative AI use expanded substantially within engineering mechanics coursework over the semester, from 37% to 51% using it at least weekly](mechanics-ai-use-expanded-over-semester.md) — related
 - [Requests per student-week rose significantly from 3.05 (2023) to 4.68 (2024), remaining comparable in 2025 (4.75), with the difference driven by the 2023 gap](interaction-frequency-rose-then-plateaued.md) — related
+- [The 2024 and 2025 cohorts showed no significant baseline differences in prior programming experience or in AI-free foundational homework scores](a3-cohort-baseline-equivalence-null.md) — related

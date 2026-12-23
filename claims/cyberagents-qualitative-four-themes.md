@@ -67,3 +67,4 @@ Qualitative thematic analysis of open-ended post-study survey responses from the
 - [Human feedback was rated most clear and most trusted, while AI feedback received the lowest trust rating (50.00%)](slideitright-human-feedback-highest-clarity-trust.md) — related
 - [Qualitative student feedback attributed increased motivation, sustained attention, and easier comprehension to the immersive 3D presentation and interactive AI support](qualitative-feedback-motivation-immersive-3d-ai-support.md) — related
 - [Students valued the balance, clarity, specificity, and immediacy of AI feedback, but reported mixed emotions, context-recognition failures, and technical problems](student-perceptions-of-ai-feedback-mixed.md) — related
+- [Student reflections indicated high motivation (80%), engagement (92%), and grammar difficulty (48%) after the interactive video session](student-reflections-motivation-engagement-grammar-challenge.md) — related

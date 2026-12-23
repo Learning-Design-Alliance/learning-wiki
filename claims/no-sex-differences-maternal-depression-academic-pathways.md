@@ -56,3 +56,4 @@ Exploratory multi-group path analyses comparing a freely estimated model with a 
 - [Neither child sex nor early childcare attendance moderates the genetic pathways to academic achievement](no-sex-childcare-moderation-genetic-pathways.md) — related
 - [The ADHD–depression association does not significantly differ by sex, though point estimates are slightly stronger in females](adhd-depression-association-sex-interaction-null.md) — related
 - [In unadjusted analysis, low maternal education, low caregiver income and male child sex are associated with lower overall academic performance, while depression/anxiety and poverty proxies are not](unadjusted-sociodemographic-predictors-academic-performance.md) — related
+- [Intervention impact did not vary significantly by child age, child sex, mother's educational level, or maternal depressive symptoms](blended-reach-up-no-significant-moderation.md) — related

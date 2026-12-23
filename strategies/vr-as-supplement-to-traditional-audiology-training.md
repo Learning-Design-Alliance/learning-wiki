@@ -71,6 +71,7 @@ The article recommends deploying immersive VR training alongside traditional cli
 - [Use the VR simulator as a safe, repeatable complement to real-circuit PWC driving training, preferring real-life practice first](simulator-complement-pwc-training-strategy.md)
 - [Use VR simulation alongside, not instead of, traditional video in teacher education](use-vr-alongside-video-teacher-education.md)
 - [Combine educational chatbots with teaching methods to enable a dynamic, hands-on, learner-driven acquisition of STEM skills](combine-chatbots-teaching-methods-stem.md)
+- [Embed AR-based virtual patient tools as supplementary clinical reasoning modules within relevant courses](embed-vpar-supplementary-module-strategy.md)
 
 ## Examples
 -

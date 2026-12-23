@@ -55,3 +55,4 @@ Pre–post questionnaire study of 35 pre-service teachers in a semester-long sem
 - [Pre-service teachers' TPCK, attitudes toward digital collaboration, and motivational orientations showed no statistically significant change over one semester](no-semester-change-teacher-digital-collaboration-competences.md) — related
 - [The individualized learning design intervention positively affected teacher students' attitudes towards inclusive education (d = .373)](individualized-design-improves-attitudes-inclusive-education.md) — related
 - [The individualized learning design intervention positively affected teacher students' self-efficacy towards inclusive education (d = .356)](individualized-design-improves-self-efficacy-inclusive-education.md) — related
+- [The intervention did not significantly change the affective dimension of attitudes toward disability](awareness-intervention-no-affective-change.md) — related

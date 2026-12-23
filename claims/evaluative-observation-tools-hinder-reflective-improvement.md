@@ -70,3 +70,4 @@ The authors' synthesis of prior studies: "rubric-based observation tools (though
 - [Control-group focus-group participants perceived their structured debriefing as superficial, focused on general overview rather than critical reflection](control-debriefing-perceived-superficial.md) — related
 - [Students who reported skimming tutorials and inconsistently short self-reported times suggest superficial engagement despite perceived effectiveness](superficial-self-study-engagement-skimming-self-report.md) — related
 - [Physics faculty perceive educational researchers as dogmatic promoters of particular curricula rather than as collaborators interested in faculty and students](faculty-perceive-per-dogmatic.md) — related
+- [Short-term 'learning by doing' without timely feedback was insufficient to promote significant critical thinking development](learning-by-doing-insufficient-without-feedback.md) — related

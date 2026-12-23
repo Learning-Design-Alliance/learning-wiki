@@ -56,3 +56,4 @@ Longitudinal usage evaluation (secondary hypothesis 1) in the randomized pilot, 
 - [Students receiving detailed feedback review information in the app more frequently, while overall app use is similar between groups](feedback-group-reviews-information-more.md) — related
 - [Flipped group accessed preparation materials more often while session attendance was similar between groups](flipped-group-more-online-accesses-similar-attendance.md) — reports the opposite
 - [Individual performance information increased time spent on the feedback page](individual-performance-feedback-increases-engagement-time.md) — related
+- [App users spent more time on the intervention and more often learned collaboratively than script users](app-group-more-time-collaborative-use.md) — related

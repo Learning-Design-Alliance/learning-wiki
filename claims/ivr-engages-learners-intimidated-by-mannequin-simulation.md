@@ -55,3 +55,4 @@ In the same 10-interview qualitative study, the engagement theme captured how pr
 - [Students respond positively to using games for education, with gendered prior gaming experience shaping their reactions](student-feedback-future-gaming-education.md) — related
 - [Engagement in an IVR pedestrian safety experience significantly improves children's traffic knowledge and pedestrian behavior regardless of debriefing](ivr-experience-improves-childrens-pedestrian-knowledge-and-behavior.md) — related
 - [IVR holds considerable potential in higher education disciplines requiring practical applications, such as simulation-based training and testing](ivr-potential-practical-application-disciplines.md) — related
+- [Students in the MDTBL group reported greater motivation to participate, with mixed reactions by experience level](mdtbl-course-feedback-motivation-and-stress.md) — related

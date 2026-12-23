@@ -72,3 +72,4 @@ Questionnaire item on preferred training modality. Despite comparable satisfacti
 - [Most participants in both groups preferred the instruction-then-discovery sequence](students-prefer-instruction-first.md) — related
 - [Residents prefer to practice certain procedures on simulation models first, especially in endourology and laparoscopy](residents-prefer-simulation-first-endourology.md) — related
 - [The vast majority of module participants consider the module effective, especially for digital skills](educator-satisfaction-competency-module.md) — related
+- [Satisfaction was similarly high across e-learning and face-to-face modalities, though F2F was preferred overall except among fifth-year students](satisfaction-similar-across-modalities.md) — a narrower finding that bears on this claim

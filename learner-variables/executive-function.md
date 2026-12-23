@@ -13,7 +13,7 @@ generated:
 # Executive Function
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 232 claims (138 show a difference, 50 mixed, 44 no difference) · 145 studies (52 causal, 45 associational, 23 review, 18 quant-synthesis, 6 theoretical, 1 design), `q1`–`q4` · 41 of 145 report an effect size · 227 claims rest on one study
+> **Evidence** · 236 claims (140 show a difference, 52 mixed, 44 no difference) · 148 studies (55 causal, 45 associational, 23 review, 18 quant-synthesis, 6 theoretical, 1 design), `q1`–`q4` · 43 of 148 report an effect size · 230 claims rest on one study
 
 ## Description
 Executive function covers inhibitory control, updating working memory, and shifting between tasks or rules. It is measured by performance tasks (such as the Stroop, Flanker and dimensional card-sort tasks) and by teacher or parent ratings. It develops through childhood and adolescence, predicts school readiness and achievement, moderates designs that load self-direction on learners, and is the target of training programmes, whose effects rarely transfer beyond the trained tasks. It underlies [self-regulation](self-regulation.md) and [attention](attention.md) and overlaps with [working memory](working-memory.md).
@@ -270,6 +270,10 @@ Executive function covers inhibitory control, updating working memory, and shift
 - [Childhood inhibitory control predicts health, wealth, and law-abiding outcomes in adulthood, controlling for IQ, gender, social class, and home life](../claims/childhood-inhibitory-control-predicts-adult-outcomes.md) [+M] — learners who differ on it differ in outcomes
 - [Cognitive flexibility develops latest among the core EFs: children switch sorting dimensions around 4.5 to 5 years but only switch flexibly trial-by-trial at 7 to 9 years](../claims/cognitive-flexibility-late-trial-by-trial-switching.md) [+M] — measured as an outcome of the instruction studied
 - [Delay improves young children's inhibitory-control performance, supporting the passive-dissipation account rather than the answer-computation account](../claims/delay-improves-children-inhibitory-control-passive-dissipation.md) [+M] — measured as an outcome of the instruction studied
+- [Four weeks of music listening with rhythm-based clapping improves preschool children's inhibitory control relative to a quiet-activity control, with gains maintained at one-month follow-up](../claims/music-clapping-improves-preschool-inhibitory-control.md) [+S] — measured as an outcome of the instruction studied
+- [Music intervention produces smaller and less robust gains in preschool cognitive flexibility than in inhibitory control or working memory](../claims/music-intervention-modest-cognitive-flexibility-gains.md) [~M] — measured as an outcome of the instruction studied
+- [PE interventions improved inhibitory control and cognitive flexibility, with greater cognitive flexibility gains in the interdisciplinary group](../claims/pe-improved-ic-cf-ig-cf-gains.md) [+W] — measured as an outcome of the instruction studied
+- [The nursery rhyme group showed a significant inhibitory-control advantage over control only at follow-up, possibly reflecting its simple, repetitive rhythmic structure](../claims/nursery-rhyme-inhibitory-control-follow-up-effect.md) [~M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does a child's executive function predict achievement, and through what?* [Children's executive function at the beginning of pre-kindergarten predicts growth in mathematics achievement across the pre-kindergarten year](../claims/ef-predicts-preschool-math-growth.md) [+M]

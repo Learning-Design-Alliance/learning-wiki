@@ -52,3 +52,4 @@ Open-ended survey responses from 17 students analysed via content analysis. "All
 - [Student preference for CBL, PBL or TBL over traditional teaching was reported in 15 of 22 studies (68.1%), but only two studies used a controlled comparison with lecture](preference-over-lecture-15-studies-only-two-controlled.md) — a broader claim this one bears on
 - [LEDs found the SIMBA programme highly acceptable and predominantly preferred it over traditional lecture-based learning](simba-high-acceptability-leds.md) — related
 - [Educators reported that students learn better from one another than from lecturers, while the quality of feedback students received was mixed](student-near-peer-learning-emonc-kenya.md) — related
+- [Secondary learner-experience outcomes (visual comfort, perceived professionalism, willingness to recommend, perceived superiority over textbook learning) consistently favored AI-enhanced videos](ai-enhanced-videos-secondary-outcomes-favored.md) — related

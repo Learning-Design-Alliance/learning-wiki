@@ -55,3 +55,4 @@ SEM model (Figure 4, N = 251) took the variance common to WMC and attention-cont
 - [WMC and TUT rate both predict the τ tail parameter of RT distributions, and TUT rate substantially mediates the WMC–τ relation](wmc-and-tut-predict-tau-tail-parameter.md) — related
 - [Within-task mind-wandering rates correlate negatively with task performance, and participants are less accurate immediately after reporting TUTs](tut-rates-correlate-with-task-performance.md) — related
 - [Mind-wandering rates across four diverse tasks load onto a single latent factor, reflecting a stable individual difference](tut-single-latent-factor-stable-individual-difference.md) — related
+- [Digital stress and mental wandering are directly correlated among university students](direct-correlation-digital-stress-mental-wandering.md) — related

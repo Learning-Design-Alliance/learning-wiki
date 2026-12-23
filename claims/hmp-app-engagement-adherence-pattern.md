@@ -58,3 +58,4 @@ Descriptive app-usage statistics reported in the Results for the 344 HMP-assigne
 - [Low intervention exposure — students attended a mean of 4.2 of eight lessons and only about half attended five or more — may have limited detectable effects](low-lesson-attendance-limited-exposure.md) — related
 - [Treatment children sustained high engagement with the app across the 16-week study, averaging 101 minutes and 61 unique activities per week.](abcmouse-english-16-week-engagement.md) — related
 - [GenAI-DBT showed the highest observed 30-day practice adherence, with engagement differences reported descriptively](genai-dbt-highest-observed-weekly-adherence.md) — related
+- [Participants used the prescription application an average of 4.24 hours over the three-week period](usage-time-prescription-app-4-24-hours.md) — related

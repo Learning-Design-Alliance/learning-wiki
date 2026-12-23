@@ -50,6 +50,7 @@ The article recommends that educators transcribe and analyse video-recorded case
 - [Use MET video feedback with novice-led think-aloud discourse in teacher education, prompting trainees to also identify positive aspects of their teaching](met-feedback-novice-led-discourse-strategy.md)
 - [Use progress monitoring to tailor math instruction to each child's position on a developmental progression](progress-monitoring-tailor-early-math-instruction.md)
 - [Choose individual texts and videos appropriate for specific students rather than deciding by representational format](choose-materials-individually-not-by-format.md)
+- [Use AI to tailor microlearning content to individual learning styles and knowledge gaps](strategy-ai-tailored-microlearning-content.md)
 
 ## Examples
 -

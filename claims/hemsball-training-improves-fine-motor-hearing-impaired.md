@@ -73,3 +73,4 @@ Independent-samples and paired t-tests on the three Bot-2 sub-tests found "a sig
 - [The effect of hemsball shooting techniques on motor proficiency did not differ significantly according to gender, with positive effects on both girls and boys](hemsball-motor-gains-no-gender-difference.md) — a narrower finding that bears on this claim
 - [The interaction between groups and time was not significant in the repeated-measures two-way ANOVA on motor proficiency](hemsball-group-time-interaction-not-significant.md) — related
 - [A ten-week therapeutic recreational gymnastic programme is reported to produce significant developments in most gross motor skills of hearing-impaired children aged 6-9](therapeutic-gymnastics-gross-motor-gains-hearing-impaired.md) — related
+- [Blended delivery of the Reach Up program improved children's fine motor ability (effect size 0.19 SD)](blended-reach-up-improved-fine-motor.md) — related

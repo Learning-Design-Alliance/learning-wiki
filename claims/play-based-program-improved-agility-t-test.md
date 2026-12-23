@@ -53,3 +53,4 @@ Mixed ANOVA for repeated measures in the randomized trial of fifty 12-year-olds 
 - [A 10-week coordination-based teaching program produced statistically significant pre-to-post gains on all six measured motor skills in 6-year-olds](coordination-program-significant-pre-post-motor-gains.md) — related
 - [Twelve weeks of pom cheerleading training improves preschool children's speed and agility more than routine exercise](pom-cheerleading-improves-speed-agility-preschool.md) — related
 - [At post-test the experimental group significantly outperformed the control group on all six motor tests, at significance levels varying from p<0.05 to p<0.001](post-test-experimental-outperforms-control-motor-tests.md) — related
+- [An 11-week '11 for Health' football program produced greater baseline-adjusted gains than standard physical education in balance, jump, and agility among Turkish fifth-graders](11-for-health-physical-performance-gains-turkish-children.md) — related

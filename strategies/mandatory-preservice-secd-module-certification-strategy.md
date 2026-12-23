@@ -54,6 +54,7 @@ Based on the TPB framework and their empirical findings, the authors propose pol
 - [Incorporate standardized, simulation-based emergency response training and annual competency assessments for CT radiographers](simulation-based-scmr-emergency-training-strategy.md)
 - [Assessment-driven learning: use certification preparation to prompt preceptors' self-directed review, reflection, and pedagogical skill improvement](assessment-driven-learning-certification-strategy.md)
 - [Recommendations for oral and maxillofacial surgery residency training: simulation-based skill modules, mandatory trainee-status disclosure with patient education, and stronger undergraduate basic clinical skills training](oms-residency-simulation-transparency-undergraduate-skills-strategy.md)
+- [Institutionalize weekly curricular inclusive-sport hours, teacher training modules and territorial school networks for Baskin](institutionalize-baskin-curriculum-networks-strategy.md)
 
 ## Examples
 -

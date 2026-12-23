@@ -50,3 +50,4 @@ Quasi-experimental pre/post study: 22 students in group A played the VR serious 
 - [About a third of VR game players reported dizziness, but dizziness did not correlate with their intention to use similar VR games or any other perception](vr-dizziness-no-perception-correlation.md) — related
 - [Students rated both game-based interventions very positively on motivation, learning usefulness, and organization, with only one significant between-group perception difference](positive-perceptions-both-interventions.md) — related
 - [Playing the KOP serious game increased primary-outcome knowledge more in the intervention group than in the control group (adjusted contrast P<.001, η²=0.235)](kop-knowledge-gain-cluster-rct.md) — related
+- [Dental students using the prescription serious-game application scored significantly higher on the post-test than on the pre-test](serious-game-app-raises-dental-prescription-knowledge.md) — related

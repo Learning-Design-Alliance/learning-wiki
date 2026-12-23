@@ -58,3 +58,4 @@ Baseline and post-intervention computerized cognitive testing in 11 ONTRAC compl
 - [ONTRAC completers' ADHD symptom ratings normalized to the healthy-children range at follow-up](ontrac-symptom-normalization-healthy-children.md) — related
 - [Cognitive training produces large near-transfer gains on untrained verbal and visual working memory tests, but no significant effects on laboratory tests of inhibition or attention](cognitive-training-wm-near-transfer-no-inhibition-attention.md) — reports the opposite
 - [CBAT improved cognitive outcomes (attention and working memory) in the single study that measured them, but effect sizes were not reported](cbat-cognition-single-study-improvements.md) — related
+- [Traditional culture picture book intervention improves preschool children's cognitive function indicators including sustained attention, working memory and Stroop reaction time](picture-book-intervention-improves-cognitive-functions.md) — related

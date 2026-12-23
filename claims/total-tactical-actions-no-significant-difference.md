@@ -53,3 +53,4 @@ GEE analysis of total tactical actions in 3v3 small-sided games (two six-minute 
 - [Mental fatigue impaired specific basketball tactical elements (ball reversal, dribble penetration, on-ball and off-ball screens) at post-test](mental-fatigue-impaired-tactical-elements-post-test.md) — related
 - [Mindfulness training preserved attention focus and shift and raised mindfulness state scores under mental fatigue](mindfulness-preserved-attention-and-mindfulness-state.md) — related
 - [VR tactical training showed shorter hesitation time than tablet-based training but no statistical test was reported](vr-vs-tablet-basketball-tactics-null.md) — related
+- [The article proposes that PSI programs strengthen mental toughness, which in turn enhances decision-making abilities, with decision-making as the link to tactical performance](psi-pathway-mental-toughness-decision-making.md) — related

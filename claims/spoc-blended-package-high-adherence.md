@@ -73,3 +73,4 @@ Intervention adherence assessed using platform-generated learning records and in
 - [The coordinative training program was feasible and well attended, with 89.6% adherence and no injuries](coordinative-program-feasibility-adherence.md) — related
 - [Participants who watched the intervention video completely and with concentration benefited more from it](treatment-fidelity-concentration-benefit.md) — related
 - [The Me and the Us of Emotions program was feasible in the school context, with high adherence, attendance, and participant responsiveness](me-us-program-feasible-high-adherence-attendance.md) — related
+- [All experimental-group participants completed the full 11-module microlearning series, viewing each module at least twice](full-completion-and-repeat-viewing-microlearning-modules.md) — related

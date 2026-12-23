@@ -72,3 +72,4 @@ In the same regression series for the oldest group, "none of the measures signi�
 - [Inference-making performance improves with age between 6 and 10 years, with children performing better on global than local coherence inference questions](developmental-improvements-local-global-coherence-inferences.md) — related
 - [Vocabulary fully mediates the effect of working memory on both local and global coherence inference making in 6- to 10-year-olds](vocabulary-mediation-working-memory-inference.md) — related
 - [Vocabulary is the only unique predictor of global coherence inference making at all three ages, 6 through 10 years](vocabulary-only-unique-predictor-global-coherence-all-ages.md) — related
+- [Receptive knowledge of homonyms and inference skill with homonyms each predicted unique variance in children's reading comprehension](homonym-knowledge-inference-predict-reading-comprehension.md) — related

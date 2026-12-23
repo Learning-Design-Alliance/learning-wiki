@@ -45,6 +45,7 @@ The review's forward-looking recommendation for MBI program development: "Future
 ## Related Strategies
 
 - [Share digital curriculum content with parents and train all school professionals on related socio-emotional competencies to support generalization](share-sel-digital-content-parents-school-professionals.md)
+- [Integrate combined RFB and mindfulness training into routine firearms instruction, structured hierarchically by developmental stage and task demands](hierarchical-integrated-psychological-skills-firearms-training.md)
 
 ## Examples
 -

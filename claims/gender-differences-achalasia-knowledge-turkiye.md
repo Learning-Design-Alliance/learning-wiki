@@ -74,3 +74,4 @@ Multivariable logistic regression on the survey cohort; gender remained an indep
 - [Routine inquiry about achalasia symptoms and patient referral are suboptimal among Turkish physicians](suboptimal-symptom-inquiry-referral-achalasia.md) — related
 - [Physicians at tertiary hospitals in Türkiye show higher achalasia knowledge and HREM familiarity than primary-care physicians](tertiary-hospital-physicians-higher-achalasia-knowledge.md) — related
 - [Male sex of the depicted physician was positively associated with medical students' ratings of trustworthiness, competence, professionalism and appropriateness of actions](male-sex-positively-correlated-physician-ratings.md) — related
+- [Male and female students showed no statistically significant difference in diagnostic decision-making accuracy in the VPAR study](no-gender-difference-vpar-accuracy.md) — related

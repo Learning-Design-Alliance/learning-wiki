@@ -48,3 +48,5 @@ Maintenance condition of the multiple-baseline design, observed and recorded dai
 - [Self-regulated problem-solving instruction produced immediate, marked increases in target behaviors for all four students, with a mean of 2.3 training sessions to reach 80% mastery](problem-solving-instruction-increases-target-behaviors-developmental-disabilities.md) — related
 - [Most reviewed coaching studies did not collect maintenance data, so sustained use of coached practices cannot be confirmed](coaching-maintenance-rarely-measured.md) — related
 - [Students maintained phase-8 area measurement reasoning after AR activities and instructor support were withdrawn](area-reasoning-maintained-after-scaffolding-faded.md) — related
+- [Ahmed showed an immediate level change from a 0% baseline to an intervention-phase mean of 67.5% and maintained 90% on maintenance probes](ahmed-immediate-level-change-genai-instruction.md) — related
+- [Maintenance probes several weeks after intervention showed all three students performing at or above mastery without instructional support](genai-comprehension-gains-maintained-after-withdrawal.md) — related

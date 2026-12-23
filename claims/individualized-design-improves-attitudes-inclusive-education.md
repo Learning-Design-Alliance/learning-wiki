@@ -48,3 +48,4 @@ Latent change SEM in a randomized field experiment with N = 438 teacher students
 - [The individualized learning design intervention positively affected teacher students' self-efficacy towards inclusive education (d = .356)](individualized-design-improves-self-efficacy-inclusive-education.md) — related
 - [A semester-long seminar co-taught by educational specialists with intellectual disabilities showed no statistically significant scale-level pre–post changes in pre-service teachers' inclusion attitudes or self-efficacy](seminar-cotaught-id-no-scale-level-attitude-change.md) — related
 - [The depicted pupil's sex did not affect respondents' social distance or attitudes toward inclusive education](pupil-sex-no-effect-teacher-perceptions.md) — related
+- [The intervention did not significantly change the affective dimension of attitudes toward disability](awareness-intervention-no-affective-change.md) — reports the opposite

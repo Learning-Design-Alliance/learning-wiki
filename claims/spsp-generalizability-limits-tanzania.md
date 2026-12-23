@@ -53,3 +53,4 @@ Authors' stated limitations section of the quasi-experimental study. The article
 - [The MSE implementation domain showed the largest post-test advantage for the SPSP group](spsp-implementation-domain-posttest-advantage.md) — related
 - [The MSE content domain was significantly higher at post-test in the intervention group, while the concepts domain was not](spsp-content-domain-significant-concepts-not.md) — related
 - [Generalizability of the blended teaching effects is limited to a single-university nursing context](blended-teaching-single-university-generalizability-limit.md) — related
+- [The picture book intervention's long-term stability and generality are unestablished: regional convenience sample, no active control, and uncontrolled confounders](picture-book-intervention-evidence-limits.md) — related

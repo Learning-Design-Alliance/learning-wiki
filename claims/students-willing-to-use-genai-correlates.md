@@ -84,3 +84,4 @@ Correlation analysis in the willingness results section reports "r = 0.189; p < 
 - [Teachers who use AI more frequently hold stronger beliefs in its effectiveness and greater willingness to integrate it, but not fewer perceived drawbacks](higher-ai-use-linked-to-stronger-effectiveness-beliefs.md) — related
 - [Students report high baseline GenAI usage frequency, with 61% using AI tools Often or Always](high-baseline-genai-usage-frequency.md) — related
 - [Positive affective user experiences of videos correlate with social media sharing intentions](positive-affect-correlates-social-sharing-intention.md) — related
+- [User perception was the strongest positive correlate of adoptability of AI-based learning](user-perception-strongest-adoptability-correlate.md) — related

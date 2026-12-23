@@ -78,3 +78,4 @@ Network meta-analysis of 58 RCTs with 5,427 students reporting theoretical test 
 - [No statistically significant difference in academic performance between case-based learning and traditional learning (MD 1.06, 95% CI -0.78 to 2.90)](cbl-vs-traditional-no-significant-difference.md) — reports the opposite
 - [Nursing students taught via OFC+CBL achieved slightly higher post-test knowledge scores than a historical on-site SBL control group](ofc-cbl-slightly-higher-posttest-knowledge-than-sbl.md) — related
 - [OFC+CBL learners outperformed SBL learners on three reasoning-focused items: breathing assessment, circulation management, and disability assessment](ofc-cbl-outperformed-sbl-reasoning-items.md) — related
+- [Project-Based Learning outperformed Standards-Based Learning on the combined budgeting posttest in a class-randomized trial of sixth graders (Hedges' g = 0.78)](pbl-outperformed-sbl-budgeting-posttest-middle-school.md) — related

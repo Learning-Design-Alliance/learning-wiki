@@ -13,7 +13,7 @@ generated:
 # Problem Solving
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 274 claims (204 show a difference, 30 mixed, 40 no difference) · 222 studies (126 causal, 29 review, 16 associational, 16 qualitative, 15 design, 13 quant-synthesis, 6 theoretical), `q1`–`q4` · 40 of 222 report an effect size · 266 claims rest on one study
+> **Evidence** · 276 claims (205 show a difference, 30 mixed, 41 no difference) · 224 studies (128 causal, 29 review, 16 associational, 16 qualitative, 15 design, 13 quant-synthesis, 6 theoretical), `q1`–`q4` · 42 of 224 report an effect size · 268 claims rest on one study
 
 ## Description
 Problem solving is the ability to work through a challenge that has no ready answer: defining the goal, drawing on relevant [prior knowledge](prior-knowledge.md), resources and skills, generating options and choosing among them. The LVN record (written for adult learners) treats it broadly, covering everyday, career and academic problems and conflicts, and includes both critical and creative thinking within it. It can be measured with scenario-based tasks in which learners analyse realistic problems from home, family and work life.
@@ -331,6 +331,8 @@ For adults, problem solving bears on navigating personal, workplace and educatio
 - [IVR-based 3D modeling improved elementary students' problem-solving skills tendency more than CVR-based 3D modeling](../claims/ivr-3d-modeling-problem-solving-tendency.md) [+M] — measured as an outcome of the instruction studied
 - [SVVR training significantly improves inexperienced drug-use-prevention volunteers' problem-solving skills compared with no training](../claims/svvr-improves-volunteer-problem-solving.md) [+M] — measured as an outcome of the instruction studied
 - [The digital game-based AI chatbot fostered problem-solving tendency and computational thinking more than the traditional chatbot, but not creativity tendency](../claims/game-based-ai-chatbot-higher-order-thinking.md) [+M] — measured as an outcome of the instruction studied
+- [Experimental students far more often constructed accurately labeled circular cake models (93.3% vs 33.3%), while creative problem-solving differences did not reach significance](../claims/ai-sbl-artifact-model-construction.md) [-M] — measured as an outcome of the instruction studied
+- [Higher education students' interpersonal and problem-solving skills scores rose significantly from pretest to posttest in the experimental group after service-learning, in a within-group pretest–posttest comparison (r = .343)](../claims/sl-improves-interpersonal-problem-solving-skills.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Everyday Problem Solving Inventory** (Cornelius & Capsi, 1987): task-based assessment in which learners analyse 48 real-life scenarios about family, home, conflict and managing information.

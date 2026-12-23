@@ -55,3 +55,4 @@ Manipulation check within the same 118-participant experiment: independent-sampl
 - [Inducing negative beliefs about errors reduces action-related responses, persistence, and metacognitive control (Study 1)](negative-error-beliefs-reduce-adaptive-responses.md) — related
 - [False positive normative feedback after a mental arithmetic task increases specific self-efficacy for mental arithmetic](positive-feedback-increases-specific-self-efficacy.md) — a narrower finding that bears on this claim
 - [Feedback about a high versus low social position produces a strong contrast effect on self-evaluation of performance, while university position feedback alone shows no effect](social-position-contrast-effect-self-evaluation.md) — related
+- [Feedback-enhanced reflective journaling produced higher post-test perceived performance beliefs than journaling alone](feedback-enhanced-journaling-perceived-performance-taekwondo.md) — related

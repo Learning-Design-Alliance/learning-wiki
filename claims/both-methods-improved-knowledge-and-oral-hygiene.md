@@ -75,3 +75,4 @@ Within-cluster repeated measures ANOVA on plaque index: "a significant improveme
 - [Gingival health and caries did not differ between the EL and TL groups; caries increased significantly in both groups at 18 months](gingivitis-caries-no-group-differences.md) — related
 - [MPI group effects hold for both approximal and cervical gingival-margin sections, but approximal differences are not significant at 28 weeks](mpi-approximal-cervical-section-effects.md) — related
 - [Plaque index decreased in both study groups but the between-group difference was not statistically significant, and the group effect remained non-significant after ANCOVA adjustment for baseline plaque](happy-teeth-plaque-no-between-group-difference.md) — related
+- [Oral Health–specific perceptions did not differ significantly between the intervention and control groups at adjusted post-test despite a borderline within-group rise](oral-health-domain-null-between-group.md) — related
