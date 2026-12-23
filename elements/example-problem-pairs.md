@@ -13,7 +13,7 @@ generated:
 # Example Problem Pairs
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 8 claims (4 for, 3 mixed, 1 against) · 8 studies (3 review, 2 causal, 2 theoretical, 1 design), `q1`–`q3` · 0 of 8 report an effect size · 6 claims rest on one study
+> **Evidence** · 8 claims (4 for, 3 mixed, 1 against) · 9 studies (3 causal, 3 review, 2 theoretical, 1 design), `q1`–`q3` · 0 of 9 report an effect size · 5 claims rest on one study
 
 ## Description
 An example problem pair pairs a fully worked example with a structurally identical (isomorphic) problem that the learner must solve immediately afterward. The learner studies the expert solution, then applies the same procedure to a near-transfer task, alternating example study and problem solving across a sequence.

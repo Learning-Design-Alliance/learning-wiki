@@ -36,7 +36,7 @@ sources:
 # Adaptive Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 100 claims (57 for, 39 mixed, 4 against) · 93 studies (33 causal, 21 review, 14 design, 10 quant-synthesis, 7 associational, 6 theoretical, 2 qualitative), `q1`–`q4` · 15 of 93 report an effect size · 92 claims rest on one study
+> **Evidence** · 100 claims (57 for, 39 mixed, 4 against) · 94 studies (34 causal, 21 review, 14 design, 10 quant-synthesis, 7 associational, 6 theoretical, 2 qualitative), `q1`–`q4` · 15 of 94 report an effect size · 91 claims rest on one study
 
 ## Conditional relationship
 
