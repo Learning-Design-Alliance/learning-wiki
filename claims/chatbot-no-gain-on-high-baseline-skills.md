@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i0` negligible
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Sysoyev 2023: the intervention came bundled with another change (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i0` No statistically significant between-group differences were found on initiating a dialogue, exchanging greetings, or ending a conversation (t = 0.58; p > 0.05), because students already mastered these skills before the experiment. [→ Sysoyev 2023](#sysoyev-2023)

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Amirnudin 2020: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q2 i?` The treatment group's mean HOTS gain of 32.95 was larger than the control group's gain of 14.09; both groups' pre-to-post improvements were statistically significant on paired t-tests. [→ Amirnudin 2020](#amirnudin-2020)

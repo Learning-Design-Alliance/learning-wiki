@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Chen 2024: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Chen 2024 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Urban pre-service teachers in the flipped classroom achieved significantly higher English proficiency than their urban peers in the traditional classroom (MD = 10.58, p < 0.001). [→ Chen 2024](#chen-2024)

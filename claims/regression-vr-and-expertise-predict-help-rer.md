@@ -49,3 +49,4 @@ Nested multivariable linear regression on 61 participants with HELP-RER(2) as de
 - [First-session outcomes did not differ significantly between the VR and theory groups, suggesting training order matters](first-session-outcomes-no-difference-order-matters.md) — related
 - [After crossover, caregivers trained with 360°-VR achieved significantly higher HELP-RER algorithm scores than those trained only theoretically](vr-training-higher-help-rer-scores-after-crossover.md) — reports the opposite
 - [Most control-group participants improved their HELP-RER score after VR training, while half of the VR-first group did not](crossover-score-improvement-asymmetry.md) — reports the opposite
+- [Prior FBI experience within 1 year was significantly associated with almost all operative-skill outcome variables](fbi-experience-predicts-operative-skills.md) — related

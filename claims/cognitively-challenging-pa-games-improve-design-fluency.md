@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Kolovelonis 2022: groups were assigned but students were analysed as independent · Kolovelonis 2022 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i3` The initial experimental group improved significantly more than the waiting-list control group in each of the three conditions and the total score of the design fluency test. [→ Kolovelonis 2022](#kolovelonis-2022)

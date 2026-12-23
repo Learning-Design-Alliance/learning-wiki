@@ -52,3 +52,4 @@ Phenomenological qualitative phase: thematic analysis of semi-structured Zoom in
 - [In teacher-AI learning task design studies, GenAI tools are predominantly used for lesson planning, prompt generation, and creative ideation, while traditional AI tools are commonly used for designing analytics and feedback](genai-for-planning-ideation-traditional-ai-for-analytics-feedback.md) — related
 - [Medical games are used mainly as complementary devices reinforcing traditional teaching rather than replacing it](games-complementary-not-replacement.md) — related
 - [Visualization functions as a planning and implementation tool, not only for assessing program output](visualization-planning-and-implementation-tool.md) — related
+- [Teacher guidance strengthened confidence mainly for structured GenAI-supported design tasks but did not remove uncertainty in unpredictable teaching situations](guided-confidence-task-specific.md) — related

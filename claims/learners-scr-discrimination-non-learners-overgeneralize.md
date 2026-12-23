@@ -47,3 +47,4 @@ SCR during the stationary anticipation period was analyzed with a 2 × 4 × 2 ×
 ## Related Claims
 - [Learners give higher shock expectancy ratings in the dangerous than safe zone while non-learners show no zone difference](expectancy-ratings-discriminate-learners-only.md) — related
 - [Learners show significantly lower skin conductance level across the task than non-learners](learners-lower-scl-across-task.md) — related
+- [During the personalized-learning phase, skin conductance response frequency was significantly higher in the experimental class than the control class (d = 2.76)](scrf-higher-personalized-phase.md) — related

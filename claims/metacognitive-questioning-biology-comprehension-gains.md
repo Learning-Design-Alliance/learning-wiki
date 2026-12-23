@@ -24,6 +24,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2024 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Sadykova A 2024: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` Eighth-graders who received metacognition-guided instruction achieved higher post-intervention biology test scores than controls, controlling for pre-test scores, learning approaches and gender. [→ Sadykova A 2024](#sadykova-a-2024)

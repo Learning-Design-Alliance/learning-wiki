@@ -13,7 +13,7 @@ generated:
 # Working Memory
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 222 claims (127 show a difference, 60 mixed, 35 no difference) · 183 studies (80 causal, 38 associational, 30 review, 18 quant-synthesis, 9 theoretical, 4 qualitative, 3 design), `q1`–`q4` · 40 of 183 report an effect size · 213 claims rest on one study
+> **Evidence** · 223 claims (128 show a difference, 60 mixed, 35 no difference) · 184 studies (81 causal, 38 associational, 30 review, 18 quant-synthesis, 9 theoretical, 4 qualitative, 3 design), `q1`–`q4` · 41 of 184 report an effect size · 214 claims rest on one study
 
 ## Description
 How much a learner can hold and manipulate at once. It is the best-evidenced dimension here and the most directly actionable: it converts into element counts per screen, whether two sources must be read together, and whether a problem is given whole or as a worked example. Capacity is near-fixed, but *effective* capacity is not — prior knowledge supplies the schemas that let several items be held as one, which is why the same screen overloads a novice and not an expert [~S].
@@ -268,6 +268,7 @@ How much a learner can hold and manipulate at once. It is the best-evidenced dim
 - [The VR advantage in reduced cognitive load is stronger for mental load than for mental effort](../claims/vr-mental-load-reduction-stronger-than-mental-effort.md) [+W] — measured as an outcome of the instruction studied
 - [VR induces higher extraneous cognitive load than video, and extraneous load is negatively associated with self-efficacy](../claims/vr-higher-extraneous-cognitive-load-than-video.md) [+M] — measured as an outcome of the instruction studied
 - [Worked examples impose lower extraneous cognitive load than question prompts, with equal intrinsic load](../claims/worked-examples-lower-extraneous-cognitive-load.md) [+M] — measured as an outcome of the instruction studied
+- [Gesture-based Leap Motion instruction improved Grade 12 EFL learners' working memory capacity more than traditional instruction over six weeks.](../claims/gesture-based-efl-working-memory-gains.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 

@@ -13,7 +13,7 @@ generated:
 # Critical Thinking
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 279 claims (207 show a difference, 40 mixed, 32 no difference) · 195 studies (107 causal, 28 review, 21 associational, 12 design, 10 quant-synthesis, 9 theoretical, 8 qualitative), `q1`–`q3` · 40 of 195 report an effect size · 277 claims rest on one study
+> **Evidence** · 285 claims (211 show a difference, 42 mixed, 32 no difference) · 201 studies (113 causal, 28 review, 21 associational, 12 design, 10 quant-synthesis, 9 theoretical, 8 qualitative), `q1`–`q3` · 43 of 201 report an effect size · 283 claims rest on one study
 
 ## Description
 Critical thinking is purposeful, reasoned evaluation: asking who is presenting information, in what context and on what evidence, considering several perspectives and kinds of evidence before drawing an inference, and using that to make decisions and solve problems. It combines a set of reasoning skills with a disposition to use them. It is often measured by questionnaires about attitudes toward critical thinking, as well as by reasoning tasks.
@@ -299,7 +299,7 @@ It draws on [metacognition](metacognition.md) (monitoring one's own reasoning), 
 - [POPBLSTAD showed high effect sizes for critical thinking versus STAD (0.68), POPBL (0.65), and conventional learning (0.82)](../claims/popblstad-critical-thinking-effect-sizes-high.md) [+M] — measured as an outcome of the instruction studied
 - [Flipped classroom implementation improves grade 9 students' critical thinking skills relative to traditional instruction](../claims/fc-improves-grade9-critical-thinking.md) [+M] — measured as an outcome of the instruction studied
 - [Sandwich teaching significantly improved nursing students' total critical thinking disposition, with significant gains in systematization ability and cognitive maturity](../claims/sandwich-teaching-improved-critical-thinking-nursing.md) [+W] — measured as an outcome of the instruction studied
-- [A-5E-STEM teaching produced greater higher-order thinking skills than 5E-STEM and conventional didactic methods across collaboration tendency, critical thinking awareness, and problem-solving tendency](../claims/a5e-stem-greater-higher-order-thinking-skills.md) [+M] — measured as an outcome of the instruction studied
+- [Students taught with A-5E-STEM rated their higher-order thinking (collaboration tendency, critical thinking awareness, problem-solving tendency) higher than students taught with 5E-STEM or conventional didactic methods](../claims/a5e-stem-greater-higher-order-thinking-skills.md) [+M] — measured as an outcome of the instruction studied
 - [The authors conclude that students' critical thinking skills do not affect student learning outcomes](../claims/academic-ability-no-effect-learning-outcomes.md) [-W] — learners who differ on it differ in outcomes
 - [Gender differences do not affect students' critical thinking abilities in controversial religious issues learning](../claims/gender-no-effect-critical-thinking-controversial-issues.md) [-M] — learners who differ on it differ in outcomes
 - [Implementing controversial religious issues in learning improves students' critical thinking skills in higher education](../claims/controversial-religious-issues-improve-critical-thinking.md) [+M] — measured as an outcome of the instruction studied
@@ -337,6 +337,12 @@ It draws on [metacognition](metacognition.md) (monitoring one's own reasoning), 
 - [AI-assisted feedback and assessment significantly improved design students' critical thinking dispositions relative to a no-AI control after controlling for pre-test scores](../claims/ai-feedback-improves-design-students-critical-thinking.md) [+M] — measured as an outcome of the instruction studied
 - [Culturally integrated TEE-model Pancasila and Civic Education teaching materials significantly improve secondary students’ critical thinking skills compared with conventional materials](../claims/tee-cultural-materials-improve-critical-thinking.md) [+M] — measured as an outcome of the instruction studied
 - [The AI-assisted experimental group improved significantly from pre-test to post-test on critical thinking dispositions (Wilcoxon p < 0.001)](../claims/ai-group-significant-pre-post-gain.md) [+M] — measured as an outcome of the instruction studied
+- [After an immersive VR evaluation intervention, pre-service teachers' overall educational software evaluation scores rose from a mean of 10.93 to 16.23](../claims/vr-haptic-overall-evaluation-score-gain.md) [+W] — measured as an outcome of the instruction studied
+- [AI-CAS-PBL students reported higher self-efficacy and higher critical-thinking disposition than conventional PBL students](../claims/ai-cas-pbl-higher-self-efficacy-critical-thinking.md) [+M] — measured as an outcome of the instruction studied
+- [All three measured critical thinking dimensions rose from pre-test to post-test, with the largest gain in evaluation of multiple perspectives, in one uncontrolled pre-post study](../claims/ctr-dimension-level-gains.md) [+M] — measured as an outcome of the instruction studied
+- [Integrated model improves overall critical thinking disposition but not the higher-order subscales open-mindedness, systematicity, truth-seeking, and cognitive maturity](../claims/flipped-mini-cex-ctdi-subscale-limits.md) [~M] — measured as an outcome of the instruction studied
+- [Scaffolded dialogic peer feedback shifted discourse from simple agreement toward evidence-based argumentation relative to the control](../claims/sdf-vs-df-epistemic-network-shift.md) [+M] — measured as an outcome of the instruction studied
+- [Structured AI feedback favored four of five critical thinking dimensions (Evaluation of Arguments, Interpretation, Recognition of Assumptions, Inference) while Deduction showed no significant difference](../claims/critical-thinking-dimension-differences-structured-ai-feedback.md) [~W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **California Critical Thinking Disposition Inventory** (Facione et al., 2001): learner questionnaire on attitudes and dispositions toward critical thinking.

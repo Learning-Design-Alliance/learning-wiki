@@ -45,6 +45,6 @@ ANCOVA in the same quasi-experiment (N = 58) found the experimental group had si
 
 
 ## Related Claims
-- [The metaverse simulation program increased nursing students' critical thinking ability more than an online lecture alone](metaverse-simulation-increases-critical-thinking.md) — related
+- [Nursing students' self-reported critical thinking disposition rose more after a metaverse simulation program than after an online lecture alone](metaverse-simulation-increases-critical-thinking.md) — related
 - [A metaverse-based early onset schizophrenia nursing simulation program increased nursing students' knowledge more than an online lecture alone](metaverse-simulation-increases-schizophrenia-knowledge.md) — related
 - [The metaverse simulation program did not improve learning self-efficacy or learning satisfaction and confidence relative to an online lecture alone](metaverse-simulation-no-self-efficacy-satisfaction-gains.md) — related

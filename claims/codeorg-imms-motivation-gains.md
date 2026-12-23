@@ -73,3 +73,5 @@ Per-dimension paired t-tests on IMMS. Attention (t = -5.24), Relevance (t = -6.1
 - [Students rated the program's ARCS confidence component significantly lower than attention, relevance, and satisfaction](arcs-confidence-lower-than-other-components.md) — related
 - [Post-training PCSMN competency scores were higher than pre-training but the difference was not statistically significant](pcsmn-gains-not-significant-military-nurse-cpd.md) — related
 - [Student motivation to learn kinesiology, measured by the IMMS, improved across semesters of increasing XR-immersive lab content, with significant gains in confidence, relevance, and satisfaction](xr-labs-imms-motivation-improved-across-semesters.md) — related
+- [Kahoot-based formative assessment was associated with nominally significant post-intervention differences in motivation, satisfaction, and self-reported perceived knowledge retention](kahoot-motivation-satisfaction-perceived-retention.md) — related
+- [Motivation toward instructional materials increased significantly within all three delivery-mode groups after instruction](within-group-imms-increases-all-three-groups.md) — related

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Bhatt MW 2025: no comparison group (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i3` All inter-factor correlations were substantial, with perceived interaction control and VR visual reality most strongly correlated (r = 0.82), and immersive learning correlated with motivation at 0.70. [→ Bhatt MW 2025](#bhatt-mw-2025)
@@ -48,3 +49,4 @@ Pearson correlation analysis of the questionnaire data (Table 2) from the study'
 - [Emergency physicians' experience of presence in immersive VR correlates strongly with their perceived training effectiveness (r=.53)](presence-correlates-perceived-training-effectiveness-vr.md) — related
 - [Self-rated intrinsic motivation scores rose from pretest to posttest after VR training in one uncontrolled pre-post study (d=0.61), and presence correlated strongly with posttraining intrinsic motivation (r=.62)](vr-training-increased-intrinsic-motivation.md) — related
 - [Perceived quality of the VR experience correlates positively with motivation (Attention, Relevance, Confidence, Satisfaction) and sense of virtual presence (p < 0.05)](vr-experience-quality-positive-motivation-correlations.md) — related
+- [Immersive experience, emotional engagement, and improved memory outcomes are strongly related in VR history learning](immersion-emotion-memory-relationship.md) — related

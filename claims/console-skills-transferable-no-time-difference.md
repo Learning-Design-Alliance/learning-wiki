@@ -50,3 +50,4 @@ Crossover pilot trial at the International Medical Robotics Academy with ten par
 - [Risk and safety metrics show no increased error risk on either robotic platform, supporting safe contemporaneous multi-console training](risk-safety-metrics-equivalent.md) — related
 - [All ten participants perceived multi-platform access as beneficial and console skills as transferrable across platforms](participants-perceive-skills-transferrable.md) — related
 - [Second console times were slower on average by the end of the intensive simulation protocol, potentially due to fatigue](fatigue-slows-second-console-times.md) — related
+- [The transfer process violates the ergodicity assumption, so group-mean analyses conceal person-specific transferrer types](ergodicity-violation-conceals-transferrer-types.md) — related

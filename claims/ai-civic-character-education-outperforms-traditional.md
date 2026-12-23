@@ -36,6 +36,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 3 causal `r?` · `q3` · `i2` medium
 > **Currency** · newest study 2026 · checked against its sources 2026-12-12 (automated, 3 of 3 entries) · not reviewed by a person
+> **Design limits** · Warlim W 2026: groups were assigned but students were analysed as independent · Warlim W 2026 (2): groups were assigned but students were analysed as independent · Warlim W 2026 (3): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q3 i2` Repeated-measures ANOVA showed a significant main effect for intervention, F(1,238) = 18.47, p < 0.001, η²p = 0.074, and a significant Time × Intervention interaction, η²p = 0.052. [→ Warlim W 2026](#warlim-w-2026)

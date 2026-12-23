@@ -49,3 +49,4 @@ Knowledge retention was tested two weeks after the six-week course ended in the 
 - [Medical students using a virtual simulation experiment system achieved higher operational skill scores than students taught by traditional laboratory methods](vse-higher-operational-skill-scores.md) — related
 - [VSE students reported higher experimental interest, confidence, and willingness to participate than traditionally taught students](vse-higher-motivation-engagement.md) — related
 - [VR-trained participants retain more knowledge after four weeks (89%) than traditionally trained participants (72%)](vr-training-knowledge-retention-four-weeks.md) — related
+- [VR group showed higher one-week knowledge retention than lecture group (d = 1.53)](vr-higher-one-week-retention.md) — related

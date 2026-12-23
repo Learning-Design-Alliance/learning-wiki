@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Vu Thi Ha 2023: groups were assigned but students were analysed as independent · Vu Thi Ha 2023 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` A-5E-STEM produced significantly greater relevance, confidence, and satisfaction means than both 5E-STEM and conventional didactic teaching. [→ Vu Thi Ha 2023](#vu-thi-ha-2023)
@@ -67,6 +68,6 @@ LSD post-hoc comparison of the 5E-STEM class (6A4) and the conventional class (6
 - [Teaching science using the A-5E-STEM model yielded higher learning achievements than 5E-STEM and conventional didactic methods](a5e-stem-greater-achievement-than-5e-stem-and-didactic.md) — related
 - [A-5E-STEM teaching produced greater learning attention than 5E-STEM, which exceeded conventional didactic methods](a5e-stem-greater-learning-attention.md) — related
 - [A class taught with A-5E-STEM reported greater learning interest than classes taught with 5E-STEM and conventional didactic methods across cognitive attention, learning emotion, and thinking activity](a5e-stem-greater-learning-interest.md) — related
-- [A-5E-STEM teaching produced greater higher-order thinking skills than 5E-STEM and conventional didactic methods across collaboration tendency, critical thinking awareness, and problem-solving tendency](a5e-stem-greater-higher-order-thinking-skills.md) — related
+- [Students taught with A-5E-STEM rated their higher-order thinking (collaboration tendency, critical thinking awareness, problem-solving tendency) higher than students taught with 5E-STEM or conventional didactic methods](a5e-stem-greater-higher-order-thinking-skills.md) — related
 - [No significant difference between groups in self-confidence in learning or total satisfaction-and-confidence scores](no-self-confidence-difference-game-simulation.md) — reports the opposite
 - [VRS teaching produced significantly higher posttest learning attention than traditional teaching, with no between-group differences in overall motivation or relevance and satisfaction](vrs-higher-learning-attention-posttest.md) — related

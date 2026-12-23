@@ -227,6 +227,9 @@ def anova_rows(text):
             # extraction ran together ("Pre-survey 79.846 52 8.445 −1.482", oa-w7154157600)
             if re.match(r"\D*\d*\.?\d+\s+\d+\s+\d*\.?\d+\s+[-−–]\s?\d*\.\d+", row):
                 continue
+            # thousands separators, Western or Indian, before a decimal point ("1,767,313.886",
+            # "2,33,202.000"): one number, not three
+            row = re.sub(r"(?<![\d.,])\d{1,3}(?:,\d{2,3})*,\d{3}(?=\.\d)", lambda m: m.group(0).replace(",", ""), row)
             # df written as arithmetic ("2-1=1", "200 - 2 = 198"): keep only the result
             row = re.sub(r"(?<![\w.])\d+\s*[-−–]\s*\d+\s*=\s*(\d+)(?![\w.])", r"\1", row)
             nums = re.findall(r"(?<![\w.])(\d+\.\d+|\d+|\.\d+)(?![\w.])", row)   # ".398": APA drops the leading zero

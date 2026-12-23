@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Dapari 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i3` Repeated-measures ANOVA showed significant within-group reductions on all three DAS outcomes in both groups, with large η² values in the intervention group (e.g., stress η² = 0.921). [→ Dapari 2022](#dapari-2022)
@@ -61,3 +62,4 @@ Repeated-measures ANOVA within each arm of the cluster RCT. The article prints �
 - [University students who completed an online stress-and-learning self-help program showed reduced anxiety symptoms over 8 weeks, while control students did not](online-self-help-program-reduces-student-anxiety-covid.md) — related
 - [Both intervention groups showed a lasting reduction in self-reported symptoms of depression, anxiety, and stress at one-month follow-up](self-talk-training-reduces-dass-symptoms.md) — related
 - [Coaching interventions improve psychological well-being outcomes including depression, anxiety, and stress in graduate health professions students](coaching-improves-psychological-wellbeing.md) — related
+- [Clever Kids attendance reduces parent-reported anxiety and depression in children with dyslexia, maintained at follow-up; child-reported reductions did not show significant interactions](clever-kids-reduces-parent-reported-anxiety-depression.md) — related

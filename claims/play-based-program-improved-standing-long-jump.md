@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Kurnaz 2024: the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` The play-based program group improved explosive leg power on the standing long jump over 10 weeks relative to the control group, per a significant group×time interaction. [→ Kurnaz 2024](#kurnaz-2024)

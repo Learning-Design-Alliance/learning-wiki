@@ -103,3 +103,5 @@ Qualitative interviews with experimental-group participants. Student C said "The
 - [Students were more enjoyable and performed better learning vocabulary with chatbots than with traditional learning methods](chatbots-vocabulary-learning-better-than-traditional-methods.md) — related
 - [Students taught with AIGC digital scenarios reported higher learning interest and satisfaction than traditionally taught peers](aigc-scenario-teaching-raises-interest-and-satisfaction.md) — related
 - [Students and teachers perceived number talks as distinctive, engaging, instructive, stimulating, and enjoyable](students-view-number-talks-enjoyable.md) — related
+- [Most surveyed Grade 11 students preferred collaborative project-based learning and engineering-oriented activities](grade-11-students-prefer-collaborative-pbl.md) — related
+- [Preschool children reported high interest in learning through the computer games (mean 4.18 on a 5-point scale)](preschool-game-learning-interest.md) — related

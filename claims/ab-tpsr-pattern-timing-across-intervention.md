@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Jiménez-Parra 2022: the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` The relationship of innovative teaching patterns occurred only in the EG teacher, beginning to be significant from the middle of the intervention and accentuating in the last weeks. [→ Jiménez-Parra 2022](#jimenez-parra-2022)

@@ -47,3 +47,4 @@ Within-group comparisons in the randomized crossover trial. The authors hypothes
 ## Related Claims
 - [A simulation-based blended learning program yields significantly higher PIVC insertion knowledge, confidence, and skills than wait-list control in a simulated environment](blended-simulation-pivc-training-improves-knowledge-confidence-skills.md) — related
 - [Within-group knowledge, confidence, and skills improve significantly after the blended training in each group when it receives the intervention](within-group-pivc-gains-after-training.md) — related
+- [VR-based medication administration training increases nursing students' confidence, with gains tied to the timing of VR exposure](vr-medication-training-increases-nursing-confidence.md) — related

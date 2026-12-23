@@ -52,3 +52,4 @@ Primary outcome analysis of the Prolific randomized controlled trial (N=356): Kr
 - [All models perform better on structured output tasks than on open-ended competencies, with significant per-model differences across competencies](l2-bench-structured-vs-open-ended-competencies.md) — related
 - [Prompting patterns were unrelated to task performance but understanding-driven prompters with high-quality prompts showed significantly greater learning gains](understanding-driven-prompting-predicts-learning.md) — related
 - LLM guidance did not significantly increase the total number of victims saved in the simulated search-and-rescue task — related
+- [AI and dose-matched human process feedback show no average difference in metacognitive regulation, though the trial was underpowered so equivalence is not inferable](ai-human-feedback-no-average-difference-metacognition.md) — related

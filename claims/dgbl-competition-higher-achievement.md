@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Chen C-C and Tu H-Y 2021: the intervention came bundled with another change (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q3 i?` Post-test learning achievement differed significantly across CG, EG1, and EG2 (p < 0.001), with EG2 highest, EG1 and EG2 both higher than CG. [→ Chen C-C and Tu H-Y 2021](#chen-c-c-and-tu-h-y-2021)

@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Emily Grass 2024: no comparison group · Emily Grass 2024 (2): no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` In a post-training feedback survey, participants identified the role-playing scenarios and practice with the I-RANT tool as the most well-liked aspect of the session. [→ Emily Grass 2024](#emily-grass-2024)

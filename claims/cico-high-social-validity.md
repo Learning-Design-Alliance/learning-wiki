@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Sottilare 2023: no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Behavior Education Program Acceptability Questionnaire ratings were high across student, parent, and teacher groups. [→ Sottilare 2023](#sottilare-2023)
@@ -55,3 +56,4 @@ Social validity survey completed by five of eight participants (two students, on
 - [CICO was implemented with 100% fidelity by coordinators and teachers, with parent DRC use averaging 80% of sessions](cico-implementation-fidelity-100-percent.md) — related
 - [Check-In/Check-Out increased academic engagement with medium-to-large Tau-U effects in three at-risk first-grade students](cico-increases-academic-engagement-tau-u.md) — related
 - [Problem behavior fell from pre-test to post-test after Check-In/Check-Out, in one uncontrolled pre-post study, with Tau-U effects ranging from small to large across students](cico-reduces-problem-behavior-tau-u.md) — related
+- [Educators and parents rated the ASAP intervention as highly acceptable, with similar ratings across PD conditions](asap-high-social-acceptability.md) — related

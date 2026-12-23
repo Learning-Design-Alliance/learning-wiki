@@ -73,3 +73,4 @@ ANCOVA comparison of the two training groups on the task least similar to Cogmed
 - [WM training in TD children produces a small-to-medium near-transfer effect on memory-task performance at immediate posttest](wm-training-near-transfer-memory-tasks-td-children.md) — related
 - [In patients with acquired brain injury, WOME training replicates near transfer to untrained WM tasks and related daily-life benefits](wome-brain-injury-patients-near-transfer-daily-life.md) — related
 - [Working-memory training transfers to the digit-span task but not to the reading-span task](transfer-to-digit-span-not-reading-span.md) — related
+- [Functional activation of metacognitive strategy functions declines as transfer distance increases, with a smaller training-control gap at far distance](functional-activation-declines-with-transfer-distance.md) — related

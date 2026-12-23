@@ -57,3 +57,4 @@ Post-session on-site questionnaires (51 items, four domains) from the experiment
 - [Resident satisfaction with TEE training did not differ significantly among the three teaching methods](no-satisfaction-difference-among-tee-teaching-methods.md) — related
 - [Students evaluated the CPS experience positively, most appreciating group discussion and knowledge sharing](students-evaluate-cps-positively.md) — related
 - [Senior nursing students report above-average satisfaction with the online learning method](high-satisfaction-online-learning-method-nursing.md) — related
+- [Intervention students rated all four domains of the intervention-specific questionnaire above 4.2 on a five-point scale, with peer interaction rated most favourably](boppps-peer-instruction-intervention-specific-ratings-above-4-2.md) — related

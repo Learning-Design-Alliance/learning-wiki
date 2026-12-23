@@ -45,7 +45,8 @@ The authors state their findings have implications for designing training progra
 - [Skill group, temporal and spatial occlusion interact: skilled keepers lose little accuracy from hip-only occlusion at ball contact while less-skilled keepers lose much more](../claims/three-way-occlusion-interaction-expertise.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Incorporate auditory cues into technical skill and perceptual anticipatory training](incorporate-auditory-cues-sport-training.md)
 
 ## Examples
 -

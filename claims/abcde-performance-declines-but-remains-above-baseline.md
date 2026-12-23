@@ -56,3 +56,5 @@ Wilcoxon signed-rank comparison of total primary assessment scores of the same 3
 - [Among participants who showed improvement, performance remained better 4 weeks post-training than before training in a within-group pre-test-to-post-test comparison](training-benefits-retained-four-weeks.md) — related
 - [Despite decline from post-simulation levels, delayed procedural skill scores remain significantly above pre-simulation baseline](delayed-scores-above-baseline.md) — related
 - [Confidence gains from the simulation course remained significantly above baseline at 6 months for all five procedures](ohns-simulation-confidence-sustained-6-months.md) — related
+- [Video-prepared students showed no statistically significant performance decline one week later](instructional-video-skills-retained-one-week.md) — related
+- [At 6 months, the cluster with facility-based simulation package access outperformed the delayed cluster on the aggregate OSCE](simulation-package-aggregate-osce-advantage-6-months.md) — related

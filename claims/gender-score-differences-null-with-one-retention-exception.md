@@ -79,3 +79,4 @@ Exploratory subgroup analysis in Study 1 at the seven-day retention test; female
 - [Female raters scored residents significantly lower than male raters on the ICAR (6.12 vs 6.82), the only significant rater-characteristic main effect](rater-gender-effect-icar-scores.md) — related
 - [Female players significantly outperform male players on tutorial scores even though males play more games per day](females-outperform-males-tutorial-scores.md) — related
 - [SDG-related knowledge ratings did not differ significantly by gender on any item](no-gender-differences-sdg-knowledge.md) — related
+- [No statistically significant differences in 6-month knowledge scores by role assignment or sex; exploratory role effects on methodology and skills perceptions were nominal only](masscas-role-sex-subgroups-knowledge-null.md) — related

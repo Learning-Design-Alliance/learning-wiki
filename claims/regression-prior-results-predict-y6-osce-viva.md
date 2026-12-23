@@ -70,3 +70,4 @@ Linear regression model of Y6 Management Viva results (Table 7) with the same co
 - [In Year 3 OSCE results, examination site had the largest effect among the variables considered yet was not statistically significant, while Year 3 MCQ results had a small significant impact](y3-osce-site-effect-largest-not-significant.md) — related
 - [Prior vocational training as a pharmacy technician has no detectable influence on OSCE performance in this cohort](prior-pharmacy-technician-training-no-influence-osce.md) — related
 - [Educational background and rurality showed no significant effect on medical program performance outcomes](no-effect-educational-background-rurality-outcomes.md) — possibly the same claim (merge candidate)
+- [Subgroup analyses by examination site and procedural step showed no statistically significant between-group differences in OSCE improvement, with small and unsystematic effects](osce-subgroup-sites-steps-null.md) — related

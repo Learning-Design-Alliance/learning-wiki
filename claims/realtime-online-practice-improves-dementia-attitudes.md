@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`–`q3` · `i3` large
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Ueno K 2023: the comparison group also received the intervention (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` ADS scores improved after online clinical practice in both groups (main effect F = 12.891, p = 0.002) with no group × time interaction (F = 0.033, p = 0.858); no effect size is printed for the ANOVA. [→ Ueno K 2023](#ueno-k-2023)

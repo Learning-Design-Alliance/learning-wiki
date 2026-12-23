@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Chiang C-H 2021: the intervention came bundled with another change (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q3 i?` In a randomized controlled trial, the group × time interaction for teamwork was not statistically significant (β=1.025; P=0.28); equivalence was not tested. [→ Chiang C-H 2021](#chiang-c-h-2021)
@@ -48,6 +49,6 @@ In the same GEE analysis of the RCT (N=68), the teamwork interaction was "not fo
 - [Collaboration](../learner-variables/collaboration.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [SVVR training significantly improves inexperienced drug-use-prevention volunteers' problem-solving skills compared with no training](svvr-improves-volunteer-problem-solving.md) — related
+- [Inexperienced drug-use-prevention volunteers given SVVR training with group discussion reported larger gains in problem-solving than volunteers given no training](svvr-improves-volunteer-problem-solving.md) — related
 - [SVVR training significantly improves inexperienced volunteers' self-efficacy for helping students quit drug use compared with no training](svvr-improves-volunteer-self-efficacy.md) — related
 - [HF simulation shows no significant benefit for satisfaction, confidence, or teamwork behaviors, and no long-term knowledge retention benefit](hf-simulation-null-secondary-outcomes.md) — related

@@ -56,3 +56,4 @@ Experimental contrast on ASSIST student outcomes from the RCT (N = 158 teachers)
 - [More teacher time using A2i software is associated with less classroom time in disruption and discipline events](a2i-use-fewer-disruptions.md) — related
 - [Coaching produced no significant additional gains on teacher self-reported efficacy or stress beyond the school-wide professional development](coaching-no-additional-selfreport-gains.md) — related
 - [Field observations showed high time on task, no disruptive behavior, and a teacher role shift from instructor to coach during the simulation](lego-simulation-field-observations.md) — related
+- [Teacher ratings of student disruptions are strongly affected by the student group taught, whereas teacher self-ratings of their own instructional behaviors are less affected](student-group-effects-disruption-versus-self-ratings.md) — related

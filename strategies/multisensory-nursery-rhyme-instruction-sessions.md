@@ -46,6 +46,7 @@ The article's intervention gave eleven pre-K children explicit instruction on te
 
 - [Brain-Based Learning Activities](brain-based_learning_activities.md)
 - [Use colourful, attractive, and purposeful multisensory materials at the pre-reading phase to draw students' attention to the reading text.](multisensory-materials-pre-reading-phase.md)
+- [Implement playful oral-language stimulation sessions three times per week using rhymes, chants, and tongue twisters with trained teachers](oral-language-stimulation-session-strategy.md)
 
 ## Examples
 -

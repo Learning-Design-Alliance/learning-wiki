@@ -23,7 +23,7 @@ A curricular one-to-one mentoring programme run by the University of Vic–Centr
 - **UFV first-year curricular mentoring program**: The UFV first-year mentoring program is a curricular form of educational accompaniment consisting of "a process of accompaniment which includes six individual mentoring sessions of one hour", three per semester, each targeting specific intrapersonal competences (deep look, proactivity, self-reliance, self-awareness, self-acceptance, personal development, search for meaning). Sessions are one-to-one with professional mentors, obligatory, and graded; deliverables account for 25% of the final course grade. (Crespí P et al. (2023))
 
 ### Claims
-- [A year of curricular individual mentoring significantly improved first-year students' intrapersonal competences from pre-test to post-test](../claims/ufv-mentoring-improved-intrapersonal-competences-prepost.md) [+M]
+- [First-year students' self-reported intrapersonal competences rose significantly from pre-test to post-test over a year of curricular individual mentoring](../claims/ufv-mentoring-improved-intrapersonal-competences-prepost.md) [+M]
 - [Students perceived the mentoring program as strongly impacting their integral formation, most often naming self-awareness, self-acceptance and search for meaning in life as most developed](../claims/ufv-mentoring-student-perceived-impact-interviews.md) [+M]
 
 ## Related Products and Programmes

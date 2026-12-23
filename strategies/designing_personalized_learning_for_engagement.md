@@ -65,8 +65,10 @@ Personalization raises engagement most reliably when it targets autonomy and com
 6. Fade choice scaffolding over time, moving learners toward self-directed path selection.
 
 ## Related Strategies
+
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — personalization is most effective when tasks connect to what each learner already knows
 - [Action-Oriented Feedback](action-oriented-feedback.md) — feedback drives the adjustment loop that personalized pathways depend on
+- [Adopt a Guided Autonomy framework: phased freedom with recommended routes plus cognitive scaffolding for dynamic difficulty](guided-autonomy-vr-narrative-design-strategy.md)
 
 ## Examples
 - **[Khan Academy](https://www.khanacademy.org)** — mastery-based pacing lets learners progress at individual rates while teachers assign differentiated content; hints and retries reduce the cost of productive struggle.

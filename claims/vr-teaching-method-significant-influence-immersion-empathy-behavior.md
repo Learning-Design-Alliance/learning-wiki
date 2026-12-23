@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3` · `i3` large
 > **Currency** · newest study 2021 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Chiang TH-C 2021: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i3` Different teaching methods significantly influence students' immersion, empathy, and actual behaviors in environmental education (Wilks' lambda = 0.217, F(3,58) = 69.911, p < 0.001, partial η² = 0.783). [→ Chiang TH-C 2021](#chiang-th-c-2021)

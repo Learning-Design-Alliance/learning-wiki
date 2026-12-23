@@ -66,3 +66,4 @@ Same analysis: extraneous load showed "1-tailed r=−0.29; P=.003" with diagnost
 ## Related Claims
 - [Intrinsic cognitive load during the scenario negatively predicted problem-solving performance (ANCOVA, p = .01)](cognitive-load-negatively-predicts-problem-solving.md) — related
 - [High state-anxiety immediately after the simulation scenario is associated with higher extraneous cognitive load, but not intrinsic load or self-perceived learning](state-anxiety-associated-with-extraneous-load.md) — related
+- [Cognitive Load and Cybersickness are negatively associated, and Learning Engagement positively associated, with Diagnostic Performance](load-sickness-engagement-diagnostic-performance-paths.md) — a narrower finding that bears on this claim

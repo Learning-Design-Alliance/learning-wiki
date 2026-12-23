@@ -68,6 +68,7 @@ The article recommends tailoring support to teacher profiles: "Cluster 3 require
 - [Tailor feedback resources: full feedback devices for healthcare professionals, simpler tools and instructional design for lay persons](tailor-cpr-feedback-to-trainee-population.md)
 - [Map the progression of Intelligent-TPACK dimensions onto SQD-model pillars with curated AI tools, and embed self-efficacy sources in teacher training](map-itpack-onto-sqd-pillars.md)
 - [Provide differentiated scaffolding in chatbot-supported game-based learning: challenging open tasks for high achievers, specific cues and engaging videos for low achievers](differentiated-scaffolding-chatbot-game-learning.md)
+- [Assess baseline cognitive profiles and personalize training through differentiated content and tiered complexity modules](baseline-cognitive-profile-personalized-training-strategy.md)
 
 ## Examples
 -

@@ -17,7 +17,7 @@ sources:
 # Train science teachers to teach brain-based learning techniques and integrate them into science textbooks
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (2 causal), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 Based on the mental group's longer-lasting retention advantage, the authors recommend that science teachers be trained in the four brain-based learning techniques and that these methods be integrated into science textbooks. The stated aim is "helping students to make more connections with different aspects of the scientific concepts under study and to construct more associations with their everyday experiences". The recommendation rests on the postponed-test advantage of the mental group over the control group.

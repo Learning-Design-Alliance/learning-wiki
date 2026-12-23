@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Pongsakorn Sangngeon 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Post-intervention performance-based rubric ratings of instructional English competence averaged M = 4.22 (SD = 0.39) on a five-point scale, with confidence highest (M = 4.31, SD = 0.36). [→ Pongsakorn Sangngeon 2026](#pongsakorn-sangngeon-2026)

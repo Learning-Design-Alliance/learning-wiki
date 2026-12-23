@@ -45,6 +45,6 @@ Student's t test comparing post-test total intrapersonal competence scores of wo
 
 
 ## Related Claims
-- [A year of curricular individual mentoring significantly improved first-year students' intrapersonal competences from pre-test to post-test](ufv-mentoring-improved-intrapersonal-competences-prepost.md) — related
+- [First-year students' self-reported intrapersonal competences rose significantly from pre-test to post-test over a year of curricular individual mentoring](ufv-mentoring-improved-intrapersonal-competences-prepost.md) — related
 - [Men scored higher than women on academic hope subscales and academic motivation in this sample](men-higher-hope-descriptives.md) — related
 - [Women PA students show higher ethnocultural empathy and lower colorblindness and depersonalization than men](gender-differences-empathy-colorblindness-burnout.md) — related

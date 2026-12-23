@@ -58,3 +58,4 @@ Thematic analysis of qualitative data across studies found "Technical limitation
 - [The standard training program showed intermediate effects on three values-related competencies but no effect on three technical competencies](values-competencies-intermediate-technical-no-effect.md) — related
 - [Using Second Life for physics teaching is limited by system instability, a high learning curve requiring hours of basic-task familiarisation, and inability to export simulations to web browsers](sl-instability-learning-curve-no-export.md) — related
 - [Participants most frequently cited missing nonverbal cues and occasionally unrealistic patient responses as platform limitations](cbt-trainer-limitations-nonverbal-cues-unrealistic-responses.md) — related
+- [Participants identified limited game features and technical constraints as weaknesses of the GBL module.](gbl-module-qualitative-weaknesses-features-technical.md) — a narrower finding that bears on this claim

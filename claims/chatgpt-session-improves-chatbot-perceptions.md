@@ -47,3 +47,4 @@ Pretest-posttest survey of 102 participants who learned chosen economic or busin
 ## Related Claims
 - [Participants who used ChatGPT V4 consistently reported higher post-session ratings than those who used V3.5 across enjoyment, comfort, clarity, quality, and classroom-integration preferences.](gpt4-users-rate-experience-higher-than-gpt35.md) — related
 - [GenAI chatbot yielded immediate essay score gains but no gains in intrinsic motivation or longer-term knowledge outcomes](genai-immediate-gains-no-motivation-longterm.md) — reports the opposite
+- [Post-session student perceptions rose from baseline in both formats, with the gamified group reporting notably higher scores across all four comparative domains in the CNS session](likert-post-session-gamified-higher-cns.md) — related

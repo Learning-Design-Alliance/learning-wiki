@@ -54,3 +54,4 @@ Stress and fatigue results from the ten-surgeon crossover simulation study, meas
 - [Music reduces electromyographic activation of the extensor digitorum during robotic surgical simulation, an indicator of muscle fatigue](music-reduces-muscle-activation-emg-surgery.md) — related
 - [Heart rate and heart rate variability analysis is the most used physiological stress monitoring tool in surgical educational environments](hr-hrv-most-used-surgical-stress-monitoring.md) — a broader claim this one bears on
 - [Self-reported fatigue does not differ meaningfully between robotic and laparoscopic simulation among novice medical students](no-clinical-fatigue-difference-rs-ls.md) — related
+- [Internal load showed a dissociated pattern under constraints-led training: perceived fatigue fell significantly more while average heart rate and session-RPE did not differ](internal-load-dissociation-fatigue.md) — related

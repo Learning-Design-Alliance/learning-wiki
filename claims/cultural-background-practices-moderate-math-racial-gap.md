@@ -41,6 +41,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q2` · `i1`–`i3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Brady Laura M. 2024 (3): the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Practices validating students' cultural backgrounds significantly moderated the relationship between race and Math performance (p = 0.02). [→ Brady Laura M. 2024](#brady-laura-m-2024)

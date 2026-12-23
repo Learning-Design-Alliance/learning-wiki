@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Martinsen SSS 2021: no comparison group (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q3 i?` In a cluster randomised trial, all intervention-group students completed at least eight mini-CEX assessments (mean 8.4, SD 0.8). [→ Martinsen SSS 2021](#martinsen-sss-2021)

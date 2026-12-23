@@ -9,6 +9,7 @@ generated:
   at: 2026-12-23
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-23
 sources:
   - id: choon-hoon-hii-and-cheng-chia-yang-2025
     resource: "https://doi.org/10.3390/nursrep15050149"
@@ -40,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-23 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The control–presence path differed significantly between groups (|diff| = 0.337, p = 0.016), with the IVR group exhibiting a stronger effect. [→ Choon-Hoon Hii and Cheng-Chia Yang 2025](#choon-hoon-hii-and-cheng-chia-yang-2025)
@@ -90,3 +91,5 @@ Multigroup analysis printed |diff| = 0.217 (p = 0.041) for the flow-to-load path
 - [Immersion in virtual reality adds extraneous load yet can boost transfer, enjoyment, and motivation, with no significant effect on retention](immersion-cost-benefit-transfer-motivation.md) — reports the opposite
 - [Presence positively affects the flow state in VR learning, explaining 65.1% of flow variance](presence-drives-flow-vr-learning.md) — related
 - [An immersive virtual reality classroom in Primary Education significantly improved students’ academic performance and motivation while reducing cognitive load](ivr-classroom-primary-science-motivation-performance.md) — reports the opposite
+- [Design students using a SIT-IVR environment with AI-supported scaffolding report significantly higher flow experience than peers using desktop VR](sit-ivr-higher-flow-than-desktop-vr.md) — related
+- [Design students using a SIT-IVR environment with AI-supported scaffolding report significantly higher learning motivation than peers using desktop VR](sit-ivr-higher-motivation-than-desktop-vr.md) — related

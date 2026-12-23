@@ -59,3 +59,4 @@ Two-way MANCOVA and ANCOVA of posttest scores, adjusted for pretest, from an exp
 - [The earthcomm learning model significantly improves high school students' environmental knowledge compared to conventional learning](earthcomm-improves-environmental-knowledge.md) — related
 - [The earthcomm learning model significantly improves high school students' environmental problem-solving skills compared to conventional learning](earthcomm-improves-environmental-problem-solving-skills.md) — related
 - [Brainstorming-taught students significantly outperformed conventionally taught controls on geometry posttest scores](brainstorming-outperforms-conventional-geometry-posttest.md) — related
+- [TIBLEP students achieved significantly higher adjusted post-test achievement than traditionally taught students, F(1, 180) = 133.83, p < .001, partial η2 = .426](tiblep-higher-achievement-ancova.md) — related

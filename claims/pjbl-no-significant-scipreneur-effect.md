@@ -45,10 +45,10 @@ Reported in the inner model evaluation for the control class taught with PjBL. T
 
 
 ## Related Claims
-- [The CEL-BaDiS Up learning model significantly and positively affects university students' SciPreneur skills on food biotechnology materials](celbadis-up-improves-scipreneur-skills.md) — related
+- [University students taught with the CEL-BaDiS Up learning model reported higher SciPreneur skills on food biotechnology materials than a project-based learning class](celbadis-up-improves-scipreneur-skills.md) — related
 - [PjBFC produced significantly higher post-test critical thinking scores than PjBL in an online Geography Education Research Methods course](cl-pjbfc-higher-posttest-ct-than-pjbl.md) — related
 - [PjBL students achieved higher physics achievement than DI students in a grade X quasi-experiment](pjbl-higher-physics-achievement-than-di.md) — related
 - [Hybrid-PjBL does not significantly increase learning motivation relative to conventional instruction, though descriptive trends favor it](hybrid-pjbl-motivation-null.md) — related
 - [Hybrid-PjBL produces significantly higher learning outcomes than lecture-based instruction in an environmental knowledge course for preservice teachers](hybrid-pjbl-higher-learning-outcomes.md) — related
-- [The SciPreneur skill aspects of critical thinking, problem-solving, communication, collaboration, observation, and creativity could be improved through CEL-BaDiS Up activities](scipreneur-aspects-improved-celbadis.md) — related
+- [The authors conclude from questionnaire self-reports that CEL-BaDiS Up activities can improve six SciPreneur skill aspects: critical thinking, problem-solving, communication, collaboration, observation, and creativity](scipreneur-aspects-improved-celbadis.md) — related
 - [In a two-class quasi-experiment, vocational students taught with the Entrepreneurship Learning Model based on Construction Building Project achieved significantly better than students taught by lecture](construction-project-model-achievement-beats-lecture.md) — related

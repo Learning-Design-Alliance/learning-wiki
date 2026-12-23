@@ -50,6 +50,7 @@ The authors recommend that future evaluations of clinical simulation use rigorou
 - [Future RCDP research should assess long-term effects, dose-response across sessions, and standardized protocols with larger randomized samples](rcdp-future-research-recommendations.md)
 - [Future research should use standardized validated outcome measures, longitudinal follow-up designs, and methods linking learner gains to patient-relevant outcomes](vp-communication-future-research-validated-longitudinal.md)
 - [Prioritize multicenter, randomized designs with standardized reporting and longitudinal follow-up in future surgical education research](prioritize-multicenter-randomized-standardized-reporting-research.md)
+- [Design recommendations for future school-based curriculum evaluations using cluster designs](future-cluster-design-recommendations-strategy.md)
 
 ## Examples
 -

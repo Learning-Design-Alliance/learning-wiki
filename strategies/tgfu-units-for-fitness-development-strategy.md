@@ -53,6 +53,7 @@ The article recommends expanding the use of the TGfU model in PE: rather than re
 ## Related Strategies
 
 - [Select sports games based on students' actual situation, with reasonable grouping and attention to risk factors](game-selection-based-on-students-and-grouping.md)
+- [Pair a TGfU unit with coeducational strategies: reflection sessions, pedagogical challenges, participation rules, and mixed-gender grouping](tgfu-coeducational-strategies-package.md)
 
 ## Examples
 -

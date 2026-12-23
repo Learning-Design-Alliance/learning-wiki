@@ -54,3 +54,4 @@ Summative content analysis of an open-ended questionnaire question answered afte
 - [Over 90% of virtual simulation students expressed satisfaction with the platform, rating realism, knowledge coverage, system smoothness and evaluation criteria above 4.5](students-view-virtual-simulation-as-future-teaching-trend.md) — related
 - [Learner satisfaction, enjoyment, and willingness to repeat training are similar between VR and HFS despite lower VR familiarity](vr-hfs-satisfaction-similar.md) — related
 - [Patients with MCI and dementia report high satisfaction, interest, security and low discomfort, anxiety and fatigue in both VR and paper attention-task conditions](vr-attention-task-acceptable-mci-dementia.md) — related
+- [Nursing students reported high satisfaction and acceptance of 360-degree VR, with 97.8% satisfied and 88.8% willing to repeat the experience](vr-high-satisfaction-acceptance-nursing-students.md) — related

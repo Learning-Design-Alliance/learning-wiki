@@ -72,3 +72,4 @@ Negative-response items from the same experimental-group attitude survey in Resu
 - [Students perceived the character-education simulation positively (mean 3.22)](students-perceive-character-simulation-positively.md) — related
 - [All experimental-group students reported the virtual simulation platform was very helpful for learning, and more than 90% liked the teaching method](virtual-simulation-pulpotomy-positive-student-feedback.md) — related
 - [Experimental-group students responded positively to the self-built Vibrio cholerae virtual simulation experiment in end-of-term questionnaires](vibrio-cholerae-virtual-simulation-positive-questionnaire.md) — related
+- [Course satisfaction was high in both groups with no significant between-group differences, and 71.67% of students said blended teaching most helped knowledge integration and clinical transformation](high-satisfaction-knowledge-integration.md) — related

@@ -50,3 +50,4 @@ Classroom experiment in which 100 undergraduates watched both a conventional 2D 
 - [VR-based poetry learning produces a significantly stronger sense of presence than conventional learning](vr-poetry-stronger-presence.md) — related
 - [Consuming sorrowful first-person media content lowers positive affect and heightens negative affect across article, 2D video, and VR formats](sorrowful-media-affect-change-all-formats.md) — related
 - [Both video modules produced significantly positive learning experiences on all AttrakDiff2 scales, with no significant differences between the 360° VR and 2D video groups](attrakdiff2-positive-experience-both-modules.md) — reports the opposite
+- [Perceived presence does not differ significantly between 360° video viewed on computers and 360° video viewed with VR glasses](presence-no-difference-computer-vs-vr-glasses.md) — related

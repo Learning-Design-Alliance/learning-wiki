@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Guadalupe Martínez-Borreguero 2022: no comparison group (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` 70% of participants rated the workshops as very useful for improving primary school students' STEM learning, and majorities rated them very or totally useful for their own learning and didactic training. [→ Guadalupe Martínez-Borreguero 2022](#guadalupe-martinez-borreguero-2022)

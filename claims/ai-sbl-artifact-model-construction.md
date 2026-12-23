@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Nguyen Huu Hau 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Nguyen Huu Hau 2026 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i2` 14 of 15 experimental students versus 5 of 15 control students successfully constructed labeled circular-cake models (χ² = 8.76, p = 0.003, φ = 0.54). [→ Nguyen Huu Hau 2026](#nguyen-huu-hau-2026)
@@ -69,4 +70,4 @@ Same artifact analysis, second dimension: creative problem-solving criteria. The
 ## Related Claims
 - [Experimental-group students unanimously reported that flipped classroom learning triggered their motivation, and large majorities reported it made cake-making learning easier and more creative.](flipped-classroom-club-motivation-and-satisfaction.md) — related
 - [In a cake-decorating art club, students taught with a flipped classroom strategy scored significantly higher on creative product post-tests than students taught with traditional strategies.](flipped-classroom-outperforms-traditional-cake-decorating-creativity.md) — related
-- [A 15-week PBL geometry course significantly improved creativity skills compared with traditional instruction](pbl-improves-creativity-geometric-construction.md) — related
+- [Students in a 15-week PBL geometry course rated their creativity gains significantly higher than students given traditional instruction](pbl-improves-creativity-geometric-construction.md) — related

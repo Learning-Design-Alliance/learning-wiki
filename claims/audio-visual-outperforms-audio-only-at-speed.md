@@ -79,3 +79,4 @@ Tukey post-hoc comparisons in Experiment 2's discussion show the cross-format co
 - [A storyline format better holds the attention of the audience than a lecture-style physics show, according to the authors' experience](storyline-holds-audience-attention-physics-show.md) — related
 - [Undergraduate students receiving video-feedback with audible or visible instructor presence outperformed those receiving written feedback on course achievement, with no significant difference between the two video formats](video-feedback-outperforms-written-academic-achievement.md) — related
 - [Listening to normal-speed speech improves delayed cued recall by 27% relative to time-compressed (2x) speech in university students](normal-speed-beats-2x-compressed-delayed-cued-recall.md) — related
+- [Video and Visual-text formats yielded significantly higher post-intervention knowledge scores than text-only instruction](multimedia-formats-higher-post-test-than-text-only.md) — related

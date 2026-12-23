@@ -48,3 +48,4 @@ Descriptive post-test results from Table 2 of the quasi-experiment (n=32 per gro
 - [Nursing students taught with the flipped classroom model improved more in overall self-directed learning readiness than students taught with the conventional teaching method (p=0.030)](fcm-greater-sdlr-gain-than-ctm.md) — related
 - [Subscale SDLR differences between FCM and CTM groups were not statistically significant, with self-control the one subscale where the CTM group was at best](fcm-subscale-differences-nonsignificant-self-control.md) — related
 - [Prior to the intervention, nursing undergraduates possessed fairly high overall self-directed learning readiness, with self-management the lowest-rated subscale in the FCM group](pretest-sdlr-fairly-high-self-management-low.md) — related
+- [The integrated group achieved higher post-training self-directed learning readiness than the conventional group](integrated-higher-sdlrs.md) — related

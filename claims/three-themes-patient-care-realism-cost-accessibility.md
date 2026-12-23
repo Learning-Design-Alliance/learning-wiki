@@ -53,3 +53,4 @@ Thematic analysis of open-ended survey responses from 66 physiotherapists. The a
 - [Medical students experienced strong immersion in VR simulation due to realistic environments, but reduced interactivity constrained authenticity](vr-immersion-strong-but-interactivity-limited.md) — related
 - [Teachers identified cost, bulky headsets, Wi-Fi connectivity, and technical issues as key challenges to integrating VR into ML2 teaching](vr-challenges-cost-headsets-wifi.md) — related
 - [Student paramedics reported that the realism of a group-based simulation assessment enhanced their engagement, decision-making and confidence](realism-enhanced-engagement-decision-confidence.md) — related
+- [Participants cited immersion, interactivity, and accessibility as engagement factors in post-test qualitative feedback](immersion-interactivity-accessibility-drivers.md) — related

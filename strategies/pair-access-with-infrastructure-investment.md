@@ -70,6 +70,7 @@ The report recommends treating infrastructure investment as inseparable from tec
 - [Implement 360°-video VFTs with dedicated camera equipment, instructional-design expertise, and adequate design time](vft-360v-implementation-requirements-strategy.md)
 - [Begin with lower-cost immersive formats such as 360-degree video before investing in fully immersive VR, especially in rural and under-resourced institutes](start-360-degree-video-before-full-vr-rural-institutes.md)
 - [Adopt BOPPPS-based blended teaching in foundational nursing courses with institutional technology and faculty-development support](adopt-boppps-blended-nursing-with-institutional-support.md)
+- [Resource and implementation recommendations for adopting digital project-driven teaching: extend digital practice time, increase equipment access, and phase in demonstrations](digital-dentistry-resource-allocation-strategy.md)
 
 ## Examples
 -

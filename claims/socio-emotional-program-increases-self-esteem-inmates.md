@@ -65,7 +65,7 @@ Intrasubject pre–post contrast for the program participants on self-esteem: sc
 
 ## Related Claims
 - [Control Inmates Social Skills Self Esteem Decline](control-inmates-social-skills-self-esteem-decline.md)
-- [A socio-emotional competences program significantly increases social skills in male inmates relative to a waiting-list control group](socio-emotional-program-increases-social-skills-inmates.md) — related
+- [Male inmates in a socio-emotional competences program reported significantly higher social skills than a waiting-list control group](socio-emotional-program-increases-social-skills-inmates.md) — related
 - [A socio-emotional competences program significantly increases perceived emotional intelligence in male inmates, mainly on the clarity dimension](socio-emotional-program-increases-emotional-intelligence-inmates.md) — related
 - [Social skills, emotional intelligence and self-esteem are positively correlated among male inmates, with the main associations between social skills and emotional intelligence](socio-emotional-variables-correlate-inmates.md) — related
 - [The emoTIC programme produced its largest effects on self-esteem and emotional symptoms (partial η² between .12 and .15) relative to other outcomes.](emotic-largest-effects-self-esteem-emotional-symptoms.md) — related

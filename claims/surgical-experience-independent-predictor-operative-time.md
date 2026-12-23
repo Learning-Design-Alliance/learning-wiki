@@ -78,3 +78,4 @@ The authors' discussion notes the logarithmic model left "approximately 75.5% of
 - [Operative time for radical prostatectomy is shorter in advanced learning curves than in initial learning curves](shorter-operative-time-advanced-learning-curve.md) — related
 - [Dose measures and procedure time correlated negatively with the number of patients treated (accumulating operator experience)](pae-dose-negative-correlation-experience.md) — possibly the same claim (merge candidate)
 - [Operator experience is associated with shorter mechanical thrombectomy procedure duration during early independent practice](mt-procedure-duration-decreases-with-operator-experience.md) — a narrower finding that bears on this claim
+- [Prior FBI experience within 1 year was significantly associated with almost all operative-skill outcome variables](fbi-experience-predicts-operative-skills.md) — related

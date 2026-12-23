@@ -53,3 +53,4 @@ Tukey HSD comparison within the RQ1 ANOVA found "no significant differences" bet
 - [Feedback quality did not differ by students' language status for either human evaluators or ChatGPT](feedback-quality-no-language-status-difference.md) — related
 - [ChatGPT-3.5 feedback on EAP argumentative essays aligns closely with human instructor scoring and identifies surface-level issues, but is less effective on rhetorical structure and contextual nuance](chatgpt-feedback-aligns-with-human-scoring-but-weak-on-rhetorical-structure.md) — related
 - [Feedback source does not significantly affect revised essay quality once initial draft quality is controlled](feedback-source-no-effect-on-revision-outcomes.md) — related
+- [AI-generated feedback was statistically equivalent to teacher feedback on revised-essay quality within a prespecified ±0.35 SD margin](ai-feedback-equivalent-to-teacher-on-performance.md) — related

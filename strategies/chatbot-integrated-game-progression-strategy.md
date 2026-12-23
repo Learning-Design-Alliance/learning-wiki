@@ -50,6 +50,7 @@ The authors recommend that future VR designs make game progression depend on cha
 - [Integrate math into game play and strategy rather than treating it as an add-on](integrate-math-into-game-play-not-add-on.md)
 - [Iterate serious games by increasing difficulty and gameplay and extend outreach to younger demographics based on player feedback](iterate-serious-game-difficulty-gameplay-younger-outreach.md)
 - [Extend reusable VR simulations with progress bars, awards, and social interaction across repeated runs](add-progress-awards-social-interaction-reusable-vr.md)
+- [Use immersive interactive VR with real-time translation as a gateway to offline heritage engagement](vr-gateway-strategy-for-heritage-engagement.md)
 
 ## Examples
 -

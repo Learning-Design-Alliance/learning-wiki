@@ -156,3 +156,5 @@ Baseline check in the quasi-experimental study: the teacher-made 40-item idiom p
 - [The two groups were statistically homogeneous in low knowledge of the target words before the experiment](pretest-homogeneity-semantic-mapping-rote-groups.md) — related
 - [The two groups were equivalent in overall prior knowledge before the experiment, but their baseline component scores differed significantly in knowledge and skills](prior-knowledge-equivalent-overall-component-differences.md) — related
 - [Post-test knowledge scores of experimental group teachers were significantly higher than control group teachers, after baseline equivalence was established](dildav-pilot-posttest-between-group-difference.md) — related
+- [Experimental and control groups were statistically equivalent on critical thinking skills at pretest](ctss-pretest-equivalence-groups.md) — related
+- [Baseline pretest scores did not differ significantly between the experimental and control groups](proteus-study-baseline-pretest-equivalence.md) — possibly the same claim (merge candidate)

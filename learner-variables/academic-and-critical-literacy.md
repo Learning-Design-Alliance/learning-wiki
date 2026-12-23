@@ -13,7 +13,7 @@ generated:
 # Academic and Critical Literacy
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 114 claims (79 show a difference, 25 mixed, 10 no difference) · 88 studies (33 causal, 18 associational, 10 quant-synthesis, 10 review, 8 qualitative, 5 design, 4 theoretical), `q1`–`q4` · 15 of 88 report an effect size · 111 claims rest on one study
+> **Evidence** · 115 claims (80 show a difference, 25 mixed, 10 no difference) · 89 studies (34 causal, 18 associational, 10 quant-synthesis, 10 review, 8 qualitative, 5 design, 4 theoretical), `q1`–`q4` · 16 of 89 report an effect size · 112 claims rest on one study
 
 ## Description
 This page brings together two related factors from the Learner Variability Navigator; its third, Core Academic Literacies (general fluency across the core subjects), is on [prior knowledge](prior-knowledge.md). Disciplinary literacy is the ability to read, write, speak and present in the ways each discipline uses (proofs, lab reports, historical arguments) and, for adults, in real-world domains such as health and finance. Critical literacy is the ability to identify a text's purpose, motives and possible biases, which supports comprehension and critical thinking and prepares learners for civic participation.
@@ -164,6 +164,7 @@ They are assessed through performance tasks rather than a single test: argumenta
 - [An advertising literacy intervention increases adolescents' perceived dispositional advertising literacy and, through it, their motivation to critically reflect on advertising compared to no intervention](../claims/ad-literacy-intervention-raises-dispositional-literacy-and-critical-reflection.md) [+M] — measured as an outcome of the instruction studied
 - [ChatGPT can support academic performance in higher education, especially for second-language learners and students needing writing support, while sometimes increasing technostress](../claims/chatgpt-supports-performance-second-language-learners.md) [~M] — an instructional effect differs with it
 - [The culturally integrated TEE-model teaching materials had a statistically significant simultaneous (multivariate) effect on critical thinking and cultural literacy](../claims/tee-materials-simultaneous-manova-effect.md) [+W] — measured as an outcome of the instruction studied
+- [CATT mainly raised AAC while MCLT mainly raised critical literacy among graduating undergraduates](../claims/catt-raises-aac-mclt-raises-critical-literacy.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Test of Functional Health Literacy in Adults (TOFHLA)** (Parker et al., 1995): This test measures the reading comprehension and numeracy skill components of health literacy in adults using real-life health situations.

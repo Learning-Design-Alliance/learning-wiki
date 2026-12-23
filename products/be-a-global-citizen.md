@@ -24,7 +24,7 @@ BE a Global Citizen is an eight-week online competency-development programme cre
 ### Claims
 - [Students showed a significant pre-to-post increase in overall 21st-century competency scores (CCI-21) after the BE a Global Citizen program](../claims/be-global-citizen-cci21-gain.md) [+M]
 - [Four of the five targeted competencies (critical thinking, communication, collaboration, curiosity) increased significantly, while ethics did not](../claims/targeted-competencies-four-significant-ethics-null.md) [+M]
-- [Two non-targeted competencies, creativity and leadership, increased significantly from pre-test to post-test in one group with no comparison group](../claims/unexpected-creativity-leadership-gains.md) [+M]
+- [Two non-targeted competencies, self-reported creativity and leadership, increased significantly from pre-test to post-test in one group with no comparison group](../claims/unexpected-creativity-leadership-gains.md) [+M]
 
 ## Related Products and Programmes
 -

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Chin-Wen Liao 2023: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` One-way ANCOVA with the competency assessment as covariate found a statistically significant difference in overall learning effectiveness between the strategy groups (F = 7.239, p = 0.009). [→ Chin-Wen Liao 2023](#chin-wen-liao-2023)

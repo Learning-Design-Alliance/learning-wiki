@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Vicente G. 2021: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q2 i3` Students taught with a TGfU unit plus questioning showed a significant multivariate pre-post improvement, with larger effect size for boys (ηp2 = 0.36) than girls (ηp2 = 0.29). [→ Vicente G. 2021](#vicente-g-2021)
@@ -48,3 +49,4 @@ Quasi-experimental pre-test/post-test study of 111 fifth- and sixth-grade studen
 ## Related Claims
 - [No significant between-group post-test multivariate difference was found between the TGfU-with-questioning and TGfU-without-questioning groups](tgfu-no-between-group-posttest-difference.md) — related
 - [A TGfU unit without questioning showed no significant multivariate pre-post change, with significant improvement only in intention to be physically active](tgfu-without-questioning-null-multivariate-effect.md) — related
+- [Within the TGfU group, only girls significantly improve intrinsic motivation, identified regulation, support, game performance, and game involvement, while both sexes improve equality perceptions](tgfu-sex-based-gains-girls-larger-than-boys.md) — related

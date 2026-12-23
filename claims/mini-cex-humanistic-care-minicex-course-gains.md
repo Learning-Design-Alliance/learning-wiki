@@ -58,3 +58,4 @@ In the quasi-experimental study, Mini-CEX assessments (seven domains, 9-point sc
 - [Experimental-group nurses achieved higher total nurse competency, professional knowledge, and professional skills scores, with no significant difference in professional abilities or psychological traits](procedural-pathways-competency-gains-mixed-across-dimensions.md) — related
 - [Up to 90% of students felt their humanistic care literacy was improved after the clinical-medicine integrated PBL course, with <36.7% feeling stressed](integrated-pbl-humanistic-care-and-stress-findings.md) — related
 - [Improved PBL advantages for rubber dam isolation concentrate in interpersonal domains, with no significant operational-capability difference](improved-pbl-rdi-interpersonal-advantages.md) — related
+- [No significant SBL-LBL difference in Mini-CEX pre-procedure preparation or communication and humanistic care](minicex-no-difference-communication-preparation.md) — related

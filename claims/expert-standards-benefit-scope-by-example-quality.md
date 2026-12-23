@@ -52,3 +52,4 @@ Splitting examples by expert rating, the article reports a significant bias effe
 - [Expert example standards improve university students' judgment accuracy (bias, absolute accuracy, and relative accuracy) when evaluating self-generated examples](expert-example-standards-improve-judgment-accuracy.md) — a broader claim this one bears on
 - [Example quality does not significantly moderate the effects of the standards on judgment accuracy when aggregated across concepts](example-quality-moderation-null.md) — reports the opposite
 - [Providing expert example standards enhances absolute judgment accuracy in evaluating self-generated examples](expert-example-standards-enhance-absolute-accuracy.md) — related
+- [Sequence effect on accuracy depends on recommendation quality: significant interaction, with no statistically detectable sequence difference under expert-keyed recommendations](sequence-quality-interaction-no-difference-expert-keyed.md) — related

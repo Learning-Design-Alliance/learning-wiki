@@ -41,6 +41,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Shan Jiang and Jinzhen Li 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i?` A significant interaction effect emerged for AI Technology Selection, with the experimental group showing a significantly steeper growth trajectory than the control group. [→ Shan Jiang and Jinzhen Li 2026](#shan-jiang-and-jinzhen-li-2026)

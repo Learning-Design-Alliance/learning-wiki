@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Yoosoof F 2022: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i3` Post-intervention skill performance in the simulated integrated scenario was significantly better in the video-preparation group than in the text-and-image group, with a medium effect size (r = 0.40). [→ Yoosoof F 2022](#yoosoof-f-2022)

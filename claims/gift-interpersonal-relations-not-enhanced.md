@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Daniel Tan Lei Shek 2022: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` The personal–social element of the curriculum did not produce gains in interpersonal relationships, a null outcome the authors attribute to social skills not being explicitly taught. [→ Daniel Tan Lei Shek 2022](#daniel-tan-lei-shek-2022)

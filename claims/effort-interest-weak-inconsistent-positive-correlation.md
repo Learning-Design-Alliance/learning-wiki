@@ -53,3 +53,4 @@ Pairwise raw-data correlations across the 21 measurement points in the N = 360 s
 - Group membership showed weak negative Pearson correlations with knowledge score and perceived interest — related
 - [Sepsis knowledge correlates only weakly with self-rated confidence (r = .213)](weak-knowledge-confidence-correlation-sepsis.md) — related
 - [General and source-specific stress mindsets are only weakly correlated, indicating mindsets vary across sources of stress](general-and-source-specific-mindsets-weakly-correlated.md) — related
+- [Students' understanding of geometry–STEM connections correlated positively with interest in engineering design projects (r = 0.73)](geometry-stem-understanding-correlates-engineering-interest.md) — related

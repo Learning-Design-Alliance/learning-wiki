@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Mahmoud Omar Jalambo 2025: no comparison group (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i?` Interviews with 16 experimental-group participants yielded themes of learning impact, alleviated boredom, and increased motivation and autonomy. [→ Mahmoud Omar Jalambo 2025](#mahmoud-omar-jalambo-2025)

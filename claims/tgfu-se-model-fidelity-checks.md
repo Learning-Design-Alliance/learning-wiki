@@ -24,6 +24,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Pan Y-H 2023: no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Teaching behaviors of both teachers fit the fidelity rates of both models, with all fit means above 0.80. [→ Pan Y-H 2023](#pan-y-h-2023)

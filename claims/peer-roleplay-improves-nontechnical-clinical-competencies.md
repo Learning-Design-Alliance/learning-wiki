@@ -72,3 +72,7 @@ Final assessment scores compared between the 2019 (control) and 2020 (experiment
 - [GPT-simulated patient training produced significantly higher post-training structured clinical examination scores than traditional role-playing in fifth-year medical students](gpt-simulation-higher-post-training-osce-history-taking.md) — related
 - [Improved PBL advantages for rubber dam isolation concentrate in interpersonal domains, with no significant operational-capability difference](improved-pbl-rdi-interpersonal-advantages.md) — related
 - [Emergency medicine trainees receiving a medical humanism–centered curriculum show higher posttraining humanistic competence than conventionally trained peers](humanism-centered-curriculum-higher-hpas-hsp-em-trainees.md) — related
+- [FC-SNAPPS showed no significant advantage over lecture-based teaching in doctor-patient communication or professional behavior](fc-snapps-no-gain-communication-professionalism.md) — related
+- [No significant SBL-LBL difference in Mini-CEX pre-procedure preparation or communication and humanistic care](minicex-no-difference-communication-preparation.md) — related
+- [No between-group difference was observed on preoperative preparation and assessment, the only dimension where MR showed no advantage](no-mr-advantage-preoperative-preparation.md) — related
+- [SBL interns scored significantly higher than LBL interns in six Mini-CEX technical and professional domains](sbl-higher-minicex-technical-domains.md) — related

@@ -55,3 +55,4 @@ Post-hoc ANOVAs for the sex main effect in the same 2 × 2 design (Table 3, Figu
 - [Selected STEM adolescents report slightly more internalizing and externalizing problems and less prosocial behaviour than unselected peers, with negligible effect sizes (partial η² = .006–.007)](small-behavioural-difficulty-differences-gifted.md) — related
 - [Adolescent girls scored higher than boys on conscientiousness, openness, emotion management, and neuroticism](gender-differences-big-five-em-adolescents.md) — related
 - [Female medical students score higher than male students on neuroticism, agreeableness and conscientiousness](gender-differences-big-five-medical-students.md) — related
+- [School context explained the largest share of variance in intervention outcomes in both educational stages, while sex showed no significant effect](school-context-dominant-manova-effect.md) — related

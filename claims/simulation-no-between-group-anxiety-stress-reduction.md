@@ -86,3 +86,4 @@ Within-group paired comparisons in the experimental group from T1 to T2 on STAI-
 - [At follow-up, STAI state anxiety was significantly lower in the VR group than in the control group](vr-group-lower-state-anxiety-at-follow-up.md) — reports the opposite
 - [VR-based preoperative education lowers state anxiety in hemodialysis patients before invasive surgical procedures compared with routine training](vr-preoperative-education-lowers-state-anxiety-hemodialysis.md) — reports the opposite
 - [VR-based preoperative education lowers trait anxiety in hemodialysis patients before invasive surgical procedures compared with routine training](vr-preoperative-education-lowers-trait-anxiety-hemodialysis.md) — related
+- [Within-group changes differed between groups: the Kahoot group reduced test anxiety, state anxiety, trait anxiety, and total CSI scores, while the paper-based group reduced only test anxiety](kahoot-within-group-changes-versus-paper.md) — related

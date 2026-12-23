@@ -58,3 +58,4 @@ Pre-registered randomized experiment with N = 154 seventh-graders learning at ho
 - Seventh-grade pupils taught chemical content with a virtual laboratory acquired more knowledge than pupils taught without dynamic visualization — related
 - Teaching quality improved only in the combined-intervention group and only during the first half of the program (measurement one to two), with an effect size of .44 — related
 - [Students evaluated the remote experimental model positively, reporting improved understanding, motivation, and self-directed learning, while noting time cost, resource limitations, and video quality issues](student-evaluation-remote-model-strengths-weaknesses.md) — related
+- [Virtual-laboratory-supported Grade 7 biology instruction produced higher post-test achievement than instruction without the platform in all six schools (Cohen's d = 0.80–1.80)](virtual-lab-grade7-biology-higher-posttest.md) — related

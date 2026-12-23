@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Koh W 2020: the comparison group also received the intervention (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q2 i?` Thematic analysis of participant comments identified improved assessment of intubation competency, identification of small details that would otherwise be missed, and the value of point-of-view footage for understanding, with some participants valuing self-evaluation and re-watching without a tutor. [→ Koh W 2020](#koh-w-2020)

@@ -73,3 +73,4 @@ One-way ANOVA on post-test TMT scores for the experimental and control classes r
 - [Biotechnology PBL experimental groups scored significantly higher than the control group on mathematical functions assessment (p < 0.001)](pbl-biotech-math-higher-scores.md) — related
 - [Year 6 students taught with the M-PBL method reported significantly higher motivation towards learning mathematics than students taught with conventional methods](mpbl-higher-motivation-year6-mathematics.md) — related
 - [Year 6 students taught with the M-PBL method achieved significantly higher post-test academic performance in mathematical problem-solving than students taught conventionally](mpbl-higher-problem-solving-performance-year6.md) — related
+- [Grade 11 students taught with STEM–PBL achieved significantly higher mathematical literacy outcomes than students receiving conventional instruction](stem-pbl-higher-mathematical-literacy-grade-11.md) — related

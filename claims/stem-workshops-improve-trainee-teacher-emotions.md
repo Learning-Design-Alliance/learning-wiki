@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Guadalupe Martínez-Borreguero 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` Before the intervention, negative emotions (stress, anxiety, worry, boredom) were high, with around 70% selecting 'I feel it quite often' or 'I always feel it'. [→ Guadalupe Martínez-Borreguero 2022](#guadalupe-martinez-borreguero-2022)
@@ -70,3 +71,4 @@ Inferential analysis of post-intervention emotion data found a "statistically si
 - [Individual anxiety items decrease after simulation, but not all significantly in both sessions](anxiety-item-level-changes-mixed.md) — related
 - [Practical STEM workshops raise trainee primary teachers' teaching self-efficacy more than traditional expository teaching](stem-workshops-raise-trainee-teacher-self-efficacy.md) — related
 - [Trainee primary teachers rate practical STEM workshops as useful for their training as future teachers](trainee-teachers-rate-stem-workshops-useful.md) — related
+- [Students in the MLP-SRL program reported reduced mathematics anxiety and more positive feelings toward mathematics](mlp-srl-reduced-math-anxiety-reports.md) — related

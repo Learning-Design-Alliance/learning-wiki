@@ -52,4 +52,4 @@ Stratified post-intervention means for the intervention group (n = 106) by socio
 - [Educational level was significantly associated with total BLS knowledge score, with bachelor's and master's degree holders scoring higher.](education-level-associated-bls-knowledge-score.md) — related
 - [Nurses with a master's degree were significantly more likely to have good knowledge of ACS than Bachelor degree holders (AOR=3.801)](masters-degree-associated-good-acs-knowledge.md) — related
 - [Pre-eclampsia knowledge decline differed significantly by professional education level, with certificate holders declining more than diploma and degree holders](education-level-pre-eclampsia-knowledge-decline.md) — related
-- [Nurses in a WhatsApp-based continued-learning intervention group show significantly higher post-intervention means than controls in all three learning areas](whatsapp-intervention-higher-posttest-means-all-areas.md) — related
+- [Nurses in a continued-learning intervention delivered by WhatsApp and Zoom rated themselves significantly higher than controls did in all three learning areas](whatsapp-intervention-higher-posttest-means-all-areas.md) — related

@@ -1,0 +1,69 @@
+---
+type: claim
+title: "Growth differed by formation criterion: motivational-axiological rose most (+24.3 points) and reflexive-creative least (+20.5 points)"
+description: "Growth differed by formation criterion: motivational-axiological rose most (+24.3 points) and reflexive-creative least (+20.5 points)"
+id: criterion-level-differential-growth
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-23
+evidence_strength: moderate
+newest_evidence: 2026
+sources:
+  - id: haytboyeva-m-2026
+    resource: "https://doi.org/10.3389/feduc.2026.1879180"
+    title: "Haytboyeva M, Shihova H and Saidmamatov O (2026). Integrating AI literacy into information culture formation for pre-service teachers: a quasi-experimental study with a reflexive-adaptive model. Front. Educ. 11:1879180. https://doi.org/10.3389/feduc.2026.1879180"
+    author: Haytboyeva M, Shihova H and Saidmamatov O
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 2
+  - id: haytboyeva-m-2026-2
+    resource: "https://doi.org/10.3389/feduc.2026.1879180"
+    title: "Haytboyeva M, Shihova H and Saidmamatov O (2026). Integrating AI literacy into information culture formation for pre-service teachers: a quasi-experimental study with a reflexive-adaptive model. Front. Educ. 11:1879180. https://doi.org/10.3389/feduc.2026.1879180"
+    author: Haytboyeva M, Shihova H and Saidmamatov O
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 2
+---
+
+# Growth differed by formation criterion: motivational-axiological rose most (+24.3 points) and reflexive-creative least (+20.5 points)
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i?` The strongest post-test growth occurred in the motivational-axiological criterion (+24.3 points; 38.2 to 62.5). [→ Haytboyeva M 2026](#haytboyeva-m-2026)
+`q2 i?` The reflexive-creative criterion showed relatively lower growth (+20.5 points), expected because it involves higher-order thinking skills requiring longer development. [→ Haytboyeva M 2026 (2)](#haytboyeva-m-2026-2)
+
+## Evidence
+
+### Haytboyeva M 2026
+
+Haytboyeva M, Shihova H and Saidmamatov O (2026). Integrating AI literacy into information culture formation for pre-service teachers: a quasi-experimental study with a reflexive-adaptive model. Front. Educ. 11:1879180. https://doi.org/10.3389/feduc.2026.1879180
+
+`q2 · i?` · `causal · r2`
+
+Criterion-level disaggregated analysis of post-test mean scores for the experimental group (Table 4). The motivational-axiological criterion rose from 38.2 to 62.5 versus a control gain of +4.3; these are descriptive means with no test statistic or effect size printed at criterion level.
+
+> "The strongest growth was observed in the motivational-axiological criterion (+24.3 points), suggesting that hands-on experience with AI tools substantially enhances intrinsic motivation and perceived value."
+
+### Haytboyeva M 2026 (2)
+
+Haytboyeva M, Shihova H and Saidmamatov O (2026). Integrating AI literacy into information culture formation for pre-service teachers: a quasi-experimental study with a reflexive-adaptive model. Front. Educ. 11:1879180. https://doi.org/10.3389/feduc.2026.1879180
+
+`q2 · i?` · `causal · r2`
+
+Reflexive-creative criterion grew from 35.9 to 56.4 in the experimental group versus +3.1 in the control group. The article frames the smaller gain as expected for higher-order skills and later notes 16 weeks may be insufficient for full development of this competency.
+
+> "The relatively lower growth in the reflexive-creative criterion (+20.5 points) was expected, as this competency involves higher-order thinking skills that require longer development periods."
+
+## Discussion
+
+
+## Related Claims
+- [At the innovative and creative levels, value-based axiological development indicators differed significantly between control and experimental groups, favouring the experimental group](innovative-creative-levels-favour-experimental-group.md) — related
+- [The experimental group showed large gains in high-level performance on every component, with the largest rises on the operational and motivational components](component-level-gains-experimental-group.md) — related
+- [At the ascertaining (reproductive) phase, experimental and control groups showed similar percentages on axiological-paradigm criteria](ascertaining-phase-similar-percentages.md) — related

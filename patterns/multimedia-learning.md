@@ -25,7 +25,7 @@ sources:
 # Multimedia Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 124 claims (55 for, 65 mixed, 4 against) · 99 studies (64 causal, 13 review, 10 quant-synthesis, 5 theoretical, 3 associational, 2 qualitative, 2 design), `q1`–`q4` · 24 of 99 report an effect size · 114 claims rest on one study
+> **Evidence** · 125 claims (56 for, 65 mixed, 4 against) · 101 studies (66 causal, 13 review, 10 quant-synthesis, 5 theoretical, 3 associational, 2 qualitative, 2 design), `q1`–`q4` · 26 of 101 report an effect size · 114 claims rest on one study
 
 ## Description and scope
 
@@ -142,6 +142,7 @@ Claims linked to this page later go here until they are read against the model.
 - [D-Illustrate is rated best among the four design ideas for supporting multimedia learning cognitive demands](../claims/d-illustrate-best-lcd-ratings.md) [+W] — attached 2026-11-20 from Si Chen et al. (2025), which proposed "Four motion-driven design ideas for DHH video learning: D-Illustrate, D-Align, D-Declutter, D-Slowdown".
 - [D-Slowdown produced no significant changes in any TLX dimension, despite participants elsewhere calling for slower visuals](../claims/d-slowdown-null-tlx-effect.md) [~W] — attached 2026-11-20 from Si Chen et al. (2025), which proposed "Four motion-driven design ideas for DHH video learning: D-Illustrate, D-Align, D-Declutter, D-Slowdown"; tests this page's relationship.
 - [Pedagogical experts rated all Learn Your Way components highly (overall experience above 0.90), with Visual Illustration lowest and narrated slides more engaging than slides alone](../claims/expert-pedagogy-ratings-components.md) [+W] — attached 2026-11-21 from LearnLM Team (2025), which proposed "Immersive Text: interleaving a coherent full text with timelines, mnemonics, and personalized visual illustrations".
+- [The multimodal advantage in writing quality is strongest for evidence use and analytical depth, and weaker for argument structure and coherence](../claims/writing-subdimensions-evidence-use-analytical-depth.md) [+W] — attached 2026-12-23 from He Y et al. (2026), which proposed "Configure multimodal GenAI features when the goal is evidence use and analytical reasoning; text-based GenAI suffices for argument structure and coherence"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

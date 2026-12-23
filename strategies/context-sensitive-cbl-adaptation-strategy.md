@@ -54,6 +54,7 @@ Students and authors propose concrete, feasible adaptations rather than direct a
 - [Key considerations and proposed strategies for better CBL implementation in applied physiology](cbl-implementation-improvement-strategies-applied-physiology.md)
 - [Use clinically contextualised online e-learning cases to support didactic teaching in content-heavy preclinical subjects](online-cases-support-didactic-content-heavy-teaching.md)
 - [Tiered community-hospital adaptation: retain the PBL+CBL closed loop, omit 3D reconstruction content](community-hospital-cttm-omission-adaptation.md)
+- [Support faculty development and student scaffolding when implementing the PBL-CBL-RISE model, especially in resource-limited settings](pbl-cbl-rise-implementation-support-strategy.md)
 
 ## Examples
 -

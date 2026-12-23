@@ -47,3 +47,4 @@ Independent-samples t-tests on posttest CORE scores in the same randomised trial
 ## Related Claims
 - [A 3-h mixed interactive and didactic diabetic foot workshop significantly increased rural and remote health professionals' knowledge scores](diabetic-foot-workshop-knowledge-score-increase.md) — related
 - [An interactive workshop produced higher post-test knowledge scores than an e-learning course of equivalent content among nurses](interactive-workshop-outperforms-elearning-nurse-knowledge.md) — related
+- [Jigsaw Technique education did not produce significantly higher diabetic foot risk-assessment knowledge than traditional teaching on a CORE examination](jigsaw-no-knowledge-gain-core.md) — possibly the same claim (merge candidate)

@@ -50,3 +50,4 @@ Class Strategies Checklist responses of the five class groups showing positive c
 - [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](autonomy-supports-intrinsic-motivation.md) — a broader claim this one bears on
 - [The most preferred out-of-school reading activities were social in nature — text messages (N = 281), mysteries (N = 280), and adventure (N = 278).](social-reading-out-of-school-preferred.md) — related
 - [Encouraging teachers to discuss feedback with their class increases the effect of student feedback interventions](discuss-feedback-with-class-increases-effect.md) — related
+- [Teacher-student compatibility dynamics may impact the efficiency of teaching: not every teacher gets along well with every student group](teacher-student-group-compatibility-dynamics.md) — related

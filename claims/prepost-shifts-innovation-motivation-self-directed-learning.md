@@ -52,3 +52,4 @@ Pre–post questionnaire comparison within the intervention cohort (n = 16). Inn
 - [A six-week SRL video annotation intervention was followed by a statistically significant increase in high school students' ITS-AR monologue scores](srl-video-annotation-improved-acting-rubric-scores.md) — related
 - [A within-subjects pilot with 27 professional software engineers found statistically significant self-reported self-efficacy gains across all 10 assessed skill areas after completing the cc-self-train curriculum](cc-self-train-pilot-self-efficacy-gains.md) — related
 - [Engagement profiles showed no significant pre-to-post changes in motivation or academic self-efficacy, and attitudes toward AI increased only among active completers](affective-outcomes-engagement-profiles-maic.md) — related
+- [Post-intervention motivation increased from 2.83 to 4.12 and correlated with writing improvement (r = 0.49)](corpus-instruction-motivation-gain.md) — related

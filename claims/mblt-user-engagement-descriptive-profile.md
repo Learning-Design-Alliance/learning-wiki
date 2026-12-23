@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Çelik 2024: no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Descriptive post-test data from the experimental group showed overall engagement M = 3.30 (SD = 0.547) and a Reward Factor mean of 3.77; no comparison group or effect size was reported. [→ Çelik 2024](#celik-2024)

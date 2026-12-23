@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Duc Nu Minh Ton; Trang Thi Kieu Duong; Hang Thi Tran; Thanh Thi Thanh Nguyen; Hai Ba Mai; Phuong Thi Anh Nguyen; Binh Duy Ho; Trang Thi Thuy Ho 2024: the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` The experimental group's cultural competence scores were significantly higher than the control group's after the hybrid training. [→ Duc Nu Minh Ton; Trang Thi Kieu Duong; Hang Thi Tran; Thanh Thi Thanh Nguyen; Hai Ba Mai; Phuong Thi Anh Nguyen; Binh Duy Ho; Trang Thi Thuy Ho 2024](#duc-nu-minh-ton-trang-thi-kieu-duong-hang-thi-tran-thanh-thi-thanh-nguyen-hai-ba-mai-phuong-thi-anh-nguyen-binh-duy-ho-trang-thi-thuy-ho-2024)

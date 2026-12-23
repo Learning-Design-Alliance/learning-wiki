@@ -53,3 +53,4 @@ One-way ANOVA comparing groups' previous year physics and chemistry grades to es
 - [A one-way ANOVA found no significant difference in writing proficiency among the five pre-test groups](pretest-anova-five-groups-no-difference.md) — related
 - [College students taught with ABSI plus multi-modal instruction outscored ABSI-only peers on science achievement midterm and final exams](absi-multimodal-higher-science-achievement.md) — related
 - [Across three midterms, the four feedback conditions (basic, textbook links, AI feedback, AI + textbook) showed no consistently significant differences in exam performance](no-significant-difference-four-feedback-conditions-practice-exams.md) — related
+- [Randomization succeeded: no significant baseline differences among the three groups on anxiety, motivation, or achievement](ai-gilp-baseline-equivalence-confirmed.md) — related

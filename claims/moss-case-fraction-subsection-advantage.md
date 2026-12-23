@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 1999 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Moss and Case 1999: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i?` In a supplementary posttest analysis of the fraction subsection, the experimental group outscored the control group, a difference the authors describe as on the order of 1.5 standard deviations. [→ Moss and Case 1999](#moss-and-case-1999)

@@ -56,3 +56,4 @@ Robustness analysis using multivariate regression models (n = 74) incorporating 
 - [BOPPPS-CBL students achieve significantly higher comprehensive case-analysis (Section D) scores than traditionally taught students](boppps-cbl-section-d-case-analysis-superior.md) — related
 - [Adopting CBL combined with BOPPPS raises teachers' Personal Teaching Efficiency and Sense of Teaching Efficiency scores](cbl-boppps-raises-teacher-teaching-efficacy.md) — related
 - [The flipped classroom score advantage remained significant after adjusting for baseline covariates, and gender was independently associated with examination scores](mooc-flipped-adjusted-score-advantage.md) — related
+- [The group effect on post-test CFS remained significant after ANCOVA adjustment for baseline scores, department, and academic year](pk-ancova-group-effect.md) — related

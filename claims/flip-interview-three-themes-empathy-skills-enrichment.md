@@ -59,3 +59,5 @@ Qualitative study: semistructured interviews with seven students with one year o
 - [Exposure to increased patient and social complexity is reported by medical students as a barrier to empathy, though it promotes empathy in some students](patient-complexity-barrier-medical-student-empathy.md) — related
 - [Interpersonal empathy developed to a lesser extent than the other skills in the intervention](empathy-least-developed-sel-pe.md) — reports the opposite
 - [Interviewed students reported empathy development through role-playing and enhanced cooperation awareness and skills](larp-qualitative-empathy-cooperation-themes.md) — related
+- [Thematic analysis of student interviews identified five themes covering empathy awareness, emotional immersion, communication confidence, multimodal feedback, and adaptation to AI-mediated interaction](five-themes-ai-empathy-simulation-interviews.md) — related
+- [Role-play training fostered empathy toward patients, with more favourable feedback on patient-perspective items than mannequin training](role-play-fostered-empathy-patient-perspective.md) — related

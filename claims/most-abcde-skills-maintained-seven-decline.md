@@ -63,3 +63,4 @@ Wilcoxon signed-rank analyses of 40 separate skills and competences across the t
 - [The lecture-only control group's cognitive achievement declined significantly one month after online lecturing ended](control-group-lecture-only-decline-one-month.md) — related
 - [Cognitive achievement gains were maintained at one-month follow-up, with no significant difference between post-test and follow-up scores](qr-cooperative-learning-retention-one-month.md) — related
 - [Practical examination performance declines significantly from posttest to two-week follow-up while written performance is retained](practical-skill-declines-two-week-follow-up.md) — related
+- [Video-prepared students showed no statistically significant performance decline one week later](instructional-video-skills-retained-one-week.md) — related

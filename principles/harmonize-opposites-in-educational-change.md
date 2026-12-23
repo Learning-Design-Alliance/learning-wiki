@@ -35,7 +35,7 @@ sources:
 # Harmonize opposites: strike a balance between competing educational ideas rather than embracing one method wholesale
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 66 claims (52 for, 12 mixed, 2 against) · 53 studies (23 causal, 11 review, 9 theoretical, 7 quant-synthesis, 2 design, 1 qualitative), `q1`–`q4` · 7 of 53 report an effect size · 64 claims rest on one study
+> **Evidence** · 67 claims (53 for, 12 mixed, 2 against) · 54 studies (24 causal, 11 review, 9 theoretical, 7 quant-synthesis, 2 design, 1 qualitative), `q1`–`q4` · 8 of 54 report an effect size · 65 claims rest on one study
 
 ## Conditional relationship
 
@@ -162,6 +162,7 @@ Claims the earlier page cited that the model above does not use; each is context
 - [Interactive learning yields a higher post-test knowledge gain than reproductive learning for participants with weak prior knowledge, but not for those with strong prior knowledge](../claims/interactive-beats-reproductive-low-prior-knowledge-anatomy.md) [+W] — attached 2026-11-10 from Löffler Sabine et al. (2011), which proposed "Combine interactive and reproductive approaches when designing e-learning materials for non-physician healthcare professionals".
 - [The MMF exercise developed empirical skills in dynamical epidemiologists and systems thinking in classical epidemiologists](../claims/mmf-exercise-cross-tradition-skill-development.md) [+W] — attached 2026-11-10 from Bellan Steve E. et al. (2012), which proposed "Integrate classical and dynamical epidemiology in training rather than teaching the fields separately"; tests this page's relationship.
 - [FCP produced significantly higher post-test scores than CTM for rational expressions, while CTM produced significantly higher scores for factorization](../claims/fcp-beats-ctm-rational-expressions-loses-factorization.md) [+W] — attached 2026-11-19 from Karjanto et al. (2022), which proposed "Marry excellent lecturing with active learning approaches rather than abandoning the conventional teaching method entirely".
+- [Most dental students prefer an integrated approach combining theoretical and practical teaching as both the most effective and ideal approach for TMJ topics](../claims/integrated-approach-preferred-tmj-topics.md) [+W] — attached 2026-12-23 from Beyza Betul Sencan (2026), which proposed "Combine theoretical and practical teaching when covering complex anatomical and clinical topics, since students perceive each as complementary".
 
 ## Objective and learner-valued goal
 

@@ -52,3 +52,4 @@ Randomized controlled trial of 56 fifth-year medical students (28 per group) com
 - [In a four-week randomized crossover study, EasyMED training produced OSCE gains comparable to human SP training (16.89 vs 15.36 points)](easymed-comparable-osce-gains-human-sp.md) — related
 - [Peer role-playing simulation improves mini-CEX-rated physical examination and clinical reasoning performance in real MSK outpatient encounters](peer-roleplay-improves-msk-mini-cex-scores.md) — related
 - [Controlled GenAI virtual-patient and communication studies reported short-term skill gains, but positive findings were not universal](genai-virtual-patient-short-term-gains-mixed.md) — a broader claim this one bears on
+- [FC combined with SNAPPS produced significantly higher Mini-CEX scores in history taking, physical examination, condition assessment, and clinical judgment](fc-snapps-higher-minicex-core-competencies.md) — related

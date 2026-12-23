@@ -1,0 +1,47 @@
+---
+type: claim
+title: Grade 11 students in the MUN programme roughly doubled the skills-component gain of conventionally taught peers (22.5 vs 11.1 percentage points)
+description: Grade 11 students in the MUN programme roughly doubled the skills-component gain of conventionally taught peers (22.5 vs 11.1 percentage points)
+id: mun-skills-gain-double-control
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-23
+evidence_strength: moderate
+newest_evidence: 2026
+sources:
+  - id: myrzaly-n-2026
+    title: Myrzaly N 2026
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 2
+---
+
+# Grade 11 students in the MUN programme roughly doubled the skills-component gain of conventionally taught peers (22.5 vs 11.1 percentage points)
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r2` · `q2`
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i?` The experimental group's skills component rose from 55.0% to 77.5% (+22.5 points), about twice the control group's gain from 57.0% to 68.1% (+11.1 points). [→ Myrzaly N 2026](#myrzaly-n-2026)
+
+## Evidence
+
+### Myrzaly N 2026
+
+Myrzaly N, Minzhanova G, Zubova O, Aktymbayeva A, Orynbasarova G, Tugelbayev S, Gabdolla O and Anarbekkyzy E (2026) Developing geopolitical literacy through Model United Nations in secondary geography education: a quasi-experimental study in Kazakhstan. Front. Educ. 11:1977371. https://doi.org/10.3389/feduc.2026.1977371
+
+`q2 · i?` · `causal · r2`
+
+Component-level pre-post comparison (Table 6) in the eight-week quasi-experiment with 54 Grade 11 students. The article notes the simulation gain was "roughly twice that seen among students receiving conventional instruction"; only descriptive percentages are printed, no effect size.
+
+> "Students who took part in the MUN programme improved from 55.0% at the pre-test to 77.5% at the post-test, a rise of 22.5 percentage points. The control group, in comparison, moved from 57.0% to 68.1%, a gain of 11.1 percentage points."
+
+## Discussion
+
+
+## Related Claims
+- [The largest educational effect of the MUN programme appeared in the affective component (gain 28.4 vs 15.7 percentage points)](mun-affective-gain-largest.md) — related
+- [The cognitive component of geopolitical literacy improved more in the MUN group than in the control group (gain 16.3 vs 9.0 percentage points)](mun-cognitive-gain-larger-than-control.md) — related

@@ -141,3 +141,4 @@ Planned gain contrasts on the seven SRL questionnaire subscales. "Group TD showe
 - [First-year students taught by intervention-group tutors showed significantly greater increases in academic motivation and academic self-efficacy than control students](pal-fa-student-motivation-self-efficacy.md) — related
 - [A cognitive-behavioral intervention targeting pre-exam anxiety significantly increased university students' academic self-efficacy compared with both control groups](cbt-anxiety-intervention-increases-academic-self-efficacy.md) — related
 - [Feedback-enhanced reflective journaling produced higher post-test self-regulation than reflective journaling alone among Taekwondo athletes](feedback-enhanced-journaling-self-regulation-taekwondo.md) — related
+- [A brief digital SRL training raised secondary students’ self-reported metacognitive awareness, including planning and monitoring awareness](srl-training-raises-adolescent-metacognitive-awareness.md) — related

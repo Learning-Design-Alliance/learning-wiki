@@ -46,7 +46,7 @@ Nonequivalent control group pre-test/post-test quasi-experiment with 58 third-ye
 
 ## Related Claims
 - [The metaverse simulation program increased nursing students' communication ability more than an online lecture alone](metaverse-simulation-increases-communication-ability.md) — related
-- [The metaverse simulation program increased nursing students' critical thinking ability more than an online lecture alone](metaverse-simulation-increases-critical-thinking.md) — related
+- [Nursing students' self-reported critical thinking disposition rose more after a metaverse simulation program than after an online lecture alone](metaverse-simulation-increases-critical-thinking.md) — related
 - [The metaverse simulation program did not improve learning self-efficacy or learning satisfaction and confidence relative to an online lecture alone](metaverse-simulation-no-self-efficacy-satisfaction-gains.md) — related
 - [The intervention group receiving lecture plus clinical simulation showed greater cognitive-performance improvement (67.8%) than the control group receiving lecture plus routine training (57.4%), a statistically significant intergroup difference](pph-simulation-outperforms-lecture-intergroup.md) — related
 - [Adding a virtual patient simulation to standard nursing training produces significantly greater improvement in confidence in asking about IPV than standard training alone](vp-simulation-greater-confidence-asking-about-ipv.md) — related

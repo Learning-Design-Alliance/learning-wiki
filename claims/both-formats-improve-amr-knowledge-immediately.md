@@ -47,3 +47,5 @@ In the same RCT, paired t-tests showed SG scores increased significantly from T1
 ## Related Claims
 - [A board-game gamification intervention produced significantly greater one-month AMR knowledge retention than a conventional lecture covering the same information.](board-game-better-amr-retention-than-lecture.md) — related
 - [Knowledge scores relapsed significantly from immediately after the intervention to one-month follow-up in both groups, with a significantly greater reduction in the lecture group.](knowledge-relapse-t2-to-t3-greater-in-lecture-group.md) — related
+- [B.Pharm control students showed no significant change in HI knowledge over the same period](bpharm-no-knowledge-change.md) — related
+- [In a cluster RCT of Indonesian primary healthcare nurses, board game-based education produced greater immediate dengue knowledge improvement than lecture-based education (significant group-by-time interaction)](dengue-board-game-greater-immediate-knowledge-gain.md) — related

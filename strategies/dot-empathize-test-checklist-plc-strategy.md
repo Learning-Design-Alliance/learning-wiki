@@ -51,6 +51,7 @@ The article recommends that instructors treat the design thinking stages, partic
 - [Use findings on instructor power relations to inform professional development for responding to Generative AI](genai-power-relations-inform-instructor-pd.md)
 - [Co-create micro-intervention repertoires with generative AI through a seed-request-refine prompt sequence, with the instructor curating output](ai-co-creation-of-emotional-micro-interventions.md)
 - [Collect qualitative formative data and map likely conversation paths before developing AI-powered VSP prompts](formative-qualitative-mapping-before-ai-vsp-prompts.md)
+- [A teacher-enactment protocol of generating, checking and revoicing AI material before and during lessons, keeping mathematical work with learners](teacher-mediated-ai-enactment-protocol.md)
 
 ## Examples
 -

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: PROMEHS participation produced a significantly larger pre-to-post increase in social and emotional learning than control in a six-country quasi-experimental study
-description: PROMEHS participation produced a significantly larger pre-to-post increase in social and emotional learning than control in a six-country quasi-experimental study
+title: "Teachers' ratings of students' social and emotional learning rose significantly more in PROMEHS classes than in control classes in a six-country quasi-experimental study"
+description: "Teachers' ratings of students' social and emotional learning rose significantly more in PROMEHS classes than in control classes in a six-country quasi-experimental study"
 id: promehs-increases-sel-competence
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-10
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-12-22
 sources:
   - id: cefai-c-2022
     resource: "https://doi.org/10.3389/fpsyg.2022.925614"
@@ -21,14 +20,15 @@ sources:
     rigour: 2
 ---
 
-# PROMEHS participation produced a significantly larger pre-to-post increase in social and emotional learning than control in a six-country quasi-experimental study
+# Teachers' ratings of students' social and emotional learning rose significantly more in PROMEHS classes than in control classes in a six-country quasi-experimental study
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2022 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Cefai C 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q2 i?` Students in classes assigned to PROMEHS, where implementation was often partial (31% of implementing teachers completed four or fewer activities), showed a significantly larger increase from pre-test to post-test in the SEL composite and its five domains than students in the control group. [→ Cefai C 2022](#cefai-c-2022)
+`q2 i?` Students in classes assigned to PROMEHS, where implementation was often partial (31% of implementing teachers completed four or fewer activities), showed a significantly larger increase from pre-test to post-test in the SEL composite and its five domains than students in the control group (teacher ratings). [→ Cefai C 2022](#cefai-c-2022)
 
 ## Evidence
 

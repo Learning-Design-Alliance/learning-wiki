@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2022 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Cong Li 2022: the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` After rotation, the holistic clinical competence of nursing students was significantly improved compared to before rotation (P < 0.01). [→ Cong Li 2022](#cong-li-2022)
@@ -55,3 +56,4 @@ Non-randomized before-after self-controlled study of 78 senior nursing undergrad
 - [Game-based learning in a mental health nursing internship significantly improves nursing students' academic self-efficacy, with large within-group effects sustained at one-month follow-up](gbl-improves-academic-self-efficacy-nursing.md) — related
 - [Clinical decision-making scores of new graduate paediatric surgery nurses rose significantly after Jeffries-framework simulation training, in one uncontrolled pre/post study](jeffries-simulation-improves-clinical-decision-making-new-graduate-nurses.md) — related
 - [A blended professional holistic reflective learning program produced significant time-by-group interaction effects on overall professional competency and all six of its dimensions in geriatric nursing internship students](gee-time-group-interaction-pc-geriatric-nursing.md) — related
+- [VR use was followed by significant pre-to-post gains in six of seven generic competency dimensions (r = 0.35–0.45)](vr-gains-six-of-seven-generic-competencies.md) — related

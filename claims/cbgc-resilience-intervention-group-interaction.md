@@ -67,3 +67,4 @@ Between-subjects effects from the same mixed ANOVA; the article reports 'a signi
 - [CBGC significantly improved positive academic emotions and reduced negative academic emotions in the experimental group, while the control group showed no significant changes](cbgc-improves-academic-emotions-experimental.md) — related
 - [Cognitive behavioral group counseling significantly increased psychological resilience from pre-test to post-test in the experimental group](cbgc-increases-psychological-resilience.md) — related
 - [Twelve weeks of daily active breaks significantly improved psychological resilience in management students, with a significant Group × Time interaction favouring the experimental group](active-breaks-improve-resilience-management-students.md) — related
+- [Mixed ANOVA shows significant Group × Time interactions for the primary outcomes in the randomized controlled trial](soroban-intervention-group-time-interaction-primary-outcomes.md) — related

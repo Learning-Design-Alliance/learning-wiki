@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Zary Nabil 2022: no comparison group · Zary Nabil 2022 (2): no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` 16 of 17 participants completed the VR activity, and cybersickness symptoms, reported by 5 of 16 participants, were mild and short-lived. [→ Zary Nabil 2022](#zary-nabil-2022)
@@ -70,3 +71,4 @@ Cybersickness was assessed by a simple pictorial self-report sheet; the research
 - [VR sickness in the system is minimal overall (SSQ total 12.88), with nausea lowest and oculomotor symptoms most significant](photon-fusion-minimal-vr-sickness-ssq.md) — related
 - [Simulator sickness was low (median SSQ 1.9) with no serious adverse events](ncpr-vr-low-simulator-sickness.md) — related
 - [Immersion in the virtual classroom did not induce unwanted negative side effects (cybersickness)](vr-immersion-no-cybersickness.md) — related
+- [Cybersickness was common but mostly mild after VR training, with different estimates from a global question versus the SSQ](vr-training-cybersickness-common-mild.md) — related

@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Zhao 2025: no comparison group; groups were assigned but students were analysed as independent · Zhao 2025 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` Critical thinking skills had a significant positive standardized coefficient for in-depth learning performance (0.315, p < 0.001 in Model 1). [→ Zhao 2025](#zhao-2025)

@@ -44,6 +44,6 @@ Multilevel analysis of extrinsic motivation across pretest, posttest, and follow
 
 ## Related Claims
 - [Formative assessment intervention effects on intrinsic motivation emerged by posttest and showed no decrease after the transition to secondary education](formative-assessment-intrinsic-motivation-gains-persist-transition.md) — related
-- [Formative self- and peer-assessment interventions improved sixth graders' self-regulation at posttest, and the gains persisted after the transition to secondary education](formative-assessment-self-regulation-gains-persist-transition.md) — related
+- [Sixth graders given formative self- or peer-assessment reported better self-regulation at posttest, and the gains persisted after the transition to secondary education](formative-assessment-self-regulation-gains-persist-transition.md) — related
 - [The formative assessment intervention did not affect students' external regulation after the transition to secondary education](formative-assessment-no-effect-external-regulation.md) — related
 - [Self-efficacy did not differ between formative assessment conditions across time after the transition to secondary education](formative-assessment-no-self-efficacy-condition-time-effect.md) — related

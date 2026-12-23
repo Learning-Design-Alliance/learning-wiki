@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Cepeda-Argüelles 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` The experimental group's normalized learning gain of 40.09% (medium) exceeded the control group's 16.22% (low) on perceived conceptual understanding. [→ Cepeda-Argüelles 2026](#cepeda-arguelles-2026)
@@ -51,3 +52,4 @@ Quasi-experimental comparison of two pre-existing course sections (n=40, 20 per 
 - [STM32Lab students scored significantly higher on several MSLQ-SF self-regulation dimensions (MCR, TRM, ESR, ORG) with medium-to-large effect sizes, while anxiety and task value showed no difference](stm32lab-mslq-self-regulation-gains.md) — related
 - [Traditional teaching produced normalized gains of only 7–14% while the P&E method with new study materials reached 45%](traditional-low-gain-versus-pe-45-percent.md) — a broader claim this one bears on
 - [Hake's survey found interactive-engagement courses achieved average normalized gains about two standard deviations greater than traditional courses, with overall gain–pretest correlation of +0.02](hake-ie-gains-two-sd-greater.md) — a broader claim this one bears on
+- [The experimental group's mean normalized gain (0.415, moderate) exceeded the control group's (0.093, low), with an unusually large d = 3.02 interpreted descriptively](normalized-gain-proposal-writing-ebook.md) — possibly the same claim (merge candidate)

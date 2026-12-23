@@ -56,6 +56,7 @@ The authors recommend integrating technology-enhanced, simulation-based approach
 - [Use simulation and technology-based teaching to relieve clinical space demand in large cohorts](simulation-relieve-clinical-space-demand-large-cohorts.md)
 - [Universities with large-enrollment classes should adopt interactive e-learning and provide on-campus computer and internet facilities](adopt-elearning-large-enrollment-with-facilities.md)
 - [Integrate scenario-based virtual laboratory simulation followed by authentic scientific report writing into molecular biology courses](sb-vls-then-scientific-report-writing-strategy.md)
+- [Integrate virtual laboratories into biology lessons as a supplementary resource with teacher training and technical support](virtual-lab-supplementary-integration-strategy.md)
 
 ## Examples
 -

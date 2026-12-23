@@ -70,3 +70,4 @@ ANCOVA on the blended learning group (n = 30 per Table 2) with pretest as covari
 - [In this cohort, females scored significantly higher in Chinese, English, and Politics, whereas males outperformed females in Mathematics, Physics, Chemistry, Geography, and overall achievement](gender-gap-subject-grades-chinese-cohort.md) — reports the opposite
 - [Blended learning outcomes did not differ by gender among Thai EFL students](blended-learning-outcomes-no-gender-difference.md) — possibly the same claim (merge candidate)
 - [No statistically significant gender difference in achievement or anxiety among students taught electrochemistry with CTCA](ctca-no-gender-difference-achievement-anxiety.md) — related
+- [No significant gender difference in Algebra performance among students taught with Gagné's instructional strategy after adjusting for pretest scores](gagne-strategy-gender-neutral-algebra-performance.md) — related

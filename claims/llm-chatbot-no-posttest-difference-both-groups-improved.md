@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Smutny P and Schreiberova P 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` In the 2024 cohort, paired t-tests showed significant pre-to-post improvement for both groups (p = 0.0005 experimental; p = 0.00012 control), while the post-test group difference was not significant (p = 0.9885, Cohen's d = 0). [→ Smutny P and Schreiberova P 2026](#smutny-p-and-schreiberova-p-2026)

@@ -41,7 +41,7 @@ The authors project future work toward designing training strategies adapted to 
 
 - [Age and teaching experience relate to small differences in teachers' digital competence](../claims/age-seniority-small-effect-digital-competence.md) [+W]
 - [All three information and information literacy mini-competency scores rose from pre-test to post-test after the MOOC, in one group with no comparison group](../claims/all-three-information-literacy-mini-competencies-improved.md) [+W]
-- [A MOOC based on flipped classroom methodology significantly improved primary teachers' information and information literacy competence (pretest 2.68 to posttest 3.59)](../claims/mooc-flipped-classroom-improved-teacher-information-literacy.md) [+M]
+- [Primary teachers' self-reported information literacy competence rose from pretest (2.68) to posttest (3.59) after a MOOC based on flipped classroom methodology, in one group with no comparison group](../claims/mooc-flipped-classroom-improved-teacher-information-literacy.md) [+M]
 - [Navigation, search and filtering of information received the highest posttest score among the three mini-competencies, rising from 2.84 to 3.67](../claims/navigation-search-filtering-highest-posttest-score.md) [+W]
 
 ## Related Strategies
@@ -51,6 +51,7 @@ The authors project future work toward designing training strategies adapted to 
 - [Deploy the offline tutor via smartphone apps and Raspberry Pi community knowledge hubs](offline-deployment-smartphone-raspberry-pi.md)
 - [Consider Socio-Cultural Factors](consider_socio-cultural_factors.md)
 - [Local deployment via PyPI installation or flash-drive distribution for regions with limited internet](local-deployment-flash-drive-pypi-distribution.md)
+- [Deploy offline, self-paced technology-enhanced inquiry packages in low-connectivity school contexts](offline-self-paced-inquiry-package-strategy.md)
 
 ## Examples
 -

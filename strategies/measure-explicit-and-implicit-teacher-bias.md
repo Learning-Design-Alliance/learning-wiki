@@ -52,6 +52,7 @@ In the discussion, the authors recommend that future studies combine explicit st
 - [Avoid labeling student questions or problems as easy, trivial or obvious, and address observed bias or microaggression rather than staying silent](avoid-trivial-labels-address-bias-physics.md)
 - [Incorporate explicit anti-Indigenous bias questions into medical school admissions files or interviews, but exclude implicit association measures](explicit-bias-screening-in-admissions-not-implicit.md)
 - [Triangulate teacher gaze data with gaze replays, interviews and questionnaires](teacher-gaze-data-triangulation.md)
+- [In future evaluations of peer-interaction programs, pair self-report with blinded observer, teacher, parent and behavioral measures](pair-self-report-with-blinded-observer-measures.md)
 
 ## Examples
 -

@@ -65,7 +65,7 @@ Equivalence check via independent t-test on first-term academic test scores atte
 
 
 ## Related Claims
-- [Differentiated instruction significantly increased overall empowered learning scores from pre-test to post-test in the experimental group](di-boosts-empowered-learning-experimental-group.md) — related
+- [Students' self-reported empowered learning scores rose significantly from pre-test to post-test in the group given differentiated instruction](di-boosts-empowered-learning-experimental-group.md) — related
 - [Students taught traditionally showed no significant pre-test to post-test change in empowered learning in the control group](no-pre-post-change-control-group-empowered-learning.md) — related
 - [Experimental group post-test mean (77.8571) exceeded control group mean (56.3143) with lower score variability](infusion-posttest-means-779-vs-563.md) — possibly the same claim (merge candidate)
 - [Differentiated instruction strategies produced a statistically significant post-test difference in overall English achievement favoring the experimental group over the one-size-fits-all control group](di-significant-posttest-difference-jordan-grade8.md) — related

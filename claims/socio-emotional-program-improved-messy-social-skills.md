@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The socio-emotional program significantly improved social skills (MESSY total scale, partial η² = 0.59) in third-grade students
-description: The socio-emotional program significantly improved social skills (MESSY total scale, partial η² = 0.59) in third-grade students
+title: "Third-grade students' self-reported social skills (MESSY total scale, partial η² = 0.59) improved significantly with the socio-emotional program"
+description: "Third-grade students' self-reported social skills (MESSY total scale, partial η² = 0.59) improved significantly with the socio-emotional program"
 id: socio-emotional-program-improved-messy-social-skills
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# The socio-emotional program significantly improved social skills (MESSY total scale, partial η² = 0.59) in third-grade students
+# Third-grade students' self-reported social skills (MESSY total scale, partial η² = 0.59) improved significantly with the socio-emotional program
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · David Kablitz 2023: no comparison group (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i?` Mean motion sickness ratings in the IVR group were 2.49 (T1), 2.67 (T2) and 2.69 (T3) on a 5-point Likert scale, below the theoretical mean of 3.00, and 12 participants reported symptoms at least 'partly' at every assessment. [→ David Kablitz 2023](#david-kablitz-2023)

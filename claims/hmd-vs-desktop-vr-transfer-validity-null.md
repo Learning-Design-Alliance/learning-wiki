@@ -53,3 +53,4 @@ ANCOVA on student transfer scores with Immersion Level as grouping variable and 
 - [Motor skills acquired on a computer screen not only transfer to but improve in HMD-VR](screen-trained-skill-improves-in-hmd-vr-transfer.md) — related
 - [Students who experienced the virtual field trip via a 3D HMD scored higher on a delayed posttest roughly three weeks later than 2D-video students](hmd-virtual-field-trip-better-delayed-retention.md) — related
 - [Motor skills acquired in HMD-VR decrease in performance when transferred to a computer screen](hmd-vr-trained-skill-decreases-on-screen-transfer.md) — related
+- [High-immersion HMD virtual reality shows no outcome advantage over low-immersion desktop delivery for exposure-therapy training targets](hmd-no-advantage-over-desktop-exposure-training.md) — related

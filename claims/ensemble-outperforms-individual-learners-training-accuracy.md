@@ -54,3 +54,4 @@ Repeated five-fold cross-validation on the 80% training set (n = 240) comparing 
 - [Random forest algorithms yielded the best classification performance in K–8 MMLA studies comparing multiple machine learning models](mmla-k8-random-forest-best-performance.md) — related
 - [Machine learning on discussion-dialog indicators predicts group learning outcome as High, Mid, or Low with best accuracy of 78.9%](ml-prediction-group-outcome-78-9-percent.md) — related
 - [In model selection on the Chess in Schools data, MLM achieved the lowest average prediction error for post-test scores (MSE 0.42) versus GLM (0.49) and RF (0.5), yet random forests were chosen for ITE prediction](mlm-best-mse-rf-chosen-for-ites.md) — related
+- [Random Forest achieved the best classification performance among three supervised models, with macro-averaged accuracy of 0.823 and F1-score of 0.819 under 5-fold cross-validation](rf-best-classifier-italian-gesture-recognition.md) — related

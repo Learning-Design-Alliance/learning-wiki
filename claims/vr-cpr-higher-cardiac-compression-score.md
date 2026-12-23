@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Kim et al. 2024: the intervention came bundled with another change (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q3 i?` After intervention, the VR CPR group's cardiac compression score (83.95 ± 13.99) was significantly higher than the BLS group's (63.23 ± 41.31), t = 2.19, p = .039. [→ Kim et al. 2024](#kim-et-al-2024)

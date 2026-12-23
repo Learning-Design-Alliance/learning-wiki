@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Vina Iasha 2023: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i?` Elementary students taught with field trip-based virtual reality scored significantly higher on cultural literacy multiple-choice tests than students taught with video learning media. [→ Vina Iasha 2023](#vina-iasha-2023)

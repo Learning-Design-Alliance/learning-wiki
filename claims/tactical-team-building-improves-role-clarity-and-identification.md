@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Tassi JM 2023: groups were assigned but students were analysed as independent · Tassi JM 2023 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Role clarity dimensions (SR&B, ERP, RR) showed significant Condition x Time interactions, with the control group declining at follow-up while the experimental group increased. [→ Tassi JM 2023](#tassi-jm-2023)

@@ -436,6 +436,7 @@ An end-of-course exam advantage, delayed retention, self-efficacy, preparation r
 - [Seven-step in-class flipped classroom procedure for nursing skills lab courses](../designs/seven-step-in-class-flipped-procedure.md)
 - [Implement flipped learning in physical education sessions to improve academic indicators](../strategies/flipped-pe-session-implementation-strategy.md)
 - [Use flipped-classroom hybrid formats in which e-learning prepares theoretical knowledge before in-person practical teaching](../strategies/flipped-classroom-hybrid-bedside-teaching.md)
+- [Low-technology flipped writing instruction using printed pre-class materials and structured in-class guided writing](../strategies/low-tech-flipped-writing-strategy.md)
 
 ### Illustrative
 

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Neumann Franziska 2020: the intervention came bundled with another change (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i2` The first ANOVA on normalized error rates showed no significant main effects of CLASS, GROUP or CONDITION, but a significant GROUP × CONDITION interaction (p = 0.016, η2p = 0.079). [→ Neumann Franziska 2020](#neumann-franziska-2020)

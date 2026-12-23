@@ -67,3 +67,4 @@ The article's relatedness section links IE's care element to SDT's relatedness n
 - [The findings challenge self-determination theory's assumption that intrinsic motivation leads to higher mathematics achievement in early elementary school](findings-challenge-sdt-motivation-drives-achievement.md) — related
 - [Personality and psychological features shape engagement and outcomes in online peer feedback](psychological-features-shape-peer-feedback-engagement.md) — related
 - [Teacher engagement in HPE is influenced by individual, institutional, student, and relationship factors](hpe-teacher-engagement-four-factor-categories.md) — related
+- [Students and teacher reported that Gen-AI integrated reading supported autonomy, competence, and relatedness needs underlying intrinsic motivation](gen-ai-reading-sdt-needs-mechanisms.md) — related

@@ -71,3 +71,4 @@ Pretest equivalence check on the 60 matched and randomly assigned teachers: Leve
 - [Experimental and control groups were equivalent in geometry self-efficacy before the intervention, with no significant pre-test differences on any sub-dimension](pretest-equivalence-of-experimental-and-control-groups.md) — related
 - [Before the intervention, students reported the lowest perceptions for learning chronology and ICT use in history classes](pretest-low-perception-chronology-ict.md) — related
 - [Pre-training first aid test scores showed no statistically significant difference between the metaverse and traditional teaching groups (P = 0.134)](pretraining-first-aid-scores-equivalent-groups.md) — related
+- [Random assignment produced baseline equivalence between Treatment and Control groups across overall mathematics achievement, subdomains, and complexity levels](blended-math-pilot-baseline-equivalence.md) — related

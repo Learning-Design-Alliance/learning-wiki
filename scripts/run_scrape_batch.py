@@ -599,7 +599,7 @@ def run(args) -> None:
                           SCRAPE_CONSOLE_LOG_PATH)
         print(f"\n=== study validity of the batch's causal claims ===", flush=True)
         _run_chained_step([sys.executable, "-u", "scripts/judge_study_validity.py", "--new",
-                           "--budget", "8", "--concurrency", "16"],
+                           "--budget", "12", "--concurrency", "16"],
                           SCRAPE_CONSOLE_LOG_PATH)
         # Limits both judges agree on (no comparison group, a bundled intervention, students
         # analysed where classes were assigned) are stated on the claim; a claim whose outcome

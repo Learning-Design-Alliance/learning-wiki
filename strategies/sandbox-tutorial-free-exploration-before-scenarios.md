@@ -45,6 +45,7 @@ The programmers revamped the original tutorial—which had been designed to blin
 
 - [Provide a video-based hardware demonstration for students to watch before a VR session](video-based-vr-hardware-demonstration-before-session.md)
 - [Prebriefing with hands‐on manikin familiarisation before the simulation scenarios](manikin-familiarisation-prebriefing-strategy.md)
+- [Add an active sandbox familiarisation phase before formal VR scenarios](sandbox-familiarisation-before-formal-vr-scenarios.md)
 
 ## Examples
 -

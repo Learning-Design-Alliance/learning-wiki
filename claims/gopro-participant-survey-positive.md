@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Koh W 2020: the comparison group also received the intervention (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q2 i?` In the post-assessment survey, 98.5% found the GoPro effective for their learning, 100% felt they received better feedback because of the GoPro, 97% felt it should be adopted more into teaching, and only 12.1% believed their learning would be the same without it. [→ Koh W 2020](#koh-w-2020)

@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Henrik Heitmann 2022 (2): the intervention came bundled with another change (The non-bedside group received additional time to practice the neurological exam on peers); groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i2` Lecturers rated the practical skills acquired during the course significantly higher in the non-bedside group (Cohen's d = -0.77, a large effect size). [→ Henrik Heitmann 2022](#henrik-heitmann-2022)

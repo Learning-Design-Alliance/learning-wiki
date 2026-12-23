@@ -55,3 +55,4 @@ Systematic review reports a single study by Blikstein et al. on physics tasks. P
 - [Phasic EDA correlated with achievement (r = .66) in a small classroom physics study](phasic-eda-achievement-correlation.md) — related
 - [Participants in the VR condition showed on average less physiological arousal during training than those in the physical condition](vr-training-lower-physiological-arousal.md) — related
 - [VR elicits higher overall affective arousal than AR, with EDA showing a significant technology main effect and both media showing a rise-then-fall phase pattern](vr-higher-eda-arousal.md) — related
+- [At the start of the first personalized-learning episode, SC increased in the experimental class while decreasing in the control class](sc-rise-first-episode-start.md) — related

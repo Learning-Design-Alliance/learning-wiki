@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Hae Kyoung Son 2023: no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Learning satisfaction after the S-PBL sessions was high, at 107.04 (SD 12.66) out of 120 points. [→ Hae Kyoung Son 2023](#hae-kyoung-son-2023)

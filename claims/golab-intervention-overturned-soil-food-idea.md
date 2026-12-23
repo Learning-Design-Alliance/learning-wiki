@@ -51,3 +51,4 @@ Authors' interpretation of the pre-post results: students gave more correct answ
 - [Verification-lab predictions derive from authoritative sources rather than students' own ideas, so students may never confront their misconceptions](verification-lab-predictions-authoritative-source.md) — related
 - [Student misconceptions can be read as knowledge elements that serve in some contexts and are refined and reorganised during learning, rather than as strongly held flawed ideas that instruction must confront and replace](misconceptions-are-knowledge-elements-refined-not-replaced.md) — related
 - [In one uncontrolled pre-post study, learning gains in photosynthesis did not differ between male and female students after the Go-LAB inquiry intervention](golab-photosynthesis-gains-gender-independent.md) — related
+- [The intervention increased elementary students' content knowledge about soil](cs-intervention-increases-soil-content-knowledge.md) — related

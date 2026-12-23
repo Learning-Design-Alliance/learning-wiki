@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Arents V 2021: no comparison group (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q2 i?` 56.7% of students in the 360° VR video group reported at least a little dizziness, headache or nausea while viewing, and 26.7% found the headset uncomfortable to wear. [→ Arents V 2021](#arents-v-2021)

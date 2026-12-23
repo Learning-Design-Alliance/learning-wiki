@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Hastuti 2023: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q1 i?` The authors report that using the digital textbook based on local wisdom made it easier for students to determine the theme and inspired them via the examples it presented. [→ Hastuti 2023](#hastuti-2023)

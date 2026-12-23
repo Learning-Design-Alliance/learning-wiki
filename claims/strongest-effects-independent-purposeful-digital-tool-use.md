@@ -46,5 +46,5 @@ Summary of the quasi-experimental ecophysiology study's outcome pattern across d
 
 ## Related Claims
 - [Undergraduates using integrated collaborative digital tasks developed greater overall digital competence than a conventional-instruction control group in ecophysiology](integrated-digital-tasks-greater-digital-competence.md) — related
-- [A 14-week technology-enhanced educational model significantly improved digital competence across all dimensions (η2 = 0.46) among Kazakhstani master's students, with the strongest development in content creation and problem-solving](quasi-experimental-dc-gains-eta2-046.md) — related
+- [Kazakhstani master's students' self-reported digital competence rose across all dimensions (η2 = 0.46) after a 14-week technology-enhanced educational model, most in content creation and problem-solving](quasi-experimental-dc-gains-eta2-046.md) — related
 - [Experimental-class students completed each scientific work stage, using simple tools from their surroundings within the open-ended experiment](students-completed-scientific-work-stages-simple-tools.md) — related

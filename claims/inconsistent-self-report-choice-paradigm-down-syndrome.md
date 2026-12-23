@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2025**: tool and model accuracy changes quickly
+> **Design limits** · Zary Nabil 2022: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` 5 of 12 participants (42%) gave inconsistent responses when their paired-choice and multiple-choice preferences were compared. [→ Zary Nabil 2022](#zary-nabil-2022)

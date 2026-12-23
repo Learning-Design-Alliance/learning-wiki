@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q1`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Hallberg Susanne 2020: no comparison group · Hallberg Susanne 2020 (2): no comparison group (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q1 i?` Half of the interviewed participants wished they could interact with the simulated environment rather than only look around. [→ Hallberg Susanne 2020](#hallberg-susanne-2020)

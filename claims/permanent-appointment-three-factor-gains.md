@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Miguel Á. Carbonero-Martín 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i?` Teachers with a permanent position showed significant differences in perception, understanding and regulation from pre-test to post-test within that group. [→ Miguel Á. Carbonero-Martín 2022](#miguel-a-carbonero-martin-2022)

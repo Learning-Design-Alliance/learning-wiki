@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · François Molin 2021: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q3 i?` The cooperative condition (peer discussion plus teacher feedback) shows significantly higher learning gains than both the control condition and the individual (teacher-feedback-only) condition. [→ François Molin 2021](#francois-molin-2021)

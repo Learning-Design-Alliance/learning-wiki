@@ -65,4 +65,4 @@ Table 1 prints effect sizes (r) for the Wilcoxon paired tests: teamwork r = −0
 ## Related Claims
 - [The SEL intervention group scored significantly higher than the control group in all three skills at the final session](sel-pe-intervention-outperformed-control.md) — related
 - [Creative thinking showed the greatest improvement of the three skills, with students reaching the maximum score rising from 39.5% to 70.3%](creative-thinking-greatest-sel-gain.md) — a narrower finding that bears on this claim
-- [A Social-Emotional Skills Training Program delivered in physical education classes significantly improved the social-emotional skills of youth school students (significant Group × Time interaction, η2 p = 0.33)](sel-training-pe-youth-schools-significant-interaction.md) — related
+- [Youth school students' self-reported social-emotional skills developed more favorably with a Social-Emotional Skills Training Program in physical education classes than without it (significant Group × Time interaction, η2 p = 0.33)](sel-training-pe-youth-schools-significant-interaction.md) — related

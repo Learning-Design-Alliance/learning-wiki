@@ -69,3 +69,4 @@ Quasi-experiment with 120 nursing interns (60 per group) comparing BOPPPS plus v
 - [Blended BOPPPS–SPOC training produced significantly shorter operation time than traditional teaching in simulated skills assessment](blended-boppps-spoc-shorter-operation-time.md) — related
 - [AI-based learning produced higher assessment scores than traditional-resource-based learning among undergraduate medical students](ai-based-learning-higher-scores-than-traditional-resources.md) — related
 - [BOPPPS-based blended teaching yields higher learning engagement than conventional lecture-based teaching across vigor, dedication, and concentration](boppps-blended-higher-learning-engagement.md) — related
+- [Blended learning produced no significant difference in practical skills scores or teaching satisfaction versus traditional teaching](blended-learning-no-difference-practical-skills-satisfaction.md) — related

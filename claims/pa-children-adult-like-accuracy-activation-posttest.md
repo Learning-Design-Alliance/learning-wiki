@@ -41,6 +41,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1`–`r2` · `q3`
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Chaddock-Heyman et al. 2013: the intervention came bundled with another change · Chaddock-Heyman et al. 2013 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` At post-test the physical activity group did not differ from young adults in incongruent or neutral accuracy, whereas the wait-list control group still showed lower accuracy than young adults. [→ Chaddock-Heyman et al. 2013](#chaddock-heyman-et-al-2013)

@@ -63,6 +63,7 @@ This strategy captures the review's core design recommendation: residents-as-tea
 - [Apply emotional skills training consistently across the curriculum with teacher involvement](consistent-curriculum-wide-emotional-skills-training.md)
 - [Integrate IPV communication training transversally and as an ongoing initiative rather than a single session](ongoing-transversal-ipv-curriculum-integration.md)
 - [Balance structured bad-news protocols with emotional intelligence, reflective practice and longitudinal reinforcement](balance-structure-with-empathetic-responsiveness.md)
+- [Use the brief workshop as an entry module embedded in existing courses with longitudinal reinforcement toward clinical placement](teamstepps-workshop-as-entry-module-strategy.md)
 
 ## Examples
 -

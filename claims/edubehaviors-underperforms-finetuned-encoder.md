@@ -61,3 +61,4 @@ Stated comparison in the Limitations section, benchmarking against the fine-tune
 - [Source-free domain adaptation methods that succeed in computer vision underperform direct application of pre-trained models for retention prediction](sfda-underperforms-in-retention-prediction.md) — related
 - [Unadjusted foundation models achieve only moderate agreement (Cohen's κ = 0.38–0.58) with expert annotations when classifying instructional moves in authentic classroom transcripts](llm-baseline-moderate-kappa-talk-moves.md) — related
 - [A fine-tuned RoBERTa-base classifier labels comment sentences as critique, suggestion, or rationale with 0.83 accuracy and 0.83 weighted F1, outperforming BERT, ALBERT, and DistilBERT](roberta-feedback-sentence-classifier.md) — related
+- [Mistral-7B binary comment classifiers reach at least 0.75 accuracy and 0.71 F1-score per category](conewsreader-binary-classifier-accuracy-f1.md) — related

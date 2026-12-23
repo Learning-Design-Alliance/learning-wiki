@@ -170,6 +170,57 @@ def merge_headers(path: str) -> bool:
     return True
 
 
+def merge_additions(path: str) -> bool:
+    """Keep both sides of a content page where every conflict is two sets of lines added at one
+    place, as when two parallel batches each attach claims at the end of a page's section
+    (2026-12-23). False when either side changed or removed a line the other also touched."""
+    if not path.endswith(".md") or "/" not in path or not stage(path, 1):
+        return False
+    values = {}
+
+    def blank(text: str) -> str:
+        def one(m):
+            head = m.group(0).split(" · ")[0].split(":")[0]
+            values[head] = m.group(0)       # sides are read ours, then theirs; rebuilt afterwards
+            return head + " @@merge_main:regenerated@@"
+        return HEADER_LINE.sub(one, text)
+
+    files = {k: ROOT / f".merge_main.add.{k}" for k in ("base", "ours", "theirs")}
+    try:
+        for (k, f), n in zip(files.items(), (1, 2, 3)):
+            f.write_text(blank(stage(path, n)))
+        r = git("merge-file", "-p", "--diff3", *(str(files[k]) for k in ("ours", "base", "theirs")), check=False)
+        out, state, ours = [], None, []
+        for line in r.stdout.splitlines(keepends=True):
+            if line.startswith("<<<<<<< "):
+                state, ours = "ours", []
+            elif state and line.startswith("||||||| "):
+                state = "base"
+            elif state == "base" and line.rstrip("\n") == "=======":
+                state = "theirs"
+            elif state and line.startswith(">>>>>>> "):
+                state = None
+            elif state == "base":
+                return False                 # the conflict is over a line that was already there
+            elif state == "theirs":
+                if line not in ours or not line.strip():
+                    out.append(line)
+            else:
+                if state == "ours":
+                    ours.append(line)
+                out.append(line)
+    finally:
+        for f in files.values():
+            f.unlink(missing_ok=True)
+    text = re.sub(r"^(.*) @@merge_main:regenerated@@$", lambda m: values.get(m.group(1), m.group(0)),
+                  "".join(out), flags=re.M)
+    if "@@merge_main:regenerated@@" in text:
+        return False
+    (ROOT / path).write_text(text)
+    git("add", "--", path)
+    return True
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--dry-run", action="store_true")
@@ -215,6 +266,8 @@ def main() -> int:
             settled.append("README.md (count block rebuilt)")
         elif merge_headers(p):
             headers = True; settled.append(f"{p} (header lines rebuilt)")
+        elif merge_additions(p):
+            headers = True; settled.append(f"{p} (both sides' added lines kept)")
         else:
             real.append(p)
     if real:

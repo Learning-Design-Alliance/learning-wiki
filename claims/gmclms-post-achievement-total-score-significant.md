@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Ahmed 2025: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` In the post-measurement, significant differences in the achievement test total score favored the experimental GMCLMS group over the conventional LMS control group, with a t-value of 32.212 significant at the 0.05 level. [→ Ahmed 2025](#ahmed-2025)

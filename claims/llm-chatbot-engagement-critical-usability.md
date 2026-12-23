@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Smutny P and Schreiberova P 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` 94% of decision-tree-cohort participants agreed the chatbot was usable without limitations, versus 64% in the LLM cohort, while LLM users reported higher engagement and conversational satisfaction. [→ Smutny P and Schreiberova P 2026](#smutny-p-and-schreiberova-p-2026)

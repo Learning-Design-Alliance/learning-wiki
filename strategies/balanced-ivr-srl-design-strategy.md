@@ -53,6 +53,8 @@ The article recommends that educators and instructional designers create IVR env
 - [Integrate VR simulation design with prebriefing, intuitive interfaces, adaptive difficulty, scenario variability, ergonomic hardware, and structured debriefing](vr-design-balance-usability-load-debriefing-strategy.md)
 - [Foster autonomy and curiosity-driven learning by embedding metacognitive processes and self-regulation elements into education](embed-metacognitive-srl-support-post-pandemic.md)
 - [Design IVR lessons to leverage presence and agency while managing cognitive load and supporting self-regulation](camil-instructional-design-strategy.md)
+- [Pair game-based learning with explicit metacognitive scaffolding and structured teacher guidance when targeting learner autonomy](gbl-with-metacognitive-scaffolding-for-autonomy.md)
+- [Use SIT-IVR as a model for developing intelligent immersive e-learning environments in design education](sit-ivr-as-model-for-design-e-learning.md)
 
 ## Examples
 -

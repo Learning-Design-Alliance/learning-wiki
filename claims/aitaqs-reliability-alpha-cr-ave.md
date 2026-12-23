@@ -92,3 +92,4 @@ Convergent validity analysis (Table 9). All CR values "exceed 0.7"; AVE values b
 - [The argumentation post-test instrument showed item correlations of 0.709 and 0.770 and Cronbach's Alpha of 0.782](argumentation-test-validity-reliability-0782.md) — related
 - [Several attitude items in the Society and Education dimensions showed effect sizes smaller than the article's average-effect value of d = 0.5](society-education-items-below-medium-effect.md) — related
 - [Acceptable alpha values (≥0.7) can be reported even when instruments have recognised problems such as multiple constructs, loosely related items, or poor factor loadings](acceptable-alpha-with-instrument-problems.md) — a broader claim this one bears on
+- [The administered instruments showed high internal consistency within the sample](nln-instrument-internal-consistency-sample.md) — related

@@ -57,3 +57,4 @@ Exploratory secondary analysis in the RCT examining whether individual participa
 - [No significant difference in recall between video podcast and live lecture holds across topics, genders and prior academic performance subgroups](recall-equivalence-robust-across-subgroups.md) — related
 - [Knowledge, attitude, and practice improvements were independent of physician background factors in each study group.](cme-gains-independent-of-background.md) — related
 - [Knowledge gains and stress-marker responses did not differ significantly across gender, academic semester, or prior emergency-medicine, 3D, and VR experience](no-demographic-differences-vr-learning-outcomes.md) — related
+- [Exploratory subgroup analyses show no evidence of differential learning effects across age, gender, or professional background](foamed-subgroups-no-differential-effects.md) — related

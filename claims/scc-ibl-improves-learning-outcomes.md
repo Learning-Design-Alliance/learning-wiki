@@ -34,6 +34,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2022 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
+> **Design limits** · Irwandi 2022: groups were assigned but students were analysed as independent · Irwandi 2022 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` Students taught with SCC-IBL scored significantly higher on the cognitive essay posttest than control students, F = 20.943, Sig. .000, with means of 85 versus 68. [→ Irwandi 2022](#irwandi-2022)

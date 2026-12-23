@@ -56,3 +56,4 @@ Prospective randomized comparative study: 28 first-year medical students (Arthro
 - [The effect of simulator fidelity on skill acquisition may depend on trainee level of training, but only one of 17 studies addressed it](fidelity-effect-depends-on-trainee-level-one-study.md) — related
 - [Seventy-five percent of arthroscopy simulator validation studies showed improvement in task performance after simulator training](seventy-five-percent-validation-studies-improvement-after-training.md) — related
 - [Evidence on the added value of higher immersion and on VR superiority over conventional training is inconsistent](inconsistent-evidence-immersion-and-vr-superiority.md) — a broader claim this one bears on
+- [Descriptive session-wise simulator traces showed greater improvement in instrument-reading accuracy and faster response to simulated failures in the immersive VR condition](vr-flight-sim-descriptive-traces.md) — related

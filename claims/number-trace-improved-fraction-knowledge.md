@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Antti Koskinen 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q3 i3` Post-test scores exceeded pre-test scores across both conditions, with a large main effect of measurement point (ƞ2p = 0.47). [→ Antti Koskinen 2022](#antti-koskinen-2022)

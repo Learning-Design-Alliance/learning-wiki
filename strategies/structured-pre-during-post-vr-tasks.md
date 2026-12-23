@@ -53,6 +53,7 @@ The article recommends wrapping VR experiences in supporting instructional struc
 - [Sequence immersive VR viewing with an introductory lecture and teacher-facilitated reflective group dialogues to make VR experiences collaborative](vr-viewing-lecture-reflection-sequence.md)
 - [Supplement VR lessons with pre-training and follow-up reflection activities, and keep VR sessions short to limit fatigue and cybersickness](vr-sce-session-design-pretraining-reflection.md)
 - [Test multimedia learning principles in VR and AR environments and with non-STEM subjects and younger learners to close identified gaps](extend-principles-vr-ar-nonstem.md)
+- [Add collaborative tasks, peer discussion, and group problem-solving to VR-supported humanities lessons](add-collaborative-tasks-to-vr-humanities-instruction.md)
 
 ## Examples
 -

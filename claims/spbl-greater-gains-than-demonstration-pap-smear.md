@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Jeongim Lee and Hae Kyoung Son 2021: the intervention came bundled with another change (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` Post-intervention self-confidence improved significantly more in the S-PBL group than in the demonstration group (t = 2.52, p = 0.013). [→ Jeongim Lee and Hae Kyoung Son 2021](#jeongim-lee-and-hae-kyoung-son-2021)

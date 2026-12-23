@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Nurjanah 2021: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q3 i?` Seventh-grade students taught with computer-based media achieved significantly higher conceptual understanding scores than students taught with hands-on activity media and than a no-media control group. [→ Nurjanah 2021](#nurjanah-2021)

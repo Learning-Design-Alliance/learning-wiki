@@ -86,3 +86,4 @@ The authors' summary of the coded dialogues: "PF dialogues often lacked depth, w
 - [A wiki with a thinking-together approach can provide a dialogic space in which students co-construct shared understanding](wiki-dialogic-space-co-construction.md) — related
 - [The final episode of wiki collaborative writing is characterised by a disputational orientation, possibly driven by time pressure to finish the text](disputational-orientation-finishing-text.md) — related
 - [A single student's open question can trigger dissolution of a non-dialogic network and autonomous dialogic argumentation](student-question-triggers-dialogic-network.md) — related
+- [Scaffolded dialogic peer feedback shifted discourse from simple agreement toward evidence-based argumentation relative to the control](sdf-vs-df-epistemic-network-shift.md) — related

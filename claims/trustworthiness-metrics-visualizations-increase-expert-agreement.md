@@ -92,3 +92,4 @@ An LLM prompt tournament with 12 learning engineers comparing 5 prompt templates
 - [Comparative judgment improves both accuracy and inter-rater reliability over categorical judgment in labeling student open responses](comparative-judgment-improves-accuracy-and-irr.md) — related
 - [Counselors rate AI feedback highly for awareness, direction, and confidence in interviews](counselor-interview-ratings-ai-feedback.md) — related
 - [Inter-rater agreement for REFLECT-based reflection assessment was very low despite preliminary harmonization training](very-low-interrater-agreement-reflect-assessment.md) — related
+- [Two external raters rated LLM-generated news main points around 3.5-3.8 of 5 on readability, completeness, relevance, precision, and trustworthiness](conewsreader-summarizer-usability-ratings.md) — related

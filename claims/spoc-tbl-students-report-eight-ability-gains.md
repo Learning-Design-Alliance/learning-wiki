@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Zeng J 2021: no comparison group (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q2 i?` A majority of the 26 SPOC&TBL students agreed the model improved studying motivation, self-directed learning, independent thinking, literature retrieval, presentation, teamwork, communication and clinical thinking. [→ Zeng J 2021](#zeng-j-2021)
@@ -50,3 +51,4 @@ Post-course yes/no questionnaire of the experimental group only (n = 26), adapte
 - [In Chinese neurology education, TBL alone or combined with other methods is associated with improved self-study ability, communication skills, and teamwork ability versus LBL](tbl-improves-self-study-communication-teamwork.md) — related
 - [Participant experiences of integrated simulation with TBL cluster into four themes: reflection and feedback, highly simulated scenarios, improved clinical thinking, and teamwork and communication](four-theme-clusters-simulation-tbl-experience.md) — related
 - [About 75% of students endorsed promoting integrated PBL, with >80% satisfaction and perceived gains in independent learning and problem-solving](integrated-pbl-student-satisfaction-feedback.md) — related
+- [SPOC+TBL students perceive larger gains in teamwork, communication, creativity, critical thinking and clinical practice skills](spoc-tbl-perceived-skill-improvements.md) — related

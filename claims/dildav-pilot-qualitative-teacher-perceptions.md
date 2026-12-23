@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Diken IH 2026: no comparison group · Diken IH 2026 (2): no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q1 i?` Qualitative themes showed teachers viewed the program as a practical guide, shifted toward analytic and calm behavior responses, and recognized language delays earlier. [→ Diken IH 2026](#diken-ih-2026)

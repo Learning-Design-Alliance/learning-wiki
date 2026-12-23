@@ -61,3 +61,7 @@ ANCOVA validation analysis conducted "with post-test scores as dependent variabl
 - [Undergraduate students receiving an SRL strategies intervention achieve greater academic performance than control students](srl-intervention-greater-academic-performance.md) — a narrower finding that bears on this claim
 - [The post-test advantage of the SLI-SRL group over the control group in conceptual understanding remained significant after controlling for pre-test scores.](sli-srl-ancova-posttest-advantage.md) — related
 - [Undergraduate occupational therapy interns taught with a multi-component BOPPPS-CBL programme scored significantly higher on post-test theoretical knowledge than interns receiving traditional lecture-based learning](boppps-cbl-higher-post-test-theoretical-knowledge-ot-interns.md) — related
+- [The experimental advantage in communicative effectiveness remained significant after adjustment for baseline performance](ai-lms-model-communicative-effectiveness-ancova.md) — related
+- [The group effect on post-test CFS remained significant after ANCOVA adjustment for baseline scores, department, and academic year](pk-ancova-group-effect.md) — related
+- [ANCOVA adjustment for baseline imbalance left significant post-test group differences on every outcome but did not remove design concerns](ppa-ancova-adjusted-robustness.md) — related
+- [TIBLEP students achieved significantly higher adjusted post-test achievement than traditionally taught students, F(1, 180) = 133.83, p < .001, partial η2 = .426](tiblep-higher-achievement-ancova.md) — related

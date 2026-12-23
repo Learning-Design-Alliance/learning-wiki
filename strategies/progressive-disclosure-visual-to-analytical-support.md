@@ -39,6 +39,7 @@ The article recommends that educational simulations match support to learner exp
 ## Related Strategies
 
 - [Search for techniques such as sufficient learning time, navigational guidance, interface design, and progressive or controlled disclosure of details to increase supplantation and attenuate overload in desktop VR](techniques-increase-supplantation-attenuate-overload-desktop-vr.md)
+- [Combine real-time AI visualizations with instructor-led analytical scaffolding in geography lessons](hybrid-ai-visuals-plus-analytical-scaffolding.md)
 
 ## Examples
 -

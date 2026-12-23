@@ -34,6 +34,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i2` medium
 > **Currency** · newest study 2023 · checked against its sources 2026-12-11 (automated, 2 of 2 entries) · not reviewed by a person
+> **Design limits** · Jiménez-Pérez EDP 2023: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` The intervention (omega) group scored significantly above the control (alpha) group in reading competence, with a two-point difference in favor of omega. [→ Jiménez-Pérez EDP 2023](#jimenez-perez-edp-2023)

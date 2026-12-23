@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2021 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Vila Sara 2021: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q3 i?` Secondary students in the experimental group improved significantly more than controls from pre-test to post-test on EQi:YV interpersonal, adaptability, and total emotional intelligence scores. [→ Vila Sara 2021](#vila-sara-2021)

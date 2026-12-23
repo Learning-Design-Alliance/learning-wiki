@@ -57,3 +57,5 @@ Pre-post quasi-experimental study without a control group of 55 third-year stude
 - [Exploratory post hoc subgroup analysis suggests the postpartum haemorrhage e-learning module outperformed the preeclampsia module](pph-elearning-outperformed-pe-explorative.md) — related
 - [A context-relevant safe anesthesia checklist developed with East African professionals increased completion of critical actions in simulated preeclampsia and PPH care](east-africa-checklist-critical-actions-increase.md) — related
 - [Knowledge of postpartum hemorrhage correlates positively with clinical reasoning on postpartum hemorrhage](knowledge-correlates-with-clinical-reasoning-pph.md) — related
+- [Adding a web-based branching PPH serious game to standard theoretical instruction yields higher immediate posttest PPH management knowledge than theoretical instruction alone among nursing students](pph-serious-game-higher-posttest-knowledge.md) — related
+- [Simulation-based PBLS training is associated with higher adjusted post-test knowledge than lecture-demonstration among undergraduate nursing students](simulation-pbls-higher-post-test-knowledge-quasi-experimental.md) — related

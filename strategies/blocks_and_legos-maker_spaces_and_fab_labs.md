@@ -90,6 +90,7 @@ Making is a form of [active learning](../principles/active-learning.md) grounded
 - [Involve cross-age peer tutors in maker-project pedagogical infrastructure](cross-age-peer-tutors-maker-infrastructure.md)
 - [Provide open-ended, making-focused environments with space to experiment and invent as a route to powerful mathematical discoveries](open-ended-making-environments-math-discoveries.md)
 - [Maker-inspired interdisciplinary sensor project where students build, program and collect real data](airbit-maker-project-strategy.md)
+- [Engineering design task combining digital modelling with physical validation of calculations](haystack-roof-design-task-digital-physical-validation.md)
 
 ## Related Elements
 - [Application](../elements/application.md) — making is application made physical

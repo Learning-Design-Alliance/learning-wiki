@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2024 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Emily Grass 2024: no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` When faculty graded a random sample of students' role-play scenarios with an observation rubric, nearly all sampled students demonstrated competence in utilizing the I-RANT tool. [→ Emily Grass 2024](#emily-grass-2024)

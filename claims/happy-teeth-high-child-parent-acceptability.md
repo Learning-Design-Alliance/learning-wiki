@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Tahani B 2026: no comparison group · Tahani B 2026 (2): no comparison group (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q3 i?` 87% (n = 33) of children reported liking the game, and 70–80% described it as amazing and attractive. [→ Tahani B 2026](#tahani-b-2026)

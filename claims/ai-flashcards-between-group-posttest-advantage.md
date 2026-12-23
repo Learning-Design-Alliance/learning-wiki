@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Karrar RKF 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i?` An independent-samples t-test showed the difference between the experimental and control groups' post-test scores was statistically significant. [→ Karrar RKF 2026](#karrar-rkf-2026)

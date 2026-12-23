@@ -60,7 +60,7 @@ Independent-samples t-test comparing TmL post-test scores by gender in the same 
 
 
 ## Related Claims
-- [Engineering candidates' techno-mathematical literacy scores rose significantly from pre-test to post-test after a six-week AI applications intervention, in one uncontrolled pre-post study](ai-applications-increase-tml-engineering-students.md) — related
+- [Engineering candidates' self-reported techno-mathematical literacy rose significantly from pre-test to post-test after a six-week AI applications intervention, in one uncontrolled pre-post study](ai-applications-increase-tml-engineering-students.md) — related
 - [Engineering candidates' TmL levels differed significantly by department at pre-test and post-test, with computer and electrical-electronics engineering higher](department-differences-tml-engineering-candidates.md) — related
 - [AI self-efficacy levels of engineering candidates did not differ significantly by gender before or after the intervention](no-gender-difference-ai-self-efficacy-engineering-candidates.md) — related
 - [Male students report higher self-efficacy than female students despite similar simulator performance](gender-self-efficacy-gap-simulator.md) — related

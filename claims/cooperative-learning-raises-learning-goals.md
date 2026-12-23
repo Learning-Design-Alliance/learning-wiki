@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q2` · `i2`–`i3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Mendo-Lázaro S 2022: groups were assigned but students were analysed as independent · Mendo-Lázaro S 2022 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i2` At posttest, the cooperative learning group scored significantly higher than the control group on the AGQ learning goals factor (p < 0.001), g = 0.61. [→ Mendo-Lázaro S 2022](#mendo-lazaro-s-2022)

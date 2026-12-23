@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Thi Ngoc Yen Dang 2022: groups were assigned but students were analysed as independent · Thi Ngoc Yen Dang 2022 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q3 i?` The mixed-effects model for collocation scores showed significant main effects for group and time, with the viewing group's collocation mean scores higher than the control group's. [→ Thi Ngoc Yen Dang 2022](#thi-ngoc-yen-dang-2022)

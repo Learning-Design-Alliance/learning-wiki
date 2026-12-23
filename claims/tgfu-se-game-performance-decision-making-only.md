@@ -30,6 +30,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Design limits** · Pan Y-H 2023: groups were assigned but students were analysed as independent · Pan Y-H 2023 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i2` TGfU-SE students showed better game performance than TGfU students in decision-making (η² = 0.06). [→ Pan Y-H 2023](#pan-y-h-2023)
@@ -70,3 +71,4 @@ Independent t-test on progress scores for the support component, whose within-gr
 - [TGfU-SE improved responsibility more than TGfU on effort, self-direction, helping others and following class rules, but not on respect for others or cooperation](tgfu-se-responsibility-mixed-components.md) — related
 - [Hybrid TGfU-SE improved sport enjoyment more than TGfU alone across all four enjoyment components](tgfu-se-better-sport-enjoyment-tgfu.md) — related
 - [Two studies comparing hybridizations of several MsBP showed a weighted effect size of d = 0.344](msbp-hybridization-pooled-effect-size.md) — a broader claim this one bears on
+- [TGfU students outperform control students in intrinsic motivation, perceived equal treatment, decision-making, support, and game performance at post-test](tgfu-posttest-outperforms-control-psychosocial-game-performance.md) — related

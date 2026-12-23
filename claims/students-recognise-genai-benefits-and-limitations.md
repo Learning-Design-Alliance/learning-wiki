@@ -53,3 +53,4 @@ Thematic analysis of students' open-text reflections in the pre- and post-semest
 - [Student perceptions of AI use in academic work are neutral and range from viewing AI as valid learning assistance to viewing it as cheating, depending on task type, transparency, and assessment design](student-ai-perceptions-neutral-task-dependent.md) — related
 - [Critical-ethical awareness plays a dual role: it negatively predicts general GenAI reliance but positively predicts shortcut reliance](critical-ethical-awareness-dual-role-reliance.md) — related
 - [Factor 1 student teachers were confident self-reliant GenAI users who showed limited ethical awareness and reflective practices](f1-self-reliant-limited-ethical-awareness.md) — reports the opposite
+- [Reflection data tentatively indicate chain groups described more deliberate human-AI collaboration strategies, but reflection prompts differed by condition](question-chain-reflection-collaboration-themes.md) — related

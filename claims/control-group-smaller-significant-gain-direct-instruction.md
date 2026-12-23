@@ -55,3 +55,4 @@ Wilcoxon Signed Ranks Test on the 41-student control group taught by direct inst
 - Conventional leaflet-based instruction places mothers as passive recipients and yields smaller independence gains than ELC — related
 - Traditional teaching also produced a significant pre-to-post achievement gain in the control group — related
 - [Experimental group also scored higher than control group on post-test academic achievement](experimental-higher-achievement-posttest.md) — related
+- [Conventional teaching produced smaller and less consistent improvements than animation-supported instruction across most connection dimensions.](control-group-smaller-inconsistent-gains.md) — related

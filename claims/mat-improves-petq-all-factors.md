@@ -42,6 +42,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1`–`r2` · `q2` · `i3` large
 > **Currency** · newest study 2024 · checked against its sources 2026-12-22 (automated, 3 of 3 entries) · not reviewed by a person
+> **Design limits** · Mei-Ling Lin 2024: groups were assigned but students were analysed as independent · Mei-Ling Lin 2024 (2): groups were assigned but students were analysed as independent · Mei-Ling Lin 2024 (3): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` After adjusting for pretest scores, the MAT group's adjusted post-test means were higher than the control group's on curriculum content, teaching strategies, classroom management, learning assessment, and the overall PETQ scale. [→ Mei-Ling Lin 2024](#mei-ling-lin-2024)

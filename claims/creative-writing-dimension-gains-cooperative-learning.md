@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Silva 2024: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` In the experimental group, fluency, originality, textual organization and expressive resources improved significantly from pre- to post-test, while the elaboration and flexibility dimensions did not reach significance. [→ Silva 2024](#silva-2024)

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Succar et al. 2013: no comparison group (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q2 i?` Of 93 questionnaire respondents, 88% found VOC a highly valuable activity aiding ophthalmology learning, 93% agreed it would be a useful addition to teaching, and 92% agreed the per-case feedback aided their learning. [→ Succar et al. 2013](#succar-et-al-2013)

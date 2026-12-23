@@ -47,3 +47,4 @@ Single-group experimental study of 19 third-year web design students taught thro
 ## Related Claims
 - [Students' academic achievement in mobile website design improved significantly from pre-test to post-test after the CBLMM, with a large effect size (d = 1.18)](cblmm-achievement-gain-large-effect.md) — related
 - [Nine experts rated the CBLMM highly on feasibility, usefulness, appropriateness, and accuracy via a connoisseurship evaluation](cblmm-expert-connoisseurship-ratings.md) — related
+- [Experimental post-test scores exceed regional normative data with large effect sizes](post-test-exceeds-regional-norms-large-effects.md) — related

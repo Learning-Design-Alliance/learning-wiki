@@ -49,7 +49,7 @@ Univariate repeated-measures ANOVA table for the Emotional Quotient Inventory to
 - [Emotional Intelligence](../learner-variables/emotional-intelligence.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [The socio-emotional program significantly improved social skills (MESSY total scale, partial η² = 0.59) in third-grade students](socio-emotional-program-improved-messy-social-skills.md) — related
+- [Third-grade students' self-reported social skills (MESSY total scale, partial η² = 0.59) improved significantly with the socio-emotional program](socio-emotional-program-improved-messy-social-skills.md) — related
 - [The training program increases teachers' emotional intelligence on the EQ-i](teacher-training-increases-emotional-intelligence-eqi.md) — related
 - [A 15-session socio-emotional competencies program significantly reduced school violence among third-grade primary students relative to a regular-curriculum control group](socio-emotional-program-reduced-school-violence-third-grade.md) — related
 - [Control-group students showed no improvement in emotional competence over the seven-week period](control-group-no-ei-improvement.md) — related

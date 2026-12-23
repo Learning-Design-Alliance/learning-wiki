@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Jiayi Zhang 2025: no comparison group (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i?` In post-course questionnaires and interviews, most experimental-group students reported enhanced knowledge absorption and retention, reduced classroom stress, and increased group engagement. [→ Jiayi Zhang 2025](#jiayi-zhang-2025)
@@ -50,3 +51,4 @@ Structured questionnaires and semi-structured interviews with the experimental g
 - [Students and teachers reported improved autonomous learning, participation, and peer interaction in interviews after the integrated course](wfc-boppps-interviews-autonomous-learning.md) — related
 - [About 75% of students endorsed promoting integrated PBL, with >80% satisfaction and perceived gains in independent learning and problem-solving](integrated-pbl-student-satisfaction-feedback.md) — related
 - [Students responded favorably to collaborative testing, reporting high involvement, reduced stress, and interest in future group-testing classes](positive-student-perceptions-collaborative-testing.md) — related
+- [Interview evidence suggests VR instruction enhanced curiosity, collaborative inquiry, and perceived knowledge retention](vr-interview-curiosity-collaboration-retention.md) — related

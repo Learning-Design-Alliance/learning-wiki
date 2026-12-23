@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Huang H 2024: no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` All 26 experimental-group students completed the satisfaction form; 11 rated the course good and 12 very good, an overall satisfaction rate of 88.46%. [→ Huang H 2024](#huang-h-2024)
@@ -51,3 +52,4 @@ Descriptive analysis of the Student Satisfaction Table for Virtual Reality Techn
 - [In the same RCT, the experimental group reported higher scores than the control group across all five dimensions of teaching satisfaction (all P < 0.05)](pbl-virtual-simulation-satisfaction-all-dimensions-trauma-orthopedics.md) — related
 - [Metaverse-enhanced learning produced 19.5% higher knowledge retention one month after course completion](metaverse-19-5-percent-knowledge-retention.md) — related
 - [Students in the metaverse-enhanced group spent 41% more time on learning activities than the control group](metaverse-41-percent-more-learning-time.md) — related
+- [Lecturers and students rated the e-book as workable for regular instruction (overall student rating 69.89%, lecturer rating 86.88%), with indicator gaps of 12.3 to 21.1 points](practicality-ratings-ebook-lecturer-student-gap.md) — related

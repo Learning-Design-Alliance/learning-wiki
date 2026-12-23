@@ -84,9 +84,9 @@ Same baseline linear regression among 230 nursing students; the printed coeffici
 
 ## Related Claims
 - [Pecha Kucha presentations yielded significantly higher preparation-of-presentation-content scores than traditional PowerPoint presentations, with an effect size of 0.61](pecha-kucha-content-preparation-gain.md) — related
-- [Mastery of learning content scores rose significantly from pre-test to post-test, from 4.18 ± 0.78 under traditional PowerPoint to 4.58 ± 0.65 under Pecha Kucha presentations, in one uncontrolled pre-post study, with an effect size of 1.48](pecha-kucha-mastery-learning-content-gain.md) — related
+- [Self-reported mastery of learning content rose significantly, from 4.18 ± 0.78 under traditional PowerPoint to 4.58 ± 0.65 under Pecha Kucha presentations, in one uncontrolled pre-post study, with an effect size of 1.48](pecha-kucha-mastery-learning-content-gain.md) — related
 - [Pecha Kucha presentations yielded significantly higher creating-of-presentation-materials scores than traditional PowerPoint presentations, with an effect size of 0.53](pecha-kucha-material-creation-gain.md) — related
 - [Presentation skills under the Pecha Kucha format were not influenced by year of study, with second-year students scoring lower than under traditional PowerPoint](pk-skills-not-influenced-by-year-of-study.md) — related
-- [Nursing students' overall presentation skills scores rose from baseline under traditional PowerPoint to endline under Pecha Kucha in one uncontrolled pre-post study, with a change of 0.78](pecha-kucha-overall-presentation-skills-gain.md) — related
+- [Nursing students' self-rated overall presentation skills rose from baseline under traditional PowerPoint to endline under Pecha Kucha in one uncontrolled pre-post study, with a change of 0.78](pecha-kucha-overall-presentation-skills-gain.md) — related
 - [Pecha Kucha presentations yielded significantly higher sharing-of-presentation-materials scores than traditional PowerPoint presentations, with a large effect size of 4.7](pecha-kucha-material-sharing-gain.md) — related
 - [The difference between groups in finding the training method enjoyable and effective was not statistically significant](pechakucha-enjoyable-effective-null.md) — related

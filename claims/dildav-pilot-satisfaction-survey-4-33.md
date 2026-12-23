@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Diken IH 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q1 i?` Overall satisfaction was high (total mean 4.33/5); the highest-rated item was perceived usefulness (M = 4.51), and lowest-rated items were regular review (M = 4.13) and tailoring to the teacher's own needs (M = 4.14). [→ Diken IH 2026](#diken-ih-2026)

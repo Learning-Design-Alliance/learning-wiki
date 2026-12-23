@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Casanova-Mata 2023: the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` When linguistic competence was disaggregated by skill at post-test, only the writing skill differed significantly between groups (p = 0.040), with the experimental group obtaining better mean results. [→ Casanova-Mata 2023](#casanova-mata-2023)

@@ -13,7 +13,7 @@ generated:
 # Peer Teaching
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 31 claims (21 for, 10 mixed) · 25 studies (12 causal, 4 associational, 3 qualitative, 3 design, 2 quant-synthesis, 1 review), `q1`–`q4` · 2 of 25 report an effect size · 30 claims rest on one study
+> **Evidence** · 33 claims (23 for, 10 mixed) · 26 studies (13 causal, 4 associational, 3 qualitative, 3 design, 2 quant-synthesis, 1 review), `q1`–`q4` · 3 of 26 report an effect size · 32 claims rest on one study
 
 ## Description
 Peer teaching places learners in the role of instructor: they explain, question, and elaborate material for classmates, then receive questions that probe their understanding. Preparing to teach and teaching itself force learners to reorganize knowledge, fill gaps, and articulate reasoning — a form of generative processing that benefits the teacher as much as the taught.
@@ -84,6 +84,8 @@ Peer teaching works because explaining to another person demands deeper processi
 - [A peer-educational programme produced significantly higher provider knowledge scores in intervention than control family health units at both one and 27 months, with a larger difference at one month](../claims/peer-education-family-planning-knowledge-gains.md) [+W] — attached 2026-12-01 from Mohammad-Alizadeh Charandabi Sakineh et al. (2010), which proposed "Tabriz peer-education programme for family planning providers: needs assessment, eight pages of written material, a two-hour discussion session, and a facility-level peer cascade".
 - [Online peer tutoring significantly improved reading fluency in elementary students compared to a waitlist control group](../claims/online-peer-tutoring-improves-reading-fluency.md) [+M] — attached 2026-12-11 from Sanches-Ferreira M et al. (2022), which proposed "Online peer tutoring intervention for elementary reading (Zoom dyads/triads, 20 ten-minute sessions)"; tests this page's relationship.
 - [Nursing students in the peer-led debriefing group showed better simulation performance than those in the instructor-led group](../claims/peer-led-better-simulation-performance.md) [+W] — attached 2026-12-11 from Xiaofeng He et al. (2024), which proposed "Peer facilitator preparation program: selection criteria, standardized training, and DASH competency evaluation"; tests this page's relationship.
+- [The peer teaching model produces significantly greater gains in basketball pedagogical key-point scores (SCK) than conventional teacher-led instruction for both overhead shooting and chest passing](../claims/peer-teaching-improves-sck-pedagogy-basketball.md) [+W] — attached 2026-12-23 from Yongsheng Pan et al. (2026), which proposed "Peer Teaching Model for physical education skill courses"; tests this page's relationship.
+- [Students who assume the teacher role show greater SCK gains than those acting as learners, and these gains transfer across the two skills in a crossover design](../claims/teacher-role-greater-sck-gains.md) [+W] — attached 2026-12-23 from Yongsheng Pan et al. (2026), which proposed "Peer Teaching Model for physical education skill courses"; tests this page's relationship.
 
 ## Related Elements
 - [Collaboration](collaboration.md) — the broader interaction structure peer teaching sits within

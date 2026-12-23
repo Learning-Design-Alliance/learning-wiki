@@ -34,6 +34,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2025**: tool and model accuracy changes quickly
+> **Design limits** · Maghfiroh 2022: no comparison group · Maghfiroh 2022 (2): no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` All ten essay items (six critical thinking, four vector representation) fit the PCM and were judged feasible for assessing the two abilities. [→ Maghfiroh 2022](#maghfiroh-2022)

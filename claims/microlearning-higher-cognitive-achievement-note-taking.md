@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Al-Qahtani AM 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i2` Female Applied College students trained via microlearning achieved significantly higher post-test knowledge scores than the traditional-instruction control group, with a moderate effect size. [→ Al-Qahtani AM 2026](#al-qahtani-am-2026)

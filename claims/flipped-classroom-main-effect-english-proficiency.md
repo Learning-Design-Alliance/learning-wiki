@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Chen 2024: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i3` Across 120 first-year pre-service teachers, the flipped classroom group scored significantly higher on the IELTS-based post-test than the traditional teacher-centered group, with a large effect (partial eta squared = 0.20). [→ Chen 2024](#chen-2024)

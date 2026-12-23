@@ -51,3 +51,4 @@ Descriptive results from the cross-sectional multicenter online survey, in which
 - [Overplacing oneself above peers correlates with lower intrinsic motivation and identified regulation and higher amotivation](overplacement-negative-correlation-motivation.md) — related
 - [No significant differences in diagnostic performance between physicians with POCUS certification or trainer experience and those without formal training](pocus-certification-no-performance-difference.md) — related
 - [All participating residents viewed ultrasound teaching as a necessary part of training for physicians in cardiopulmonary-emergency specialties](residents-view-ultrasound-teaching-necessary.md) — related
+- [Case-report exposure produces moderate differences in diagnostic-method ratings, raising pathological breath sounds and lowering ultrasound utility ratings](case-report-diagnostic-method-ratings.md) — related

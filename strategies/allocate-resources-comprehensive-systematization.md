@@ -42,7 +42,7 @@ Based on the finding that systematization was inadequate, the article recommends
 - [Pre-professional practice systematization was inadequate: only monitoring reached most students and systematization level was very low or poor for 53%](../claims/pre-professional-practice-systematization-inadequate.md) [+M]
 - [Only 16% of surveyed students considered they had developed their research skills](../claims/research-skills-largely-undeveloped.md) [+W]
 - [Level of pre-professional practice systematization is positively correlated with research skills among Peruvian higher-education students](../claims/systematization-correlates-research-skills.md) [+M]
-- [Applying the four-component systematization model produced significantly higher post-test research skills in a quasi-experiment](../claims/systematization-model-improves-research-skills.md) [+M]
+- [Education students' self-reported research skills were significantly higher at post-test after applying the four-component systematization model](../claims/systematization-model-improves-research-skills.md) [+M]
 
 ## Related Strategies
 - 

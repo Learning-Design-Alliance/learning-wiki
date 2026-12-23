@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Britton Willoughby B. 2014: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q3 i?` Control students were more likely than meditators to develop suicidal ideation or self-harm over the trial; at postintervention 5 controls versus no meditators reported such ideation or behavior. [→ Britton Willoughby B. 2014](#britton-willoughby-b-2014)

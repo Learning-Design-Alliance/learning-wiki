@@ -24,6 +24,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2024 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Ayana H 2024: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` After three weeks of training in guessing, keyword, and semantic mapping strategies, the experimental group's posttest vocabulary scores were significantly higher than the control group's. [→ Ayana H 2024](#ayana-h-2024)

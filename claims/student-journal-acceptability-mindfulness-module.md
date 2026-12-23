@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Britton Willoughby B. 2014: no comparison group · Britton Willoughby B. 2014 (2): no comparison group (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q2 i?` Most students in the meditation condition engaged with the practice on nearly every occasion, and the large majority reported perceived benefits of relaxation or improved focus. [→ Britton Willoughby B. 2014](#britton-willoughby-b-2014)

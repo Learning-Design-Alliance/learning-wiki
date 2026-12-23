@@ -52,3 +52,4 @@ A 14-item learning style questionnaire administered to the 125 eleventh-grade st
 - [Students rated dynamic visual, auditory, and still-image resources as contributing more to skill acquisition than kinesthetic simulator practice or self-written notes](multimodal-resource-contribution-rankings.md) — related
 - Manipulative materials foster pupils' love for reading more than visual materials, despite pupils being predominantly visual learners. — related
 - [In this Informatics sample, Kinesthetic was the predominant VARK preference (72.97%), reflecting disciplinary context](kinesthetic-predominant-vark-informatics-sample.md) — reports the opposite
+- [Dominant learning strategy distribution is unchanged by the intervention in either group](gbl-dominant-strategy-distribution-unchanged.md) — related

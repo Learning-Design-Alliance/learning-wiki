@@ -105,3 +105,4 @@ Thirty-eight children aged 6–11 with handwriting dysfunction were randomly ass
 - [Practicing French vocabulary by writing or typing leads to higher spelling scores than practicing by multiple choice](writing-typing-beat-multiple-choice-spelling.md) — related
 - [Cognitive activity training significantly improved handwriting performance (MHT) in refugee children compared to controls](cat-improves-handwriting-mht.md) — related
 - [The 3-week intervention produced gains in visual perception of letters, writing, and reading fluency, with a two-fold increase in reading speed in first graders](targeted-training-doubles-reading-fluency-first-graders.md) — related
+- [The Sentences curriculum showed no effects on handwriting fluency or discourse-level composing outcomes](sentences-no-effects-handwriting-composing.md) — reports the opposite

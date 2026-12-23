@@ -56,6 +56,7 @@ The authors recommend that "transition curricula may benefit from differentiated
 - [Adapt simulation session length and content to learner experience level, and emphasize maintenance training for low-frequency procedures](adapt-sim-session-to-experience-and-maintain.md)
 - [Extend hands-on and computer-application session durations and provide replication guidelines when organizing similar frontier-physics schools](lidyef2018-session-duration-and-replication-strategy.md)
 - [Differentiate module pathways by programme so future clinicians practise critical consumption rather than implementation](programme-differentiated-module-pathways.md)
+- [Adapt case report formats to the learner's clinical experience level](experience-adapted-case-report-formats.md)
 
 ## Examples
 -

@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Sindiani M 2025: no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Empathy was coded only twice in the teacher interviews and was mentioned only in the context of helping others and improving group performance. [→ Sindiani M 2025](#sindiani-m-2025)

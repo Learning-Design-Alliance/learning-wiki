@@ -48,6 +48,8 @@ The article recommends that, because unfamiliarity with VR controls and novelty 
 - [Prepare teachers and infrastructure before implementing VR-based learning on sensitive topics](teacher-preparation-technical-support-vr-implementation.md)
 - [Simplify novel-technique controls and support teachers when deploying role-play and immersive tools in lectures](simplify-role-play-controls-support-teachers-immersive-lecturing.md)
 - [Design VR sales simulations with supportive context, greater realism, minimized technical disruptions, and balanced cognitive load](cave-sales-simulation-lessons-learned.md)
+- [Selectively deploy VR for topics where immersive visualization adds clear instructional value, with teachers central to implementation](selective-teacher-guided-vr-deployment-strategy.md)
+- [Four implementation strategies for integrating VR into geography and astronomy education for spatial memory](vr-spatial-memory-implementation-strategies.md)
 
 ## Examples
 -

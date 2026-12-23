@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Hangyu Zhou 2021: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Willingness of playback correlated negatively with personal anxiety level in condition 2 only. [→ Hangyu Zhou 2021](#hangyu-zhou-2021)

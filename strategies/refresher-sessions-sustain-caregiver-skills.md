@@ -95,6 +95,7 @@ The article recommends that to sustain and extend the benefits of simulation-bas
 - [Centralize low-volume, high-complexity procedures and build expertise networks to sustain shared retraining infrastructure](centralization-expertise-networks-skill-maintenance.md)
 - [Spaced, low-dose high-frequency refresher sessions to strengthen long-term retention of BLS skills in paramedical staff](strategy-spaced-low-dose-high-frequency-bls-refresher.md)
 - [Provide long-term post-training support mechanisms such as online forums or booster sessions to maintain parents' mediation skills](post-training-booster-support-for-parents.md)
+- [Schedule cricothyroidotomy retraining at intervals shorter than six months, such as one to three months or flash in-situ sessions](retraining-intervals-shorter-than-six-months-cricothyroidotomy.md)
 
 ## Examples
 -

@@ -46,3 +46,4 @@ Paired-sample t-tests on STAI trait and state anxiety in the quasi-experimental 
 
 ## Related Claims
 - [Simulation-assisted application does not significantly change nursing students' state or trait anxiety compared with clinical practice alone](simulation-no-anxiety-change-nursing-students.md) — related
+- [Within-group changes differed between groups: the Kahoot group reduced test anxiety, state anxiety, trait anxiety, and total CSI scores, while the paper-based group reduced only test anxiety](kahoot-within-group-changes-versus-paper.md) — related

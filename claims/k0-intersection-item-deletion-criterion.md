@@ -53,3 +53,4 @@ Figure 1 plots item difficulty values and percentage discriminating values again
 - [Learned difficulty parameters show a moderate positive correlation with empirical KC difficulty on QATD2k](learned-difficulty-correlates-empirical-difficulty.md) — related
 - Nonintervention (observational) studies in educational psychology are producing recommendations for practice at increasing rates — related
 - [Classical item analysis found the CTCK test relatively difficult and led to exclusion of items 6, 10 and 17](ctck-item-difficulty-discrimination-exclusions.md) — related
+- [Knowledge-test items showed uneven discrimination, with one pre-test and two post-test items negatively discriminating](uneven-item-discrimination-echo-knowledge-tests.md) — related

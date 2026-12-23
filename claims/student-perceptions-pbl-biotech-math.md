@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Jiménez-Gaona Y and Vivanco-Galván O 2024: no comparison group · Jiménez-Gaona Y and Vivanco-Galván O 2024 (2): no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` In the post-project opinion survey, 53.5% agreed they learned to apply functions as mathematical models, 48.8% reported learning to plan a research project and write a scientific report, and 51.2% agreed the project helped them understand mathematics' applicability. [→ Jiménez-Gaona Y and Vivanco-Galván O 2024](#jimenez-gaona-y-and-vivanco-galvan-o-2024)

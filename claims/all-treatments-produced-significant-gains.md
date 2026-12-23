@@ -62,3 +62,4 @@ Paired t-tests on pre/post achievement for each of the ten multimedia conditions
 - Teachers and pupils perceived multimedia as an effective instructional medium, conditional on adequate facilities and curriculum-aligned materials — related
 - [Accuracy rose significantly and reaction times accelerated significantly from pretest to retest across all three treatment conditions in one uncontrolled pre-post study](all-treatments-significant-gains.md) — related
 - [Multimedia based on multiple representations of Hess' Law produced a statistically significant increase from pre-test to post-test scores](hess-law-multimedia-significant-pre-post-gain.md) — a narrower finding that bears on this claim
+- [The experimental group's MCST scores rose from low to high achievement from pretest to posttest within the animation condition (d = 2.05).](animation-group-pretest-posttest-gain-very-large.md) — related

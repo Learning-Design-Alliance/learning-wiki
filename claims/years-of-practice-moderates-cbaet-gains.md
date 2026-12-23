@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Years of practice significantly moderated teachers' test construction skill scores after CBAET, with teachers of 16 or more years scoring highest"
-description: "Years of practice significantly moderated teachers' test construction skill scores after CBAET, with teachers of 16 or more years scoring highest"
+title: "Teachers' self-reported test construction skill scores differed significantly by years of practice, highest among teachers with 16 or more years; whether experience changes the effect of CBAET was not tested"
+description: "Teachers' self-reported test construction skill scores differed significantly by years of practice, highest among teachers with 16 or more years; whether experience changes the effect of CBAET was not tested"
 id: years-of-practice-moderates-cbaet-gains
 status: review
 generated:
@@ -28,15 +28,15 @@ sources:
     rigour: 2
 ---
 
-# Years of practice significantly moderated teachers' test construction skill scores after CBAET, with teachers of 16 or more years scoring highest
+# Teachers' self-reported test construction skill scores differed significantly by years of practice, highest among teachers with 16 or more years; whether experience changes the effect of CBAET was not tested
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` Years of practice had a significant influence on test construction skills scores at posttest, with ηp2 = 0.338. [→ Ede MO 2021](#ede-mo-2021)
-`q3 i?` Post-treatment and follow-up mean scores were ordered by experience, highest for teachers with 16 or more years and lowest for those with 5 or fewer years. [→ Ede MO 2021 (2)](#ede-mo-2021-2)
+`q3 i3` Years of practice had a significant influence on test construction skills scores at posttest, with ηp2 = 0.338 (self-reported). [→ Ede MO 2021](#ede-mo-2021)
+`q3 i?` Post-treatment and follow-up mean scores were ordered by experience, highest for teachers with 16 or more years and lowest for those with 5 or fewer years (self-reported). [→ Ede MO 2021 (2)](#ede-mo-2021-2)
 
 ## Evidence
 
@@ -64,5 +64,5 @@ Descriptive means across the four brackets were "higher for ≥16 years, followe
 
 
 ## Related Claims
-- [Cognitive behavioral active engagement training significantly improved primary school teachers' test item construction skills relative to a waitlist control at posttest and at both follow-ups](cbaet-improves-test-construction-skills.md) — related
+- [Cognitive behavioral active engagement training raised primary school teachers' self-reported test item construction skills relative to a waitlist control at posttest and at both follow-ups](cbaet-improves-test-construction-skills.md) — related
 - [The CBAET and waitlist control groups showed no significant baseline differences in test construction skills or in demographic composition](cbaet-groups-baseline-equivalence.md) — related

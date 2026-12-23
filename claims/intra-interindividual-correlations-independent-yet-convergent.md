@@ -56,3 +56,4 @@ Correlational analysis of the two-level state data (1409 assessments, 120 studen
 - [Within persons, state performance-approach goals predict pride and state performance-avoidance goals predict anxiety and shame](state-performance-goals-predict-pride-anxiety-shame-within-persons.md) — related
 - Trait depression, anxiety, and negative emotionality correlate with baseline emotion parameters but not with temporal dynamics (Study 1) — related
 - [For nonergodic processes, the structure of interindividual variation differs from the analogous structure of intraindividual variation, so IEV results do not generalize to single cases](nonergodic-iev-iav-non-generalizability.md) — a broader claim this one bears on
+- [The present data do not show that the training reduced anxiety by raising perceived control; the two effects should be regarded as separate outcomes](no-evidence-shared-control-mechanism.md) — related

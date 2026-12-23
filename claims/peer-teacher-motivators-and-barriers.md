@@ -70,3 +70,4 @@ Results section on barriers to becoming a PT: students skipped lectures and lost
 - [Teachers who perceive the challenges and barriers of using AI as high (cost) may be less motivated to use it (theoretical argument).](teacher-perceived-cost-reduces-motivation-to-use-ai.md) — related
 - [Expected tangible rewards reduce later free-choice engagement with a rewarded task, while verbal praise does not](rewards-undermine-intrinsic-motivation.md) — related
 - [Lack of time and logistics are the common workplace barriers to peer support, and embedding the strategy into organisational routines proved effective](embedding-peer-support-organisational-routines.md) — related
+- [Thematic analysis identified exemplary peer mentorship, tiered bidirectional knowledge transfer, and transformation of positive peer pressure into intrinsic motivation as three interrelated potential mechanisms of the model](three-mechanisms-cross-grade-collaborative-learning.md) — related

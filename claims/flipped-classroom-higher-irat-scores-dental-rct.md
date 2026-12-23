@@ -51,3 +51,4 @@ Test-score comparison in a 3-year randomized controlled trial comparing flipped 
 - [Grading the iRAT improves iRAT performance in team-based learning, even after controlling for cohort effects](graded-irat-improves-irat-performance.md) — related
 - [Team readiness assurance test (TRAT) scores are significantly higher than individual readiness assurance test (IRAT) scores in an interprofessional TBL session](tbl-trat-scores-significantly-higher-than-irat.md) — related
 - [TBL in medical ethics education improves knowledge retention compared to lectures](tbl-improves-ethics-knowledge-retention.md) — related
+- [Individual Readiness Assurance Test and Application Exercise scores did not differ significantly between gamified and traditional GRAT formats in either physiology module](no-irat-ae-difference-grat-format.md) — related

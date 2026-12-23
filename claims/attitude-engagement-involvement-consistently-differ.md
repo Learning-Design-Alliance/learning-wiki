@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Manuel B. Garcia 2023: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q3 i?` Mann–Whitney U tests per quarter found attitude, video engagement, and involvement consistently rated significantly differently, whereas virtual guide was consistently not significantly different. [→ Manuel B. Garcia 2023](#manuel-b-garcia-2023)

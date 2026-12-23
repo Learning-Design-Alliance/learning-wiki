@@ -53,3 +53,4 @@ OSCE held with double-blinded expert examiners and trained simulated patients, s
 - [Third-year medical students' OSCE scores improved significantly in all assessed domains after a six-month self-directed e-learning course](e-learning-course-improved-osce-scores-all-domains.md) — related
 - [Pre-session MCQ knowledge scores did not differ significantly between the VR and conventional groups](vr360-pre-mcqs-no-difference.md) — related
 - [Fourth-year nursing students who received VR COVID-19 simulation education reported significantly higher learning satisfaction than lecture-educated controls](vr-covid19-simulation-higher-learning-satisfaction.md) — related
+- [VR-based instruction produced significantly higher procedural skill scores than lecture-based instruction in powder bed fusion learning among undergraduates](vr-procedural-skills-pbf-quasi-experiment.md) — related

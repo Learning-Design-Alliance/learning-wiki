@@ -47,6 +47,7 @@ The article proposes a joint Taiwan-Japan road map including harmonized rubric v
 - [Collaborative cross-cultural research agenda for validating AI-enabled pedagogical accompaniment](collaborative-agenda-validating-pedagogical-accompaniment.md)
 - [Prioritize prospective, in-curriculum evaluations of AI governance interventions over additional isolated benchmark studies](prospective-governance-evaluations-over-benchmarks.md)
 - [Future work should evaluate LLM performance on Part B, viva-style and clinical scenario assessments and study effects on trainee learning outcomes](future-llm-evaluation-part-b-viva-learning-outcomes.md)
+- [Evaluate educational interventions for OSCE preparation with broader outcome measures and designs that maximize questionnaire retention](osce-intervention-evaluation-broader-outcomes.md)
 
 ## Examples
 -

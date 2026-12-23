@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Hongfeng Zhang 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i2` Students in the constructively aligned experimental group rated their course experience significantly higher than the control group on 14 of 16 items, with Cohen's d ranging from 0.34 to 0.67. [→ Hongfeng Zhang 2022](#hongfeng-zhang-2022)

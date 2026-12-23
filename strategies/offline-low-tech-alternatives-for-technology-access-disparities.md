@@ -49,6 +49,7 @@ To address technological access disparities, the review recommends that "Educato
 - [Enrich blended courses with varied authentic online resources and mobile-device access, per learner recommendations](enrich-blended-courses-resources-mobile-access.md)
 - [Deliver spaced digital education via newer, more interactive and gamified platforms rather than email alone](newer-interactive-platforms-for-spaced-digital-education.md)
 - [Implement gamified digital assessment with orientation, facilitator preparation, and experience monitoring](educaplay-implementation-recommendations.md)
+- [Deploy offline, self-paced technology-enhanced inquiry packages in low-connectivity school contexts](offline-self-paced-inquiry-package-strategy.md)
 
 ## Examples
 -

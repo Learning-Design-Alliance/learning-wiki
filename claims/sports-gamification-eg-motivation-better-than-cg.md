@@ -51,3 +51,4 @@ Quasi-experimental teaching study comparing EG (n = 75) and CG (n = 75) motivati
 - [Within the game-based group, all tested tennis skills improved significantly from pre- to post-test, with forehand and backhand drives very significant](eg-skills-prepost-improvement.md) — related
 - [After 20 lessons, high school students taught table tennis through the Sport Education Model performed significantly better than traditionally taught peers on all four skill indicators](sem-table-tennis-posttest-skill-advantage.md) — related
 - [Evidence is mixed for health/fitness and body-related motives and for the nature and consequences of introjected regulation](mixed-evidence-motives-introjected.md) — related
+- [The interaction for introjected regulation was small and did not survive Bonferroni correction](pmr-imagery-introjected-not-significant.md) — reports the opposite

@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2023 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Leung Tiffany 2023: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i3` Overall perceived authenticity (VPE) scores were significantly higher for the interactive video simulation than for the noninteractive video simulation (P<.001, effect size 0.95). [→ Leung Tiffany 2023](#leung-tiffany-2023)

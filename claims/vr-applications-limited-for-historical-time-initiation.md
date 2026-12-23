@@ -47,3 +47,4 @@ Authors' interpretation in Section 4, citing prior work and studies on 3D virtua
 ## Related Claims
 - [Audiovisual media and new image technologies act as windows to the past that can enhance initiation into historical time, but require rigorous pedagogical examination](audiovisual-media-windows-to-the-past.md) — related
 - [Immersive technologies such as virtual reality should reinforce, not substitute, the original educational action](vr-reinforcement-not-substitute.md) — related
+- [VR-based learning significantly enhances historical retention compared to traditional instruction in history education](vr-enhances-historical-retention.md) — reports the opposite

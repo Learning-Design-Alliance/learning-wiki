@@ -55,3 +55,4 @@ The review's narrative synthesis of included studies found that system-embedded 
 - [In situ simulated emergency training added to routine training raises self-rated first aid ability in junior nurses](in-situ-set-improves-first-aid-junior-nurses.md) — related
 - [Trauma team training improves team-specific performance outcomes such as teamwork and task completion scores](ttt-improves-team-specific-outcomes.md) — a narrower finding that bears on this claim
 - [In situ simulation, used most often in the operating room with multidisciplinary learners, is reported to improve the match between the virtual and the real and aid transfer of learning](in-situ-simulation-virtual-real-match.md) — related
+- [The article cautions that disability simulation activities can reinforce pity or deficit-based perspectives when implemented in isolation](disability-simulation-caution-isolated-use.md) — related

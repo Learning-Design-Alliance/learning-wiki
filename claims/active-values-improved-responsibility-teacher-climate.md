@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · José Francisco Jiménez-Parra 2023: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Post-test differences favoured the EG on personal responsibility, social responsibility and teacher climate. [→ José Francisco Jiménez-Parra 2023](#jose-francisco-jimenez-parra-2023)

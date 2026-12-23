@@ -88,3 +88,4 @@ Paired t-test on individual pre-to-post differences of control-group students ta
 - [Repeated measures ANOVA confirms significant within-group improvement over time in both intervention groups but not control](repeated-anova-within-group-improvement.md) — related
 - [Both groups improved from pre- to post-intervention, with a larger within-group effect in the intervention group](ebp-within-group-gains-both-groups.md) — related
 - [TOEIC listening scores improved significantly from pre-test to post-test regardless of group (test-type effect, partial eta-squared = .231)](toeic-listening-pre-post-improvement-significant.md) — related
+- [The digital-age teaching module significantly improved pre-service teachers' ability to facilitate collaborative learning](digital-age-module-improves-collaborative-learning.md) — related

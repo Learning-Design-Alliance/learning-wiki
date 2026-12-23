@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Guevara C 2025: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i?` Experimental-group children correctly identified the vowel "a" at roughly double the rate of control-group children after the six-month intervention (49%, 88/181 vs 25%, 45/181). [→ Guevara C 2025](#guevara-c-2025)

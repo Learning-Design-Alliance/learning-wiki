@@ -58,6 +58,7 @@ Based on the observed subgroup preferences, the authors recommend adapting CME/C
 - [Build genetics CPD as a multifaceted, needs-prioritised set of complementary formats: online module, live interactive module, and an on-demand supportive website](multifaceted-oncogenetics-cpd-module-set-strategy.md)
 - [Keep communication skills training flexible and responsive to each physician's evolving learning goals and prior skills](flexible-training-individual-learning-goals.md)
 - [Include oral health care topics in physicians' CME programs and medical curricula to promote oral health](include-ohc-topics-in-cme-and-curricula.md)
+- [Adapt case report formats to the learner's clinical experience level](experience-adapted-case-report-formats.md)
 
 ## Examples
 -

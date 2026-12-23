@@ -49,5 +49,5 @@ ANCOVA with the pre-questionnaire as covariate compared post-questionnaire probl
 - [The gamified AIER group showed higher learning motivation than the traditional instruction group](gaier-higher-motivation-lab-safety.md) — related
 - [The POED-based VR approach improved students' problem-solving tendency more than the POEE-based VR approach](poed-vr-improves-problem-solving-tendency.md) — related
 - [The gamified AIER group reported higher flow experience than both comparison groups](gaier-higher-flow-experience-lab-safety.md) — related
-- [A-5E-STEM teaching produced greater higher-order thinking skills than 5E-STEM and conventional didactic methods across collaboration tendency, critical thinking awareness, and problem-solving tendency](a5e-stem-greater-higher-order-thinking-skills.md) — related
+- [Students taught with A-5E-STEM rated their higher-order thinking (collaboration tendency, critical thinking awareness, problem-solving tendency) higher than students taught with 5E-STEM or conventional didactic methods](a5e-stem-greater-higher-order-thinking-skills.md) — related
 - [IVR-based 3D modeling improved elementary students' problem-solving skills tendency more than CVR-based 3D modeling](ivr-3d-modeling-problem-solving-tendency.md) — related

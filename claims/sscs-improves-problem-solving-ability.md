@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Zulkarnain 2021: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q2 i2` After the SSCS teaching model was applied, problem-solving ability differed significantly between the treatment and control groups, with the SSCS group scoring higher (mean 70.68 vs 55.04) and a moderate effect (0.112). [→ Zulkarnain 2021](#zulkarnain-2021)

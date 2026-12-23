@@ -50,5 +50,5 @@ Same teacher-rated quasi-experimental evaluation using the SDQ three-factor mode
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [PROMEHS participation produced a significantly larger pre-to-post increase in social and emotional learning than control in a six-country quasi-experimental study](promehs-increases-sel-competence.md) — related
+- [Teachers' ratings of students' social and emotional learning rose significantly more in PROMEHS classes than in control classes in a six-country quasi-experimental study](promehs-increases-sel-competence.md) — related
 - [PROMEHS showed no significant impact on teacher-rated academic outcomes](promehs-no-impact-academic-outcomes.md) — related

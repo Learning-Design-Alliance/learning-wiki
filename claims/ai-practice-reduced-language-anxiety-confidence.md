@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Yue Zhai & Behzad Nezakatgoo 2025: no comparison group; the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` A recurring journal theme was lower anxiety and higher confidence, with students describing AI as a safety net for testing drafts and trying ideas. [→ Yue Zhai & Behzad Nezakatgoo 2025](#yue-zhai-behzad-nezakatgoo-2025)

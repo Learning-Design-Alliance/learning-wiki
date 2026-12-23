@@ -50,3 +50,4 @@ Review narrates a study of twenty-four neurosurgical residents randomly assigned
 - [Simulation-trained students performed lumbar punctures faster than bedside-trained students, though the difference was not statistically significant](ar-simulation-shorter-procedure-duration.md) — related
 - [After MR simulator training, correct angle and direction of the puncture needle improved from 22/40 to 35/40 (p = 0.0001).](mr-training-improved-needle-angle-direction.md) — related
 - [Visual-haptic (WYFIWIF) training improves dyadic needle manipulation performance compared with paper-instruction and visual-only training](vh-training-improves-needle-manipulation-performance.md) — related
+- [In a pilot RCT of medical interns, MR-glass-assisted mannequin training produced a higher baseline-adjusted total lumbar puncture skill score than mannequin-only training](mr-assisted-mannequin-training-higher-total-lp-score.md) — related

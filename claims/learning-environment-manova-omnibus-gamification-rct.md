@@ -51,3 +51,4 @@ Omnibus MANOVA in the Results section of the RCT, with the learning environment 
 - [Across groups, Group 3 showed significantly higher engagement gain than Groups 2 and 4, with medium-to-large omnibus effects](peer-teacher-feedback-highest-engagement-gain-across-groups.md) — a narrower finding that bears on this claim
 - [Prior programming experience did not significantly affect engagement, motivation, or achievement once instructional method was accounted for](prior-programming-experience-null-multivariate-effect.md) — related
 - [Gamification shows a large statistically significant overall positive effect on student learning outcomes in educational settings (g = 0.822)](gamification-large-overall-effect-learning-outcomes.md) — related
+- [Both gamified conditions outperformed traditional lecture on mathematics achievement, but AI-GILP did not significantly differ from GILP](gamified-conditions-outperformed-lecture-achievement.md) — related

@@ -68,3 +68,4 @@ Same RCT, per the review: accuracy rate followed a similar trend, with the VR-tr
 - [VR simulator training improves overall pedicle screw placement success relative to traditional training](vr-training-higher-overall-screw-placement-success.md) — a broader claim this one bears on
 - [No control-group trainee experiences pedicle breach while breaches occur in a quarter of control trainees during exercise](imr-ss-no-pedicle-breaches.md) — related
 - [Classrooms of more successful teachers had higher student success rates, with about 80 percent cited as optimal for achievement](rosenshine-high-success-rate-guided-practice.md) — related
+- [Descriptive session-wise simulator traces showed greater improvement in instrument-reading accuracy and faster response to simulated failures in the immersive VR condition](vr-flight-sim-descriptive-traces.md) — related

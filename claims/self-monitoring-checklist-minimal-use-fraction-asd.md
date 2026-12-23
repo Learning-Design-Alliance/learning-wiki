@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Alabdulaziz 2024: no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Only the fifth participant referred to the self-monitoring checklist, indicating the other four could recall the steps from the video model. [→ Alabdulaziz 2024](#alabdulaziz-2024)

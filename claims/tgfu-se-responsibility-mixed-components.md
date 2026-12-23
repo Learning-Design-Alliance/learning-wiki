@@ -36,6 +36,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 3 causal `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 3 of 3 entries) · not reviewed by a person
+> **Design limits** · Pan Y-H 2023: groups were assigned but students were analysed as independent · Pan Y-H 2023 (2): groups were assigned but students were analysed as independent · Pan Y-H 2023 (3): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i2` TGfU-SE students scored higher than TGfU students on the responsibility components effort (η² = 0.08), self-direction (η² = 0.10) and help others (η² = 0.10). [→ Pan Y-H 2023](#pan-y-h-2023)
@@ -86,3 +87,4 @@ Independent t-tests on progress scores for the two remaining responsibility comp
 - [TGfU studies generally report positive results for game performance and understanding, but reveal weaknesses in the social domain relative to other models](tgfu-positive-results-with-social-domain-weakness.md) — related
 - [A social responsibility education program significantly improves the respect component among football sports school students](sr-program-improves-respect-sports-school.md) — related
 - [Post-test scores differed between the TPSR intervention and control groups on three items: helping others, being pleasant toward teammates, and making an effort](tpsr-intervention-vs-control-item-differences.md) — related
+- [TGfU students outperform control students in intrinsic motivation, perceived equal treatment, decision-making, support, and game performance at post-test](tgfu-posttest-outperforms-control-psychosocial-game-performance.md) — related

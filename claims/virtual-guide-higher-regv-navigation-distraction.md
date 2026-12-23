@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Manuel B. Garcia 2023: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q3 i?` Although not significant, the virtual guide factor was rated higher when REGV was the VFT mode; the authors suggest pupils could not focus on narration on 360° videos because they were too engaged with navigating. [→ Manuel B. Garcia 2023](#manuel-b-garcia-2023)

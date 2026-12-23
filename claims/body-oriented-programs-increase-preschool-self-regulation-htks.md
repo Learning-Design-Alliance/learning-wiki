@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Dias Rodrigues A 2023: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Self-regulation scores measured by the Head-Toes-Knees-Shoulders task significantly increased from baseline to 12 weeks in all three intervention groups, while no statistically significant between-group differences were observed. [→ Dias Rodrigues A 2023](#dias-rodrigues-a-2023)

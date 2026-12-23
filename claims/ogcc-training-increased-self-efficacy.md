@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Zammitti 2023: the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i3` The training group showed a significant pre-to-post increase in self-efficacy relative to the control group (η2p = 0.206). [→ Zammitti 2023](#zammitti-2023)

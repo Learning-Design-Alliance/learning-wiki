@@ -9,6 +9,7 @@ generated:
   at: 2026-12-17
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-23
 sources:
   - id: wang-xiaojiao-2026
     resource: "https://doi.org/10.1186/s12909-026-10213-x"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Five midwives reported mild cybersickness (slight dizziness without nausea or disorientation); no participant requested to stop, and symptoms resolved within 5 minutes after headset removal. [→ Wang Xiaojiao 2026](#wang-xiaojiao-2026)
@@ -56,3 +57,4 @@ Subjective symptom reports collected during the two-week usability assessment wi
 - [Senior midwives rated the ViRGiD VR delivery-training system favourably usable, with a PSSUQ overall mean of 2.08 below the published benchmark of 2.82](virgid-favorable-pssuq-usability-senior-midwives.md) — related
 - [Cybersickness in the simulator is low and acceptable across all three circuits](cybersickness-low-acceptable-simulator.md) — related
 - [VR interventions showed a favourable safety profile with only three mild motion sickness cases among 388 CRC participants](vr-safety-favorable-crc-review.md) — related
+- [Cybersickness was common but mostly mild after VR training, with different estimates from a global question versus the SSQ](vr-training-cybersickness-common-mild.md) — related

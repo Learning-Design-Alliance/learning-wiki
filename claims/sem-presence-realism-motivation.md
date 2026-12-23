@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Larmuseau 2025: no comparison group (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i?` Perceived presence is positively and significantly related to perceived value (β = 0.664) and enjoyment (β = 0.639). [→ Larmuseau 2025](#larmuseau-2025)
@@ -53,3 +54,4 @@ SEM submodels (segmented due to small sample size) on the 91-student dataset, te
 - [Immersive modalities, particularly virtual reality, are associated with higher perceived presence, engagement, and realism than less immersive formats](vr-immersion-higher-presence-engagement.md) — related
 - [Learning in IVR leads to higher extraneous cognitive load than less immersive media, and presence and agency can increase extraneous load](ivr-higher-extraneous-cognitive-load.md) — related
 - [Enjoyment mediates the pathway from immersive media to immediate posttest score while interest mediates the pathway to delayed posttest score](camil-enjoyment-immediate-interest-delayed-pathways.md) — related
+- [SEM paths: interaction positively predicts physical presence and agency, which drive intrinsic motivation and engagement, and engagement predicts learning outcomes](sem-paths-presence-motivation-engagement.md) — related

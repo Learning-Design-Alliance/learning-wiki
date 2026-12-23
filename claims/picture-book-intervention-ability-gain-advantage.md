@@ -52,3 +52,4 @@ Mixed-design repeated-measures ANOVA on gain scores in the quasi-experimental pr
 - [When controlling for picture book experience, 3-year-olds who read a book modelling distraction showed increased distraction compared to children who read an unrelated control book](picture-book-distraction-increase-controlled-book-experience.md) — related
 - [Dialogic picture book reading did not produce larger increases in distraction than simple text reading in 3-year-olds](dialogic-reading-no-differential-distraction-effect.md) — related
 - [A 12-week traditional culture picture book intervention improves preschool children's emotional regulation indicators versus routine teaching](picture-book-intervention-improves-emotion-regulation.md) — related
+- [In Early Childhood Education, the intervention produced moderate-to-large gains in emotion matching and labeling, with large effects for School B in emotional-situation knowledge](emt-gains-early-childhood.md) — related

@@ -72,3 +72,5 @@ Single-factor repeated-measures ANOVA for the 32 experimental-group students; me
 - [Metacognitive instruction raised adolescents' task value and self-efficacy for science](metacognitive-instruction-task-value-self-efficacy.md) — related
 - [Self-efficacy at the 8-week follow-up remained higher than pre-test but declined significantly from post-test](cop-ls-se-followup-sustained-decline.md) — related
 - [The EmpowerTeach program significantly improved all six teacher self-efficacy factors in the experimental group compared to the control group](empowerteach-improves-teacher-self-efficacy-factors.md) — related
+- [Self-rated self-achievement scores did not differ significantly between post-test and two-week follow-up in the experimental group](self-achievement-sustained-two-week-follow-up.md) — related
+- [Exposure knowledge, self-efficacy, and beliefs showed no significant change from post-experiential to 1-month follow-up in both delivery conditions](setvr-gains-maintained-one-month-followup.md) — related

@@ -41,6 +41,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Mendoza-Muñoz 2022 (3): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` All motivation and confidence subdomain scores improved significantly in the experimental group (p < 0.001 to p = 0.023), while the control group stayed similar or worsened. [→ Mendoza-Muñoz 2022](#mendoza-munoz-2022)

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Qing Zhou 2025: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q3 i3` Independent t-tests at post-test showed significant differences favoring the EC in all categories, with the largest in General listening (d = 2.26). [→ Qing Zhou 2025](#qing-zhou-2025)

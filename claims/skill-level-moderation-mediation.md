@@ -1,0 +1,46 @@
+---
+type: claim
+title: The load-to-performance mediation pathway was stronger among lower-skill players than high-skill players
+description: The load-to-performance mediation pathway was stronger among lower-skill players than high-skill players
+id: skill-level-moderation-mediation
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-23
+evidence_strength: moderate
+newest_evidence: 2026
+sources:
+  - id: zhao-y-2026
+    title: Zhao Y 2026
+    q: 2
+    i: 3
+    kind: causal
+    rigour: 2
+---
+
+# The load-to-performance mediation pathway was stronger among lower-skill players than high-skill players
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i3` Multi-group SEM showed the indirect effect was significantly stronger in low-skill athletes (β = 0.41) than high-skill athletes (β = 0.23). [→ Zhao Y 2026](#zhao-y-2026)
+
+## Evidence
+
+### Zhao Y 2026
+
+Zhao Y, Gu Y, Liu L, Ma C and Li Z (2026) Psychological readiness mediates performance transfer in constraints-led, game-based basketball training: evidence from a quasi-experimental study. Front. Psychol. 17:1735248. https://doi.org/10.3389/fpsyg.2026.1735248
+
+`q2 · i3` · `causal · r2`
+
+Multi-group SEM on the quasi-experimental sample testing skill-level moderation. The pathway "diﬀered signiﬁcantly between athletes classiﬁed as high-skill and low-skill at baseline"; Figure 7 and section 3.7 report the printed standardized indirect effects of β = 0.41 (low-skill, p < 0.001) versus β = 0.23 (high-skill, p = 0.044).
+
+> "Multi-group SEM revealed that the mediation pathway diﬀered signiﬁcantly between athletes classiﬁed as high-skill and low-skill at baseline (χ2 = 8.74, p = 0.013; Figure 7 and Table 8)."
+
+## Discussion
+
+
+## Related Claims
+- [The negative load–flow association is stronger among nursing students with lower digital readiness](digital-readiness-moderates-load-flow-association.md) — related

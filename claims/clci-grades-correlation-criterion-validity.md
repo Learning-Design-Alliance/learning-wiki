@@ -70,3 +70,4 @@ Same correlational analysis; the pretest correlation r = –.24 is smaller than 
 - [Pretest scores correlate positively with learning pace, but posttest scores show no such correlation, indicating slower students catch up when given more time and content](pretest-posttest-pace-correlation-equalization.md) — related
 - [The CLCI differentiates well between levels of students' conceptual understanding before and after teaching, showing no floor effects and minimal ceiling effects](clci-no-floor-minimal-ceiling-effects.md) — related
 - [Middle school students' CLCI total scores increase significantly from pretest to posttest after lessons on converging lenses](clci-pre-post-score-increase.md) — related
+- [The researcher-developed English achievement test shows strong criterion-related validity against prior semester examination scores](achievement-test-criterion-validity-r598.md) — related

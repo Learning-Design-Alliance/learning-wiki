@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Semilarski H 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i?` Perceived self-efficacy towards interdisciplinary core ideas in Models and Systems was significantly higher towards all DCIs at the end of the intervention (factor mean 2.45 to 3.24, t = 9.33, p < 0.05). [→ Semilarski H 2022](#semilarski-h-2022)

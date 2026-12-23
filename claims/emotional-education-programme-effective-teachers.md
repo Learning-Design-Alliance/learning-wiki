@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Miguel Á. Carbonero-Martín 2022: groups were assigned but students were analysed as independent · Miguel Á. Carbonero-Martín 2022 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i?` Experimental-group teachers showed significant pre–post differences in the factors of emotional intelligence after the programme. [→ Miguel Á. Carbonero-Martín 2022](#miguel-a-carbonero-martin-2022)

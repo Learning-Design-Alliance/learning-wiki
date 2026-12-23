@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Arents V 2021: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q2 i?` After adjustment for the number of CSs attended and ambition to pursue gynaecology, the 360° VR video group indicated less often than the conventional group that they would have liked to attend more CSs (p = 0.04). [→ Arents V 2021](#arents-v-2021)

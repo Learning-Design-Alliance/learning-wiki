@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Collaboration skills can be applied and cultivated among students through project-based learning
-description: Collaboration skills can be applied and cultivated among students through project-based learning
+title: "The authors conclude from students' questionnaire self-reports that collaboration can be cultivated through project-based learning"
+description: "The authors conclude from students' questionnaire self-reports that collaboration can be cultivated through project-based learning"
 id: pbl-cultivates-collaboration
 status: review
 generated:
@@ -20,14 +20,15 @@ sources:
     rigour: 2
 ---
 
-# Collaboration skills can be applied and cultivated among students through project-based learning
+# The authors conclude from students' questionnaire self-reports that collaboration can be cultivated through project-based learning
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Dayang Suryati Ibrahim 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
-`q2 i?` The study concludes that collaboration can be applied and cultivated among students by using project-based learning in Design and Technology. [→ Dayang Suryati Ibrahim 2022](#dayang-suryati-ibrahim-2022)
+`q2 i?` The study concludes that collaboration can be applied and cultivated among students by using project-based learning in Design and Technology (self-reported). [→ Dayang Suryati Ibrahim 2022](#dayang-suryati-ibrahim-2022)
 
 ## Evidence
 

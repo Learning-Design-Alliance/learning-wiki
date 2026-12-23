@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q3` · `i2`–`i3`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Coggins JV 2023: groups were assigned but students were analysed as independent · Coggins JV 2023 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i2` Combined-grade reading accuracy grew 3.1% for Readable English students versus 0.7% for typical practice students, a moderate effect size. [→ Coggins JV 2023](#coggins-jv-2023)

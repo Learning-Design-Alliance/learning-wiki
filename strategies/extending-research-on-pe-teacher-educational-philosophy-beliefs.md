@@ -37,8 +37,10 @@ The authors' forward-looking recommendations. Because results from studies on ph
 - Understanding how teachers' philosophical beliefs about education vary
 
 ## Related Strategies
+
 - [Five Basic Educational Philosophies Traditional Vs Contemporary](../theories/five-basic-educational-philosophies-traditional-vs-contemporary.md)
 - [Educational Belief Scale Five Philosophy Dimensions](../elements/educational-belief-scale-five-philosophy-dimensions.md)
+- [Offer philosophical inquiry-based workshops as opportunities for in-service teachers to reflect on educational beliefs, interpreted cautiously](philosophical-inquiry-teacher-pd-strategy.md)
 
 ## Examples
 -

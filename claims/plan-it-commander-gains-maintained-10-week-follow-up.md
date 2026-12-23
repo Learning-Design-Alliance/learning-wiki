@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Bul Kim CM 2016: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` Within group 1, outcomes continued to improve significantly from 10 weeks to 10-week follow-up across parent-reported time management, working memory, time perception, and social skills. [→ Bul Kim CM 2016](#bul-kim-cm-2016)

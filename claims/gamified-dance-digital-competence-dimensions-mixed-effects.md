@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Gamified virtual dance favors information literacy, digital content creation and problem resolution posttest, but not communication or digital security
-description: Gamified virtual dance favors information literacy, digital content creation and problem resolution posttest, but not communication or digital security
+title: "Posttest self-ratings favored a gamified virtual dance group on information literacy, digital content creation and problem resolution, but not communication or digital security"
+description: "Posttest self-ratings favored a gamified virtual dance group on information literacy, digital content creation and problem resolution, but not communication or digital security"
 id: gamified-dance-digital-competence-dimensions-mixed-effects
 status: review
 generated:
@@ -28,15 +28,16 @@ sources:
     rigour: 1
 ---
 
-# Gamified virtual dance favors information literacy, digital content creation and problem resolution posttest, but not communication or digital security
+# Posttest self-ratings favored a gamified virtual dance group on information literacy, digital content creation and problem resolution, but not communication or digital security
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Holguin-Alvarez J and Cruz-Montero J 2023: the intervention came bundled with another change · Holguin-Alvarez J and Cruz-Montero J 2023 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
-`q2 i?` Posttest differences favored the experimental group in information and information literacy, creation of digital content, and problem resolution (p < 0.05). [→ Holguin-Alvarez J and Cruz-Montero J 2023](#holguin-alvarez-j-and-cruz-montero-j-2023)
-`q2 i?` Posttest differences in communication and collaboration and in digital security were not statistically significant between groups. [→ Holguin-Alvarez J and Cruz-Montero J 2023 (2)](#holguin-alvarez-j-and-cruz-montero-j-2023-2)
+`q2 i?` Posttest differences favored the experimental group in information and information literacy, creation of digital content, and problem resolution (p < 0.05) (self-reported). [→ Holguin-Alvarez J and Cruz-Montero J 2023](#holguin-alvarez-j-and-cruz-montero-j-2023)
+`q2 i?` Posttest differences in communication and collaboration and in digital security were not statistically significant between groups (self-reported). [→ Holguin-Alvarez J and Cruz-Montero J 2023 (2)](#holguin-alvarez-j-and-cruz-montero-j-2023-2)
 
 ## Evidence
 
@@ -73,4 +74,4 @@ Same posttest comparison checked with non-parametric tests: communication and co
 - [Students infected with Covid-19 report positive affection toward folkloric gamified dance, describing it as fun, connective and supportive](student-affection-toward-folkloric-gamified-dance.md) — related
 - [Communication and collaboration, content creation, and security improved more in the experimental group, while the control group excelled in information and data management and problem-solving](area-specific-competence-gains-instagram-vs-control.md) — reports the opposite
 - [Fifteen of 19 studies showed statistically significant posttest differences favoring AI groups, with effect sizes ranging from g = –0.244 to g = 6.470](ai-effect-sizes-favor-experimental-groups-forest-plot.md) — a broader claim this one bears on
-- [A 14-week technology-enhanced educational model significantly improved digital competence across all dimensions (η2 = 0.46) among Kazakhstani master's students, with the strongest development in content creation and problem-solving](quasi-experimental-dc-gains-eta2-046.md) — related
+- [Kazakhstani master's students' self-reported digital competence rose across all dimensions (η2 = 0.46) after a 14-week technology-enhanced educational model, most in content creation and problem-solving](quasi-experimental-dc-gains-eta2-046.md) — related

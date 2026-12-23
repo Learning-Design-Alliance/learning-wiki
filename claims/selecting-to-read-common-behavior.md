@@ -34,6 +34,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`–`q3`
 > **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2013**: baselines and conditions change
+> **Design limits** · Bauer and Koedinger 2008: no comparison group · Bauer and Koedinger 2008 (2): no comparison group (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i?` In the design study, 6 of 11 participants selected text in order to facilitate reading, with no intention of recording it. [→ Bauer and Koedinger 2008](#bauer-and-koedinger-2008)

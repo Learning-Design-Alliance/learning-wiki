@@ -52,5 +52,5 @@ Regression within a PROCESS Model 7 mediation analysis of pre-service teachers' 
 ## Related Claims
 - [Critical thinking partially mediates the relationship between creative thinking and problem-solving ability in GAI-supported teacher training](gai-critical-thinking-partial-mediation.md) — related
 - [GenAI-assisted education produces significantly higher higher-order thinking abilities than non-GenAI approaches (g = 0.72)](genai-higher-order-thinking-g072.md) — a broader claim this one bears on
-- [Collaborating with generative AI in a digital content contest enhanced university students’ creative problem-solving more than creating content with conventional digital tools](genai-collaboration-enhances-creative-problem-solving.md) — related
+- [University students who collaborated with generative AI in a digital content contest reported stronger creative problem-solving than those who created content with conventional digital tools](genai-collaboration-enhances-creative-problem-solving.md) — related
 - [Students rate GenAI's creativity enhancement in programming significantly above neutral](genai-creativity-enhancement-perceptions.md) — related

@@ -13,7 +13,7 @@ generated:
 # Learning Disabilities and Developmental Differences
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 223 claims (154 show a difference, 42 mixed, 27 no difference) · 126 studies (61 associational, 32 causal, 14 review, 10 quant-synthesis, 5 theoretical, 3 design, 1 qualitative), `q1`–`q4` · 30 of 126 report an effect size · 221 claims rest on one study
+> **Evidence** · 224 claims (154 show a difference, 42 mixed, 28 no difference) · 127 studies (61 associational, 33 causal, 14 review, 10 quant-synthesis, 5 theoretical, 3 design, 1 qualitative), `q1`–`q4` · 30 of 127 report an effect size · 222 claims rest on one study
 
 ## Description
 Identified differences in how a learner learns: specific learning disabilities such as dyslexia and dyscalculia, autism, intellectual disability, and the special educational needs (an IEP in the United States, an EHC plan in England) that formally record them. In the research it appears as a population a design targets, as a moderator (an approach that works differently for these learners), and as a predictor of outcomes. It is distinct from [access](access.md), which is about perceiving and operating the material (sensory and motor impairments, devices); a learner can need both. Attention-related differences such as ADHD sit on [attention](attention.md).
@@ -261,6 +261,7 @@ Identified differences in how a learner learns: specific learning disabilities s
 - [Initial observations of three learner profiles show the student with special educational needs relied heavily on concrete materials, visual representations, and individualized scaffolding](../claims/learner-profile-numeracy-observation-differences.md) [+W] — learners who differ on it differ in outcomes
 - [People with dyslexia perceive texts as significantly more legible and comprehensible when complex-word synonyms are available on demand rather than automatically substituted](../claims/on-demand-synonyms-more-legible-dyslexia.md) [~M] — an instructional effect differs with it
 - [People with dyslexia read texts containing infrequent or very long words with more difficulty](../claims/infrequent-long-words-harder-dyslexia.md) [+M] — learners who differ on it differ in outcomes
+- [Academic and engagement gains were broadly similar across SES, IEP, and ELL subgroups in game-based Grade 1 instruction](../claims/game-based-gains-similar-across-demographics.md) [-M] — an instructional effect differs with it
 
 ## The evidence by question
 - *Do learners with disabilities reach lower achievement, graduation and postsecondary outcomes than their peers, by how much, and does it differ by disability type?* [Students with disabilities attained postsecondary readiness and success outcomes at about one half to one third the rate of students without disabilities, the largest difference between any student group and its counterpart](../claims/disability-largest-postsecondary-outcome-gap.md) [+M]

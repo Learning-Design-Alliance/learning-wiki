@@ -40,7 +40,7 @@ The article concludes that "theoretical knowledge about English pronunciation an
 
 - [Trainees mainly used audio and audio-visual self-study activities and rarely used online sources for pronunciation practice](../claims/trainees-self-study-practices-audio-dominant.md) [+W]
 - [Trainees found text-to-speech websites user-friendly and useful and expressed intent to use them again](../claims/tts-reflections-user-friendly-useful.md) [+W]
-- [Text-to-speech website self-study improved oral achievement scores in fluency, pronunciation and total grades among EFL teacher trainees](../claims/tts-self-study-improved-pronunciation-scores.md) [+W]
+- [EFL teacher trainees' oral achievement scores in fluency, pronunciation and total grades rose after self-study with text-to-speech websites, in one uncontrolled pre-post study](../claims/tts-self-study-improved-pronunciation-scores.md) [+W]
 - [Trainees most often checked new-word pronunciation with online dictionaries, but rarely checked words they believed they already knew](../claims/online-dictionary-pronunciation-checking.md) [+W]
 
 ## Related Strategies

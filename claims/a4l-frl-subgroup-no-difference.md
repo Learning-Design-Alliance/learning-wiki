@@ -67,3 +67,4 @@ Exploratory subgroup analyses with grade 4 CCU data in 12 schools; the report in
 - [Belonging-outcome relationships are similar across grade levels and SES groups](belonging-outcomes-similar-across-grade-level-and-ses.md) — related
 - [The MOOC treatment showed positive and significant effects across student subgroups defined by ethnicity, gender, economic disadvantage, ELL status, special education status, and grade](mooc-effects-across-student-subgroups.md) — related
 - [School leadership effects did not differ significantly across school SES, grade levels, school performance levels, leadership positions, leadership data sources, study types, or publication year](contextual-methodological-moderators-nonsignificant-leadership-effects.md) — related
+- [Academic and engagement gains were broadly similar across SES, IEP, and ELL subgroups in game-based Grade 1 instruction](game-based-gains-similar-across-demographics.md) — related

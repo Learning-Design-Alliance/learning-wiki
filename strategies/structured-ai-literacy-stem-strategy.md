@@ -47,6 +47,7 @@ The article recommends fostering AI literacy so students engage with generative 
 ## Related Strategies
 
 - [Integrate Generative AI literacy into curricula, including query formulation workshops and critical evaluation exercises](generative-ai-literacy-curriculum-integration.md)
+- [Include question sequencing in AI literacy instruction, alongside prompt formulation](ai-literacy-question-sequencing-strategy.md)
 
 ## Examples
 -

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: iGEM-based ACBL participants scored higher than matched controls on research-process abilities including literature processing, experimental design, presentation, and grant management
-description: iGEM-based ACBL participants scored higher than matched controls on research-process abilities including literature processing, experimental design, presentation, and grant management
+title: "iGEM-based ACBL participants rated their research-process abilities, including literature processing, experimental design, presentation, and grant management, higher than matched controls did"
+description: "iGEM-based ACBL participants rated their research-process abilities, including literature processing, experimental design, presentation, and grant management, higher than matched controls did"
 id: igem-acbl-research-ability-gains
 status: review
 generated:
@@ -30,16 +30,16 @@ sources:
     rigour: 1
 ---
 
-# iGEM-based ACBL participants scored higher than matched controls on research-process abilities including literature processing, experimental design, presentation, and grant management
+# iGEM-based ACBL participants rated their research-process abilities, including literature processing, experimental design, presentation, and grant management, higher than matched controls did
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 3 causal `r1` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` iGEM participants showed a higher literature processing level and increased experimental design and experimental skills compared with controls. [→ Ruan Y 2025](#ruan-y-2025)
-`q2 i?` iGEM participants acquired better capability in paper writing and presentation than controls. [→ Ruan Y 2025 (2)](#ruan-y-2025-2)
-`q2 i?` iGEM participants were equipped with better evaluation of research grant applications and management than students who did not participate. [→ Ruan Y 2025 (3)](#ruan-y-2025-3)
+`q2 i?` iGEM participants showed a higher literature processing level and increased experimental design and experimental skills compared with controls (self-reported). [→ Ruan Y 2025](#ruan-y-2025)
+`q2 i?` iGEM participants acquired better capability in paper writing and presentation than controls (self-reported). [→ Ruan Y 2025 (2)](#ruan-y-2025-2)
+`q2 i?` iGEM participants were equipped with better evaluation of research grant applications and management than students who did not participate (self-reported). [→ Ruan Y 2025 (3)](#ruan-y-2025-3)
 
 ## Evidence
 

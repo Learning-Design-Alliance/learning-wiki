@@ -59,6 +59,7 @@ The review recommends that curricula aiming to bridge the theory-practice gap "s
 - [Scaffold method choice by student progression: CBL early, transitioning to PBL and TBL](scaffold-cbl-early-transition-pbl-tbl.md)
 - [Implement faculty development programs, systematic curriculum integration, and student orientation to maximize case-based learning benefits](cbl-structured-implementation-strategy.md)
 - [Incorporate the BOPPPS-CBL method into clinical clerkships with faculty training to ensure effective execution](adopt-boppps-cbl-clerkship-faculty-training.md)
+- [Integrate real case-based teaching into midwifery curricula, with hybrid CBL-lecture approaches as a balanced option](integrate-real-case-based-teaching-midwifery-curricula.md)
 
 ## Examples
 -

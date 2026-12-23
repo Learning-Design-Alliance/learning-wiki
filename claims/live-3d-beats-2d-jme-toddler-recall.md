@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3` · `i2` medium
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Heimann M 2021: the intervention came bundled with another change (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i2` Children tested with live 3D demonstrations displayed better memory of the target actions than the JME groups learning from 2D, Hedges g = −0.74. [→ Heimann M 2021](#heimann-m-2021)

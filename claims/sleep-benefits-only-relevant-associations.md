@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q3`
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · van Dongen Eelco V. 2012: the intervention came bundled with another change · van Dongen Eelco V. 2012 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i?` The SLEEP group showed better retention of relevant associations than the WAKE group on the test-retest difference. [→ van Dongen Eelco V. 2012](#van-dongen-eelco-v-2012)

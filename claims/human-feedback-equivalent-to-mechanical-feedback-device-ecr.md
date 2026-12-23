@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Pavo N 2016: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q3 i?` ECR did not differ significantly between the human feedback group (0.33) and the mechanical feedback device group (0.35), p = 0.435. [→ Pavo N 2016](#pavo-n-2016)

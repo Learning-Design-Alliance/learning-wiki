@@ -59,3 +59,5 @@ Results of a cluster randomized-controlled trial with 32 intervention and 32 con
 - [Preschool PATHS was associated with an unexpected increase in teacher-rated hyperactivity/impulsivity relative to control](paths-preschool-hyperactivity-increase.md) — related
 - [The Roundies program reduced teacher-rated SDQ total difficulties in children compared to a control group](roundies-sdq-total-difficulties-reduction.md) — related
 - [A trained classroom teacher delivering the mindfulness program achieved outcomes comparable to researcher-led implementation, with no significant difference between the two conditions](teacher-led-comparable-to-researcher-led.md) — related
+- [Children taught by preservice teachers receiving integrated training showed higher social-emotional competence, classroom emotional experience, and teacher–student relationship quality than children taught by control-group teachers after 16 weeks](integrated-teacher-training-children-positive-classroom-outcomes.md) — related
+- [The intervention reduces peer relationship problems (SDQ) in an exploratory secondary analysis](soroban-intervention-reduces-peer-relationship-problems-sdq.md) — related

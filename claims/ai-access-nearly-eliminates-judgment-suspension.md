@@ -73,3 +73,4 @@ Direct replication (N = 310) replacing live queries with three pre-generated inc
 - GPT-4 access raised consultant output quality inside the model's frontier but reduced correct solutions just outside it — related
 - [Sequencing independent task engagement before LLM consultation is associated with stronger student outputs](independent-work-before-llm-stronger-outputs.md) — related
 - [A subset of students showed over-reliance and algorithmic conformity patterns, consulting GenAI before independent analysis or revising to match AI output](over-reliance-algorithmic-conformity-risk.md) — related
+- [Under misleading AI recommendations, an independent-judgment-first sequence yields higher expert-keyed joint accuracy than a recommendation-first sequence among preservice teachers](independent-first-higher-accuracy-misleading-ai-advice.md) — related

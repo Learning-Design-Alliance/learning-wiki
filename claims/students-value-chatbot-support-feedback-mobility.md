@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Vázquez-Cano 2021: no comparison group (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q2 i?` Analysis of forum threads showed the highest-intermediation concepts were improve (0.640), feedback (0.645), ubiquitous (0.638), conversational (0.601) and ease to use (0.599), indicating a positive perception of the learning experience. [→ Vázquez-Cano 2021](#vazquez-cano-2021)

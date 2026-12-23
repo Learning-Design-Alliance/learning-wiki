@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Campos E 2022: no comparison group · Campos E 2022 (2): no comparison group (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i?` 25% of students answered that what they learned was the use of VR, and 25% described using VR as their most valuable takeaway. [→ Campos E 2022](#campos-e-2022)

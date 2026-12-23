@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q3`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Janz P 2019: groups were assigned but students were analysed as independent · Janz P 2019 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` Children who received CalmSpace showed significantly greater improvement on the DCCS than waitlist controls, with the intervention group scoring significantly higher at Post1. [→ Janz P 2019](#janz-p-2019)

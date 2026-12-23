@@ -69,3 +69,4 @@ Same LMM analysis of closed-circuit data (Table 4): average distance to leader r
 - [After the DI course, real-circuit safety metrics improved: time gap increased, minimum TTC rose from 3.0 to 3.5 seconds, and PFS approached zero](di-course-improved-safety-metrics-circuit.md) — related
 - [In one single-group pretest, drivers in both field and simulator conditions drove according to the Driving to Keep Distance (DD) strategy](dd-default-car-following-strategy-pretest.md) — related
 - [In linear mixed-effects models, the GROUP × TIME interaction was not significant for most outcomes, indicating similar temporal patterns of change](lmm-group-time-interaction-not-significant.md) — related
+- [Transportation and fuel consumption subscales showed no significant group, time, or Group × Time effects across the study groups](pk-transportation-fuel-null.md) — related

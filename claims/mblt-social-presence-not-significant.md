@@ -53,3 +53,4 @@ Mann-Whitney U comparison of CoI social presence scores between control and expe
 - [Social presence elicited by virtual humans did not differ significantly between the VH-VR and VH-MR conditions](social-presence-vh-vr-vh-mr-no-difference.md) — related
 - [The STEM-focused metaverse approach marginalizes humanities and social sciences, where in-person interaction remains crucial](metaverse-stem-focus-marginalizes-humanities.md) — related
 - [The review reports a comparison finding no statistically significant difference in assessment scores between a VR metaverse environment and traditional lectures, with higher motivation in the metaverse group](review-metaverse-lecture-null-scores-higher-motivation.md) — related
+- [Social presence is higher in collaborative than individual exploration of the immersive VR Edu-Metaverse](social-presence-higher-collaborative-edu-metaverse.md) — related

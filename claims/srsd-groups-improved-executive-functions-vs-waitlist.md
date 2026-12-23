@@ -34,6 +34,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i1`–`i2`
 > **Currency** · newest study 2024 · checked against its sources 2026-12-11 (automated, 2 of 2 entries) · not reviewed by a person
+> **Design limits** · Rocha 2024: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Rocha 2024 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i2` Relative to wait list, both SRSD groups demonstrated greater cognitive planning (d = 0.44 and d = 0.28), better working memory, and greater inhibition at posttest. [→ Rocha 2024](#rocha-2024)
@@ -68,3 +69,4 @@ ANCOVA on the regulation subscale found "no group effect for regulation, F(2, 93
 - [Neither SRSD intervention changed grade 3 students' attitudes towards writing relative to wait list at posttest](no-posttest-group-effect-writing-attitudes.md) — related
 - [Improvements in planning skills mediated SRSD's effect on text quality, via better-structured stories containing more ideas](planning-skill-gains-mediate-srsd-writing-quality.md) — related
 - [Adding transcription training to SRSD improved grade 3 students' alphabet handwriting fluency relative to adding attention training, with no condition difference on the copy task](srsd-transcription-alphabet-fluency-advantage.md) — related
+- [Both SRSD conditions improved written expression over the control group, but the integrated program did not significantly exceed the writing-only comparison program](srsd-improves-written-expression-vs-control-not-comparison.md) — related

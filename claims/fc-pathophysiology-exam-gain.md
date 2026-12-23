@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Herrero 2019: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q2 i?` Respiratory pathophysiology exam means were significantly higher in the 2018 flipped classroom cohort than in the 2017 lecture cohort (P=0.004). [→ Herrero 2019](#herrero-2019)

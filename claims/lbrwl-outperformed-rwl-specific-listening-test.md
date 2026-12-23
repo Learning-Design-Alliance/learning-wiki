@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i2` medium
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Tangkakarn 2020: groups were assigned but students were analysed as independent · Tangkakarn 2020 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i2` Post-intervention GRs Listening scores differed significantly among the three groups after controlling for pretest scores. [→ Tangkakarn 2020](#tangkakarn-2020)

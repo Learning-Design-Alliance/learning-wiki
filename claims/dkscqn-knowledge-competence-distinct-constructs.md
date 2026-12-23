@@ -49,3 +49,4 @@ This finding emerged from the confirmatory factor analysis of the refined two-fa
 - [Teachers' self-reported AI literacy correlates only weakly with their objectively measured performance (r = 0.07–0.24)](weak-sr-ob-correlation-ai-literacy.md) — a broader claim this one bears on
 - [Students' self-reported AI literacy was moderately negatively correlated with objectively measured AI competency, suggesting potential overestimation of AI abilities](perceived-ai-ability-misaligns-objective-competency.md) — related
 - [Both clinical reasoning outcome measures showed limited validity: weak construct and poor predictive validity](clinical-reasoning-measures-limited-validity.md) — related
+- [Post-intervention knowledge scores correlate weakly-to-moderately with psychomotor skill scores, suggesting theoretical understanding and procedural performance are related but distinct](knowledge-skill-correlation-infection-control.md) — related

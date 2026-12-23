@@ -45,7 +45,7 @@ Pretest–posttest Wilcoxon signed-rank comparisons of GSLQ scientific literacy 
 
 
 ## Related Claims
-- [SSIBL students outperformed business-as-usual students in scientific literacy gains across all three chemistry groups](ssibl-outperformed-bau-scientific-literacy-gains.md) — related
+- [SSIBL students' gains on a self-report scientific literacy questionnaire were larger than business-as-usual students' across all three chemistry groups](ssibl-outperformed-bau-scientific-literacy-gains.md) — related
 - [SSIBL implementations significantly increased students' motivation for learning science in specific dimensions](ssibl-motivation-gains.md) — related
 - [Business-as-usual instruction produced no scientific literacy gains and mixed motivation outcomes, including significant motivation decreases in grade 11](bau-no-gains-mixed-motivation.md) — related
 - [SSIBL students outperformed BAU students in motivational gains across all three chemistry groups](ssibl-outperformed-bau-motivation-gains.md) — related

@@ -52,3 +52,5 @@ Within-group pretest-posttest comparisons in the same quasi-experiment (experime
 - [MAPLE-CR produced greater pretest-to-posttest score gains than case-matched self-study, while the control group also improved significantly](maple-cr-greater-gain-control-also-improved.md) — related
 - Both experimental and control groups improved their proportional reasoning scores from pretest to posttest — reports the opposite
 - [No statistically significant difference emerged between emergency knowledge and performance levels at posttest in either group](no-knowledge-performance-difference-posttest.md) — related
+- [Within the VR experimental group, pretest-to-posttest scores improved significantly (Z = –2.564, p = .010)](vr-group-significant-within-group-gain.md) — related
+- [Within the experimental group, physics scores rose from pretest to posttest, with a statistically significant change and a large effect; within the control group, the change was not statistically significant](within-group-prepost-physics-gains-mixed.md) — related

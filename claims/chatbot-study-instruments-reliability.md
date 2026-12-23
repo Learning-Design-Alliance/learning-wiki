@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2025**: tool and model accuracy changes quickly
+> **Design limits** · Chaiprasurt 2022: no comparison group (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i?` The 21-item usability instrument had a reliability of 0.94 with construct reliabilities between 0.70 and 0.91, and the midterm and final exams had reliabilities of 0.88 and 0.94. [→ Chaiprasurt 2022](#chaiprasurt-2022)

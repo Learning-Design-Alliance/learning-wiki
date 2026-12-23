@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Alharbi F 2020: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q3 i?` Summative exam scores on orthodontic questions 10 weeks after lectures did not differ significantly between PB-ARS and control groups (p = 0.560). [→ Alharbi F 2020](#alharbi-f-2020)

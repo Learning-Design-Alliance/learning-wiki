@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Wernhuar Tarng 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i?` ANCOVA found no significant difference between groups on divided attention (p = 0.078), though the VR group's descriptive progress (3.706) exceeded the APT group's (2.094). [→ Wernhuar Tarng 2022](#wernhuar-tarng-2022)

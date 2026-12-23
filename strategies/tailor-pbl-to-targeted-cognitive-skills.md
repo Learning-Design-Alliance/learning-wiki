@@ -38,9 +38,9 @@ Because the PBL course significantly improved problem-solving and creativity but
 
 ## Claims
 
-- [A 15-week PBL geometry course significantly improved creativity skills compared with traditional instruction](../claims/pbl-improves-creativity-geometric-construction.md) [+W]
-- [A 15-week PBL geometry course significantly improved problem-solving skills compared with traditional instruction](../claims/pbl-improves-problem-solving-geometric-construction.md) [+W]
-- [PBL did not significantly improve critical thinking, logical reasoning, or decision-making skills](../claims/pbl-no-significant-gain-critical-thinking-logical-reasoning-decision-making.md) [+M]
+- [Students in a 15-week PBL geometry course rated their creativity gains significantly higher than students given traditional instruction](../claims/pbl-improves-creativity-geometric-construction.md) [+W]
+- [Students in a 15-week PBL geometry course rated their problem-solving gains significantly higher than students given traditional instruction](../claims/pbl-improves-problem-solving-geometric-construction.md) [+W]
+- [Students' self-rated gains in critical thinking, logical reasoning and decision-making did not differ significantly between PBL and traditional instruction](../claims/pbl-no-significant-gain-critical-thinking-logical-reasoning-decision-making.md) [+M]
 
 ## Related Strategies
 

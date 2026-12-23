@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q4` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Pankaj Gupta 2026: the intervention came bundled with another change (faculty-moderated group discussion, including faculty support and Socratic questioning) (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q4 i3` In Phase 2 (glass ionomer cements), with groups crossed over, the intervention group again scored significantly higher on the post-test than the control group (d = 1.22). [→ Pankaj Gupta 2026](#pankaj-gupta-2026)

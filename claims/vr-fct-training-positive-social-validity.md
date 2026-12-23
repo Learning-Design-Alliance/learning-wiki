@@ -48,3 +48,4 @@ A social validity survey with 10 Likert-type acceptability and effectiveness ite
 - [Teacher candidates trained with lecture, modeling, and VR practice complete more correct FCT steps at post-test and maintenance than lecture-and-modeling controls](vr-fct-training-outperforms-lecture-modeling.md) — related
 - [Students reported positive usability and acceptance of MentorChat](mentorchat-positive-usability-acceptance.md) — related
 - [Students rated the VR-based station similarly to the physical station on most perception items, but showed significant hesitancy toward broader future use of VR in assessments](vrs-acceptance-hesitancy-future-use.md) — related
+- [Multicomponent FCT training in either VR or chatbot modality significantly improves trainees' FCT implementation performance from pretest to posttest](fct-training-gains-both-modalities.md) — related

@@ -50,3 +50,7 @@ Repeated measures ANOVA on knowledge test scores at pre, post, and follow-up (ab
 - [No significant difference between post and one-month follow-up cognitive achievement scores, both significantly higher than pretest](cognitive-gains-retained-one-month-online.md) — related
 - [Within the experimental group, scores rose significantly from baseline to week 4 and week 8, with no significant change between week 4 and week 8; the comparison group showed no significant changes over time](snpcohs-within-group-gains-sustained-to-week8.md) — related
 - [VR-trained participants retain more knowledge after four weeks (89%) than traditionally trained participants (72%)](vr-training-knowledge-retention-four-weeks.md) — related
+- [The VR group's four-week retention advantage over traditional instruction was smaller but statistically significant after baseline adjustment](vr-four-week-retention-advantage-fidic.md) — related
+- [VR group showed higher one-week knowledge retention than lecture group (d = 1.53)](vr-higher-one-week-retention.md) — related
+- [Knowledge retention remains at 85.2% four weeks after VR-based weaving training, versus 69.4% for controls](vr-weaving-knowledge-retention-four-weeks.md) — related
+- [Both instructional groups improved significantly from pre-test to immediate post-test and declined significantly by four weeks, with larger gains and larger decline in the VR group](within-group-score-trajectories-fidic-vr-traditional.md) — related

@@ -49,6 +49,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (4 entries) · causal `r1`–`r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Van Han Pham 2021 (3): groups were assigned but students were analysed as independent · Van Han Pham 2021 (4): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` After one school year, students in the BRAINballs experimental group achieved significantly better locomotor and object control scores than students in the traditional-PE control group, with pre-test as covariate. [→ Van Han Pham 2021](#van-han-pham-2021)

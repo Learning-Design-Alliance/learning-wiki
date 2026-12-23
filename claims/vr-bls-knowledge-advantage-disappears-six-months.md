@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Figols Pedrosa M 2023: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` At six-month follow-up, BLS knowledge test scores did not differ significantly between the VR arm (62.0%) and the role-playing arm (59.8%; p = 0.371). [→ Figols Pedrosa M 2023](#figols-pedrosa-m-2023)

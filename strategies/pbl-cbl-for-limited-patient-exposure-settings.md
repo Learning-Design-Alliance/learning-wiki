@@ -63,6 +63,7 @@ The article recommends the PBL-CBL model as "a feasible and scalable pedagogical
 - [When clinical training is restricted, improve teaching methods so students can learn clinical judgment on-site, and develop methods for skills negatively affected by all-on-campus training](improve-on-site-dependent-skill-teaching-strategy.md)
 - [Provide increased exposure to patients with dysphagia during SLT training to raise self-perceived competency](increase-dysphagia-patient-exposure-strategy.md)
 - [Combine case-based small-group learning with practical simulation-based training in emergency education for care workers](combine-cbl-with-practical-simulation-training.md)
+- [Support faculty development and student scaffolding when implementing the PBL-CBL-RISE model, especially in resource-limited settings](pbl-cbl-rise-implementation-support-strategy.md)
 
 ## Examples
 -

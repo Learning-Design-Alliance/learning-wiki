@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Zammitti 2023: the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i2` University students in the online group career counseling training showed a significant pre-to-post increase in resilience relative to the control group (η2p = 0.076). [→ Zammitti 2023](#zammitti-2023)

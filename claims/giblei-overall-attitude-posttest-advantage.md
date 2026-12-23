@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Chengere AM 2025: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Chengere AM 2025 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i3` Grade 10 students taught with GIBLEI scored significantly higher on overall attitude toward biology at posttest than students taught with TLEI (Cohen's d = 1.99). [→ Chengere AM 2025](#chengere-am-2025)
@@ -70,3 +71,4 @@ Independent-samples t-tests on pretest Biology Attitude Questionnaire scores sho
 - [GIBLEI increased enthusiasm toward biology more than traditional laboratory instruction](giblei-enthusiasm-posttest-advantage.md) — related
 - [GIBLEI promoted gender equity in biology attitudes while gender gaps persisted under traditional instruction](giblei-gender-equity-in-attitudes.md) — related
 - [Overall attitudes improved significantly within the GIBLEI group from pretest to posttest but remained unchanged within the traditional-instruction group](giblei-prepost-attitude-gain-control-stagnation.md) — related
+- [The metacognitively guided unit improves climate-change attitudes more than traditional instruction](metacognitive-unit-climate-attitudes-gains.md) — related

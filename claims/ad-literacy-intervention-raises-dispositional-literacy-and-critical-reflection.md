@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2019 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · De Jans 2019: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` Adolescents exposed to an advertising literacy intervention (booklet or mini-game platform) reported higher perceived dispositional advertising literacy than controls, and subsequently higher motivation to critically reflect on advertising. [→ De Jans 2019](#de-jans-2019)

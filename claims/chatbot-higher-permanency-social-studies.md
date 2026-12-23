@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Okan Yetişensoy & Hıdır Karaduman 2024: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q3 i3` The experimental group's corrected permanency test score was significantly higher than Control Group 1 (p = .008) and Control Group 2 (p = .000), with no significant difference between the two control groups; the ANCOVA group effect had η² = .196. [→ Okan Yetişensoy & Hıdır Karaduman 2024](#okan-yetisensoy-hdr-karaduman-2024)

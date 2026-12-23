@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Hochberg et al. 2020: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q3 i?` ANCOVA found no significant effect of condition on interest (F(1,49) < 0.01, p = 0.960) or on curiosity related to experiment content (F(1,49) = 0.02, p = 0.889). [→ Hochberg et al. 2020](#hochberg-et-al-2020)

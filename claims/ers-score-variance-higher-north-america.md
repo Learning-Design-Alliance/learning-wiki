@@ -48,3 +48,4 @@ ANOVA on mean SDs of ERS scores with geographic region as independent variable, 
 - [Average center-based child care quality worldwide is moderate, just below the scale midpoint (mean ERS 3.96 on a 7-point scale)](ers-global-mean-quality-moderate.md) — related
 - [The ToM–achievement association is significantly weaker in European samples than in Asian and North American samples](european-samples-weaker-tom-achievement-link.md) — related
 - [Student location significantly moderates the BFLPE, which is strongest in Asia (β = −0.35) and weakest in North America (β = −0.20)](bflpe-moderated-by-student-location.md) — related
+- [Interest gains appear across all five participating universities, including a sharp rise among European students with lower baseline interest](vr-interest-gains-consistent-across-universities.md) — related

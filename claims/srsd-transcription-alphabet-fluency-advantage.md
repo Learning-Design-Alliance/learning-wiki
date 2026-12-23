@@ -67,3 +67,4 @@ ANCOVA on copy-task handwriting fluency with the pretest score as covariate foun
 - [Neither SRSD intervention changed grade 3 students' attitudes towards writing relative to wait list at posttest](no-posttest-group-effect-writing-attitudes.md) — related
 - [Both SRSD interventions improved teacher-rated cognitive planning, working memory, and inhibition relative to wait list, but showed no group effect on regulation](srsd-groups-improved-executive-functions-vs-waitlist.md) — related
 - [In a cross-sectional path model of fourth graders, handwriting fluency statistically mediated the relation between inhibition/updating and all narrative outcomes (text length, syntactic complexity, story content)](handwriting-fluency-mediates-ef-narrative-writing.md) — related
+- [The Sentences curriculum showed no effects on handwriting fluency or discourse-level composing outcomes](sentences-no-effects-handwriting-composing.md) — reports the opposite

@@ -53,3 +53,4 @@ ITT ANCOVA on SDQ parent-rated problem behavior change scores from the pre-regis
 - [The Tips by Text intervention did not produce significant improvements in children's socioemotional outcomes (SDQ) relative to control](tips-by-text-no-socioemotional-improvement.md) — related
 - [A 1-year school-based karate intervention reduced conduct problems in children aged 7–8 years compared with traditional PE lessons](karate-intervention-reduces-conduct-problems.md) — related
 - [The effect of parent training on children's prosocial behavior emerges over time, with no significant rise at session 1 but significant rises from session 2 onward](prosocial-gains-emerge-after-session-one.md) — related
+- [The intervention reduces behavioral problems (SDQ) in an exploratory secondary analysis](soroban-intervention-reduces-behavioral-problems-sdq.md) — related

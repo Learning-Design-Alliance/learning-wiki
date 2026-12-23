@@ -56,6 +56,7 @@ The author recommends that educators and academic institutions implement mindful
 - [Integrate mindfulness throughout the school day via mindful moments, pausing before reacting, and reflective norms](integrate-mindfulness-schoolwide-daily-routines.md)
 - [Integrate resilience-building strategies into teacher training programs, prioritizing psychosocial facets of academic success and pairing them with study-skill instruction when grade improvement is the goal](resilience-building-teacher-training-strategy.md)
 - [Integrate self-regulation into the educational process and remove marks to focus students on personal progress](integrate-self-regulation-remove-marks-strategy.md)
+- [Integrate self-compassion-based strategies (guided reflection, mindfulness exercises, emotional regulation techniques) into mental preparation programs for young athletes](integrate-self-compassion-youth-mental-preparation-strategy.md)
 
 ## Examples
 -

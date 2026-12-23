@@ -76,6 +76,7 @@ The program's professional development model combines an initial workshop with o
 - [Implement TPSR through teacher co-design, professional development, and existing PE programs](tpsr-codesign-pd-implementation-strategy.md)
 - [Two-day didactic training plus webinars and monthly consultation delivered by program developers to support CAI implementation](teachtown-training-consultation-strategy.md)
 - [District-developed coaching system tailored to individual teachers' curriculum implementation](district-coaching-system-for-curriculum-implementation.md)
+- [Facility-based peer-to-peer practice with peer cards plus mentorship visits every 3 months after initial training](peer-card-practice-plus-3-month-mentorship-strategy.md)
 
 ## Examples
 -

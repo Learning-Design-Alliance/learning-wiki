@@ -59,3 +59,4 @@ Pre-experiment ANOVA comparison of average Degree grades in IR and BA between th
 - [Internal and external locus of control groups were statistically equivalent on the achievement pretest before the flipped learning treatment](flipped-pretest-homogeneity-internal-external.md) — related
 - [Flipped and traditional groups do not differ in educational material development scores](flipped-classroom-no-material-development-difference.md) — related
 - [The two universities' participants showed no statistically significant difference in reading ability before the flipped-class treatment](pretest-reading-equivalence-two-universities.md) — related
+- [The jigsaw and flip flashcard groups were comparable in baseline academic performance before the intervention](comparable-baseline-formative-scores-groups.md) — related

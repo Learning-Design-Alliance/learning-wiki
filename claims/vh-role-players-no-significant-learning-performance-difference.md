@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Suárez G 2021: the intervention came bundled with another change (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q3 i?` There was no statistically significant interaction between mediation-type (RH-RW, VH-VR, VH-MR) and practice-type on Learning Performance scores, though the printed interaction effect size was η2 p = 0.108. [→ Suárez G 2021](#suarez-g-2021)

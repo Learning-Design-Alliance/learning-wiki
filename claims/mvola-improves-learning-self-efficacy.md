@@ -45,6 +45,6 @@ Quasi-experiment with 47 nurses; self-efficacy measured with an eight-item Pintr
 
 
 ## Related Claims
-- [Mobile video online learning improved nursing staff's critical thinking more than lecture-based teaching (d = 0.38)](mvola-improves-critical-thinking.md) — related
+- [Nursing staff taught with mobile video online learning reported higher critical thinking than those taught by lecture (d = 0.38)](mvola-improves-critical-thinking.md) — related
 - [Mobile video online learning improved nursing staff's PPE learning achievement more than lecture-based teaching (d = 0.53)](mvola-improves-ppe-learning-achievement.md) — related
 - [Mobile video online learning reduced nursing staff's PPE-related learning anxiety more than lecture-based teaching (d = 0.60)](mvola-reduces-ppe-learning-anxiety.md) — related

@@ -53,6 +53,7 @@ The article recommends a set of concrete design measures to lower simulator sick
 ## Related Strategies
 
 - [Use 360° video rather than 3D object modeling to produce VR education for procedural skills cheaply and quickly](360-video-production-over-3d-modeling.md)
+- [Manage VR exposure with scheduled breaks, gradual acclimatisation, and ergonomic optimisation](structured-vr-exposure-management-breaks-acclimatisation.md)
 
 ## Examples
 -

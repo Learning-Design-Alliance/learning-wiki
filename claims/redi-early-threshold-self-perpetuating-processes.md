@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Nix 2016: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q1 i?` The authors interpret the sustained intervention effects as arising because REDI nudged children past a threshold of early social-emotional functioning after which self-perpetuating processes were set in motion. [→ Nix 2016](#nix-2016)

@@ -47,3 +47,4 @@ Findings from the reflexive thematic analysis of the educator focus group interv
 ## Related Claims
 - [VR tools enhance acquisition and retention of clinical and procedural skills but face barriers including cybersickness, limited tactile feedback and variable long-term skill transfer](vr-enhances-practical-skill-acquisition-with-barriers.md) — related
 - [Semi-structured interviews with senior emergency specialists surfaced implicit competency indicators, such as stress resilience and rapid communication skills, not fully captured in the literature](interviews-surfaced-implicit-indicators-stress-resilience.md) — related
+- [Interviews identify cross-cultural cognitive overload, emotional comfort zones, implicit engagement displacement, checklist-like feedback, and over-feedback resistance as barriers to translating need satisfaction into engagement](qualitative-barriers-needs-to-engagement-translation.md) — related

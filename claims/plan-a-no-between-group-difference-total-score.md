@@ -52,3 +52,5 @@ Randomized pilot trial at Centro Médico ABC with 34 medical interns and first-y
 - [Serious game training showed no difference in overall performance compared with high-fidelity manikin-based training in an obstetric scenario](serious-game-equivalent-to-manikin-training.md) — related
 - [Experimental and control groups showed no significant difference in total self-concept at post-test after the tablet-game intervention](no-group-difference-total-self-concept-posttest.md) — related
 - [Adding an analytical assessment rubric to problem-based learning does not significantly improve critical thinking learning outcomes compared with PBL alone in intermediate financial accounting](pbl-analytical-rubric-no-significant-difference-financial-accounting.md) — related
+- [The 4-week game intervention did not significantly improve total social interaction development compared with the standard curriculum](game-intervention-no-social-interaction-gains.md) — related
+- [Exploratory post-hoc analysis: novice and non-novice residents differed significantly on ORSIM scenario 4 but not on scenarios 3 and 5](novice-nonnovice-orsim-scenario4-difference.md) — related

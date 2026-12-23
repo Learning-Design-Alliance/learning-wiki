@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Ghorbel A 2026: groups were assigned but students were analysed as independent · Ghorbel A 2026 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` The DYKV group's autonomous motivation index rose from 3.96 ± 1.27 to 5.14 ± 0.94 (z = 3.84, p < 0.001, r = 0.73). [→ Ghorbel A 2026](#ghorbel-a-2026)

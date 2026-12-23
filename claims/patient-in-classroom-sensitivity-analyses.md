@@ -89,3 +89,6 @@ Sensitivity analyses in the same study: intention-to-treat with 20 imputations (
 - [Effects of LP-based personalization are robust to individual characteristics such as school satisfaction, technology experience, gender and age](personalization-effects-robust-to-individual-characteristics.md) — related
 - [Including FASD diagnosis as a covariate did not change the pattern of intervention results](fasd-covariate-sensitivity-consistent.md) — related
 - [Pre-intervention examination scores did not differ significantly between the randomised groups](pre-intervention-scores-no-significant-group-difference.md) — related
+- [A gain-score sensitivity analysis produced findings consistent with the ANCOVA results, showing greater improvement in the LBP group](gain-score-sensitivity-lbp-consistent.md) — related
+- [The group effect on post-test CFS remained significant after ANCOVA adjustment for baseline scores, department, and academic year](pk-ancova-group-effect.md) — related
+- [ANCOVA adjustment for baseline imbalance left significant post-test group differences on every outcome but did not remove design concerns](ppa-ancova-adjusted-robustness.md) — related

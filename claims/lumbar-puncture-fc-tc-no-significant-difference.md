@@ -48,3 +48,4 @@ Skills-assessment comparison of the two teaching groups on lumbar puncture: the 
 - [Flipped classroom students scored higher than traditional classroom students on average OSCE puncture skill scores](fc-group-higher-average-puncture-osce-score.md) — related
 - [VR-supplemented and purely conventional training produce no significant difference on the Standard Lumbar Puncture Rating Score or total procedure time](vr-lp-training-rating-score-and-time-null.md) — related
 - [Peyton's 4-step method and \"see one, do one\" produce no statistically significant difference in simulated lumbar puncture checklist scores among first-year medical students](peyton-vs-see-one-do-one-no-checklist-score-difference-slp.md) — related
+- [No statistically significant difference in OSCE lumbar puncture scores among medical students taught with 360° VR video, 2D video, or PowerPoint lecture](no-osce-score-difference-vr-2d-lecture-lp.md) — related

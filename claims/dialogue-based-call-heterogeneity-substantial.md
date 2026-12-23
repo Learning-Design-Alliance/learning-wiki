@@ -52,3 +52,4 @@ Heterogeneity analysis within the same multilevel meta-analysis. The article pri
 - [Substantial heterogeneity between studies in the effects of interventions on teacher self-efficacy](substantial-heterogeneity-teacher-self-efficacy-interventions.md) — related
 - [Courses dominated by Worksheets or Other Groupwork show larger pooled conceptual learning gains than Lecture or Clickers courses, but the heterogeneity test is not significant](student-centered-profiles-larger-gains-not-significant.md) — related
 - [Effect size distributions were heterogeneous for knowledge-based, ability-based, and attitude-belief outcomes but homogeneous for skill-based outcomes](problem-posing-effect-heterogeneity.md) — related
+- [Study effects of STEM–PjBL in solar energy education are heterogeneous, with moderate overall I² but high residual heterogeneity](stem-pjbl-solar-studies-heterogeneity.md) — a narrower finding that bears on this claim

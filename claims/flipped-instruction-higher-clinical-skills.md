@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Paul Ashley 2023: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i2` Faculty/resident ratings of neurologic examination skills were significantly higher in the flipped group (d = 0.45). [→ Paul Ashley 2023](#paul-ashley-2023)

@@ -73,3 +73,4 @@ Mediation analysis of the four wellbeing subscales measured at 10-week follow-up
 - [Financial scarcity is indirectly associated with dropout through lower institutional trust](financial-scarcity-dropout-via-institutional-trust.md) — related
 - [Perceived family wealth shows a small indirect negative effect on dropout via institutional trust, with no total effect](perceived-wealth-indirect-institutional-trust.md) — related
 - [The Shaping the Social intervention reduced school dropout in vocational education over 2 years (36% vs 40%; OR = 0.86)](shaping-social-reduced-vocational-dropout.md) — a broader claim this one bears on
+- [School belonging and academic self-efficacy partly account for the intervention-associated difference in dropout risk](belonging-efficacy-mediate-dropout-risk.md) — related

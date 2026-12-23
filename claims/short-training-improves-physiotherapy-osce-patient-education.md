@@ -55,3 +55,4 @@ Randomized controlled trial of 103 final-year physiotherapy students randomized 
 - [Physiotherapy students who learned OSCE-based medical communication techniques scored significantly higher on total MC skills than both untrained students and practicing physiotherapists](osce-mc-training-higher-mc-skills.md) — related
 - [The training intervention significantly raises physiotherapy students' patient education self-efficacy after the experiment (d = 1.033)](training-raises-student-self-efficacy-patient-education.md) — related
 - [Undergraduate physiotherapy students in a guided self-study program scored significantly better on the OSCE and written exam than control-group students in an intention-to-treat analysis](gss-better-osce-mc-exam-scores.md) — related
+- [A 2-hour OSCE tutoring workshop does not significantly improve overall OSCE2 scores in lower-performing fifth-year medical students](osce-tutoring-no-osce2-score-improvement.md) — related

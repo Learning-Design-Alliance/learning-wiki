@@ -49,3 +49,4 @@ Multiple linear regression models on the 202-student sample: the MOT model found
 - [Flipped Classroom and badge-based gamification in a nutrition didactic unit were followed by higher post-test scores in motivation, autonomy and self-regulation among sixth-grade primary students](flipped-gamification-nutrition-unit-post-test-gains.md) — related
 - Demographic characteristics (gender, age, SES, school type, race/ethnicity) were only small correlates of high school students' school feelings, explaining less than 9% of variance in positive and less than 6% in negative feelings — related
 - [Teacher autonomy support predicts students' need satisfaction and self-determined motivation more strongly than parental autonomy support](teacher-autonomy-support-stronger-than-parental.md) — related
+- [Flipped learning directly predicts writing autonomy (R2 = .612)](flipped-learning-direct-effect-writing-autonomy.md) — related

@@ -128,3 +128,4 @@ Course-level comparison of FCI results across years of the Harvard calculus-base
 - [PBL produced significantly higher FCI mechanics achievement than traditional instruction in Group Two and Overall, but not in Group One after Bonferroni correction](pbl-fci-achievement-gain-high-school-physics.md) — related
 - [Combining peer discussion with instructor explanation yields larger learning gains than peer discussion alone](pi-instructor-explanation-adds-gains.md) — related
 - [Peer instruction produces larger normalized learning gains on concept inventories than traditional lecture across STEM disciplines](pi-larger-normalized-learning-gains-than-lecture.md) — a broader claim this one bears on
+- [Peer teaching yields no significant additional gains in common content knowledge (demonstration and description scores) over conventional instruction](peer-teaching-no-cck-gains.md) — related

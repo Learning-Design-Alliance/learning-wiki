@@ -25,8 +25,8 @@ Padlet is a collaborative digital bulletin-board platform made by Wallwisher, In
 
 ### Claims
 - [Students in an immersive flipped online course reported high engagement, with all 25 survey items rated significantly above the scale midpoint](../claims/immersive-flipped-course-high-engagement-survey.md) [+M]
-- [Using Padlet in collaborative learning significantly raises EFL learners' collaboration skills relative to traditional instruction after six weeks](../claims/padlet-raises-efl-collaboration-skills-posttest.md) [+M]
-- [Using Padlet in collaborative learning significantly raises EFL learners' communication skills relative to traditional instruction after six weeks](../claims/padlet-raises-efl-communication-skills-posttest.md) [+M]
+- [EFL learners who used Padlet in collaborative learning reported significantly higher collaboration skills than traditionally taught learners after six weeks](../claims/padlet-raises-efl-collaboration-skills-posttest.md) [+M]
+- [EFL learners who used Padlet in collaborative learning reported significantly higher communication skills than traditionally taught learners after six weeks](../claims/padlet-raises-efl-communication-skills-posttest.md) [+M]
 
 ## Related Products and Programmes
 -

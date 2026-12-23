@@ -43,7 +43,8 @@ Drawing on a cited VR course model, the article recommends a staged path for bui
 - [Elt Clt Multimodal Theories Vr Engineering Education](../theories/experiential-learning-theory.md)
 
 ## Related Strategies
-- 
+
+- [Teach vocational engineering drawing through learning management plans that combine design thinking with VR technology](design-thinking-vr-learning-management-strategy.md)
 
 ## Examples
 -

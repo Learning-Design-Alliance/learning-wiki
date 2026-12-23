@@ -67,3 +67,5 @@ Pre-post psychometric assessment at T0, T1, T2 during the 8-week pilot (N=45) us
 - [The six-session VR training reduced perceived stress after training relative to untreated baselines](vr-biofeedback-game-reduces-perceived-stress.md) — related
 - [Game-based education reduced anxiety more than lecture-based education, with a large effect size (partial η² = 0.14)](game-based-education-reduces-anxiety-insulin-initiation.md) — related
 - [IA reduces anxiety symptoms in middle school students (GAD-2) relative to controls](ia-reduces-middle-school-anxiety-gad2.md) — related
+- [The intervention group showed a greater decrease in distress than the comparison group after Holm–Bonferroni correction within the pre-registered primary outcome domain](psychoeducational-program-greater-distress-decrease.md) — related
+- [The intervention group showed a greater increase in eustress than the comparison group after Holm–Bonferroni correction within the pre-registered primary outcome domain](psychoeducational-program-greater-eustress-increase.md) — related

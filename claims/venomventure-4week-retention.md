@@ -81,3 +81,6 @@ Sign-test analysis of 66 Phase 1 follow-up respondents found pre-to-follow-up qu
 - [Anatomy knowledge acquired in C-IVAL is retained over two months, with no significant drop from immediate to delayed post-test](c-ival-two-month-retention.md) — related
 - [Students who used the iLearnTech AI chatbot retained Basic Technology content better four weeks after the intervention](chatbot-improves-retention-jss.md) — related
 - [Gymnasium students retained and continued improving knowledge at one month while comprehensive school students' scores remained at pre-test levels](school-type-retention-difference-delayed-posttest.md) — related
+- [Gains from the AI-literacy intervention were 86% retained at a three-month delayed post-test, with the between-group difference remaining significant (t = 6.82, p < 0.01)](delayed-post-test-86-percent-retention.md) — related
+- [Video-prepared students showed no statistically significant performance decline one week later](instructional-video-skills-retained-one-week.md) — related
+- [The indicator 'instructions for medication use' showed reduced performance at delayed follow-up despite overall gains](instructions-for-medication-use-declined-at-followup.md) — a narrower finding that bears on this claim

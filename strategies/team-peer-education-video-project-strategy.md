@@ -42,7 +42,7 @@ The authors recommend team projects in clinical practicum because students learn
 
 - [PjBL video-clip production did not change self-leadership differently from individual reflection tasks](../claims/pjbl-no-self-leadership-difference.md) [~W]
 - [PjBL video-clip production decreased practicum-related stress more than individual reflection tasks in a NICU practicum](../claims/pjbl-video-clip-decreases-practicum-stress.md) [+W]
-- [PjBL video-clip production increased nursing competency for high-risk newborns more than individual reflection tasks in a NICU practicum](../claims/pjbl-video-clip-increases-nursing-competency-high-risk-newborns.md) [+W]
+- [Nursing students' self-reported competency for high-risk newborns rose more after PjBL video-clip production than after individual reflection tasks in a NICU practicum](../claims/pjbl-video-clip-increases-nursing-competency-high-risk-newborns.md) [+W]
 
 ## Related Patterns
 - [Project-Based Learning](../patterns/project-based-learning.md): carries out the whole pattern

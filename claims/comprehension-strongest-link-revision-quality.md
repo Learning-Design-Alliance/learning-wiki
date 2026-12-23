@@ -66,3 +66,4 @@ Exploratory indirect-effect analysis with diagnostic accuracy as predictor, acti
 - [The Diagnostic Review class scored higher on diagnostic accuracy, actionability, comprehension, revision quality, and self-assessment accuracy across all three cycles](diagnostic-review-higher-process-indicators.md) — related
 - [Qualitative analysis found staged disclosure sometimes withheld inaccurate diagnostic details, but some errors still shaped student revisions](staged-disclosure-diagnostic-error-patterns.md) — related
 - [Perceived usefulness of response-level LLM feedback is most strongly associated with actionability and perceived accuracy](usefulness-associated-actionability-accuracy.md) — related
+- [Feedback engagement, but not writing self-efficacy, statistically accounted for the feedback effect on revised-essay quality](engagement-not-self-efficacy-carries-performance-effect.md) — related

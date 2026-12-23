@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Kirsch J 2023: the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` The share of students agreeing that MC-Duell could activate them to study EbM more frequently fell from 71.4% to 37.0% after training. [→ Kirsch J 2023](#kirsch-j-2023)

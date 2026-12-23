@@ -46,3 +46,4 @@ Field experiment with 37 eighth-grade students randomly assigned to a VR (HMD) g
 - [VR immersion did not improve poem memorization; the control group scored significantly higher overall](vr-no-memorization-advantage.md) — related
 - [VR-based poetry learning produces a significantly stronger sense of presence than conventional learning](vr-poetry-stronger-presence.md) — related
 - [Middle-school students taking a virtual field trip via a 3D HMD report higher enjoyment than students taking the same trip as a 2D video](hmd-virtual-field-trip-higher-enjoyment-than-2d-video.md) — related
+- [VR-supported Tang poetry instruction produced significantly higher student engagement than traditional instruction, with a large effect (partial η² = 0.19)](vr-tang-poetry-engagement-gain.md) — related

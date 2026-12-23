@@ -64,3 +64,5 @@ Psychometric evaluation of the 72-item instrument administered via a digital tes
 - [The knowledge section of the liberal birthing position questionnaire shows good reliability and structural validity, with four factors explaining 41.0% of variance and Cronbach's alpha of 0.890](knowledge-section-28-items-reliable-valid.md) — related
 - [Cronbach's alpha does not provide evidence of scale unidimensionality, and overall alpha for multi-scale instruments can exceed the alphas of their component scales](alpha-not-unidimensionality-evidence.md) — related
 - [A study-specific 15-item instructor satisfaction questionnaire showed high internal consistency (Cronbach's α = 0.982) and a one-component structure explaining 84.2% of variance](instructor-satisfaction-questionnaire-psychometrics.md) — related
+- [The administered instruments showed high internal consistency within the sample](nln-instrument-internal-consistency-sample.md) — related
+- [The five-dimension VR teaching questionnaire shows good overall reliability and construct validity](vr-questionnaire-reliability-validity.md) — related

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Dong L 2022: the intervention came bundled with another change (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i3` The three instruction groups (CALL, MALL, FTF) differed significantly on the combined set of motivation, anxiety, and self-efficacy outcomes, with partial eta squared = 0.71. [→ Dong L 2022](#dong-l-2022)

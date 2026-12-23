@@ -48,3 +48,4 @@ Correlational analysis in the same cohort (SSQ n = 70) showing negative links be
 - [VR sickness in the system is minimal overall (SSQ total 12.88), with nausea lowest and oculomotor symptoms most significant](photon-fusion-minimal-vr-sickness-ssq.md) — related
 - [Perceived quality of the VR experience correlates positively with motivation (Attention, Relevance, Confidence, Satisfaction) and sense of virtual presence (p < 0.05)](vr-experience-quality-positive-motivation-correlations.md) — related
 - [Cybersickness during short VR bellringer testing was minimal and unrelated to VR or total exam performance](cybersickness-minimal-unrelated-br-performance.md) — related
+- [Higher perceived cognitive load is negatively associated with attitudes toward VR, while performance is unrelated to both](cognitive-load-attitudes-negative-correlation-vr.md) — related

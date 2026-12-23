@@ -62,3 +62,6 @@ Secondary outcome measured with the unweighted NASA-TLX completed immediately af
 - [Training and navigation with the omnidirectional treadmill imposed significantly higher task load than the gamepad](treadmill-higher-task-load-than-gamepad.md) — related
 - [Skin conductance response amplitude correlates moderately with temporal demand during VR training](scramp-temporal-demand-correlation.md) — related
 - [Volumetric playback significantly reduced mental workload, effort, and frustration compared with the avatar cue, but not compared with non-embodied cues](volumetric-reduced-workload-versus-avatar.md) — related
+- [AI-CAS-PBL students reported lower perceived cognitive workload than conventional PBL students](ai-cas-pbl-lower-cognitive-workload.md) — related
+- [VR-based instruction lowered NASA-TLX frustration relative to traditional lecture](vr-lower-frustration-nasa-tlx.md) — related
+- [VR-based instruction lowered NASA-TLX mental demand relative to traditional lecture among senior technical university students](vr-lower-mental-demand-nasa-tlx.md) — related

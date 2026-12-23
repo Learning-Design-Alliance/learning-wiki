@@ -51,3 +51,4 @@ Repeated-measures analysis of the 24 participants available for the identical se
 - [Zlotos study found confidence gains at post-test and 6-month follow-up, with knowledge peaking immediately then declining but staying above pretest](zlotos-confidence-knowledge-trajectory.md) — related
 - [BLS/AED skills decay markedly over the first three months after training regardless of teaching technique](bls-aed-skill-decay-three-months.md) — related
 - [Medical students and residents show no significant difference in short-term knowledge retention (Test 1) between Virtual Patient training and a video-recorded lecture on a spinal trauma case](vp-vs-lecture-similar-short-term-retention.md) — related
+- [Residents reported significantly greater self-confidence in performing the surgical technique at both initial training and six-month follow-up, with confidence declining for both techniques](greater-confidence-surgical-technique.md) — related

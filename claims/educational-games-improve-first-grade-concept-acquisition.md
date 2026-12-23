@@ -63,3 +63,4 @@ Quasi-experiment with 53 first graders in two intact sections (experimental n=26
 - [Students learning a system analysis unit with a 3D game-based learning system achieve higher post-test scores than students taught by traditional face-to-face instruction](3d-game-based-learning-higher-posttest-software-engineering.md) — related
 - Reviewed Arab-world studies report statistically significant achievement differences favoring e-lab or computer-simulation groups over traditional-method groups — a broader claim this one bears on
 - [SS1 students taught refractive indices with the culturo-techno-contextual approach significantly outperformed students taught with the lecture method](ctca-outperformed-lecture-refractive-indices.md) — related
+- [Laboratory-based pedagogy significantly improves junior secondary students' adjusted posttest Basic Science achievement over conventional teacher-centred instruction](lbp-improves-basic-science-achievement.md) — related

@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2022 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Anne Barwasser 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i3` In a randomized pilot experiment with N = 44 struggling third-grade tutees, reading racetracks training with graphing and group contingency rewards yielded a statistically significant Time × Group interaction on words read correctly within 1 s, partial η2 = 0.76. [→ Anne Barwasser 2022](#anne-barwasser-2022)

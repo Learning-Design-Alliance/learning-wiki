@@ -13,7 +13,7 @@ generated:
 # Syntax
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 100 claims (67 show a difference, 14 mixed, 19 no difference) · 76 studies (46 causal, 9 review, 9 associational, 6 quant-synthesis, 3 design, 3 theoretical), `q1`–`q3` · 8 of 76 report an effect size · 97 claims rest on one study
+> **Evidence** · 101 claims (68 show a difference, 14 mixed, 19 no difference) · 77 studies (47 causal, 9 review, 9 associational, 6 quant-synthesis, 3 design, 3 theoretical), `q1`–`q3` · 9 of 77 report an effect size · 98 claims rest on one study
 
 ## Description
 Syntax is knowledge of how sentences work: how the order of words, the arrangement of clauses and the use of punctuation change what a sentence means. Readers draw on it to work out who did what to whom in a long sentence, and writers draw on it to turn an idea into a sentence that says what they intend. It is assessed through samples of a learner's speech or writing, coded for features such as words per clause and clauses per sentence, and through standardised language batteries with syntax subtests.
@@ -163,6 +163,7 @@ Syntactic knowledge starts to develop in early childhood and keeps growing throu
 - [Differentiated teaching of English grammar via educational interaction with a generative-AI chatbot outperformed traditional instruction in a controlled experiment with technical-university students](../claims/chatbot-differentiated-grammar-teaching-effective.md) [+M] — measured as an outcome of the instruction studied
 - [Pre-intermediate EFL learners using an interactive WhatsApp chatbot alongside in-class grammar instruction made statistically significant greater posttest progress than learners receiving in-class instruction alone](../claims/whatsapp-chatbot-grammar-significant-posttest-gains.md) [+M] — measured as an outcome of the instruction studied
 - [AI chatbot use in EFL contexts is associated with improvements in vocabulary acquisition, grammar mastery, and writing fluency](../claims/ai-chatbots-improve-vocabulary-grammar-writing-efl.md) [+M] — measured as an outcome of the instruction studied
+- [Combined phonological-awareness and executive-function instruction improves grammatical structures and sentence comprehension in beginning readers](../claims/combined-ef-phonological-training-raises-comprehension.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Measures of syntactic complexity** (Beers & Nagy, 2007): Student writing samples are coded to identify how many words per clause and clauses per T-units (sentences) students use.

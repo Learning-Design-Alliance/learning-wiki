@@ -48,6 +48,7 @@ This is a specific implementable activity sequence the article developed for fif
 - [Classwide Peer Editing](classwide_peer_editing.md)
 - [Embracing Errors as Learning](embracing_errors_as_learning.md)
 - [Debriefing](debriefing.md)
+- [Sequence procedural curricula as independent trial, structured feedback, then corrected repetition to exploit error-based learning](independent-trial-before-video-error-based-sequence.md)
 
 ## Examples
 -

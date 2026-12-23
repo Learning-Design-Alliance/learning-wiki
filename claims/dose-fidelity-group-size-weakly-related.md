@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Vaughn 2010: no comparison group (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q2 i?` Relationships of fidelity, intervention time, and group size to outcomes within Tier 2 students were generally weak (median r = .07). [→ Vaughn 2010](#vaughn-2010)

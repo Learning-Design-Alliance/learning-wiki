@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Semilarski H 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i?` In Chemistry (M 2.43 to 2.51, t = 0.91) and Physics (M 2.38 to 2.48, t = 1.21), changes in perceived self-efficacy were not statistically significant despite the intervention. [→ Semilarski H 2022](#semilarski-h-2022)

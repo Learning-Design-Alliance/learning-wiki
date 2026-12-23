@@ -49,3 +49,4 @@ Unpaired t-test of total FLLE score change (Chinese FLLE scale, Weeks 1 and 16) 
 - [Gamified classrooms raised the FLLE-private sub-dimension but not the FLLE-teacher or FLLE-atmosphere sub-dimensions](flle-private-dimension-gamified-gain.md) — a narrower finding that bears on this claim
 - [Changes in FLLE-private scores coincided with reading proficiency changes in the gamified classroom](flle-private-change-reading-gamified-classroom.md) — related
 - [A 16-week gamified classroom produced significantly greater EFL reading proficiency gains than traditional reading instruction among Chinese undergraduates](gamified-reading-proficiency-gain-chinese-efl.md) — related
+- [The GBL module significantly increased foreign language enjoyment among vocational college students, with a small effect size.](gbl-module-small-effect-foreign-language-enjoyment.md) — related

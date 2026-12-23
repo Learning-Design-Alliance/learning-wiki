@@ -60,3 +60,4 @@ A randomized controlled trial of 219 eighth graders in nine middle schools in on
 - [Only conditional cash transfer interventions showed consistently positive impacts in the SDPP literature review](sdpp-review-conditional-cash-transfers-only-consistent.md) — related
 - [EWS-style programs (Check & Connect, ALAS) showed positive effects on staying in school in U.S. WWC reviews](check-connect-alas-positive-staying-in-school.md) — related
 - [The Shaping the Social intervention reduced school dropout in vocational education over 2 years (36% vs 40%; OR = 0.86)](shaping-social-reduced-vocational-dropout.md) — related
+- [A synergistic social work–ethnic education intervention is associated with a larger reduction in dropout risk at follow-up than usual support among male Zhuang vocational students](synergistic-intervention-lower-dropout-risk-vocational.md) — a narrower finding that bears on this claim

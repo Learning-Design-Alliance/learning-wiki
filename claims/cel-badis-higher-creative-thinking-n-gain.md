@@ -67,6 +67,6 @@ N-gain analysis with Hake interpretation in the same quasi-experiment: the exper
 - [The experimental and existing classes had similar pretest means, but the experimental-class posttest mean was higher (81 vs 72.55)](cel-badis-posttest-mean-advantage-similar-pretests.md) — related
 - [The CEL-BaDiS model showed a large effect size on creative-thinking N-gain in the experimental class (Cohen's d 1.450, Hedges's 1.432, Glass's 1.600)](cel-badis-large-effect-size-on-creative-thinking.md) — related
 - [Pre-service teachers taught with the QASEE model achieve higher critical thinking scores than those taught with RQA or conventional learning](qasee-higher-critical-thinking-than-rqa-conventional.md) — related
-- [The CEL-BaDiS Up learning model significantly and positively affects university students' SciPreneur skills on food biotechnology materials](celbadis-up-improves-scipreneur-skills.md) — related
+- [University students taught with the CEL-BaDiS Up learning model reported higher SciPreneur skills on food biotechnology materials than a project-based learning class](celbadis-up-improves-scipreneur-skills.md) — related
 - [Normalized gain for the VR class was 0.5 (medium category) versus 0.2 (low category) for the conventional class](vr-medium-n-gain-medium-vs-control-low.md) — related
 - [Biotechnology PBL experimental groups scored significantly higher than the control group on mathematical functions assessment (p < 0.001)](pbl-biotech-math-higher-scores.md) — related

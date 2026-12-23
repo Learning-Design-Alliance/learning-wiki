@@ -49,7 +49,7 @@ Omnibus Multivariate Paired Hotelling's T-Square comparison of pre-test and post
 - [Emotional Intelligence](../learner-variables/emotional-intelligence.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Undergraduate students' classroom action research competency was higher after implementing the STEM lesson plans than before](car-competency-increase-after-stem.md) — a broader claim this one bears on
+- [Undergraduate students' self-rated classroom action research competency was higher after implementing the STEM lesson plans than before](car-competency-increase-after-stem.md) — a broader claim this one bears on
 - [Undergraduate students' emotional quotient was higher after implementing the STEM lesson plans than before](emotional-quotient-increase-after-stem.md) — a narrower finding that bears on this claim
 - [Undergraduate students' attitude toward research conduction was significantly higher after implementing the STEM lesson plans than before](research-attitude-increase-after-stem.md) — a narrower finding that bears on this claim
 - [The six measured inquiry-skill scores rose from pre-test to post-test in one group with no comparison group (Hotelling T2 = 605.24)](ibse-omnibus-improvement-all-inquiry-skills.md) — related

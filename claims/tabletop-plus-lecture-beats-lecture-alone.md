@@ -59,3 +59,4 @@ Quasi-experimental pretest–posttest study (Mirzaei et al. 2020, Iran) comparin
 - [Slovak participants preferred follow-up events involving direct expert contact and practical exercises, with expert lectures (38%) and practical exercises (34%) the top choices](follow-up-event-preferences.md) — related
 - [An immersive first-person simulated MCI experience differs from abstract learning methods such as didactics and tabletop exercises](immersive-first-person-mci-simulation.md) — related
 - [Using a disaster-management e-module with blended learning produced a significantly higher disaster-preparedness gain score than discussion and question-answer instruction](e-module-blended-learning-disaster-preparedness-gain.md) — related
+- [A single 2-hour MassCas tabletop session yields substantially higher MCI knowledge scores in undergraduate medical students at 6-month follow-up than baseline (d = 1.19)](masscas-tabletop-6month-knowledge-gain.md) — related

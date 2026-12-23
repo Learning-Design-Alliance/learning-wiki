@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Sara El Hamdani 2023: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Most participants (95%) received a low MISC motion-sickness score (≤3 pts), and 90% reported their comfort improved with each run, so motion sickness did not affect the results. [→ Sara El Hamdani 2023](#sara-el-hamdani-2023)

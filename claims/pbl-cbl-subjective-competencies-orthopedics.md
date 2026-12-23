@@ -167,3 +167,4 @@ Meta-analysis of 2 studies (162 students) on the critical thinking disposition i
 - [AI-enabled supervised case-based teaching is associated with higher theory, technical-skill and clinical-reasoning domain scores than lecture-based learning](ai-supervised-case-teaching-higher-domain-scores.md) — related
 - [Students in CBL conditions report higher perceived improvement in clinical skills and knowledge acquisition than LBL students](cbl-self-evaluations-favor-cbl.md) — related
 - [Combined holography-CBL teaching outperformed CBL-only teaching on teaching satisfaction, self-directed learning ability, and seven further post-training competency ratings](holography-cbl-higher-satisfaction-self-directed-learning.md) — related
+- [PBL-CBL-RISE interns outperformed controls across all five comprehensive competency dimensions, with teamwork improvement the most modest](pbl-cbl-rise-five-competency-dimensions.md) — related

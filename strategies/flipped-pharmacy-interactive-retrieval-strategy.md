@@ -49,6 +49,7 @@ The authors recommend that instructors using flipped classrooms employ more inte
 
 - [Scenario Based Training](scenario-based-training.md)
 - [Strategically employ AI tools, including chatbots, within active learning methodologies such as problem-based learning, flipped classrooms, and virtual labs](ai-chatbots-active-learning-biology.md)
+- [Use active, interactive learning strategies including case-based learning, simulation, scenarios, and AI-assisted activities in sustainability education](active-learning-strategies-sustainability-education.md)
 
 ## Examples
 -

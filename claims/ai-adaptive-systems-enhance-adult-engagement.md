@@ -109,3 +109,4 @@ The review reports, in its section on adult learning theory and AI integration, 
 - [AI tutors can improve student retention by up to 21% through personalized, adaptive feedback (review synthesis)](ai-tutors-retain-up-to-21-percent.md) — related
 - [Assistive and AI-mediated technology extends access when aligned with instructional goals](assistive-ai-technology-extends-access.md) — related
 - [Review finds VR enables personalized learning by adapting academic content to individual students' needs and paces](vr-personalizes-content-for-inclusion.md) — related
+- [The nine-module TICII-informed methodical system comprises eight types of methodical tasks, project-based activities, pedagogical simulations, and the EduAI platform, targeting seven functional competence criteria](ticii-methodical-system-components.md) — a narrower finding that bears on this claim

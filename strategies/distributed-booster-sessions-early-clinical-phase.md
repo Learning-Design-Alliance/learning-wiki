@@ -45,6 +45,7 @@ Because cleaning quality declined similarly under both schedules as students pri
 ## Related Strategies
 
 - [Distributed Practice](distributed-practice.md)
+- [Incorporate mentoring, early clinical exposure, and active learning approaches to support motivation during early academic transitions](motivation-support-early-academic-transitions.md)
 
 ## Examples
 -

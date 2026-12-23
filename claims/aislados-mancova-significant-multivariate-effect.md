@@ -72,3 +72,4 @@ Baseline check in the same quasi-experimental study: the pretest MANOVA "did not
 - [The omnibus pretest–posttest MANCOVA across all study variables did not reveal statistically significant differences between the SEM and TM-DI conditions](posttest-mancova-omnibus-non-significant.md) — related
 - [emoWELL produced a statistically significant multivariate improvement in emotion regulation and well-being outcomes relative to control](cl-emowell-mancova-significant-multivariate-effect.md) — related
 - [Guided LLM use improved perceived mental health relative to no-LLM control, while unguided use showed no significant benefit over control](guided-llm-use-mental-health-benefit.md) — related
+- [The combined-training advantage is statistically significant on the omnibus multivariate comparison and grows rather than fades over one year](combined-training-omnibus-effect-persists-one-year.md) — related

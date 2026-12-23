@@ -87,3 +87,5 @@ Quasi-experimental baseline check comparing the two intact classes on previous-s
 - [Pretest scores did not differ significantly across the three groups before the intervention](pretest-homogeneity-three-groups-surgical-game.md) — related
 - [Prior knowledge did not differ significantly between the AML and CML groups before the intervention](aml-cml-pretest-homogeneity-null.md) — related
 - [The two groups were equivalent in overall prior knowledge before the experiment, but their baseline component scores differed significantly in knowledge and skills](prior-knowledge-equivalent-overall-component-differences.md) — a narrower finding that bears on this claim
+- [Random assignment produced baseline equivalence between Treatment and Control groups across overall mathematics achievement, subdomains, and complexity levels](blended-math-pilot-baseline-equivalence.md) — related
+- [The control and experimental groups did not differ significantly at baseline in AI competence-level distribution](ticii-baseline-comparability.md) — related

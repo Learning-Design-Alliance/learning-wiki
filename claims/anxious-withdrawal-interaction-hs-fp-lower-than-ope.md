@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Wu H 2024: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` After the intervention both the HS group (p = 0.02) and the FP group (p < 0.001) scored significantly lower in anxious withdrawal than the OPE group, with no significant difference between HS and FP. [→ Wu H 2024](#wu-h-2024)

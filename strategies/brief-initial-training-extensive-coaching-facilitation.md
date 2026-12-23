@@ -113,6 +113,7 @@ The SFA® staff development model "emphasizes a relatively brief initial trainin
 - [Support Head Start teachers with manualized enrichment curricula plus weekly mentoring to raise implementation fidelity of research-based practices](manualized-curriculum-with-weekly-mentoring-fidelity-strategy.md)
 - [Train classroom teachers through group-matched virtual courses plus weekly in-school monitoring before PAL and PAB delivery](erguer-teacher-training-virtual-courses.md)
 - [Deliver school-based PA programs with autonomy-supportive coaching and standardized session plans to support fidelity](autonomy-supportive-standardized-delivery-strategy.md)
+- [Facility-based peer-to-peer practice with peer cards plus mentorship visits every 3 months after initial training](peer-card-practice-plus-3-month-mentorship-strategy.md)
 
 ## Examples
 -

@@ -52,3 +52,4 @@ Screening of general characteristics in the same cohort of 71-course participant
 - [Motivation and attitude after HoloPatient simulation differ by age, major satisfaction, GPA, and gender (exploratory subgroup comparisons)](holopatient-motivation-attitude-subgroup-differences.md) — related
 - [Academic success shows no statistically significant association with gender, marital status, GPA, academic year, residence status, or income adequacy](demographics-null-associations-academic-success.md) — related
 - [No consistent significant differences in competency or caring scores across socio-demographic characteristics in univariate analyses](no-consistent-univariate-demographic-differences.md) — related
+- [Exploratory subgroup analyses find no statistically significant differences in SPICES improvement by field of study, gender, marital status, age group, or GPA](no-subgroup-differences-spices-improvement.md) — related

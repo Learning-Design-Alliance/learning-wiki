@@ -35,6 +35,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 3 causal `r1` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Monroy-Peláez ÁR 2025: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Monroy-Peláez ÁR 2025 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent · Monroy-Peláez ÁR 2025 (3): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i?` On item 23 (giving up if a problem cannot be solved in 10 minutes), the experimental group showed a disagreement of 0.25 versus 0.09 in the control group. [→ Monroy-Peláez ÁR 2025](#monroy-pelaez-ar-2025)

@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Szilvia Szilágyi 2025: no comparison group (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i?` Responses on interest in learning mathematics skewed positively, with a mean score of 3.64 on the 5-point Likert scale. [→ Szilvia Szilágyi 2025](#szilvia-szilagyi-2025)

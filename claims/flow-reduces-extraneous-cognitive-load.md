@@ -49,3 +49,4 @@ Structural path in the PLS-SEM model of the 209-participant randomized experimen
 - [Presence positively affects the flow state in VR learning, explaining 65.1% of flow variance](presence-drives-flow-vr-learning.md) — related
 - [A sequential indirect association runs from usability through extraneous load and flow to engagement](sequential-indirect-association-usability-load-flow-engagement.md) — related
 - [Extraneous cognitive load is negatively associated with autonomous motivation and positively with disengagement, while intrinsic load is negatively associated with motivation, engagement, and achievement](cognitive-load-negatively-associated-motivation-engagement.md) — related
+- [Exploratory SEM: VR immersion relates to learning indirectly via lower extraneous-load-related workload (β = −.54) and enhanced presence (β = .71)](sem-immersion-indirect-pathworkload-presence.md) — related

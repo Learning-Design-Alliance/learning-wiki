@@ -63,3 +63,4 @@ Dependent samples t-tests on SOSESC-P survey responses from three MI courses (N 
 - [Across the semester, men's identity and perceived recognition changed little while women's declined, with small effect sizes](pre-post-gender-effect-sizes-identity-recognition.md) — related
 - [Four of five students completing both E-CLASS surveys reported increased interest in physics during the CURE semester](eclass-increased-interest-physics-cure.md) — related
 - [Sense of belonging to math declined linearly over the calculus semester, with men higher than women at mid-semester](belonging-declines-over-semester.md) — related
+- [Self-confidence in critical thinking declined after AIT (mean decrease 2.011 points), a non-significant change the authors interpret as potentially constructive 'unfreezing'.](self-confidence-declined-nonsignificant-after-ait.md) — related

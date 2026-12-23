@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2021 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Abdulghani HM 2021: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Discrimination index values of SAQs rose significantly from pre-workshop to post-workshop (X2 = 7.32, p = 0.04). [→ Abdulghani HM 2021](#abdulghani-hm-2021)

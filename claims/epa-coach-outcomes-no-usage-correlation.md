@@ -59,3 +59,4 @@ Spearman correlations of knowledge, skill and ITU mean differences with total us
 - [Completion rate (percentage of screen cards viewed) correlated with post-test score, but usage time and formative scores did not](completion-rate-correlates-posttest.md) — related
 - [On Platform B, exercise performance and completion correlate with learning gains and post-quiz scores](exercise-behavior-correlates-with-gains.md) — reports the opposite
 - [Engagement metrics correlated with post-test performance, most strongly quiz attempts in the adaptive group](engagement-correlations-posttest-performance.md) — reports the opposite
+- [The two GenAI conditions did not differ significantly in interaction volume, with all usage-metric effect sizes small](genai-usage-metrics-no-significant-difference.md) — related

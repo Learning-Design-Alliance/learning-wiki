@@ -52,3 +52,4 @@ One-way ANCOVA of post-test scores with pre-test as covariate, comparing 24 VR, 
 - [VR-based teaching produces significantly better one-week-later test performance than the control condition](vr-delayed-test-performance-significant.md) — related
 - [VR serious game students show significantly better delayed post-test academic performance than the webcam lecture group; the desktop group does not differ significantly from the lecture group](vr-game-better-posttest-than-lecture.md) — related
 - [HMD VR and 3D desktop VR assessments show no significant difference in concurrent validity for predicting training transfer](hmd-vs-desktop-vr-transfer-validity-null.md) — related
+- [Undergraduate aeronautical engineering students in an immersive VR flight-simulation condition achieved higher posttest theory scores than students in an instructionally equivalent desktop condition](vr-flight-sim-higher-posttest-theory.md) — related

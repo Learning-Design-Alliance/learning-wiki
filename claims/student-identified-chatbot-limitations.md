@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Okan Yetişensoy & Hıdır Karaduman 2024: no comparison group (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i?` Students highlighted that the chatbot was not sensitive to voice input, required internet access, had limited AI language compared to real teachers, and lacked dynamic content such as animations and videos. [→ Okan Yetişensoy & Hıdır Karaduman 2024](#okan-yetisensoy-hdr-karaduman-2024)

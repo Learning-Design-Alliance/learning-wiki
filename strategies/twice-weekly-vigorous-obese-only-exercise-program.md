@@ -48,6 +48,7 @@ The article implemented an exercise program "2 times per week for 20 weeks" with
 ## Related Strategies
 
 - [Implement structured multisport sessions twice per week indoors as an addition to kindergarten activities](two-indoor-sessions-per-week-multisport-strategy.md)
+- [Structure kindergarten aerobic programs with intensity monitoring, teacher feedback loops, and complementary fitness components](kindergarten-aerobic-program-design-strategy.md)
 
 ## Examples
 -

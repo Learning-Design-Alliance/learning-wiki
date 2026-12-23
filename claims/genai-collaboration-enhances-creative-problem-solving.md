@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Collaborating with generative AI in a digital content contest enhanced university students’ creative problem-solving more than creating content with conventional digital tools
-description: Collaborating with generative AI in a digital content contest enhanced university students’ creative problem-solving more than creating content with conventional digital tools
+title: "University students who collaborated with generative AI in a digital content contest reported stronger creative problem-solving than those who created content with conventional digital tools"
+description: "University students who collaborated with generative AI in a digital content contest reported stronger creative problem-solving than those who created content with conventional digital tools"
 id: genai-collaboration-enhances-creative-problem-solving
 status: review
 generated:
@@ -20,14 +20,15 @@ sources:
     rigour: 1
 ---
 
-# Collaborating with generative AI in a digital content contest enhanced university students’ creative problem-solving more than creating content with conventional digital tools
+# University students who collaborated with generative AI in a digital content contest reported stronger creative problem-solving than those who created content with conventional digital tools
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Hwang 2025: the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
-`q2 i?` After controlling for pre-intervention scores, the prompt literacy (GenAI) condition showed a significant advantage over the digital literacy condition in creative problem-solving. [→ Hwang 2025](#hwang-2025)
+`q2 i?` After controlling for pre-intervention scores, the prompt literacy (GenAI) condition showed a significant advantage over the digital literacy condition in creative problem-solving (self-reported). [→ Hwang 2025](#hwang-2025)
 
 ## Evidence
 
@@ -57,4 +58,4 @@ Quasi-experimental comparison of two intact course groups taught by the same ins
 - [GenAI-assisted education produces significantly higher higher-order thinking abilities than non-GenAI approaches (g = 0.72)](genai-higher-order-thinking-g072.md) — a broader claim this one bears on
 - [Students' main AI challenges are content reliability and depth, and most expect AI to serve as tutor, creative partner, and critical thinking partner rather than mere content generator](student-critical-ai-role-expectations.md) — related
 - [Among pre-service teachers in a study of generative-AI-assisted teaching, creative thinking is significantly positively associated with problem-solving ability](gai-creative-thinking-predicts-problem-solving.md) — related
-- [A 14-week technology-enhanced educational model significantly improved digital competence across all dimensions (η2 = 0.46) among Kazakhstani master's students, with the strongest development in content creation and problem-solving](quasi-experimental-dc-gains-eta2-046.md) — related
+- [Kazakhstani master's students' self-reported digital competence rose across all dimensions (η2 = 0.46) after a 14-week technology-enhanced educational model, most in content creation and problem-solving](quasi-experimental-dc-gains-eta2-046.md) — related

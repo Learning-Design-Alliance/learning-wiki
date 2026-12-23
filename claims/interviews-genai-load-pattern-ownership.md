@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Ziyang Huang 2026: no comparison group; the intervention came bundled with another change (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q1 i?` Lecturers and students reported that GenAI reduced time on task execution and improved concept-development efficiency, after an initial adaptation phase that temporarily increased cognitive load. [→ Ziyang Huang 2026](#ziyang-huang-2026)

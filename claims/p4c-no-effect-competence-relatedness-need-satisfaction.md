@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Malboeuf-Hurtubise 2021: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i?` The P4C intervention did not significantly change competence, relatedness, or total basic psychological need satisfaction relative to wait-list control. [→ Malboeuf-Hurtubise 2021](#malboeuf-hurtubise-2021)
@@ -57,3 +58,4 @@ In the randomized cluster trial, ANCOVAs controlling for baseline scores found "
 - [The P4C intervention showed no significant effect on depression in a non-clinical elementary sample](p4c-no-effect-depression-nonclinical-sample.md) — related
 - [Competence need satisfaction is the strongest psychological-need predictor of students' self-determined motivation types](competence-strongest-need-predictor-student-motivation.md) — related
 - [Competence is the strongest independent psychological predictor of AI literacy performance, followed by autonomy; relatedness has no significant independent effect](competence-strongest-predictor-relatedness-null.md) — related
+- [At one-month follow-up, nominally significant unadjusted within-group increases in relatedness and overall basic psychological need satisfaction in the intervention group](psychoeducational-program-followup-needs-increases.md) — related

@@ -75,6 +75,8 @@ The article recommends that institutions delivering remote education mix asynchr
 - [Combine asynchronous individual sessions with synchronous facilitated group sessions, with human support available on demand, in online competency programs](combine-async-sync-human-support-online-programs.md)
 - [Post-pandemic teaching recommendations: recorded videos, online flexibility for part-time students, weighted continuous assessment, and small interactive face-to-face classes](post-pandemic-teaching-recommendations-statistics.md)
 - [Use interactive online tools (interactive video lectures, virtual laboratories, AR/VR, chatbots, forums, online conferences) to provide education access in remote regions](interactive-tools-strategy-remote-access.md)
+- [Add synchronous sessions or discussion forums to microlearning implementations to compensate for limited interaction](add-synchronous-sessions-or-forums-to-microlearning.md)
+- [Use synchronous flipped-classroom delivery for teaching sensitive, value-laden counseling topics such as sexual health during pregnancy](flipped-classroom-sensitive-counseling-strategy.md)
 
 ## Examples
 -

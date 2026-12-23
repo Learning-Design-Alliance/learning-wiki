@@ -24,7 +24,7 @@ The QTC is a 16-item online Likert-type questionnaire developed and validated by
 
 ### Claims
 - [First-year students' self-perceived development of transversal competences associated with entrepreneurship rose from pre-test to post-test after working with the POL methodology, in one single-group pre-post study with no comparison group](../claims/pol-increases-transversal-entrepreneurial-competences.md) [+M]
-- [A year of curricular individual mentoring significantly improved first-year students' intrapersonal competences from pre-test to post-test](../claims/ufv-mentoring-improved-intrapersonal-competences-prepost.md) [+M]
+- [First-year students' self-reported intrapersonal competences rose significantly from pre-test to post-test over a year of curricular individual mentoring](../claims/ufv-mentoring-improved-intrapersonal-competences-prepost.md) [+M]
 
 ## Related Products and Programmes
 -

@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Jeon Jaehee 2021: groups were assigned but students were analysed as independent · Jeon Jaehee 2021 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q2 i?` The PBL group's mean final test score (22.85 ± 3.74) was significantly higher than the SDL group's (20.94 ± 3.39; t = 2.746, p = 0.007). [→ Jeon Jaehee 2021](#jeon-jaehee-2021)

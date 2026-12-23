@@ -64,4 +64,4 @@ Estimated marginal means for life skills from the same ANOVA, plotted in Figure 
 
 
 ## Related Claims
-- [A five-day camp intervention produced a significant Time × Group interaction, with camp participants improving more than controls in life skills and subjective wellbeing](camp-time-group-interaction-life-skills-wellbeing.md) — possibly the same claim (merge candidate)
+- [After a five-day camp, participants' self-reported life skills and subjective wellbeing rose more than those of controls (significant Time × Group interaction)](camp-time-group-interaction-life-skills-wellbeing.md) — possibly the same claim (merge candidate)

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Service-learning is associated with teamwork gains in the experimental group only, while leadership improves in both groups and civic-social competences show no between-group differences at posttest
-description: Service-learning is associated with teamwork gains in the experimental group only, while leadership improves in both groups and civic-social competences show no between-group differences at posttest
+title: "Self-reported teamwork rose only among service-learning students, while self-reported leadership rose in both groups and civic-social competences show no between-group differences at posttest"
+description: "Self-reported teamwork rose only among service-learning students, while self-reported leadership rose in both groups and civic-social competences show no between-group differences at posttest"
 id: sl-teamwork-gain-eg-only-leadership-both-groups
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-10
 evidence_strength: mixed
 newest_evidence: 2021
-source_checked: 2026-12-22
 sources:
   - id: santos-rego-ma-2021
     title: Santos Rego MA 2021
@@ -31,15 +30,15 @@ sources:
     rigour: 2
 ---
 
-# Service-learning is associated with teamwork gains in the experimental group only, while leadership improves in both groups and civic-social competences show no between-group differences at posttest
+# Self-reported teamwork rose only among service-learning students, while self-reported leadership rose in both groups and civic-social competences show no between-group differences at posttest
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 3 causal `r1`–`r2` · `q1`–`q2`
-> **Currency** · newest study 2021 · checked against its sources 2026-12-22 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` All students increased their leadership scores, but only the SL participants significantly improved their teamwork skills and relationship with others. [→ Santos Rego MA 2021](#santos-rego-ma-2021)
-`q1 i?` The authors interpret that the leadership improvement cannot be associated with participation in SL projects because both groups increased their scores. [→ Santos Rego MA 2021 (2)](#santos-rego-ma-2021-2)
+`q2 i?` All students increased their leadership scores, but only the SL participants significantly improved their teamwork skills and relationship with others (self-reported). [→ Santos Rego MA 2021](#santos-rego-ma-2021)
+`q1 i?` The authors interpret that the leadership improvement cannot be associated with participation in SL projects because both groups increased their scores (self-reported). [→ Santos Rego MA 2021 (2)](#santos-rego-ma-2021-2)
 `q2 i?` No significant differences between the SL and control groups were found on the civic and social competence scale at the end of the projects. [→ Santos Rego MA 2021 (3)](#santos-rego-ma-2021-3)
 
 ## Evidence

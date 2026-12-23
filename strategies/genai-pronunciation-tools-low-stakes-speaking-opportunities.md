@@ -45,6 +45,7 @@ The authors recommend that, in contexts where corrective pronunciation feedback 
 
 - [Incorporating Self-Testing](incorporating_methods_for_self-testing.md)
 - [Reduce anxiety and build self-confidence in older language learners](reduce-anxiety-build-confidence-older-learners.md)
+- [Integrate text-to-speech tools into EFL instruction to give learners repeated native-like pronunciation models beyond teacher contact time](integrate-tts-tools-efl-reading-practice.md)
 
 ## Examples
 -

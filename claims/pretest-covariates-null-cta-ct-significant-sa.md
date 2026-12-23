@@ -69,3 +69,4 @@ Secondary test in the same analysis: "the effect of the initial SA on the SA pos
 - [Nurses practicing with PjBFL media achieved higher spiritual attitudes than those practicing with conventional online media](pjbf-media-higher-sa-than-conventional.md) — related
 - [In a one-class trial, posttest CTA, CT, and SA scores were higher than pretest scores after use of the PjBFL media](pjbf-one-class-trial-pretest-posttest-gains.md) — related
 - [Students with moderate initial CT levels show substantially greater self-efficacy gains than high-CT and low-CT peers, an 'Optimal Development Zone' effect](optimal-development-zone-ct-gains.md) — related
+- [Pre-test scores significantly predict post-test achievement, underscoring the need to tailor instruction to initial knowledge levels](pre-test-covariate-predicts-achievement.md) — related

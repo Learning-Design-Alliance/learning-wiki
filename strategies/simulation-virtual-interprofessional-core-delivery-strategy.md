@@ -62,6 +62,7 @@ The review's synthesis found that "Educational programs incorporating realistic 
 - [Build disaster nursing preparedness through a national competency framework, mandatory disaster modules, scenario-based simulation and leadership development](national-disaster-nursing-competency-framework-strategy.md)
 - [Adopt tabletop and virtual formats, and interprofessional participation, to address resource burden and the absence of IPE in on-call simulation](tabletop-and-ipe-innovation-for-on-call-simulation.md)
 - [Integrate immersive VR simulation with OSCE-based evaluation into emergency-medicine curricula for mass casualty preparedness](vr-with-osce-integration-strategy.md)
+- [Run brief low-cost gamified tabletop MCI sessions with structured debriefing, limiting group size to 10–15 and considering role rotation](low-cost-tabletop-mci-session-strategy.md)
 
 ## Examples
 -

@@ -48,3 +48,4 @@ Chi-square analysis of the anonymous satisfaction survey completed after all cla
 - [Experimental-group residents report significantly higher satisfaction than control-group residents across the seven measured teaching dimensions](boppps-flipped-higher-teaching-satisfaction.md) — related
 - [Satisfaction differed significantly between SPOC&TBL and conventionally taught students on five of seven survey dimensions](spoc-tbl-higher-satisfaction-five-dimensions.md) — related
 - [SPOC+PBL students reported higher satisfaction with teaching than LBL students across interest, participation, collaboration, interaction and clinical thinking dimensions](spoc-pbl-higher-teaching-satisfaction.md) — related
+- [Students in the SPOC+TBL group report higher satisfaction with teaching than lecture-based students](spoc-tbl-higher-student-satisfaction.md) — related

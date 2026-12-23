@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2022 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Kramer 2022: no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q1 i?` A theme among 31 of 35 interviewed teachers was that reassessment for full credit led directly to better mathematics learning, for struggling and higher-ability students alike. [→ Kramer 2022](#kramer-2022)

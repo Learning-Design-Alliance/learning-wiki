@@ -80,3 +80,4 @@ In the final complete mediation SEM model (Figure 6), the included language and 
 - [Kindergarten working memory is indirectly related to Grade 2 writing fluency and quality via Grade 1 spelling, while attentional control shows no direct or indirect relation](working-memory-indirect-via-spelling-attentional-control-null.md) — related
 - Oral language skills indicatively support writing in younger pupils and struggling writers, with oral language influence on writing partly mediated through reading — related
 - [The D-Casting module test score completely mediates the effect of instructing method on physical cast scores](d-casting-test-score-completes-mediation-skill-transfer.md) — related
+- [The Sentences curriculum showed no effects on handwriting fluency or discourse-level composing outcomes](sentences-no-effects-handwriting-composing.md) — related

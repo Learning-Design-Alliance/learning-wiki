@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Ironsi CS and Bostanci HB 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i?` Over the eight-week quasi-experiment, the experimental group's mean reading comprehension increase was about +6.0 points versus about +3.0 points in the control group. [→ Ironsi CS and Bostanci HB 2026](#ironsi-cs-and-bostanci-hb-2026)

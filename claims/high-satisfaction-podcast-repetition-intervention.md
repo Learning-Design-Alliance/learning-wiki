@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Pawarisa Abu Rmelah & Pornchai Pornwiriyakit 2023: no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Second-year English for International Communication students expressed high overall satisfaction with the intervention, with an average satisfaction score of 4.50. [→ Pawarisa Abu Rmelah & Pornchai Pornwiriyakit 2023](#pawarisa-abu-rmelah-pornchai-pornwiriyakit-2023)

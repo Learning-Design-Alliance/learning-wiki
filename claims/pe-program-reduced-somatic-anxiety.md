@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Kliziene Irina 2021: the intervention came bundled with another change (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q3 i?` First Grade experimental-group somatic anxiety decreased significantly from pre-test to post-test (F = 4.785, p < 0.05). [→ Kliziene Irina 2021](#kliziene-irina-2021)
@@ -69,3 +70,4 @@ Second Grade arm of the same study: experimental somatic anxiety decreased from 
 - [An eight-month physical education program produced a statistically significant physical activity difference between experimental and control groups of primary school children](pe-program-increased-primary-pa.md) — related
 - [The interdisciplinary dance program significantly reduces somatic anxiety in 8th-grade students](interdisciplinary-dance-reduces-somatic-anxiety.md) — related
 - [Second Grade children showed higher average MET physical activity than First Grade children in the experimental group at pre-test and post-test](second-graders-higher-average-met.md) — related
+- [The experimental group showed significantly lower post-intervention somatic anxiety than controls, but with the smallest effect of the nine outcomes (partial η2 = 0.051)](pst-somatic-anxiety-small-effect.md) — related

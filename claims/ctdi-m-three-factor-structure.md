@@ -50,3 +50,4 @@ Exploratory factor analysis (principal component analysis with varimax rotation)
 - [Medical students score higher than nursing students on open-mindedness and systematicity/analyticity](medical-higher-than-nursing-open-mindedness-systematicity.md) — related
 - [Factor analysis of GLBCC implementation identified four factors from ten retained variables](glbcc-four-implementation-factors.md) — related
 - [Factor analysis identified three distinct change patterns due to P.A.C.E. training, together explaining 79.8% of the variation](three-change-patterns-factor-analysis-pace.md) — related
+- [Baseline CTDI-CV total score and five subscales were negatively correlated with CTDI-CV score changes from pre-test to post-test after AIT, in one group with no comparison group, while profession, gender, and open-mindedness showed no correlation.](baseline-ctdi-subscales-negatively-correlated-ait-gains.md) — related

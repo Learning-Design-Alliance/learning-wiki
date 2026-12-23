@@ -13,7 +13,7 @@ generated:
 # Concrete Modeling
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 28 claims (17 for, 8 mixed, 3 against) · 20 studies (10 causal, 4 review, 3 design, 2 quant-synthesis, 1 qualitative), `q1`–`q4` · 3 of 20 report an effect size · 28 claims rest on one study
+> **Evidence** · 30 claims (19 for, 8 mixed, 3 against) · 21 studies (11 causal, 4 review, 3 design, 2 quant-synthesis, 1 qualitative), `q1`–`q4` · 4 of 21 report an effect size · 30 claims rest on one study
 
 ## Description
 Concrete modeling is the element in which physical or tangible representations are used to make abstract relationships visible.
@@ -53,6 +53,8 @@ Concrete modeling is the element in which physical or tangible representations a
 - [The Lego® simulation significantly increased situational interest-feeling (enjoyment) relative to the control condition, with a medium effect size](../claims/lego-simulation-increased-si-feeling.md) [~W] — attached 2026-12-02 from Michiel Dam; Koen Ottenhof; Carla Van Boxtel; Fred Janssen (2019), which proposed "Lego® concrete dynamic model simulation of cellular respiration embedded in a sediment battery context".
 - [Students who worked with the physical balance model more often used the model's representation or advanced algebraic strategies than students who worked with the pictorial model](../claims/physical-balance-model-more-model-use-and-advanced-strategies.md) [+W] — attached 2026-12-04 from Mara Otten et al. (2020), which proposed "Physical hanging mobile as a dynamic balance model for linear equations"; tests this page's relationship.
 - [Tangible user interfaces' physical manipulatives enhance passage between physical and virtual representations, providing a transition between stages in the reasoning process](../claims/tui-manipulatives-physical-virtual-representation-passage.md) [+W] — attached 2026-12-22 from Istenic Starcic et al. (2015), which proposed "Tangible user interface with physical manipulatives on a shared tabletop device".
+- [Model-group students were significantly more likely to correctly identify phage structural components (protein shell + DNA core) than non-model students](../claims/q3-structural-component-identification-model-advantage.md) [+M] — attached 2026-12-23 from Xu Lele et al. (2026), which proposed "Disassemblable 3D-printed bacteriophage T4 model kit with E. coli host cell and DNA double-helix reference models"; tests this page's relationship.
+- [Hands-on 3D model instruction significantly increased situational affective outcomes — lesson enjoyment, model construction interest, perceived mastery, perceived utility, and modeling skill need — relative to conventional instruction](../claims/affective-gains-3d-phage-model.md) [+M] — attached 2026-12-23 from Xu Lele et al. (2026), which proposed "Disassemblable 3D-printed bacteriophage T4 model kit with E. coli host cell and DNA double-helix reference models".
 
 ## Related Elements
 - [Conceptual Overviews](conceptual-overviews.md)

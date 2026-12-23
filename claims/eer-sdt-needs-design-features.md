@@ -71,3 +71,4 @@ The review synthesizes how Abdul Rahim et al. (2022) and Cantwell et al. (2022) 
 - [HCI researchers sometimes employ SDT-related design features by association, without measures verifying that the features support the intended construct](sdt-features-by-association-without-measures.md) — related
 - [Autonomy support, interactivity, and competition each positively influenced psychological ownership in gamified ESG courses](esg-gamification-affordances-foster-ownership.md) — related
 - [Gamified VR environments enhance extrinsic motivation while AR fosters intrinsic and socially supported motivation in ESL learners](gamified-vr-extrinsic-ar-intrinsic-motivation-esl.md) — related
+- [Students and teacher reported that Gen-AI integrated reading supported autonomy, competence, and relatedness needs underlying intrinsic motivation](gen-ai-reading-sdt-needs-mechanisms.md) — related

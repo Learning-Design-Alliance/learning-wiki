@@ -45,3 +45,4 @@ Mixed-design repeated measures ANCOVAs on the same quasi-experiment. The quote r
 ## Related Claims
 - [In a flipped EFL course, ASR-assisted pre-class oral practice led the experimental group to significantly outscore the control group on all three lexical diversity metrics (G-index, vocd-D, MTLD) at post-intervention](asr-flipped-lexical-diversity-between-groups.md) — related
 - [The contrasting pattern of significant speed fluency growth without lexical accuracy improvement lends some support to Skehan's Trade-off Hypothesis in ASR-enhanced task-based language learning](asr-tradeoff-hypothesis-support.md) — related
+- [Supplementary practice with a speech-based chatbot was associated with significantly greater pretest-to-posttest gains in lexical complexity (MTLD, HD-D, and lexical density) than classroom instruction alone in beginner Arabic L2 learners](chatbot-supplementary-practice-lexical-complexity-gains.md) — related

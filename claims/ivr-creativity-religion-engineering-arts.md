@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Melese Astatke 2025: groups were assigned but students were analysed as independent · Melese Astatke 2025 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i?` The IVR group scored significantly higher than the desktop VR group on the religion creativity dimension (t = 2.75, p < 0.05; means 2.60 vs 2.10). [→ Melese Astatke 2025](#melese-astatke-2025)

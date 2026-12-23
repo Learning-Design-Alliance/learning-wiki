@@ -47,6 +47,7 @@ The article recommends a safer educational workflow: rather than treating chatbo
 - [Embed verification routines and cognitive forcing functions into AI-supported learning tasks](verification-routines-cognitive-forcing-ai-tasks.md)
 - [Embed AI in guided accept/reject/justify workflows, teach digital critical thinking explicitly, and integrate institutional authorship standards](embed-ai-guided-workflows-explicit-dct-instruction.md)
 - [Verify LLM outputs against primary sources, cross-check models against each other, prompt for reasoning, and start a new chat when errors persist](llm-research-verification-practices-strategy.md)
+- [Practical recommendations for integrating Gen-AI into primary science reading](gen-ai-science-reading-integration-recommendations.md)
 
 ## Examples
 -

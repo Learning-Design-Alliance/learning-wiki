@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q3` · `i2` medium
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Wu XE and Ko J 2024: groups were assigned but students were analysed as independent · Wu XE and Ko J 2024 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i2` Children's conservation task performance improved significantly from pre-test to post-test, with medium effect sizes (d = −0.52). [→ Wu XE and Ko J 2024](#wu-xe-and-ko-j-2024)

@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Coggins JV 2023: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` Combined grades gained approximately nine months of reading comprehension grade-equivalent growth under Readable English versus three months in typical practice. [→ Coggins JV 2023](#coggins-jv-2023)

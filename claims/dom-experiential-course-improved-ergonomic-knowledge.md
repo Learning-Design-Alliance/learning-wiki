@@ -72,3 +72,4 @@ Same paired pretest-posttest study; the multiple-choice posture-identification i
 - [Third-year dental students have good baseline knowledge of dental ergonomics before any teaching, with no difference between groups](baseline-ergonomics-knowledge-72-percent.md) — related
 - [Third-year dental students' implementation of ergonomic knowledge into practice is poor despite good theoretical learning outcomes](poor-implementation-ergonomics-practice.md) — related
 - [Dental students' knowledge of their assigned controversial topics rose from pre-test to post-test in a single-group study without a control group](debate-increased-dental-students-topic-knowledge.md) — related
+- [The gamified training group shows generally lower task times and higher CADEP ergonomic scores than the control group](training-group-lower-time-higher-cadep.md) — related

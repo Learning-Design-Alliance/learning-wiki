@@ -89,3 +89,4 @@ Pedagogical experiment at the Technical University in Zvolen (2009/10) with four
 - [The storybook group's post-test descriptive statistics outperformed the control group's, with a higher mean and lower variability](storybook-group-descriptives-outperformed-control.md) — related
 - [The experimental and existing classes had similar pretest means, but the experimental-class posttest mean was higher (81 vs 72.55)](cel-badis-posttest-mean-advantage-similar-pretests.md) — related
 - [The pass rate (score ≥ 60) was significantly higher in the MOOC-based flipped classroom group than in the lecture-based group](mooc-flipped-higher-pass-rate.md) — related
+- [The experimental group started with a lower pre-test mean but achieved a higher post-test mean than the control group](smrpg-pre-post-descriptives-law-groups.md) — related

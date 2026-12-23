@@ -77,3 +77,4 @@ Descriptive statistical analysis of the pilot's 5-point Likert questionnaire (1 
 - [A seven-participant pilot evaluation of a MITE-designed metaverse environment reports positive usability, educational effectiveness and multi-user experience](mite-pilot-seven-participants-positive-feedback.md) — related
 - [Students rated the MCQ-generation activity positively, with about 87% reporting enhanced understanding of dental materials concepts](student-mcq-generation-positive-feedback.md) — related
 - [The intervention was positively received, with 65.7% of responding students rating the game five out of five](tuberculosis-alert-high-satisfaction.md) — related
+- [Students reported high technological usability, engagement, knowledge retention, and reduced calculation-related stress after the intervention](perceived-usability-engagement-stress-reduction.md) — related

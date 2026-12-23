@@ -50,3 +50,4 @@ Bias-corrected bootstrapping with 5,000 resamples on the SEM of 358 supervisors.
 - [The structural model accounts for 65.8% of variance in professional commitment](model-explained-variance-commitment-65-8.md) — related
 - [Psychological capital is positively associated with psychological empowerment and professional competence among educational supervisors](psycap-associated-with-empowerment-and-competence-supervisors.md) — related
 - [The sequential pathway from psychological capital through empowerment then competence to commitment was not significant](serial-pathway-empowerment-competence-null.md) — reports the opposite
+- [Psychological empowerment showed a significant statistical indirect association between the reform and learning outcomes, with meaning and autonomy as the core contributing dimensions](psychological-empowerment-indirect-association-meaning-autonomy.md) — related

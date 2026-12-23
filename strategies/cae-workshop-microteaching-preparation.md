@@ -51,6 +51,7 @@ Both faculty instructors attended NASA Center for Astronomy Education two-day wo
 - [Operationalize the faculty standards through structured professional learning pathways with modules, microcredentials, and peer review](professional-learning-pathways-standards-operationalization.md)
 - [Three-hour paired-development Python workshop introducing the rubric through peer review and pair-programming sprints](pair-programming-python-workshop-fizzbuzz-sprints.md)
 - [Sequence professional development for lecturing faculty: show active classrooms and establish that pedagogy choice exists before offering training](address-powerlessness-before-pd-sequence.md)
+- [Instructor workshop plus research-team-supported module redesign to implement culturally responsive differentiated LMS courses](cr-ddl-instructor-workshop-module-redesign.md)
 
 ## Examples
 -

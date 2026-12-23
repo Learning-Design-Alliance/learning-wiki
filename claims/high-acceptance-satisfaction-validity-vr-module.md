@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Jongwat Cheewakul 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` Experts (n=3) rated the module's learning-media appropriateness at a mean of 4.70 (SD 0.38), the knowledge test's I-CVI and S-CVI were 1.00, and students reported high TAM acceptance (4.80, SD 0.23) and satisfaction (4.87, SD 0.29). [→ Jongwat Cheewakul 2026](#jongwat-cheewakul-2026)
@@ -50,3 +51,4 @@ Descriptive expert and student ratings in the RCT: 3 experts evaluated media app
 - [Experts rated the OTIL Model as appropriate and satisfactory (overall mean 4.92)](otil-model-expert-evaluation-appropriate-satisfactory.md) — related
 - [Students rated the case-based VR simulation highly acceptable: 95% affirmed it simulated real-patient scenarios, and all 40 reported making real-life doctor decisions and finding it interesting and useful](vr-pelvic-trauma-student-acceptability-ratings.md) — related
 - [A VR module and conventional document-based instruction produced no statistically significant difference in declarative knowledge gain for CECT brain imaging (test × group interaction not significant)](vr-vs-document-no-knowledge-gain-difference-cect.md) — related
+- [Learner satisfaction with VR teaching media on the human body organ system is at a high level](vr-media-high-satisfaction-fifth-grade.md) — related

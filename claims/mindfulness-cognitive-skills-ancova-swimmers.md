@@ -64,5 +64,6 @@ Within-group paired comparisons reported as supplementary descriptive analyses i
 
 
 ## Related Claims
-- [A three-week pre-swim mindfulness program produced larger pre-to-post gains in basic and psychosomatic mental skills than standard training in youth swimmers](mindfulness-gains-basic-psychosomatic-skills-swimmers.md) — related
+- [A three-week pre-swim mindfulness program was followed by larger gains in self-reported basic and psychosomatic mental skills than standard training in youth swimmers](mindfulness-gains-basic-psychosomatic-skills-swimmers.md) — related
 - [A three-week mindfulness intervention did not produce between-group differences in 400-m freestyle swim time or mean velocity in youth swimmers](mindfulness-no-short-term-400m-performance-gain.md) — related
+- [After baseline adjustment, only mindfulness and common humanity remained significantly higher in the experimental group; self-kindness, self-judgment, isolation, and over-identification did not differ](ancova-adjusted-self-compassion-partial-nulls.md) — related

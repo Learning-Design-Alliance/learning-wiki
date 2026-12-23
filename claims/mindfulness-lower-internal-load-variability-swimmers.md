@@ -64,5 +64,6 @@ Variability was computed as coefficients of variation (CV%) with 95% CIs for the
 
 
 ## Related Claims
-- [A three-week pre-swim mindfulness program produced larger pre-to-post gains in basic and psychosomatic mental skills than standard training in youth swimmers](mindfulness-gains-basic-psychosomatic-skills-swimmers.md) — related
+- [A three-week pre-swim mindfulness program was followed by larger gains in self-reported basic and psychosomatic mental skills than standard training in youth swimmers](mindfulness-gains-basic-psychosomatic-skills-swimmers.md) — related
 - [A three-week mindfulness intervention did not produce between-group differences in 400-m freestyle swim time or mean velocity in youth swimmers](mindfulness-no-short-term-400m-performance-gain.md) — related
+- [Ratings of perceived exertion showed no significant main effects of time, group, or time × group across the intervention](rpe-no-significant-effects.md) — related

@@ -51,3 +51,4 @@ Pre-post analysis in the traditionally taught control group (n = 55) showed sign
 - [Service-learning does not produce statistically significant changes in PETE students' academic self-efficacy](sl-academic-self-efficacy-no-significant-change.md) — related
 - [Service-learning produces a small but statistically significant global improvement in PETE students' Effective Personality](sl-global-ep-improvement.md) — related
 - [Significant social entrepreneurship competency gains from pre-test to post-test in both intervention groups of PETE students, in a pre-post study without a comparison group](sl-sec-significant-prepost-gains-both-groups.md) — related
+- [Several indicator changes appeared in both the experimental and control groups, and no between-group comparison of change was performed, so the variations cannot be attributed to the mediation activity](shared-control-group-changes-prevent-attribution.md) — related

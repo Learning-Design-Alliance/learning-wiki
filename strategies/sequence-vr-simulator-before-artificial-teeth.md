@@ -65,6 +65,7 @@ The article's central design recommendation is to place VR haptic simulator sess
 - [Intensify preclinical training, add early clinical exposure, and use simulation (problem-based learning, high-fidelity and virtual reality simulators) to prepare students for endodontic emergencies](preclinical-intensification-early-exposure-simulation-endodontic-emergencies.md)
 - [Combine VR training with hands-on haptic skills training in hybrid BLS lessons](hybrid-vr-haptic-bls-lesson-strategy.md)
 - [Sequence haptic-disabled virtual simulation practice before haptic-enabled practice for novice-to-advanced dental learners](haptic-disabled-before-enabled-sequencing.md)
+- [Use VR as a procedural practice environment combined with lecture instruction and follow-up written reinforcement tasks](vr-as-complement-blended-fidic-sequence.md)
 
 ## Examples
 -

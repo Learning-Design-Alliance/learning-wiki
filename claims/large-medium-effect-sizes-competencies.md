@@ -45,5 +45,5 @@ Effect-size interpretation reported in the Results of the same 135-student pre-p
 
 
 ## Related Claims
-- [A supervised simulated-patient accompaniment program produced statistically significant pre-post improvements in nine of ten evaluated competencies among third-year psychology students](supervised-simulated-patient-program-improved-nine-competencies.md) — possibly the same claim (merge candidate)
+- [Third-year psychology students' self-reports improved significantly on nine of ten competencies from before to after a supervised simulated-patient accompaniment program](supervised-simulated-patient-program-improved-nine-competencies.md) — possibly the same claim (merge candidate)
 - [Normalized gains were highest in the PBL-with-simulation group (56% problem-solving, 68% creative thinking) and lowest in the conventional group](pbl-simulation-highest-n-gain-improvement.md) — related

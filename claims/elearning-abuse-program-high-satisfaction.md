@@ -65,3 +65,4 @@ Post-program satisfaction questionnaire (N = 71, five-point scale) covering desi
 - [85% of experimental-group students expressed overall satisfaction with the AI-integrated platform's learning experience](85-percent-satisfaction-ai-platform.md) — related
 - [Participants evaluated the Microsim pre-course programme favourably, with 79% willing to recommend it to colleagues](microsim-favourable-user-evaluation.md) — related
 - [Participants rate the AR childbirth simulator favorably on usability and educational value](positive-perception-ar-birth-simulator.md) — related
+- [Course satisfaction was high in both groups with no significant between-group differences, and 71.67% of students said blended teaching most helped knowledge integration and clinical transformation](high-satisfaction-knowledge-integration.md) — related

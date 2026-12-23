@@ -48,3 +48,4 @@ Pre/post survey of 35 anesthesia residents across three ALS-Op PBL courses, chi-
 - [Self-rated confidence did not change from pre-test to post-test for impossible intubation, impossible oxygenation, or awake intubation after PBL, in one single-group pre-post study](pbl-no-gain-airway-high-experience-topics.md) — related
 - [In a single-group pre-post study, learner self-reported confidence in managing coma and status epilepticus rose from pre-test to post-test after multidisciplinary simulation sessions](simulation-raises-coma-se-confidence.md) — related
 - [Self-perceived confidence improved significantly across all ten surveyed pediatric CPR and interprofessional collaboration items (p < 0.001 each)](ipstar-confidence-gains.md) — related
+- [Self-rated CVC competence increased across all 8 domains after technology-enhanced multimodal training (within-resident, uncontrolled)](self-rated-cvc-competence-increased-multimodal-training.md) — related

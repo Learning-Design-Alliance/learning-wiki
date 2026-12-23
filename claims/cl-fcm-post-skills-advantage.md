@@ -24,6 +24,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2025 · checked against its sources 2026-12-12 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Zhu Q 2025: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i?` After the intervention, the FCM group scored significantly higher on musical element skills than the traditional classroom group (t (58) = –3.11, p < .01). [→ Zhu Q 2025](#zhu-q-2025)

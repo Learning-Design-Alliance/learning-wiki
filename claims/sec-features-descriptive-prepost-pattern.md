@@ -66,4 +66,4 @@ The article reports that "Creativity showed the same result for both measurement
 ## Related Claims
 - [Service-learning significantly improved the SECS features ability to take risks and ability to learn and evolve](sl-improves-risk-taking-learn-evolve-features.md) — related
 - [Category-level pre-test to post-test SEC gains were significant only in EGI, which also recorded superior post-test results in all three categories and 16 of 17 features](sl-sec-category-gains-significant-only-egi.md) — related
-- [In one uncontrolled one-group pre-test/post-test study, pre-service teachers' social entrepreneurship competence overall and in all three feature categories was significantly higher at post-test than at pre-test after a physical education service-learning programme](sl-programme-improves-sec-pst.md) — related
+- [In one uncontrolled one-group pre-test/post-test study, pre-service teachers' self-reported social entrepreneurship competence, overall and in all three feature categories, was significantly higher after a physical education service-learning programme](sl-programme-improves-sec-pst.md) — related

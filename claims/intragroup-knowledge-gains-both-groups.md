@@ -51,3 +51,4 @@ Repeated-measures ANOVA on knowledge test scores (N = 71) reported in Table 2; B
 - [Technology-supported teaching produced higher learning retention four months later, while control-group retention fell below its pre-test level](technology-supported-teaching-higher-retention-four-months.md) — related
 - [Within the experimental group, involvement rose from pre-test through post-test and was retained four weeks later](mosaic-involvement-gains-retained-four-weeks.md) — related
 - [Patient interaction scores increased significantly within both the hybrid simulation and control groups after training (p < 0.001 for both)](patient-interaction-improved-within-both-groups.md) — related
+- [Skill scores increased significantly only in the simulation group, while knowledge increased in both groups](within-group-skill-gain-simulation-only.md) — related

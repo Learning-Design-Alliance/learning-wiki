@@ -58,6 +58,7 @@ A concrete implementable recipe drawn from what students themselves requested an
 - [Deepening Prompt v1.0: a five-component Socratic tutoring prompt structure for evaluating AI tutors](deepening-prompt-v1-socratic-components.md)
 - [Encouraging learners to generate self-explanations](encouraging-self-explanations-instruction.md)
 - [Author hint messages that tell the same information the scaffolding questions ask](tell-hints-matched-to-scaffold-questions.md)
+- [Configure a course-specific AI learning agent as a Socratic scaffold that withholds direct answers and adjusts support across instructional stages](ai-agent-socratic-scaffold-configuration-strategy.md)
 
 ## Examples
 -

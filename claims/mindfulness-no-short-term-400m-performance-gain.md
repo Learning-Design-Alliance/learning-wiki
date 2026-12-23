@@ -64,6 +64,6 @@ Same ANOVA model: significant main effects of time for both performance variable
 
 
 ## Related Claims
-- [A three-week pre-swim mindfulness program produced larger pre-to-post gains in basic and psychosomatic mental skills than standard training in youth swimmers](mindfulness-gains-basic-psychosomatic-skills-swimmers.md) — related
+- [A three-week pre-swim mindfulness program was followed by larger gains in self-reported basic and psychosomatic mental skills than standard training in youth swimmers](mindfulness-gains-basic-psychosomatic-skills-swimmers.md) — related
 - [The mindfulness group showed higher mean HRpeak and RPE across training sessions but markedly lower intra-subject and inter-session variability than controls](mindfulness-lower-internal-load-variability-swimmers.md) — related
 - [Cognitive mental skills improved more in the mindfulness group than controls after baseline-adjusted analysis, but controls also improved substantially](mindfulness-cognitive-skills-ancova-swimmers.md) — related

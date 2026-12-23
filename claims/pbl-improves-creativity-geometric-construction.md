@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A 15-week PBL geometry course significantly improved creativity skills compared with traditional instruction
-description: A 15-week PBL geometry course significantly improved creativity skills compared with traditional instruction
+title: "Students in a 15-week PBL geometry course rated their creativity gains significantly higher than students given traditional instruction"
+description: "Students in a 15-week PBL geometry course rated their creativity gains significantly higher than students given traditional instruction"
 id: pbl-improves-creativity-geometric-construction
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 1
 ---
 
-# A 15-week PBL geometry course significantly improved creativity skills compared with traditional instruction
+# Students in a 15-week PBL geometry course rated their creativity gains significantly higher than students given traditional instruction
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -43,11 +43,11 @@ Quasi-experimental t-test comparison after the 15-week intervention; the control
 
 
 ## Related Claims
-- [A 15-week PBL geometry course significantly improved problem-solving skills compared with traditional instruction](pbl-improves-problem-solving-geometric-construction.md) — related
+- [Students in a 15-week PBL geometry course rated their problem-solving gains significantly higher than students given traditional instruction](pbl-improves-problem-solving-geometric-construction.md) — related
 - [In an RCT, pharmacy students taught with PBL rated their own problem-solving and self-directed learning significantly higher on a questionnaire than LBL students did](pbl-rct-higher-problem-solving-self-directed-learning.md) — related
 - [In the RCT, PBL students rated their own communication skills and critical thinking significantly higher on a questionnaire than LBL students did](pbl-rct-higher-communication-critical-thinking.md) — related
 - [PBL combined with computer simulation significantly improves students’ problem-solving skills compared with PBL only and conventional instruction](pbl-simulation-improves-problem-solving-physics.md) — related
-- [PBL did not significantly improve critical thinking, logical reasoning, or decision-making skills](pbl-no-significant-gain-critical-thinking-logical-reasoning-decision-making.md) — related
+- [Students' self-rated gains in critical thinking, logical reasoning and decision-making did not differ significantly between PBL and traditional instruction](pbl-no-significant-gain-critical-thinking-logical-reasoning-decision-making.md) — related
 - [Students using GCLA rated their higher-order thinking skills—critical thinking, problem-solving, and creativity—higher than students using traditional ChatGPT](gcla-improves-hots.md) — related
 - [Senior high school students taught with generative AI-supported instruction scored significantly higher on geometric reasoning and proof construction than students taught conventionally](genai-instruction-higher-geometry-proof-scores.md) — related
 - [Both instructional groups improved significantly from pre-test to post-test, with larger gains in the generative AI-supported group](genai-geometry-within-group-gains.md) — related

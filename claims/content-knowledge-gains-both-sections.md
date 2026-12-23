@@ -56,3 +56,4 @@ Mixed-design ANOVA in the two-section quasi-experiment (SCALE-UP n = 34; Traditi
 - [Post-semester self-efficacy, scientist identity, and career commitment rose significantly in both inquiry and pre-inquiry semesters](post-semester-gains-self-efficacy-identity-commitment.md) — related
 - [Students in the Pathways over Time CURE showed large content-knowledge gains (d = 1.85) over the semester.](pathways-over-time-content-knowledge-gain.md) — related
 - [CURE students showed significantly greater Pre-to-Post gains in statistical reasoning on the SRBCI than matched traditional students](cure-srbci-statistical-reasoning-gains.md) — related
+- [The instructional mode × assessment time interaction in the 2×3 mixed-design ANOVA was not statistically significant](vr-traditional-interaction-not-significant-fidic.md) — related

@@ -55,3 +55,4 @@ Randomized controlled study of 69 final-year medical students randomized to HFS 
 - [Nursing student groups whose education included vSim showed larger knowledge gains than the HFS-only group in pediatric asthma care](vsim-groups-larger-knowledge-gains-than-hfs-only-asthma.md) — related
 - [No significant performance differences between the asthma and COPD scenarios, and no within-scenario change across the two encounters](asthma-copd-scenario-null-differences.md) — related
 - [Pre-session MCQ knowledge scores did not differ significantly between the VR and conventional groups](vr360-pre-mcqs-no-difference.md) — related
+- [Both simulation modules significantly improved final-year medical students' MCQ scores from pre-test to post-test](both-modules-improved-mcq-pre-to-post-neck-stabilization.md) — related

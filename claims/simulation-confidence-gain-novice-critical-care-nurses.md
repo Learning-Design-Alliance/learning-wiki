@@ -46,6 +46,6 @@ Within-group paired t-test in the same quasi-experimental study's experimental g
 
 ## Related Claims
 - [No significant between-group differences in rescue knowledge, skills, or confidence between simulation-based and traditional training at post-test](no-posttest-between-group-difference-simulation-vs-traditional.md) — related
-- [Rescue skills rose slightly from pre-test to post-test among novice critical care nurses after OSCE-based simulation training (d = .34), a gain the printed t does not show to be significant](simulation-skills-gain-novice-critical-care-nurses.md) — related
+- [Self-rated rescue skills rose slightly from pre-test to post-test among novice critical care nurses after OSCE-based simulation training (d = .34), a gain the printed t does not show to be significant](simulation-skills-gain-novice-critical-care-nurses.md) — related
 - [Traditional lecture-based training significantly improved rescue confidence only in the control group (d = .33)](traditional-training-confidence-only-gain.md) — related
 - [Rescue knowledge showed no significant change after simulation-based training in the experimental group (d = .15)](rescue-knowledge-no-significant-change-simulation.md) — related

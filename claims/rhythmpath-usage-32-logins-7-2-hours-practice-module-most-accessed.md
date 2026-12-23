@@ -54,3 +54,4 @@ Descriptive usage analytics from server logs in the Application usage and engage
 - [Treatment children sustained high engagement with the app across the 16-week study, averaging 101 minutes and 61 unique activities per week.](abcmouse-english-16-week-engagement.md) — related
 - [Participants engaged with the mobile course mostly outside working hours, suggesting no disruption to service delivery](mlearning-calls-outside-working-hours.md) — related
 - [Participants used the prescription application an average of 4.24 hours over the three-week period](usage-time-prescription-app-4-24-hours.md) — related
+- [Students showed substantial behavioral engagement with PharmaQuest, averaging over 8 hours of app use and 92% level completion](pharmaquest-behavioral-engagement-analytics.md) — related

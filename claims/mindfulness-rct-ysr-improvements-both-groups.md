@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i1`–`i3`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Britton Willoughby B. 2014: groups were assigned but students were analysed as independent · Britton Willoughby B. 2014 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q3 i3` All subjects collapsed across both conditions showed statistically significant decreases on YSR clinical syndrome scales over the 6-week period, with large effect sizes. [→ Britton Willoughby B. 2014](#britton-willoughby-b-2014)

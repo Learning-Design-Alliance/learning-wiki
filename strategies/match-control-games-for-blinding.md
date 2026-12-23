@@ -44,6 +44,7 @@ The article recommends that in game-based cognitive training RCTs, "the control 
 
 - [Design future ADHD cognitive training trials with larger samples, family-environment assessment, multiple symptom reporters and intent-to-treat analyses](future-adhd-training-trial-design.md)
 - [Use an active control condition matched for novelty, enjoyment, and experiential character when testing school-based interventions](matched-novel-experiential-active-control.md)
+- [In future evaluations of peer-interaction programs, pair self-report with blinded observer, teacher, parent and behavioral measures](pair-self-report-with-blinded-observer-measures.md)
 
 ## Examples
 -

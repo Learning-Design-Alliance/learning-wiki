@@ -64,3 +64,4 @@ Randomized controlled trial of 120 residents randomized to modified (n = 60) or 
 - [The essentials of the IO access procedure can be taught to medical students in a four-hour human cadaver course using a modified Walker and Peyton four-step approach](io-access-taught-four-step-cadaver-course.md) — related
 - [Peyton's four-step approach yields significantly higher practical skill scores than conventional instruction for complex spinal manipulation](peyton-four-step-superior-ospe-spinal-manipulation.md) — related
 - [Students taught with the integrated module achieved higher OSCE total scores than control-module students (68.6 vs 59.3, p = 0.001)](integrated-module-higher-osce-scores.md) — related
+- [Metaverse-based training produced significantly higher OSCE clinical competency scores than traditional training across emergency skill stations](metaverse-training-higher-osce-scores-than-traditional.md) — related

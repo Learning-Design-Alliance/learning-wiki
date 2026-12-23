@@ -68,7 +68,7 @@ sources:
 # Educators should act as mediators and facilitators of learning rather than content disseminators
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 58 claims (39 for, 18 mixed, 1 against) · 56 studies (11 qualitative, 11 theoretical, 10 causal, 10 review, 9 quant-synthesis, 3 associational, 2 design), `q1`–`q4` · 6 of 56 report an effect size · 53 claims rest on one study
+> **Evidence** · 59 claims (40 for, 18 mixed, 1 against) · 57 studies (11 causal, 11 qualitative, 11 theoretical, 10 review, 9 quant-synthesis, 3 associational, 2 design), `q1`–`q4` · 7 of 57 report an effect size · 54 claims rest on one study
 
 ## Conditional relationship
 
@@ -196,6 +196,7 @@ Claims and theory pages cited by the earlier page, its folded pages or later lin
 - [Passive dissemination showed no evidence of improving literacy attainment for the subgroup of pupils who have ever been eligible for free school meals](../claims/passive-dissemination-no-impact-everfsm-subgroup.md) [~W] — attached 2026-11-01 from Lord et al. (2017), which proposed "Passive 'push' dissemination of evidence-based materials alone is insufficient to change pupil outcomes; schools need support to navigate, prioritise and apply research information"; tests this page's relationship.
 - [Teacher-mediated learning activity with an animation film produces greater gains in Solar System knowledge than individual viewing alone in first-graders](../claims/teacher-mediated-animation-film-solar-system-gains.md) [+M] — attached 2026-11-01 from Vereș et al. (2020), which proposed "Mediate animated film content through teacher-led discussion and follow-up activities, because children need adult mediation to understand and retain film-presented content"; tests this page's relationship.
 - [Interactive media alone did not increase questioning and opinion expression; verbal interaction still depended on teacher prompting](../claims/sahat-verbal-interaction-teacher-prompting.md) [+W] — attached 2026-12-01 from Sahat Patar Lumban Gaol et al. (2026), which proposed "Orchestrate interactive multimedia as a teacher-led learning activity: functional interactivity must be paired with cognitive-social interactivity"; tests this page's relationship.
+- [Teacher-guided GenAI use yields higher adjusted posttest GenAI literacy than both self-directed GenAI use and traditional instruction](../claims/teacher-guided-genai-higher-literacy.md) [+M] — attached 2026-12-23 from Wang X et al. (2026), which proposed "Embed GenAI use in teacher education within structured teacher guidance rather than as independent exploration"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

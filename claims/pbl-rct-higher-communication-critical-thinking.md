@@ -73,7 +73,7 @@ These four outcomes (problem-solving, self-directed learning, communication skil
 - [Student self-ratings exceeded instructor expectations in four competency domains but fell short in professional knowledge-skills and teamwork](self-ratings-versus-instructor-expectations-gap.md) — related
 - [TBL improves some nursing core competencies (clinical competence, self-leadership, communication, self-directed learning) but effects on problem-solving and critical thinking are mixed across trials](tbl-competency-effects-mixed.md) — related
 - [Reviewed studies yield divergent results on TBL effects for problem solving and critical thinking skills](tbl-problem-solving-critical-thinking-divergent.md) — related
-- [A 15-week PBL geometry course significantly improved creativity skills compared with traditional instruction](pbl-improves-creativity-geometric-construction.md) — related
+- [Students in a 15-week PBL geometry course rated their creativity gains significantly higher than students given traditional instruction](pbl-improves-creativity-geometric-construction.md) — related
 - [In a comparative study, STEM-based instruction outperformed traditional teaching on communication, teamwork, problem-solving, and critical thinking](stem-instruction-outperforms-traditional-soft-skills.md) — related
 - [In a parallel-group comparison, PBL students scored significantly higher than lecture-based learners on problem-solving, self-directed learning, and critical thinking](chen-2024-pbl-outperformed-lecture-pharmacy-scores.md) — related
 - [Exposure to PBL is associated with enhanced clinical reasoning, critical thinking, and problem-solving in pharmacy students](pbl-enhances-clinical-reasoning-critical-thinking-pharmacy.md) — related

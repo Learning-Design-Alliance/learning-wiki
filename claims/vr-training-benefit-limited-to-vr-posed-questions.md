@@ -54,3 +54,4 @@ Figure 6 analysis of the same randomized study comparing trained (N = 142) and u
 - [Screen-based 360° contextual simulation videos yield higher posttest Educational Practices Questionnaire scores than dose-matched 2D videos](360-video-higher-epq-nursing.md) — related
 - [Middle-school students taking a virtual field trip via a 3D HMD report higher interest than students taking the same trip as a 2D video](hmd-virtual-field-trip-higher-interest-than-2d-video.md) — related
 - [Students using stereoscopic VR did not significantly outperform students using WebGL simulations or static 2D images on 3D magnetostatics items](vr-no-outperform-webgl-images-magnetostatics.md) — related
+- [Passive 360° video via HMD does not confer a significant physical-exam performance advantage over 2D computer displays in a randomized pilot study of 19 students](360-hmd-no-advantage-over-2d-physical-exam.md) — related

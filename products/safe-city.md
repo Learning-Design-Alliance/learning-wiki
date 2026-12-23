@@ -25,8 +25,8 @@ Safe City is a mobile roleplaying serious game for iOS and Android that teaches 
 ### Claims
 
 - [Higher cumulative Safe City game scores predict greater improvements in safe behavior at 3 months postintervention](../claims/safe-city-game-score-safe-behavior.md) [+W]
-- [Spot the Danger and Matching mini-game performance predicts improvements in safety knowledge at 1 and 3 months postintervention](../claims/safe-city-minigame-performance-safety-knowledge.md) [+W]
-- [MCQ mini-game performance shows curvilinear associations with safety knowledge gains and predicts internalizing improvements](../claims/safe-city-mcq-curvilinear-outcomes.md) [+W]
+- [Among players, Spot the Danger and Matching mini-game performance predicts improvements in self-reported safety knowledge at 1 and 3 months postintervention](../claims/safe-city-minigame-performance-safety-knowledge.md) [+W]
+- [Among players, MCQ mini-game performance shows curvilinear associations with gains in self-reported safety knowledge and predicts internalizing improvements](../claims/safe-city-mcq-curvilinear-outcomes.md) [+W]
 - [No significant differences between the Safe City game arm and the booklet control arm in mean changes in safety or psychosocial outcomes](../claims/safe-city-rct-null-group-differences.md) [~W]
 - [Higher cumulative Safe City game scores predict greater reductions in internalizing problems at 3 months postintervention](../claims/safe-city-game-score-internalizing.md) [+W]
 - [No relationship between Safe City game use parameters and changes in externalizing problems at 1 or 3 months](../claims/safe-city-no-externalizing-effect.md) [-W]

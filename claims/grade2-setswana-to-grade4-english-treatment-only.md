@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Kim 2024: groups were assigned but students were analysed as independent · Kim 2024 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` For the treatment condition, Setswana literacy skill at Time 3 weakly but independently predicted English reading skill at Time 4 (.08, p = .01) after accounting for concurrent relations. [→ Kim 2024](#kim-2024)

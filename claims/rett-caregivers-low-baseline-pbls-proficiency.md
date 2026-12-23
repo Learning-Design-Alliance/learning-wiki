@@ -72,3 +72,4 @@ Checklist-item analysis in the same pilot. The article notes that none of the ca
 - [The one-step checklist item for checking chest expansion showed no statistically significant change from pre-test to post-test in one group after training, with no comparison group](chest-expansion-check-not-significant.md) — related
 - [After simulation-based PBLS training, caregivers report high confidence and satisfaction with the training (measured only after training)](simulation-pbls-increases-caregiver-confidence.md) — related
 - [Caregivers reported high satisfaction with the simulation-based training, and all responding users felt confident using the new device afterwards](high-satisfaction-simulation-device-training.md) — related
+- [Medical caregivers show evidence of knowledge attrition before retraining despite prior certification and regular caregiving work](caregiver-knowledge-attrition-pre-retraining.md) — related

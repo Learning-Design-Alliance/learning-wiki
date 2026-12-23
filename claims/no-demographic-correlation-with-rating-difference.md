@@ -48,3 +48,4 @@ Null secondary analysis in the results section of 113 pairs across eight demogra
 - [Trainee-supervisor rating agreement improves as supervisor ratings rise, with lower-rated trainees more likely to over-rate themselves](rating-agreement-improves-with-higher-supervisor-rating.md) — related
 - [Divergent entrustment ratings arise when trainees weight a critical aspect supervisors do not, or when trainees are unaware of salient performance aspects or judge only the observed outcome](reasons-for-divergent-entrustment-ratings.md) — related
 - [No adverse impact on demographic groups was found, though the consequential analysis was weak](no-adverse-impact-demographics-standard-setting.md) — related
+- [Agreement between historical self- and supervisor-rated core EPAs varied widely (ICC −0.13 to 0.71) with no significant paired differences after adjustment](epa-learner-supervisor-agreement-variable.md) — related

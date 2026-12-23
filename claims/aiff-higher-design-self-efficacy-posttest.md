@@ -1,0 +1,52 @@
+---
+type: claim
+title: AIFF students reported higher design self-efficacy at posttest than TLC students after controlling for pretest self-efficacy
+description: AIFF students reported higher design self-efficacy at posttest than TLC students after controlling for pretest self-efficacy
+id: aiff-higher-design-self-efficacy-posttest
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-23
+evidence_strength: moderate
+sources:
+  - id: dai-2027
+    resource: "https://doi.org/10.29333/iji.2027.20116a"
+    title: "Dai, W., White, A. R., & Zhou, X. (2027). AI-Generated Feedback and Design Performance: The Role of Self-Efficacy in a Quasi-Experimental Study. International Journal of Instruction, 20(1), 317-332. https://doi.org/10.29333/iji.2027.20116a"
+    author: "Dai, W., White, A. R., & Zhou, X."
+    q: 2
+    i: 2
+    kind: causal
+    rigour: 2
+---
+
+# AIFF students reported higher design self-efficacy at posttest than TLC students after controlling for pretest self-efficacy
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
+> **Currency** · no dated study recorded · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i2` The group effect on design self-efficacy remained significant after covariate adjustment, with AIFF students 0.58 points above TLC peers on the nine-point scale (d = 0.60). [→ Dai 2027](#dai-2027)
+
+## Evidence
+
+### Dai 2027
+
+Dai, W., White, A. R., & Zhou, X. (2027). AI-Generated Feedback and Design Performance: The Role of Self-Efficacy in a Quasi-Experimental Study. International Journal of Instruction, 20(1), 317-332. https://doi.org/10.29333/iji.2027.20116a
+
+`q2 · i2` · `causal · r2`
+
+ANCOVA on a 12-item design self-efficacy scale (alpha = 0.84 at posttest), pretest as covariate, N = 77. The group effect showed η² = 0.092 (partial eta squared as printed); observed posttest means were 6.49 (AIFF) vs 5.87 (TLC); Cohen's d = 0.60 described as a moderate descriptive difference.
+
+> "The group effect nonetheless remained significant, F(1, 74) = 7.48, p = 0.008, partial eta squared = 0.092. On the nine-point scale, AIFF students sat 0.58 points above TLC peers."
+
+## Discussion
+
+
+## Learner Variables
+- [Self-Efficacy](../learner-variables/self-efficacy.md) — outcome: measured as an outcome of the instruction studied
+
+## Related Claims
+- [After controlling for pretest performance, students receiving AI-supported iterative feedback earned higher design quality scores than students in teacher-led critique](aiff-higher-design-quality-than-teacher-led-critique.md) — related
+- [After controlling for pretest performance, AIFF students scored higher than TLC students on creative performance judged by independent raters](aiff-higher-creative-performance-cat.md) — related
+- [Within the AIFF group, iteration frequency was positively correlated with design quality gain over the semester](iteration-frequency-correlates-design-quality-gain.md) — related

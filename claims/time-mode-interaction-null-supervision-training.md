@@ -48,3 +48,5 @@ Omnibus interaction test from the 3×4 ANOVA in the quasi-experimental longitudi
 - [No statistically significant difference in self-rated confidence or knowledge outcomes across face-to-face, videoconference, online and blended training modes](four-modes-comparable-training-outcomes.md) — related
 - [Supervision training produced significant, sustained self-rated gains in confidence and knowledge from baseline to 3-month follow-up in all four delivery modes](significant-sustained-knowledge-confidence-gains-supervision-training.md) — related
 - [No significant interaction between learning mode and learning style on gain scores, while the learning-mode main effect was significant](no-mode-by-style-interaction-vr-gains.md) — related
+- [Confidence-Satisfaction motivation improved within all groups but did not differ significantly between delivery modes](confidence-satisfaction-no-group-by-time-difference.md) — related
+- [The instructional mode × assessment time interaction in the 2×3 mixed-design ANOVA was not statistically significant](vr-traditional-interaction-not-significant-fidic.md) — related

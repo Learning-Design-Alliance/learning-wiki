@@ -48,3 +48,4 @@ Observational cohort implementation study: 91 first- and second-year residents t
 - [The five STALS trainee batches showed no significant differences in age, gender, or educational background](stals-batches-demographically-comparable.md) — related
 - [No significant differences in rating-scale or TABLT task-performance scores were observed among the five STALS batches](stals-no-batch-differences-task-scores.md) — related
 - [Inter-rater agreement between the two senior surgeon assessors on stage-one pass-or-fail decisions reached 100%](stals-tablt-inter-rater-agreement-100-percent.md) — related
+- [Field deployment in five heritage training units yields a 91.5% overall pass rate among 1,200 trainees with 4.5 average satisfaction](vr-weaving-field-deployment-pass-rate.md) — related

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Semilarski H 2022: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i?` In Earth Science, perceived self-efficacy was significantly higher for land surface change and weather/climate (intervention DCIs) and for climate warming and solar/lunar eclipse, but did not change significantly for rainforest deforestation and natural hazards (Earth Science M 2.83 to 3.05, t = 2.85, p < 0.05). [→ Semilarski H 2022](#semilarski-h-2022)

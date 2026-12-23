@@ -310,6 +310,69 @@ def load_all_citations(page_types=PAGE_TYPES) -> dict:
     return by_key
 
 
+# The paths of the last full scan, in load_all_citations' order; see citations_by_doi.
+_LAST_SCAN: list = []
+
+
+def _reparse(path: str) -> None:
+    """Bring one page's _CITATION_CACHE entry up to date with its file."""
+    st = os.stat(path)
+    sig = (st.st_mtime_ns, st.st_size, st.st_ino)
+    hit = _CITATION_CACHE.get(path)
+    if hit is None or hit[0] != sig:
+        page_type, name = path.split(os.sep)[-2:]
+        _CITATION_CACHE[path] = (sig, extract_citations(Path(path).read_text(encoding="utf-8"),
+                                                        f"{page_type}/{name}"))
+
+
+def citations_by_doi(dois: set, changed: list | None = None) -> dict:
+    """load_by_doi(load_all_citations()) cut down to `dois`, with the same entries in the same order.
+
+    The checks on one page read only the DOIs that page cites, and building the whole corpus's table
+    for each page written was most of an ingest's run time at 106,000 claims (2026-12-23).
+    `changed` names the only pages (bundle-relative) that can have changed since the last call: the
+    others are not stat'ed again. None, or a page the last scan did not see, scans the whole wiki."""
+    global _LAST_SCAN
+    if changed is not None and _LAST_SCAN:
+        paths = [os.path.join(str(WIKI_ROOT), *rel.split("/")) for rel in changed
+                 if rel.split("/")[0] in PAGE_TYPES]
+        try:
+            if all(p in _CITATION_CACHE for p in paths):
+                for p in paths:
+                    _reparse(p)
+            else:
+                changed = None
+        except FileNotFoundError:
+            changed = None
+    if changed is None or not _LAST_SCAN:
+        scan = []
+        for page_type in PAGE_TYPES:
+            folder = os.path.join(str(WIKI_ROOT), page_type)
+            try:
+                names = sorted(n for n in os.listdir(folder) if n.endswith(".md") and n != "index.md")
+            except FileNotFoundError:
+                continue
+            for n in names:
+                p = os.path.join(folder, n)
+                try:
+                    _reparse(p)
+                except FileNotFoundError:      # removed between the listing and the stat
+                    continue
+                scan.append(p)
+        _LAST_SCAN = scan
+    rank, found = {}, []
+    for p in _LAST_SCAN:
+        for c in _CITATION_CACHE[p][1]:
+            k = rank.setdefault(c["key"], len(rank))
+            if c["doi"] in dois:
+                found.append((k, c))
+    found.sort(key=lambda kc: kc[0])           # stable: the corpus table groups a DOI's entries by key
+    out = defaultdict(list)
+    for _, c in found:
+        out[c["doi"]].append(dict(c))
+    return out
+
+
 DISTINCT_WORKS = WIKI_ROOT / "eval" / "citations" / "distinct-works.ndjson"
 
 

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Lihong Wang 2025: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i?` Among the strategy sub-dimensions, only cognitive reconstruction (p = 0.001), alternative activities (p = 0.003), and self-comfort (p = 0.006) differed significantly between groups. [→ Lihong Wang 2025](#lihong-wang-2025)

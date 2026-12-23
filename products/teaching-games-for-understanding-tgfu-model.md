@@ -13,7 +13,7 @@ generated:
 # Teaching Games for Understanding (TGfU) model
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (2 causal), `q2` · 2 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 3 studies (3 causal), `q2` · 3 of 3 report an effect size · 5 claims rest on one study
 
 ## Description
 A game-centred physical-education pedagogical model developed by Bunker and Thorpe that teaches tactical understanding and skills through modified games, questioning, and decision-making.
@@ -27,6 +27,8 @@ A game-centred physical-education pedagogical model developed by Bunker and Thor
 - [After a six-month TGfU-based PE program, pupils obtain significantly higher post-test scores than pupils in traditional sports PE on all components of physical fitness, with small effect sizes for cardiorespiratory fitness, low-limb power and handgrip strength and medium-to-large effect sizes for flexibility, abdominal endurance and speed](../claims/tgfu-ancova-fitness-superiority.md) [+M]
 - [Within the experimental group, all six fitness components showed significant changes from pre- to post-test, with Cohen's d values of 0.63 or higher (medium to large)](../claims/tgfu-eg-within-group-gains.md) [+M]
 - [In elementary PE, a TGfU unit with questioning produced significant within-group pre-to-post gains on nearly all motivational variables for both boys and girls, with a significant multivariate effect](../claims/tgfu-questioning-within-group-motivational-gains.md) [+M]
+- [TGfU students outperform control students in intrinsic motivation, perceived equal treatment, decision-making, support, and game performance at post-test](../claims/tgfu-posttest-outperforms-control-psychosocial-game-performance.md) [+M]
+- [Perceived discrimination is lower in the TGfU group than the control group at post-test](../claims/tgfu-reduces-perceived-discrimination-versus-control.md) [+M]
 
 ## Related Products and Programmes
 -
@@ -35,3 +37,4 @@ A game-centred physical-education pedagogical model developed by Bunker and Thor
 - Barba-Martín Raúl A., Bores-García Daniel, Hortigüela-Alcalá David, González-Calvo Gustavo. (2020). The Application of the Teaching Games for Understanding in Physical Education. Systematic Review of the Last Six Years. International Journal of Environmental Research and Public Health. https://doi.org/10.3390/ijerph17093330
 - Cocca, A.; Carbajal Baca, J.E.; Hernández Cruz, G.; Cocca, M. (2020). Does A Multiple-Sport Intervention Based on the TGfU Pedagogical Model for Physical Education Increase Physical Fitness in Primary School Children? Int. J. Environ. Res. Public Health 17(15), 5532. https://doi.org/10.3390/ijerph17155532
 - Vicente G., Gil-Arias A., Del Villar F., Práxedes A., Moreno A. (2021). How TGfU Influence on Students' Motivational Outcomes in Physical Education? A Study in Elementary School Context. International Journal of Environmental Research and Public Health. https://doi.org/10.3390/ijerph18105407
+- Galeano-Rojas D, Espoz-Lazo S, Hinojosa-Torres C and Valdivia-Moral P (2026) The impact of teaching games for understanding on game performance, motivation, gender equality, and disruptive behaviors in physical education. Front. Educ. 11:1901352. https://doi.org/10.3389/feduc.2026.1901352

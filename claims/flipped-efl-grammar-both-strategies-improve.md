@@ -49,6 +49,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (4 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Birova L 2023 (2): groups were assigned but students were analysed as independent · Birova L 2023 (3): groups were assigned but students were analysed as independent · Birova L 2023 (4): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` The experimental group improved significantly on B2 First grammar scores (7.0 ± 1.2, p < 0.0001). [→ Birova L 2023](#birova-l-2023)

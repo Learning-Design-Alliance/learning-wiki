@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2`–`i3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Kovalčíková 2021: the intervention came bundled with another change · Kovalčíková 2021 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i3` All children showed significant multivariate gains on executive function measures from pretest to posttest regardless of condition. [→ Kovalčíková 2021](#kovalcikova-2021)

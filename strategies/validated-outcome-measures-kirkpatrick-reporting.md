@@ -53,6 +53,7 @@ The review recommends that future trials use pre and post assessment, valid rand
 - [Prioritize rigorous RCTs with retention tests and transfer measures before expanding distance simulation programs](rigorous-rcts-for-distance-simulation-retention-transfer.md)
 - [Evaluate microlearning effectiveness with an RCT adding objective outcomes to self-report measures](planned-rct-microlearning-evaluation-strategy.md)
 - [Use cluster randomized clinical trials and blinded simulation-based behavior assessment to strengthen NTS training evidence](cluster-rct-blinded-simulation-assessment-nts.md)
+- [In future evaluations of peer-interaction programs, pair self-report with blinded observer, teacher, parent and behavioral measures](pair-self-report-with-blinded-observer-measures.md)
 
 ## Examples
 -

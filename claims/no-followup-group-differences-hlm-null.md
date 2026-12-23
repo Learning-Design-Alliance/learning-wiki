@@ -51,3 +51,4 @@ Follow-up MANCOVA on reading achievement for 118 of the 198 participants, using 
 - [Social-emotional learning benefits persist at follow-up](sel-benefits-persist-follow-up.md) — related
 - [The six-month advantage of PBL with high-fidelity simulation on guideline-conform CPR is not statistically significant](cpr-primary-endpoint-no-six-month-difference.md) — related
 - [Word attack outcomes favored the C/C, DCEF, and DF groups over the Extensive Reading group](word-attack-cc-df-dcef-beat-extensive-reading.md) — related
+- [The combined-training advantage is statistically significant on the omnibus multivariate comparison and grows rather than fades over one year](combined-training-omnibus-effect-persists-one-year.md) — reports the opposite

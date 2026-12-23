@@ -75,3 +75,4 @@ Questionnaire domain on skill and confidence development in the same ten-caregiv
 - [Final-year clinical medicine interns report high acceptance of the Mini-CEX-based four-stage virtual simulation teaching model, with all experience-item means exceeding 7.1 on a 10-point scale](high-student-acceptance-minicex-four-stage-virtual-simulation.md) — related
 - [PA-PBL participants rated all four feedback questionnaire domains above 4.7 on a 5-point scale](pa-pbl-high-satisfaction-reaction-level.md) — related
 - [Caregivers reported high satisfaction with the simulation-based training, and all responding users felt confident using the new device afterwards](high-satisfaction-simulation-device-training.md) — related
+- [Intervention students rated all four domains of the intervention-specific questionnaire above 4.2 on a five-point scale, with peer interaction rated most favourably](boppps-peer-instruction-intervention-specific-ratings-above-4-2.md) — related

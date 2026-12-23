@@ -52,3 +52,6 @@ Post-training Mini-CEX assessment (7-item scale, 3-level 9-point scoring) in the
 - [Simroid robot training improved specific Mini-CEX domains at the first assessment, but not diagnosis or comprehensive ability](simroid-robot-improved-specific-domains-first-assessment.md) — related
 - [BOPPPS-CBL raises Mini-CEX clinical competence scores in six of seven dimensions but not physical examination skills](boppps-cbl-mini-cex-six-dimensions-higher.md) — related
 - [The segmented and traditional teaching groups did not differ significantly in Mini-CEX clinical judgment scores](segmented-teaching-no-mini-cex-clinical-judgment-difference.md) — related
+- [FC combined with SNAPPS produced significantly higher Mini-CEX scores in history taking, physical examination, condition assessment, and clinical judgment](fc-snapps-higher-minicex-core-competencies.md) — related
+- [FC-SNAPPS showed no significant advantage over lecture-based teaching in doctor-patient communication or professional behavior](fc-snapps-no-gain-communication-professionalism.md) — related
+- [SBL interns scored significantly higher than LBL interns in six Mini-CEX technical and professional domains](sbl-higher-minicex-technical-domains.md) — related

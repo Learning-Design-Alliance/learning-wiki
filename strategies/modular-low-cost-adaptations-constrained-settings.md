@@ -53,6 +53,7 @@ To address cost, infrastructure, and accessibility barriers, the authors recomme
 - [Implement surgical coaching in otolaryngology using video-based coaching, addressing barriers of ego, cost, privacy, and logistics](video-based-coaching-otolaryngology-implementation-strategy.md)
 - [Use replayable virtual simulation with integrated feedback as independent repetition and a distance-learning alternative](replayable-virtual-simulation-repetition-strategy.md)
 - [Use high-quality simulation-based education for school-based CPR training when resources allow; use video-based education as a feasible, standardized alternative when simulation resources are limited](hqsbe-preferred-vbe-alternative-school-cpr-training.md)
+- [Use simulation combined with varied evidence-based activities as a pragmatic solution to laboratory infrastructure limitations in vocational schools](simulation-package-strategy-lab-infrastructure-gaps.md)
 
 ## Examples
 -

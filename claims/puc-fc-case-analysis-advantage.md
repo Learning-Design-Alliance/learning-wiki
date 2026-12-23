@@ -57,3 +57,4 @@ Three-group randomized trial of 120 undergraduates stratified by baseline scores
 - [FC+CBL advantage over LBC in pathology lies in clinical case-analysis questions, not basic theoretical knowledge](fc-cbl-advantage-case-analysis-not-basic-knowledge.md) — related
 - [The post-quiz advantage of the combined flipped classroom + PBL group is confined to clinical case analysis, with no significant difference in basic theoretical knowledge](flipped-pbl-advantage-clinical-case-analysis-only.md) — possibly the same claim (merge candidate)
 - [No significant difference between FC and LBL groups on multiple-choice question scores](fc-no-difference-multiple-choice-scores.md) — related
+- [No significant difference was observed between the collaborative and control groups on basic knowledge (memory and comprehension) exam questions](collaborative-model-basic-knowledge-no-difference.md) — related

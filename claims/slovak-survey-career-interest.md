@@ -56,3 +56,4 @@ Survey of 590 questionnaires (roughly 200 each year, 2013-2015) filled out by Sl
 - [Most former Masterclass respondents build careers outside science or R&D, most frequently in IT](imc-careers-spread-across-professions.md) — related
 - [More than 50% of Indian Astronomy Olympiad medalists over the past 25 years pursued a PhD in sciences or engineering](olympiad-medalists-majority-pursue-phd.md) — related
 - [Extra-curricular particle physics activities increased general interest in physics among students aged 16-19 in the UK and Germany](particle-physics-outreach-increases-student-interest.md) — related
+- [Most surveyed Grade 11 students preferred collaborative project-based learning and engineering-oriented activities](grade-11-students-prefer-collaborative-pbl.md) — related

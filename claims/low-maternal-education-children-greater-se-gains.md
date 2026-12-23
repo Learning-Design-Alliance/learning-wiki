@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Ana Duarte 2024: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` Among low-education mothers, intervened children showed a significantly higher increase in socio-emotional development from baseline to post-intervention. [→ Ana Duarte 2024](#ana-duarte-2024)

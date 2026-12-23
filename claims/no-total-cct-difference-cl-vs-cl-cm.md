@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Silva 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` Total CCT scores did not differ significantly between the cooperative-learning-only class and the cooperative-learning-plus-concept-maps class. [→ Silva 2022](#silva-2022)
@@ -51,3 +52,4 @@ Tukey post hoc comparison within the quasi-experimental three-group study found 
 - [Within-class pre-post change was statistically significant in both cooperative learning classes but not in the lecture class](within-class-cct-change-t-tests.md) — related
 - [Cooperative learning via Jigsaw and Group Investigation raised critical and creative thinking skills more than lecture in Portuguese undergraduates](cooperative-methods-raise-cct-skills-over-lecture.md) — related
 - [The experimental group improved significantly from pre- to post-test while the control group did not](cm-cct-within-group-gain-control-null.md) — related
+- [Clinical-internship (G5) dental students' case analysis scores rose significantly from pre-test to post-test after the course, while total CCT scores did not change significantly in a within-group comparison](moodle-course-g5-case-analysis-only.md) — related

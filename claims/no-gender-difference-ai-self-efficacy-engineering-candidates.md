@@ -62,6 +62,6 @@ Independent-samples t-test comparing AI self-efficacy post-test scores by gender
 ## Related Claims
 - [Engineering candidates' self-reported AI self-efficacy perceptions rose significantly from pre-test to post-test after a six-week AI applications intervention, in one uncontrolled pre-post study](ai-applications-increase-ai-self-efficacy-engineering-students.md) — related
 - [TmL scores of engineering candidates did not differ significantly by gender before or after the intervention](no-gender-difference-tml-engineering-candidates.md) — related
-- [Engineering candidates' techno-mathematical literacy scores rose significantly from pre-test to post-test after a six-week AI applications intervention, in one uncontrolled pre-post study](ai-applications-increase-tml-engineering-students.md) — related
+- [Engineering candidates' self-reported techno-mathematical literacy rose significantly from pre-test to post-test after a six-week AI applications intervention, in one uncontrolled pre-post study](ai-applications-increase-tml-engineering-students.md) — related
 - [Engineering candidates' AI self-efficacy differed significantly by department at pre-test and post-test, with computer engineering students significantly higher than mechanical and civil](department-differences-ai-self-efficacy-engineering-candidates.md) — related
 - [Male students report higher self-efficacy than female students despite similar simulator performance](gender-self-efficacy-gap-simulator.md) — related

@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q3` · `i0` negligible
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Cunha J 2023: groups were assigned but students were analysed as independent · Cunha J 2023 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i0` The multivariate group effect on basic psychological needs was not statistically significant (Wilks' Lambda = 0.991, η2p = 0.009). [→ Cunha J 2023](#cunha-j-2023)
@@ -73,3 +74,5 @@ Pairwise comparisons within the repeated-measures MANOVA showed "both groups inc
 - [In agentic AI-supported online learning, perceived autonomy, competence, and relatedness are each positively associated with learning motivation](sdt-needs-positive-learning-motivation-agentic-ai.md) — related
 - [Players' perceived justice, collective efficacy and satisfaction with the coach showed no significant group-by-time change, while perceived autonomy and competence need-support rose over time in both groups](player-justice-collective-efficacy-no-change.md) — related
 - [Teacher-implemented SRL intervention increased fourth-graders' perceived competence relative to the comparison group](srl-intervention-increased-perceived-competence.md) — related
+- [At one-month follow-up, nominally significant unadjusted within-group increases in relatedness and overall basic psychological need satisfaction in the intervention group](psychoeducational-program-followup-needs-increases.md) — related
+- [No statistically significant between-group differences in change for overall relative deprivation or basic psychological need satisfaction](psychoeducational-program-null-deprivation-needs.md) — related

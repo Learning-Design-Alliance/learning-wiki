@@ -58,3 +58,4 @@ Quasi-experimental study of 120 vocational college students in two intact classe
 - [CirGI students' metacognitive skills increased on all indicators, with the largest gain in evaluation and the smallest in planning](cirgi-metacognitive-gains-evaluation-highest-planning-lowest.md) — related
 - [CCMT gains were significant in knowledge of persons, knowledge of tasks, planning, monitoring, and evaluation, but not in debugging, prediction, or knowledge of strategies](ccmt-subdimension-gains-mixed.md) — related
 - [Formative assessment instruction raised students' metacognitive awareness ratings compared with conventional teaching](formative-assessment-raises-metacognitive-awareness.md) — related
+- [A brief digital SRL training raised secondary students’ self-reported metacognitive awareness, including planning and monitoring awareness](srl-training-raises-adolescent-metacognitive-awareness.md) — related

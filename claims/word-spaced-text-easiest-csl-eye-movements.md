@@ -69,3 +69,4 @@ Regression path duration, described as a late measure of reanalysis and discours
 - [Interword spacing did not affect native Chinese speakers' reading behaviors except that they skipped word-spaced text less often](native-speakers-unaffected-by-spacing-except-skip-rate.md) — related
 - [Nonword-spaced Chinese text was the most disruptive presentation condition for intermediate CSL learners, producing the longest total passage reading times](nonword-spaced-text-most-disruptive-csl.md) — related
 - [Pinyin text was the hardest condition for native Chinese speakers, who spent significantly longer processing it and made more fixations and regressions than in the three character conditions](pinyin-text-hardest-native-speakers.md) — related
+- [Full-width spacing shortened regressive duration, gaze duration, and total fixation duration and reduced fixation counts in local word analysis](full-width-spacing-eases-local-lexical-processing-tibetan.md) — related

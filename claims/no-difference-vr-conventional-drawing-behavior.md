@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Zary Nabil 2022 (2): the comparison group also received the intervention (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Paired-samples t tests found no statistically significant difference between the VR drawing and conventional drawing interventions on any learner behavior variable, including the total score. [→ Zary Nabil 2022](#zary-nabil-2022)

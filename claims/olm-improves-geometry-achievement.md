@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Pambudi 2022: groups were assigned but students were analysed as independent · Pambudi 2022 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` Post-test achievement differed significantly between the experimental and control groups (Mann-Whitney Z = -4.195, Asymp. Sig. = 0.000), with mean post-test scores of 79.33 versus 70.26. [→ Pambudi 2022](#pambudi-2022)

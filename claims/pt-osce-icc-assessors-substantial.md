@@ -117,3 +117,6 @@ Random effects meta-analysis of intraclass correlation coefficients between OSCE
 - [Validity evidence for pandemic-adapted assessments was strikingly limited, confined to inter-rater reliability in a minority of studies](covid19-validity-evidence-limited.md) — related
 - [Blinded dual-rater scoring of assessments showed excellent inter-rater consistency (ICC = 0.938)](dual-rater-scoring-icc-0938.md) — related
 - [TEAM inter-rater agreement point estimates were high but all 95% confidence intervals included zero, precluding firm reliability conclusions](team-icc-wide-confidence-intervals.md) — related
+- [Assessment instruments for value attitudes and achievement showed acceptable internal consistency and scoring reliability](geogebra-study-assessment-instrument-reliability.md) — related
+- [Graduation-project rubric assessment mapped four dimensions onto key sustainability competencies and achieved excellent interrater reliability (ICC = 0.87), though reviewers could not be blinded to cohort](graduation-rubric-assessment-icc-0-87.md) — a narrower finding that bears on this claim
+- [Inter-rater reliability of physical exam checklist scores was excellent (ICC = 0.965)](pe-checklist-icc-0-965-excellent.md) — related

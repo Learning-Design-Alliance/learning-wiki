@@ -14,7 +14,7 @@ grain_size: lesson
 # Peer Teaching
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 62 claims (34 for, 24 mixed, 4 against) · 40 studies (17 causal, 10 quant-synthesis, 4 qualitative, 4 design, 3 review, 1 associational, 1 theoretical), `q1`–`q4` · 11 of 40 report an effect size · 59 claims rest on one study
+> **Evidence** · 64 claims (36 for, 24 mixed, 4 against) · 42 studies (19 causal, 10 quant-synthesis, 4 qualitative, 4 design, 3 review, 1 associational, 1 theoretical), `q1`–`q4` · 12 of 42 report an effect size · 60 claims rest on one study
 
 ## Description and scope
 
@@ -137,6 +137,8 @@ Do not rank peer teaching above adult small-group or one-to-one teaching from th
 - [Medical students' quiz scores rose from pre-test to post-test across all five peer-taught virtual research workshops, with the greatest gain in Data Collection, Entry and Analysis, in one uncontrolled pre-post study](../claims/virtual-rw-quiz-score-improvement-all-five.md) [+W] — attached 2026-12-10 from Ronika Devi Ukrani et al. (2021), which proposed "Low-cost peer-taught virtual research workshops are a replicable, scalable model for building medical students' research skills in LMICs"; tests this page's relationship.
 - [Nursing students trained by a peer teacher demonstrated significantly higher psychomotor skill levels in intramuscular injection than students trained by a faculty lecturer](../claims/pe-higher-psychomotor-skills-imi-nursing.md) [+W] — attached 2026-12-12 from Baran et al. (2025), which proposed "Integrate peer education into nursing curricula for psychomotor skill development"; tests this page's relationship.
 - [Peer education did not significantly change general self-efficacy compared with traditional lecturer-led education in nursing students](../claims/pe-no-self-efficacy-difference-nursing.md) [~W] — attached 2026-12-12 from Baran et al. (2025), which proposed "Integrate peer education into nursing curricula for psychomotor skill development".
+- [Peer-led instruction produced greater improvement in 25-m breaststroke kick time than traditional teacher-centred instruction over a 12-week university swimming course (Cohen's d ≈ 0.57)](../claims/peer-led-instruction-greater-breaststroke-kick-improvement.md) [+M] — attached 2026-12-23 from Xie D et al. (2026), which proposed "Rotating-role small-group peer-led lesson structure for motor-skill instruction"; tests this page's relationship.
+- [Students in peer-led swimming instruction reported higher satisfaction, learning initiative, collaborative communication and self-rated swimming skill than students in traditional instruction](../claims/peer-led-higher-satisfaction-and-learning-experience.md) [+W] — attached 2026-12-23 from Xie D et al. (2026), which proposed "Rotating-role small-group peer-led lesson structure for motor-skill instruction"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

@@ -49,3 +49,4 @@ Repeated-measures analysis of mathematics performance in the intervention group.
 - [The EI intervention improves general academic performance during intervention periods, while the comparison group's performance declines](edi-intervention-improves-general-academic-performance.md) — a broader claim this one bears on
 - [A two-year school-based EI intervention significantly increases trait emotional intelligence in pre-adolescent elementary students](edi-intervention-increases-trait-ei.md) — related
 - [At T2 the spatial–sequential working memory–mathematics relationship is stronger than the verbal one but not significantly so, and the strongest relationship is between mathematics at T1 and T2](sequential-vs-verbal-strength-t2.md) — related
+- [B.Pharm control students showed no significant change in HI knowledge over the same period](bpharm-no-knowledge-change.md) — related

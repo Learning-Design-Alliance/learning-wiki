@@ -47,3 +47,4 @@ ANCOVA on post-test SNAIL scores in a quasi-experimental comparison of 64 Chines
 ## Related Claims
 - [AI-GBP produced a strong multivariate effect on the three AI literacy subconstructs, with the largest gain in critical appraisal and only modest gain in technical understanding](aigbp-subconstruct-mancova-critical-appraisal-largest.md) — related
 - [A five-week out-of-curriculum AI literacy training raised pre-service physics teachers' post-test AI literacy scores relative to busy-as-usual controls](ai-literacy-training-raises-pre-service-physics-teacher-ai-literacy.md) — related
+- [A 16-week blended AI-literacy intervention raised high-level information culture attainment among pre-service teachers from 8.0% to 34.9%, with a large effect versus an equal-hours control group](ai-literacy-intervention-large-gains-high-level.md) — related

@@ -71,3 +71,4 @@ Anonymous dichotomous-response questionnaire developed for this study, pilot-tes
 - [The experimental group reported higher learning-effectiveness satisfaction than the control group across seven dimensions, each statistically significant](virtual-real-combination-higher-learning-satisfaction.md) — related
 - [AI-enabled supervised case-based teaching is associated with higher theory, technical-skill and clinical-reasoning domain scores than lecture-based learning](ai-supervised-case-teaching-higher-domain-scores.md) — related
 - [Teaching satisfaction was much higher with AI-enabled supervised case-based teaching, but the authors treat this as descriptive and hypothesis-generating](teaching-satisfaction-higher-ai-case-teaching-descriptive.md) — related
+- [Teaching satisfaction was significantly higher under the PBL-CBL-RISE model across all seven evaluated aspects](pbl-cbl-rise-higher-teaching-satisfaction.md) — related

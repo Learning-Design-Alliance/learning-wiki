@@ -63,3 +63,4 @@ Multivariate regression (N = 821): the authors report that "age, gender, class l
 - [Voluntary choice of nursing profession loses significance and reverses direction in multivariable model](voluntary-choice-suppression-effect-multivariable.md) — related
 - [Years since injury, sex, age, and present accommodations were not significantly associated with negative grade changes after adjustment](non-significant-covariates-grade-change.md) — related
 - [Age and gender showed no significant association with perceived e-learning stress in the adjusted model](age-gender-null-e-learning-stress-adjusted.md) — related
+- [Family size was not significantly associated with post-intervention perceived stress after adjustment in the regression model](family-size-null-predictor-post-stress.md) — related

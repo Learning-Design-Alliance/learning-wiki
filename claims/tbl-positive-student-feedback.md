@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Zeng Rui 2017: no comparison group (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q2 i?` In a 10-item five-level Likert questionnaire administered only to the TBL group, the vast majority of students evaluated the TBL teaching model positively. [→ Zeng Rui 2017](#zeng-rui-2017)

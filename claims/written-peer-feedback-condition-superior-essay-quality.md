@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Mulyati 2023: the intervention came bundled with another change · Mulyati 2023 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i3` Essay quality differed significantly across the written, unwritten, and controlled feedback conditions (η2 = 0.44). [→ Mulyati 2023](#mulyati-2023)

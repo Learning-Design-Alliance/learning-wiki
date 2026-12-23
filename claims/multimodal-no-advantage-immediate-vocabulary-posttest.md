@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i0` negligible
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Li W 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i0` On the immediate post-test of word meaning there was no significant difference between the CG and the EG; the CG mean was slightly higher and the printed effect size was negligible (r = 0.004). [→ Li W 2022](#li-w-2022)

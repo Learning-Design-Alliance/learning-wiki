@@ -78,3 +78,6 @@ Hierarchical regression predicting post-test phoneme blending with the same cont
 - [Phonemic Awareness Training Improves Reading](phonemic-awareness-training-improves-reading.md) — related
 - [Adding GraphoLearn-Rime to classroom phonics instruction produced no significant additional gains on oral- and paper-based literacy measures relative to the math-game control, including on trained items](grapholearn-no-transfer-oral-paper-measures.md) — related
 - [Widespread systematic phonics instruction and additional literacy support in classrooms may have weakened the intervention's effects on reading](rali-classroom-phonics-weakened-effects.md) — related
+- [Amount of attendance at teacher-led phonics instruction predicted intervention groups' paper-based letter sound knowledge gains](attendance-predicts-letter-sound-gains.md) — possibly the same claim (merge candidate)
+- [The Phonics+GL group improved more than the Phonics only group on paper-based letter sound knowledge and on all in-game measures](gl-rime-added-value-letter-sound-knowledge.md) — related
+- [In-game progress mediated the effects of attendance at teacher-led phonics instruction and pre-test emergent literacy and word reading skills on post-intervention outcomes](in-game-progress-mediation-learning-transfer.md) — related

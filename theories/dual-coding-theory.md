@@ -13,7 +13,7 @@ generated:
 # Dual Coding Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 42 claims (35 for, 5 mixed, 2 against) · 33 studies (24 causal, 5 review, 1 quant-synthesis, 1 associational, 1 qualitative, 1 design), `q1`–`q4` · 4 of 33 report an effect size · 41 claims rest on one study
+> **Evidence** · 43 claims (36 for, 5 mixed, 2 against) · 34 studies (25 causal, 5 review, 1 quant-synthesis, 1 associational, 1 qualitative, 1 design), `q1`–`q4` · 5 of 34 report an effect size · 42 claims rest on one study
 
 ## Description
 Dual Coding Theory proposes that verbal and nonverbal information can be processed in partly distinct but connected representational systems. Learning can improve when instruction coordinates language with meaningful imagery or other visual representation.
@@ -68,6 +68,7 @@ Dual Coding Theory proposes that verbal and nonverbal information can be process
 - [Students using the integrated diagram-based tutor performed best at identifying and explaining false applications of geometry rules at posttest](../claims/integrated-tutor-false-item-transfer-advantage.md) [+W] — attached 2026-12-12 from Butcher et al. (2007), which proposed "Integrated representations support construction of coordinated visual-verbal knowledge"; tests this page's relationship.
 - [Students using the integrated tutor were better able to explain how to make unsolvable problems solvable, with a marginally significant interaction](../claims/integrated-tutor-unsolvable-explanation-advantage.md) [+W] — attached 2026-12-12 from Butcher et al. (2007), which proposed "Integrated representations support construction of coordinated visual-verbal knowledge"; tests this page's relationship.
 - [Adding short textual annotations to a VR learning environment does not significantly improve learning outcome on any level of Bloom's taxonomy](../claims/annotations-no-significant-main-effect-vrle.md) [-W] — attached 2026-12-23 from Vogt A et al. (2021), which proposed "Integrated Model of Text and Picture Comprehension (IMTPC) with CTML as the framework for coherence formation in VRLEs"; tests this page's relationship.
+- [Video and Visual-text formats yielded significantly higher post-intervention knowledge scores than text-only instruction](../claims/multimedia-formats-higher-post-test-than-text-only.md) [+W] — attached 2026-12-23 from Sanlidag A et al. (2026), which proposed "Mayer's Cognitive Theory of Multimedia Learning as the framework for why multimedia formats may aid procedural knowledge acquisition".
 
 ## Related Theories
 

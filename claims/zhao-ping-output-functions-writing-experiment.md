@@ -67,4 +67,4 @@ The article attributes this to Zhao Ping's empirical study at East China Shipbui
 - [Syntactical noticing focuses mainly on sentence length and ways of connecting clauses](syntactical-noticing-sentence-length-connecting-clauses.md) — related
 - [Learners' grammar noticing centers more on syntax than morphology, with syntax issues encountered by all participants](syntax-outweighs-morphology-in-grammar-noticing.md) — related
 - [Morphological noticing focuses mainly on verb forms, especially modals, and on preposition choice](morphological-noticing-verb-forms-modals-prepositions.md) — related
-- [DCI fostered metalinguistic lexical sensitivity and reduced foreign-language anxiety by letting students validate choices with corpus data](dci-lexical-sensitivity-and-confidence.md) — related
+- [Students taught with DCI reported attending more to sentence patterns in the corpus and feeling less anxious because they could validate choices with corpus data](dci-lexical-sensitivity-and-confidence.md) — related

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Schrodt 2024: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i2` Intervention students significantly improved conventional spelling on a 12-word assessment mixing phonologically consistent and inconsistent words, with Hedge's g = 0.60. [→ Schrodt 2024](#schrodt-2024)

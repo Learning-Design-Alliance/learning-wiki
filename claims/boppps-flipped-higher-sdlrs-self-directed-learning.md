@@ -72,3 +72,4 @@ Table 3 effect-size row: printed "Effect size (Cohen’s d)" values of 1.087 (se
 - [Subscale SDLR differences between FCM and CTM groups were not statistically significant, with self-control the one subscale where the CTM group was at best](fcm-subscale-differences-nonsignificant-self-control.md) — related
 - [An eight-week flipped classroom procedure increased ninth graders' self-directed learning readiness relative to traditional instruction](flipped-classroom-increased-self-directed-learning-readiness.md) — related
 - [Undergraduate otolaryngology students taught with the BOPPPS model reported higher competency self-ratings and learning motivation than traditionally taught peers](boppps-higher-competency-self-ratings-otolaryngology.md) — related
+- [The integrated group achieved higher post-training self-directed learning readiness than the conventional group](integrated-higher-sdlrs.md) — related

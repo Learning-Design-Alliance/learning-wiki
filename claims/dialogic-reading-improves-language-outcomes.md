@@ -143,3 +143,4 @@ A meta-analysis of 31 experiments and quasi-experiments (2,049 children) in whic
 - [A school-based SBR intervention with free books and parent information significantly increases shared book reading frequency](rct-sbr-frequency-increase-8-percentage-points.md) — related
 - [Dialogic reading styles significantly increase children's word learning from shared storybook reading relative to non-dialogic styles](dialogic-reading-style-moderates-word-learning.md) — related
 - [Dialogic reading with a conversational agent replicates adult dialogic reading benefits in typically developing children aged 3 to 6](agent-dialogic-reading-replicates-adult-benefits.md) — a narrower finding that bears on this claim
+- [All six oral-language dimensions improved significantly, with the largest gains in verbal fluency, phonological development, pragmatic skills, and receptive and expressive vocabulary](oral-language-dimension-gains-significant.md) — related

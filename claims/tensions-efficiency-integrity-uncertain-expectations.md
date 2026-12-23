@@ -57,3 +57,4 @@ Thematic analysis of open-text survey responses from commencing university stude
 - [AI-augmented instructional design creates tensions between generative affordances and student agency, identity, and academic integrity](genai-instructional-design-tensions-agency-authorship.md) — related
 - [Reduced engagement with GenAI feedback functionalities was attributed to a mismatch between GenAI outputs and student expectations](mismatch-genai-outputs-student-expectations-reduced-engagement.md) — related
 - [A literature survey indicates limited or no adoption of GenAI by universities, reflecting stakeholder uncertainty](genai-literature-limited-university-adoption.md) — related
+- [Teacher guidance strengthened confidence mainly for structured GenAI-supported design tasks but did not remove uncertainty in unpredictable teaching situations](guided-confidence-task-specific.md) — related

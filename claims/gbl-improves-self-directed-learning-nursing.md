@@ -51,3 +51,4 @@ Quasi-experimental two-group pretest–posttest study with one-month follow-up; 
 - [An RCT using self-reported combined knowledge and skills found a significant within-group pretest-to-posttest increase with a large effect size, but reported no between-group comparison](self-report-knowledge-skills-within-group-gain.md) — related
 - [SBLE significantly increases perceived efficacy among nursing students](sble-increases-perceived-efficacy-nursing-students.md) — related
 - [Within the STEM group, critical thinking, self-directed learning and self-efficacy improved significantly from baseline to posttest after the CBL combined with STEM education concept intervention](cbl-stem-within-group-gains-three-outcomes.md) — related
+- [In the experimental group, critical thinking scores did not significantly change from posttest to follow-up](ctss-gains-sustained-at-follow-up.md) — related

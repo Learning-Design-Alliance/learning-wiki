@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · David Kablitz 2025: no comparison group; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i2` Transfer-related self-efficacy correlated robustly with interest (r = 0.53), motivation (r = 0.50), general self-efficacy (r = 0.78) and embodiment (r = 0.48), plus self-regulation (r = 0.33); no significant relationship with cognitive load was found. [→ David Kablitz 2025](#david-kablitz-2025)

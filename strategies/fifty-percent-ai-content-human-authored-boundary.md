@@ -40,6 +40,7 @@ The authors propose a threshold policy for assessment integrity in a future of u
 ## Related Strategies
 
 - [Use a six-question drafting and audit framework for GenAI assessment rules covering task rules, defaults, disclosure, contribution, verification, and hierarchy](six-question-genai-policy-audit-framework.md)
+- [Two-indicator threshold protocol with stricter-signal conflict rule for boundary adjustment](two-indicator-threshold-boundary-protocol.md)
 
 ## Examples
 -

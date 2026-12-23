@@ -59,6 +59,7 @@ The article recommends differentiating professional training by teachers' existi
 - [Adapt AGREE II instruction to learners' prior knowledge: offer e-learning to true novices, streamlined materials to experienced learners](adapt-instruction-to-prior-knowledge-agree2.md)
 - [Tailor AI literacy instructional modalities to each audience: interactive K-12 activities, discipline-specific higher-ed applications, and workflow-focused workforce workshops](tailor-ai-literacy-modalities-by-audience.md)
 - [Tailor institutional AI support strategies to educators' perceived support profiles](tailored-institutional-support-strategies-ai-teaching.md)
+- [Assess baseline cognitive profiles and personalize training through differentiated content and tiered complexity modules](baseline-cognitive-profile-personalized-training-strategy.md)
 
 ## Examples
 -

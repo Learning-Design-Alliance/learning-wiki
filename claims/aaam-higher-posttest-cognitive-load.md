@@ -48,3 +48,4 @@ One-way ANCOVA on posttest cognitive load total scores, controlling for pretest 
 - [No significant group × gender interaction on posttest cognitive load: the effect of assessment type did not vary by gender](aaam-no-group-gender-interaction-cognitive-load.md) — related
 - [Gender does not significantly moderate the effect of AI-supported PBL on computational thinking or academic achievement](gender-does-not-moderate-ai-pbl-effects.md) — related
 - [AI-assisted assessment produced higher web design and development achievement scores than traditional assessment after controlling for pretest achievement and gender](aaam-higher-wdd-achievement.md) — related
+- [After controlling for pretest achievement, Treatment students scored significantly higher on posttest mathematics achievement than Control students, with an adjusted mean difference of 5.15 points](cognitively-grounded-blended-math-higher-posttest.md) — related

@@ -50,3 +50,4 @@ Univariate ANOVA on change scores for the soil science unit, part of the same cr
 - [Students achieved higher pretest-to-posttest change scores when a unit was sequenced to begin with their preferred mode of grasping information, regardless of unit content](matched-sequence-higher-change-scores.md) — related
 - [Cognitive sequence of instruction had a large main effect on change scores on both STEM units](sequence-main-effect-change-scores.md) — related
 - [On the water science unit, student preference for grasping information interacted with cognitive sequence of instruction in predicting pretest-to-posttest change scores](water-unit-grasping-sequence-interaction.md) — related
+- [The intervention increased elementary students' content knowledge about soil](cs-intervention-increases-soil-content-knowledge.md) — related

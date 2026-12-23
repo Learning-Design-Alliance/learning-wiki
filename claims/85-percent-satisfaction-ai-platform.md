@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Yermaganbetova M 2026: no comparison group (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i?` 85% of experimental-group students expressed satisfaction with the platform's learning experience and would recommend it for other courses. [→ Yermaganbetova M 2026](#yermaganbetova-m-2026)

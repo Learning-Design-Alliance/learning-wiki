@@ -71,3 +71,4 @@ Same 5000-resample bootstrap analysis. The indirect path through basic psycholog
 - [AI literacy directly and positively predicts learning engagement among university students](ai-literacy-predicts-learning-engagement.md) — related
 - [Teacher support indirectly relates to psychological well-being through the chain basic psychological needs → learning motivation, with a small supplementary effect](chain-mediation-teacher-support-wellbeing.md) — related
 - [The effect of gamification on involvement and flow was mediated by specific positive emotions (interest, enthusiasm, inspiration, attentiveness)](positive-emotions-mediate-gamification-engagement.md) — related
+- [Basic psychological needs do not significantly mediate the effect of developmental feedback on learning engagement](no-significant-bpn-mediation-feedback-engagement.md) — related

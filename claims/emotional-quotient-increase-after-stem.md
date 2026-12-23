@@ -46,6 +46,6 @@ Pre-post comparison in the single-class STEM education study using a 35-item fiv
 
 ## Related Claims
 - [Hotelling T2 Post Stem Gains Significant](hotelling-t2-post-stem-gains-significant.md)
-- [Undergraduate students' classroom action research competency was higher after implementing the STEM lesson plans than before](car-competency-increase-after-stem.md) — related
+- [Undergraduate students' self-rated classroom action research competency was higher after implementing the STEM lesson plans than before](car-competency-increase-after-stem.md) — related
 - [Undergraduate students' attitude toward research conduction was significantly higher after implementing the STEM lesson plans than before](research-attitude-increase-after-stem.md) — related
 - [STEM education lesson plans for an undergraduate research course achieved an efficiency of 87.12/74.17, meeting the set 75/75 criteria](stem-lesson-plans-efficiency-87-12-74-17.md) — related

@@ -42,6 +42,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person · recheck by 2027: local conditions change quickly
+> **Design limits** · Skar 2024: no comparison group · Skar 2024 (2): no comparison group · Skar 2024 (3): no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Across all 40 activities, FUS teachers averaged a satisfaction score of 4.80 (SD = 0.5) with their implementation. [→ Skar 2024](#skar-2024)

@@ -44,8 +44,8 @@ The article recommends that stakeholders like the health ministry, employers and
 
 - [After ANCOVA adjustment for confounders, the WhatsApp intervention significantly improved infection prevention and control and leadership and communication scores, but not COVID-19 knowledge](../claims/ancova-significant-two-of-three-domains.md) [+W]
 - [Content analysis of participant messages found mostly appreciation, plus questions, requests for more interventions, and improvement feedback](../claims/whatsapp-content-analysis-participant-themes.md) [+W]
-- [Nurses in a WhatsApp-based continued-learning intervention group show significantly higher post-intervention means than controls in all three learning areas](../claims/whatsapp-intervention-higher-posttest-means-all-areas.md) [+W]
-- [Item-level post-test results show significant intervention-group advantages on specific knowledge, confidence, and ability items in all three learning areas](../claims/whatsapp-item-level-significant-improvements.md) [+W]
+- [Nurses in a continued-learning intervention delivered by WhatsApp and Zoom rated themselves significantly higher than controls did in all three learning areas](../claims/whatsapp-intervention-higher-posttest-means-all-areas.md) [+W]
+- [Item-level post-test results show significant intervention-group advantages on specific self-rated knowledge, confidence, and ability items in all three learning areas](../claims/whatsapp-item-level-significant-improvements.md) [+W]
 
 ## Related Strategies
 

@@ -13,7 +13,7 @@ generated:
 # Peer Instruction
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 1 claim (1 for) · 2 studies (2 causal), `q2` · 0 of 2 report an effect size
+> **Evidence** · 2 claims (2 for) · 3 studies (3 causal), `q2` · 1 of 3 report an effect size · 1 claim rests on one study
 
 ## Description
 Peer instruction is the element in which learners explain, compare, and revise answers with one another around conceptual questions.
@@ -27,6 +27,7 @@ Peer instruction is the element in which learners explain, compare, and revise a
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
 - [Peer Discussion Improves Conceptual Understanding](../claims/peer-discussion-improves-conceptual-understanding.md) [+M]
+- [A BOPPPS-based peer instruction approach was associated with higher final physiology examination scores than lecture-based teaching in a class-based quasi-experiment](../claims/boppps-peer-instruction-higher-physiology-exam-scores.md) [+M] — attached 2026-12-23 from Zhifang Zhao et al. (2026), which proposed "BOPPPS-based peer instruction model supported by the Chaoxing Xuexitong platform"; tests this page's relationship.
 
 ## Related Elements
 - [Peer Discussion](peer-discussion.md)

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Lashari 2022: the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` The authors report that digital storytelling-based instruction facilitated the flipped classroom's learning environment and that student academic performance was enhanced. [→ Lashari 2022](#lashari-2022)

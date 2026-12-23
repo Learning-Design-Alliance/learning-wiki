@@ -47,3 +47,4 @@ Descriptive learning-trajectory analysis of the within-subjects crossover study 
 ## Related Claims
 - [AR guidance during live welding produced significantly better unassisted test performance than video instruction, driven by work angle and travel speed](ar-guidance-better-unassisted-test-performance.md) — related
 - [Learning curves from tutor logs show in-tutor learning in both conditions, with steeper AFM slopes in conceptual than procedural conditions](tutor-log-learning-curves-fractions.md) — related
+- [The haptic-feedback group showed a steeper learning slope in completion time across VR training sessions, despite remaining slower overall](haptic-group-steeper-learning-slope-completion-time.md) — related

@@ -55,3 +55,4 @@ Independent samples t tests of pre-test means between the two groups (n = 21 eac
 - [Intervention classrooms scored significantly higher than control classrooms on all CLASS dimensions at baseline](baseline-imbalance-class-scores.md) — reports the opposite
 - [No significant pre-intervention difference in creative thinking scores between the experimental and control groups](pjbl-tps-pretest-no-significant-difference.md) — related
 - [The control group showed no significant pre-to-post change on any learning self-efficacy dimension](control-group-no-self-efficacy-change.md) — related
+- [Baseline speaking self-efficacy and motivation did not differ significantly between the two intact classes before the intervention](ytvp-baseline-equivalence-two-intact-classes.md) — related

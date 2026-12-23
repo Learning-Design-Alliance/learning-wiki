@@ -47,3 +47,4 @@ Narrative synthesis of qualitative and mixed-methods studies (interviews with te
 ## Related Claims
 - [Co-regulation strategies were reported to create a safe, positive classroom climate and to help youth manage emotions](co-regulation-supports-climate-and-youth-emotion-regulation.md) — related
 - [Positive teacher-student relationships fulfill relatedness needs and support internalization of learning](relatedness-care-support-internalization.md) — related
+- [Children in the intervention group reported more positive classroom experiences, with teacher language warmth showing the largest difference](children-classroom-feedback-intervention-group.md) — related

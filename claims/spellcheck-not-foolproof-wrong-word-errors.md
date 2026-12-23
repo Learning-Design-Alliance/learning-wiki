@@ -69,3 +69,4 @@ The review reports that "in some studies, the upper bound of spellcheck efficacy
 - [LLM-based scoring of Spanish argumentative writing achieves 60–80% per-item accuracy, slightly below human inter-rater agreement](llm-scoring-spanish-writing-60-80-accuracy-below-human-agreement.md) — related
 - [Only 155 of 2,005 misspellings occur in words on the Simplified Spelling Board's first recommended lists](few-errors-in-spelling-board-lists.md) — related
 - [Character-level embeddings increase robustness to student misspellings, but spelling correction as pre-processing was found more effective](character-embeddings-misspelling-robustness-mixed.md) — related
+- [Error rate per 100 words decreased from 7.84 to 4.12 after corpus consultation, in one group measured before and after with no comparison group](corpus-consultation-error-rate-halving.md) — related

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Semilarski H 2022: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i?` Compared to the control group (N = 162), the experimental group was significantly higher in Life Science (three of four DCIs), Earth Science (four of six DCIs), all Physics DCIs, and all Models and Systems DCIs, but showed no significant difference in any Chemistry DCI. [→ Semilarski H 2022](#semilarski-h-2022)

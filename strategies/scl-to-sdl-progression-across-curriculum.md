@@ -52,6 +52,8 @@ The article recommends introducing active methods progressively: "Introducing th
 - [Sequence VR early and manikin training later in an integrated preclinical dental curriculum](integrated-vr-then-manikin-curriculum-sequence.md)
 - [Have students generate specific learning objectives from resource material and compare them with facilitator-generated objectives during the SDL session](student-generated-slos-compared-with-facilitator-objectives.md)
 - [Integrate PBL activities that deliberately target both cognitive and interpersonal dimensions of practice, introduced earlier in the curriculum](pbl-dual-cognitive-interpersonal-integration-strategy.md)
+- [Integrate jigsaw learning for introducing conceptually difficult topics with student-generated flashcards for later revision and self-directed retrieval practice](jigsaw-introduction-flashcard-revision-integration-strategy.md)
+- [Incorporate mentoring, early clinical exposure, and active learning approaches to support motivation during early academic transitions](motivation-support-early-academic-transitions.md)
 
 ## Examples
 -

@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Jafree SR 2022: the intervention came bundled with another change (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i?` Holding baseline results, age, gender, income, years of work, degree type, and type of contract constant, the intervention group scored significantly higher in infection prevention and control and in leadership and communication, while the COVID-19 knowledge difference was not significant. [→ Jafree SR 2022](#jafree-sr-2022)
@@ -43,6 +44,6 @@ ANCOVA on post-intervention scores of the RCT (n = 208) with confounding variabl
 
 
 ## Related Claims
-- [Nurses in a WhatsApp-based continued-learning intervention group show significantly higher post-intervention means than controls in all three learning areas](whatsapp-intervention-higher-posttest-means-all-areas.md) — reports the opposite
-- [Item-level post-test results show significant intervention-group advantages on specific knowledge, confidence, and ability items in all three learning areas](whatsapp-item-level-significant-improvements.md) — related
+- [Nurses in a continued-learning intervention delivered by WhatsApp and Zoom rated themselves significantly higher than controls did in all three learning areas](whatsapp-intervention-higher-posttest-means-all-areas.md) — reports the opposite
+- [Item-level post-test results show significant intervention-group advantages on specific self-rated knowledge, confidence, and ability items in all three learning areas](whatsapp-item-level-significant-improvements.md) — related
 - [Socio-demographic characteristics show no significant association with post-intervention learning except that BSc-degree nurses improved more than Diploma holders in leadership and communication](bsc-nurses-greater-leadership-learning-gains.md) — related

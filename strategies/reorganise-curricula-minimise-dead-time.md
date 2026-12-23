@@ -50,6 +50,7 @@ Facing finite curricular time and pressure on clinical supervisors, participants
 ## Related Strategies
 
 - [Make family caregivers explicit in existing nursing content rather than adding new material](make-family-caregivers-explicit-strategy.md)
+- [Reorganise existing curricular spaces such as physical education as relational learning environments structured around paired interaction](reorganise-curricular-spaces-as-relational-environments.md)
 
 ## Examples
 -

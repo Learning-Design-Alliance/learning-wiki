@@ -55,3 +55,4 @@ An exploratory blinded review in which 25% of student responses were double mark
 - [The GAI hint-generating workflow produced feedback statistically indistinguishable from expert teachers' feedback and was rated helpful by most students](gai-hint-workflow-quality-validation.md) — possibly the same claim (merge candidate)
 - [In a small blinded human pilot, ToST receives the strongest learner self-ratings on helpfulness, clarity, willingness to continue, and manageability](tost-human-pilot-learner-ratings.md) — related
 - [Increased expressiveness did not differ significantly between the GPT and control groups](expressiveness-no-group-difference.md) — related
+- [AI-generated feedback was statistically equivalent to teacher feedback on revised-essay quality within a prespecified ±0.35 SD margin](ai-feedback-equivalent-to-teacher-on-performance.md) — related

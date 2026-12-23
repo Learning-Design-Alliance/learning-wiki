@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Eneogu et al. 2024: groups were assigned but students were analysed as independent · Eneogu et al. 2024 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q3 i3` A significant time-treatment interaction (F (2, 332) = 854.295, η² = 0.837) showed that the mean academic stress ratings of the intervention group went down over time while the waitlisted group's did not. [→ Eneogu et al. 2024](#eneogu-et-al-2024)

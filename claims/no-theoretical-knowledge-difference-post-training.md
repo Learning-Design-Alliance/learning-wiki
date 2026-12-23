@@ -53,3 +53,4 @@ Theoretical-knowledge subscore in the same randomized comparison, one week after
 - [Pre-class test scores did not differ between BOPPPS-CBL and LBL groups at baseline](boppps-cbl-lbl-equal-pre-class-scores.md) — related
 - [BOPPPS-CBL retention advantage at six months: higher total and application scores than LBL, while the LBL group's application score showed no significant gain over baseline](boppps-cbl-retention-advantage-six-months.md) — related
 - [BOPPPS-CBL training yields significantly higher total and ECG-interpretation (application) scores than LBL one week after training](boppps-cbl-higher-total-application-scores-post-training.md) — related
+- [BOPPPS-PBL advantages concentrated in comprehension, application and engagement measures, not basic factual recall](boppps-pbl-higher-order-score-advantages.md) — related

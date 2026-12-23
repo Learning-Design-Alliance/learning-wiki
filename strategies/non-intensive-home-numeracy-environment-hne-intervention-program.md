@@ -75,6 +75,7 @@ The home numeracy environment — especially the frequency of parent–child act
 - [Increase intervention intensity and add a parenting component to preschool social skills programs](minipally-intensity-parent-component-strategy.md)
 - [Combine tailored face-to-face sessions with daily home app practice to shorten specialized training for children with mathematical difficulty](tailored-training-plus-home-app-shortens-sessions.md)
 - [Support home math game interventions with in-person training, materials binders, incentives, and customized weekly text reminders](home-math-intervention-implementation-supports.md)
+- [Deliver structured, play-based math activities at home with guided parental involvement](structured-home-based-math-with-parent-involvement.md)
 
 ## Examples
 - **[Bedtime Math](https://bedtimemath.org)** — A free app and book series delivering a daily short story with leveled math questions; a randomized study found gains in children's math achievement over the school year, largest for children of math-anxious parents ([Berkowitz et al., 2015](https://doi.org/10.1126/science.aac7427)).

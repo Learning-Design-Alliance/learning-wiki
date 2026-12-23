@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Bora 2025: no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` Attendance to phonics instruction did not significantly predict gains in letter-name knowledge (β = 0.08, p = 0.10). [→ Bora 2025](#bora-2025)
@@ -52,3 +53,4 @@ Hierarchical regression predicting post-test letter-name knowledge: attendance a
 - [Attendance at classroom phonics lessons uniquely predicted gains in letter-sound knowledge and phoneme blending](attendance-predicts-letter-sound-phoneme-blending.md) — related
 - [Initial letter-sound knowledge and phonological awareness were not uniquely related to growth in each other](letter-sound-knowledge-no-unique-bidirectional-relation.md) — related
 - [An 11-week teacher-delivered phonological awareness intervention significantly improves kindergarten children's phoneme segmentation, letter knowledge, reading, and invented spelling](teacher-delivered-phoneme-awareness-kindergarten-improves-early-literacy.md) — related
+- [Amount of attendance at teacher-led phonics instruction predicted intervention groups' paper-based letter sound knowledge gains](attendance-predicts-letter-sound-gains.md) — related

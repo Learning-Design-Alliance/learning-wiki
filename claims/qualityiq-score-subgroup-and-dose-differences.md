@@ -110,3 +110,4 @@ Comparison of first-week scores found "no significant difference in their scores
 - [Female non-UK graduates registered with the GMC had nearly one and a half times the odds of passing PACES compared with male counterparts](non-uk-gmc-registered-female-advantage-or-1-47.md) — related
 - [Male students outperform female students across all four competence domains in self-rated emergency response competence](sex-difference-competence-males-higher.md) — reports the opposite
 - [Male and female candidates differed significantly in ethnicity, PMQ region, GMC registration and examination centre location](candidate-demographics-differ-by-sex.md) — related
+- [Male sex was associated with lower odds of successful knowledge gain, while training in a non–primary care–oriented specialty was associated with higher odds](learner-characteristics-predict-knowledge-gain-success.md) — related

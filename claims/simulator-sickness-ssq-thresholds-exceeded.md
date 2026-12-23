@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Muñoz JE 2020: no comparison group (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i?` Three officers scored above the sickness threshold on all four SSQ aspects and six had high nausea and disorientation subscale scores, while overall experience was described positively. [→ Muñoz JE 2020](#munoz-je-2020)

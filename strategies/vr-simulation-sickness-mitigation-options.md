@@ -48,7 +48,8 @@ The study employed three mitigation techniques to minimize simulation sickness: 
 - [Motion sickness after the iVR experience was negligible for most participants, but a minority felt significant discomfort](../claims/ivr-motion-sickness-negligible-minority-discomfort.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Manage VR exposure with scheduled breaks, gradual acclimatisation, and ergonomic optimisation](structured-vr-exposure-management-breaks-acclimatisation.md)
 
 ## Examples
 -

@@ -61,3 +61,4 @@ Post-video knowledge test in a randomized study of TalkTools clients: "19 profes
 - [VR-based soft skills training produces significantly larger knowledge gains than traditional workshop training, with a large effect size](vr-training-larger-knowledge-gains-than-traditional.md) — related
 - [In Phase 3 of the FireGuard program, contextual VR training achieved larger post-test learning gains than non-contextual VR training on the same hardware and facts](contextual-vr-larger-gains-noncontextual-fireguard.md) — related
 - [Immersive-video students outperformed non-immersive-video students on placement sub-items covering assessment planning, oromotor/cranial nerve procedures, swallow trials, and clinical reasoning, but not on the other five rated sub-items](immersive-video-placement-subitem-advantages.md) — related
+- [VR group outperformed lecture group on MCQ learning performance (d = 1.00)](vr-outperformed-mcq-learning.md) — reports the opposite

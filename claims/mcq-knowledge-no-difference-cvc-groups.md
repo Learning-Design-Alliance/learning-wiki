@@ -48,3 +48,4 @@ Secondary outcome analysis in the same randomized study, using a 20-item knowled
 - [Multimodal active learning (flipped classroom plus modified Peyton's 4-steps during simulation) did not produce better composite learning outcomes than simulation alone for CVC insertion training](multimodal-active-learning-no-better-composite-cvc.md) — related
 - [AI multimodal feedback produces post-test learning gains equivalent to educator feedback after controlling for pre-test performance](ai-multimodal-feedback-equivalent-learning-gains.md) — related
 - [Pre-session MCQ knowledge scores did not differ significantly between the VR and conventional groups](vr360-pre-mcqs-no-difference.md) — related
+- [Median OSCE total scores did not differ between multimodal-training and conventional-training residents](osce-median-scores-no-difference.md) — related

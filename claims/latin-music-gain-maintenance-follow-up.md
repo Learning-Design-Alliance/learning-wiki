@@ -46,3 +46,4 @@ In the 7 × 3 ANOVA on Rotating Can scores, all experimental subgroups improved 
 - [Executive-function gains from the music intervention were concentrated in the Latin music group, with no stable hierarchical gradient across the six styles](latin-music-style-advantage-concentrated.md) — related
 - [The music intervention improves preschool children's working memory relative to control, with gains maintained at follow-up](music-clapping-improves-preschool-working-memory.md) — a broader claim this one bears on
 - [Music interventions show moderately strong evidence for EF change including inhibitory control, possibly stronger with greater intensity and longevity](music-interventions-preschool-ef-efficacy.md) — a broader claim this one bears on
+- [Joint phonological-awareness and executive-function training improves the executive functions themselves, with persistent one-year effects](combined-training-improves-executive-functions.md) — related

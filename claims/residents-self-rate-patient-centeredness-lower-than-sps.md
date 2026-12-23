@@ -47,3 +47,4 @@ Comparison of PPC questionnaire responses in the pre/post controlled study of 54
 ## Related Claims
 - [Third-year medical students rate their own SDM skills lower than standardized patients rate them](students-rate-sdm-lower-than-sps.md) — related
 - [Students rate their own empathy higher than standardized patients rate them](students-rate-empathy-higher-than-sps.md) — reports the opposite
+- [Approximately two-thirds of simulation participants assigned themselves lower scores than their instructors assigned them in formative self-assessment](simulation-self-assessment-lower-than-instructor.md) — related

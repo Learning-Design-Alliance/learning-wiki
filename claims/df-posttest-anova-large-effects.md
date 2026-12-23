@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Xodabande I 2022: the intervention came bundled with another change (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i3` Post-test scores on the NAWLT (eta squared = 0.45) and the VKT (eta squared = 0.35) differed significantly across the digital flashcard, paper flashcard, and word-list groups. [→ Xodabande I 2022](#xodabande-i-2022)

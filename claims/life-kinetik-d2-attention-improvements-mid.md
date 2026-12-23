@@ -66,3 +66,5 @@ Repeated measures ANOVA on the d2 commissions-error parameter (E2) in the same s
 - [Omissions, commissions and variation index of the d2 test are not related to any physical fitness variable](d2-error-measures-unrelated-to-fitness.md) — related
 - [Rope-skipping improved d2 attention accuracy (TN-E) relative to control, with a medium interaction effect](rope-skipping-improves-d2-tn-e-accuracy.md) — related
 - [Adolescents in the higher physical fitness cluster score better on attention and concentration than the lower-fitness cluster, in both boys and girls](higher-fitness-cluster-better-attention.md) — related
+- [The control group showed no statistically significant change over time on either outcome, though its confidence intervals did not exclude small changes](control-group-change-not-significant-both-outcomes.md) — related
+- [Participation in a 12-week sports-based cognitive game development program produced a greater improvement in selective attention (d2 TN-E) than no intervention in active athletes](sports-cognitive-game-program-improves-selective-attention.md) — related

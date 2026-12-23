@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Sottilare 2023: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` In one group with no comparison group, problem behavior fell from pre-test to post-test after implementation of CICO, with Tau-U effect sizes of 0.16, 0.56, and 0.61 for Evan, Jeremy, and James, respectively. [→ Sottilare 2023](#sottilare-2023)

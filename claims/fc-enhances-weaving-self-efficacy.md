@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3` · `i3` large
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Annette Akuamoah Boateng 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i3` After controlling for pre-test self-efficacy, the FC group's post-test self-efficacy was significantly higher than the control group's (η2p = 0.194). [→ Annette Akuamoah Boateng 2022](#annette-akuamoah-boateng-2022)
@@ -55,3 +56,5 @@ ANCOVA on the 8-item MSLQ self-efficacy scale (Cronbach's alpha = 0.94) with pre
 - [Peer-teaching flipped classroom students show higher calculus conceptual understanding than conventional flipped classroom students after controlling for pretest](ptfc-beats-cfc-conceptual-understanding.md) — related
 - [Experimental-group students reported that the flipped classroom advanced self-efficacy and supported learner engagement](fc-students-report-engagement-self-efficacy.md) — related
 - [Flipped classroom instruction backed by digital storytelling lectures significantly improved K-12 physics post-test achievement compared with pre-test performance](dst-flipped-classroom-improved-physics-achievement.md) — related
+- [Integrating collaborative concept mapping into flipped classroom instruction yields higher academic achievement than conventional flipped instruction after controlling for pre-test scores](ccm-fc-higher-academic-achievement.md) — related
+- [VR-based training reduces Nanjing brocade weaving skill mastery time by 64.9% compared with oral master-apprentice instruction](vr-weaving-training-shortens-mastery-time.md) — related

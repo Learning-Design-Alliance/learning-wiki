@@ -98,3 +98,4 @@ Participant-reported barrier within team dynamics sub-theme; the article also no
 - [Anonymous peer review supports perceived relatedness: students learned from peers' perspectives, but distrust of peer markers and uneven participation undermined it](anonymous-peer-review-perceived-relatedness.md) — related
 - [Students reported that weekly project-progress reporting in online PBL pushed them to study harder and manage time better](weekly-progress-reporting-study-harder.md) — related
 - [PBL curricula instill more confidence in social and communication skills among undergraduate medical students](pbl-confidence-social-communication-skills.md) — related
+- [Students describe reflection, self-monitoring, and learning artifacts as supporting understanding, responsibility, and perceived agency](interviews-reflective-processes-agency.md) — related

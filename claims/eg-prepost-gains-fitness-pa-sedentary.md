@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2021 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Melero-Canas 2021: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` The experimental group improved significantly in speed–agility (p = 0.000), strength (p = 0.000), agility (p = 0.000) and cardiorespiratory fitness (p = 0.001) from pre- to post-test. [→ Melero-Canas 2021](#melero-canas-2021)

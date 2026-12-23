@@ -55,6 +55,7 @@ The article recommends that chatbot-based ICT methods aim "not to replace human 
 - [Complement AI tutoring with group recitations or instructor guidance rather than treating it as a replacement for human instruction](complement-ai-tutoring-with-human-instruction.md)
 - [Combine ChatGPT with human teachers in dialogic teaching rather than replacing human teachers](combine-chatgpt-with-human-teachers-strategy.md)
 - [Deploy AI chatbots across general language learning and specific ESP courses](deploy-chatbots-in-esp-and-language-courses.md)
+- [Deploy pedagogically designed speech-based chatbots as supplementary, curriculum-aligned speaking practice integrated with classroom instruction](chatbot-supplementary-speaking-practice-strategy.md)
 
 ## Examples
 -

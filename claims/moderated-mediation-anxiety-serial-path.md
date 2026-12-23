@@ -61,3 +61,4 @@ Index of moderated mediation with Monte Carlo confidence intervals (20,000 draws
 - [Challenge emotions mediate the association between GenAI literacy and GenAI-assisted self-regulated learning behaviors, with a relatively small indirect effect](challenge-emotions-mediation-genai-literacy-srlb.md) — related
 - [Open science engagement significantly moderates the mediated pathway, amplifying the indirect effect by 58% under high-engagement conditions](open-science-moderates-mediated-pathway-58-percent.md) — related
 - [Mobile AI-powered ChatGPT post-lesson review fosters increased motivation, perceived learning, and trust](chatgpt-mobile-review-motivation-trust.md) — related
+- [Prior AI credibility belief moderates the AI-versus-human indirect effect on T3 motivation, with high-belief learners benefiting; achievement-path moderation does not reach significance](prior-ai-credibility-belief-moderates-ai-feedback-indirect-effect.md) — related

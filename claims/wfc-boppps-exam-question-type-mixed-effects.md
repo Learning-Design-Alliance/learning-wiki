@@ -70,3 +70,5 @@ The Results section states there "was a large effect size for the intervention o
 - [Medical students prefer multiple choice questions over fill-in-the-blank questions on anatomy practical exams](students-prefer-mcq-over-fill-in-blank-anatomy-practicals.md) — related
 - [The numerical problem format correlated more weakly with final exam score (r = 0.430) than the fill-in-the-blank format (r = 0.830)](numerical-problem-weakest-final-exam-correlation.md) — related
 - [In one nonrandomised quasi-experiment, a BOPPPS-based blended teaching class scored significantly higher on final examination and process assessment than a traditional lecture-based class](boppps-higher-final-exam-process-assessment.md) — a broader claim this one bears on
+- [The integrated group outperformed the conventional group on case-based problem-solving and transfer tasks but not on multiple-choice questions](integrated-better-transfer-not-mcq.md) — related
+- [The jigsaw post-test advantage held for fill-in-the-blank and short-answer items but not for multiple-choice items](jigsaw-advantage-constructed-response-not-mcqs.md) — related

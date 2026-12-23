@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Higher education students' interpersonal and problem-solving skills scores rose significantly from pretest to posttest in the experimental group after service-learning, in a within-group pretest–posttest comparison (r = .343)"
-description: "Higher education students' interpersonal and problem-solving skills scores rose significantly from pretest to posttest in the experimental group after service-learning, in a within-group pretest–posttest comparison (r = .343)"
+title: "Higher education students' self-reported interpersonal and problem-solving skills rose significantly from pretest to posttest in the experimental group after service-learning, in a within-group pretest–posttest comparison (r = .343)"
+description: "Higher education students' self-reported interpersonal and problem-solving skills rose significantly from pretest to posttest in the experimental group after service-learning, in a within-group pretest–posttest comparison (r = .343)"
 id: sl-improves-interpersonal-problem-solving-skills
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 1
 ---
 
-# Higher education students' interpersonal and problem-solving skills scores rose significantly from pretest to posttest in the experimental group after service-learning, in a within-group pretest–posttest comparison (r = .343)
+# Higher education students' self-reported interpersonal and problem-solving skills rose significantly from pretest to posttest in the experimental group after service-learning, in a within-group pretest–posttest comparison (r = .343)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3` · `i2` medium
@@ -47,4 +47,4 @@ Quasi-experimental study of 194 higher education students in Ecuador and Chile u
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [ANCOVA controlling for pretest and age shows service-learning has a modest, domain-specific effect on Civic Action and Interpersonal Skills](sl-ancova-modest-domain-specific-effect.md) — a broader claim this one bears on
+- [ANCOVA controlling for pretest and age shows a modest, domain-specific advantage for service-learning on self-reported Civic Action and Interpersonal Skills](sl-ancova-modest-domain-specific-effect.md) — a broader claim this one bears on

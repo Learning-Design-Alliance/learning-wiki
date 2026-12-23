@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Soon-Ok Kim 2021: the intervention came bundled with another change (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` At posttest, the experimental group's self-efficacy in coping with emergencies was significantly higher than the control group's. [→ Soon-Ok Kim 2021](#soon-ok-kim-2021)
@@ -46,9 +47,9 @@ In the nonequivalent control group pretest–posttest study, the "average score 
 
 ## Related Claims
 - [Case-based small-group emergency education increased care workers' confidence in communication more than lecture-based education](cbl-program-increased-communication-confidence.md) — related
-- [Case-based small-group emergency education increased care workers' emergency knowledge more than lecture-based education](cbl-program-increased-emergency-knowledge.md) — related
+- [Care workers given case-based small-group emergency education with simulator practice rated their emergency knowledge higher than those given lecture-based education](cbl-program-increased-emergency-knowledge.md) — related
 - [Case-based small-group emergency education with practical training increased care workers' emergency performance more than lecture-based education](cbl-program-increased-emergency-performance.md) — related
-- [Case-based small-group emergency education increased care workers' emergency coping ability, including its basic life support and general first aid subscales](cbl-program-increased-emergency-coping-ability.md) — related
+- [Care workers given case-based small-group emergency education with simulator practice rated their emergency coping ability higher than controls, including its basic life support and general first aid subscales](cbl-program-increased-emergency-coping-ability.md) — related
 - [No statistically significant difference emerged between emergency knowledge and performance levels at posttest in either group](no-knowledge-performance-difference-posttest.md) — related
 - [Virtual reality simulation training improved reserve nurses' theoretical knowledge, emergency care capability, and total disaster preparedness, but not post-disaster management](vr-simulation-training-improved-response-capability.md) — related
 - [An immersive cinematic escape room approach improved nurses' disaster preparedness over time compared with traditional teaching](immersive-cinematic-escape-room-improved-preparedness.md) — related

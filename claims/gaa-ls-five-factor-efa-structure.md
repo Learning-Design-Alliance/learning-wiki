@@ -60,3 +60,4 @@ Study 1 exploratory factor analysis with 486 students using principal axis facto
 - [ASPECT's 16 items load onto three engagement factors (value of group activity, personal effort, instructor contribution) with Cronbach's alpha 0.78–0.91](aspect-sixteen-items-three-factors.md) — related
 - [The knowledge section of the liberal birthing position questionnaire shows good reliability and structural validity, with four factors explaining 41.0% of variance and Cronbach's alpha of 0.890](knowledge-section-28-items-reliable-valid.md) — related
 - [Factor analysis condenses the five competency dimensions into two principal components — \"design thinking and spatial construction capability\" and \"technical expression capability\" — explaining 76.8% of total variance](two-competency-clusters-factor-analysis.md) — related
+- [The five-dimension VR teaching questionnaire shows good overall reliability and construct validity](vr-questionnaire-reliability-validity.md) — related

@@ -45,7 +45,7 @@ Qualitative interviews with 50 experimental-group students and four teachers abo
 
 
 ## Related Claims
-- [Gamified virtual dance favors information literacy, digital content creation and problem resolution posttest, but not communication or digital security](gamified-dance-digital-competence-dimensions-mixed-effects.md) — related
+- [Posttest self-ratings favored a gamified virtual dance group on information literacy, digital content creation and problem resolution, but not communication or digital security](gamified-dance-digital-competence-dimensions-mixed-effects.md) — related
 - [Gamified virtual dance produces higher posttest emotional competences than face-to-face dance in Covid-19-infected university students](gamified-dance-emotional-competences-posttest-gains.md) — related
 - [Gamified virtual dance improves posttest socio-emotional skills overall, but self-esteem improves in both groups without significant intergroup difference](gamified-dance-socioemotional-skills-gains-self-esteem-null.md) — related
 - [Asynchronous video communication and feedback enhance social presence and helped sustain engagement and connections between socially isolated faculty and students during the COVID-19 shift online](asynchronous-video-enhances-social-presence-covid.md) — related

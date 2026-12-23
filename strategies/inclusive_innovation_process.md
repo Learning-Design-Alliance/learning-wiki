@@ -81,6 +81,7 @@ The framework applies participatory design principles to educational change: sol
 - [Iterative teacher–researcher focus-group co-design of progress-monitoring tools](iterative-teacher-researcher-focus-group-co-design.md)
 - [Use an R&D methodology to incorporate internet-sourced perspectives into an innovative educational program for teacher learning](internet-sourced-perspectives-r-and-d-program-development.md)
 - [Co-design participatory mental health interventions with students, such as peer mentoring, student-led platforms, and literacy campaigns](participatory-co-created-mental-health-interventions.md)
+- [Participatory student-led co-design pipeline for developing immersive career-learning experiences](student-led-codesign-pipeline-immersive-learning.md)
 
 ## Examples
 - A school district convened a team of students, district administrators, teachers, community organizations, and the Center for Inclusive Innovation to address an equity-related problem; students led professional development on racialized experiences that educators rated as highly impactful.

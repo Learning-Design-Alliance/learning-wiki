@@ -136,3 +136,4 @@ The chapter reports, citing prior systematic reviews, that the assumption that m
 - [Higher perceived presence and realism are associated with lower extraneous cognitive load, which in turn relates to more aid use and more time spent in VR training](sem-presence-realism-lower-extraneous-load.md) — reports the opposite
 - [Having more realistic VR control devices does not necessarily guarantee a higher level of user experience](more-realism-not-guarantee-better-ux.md) — a narrower finding that bears on this claim
 - [Motivation gains were largest in the semester with the most XR-immersive activities (Fall 2019) compared with the semester of minimal implementation (Fall 2018), though no control condition existed](more-xr-content-higher-motivation-no-control.md) — reports the opposite
+- [VR-supported physics instruction produced significantly higher learner motivation than conventional laboratory instruction](vr-instruction-higher-learner-motivation.md) — related

@@ -51,3 +51,5 @@ Frequency analysis of checklist ratings for the 61 students across three semeste
 - [The RFPETM group had a far larger proportion of students rated excellent (69.77%) on final scores than the TPETM group (4.62%)](rfpetm-excellent-final-score-proportion-69-77-percent.md) — related
 - [PBL students achieve significantly higher excellent-rate proportions on EBERs-ISH theoretical assessments than LBL students, with no significant differences in good or fail rates](pbl-higher-theoretical-excellent-rate-ebers-ish.md) — related
 - [Twenty of 30 integrated-arm residents reached the 'excellent' clinical-skills threshold versus one and zero in the other arms](excellent-clinical-skills-threshold-integrated-arm.md) — related
+- [A far larger share of simulation-cohort students reached the good knowledge category after training compared with the control cohort](knowledge-category-shift-simulation-vs-control.md) — related
+- [The three-step teaching cohort achieved higher clinical performance ratings across all five core pediatric dentistry procedures, with lower fail rates](three-step-clinical-skills-improved.md) — related

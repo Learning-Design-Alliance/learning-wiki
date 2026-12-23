@@ -59,3 +59,4 @@ McNemar tests on pre-test versus 6-week retention-test benchmark attainment show
 - [Virtual patient and small-group teaching groups show no significant difference in theoretical test performance six weeks after the intervention](vp-sgt-no-difference-six-week-retention.md) — related
 - [Both teaching methods significantly improved quiz scores from pre- to post-quiz within each group](both-methods-improve-quiz-scores-pre-to-post.md) — related
 - [In one uncontrolled pre-post study, intervention-group accuracy rose significantly from baseline to final training and was similar at follow-up and under distraction](lp-accuracy-retention-stability.md) — related
+- [During regular retraining, theoretical and operational scores rose from pre-test to post-test within both lecture-based and integrated groups](regular-retraining-improves-retention.md) — related

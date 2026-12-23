@@ -41,6 +41,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1`–`r2` · `q2` · `i3` large
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Sebsibe AS and Abdella NM 2025 (2): groups were assigned but students were analysed as independent · Sebsibe AS and Abdella NM 2025 (3): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i?` In a quasi-experiment with non-equivalent groups, the GeoGebra group scored significantly higher on the quadratic-function post-test than the control group, with the experimental group showing a higher average achievement. [→ Sebsibe AS and Abdella NM 2025](#sebsibe-as-and-abdella-nm-2025)

@@ -62,3 +62,4 @@ The article reports, citing an international study, that growth mindset beliefs 
 - [Postsurvey growth-mindset beliefs are only weakly correlated with final course grades (ρ = 0.2)](mindset-beliefs-weakly-correlated-final-grades-astronomy.md) — reports the opposite
 - [Socioeconomic disadvantage may moderate the association between growth mindset and SRL, with smaller correlations in more disadvantaged subgroups](socioeconomic-disadvantage-may-moderate-mindset-srl.md) — reports the opposite
 - [Growth mindset is positively correlated with academic achievement in large generalizable samples, with stronger associations among struggling students](mindset-achievement-correlation-large-samples.md) — possibly the same claim (merge candidate)
+- [Within the Treatment group, growth mindset was moderately associated with mathematics gains](growth-mindset-moderately-associated-with-math-gains.md) — a narrower finding that bears on this claim

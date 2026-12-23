@@ -84,3 +84,4 @@ Independent samples t-test comparing digital distraction between male and female
 - [General experience of the journal club differed by gender and course, with engagement and clarity ratings varying between groups](journal-club-engagement-clarity-group-differences.md) — reports the opposite
 - [Socio-demographic characteristics and A-level qualifications did not distinguish course-completers from non-completers among identified struggling students](demographics-alevels-not-distinguish-strugglers.md) — related
 - [Demographic composition of the trial sample: no significant gender difference, but significant differences in age and tribe](cti-trial-demographic-differences.md) — related
+- [Perceptions of the VR environment do not differ significantly between educational-technology majors and non-technical majors](no-major-differences-vr-perceptions.md) — related

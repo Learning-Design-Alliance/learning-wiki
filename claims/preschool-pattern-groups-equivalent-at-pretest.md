@@ -51,3 +51,4 @@ Pre-test analysis of the 14-item pattern test across the two experimental groups
 - The three groups were equivalent on EPT pre-test scores before the intervention — related
 - [Baseline EMQ scores did not differ between GGR and SNAPPS groups, ensuring equivalent starting clinical reasoning skills](ggr-snapps-equivalent-baseline.md) — related
 - [At pre-test the control group scored higher than the experimental group on object control, with no other baseline differences between groups](pretest-object-control-favored-control.md) — related
+- [Experimental and control groups were statistically equivalent on critical thinking skills at pretest](ctss-pretest-equivalence-groups.md) — related

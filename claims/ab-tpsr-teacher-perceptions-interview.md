@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Jiménez-Parra 2022: no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q1 i?` In the semi-structured interview, strengths of the methodology received 44 mentions versus 8 for weaknesses, and the teacher judged the programme adaptable to all content and educational areas. [→ Jiménez-Parra 2022](#jimenez-parra-2022)

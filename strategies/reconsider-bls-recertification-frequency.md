@@ -53,6 +53,7 @@ Because knowledge scores at six months were close to baseline, the authors argue
 - [Schedule periodic refresher modules to maintain point-of-care EEG skills after initial e-learning](periodic-refresher-modules-poceeg-skills.md)
 - [Deploy VR self-training for BLS where trainees are dispersed or traditional formats are unavailable, such as pandemics](vr-bls-self-training-dispersed-regions-pandemics.md)
 - [Decentralise BLS training at scale with periodic retraining and certification tracking in performance management](decentralised-bls-training-retraining-strategy.md)
+- [Schedule cricothyroidotomy retraining at intervals shorter than six months, such as one to three months or flash in-situ sessions](retraining-intervals-shorter-than-six-months-cricothyroidotomy.md)
 
 ## Examples
 -

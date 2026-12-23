@@ -77,3 +77,5 @@ Same interview thematic analysis for Collaboration: codes on commitment to rules
 - [Interviewed students reported fostering tolerance through diverse in-game interactions](larp-qualitative-tolerance-theme.md) — related
 - [An 8-week educational LARP program produced significant pre-post gains in all three primary social–emotional competence dimensions for Chinese college students, with significant group×time interactions](larp-significant-gains-three-sec-dimensions.md) — a broader claim this one bears on
 - [Cooperative Learning in physical education develops interpersonal skills, empathy, and leadership, occurring alongside academic gains](cl-pe-social-learning-outcomes.md) — related
+- [Thematic analysis of student interviews identified five themes covering empathy awareness, emotional immersion, communication confidence, multimodal feedback, and adaptation to AI-mediated interaction](five-themes-ai-empathy-simulation-interviews.md) — related
+- [Role-play training fostered empathy toward patients, with more favourable feedback on patient-perspective items than mannequin training](role-play-fostered-empathy-patient-perspective.md) — related

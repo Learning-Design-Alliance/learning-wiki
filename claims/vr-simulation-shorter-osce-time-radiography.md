@@ -51,3 +51,4 @@ Statistical comparison of two stratified-randomised cohorts of 94 first-year rad
 - [VR training produced more efficient radiography students with fewer errors and faster diagnostic imaging than traditional simulation training](vr-training-more-efficient-fewer-errors-radiography.md) — a broader claim this one bears on
 - [Nurses trained with NIVR simulation completed the six OSCE tasks significantly faster than conventionally trained nurses](nivr-training-faster-total-task-completion.md) — related
 - [A single VR training session before a tibial nailing synthetic-bone exercise significantly reduces completion time (about 5 minutes faster, P=.007)](vr-pretraining-faster-tibia-nailing.md) — related
+- [Adaptive video passthrough enabled faster controller learning with fewer errors than animated virtual controllers](passthrough-faster-controller-learning-fewer-errors.md) — related

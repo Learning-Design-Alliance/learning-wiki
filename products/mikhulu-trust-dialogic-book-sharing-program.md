@@ -30,7 +30,7 @@ A Mikhulu Trust caregiver-training programme that teaches dialogic book-sharing 
 - [Book-sharing training improves carer sensitivity, elaborations and reciprocity during book-sharing with infants](../claims/book-sharing-training-improves-carer-interactions.md) [+M]
 - [Improvements in book-sharing carer behaviour, not toy-play behaviour, mediate intervention effects on infant language and attention](../claims/book-sharing-interactions-mediate-cognitive-gains.md) [+M]
 - [Dialogic book-sharing training produces significantly greater gains in infant receptive vocabulary (words understood) than no intervention, as measured by carer report on the CDI](../claims/bs-training-cdi-comprehension-gain.md) [+M]
-- [Dialogic book-sharing training produces significantly greater gains in infant expressive vocabulary (words understood and vocalized) than no intervention](../claims/bs-training-cdi-expressive-gain.md) [+M]
+- [After dialogic book-sharing training, carers reported significantly greater gains in their infants' expressive vocabulary (words understood and vocalized) than carers given no intervention](../claims/bs-training-cdi-expressive-gain.md) [+M]
 - [Dialogic book-sharing training produces substantially greater gains in infant sustained attention than no intervention, with a large effect](../claims/bs-training-sustained-attention-gain.md) [+M]
 - [An eight-session, group-delivered, manualized dialogic book-sharing programme delivered by trained local community workers in isiXhosa achieved high attendance in an impoverished community](../claims/bs-training-programme-feasibility.md) [+M]
 

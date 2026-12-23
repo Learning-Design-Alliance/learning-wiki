@@ -47,3 +47,4 @@ Hayes' PROCESS Model 2 moderation analysis with 83 students. The article reports
 ## Related Claims
 - [Big Five personality traits show no significant association with dental students' radiographic diagnostic accuracy](personality-traits-no-effect-radiographic-accuracy.md) — related
 - [Self-confidence significantly predicts dental students' diagnostic accuracy in radiographic interpretation](self-confidence-predicts-radiographic-diagnostic-accuracy.md) — related
+- [No significant gender or Group × Gender effects on SGTM outcomes, with limited power for interactions](sgtm-no-gender-moderation-low-power.md) — related

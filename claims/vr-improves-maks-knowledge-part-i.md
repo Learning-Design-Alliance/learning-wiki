@@ -1,7 +1,7 @@
 ---
 type: claim
-title: VR exposure improved mental health knowledge (MAKS part I) significantly in the experimental group despite no explicit diagnostic information provided
-description: VR exposure improved mental health knowledge (MAKS part I) significantly in the experimental group despite no explicit diagnostic information provided
+title: "Self-reported mental health knowledge (MAKS part I) rose significantly in the group that used VR, although no explicit diagnostic information was provided"
+description: "Self-reported mental health knowledge (MAKS part I) rose significantly in the group that used VR, although no explicit diagnostic information was provided"
 id: vr-improves-maks-knowledge-part-i
 status: review
 generated:
@@ -18,14 +18,15 @@ sources:
     rigour: 2
 ---
 
-# VR exposure improved mental health knowledge (MAKS part I) significantly in the experimental group despite no explicit diagnostic information provided
+# Self-reported mental health knowledge (MAKS part I) rose significantly in the group that used VR, although no explicit diagnostic information was provided
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Marques AJ 2022: the intervention came bundled with another change (read from the study by two models, 2026-12-22)
 
 ## Subclaims
-`q3 i1` MAKS part I scores increased significantly from pre- to post-test in the experimental group (Cohen's D = 0.291), while MAKS total showed no significant change in either group. [→ Marques AJ 2022](#marques-aj-2022)
+`q3 i1` MAKS part I scores increased significantly from pre- to post-test in the experimental group (Cohen's D = 0.291), while MAKS total showed no significant change in either group (self-reported). [→ Marques AJ 2022](#marques-aj-2022)
 
 ## Evidence
 

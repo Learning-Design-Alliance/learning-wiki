@@ -13,7 +13,7 @@ generated:
 # Role-Playing
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 34 claims (23 for, 8 mixed, 3 against) · 26 studies (14 causal, 5 qualitative, 3 review, 2 associational, 1 design, 1 theoretical), `q1`–`q3` · 7 of 26 report an effect size · 34 claims rest on one study
+> **Evidence** · 35 claims (23 for, 9 mixed, 3 against) · 27 studies (15 causal, 5 qualitative, 3 review, 2 associational, 1 design, 1 theoretical), `q1`–`q3` · 8 of 27 report an effect size · 35 claims rest on one study
 
 ## Description
 Role-playing is the element in which learners adopt roles and act through a scenario, interaction, or decision process from that perspective. It is useful when learning depends on situational judgment, empathy, communication, or applied decision-making.
@@ -70,6 +70,7 @@ Role-playing is the element in which learners adopt roles and act through a scen
 - [Medical students' self-rated competency in all seven CanMEDS roles rose significantly from pre-test to post-test after role plays in a preclinical biochemistry seminar, in a within-group analysis](../claims/role-play-biochemistry-canmeds-self-appraisal-gain.md) [+W] — attached 2026-12-11 from Schneider Achim et al. (2022), which proposed "Scripted physician–parent role play with feedback discussion embedded in an inverted biochemistry seminar"; tests this page's relationship.
 - [Students rate role plays with standardised patients as more realistic, more motivating and more beneficial than role plays with peers](../claims/sp-role-play-rated-more-realistic-motivating.md) [+M] — attached 2026-12-11 from Schneider Achim et al. (2022), which proposed "Scripted physician–parent role play with feedback discussion embedded in an inverted biochemistry seminar".
 - [An 8-week educational LARP program produced significant pre-post gains in all three primary social–emotional competence dimensions for Chinese college students, with significant group×time interactions](../claims/larp-significant-gains-three-sec-dimensions.md) [+M] — attached 2026-12-12 from Zhang J et al. (2025), which proposed "Eight-week educational LARP co-curricular program with themed scripts for Chinese college students".
+- [After controlling for pre-test scores, undergraduate law students who played the GenAI-assisted SMRPG educational game scored significantly higher on the post-test than students receiving traditional lecture-based instruction](../claims/genai-smrpg-game-higher-posttest-law-students.md) [~M] — attached 2026-12-23 from Xie Z et al. (2026), which proposed "GenAI-assisted offline SMRPG educational game on The Case of the Speluncean Explorers for legal education".
 
 ## Related Elements
 - [Decision-Making](decision-making.md)

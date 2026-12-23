@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Shana 2021: no comparison group · Shana 2021 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` Across the three-point Likert statements, the majority of flipped-group students expressed positive attitudes towards the flipped classroom's effect on their academic performance in science. [→ Shana 2021](#shana-2021)

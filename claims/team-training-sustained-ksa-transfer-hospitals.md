@@ -126,3 +126,4 @@ The review narrates a TeamSTEPPS study in surgical and pediatric intensive care 
 - [Mozart K448's flow-enhancing effect diminished after 30 days of daily familiarization](mozart-flow-effect-habituation-30-days.md) — related
 - [CRM training in acute care produces large effects on participants' knowledge (d=1.05)](crm-training-large-knowledge-effect-acute-care.md) — related
 - [In the real ED workplace, interprofessional performance scores showed a small but significant rise from pre-test to post-test 10 days to 2 months after ER-VIPE in one single-group pre-post study, with communication showing the greatest gain](er-vipe-ed-workplace-mtpot-gain.md) — a narrower finding that bears on this claim
+- [Communication-related knowledge test scores improved after the workshop (Cohen's d_z = 0.39)](teamstepps-workshop-improved-knowledge-scores.md) — a narrower finding that bears on this claim

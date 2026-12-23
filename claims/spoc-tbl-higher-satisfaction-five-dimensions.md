@@ -52,3 +52,5 @@ Two-group satisfaction survey (n = 26 per group) analyzed with Pearson chi-squar
 - [SPOC+PBL students reported higher satisfaction with teaching than LBL students across interest, participation, collaboration, interaction and clinical thinking dimensions](spoc-pbl-higher-teaching-satisfaction.md) — related
 - [EIL raises students' active-learning ratings without increasing their perceived academic burden](eil-active-learning-no-added-burden.md) — related
 - [The SPOC + flipped classroom group reported significantly higher satisfaction with overall satisfaction, teaching methodologies, and fulfillment of targeted clinical skills](spoc-flipped-higher-satisfaction-three-areas.md) — related
+- [A larger share of the SPOC+TBL group reached excellent or good overall grades](spoc-tbl-excellent-good-rate-ophthalmology.md) — related
+- [Students in the SPOC+TBL group report higher satisfaction with teaching than lecture-based students](spoc-tbl-higher-student-satisfaction.md) — possibly the same claim (merge candidate)

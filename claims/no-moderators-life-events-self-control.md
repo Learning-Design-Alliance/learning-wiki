@@ -69,3 +69,4 @@ Exploratory moderator analyses reported in the Limitations section, with results
 - [Intervention efficacy did not differ by child sex or age, while camp residence showed mixed subgroup patterns](wlr-subgroup-sex-age-null-camp-mixed.md) — related
 - [Participant characteristics (gender, race/ethnicity, age, comorbidity, delinquency, baseline severity) show no significant association with substance use reduction](participant-characteristics-not-associated-with-reduction.md) — related
 - [SEGUE score improvement did not differ significantly by PGY level, specialty, or educational background in exploratory subgroup analyses](no-subgroup-differences-segue-improvement.md) — related
+- [Exploratory subgroup analyses show no evidence of differential learning effects across age, gender, or professional background](foamed-subgroups-no-differential-effects.md) — related

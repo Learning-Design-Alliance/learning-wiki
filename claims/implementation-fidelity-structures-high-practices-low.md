@@ -49,3 +49,4 @@ Three site visits per year with observer ratings on 18 dimensions in treatment c
 - [Teachers implemented the PACT components with generally high fidelity, and PACT elements appeared only at low rates in comparison classrooms](pact-implementation-fidelity-high-limited-bau-contamination.md) — related
 - [Teachers implemented some PACT components at medium-high fidelity but struggled with knowledge acquisition and team-based application components](pact-fidelity-component-variation.md) — related
 - [Higher observed Learner-Centered Practices were associated with higher geometry achievement in both treatment and control classrooms, and did not significantly moderate the treatment effect](learner-centered-practices-associated-with-achievement.md) — related
+- [ASAP implementation and general classroom practices were low overall and highly variable across classrooms, with fidelity rarely reaching 75%](asap-implementation-low-variable.md) — related

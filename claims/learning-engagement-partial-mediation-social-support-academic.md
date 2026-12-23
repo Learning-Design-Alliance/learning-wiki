@@ -54,3 +54,4 @@ Bootstrap mediation analysis (2000 samples) in the same 265-student study treate
 - [Learning motivation partially mediates the association between peer relationships and academic achievement](learning-motivation-partial-mediation-peer-achievement.md) — related
 - [Academic engagement acts as a mediator between student attitudes and academic achievement and between student readiness and academic achievement](academic-engagement-mediation-elearning-achievement.md) — related
 - [Partial mediation by engagement is also found in a longitudinal subsample of studies](partial-mediation-longitudinal-subsample.md) — related
+- [T1 metacognitive regulation mediates the longitudinal intervention effect on T3 motivation and achievement in a four-wave design](metacognitive-regulation-longitudinal-mediation-t3.md) — related

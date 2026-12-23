@@ -49,3 +49,5 @@ Exploratory post-hoc analysis in the RCT comparing the proportion achieving 'exc
 - [Far more simulation-trained students reached good or excellent skill levels than controls](simulation-group-good-excellent-skill-levels.md) — related
 - [Both experimental groups outperformed the lecture-only control group in overall scores combining theoretical and clinical skills assessments](combined-mode-overall-score-superiority.md) — related
 - [Integrated PBL-CBL-CTTM residents score highest on all four Bandura self-efficacy sources, while PBL+LBL does not differ from control](integrated-arm-highest-self-efficacy-sources.md) — related
+- [Exploratory analysis: all guideline-group participants improved versus 45% (knowledge) and 75% (performance) in the comparison group](guideline-vr-consistent-improvement-exploratory.md) — related
+- [A far larger share of simulation-cohort students reached the satisfactory skill category after training compared with the control cohort](skill-category-shift-simulation-vs-control.md) — related

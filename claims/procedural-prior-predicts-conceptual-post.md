@@ -55,3 +55,4 @@ Path analysis regression coefficient from the classroom study; the article state
 - Pre-test scores strongly predict post-test scores but not normalized learning gains — related
 - [Pretest performance and average math grade correlate with conceptual knowledge but not procedural knowledge posttest scores](pretest-grade-correlate-conceptual-not-procedural.md) — related
 - [Game Show availability did not affect tutor learning on either test](game-show-no-effect-tutor-learning.md) — related
+- [Pre-test achievement significantly predicted post-test outcomes, F(1, 180) = 33.43, p < .001, partial η2 = .157](pre-test-covariate-predicts-achievement.md) — related

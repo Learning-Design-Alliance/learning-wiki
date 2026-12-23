@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Huang H 2024: no comparison group · Huang H 2024 (2): no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` On the team collaboration rating form, satisfaction with the course's enhancement of teamwork skills exceeded 80% for every dimension. [→ Huang H 2024](#huang-h-2024)

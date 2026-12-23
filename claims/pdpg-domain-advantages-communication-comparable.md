@@ -53,3 +53,4 @@ Domain-level retrospective comparison of mini-CEX scores among the same 154 firs
 - [PGY trainees scored highest in nursing professionalism and lowest in physical examination on the nursing-specific Mini-CEX](pgy-trainees-highest-professionalism-lowest-physical-examination.md) — related
 - [UK medical graduates are reasonably well prepared for history taking and performing full physical examinations](uk-graduates-prepared-history-taking-examinations.md) — related
 - [The 2021 online cohort's affective-domain history-taking scores were significantly better than the 2019 face-to-face cohort's (median 80% vs 70%, p < 0.05), and the blended group outperformed the e-learning group (p < 0.05)](online-cohort-affective-osce-beat-face-to-face.md) — related
+- [No significant SBL-LBL difference in Mini-CEX pre-procedure preparation or communication and humanistic care](minicex-no-difference-communication-preparation.md) — related

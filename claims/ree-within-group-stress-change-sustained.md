@@ -62,3 +62,5 @@ Within-group paired sample t tests (Table 3) in the treatment group of the rando
 - [A stressful-constraints program reduced worry from preintervention to postintervention, with no significant further change at follow-up](stressful-constraints-reduce-worry.md) — related
 - [Gains were maintained at the three-week follow-up, with the experimental group higher than the control group on all criteria, though some effect sizes decreased slightly](ds-followup-maintenance-partial-decline.md) — related
 - [Pre-to-post gains in self-efficacy mediated the effect of the OWC on reductions in perceived stress](self-efficacy-gains-mediated-owc-stress-reduction.md) — related
+- [Perceived stress decreased significantly within the MOC-trained group from pretest to post-test while it increased significantly within the control group](moc-training-within-group-stress-change.md) — related
+- [Self-rated self-achievement scores did not differ significantly between post-test and two-week follow-up in the experimental group](self-achievement-sustained-two-week-follow-up.md) — related

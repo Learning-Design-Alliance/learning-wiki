@@ -71,6 +71,7 @@ Learning in games is driven by cycles of decision, feedback, and adjustment; wel
 - [Incorporate game elements such as rewards, adaptive difficulty, immersive environments, and clear feedback into digital interventions for ADHD](game-elements-strategy-adhd-digital-interventions.md)
 - [Use a game-based online course to foster meta competences as preparation for domain-specific practice tasks](game-based-meta-competence-course-strategy.md)
 - [Recommendations for teachers applying GBL as an assessment tool in foreign language teaching](gbl-assessment-teacher-recommendations.md)
+- [Wordwall practice games as reinforcement with flexible, student-requested repeated attempts](wordwall-reinforcement-flexible-repeated-attempts.md)
 
 ## Related Elements
 - [Practice](../elements/practice.md) — the game loop is repeated, feedback-rich practice

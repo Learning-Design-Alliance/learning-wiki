@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Aibar-Almazán A 2024: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Students playing Kahoot! more than 60 min daily showed notable pre-post improvements in d2 attention (difference in means 91.48) and total attention (difference in means 83.70). [→ Aibar-Almazán A 2024](#aibar-almazan-a-2024)

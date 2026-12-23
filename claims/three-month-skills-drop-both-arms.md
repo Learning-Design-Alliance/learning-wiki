@@ -55,3 +55,4 @@ Longitudinal skills assessment in the cluster randomized controlled trial, repor
 - [Theoretical knowledge and practical skills scores improved significantly across pre-test, post-test and 2 months post-training (main effect of time) in both arms](pocus-scores-improved-main-effect-time.md) — related
 - [Overall intubation checklist scores rose significantly from baseline to post-training and 6–9-month follow-up within each training arm](overall-intubation-score-gains-within-arms.md) — related
 - [Cardiac and selected image acquisition skills decline within weeks to months after training](cardiac-acquisition-declines-weeks-months.md) — a narrower finding that bears on this claim
+- [All participants showed significant knowledge and skill improvements immediately after the 5-day BEmONC-based workshop](bemonc-workshop-significant-knowledge-skill-gains.md) — related

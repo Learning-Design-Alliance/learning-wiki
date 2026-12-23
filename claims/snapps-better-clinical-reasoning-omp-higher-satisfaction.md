@@ -61,3 +61,4 @@ The article reports, citing comparison research (ref 31), that SNAPPS performed 
 - [SNAPPS versus OMP outcomes do not differ between simple and complex cases](snapps-omp-no-simple-complex-difference.md) — related
 - [Teachers rated SNAPPS students' presentations better than control presentations, while students in the two groups reported similar perceptions except on self-study initiation](snapps-inpatient-teacher-student-perceptions.md) — related
 - [The review reports that learners and preceptors favor the One-Minute Preceptor over traditional teaching models](omp-favored-over-traditional-teaching.md) — related
+- [FC-SNAPPS did not increase satisfaction with preceptor competence or learning burden relative to lecture-based teaching](fc-snapps-no-difference-instructor-competence-burden.md) — related

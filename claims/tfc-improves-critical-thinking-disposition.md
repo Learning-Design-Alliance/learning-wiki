@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Ke et al. 2023: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q3 i?` Post-test CTDI total scores differed significantly between groups (p < 0.001), with significant pre/post improvement in the experimental group except on systematicity. [→ Ke et al. 2023](#ke-et-al-2023)
@@ -56,5 +57,5 @@ California Critical Thinking Disposition Inventory (70 items, 7 subscales) in th
 - [Critical thinking gains favour TA+CBL rounds on six of seven dimensions, with no significant difference on cognitive maturity](ta-cbl-critical-thinking-dimensions-cognitive-maturity-null.md) — related
 - [Structured PEARLS debriefing is associated with higher critical thinking disposition across all seven CTDI-CV dimensions](debriefing-higher-critical-thinking-disposition.md) — related
 - [Sandwich teaching significantly improved nursing students' total critical thinking disposition, with significant gains in systematization ability and cognitive maturity](sandwich-teaching-improved-critical-thinking-nursing.md) — related
-- [TFC improved problem-solving skills on the PSI, with the improvement not extending to the Negative Problem Orientation subscale](tfc-improves-problem-solving-skills.md) — related
+- [Students in the TFC group reported better problem-solving on the PSI than controls, except on the Negative Problem Orientation subscale](tfc-improves-problem-solving-skills.md) — related
 - [The AI-assisted experimental group improved significantly from pre-test to post-test on critical thinking dispositions (Wilcoxon p < 0.001)](ai-group-significant-pre-post-gain.md) — related

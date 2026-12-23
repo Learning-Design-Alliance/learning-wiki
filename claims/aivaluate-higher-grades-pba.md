@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Yusuf 2025: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` Teacher-assigned grades were significantly higher in the AIvaluate-supported virtual assessment format than in the equivalent face-to-face format, an effect the authors attribute to more structured, consistent questioning and emotional state reporting. [→ Yusuf 2025](#yusuf-2025)

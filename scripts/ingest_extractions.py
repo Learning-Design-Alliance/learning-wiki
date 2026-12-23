@@ -834,6 +834,9 @@ def gate_citations(pages: list) -> dict:
     FINDING = ("[citation metadata]", "[citation title]", "[DOI collision]")
 
     removed, flagged, ran, reachable = [], [], False, True
+    # The source's pages are all written by now, so the first check scans the wiki and the rest
+    # only look again at these pages, which the gate itself may edit.
+    changed = None
     for rel in pages:
         path = WIKI_ROOT / rel
         if not path.exists():
@@ -845,7 +848,8 @@ def gate_citations(pages: list) -> dict:
             # actually stripped. Both matter: a strip is a defect it fixed, a
             # report is one it found and left for a human.
             with contextlib.redirect_stderr(buf):
-                dropped = enrich.verify_page_citations(path, apply=True)
+                dropped = enrich.verify_page_citations(path, apply=True, changed=changed)
+            changed = list(pages)
             ran = True
         except Exception as e:
             flagged.append(f"{rel}: gate error: {e}")

@@ -110,6 +110,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Experiential Learning Cycle](experiential-learning-cycle.md): an experience-then-reflect cycle; the escape room can supply the experience phase, with the debrief as reflection.
 
 ## Examples
+
 - [Digital cultural detective games on the Gather.town platform](../designs/digital-cultural-detective-games-gathertown.md)
 - [The educational Eurogame escape room in physics (eEERP) at the University of Veterinary Medicine Hannover](../designs/eerp-hannover-physics-escape-room.md)
 - [Five-step procedure for conducting educational escape rooms (Abdul Rahim et al.)](../designs/escape-room-conduct-five-steps.md)
@@ -120,6 +121,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Nuclear medicine therapy escape room: a team-based, case-puzzle capstone applying clinical reasoning, dose calculation, and safety decision-making](../designs/nuclear-medicine-therapy-escape-room-capstone.md)
 - [Sequential educational escape room structure for a digital learning unit](../designs/sequential-educational-escape-room-dlu.md)
 - [Sequential-room adventure structure: tutorial room, concept rooms in progression, and a final debriefing room](../designs/sequential-room-rpg-adventure-structure.md)
+- [Use a digital escape room as a supplementary strategy for reinforcing pediatric medication administration content, paired with a structured debriefing](../strategies/digital-escape-room-supplementary-pediatric-strategy.md)
 
 ## Key Sources
 - Aldo Gordillo and Daniel López-Fernández. (2024). Are Educational Escape Rooms More Effective Than Traditional Lectures for Teaching Software Engineering? A Randomized Controlled Trial. IEEE Transactions on Education. https://doi.org/10.1109/TE.2024.3403913

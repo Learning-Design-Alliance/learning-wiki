@@ -50,3 +50,4 @@ Kolmogorov-Smirnov tests between the treatment group's two measurements showed b
 - [Swimming training reduces parent-rated externalizing behavior problems in children with ADHD](swimming-reduces-externalizing-behavior-adhd.md) — related
 - [Swimming training reduces parent-rated internalizing behavior problems in children with ADHD](swimming-reduces-internalizing-behavior-adhd.md) — related
 - [Externalizing behaviors and conduct problems before the transition are associated with poorer academic outcomes after it](externalizing-behaviors-transition-gpa.md) — related
+- [Internalizing and externalizing behavioral problems decreased more in children taught by intervention-group preservice teachers than in the control group](integrated-teacher-training-reduced-behavioral-problems.md) — related

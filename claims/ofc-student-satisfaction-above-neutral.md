@@ -59,3 +59,4 @@ One-sample t-test on a 17-item satisfaction questionnaire (Cronbach's alpha = 0.
 - [Students' model effect evaluation exceeded the scale midpoint, indicating perceived improvement in learning under PLAM](plam-effect-evaluation-above-scale-midpoint.md) — related
 - [OFC students felt it was harder to determine what standard of work was expected than traditional delivery students](ofc-harder-standard-of-work.md) — related
 - [Online flipped classroom students reported the approach did not motivate students to do their best or provide adequate feedback, compared to traditional delivery students](ofc-lower-staff-motivation-feedback-satisfaction.md) — reports the opposite
+- [Manipulation check: dynamic path participants reported perceived autonomy significantly above scale midpoint (Cohen's d = 1.502)](perceived-autonomy-manipulation-check-dynamic-path.md) — related

@@ -41,6 +41,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1`–`r2` · `q3` · `i1`–`i2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Daniel Tan Lei Shek 2022: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Daniel Tan Lei Shek 2022 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent · Daniel Tan Lei Shek 2022 (3): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i2` Students in both Level 1 and Level 2 programs had higher adjusted mean academic performance than controls (d = 0.44). [→ Daniel Tan Lei Shek 2022](#daniel-tan-lei-shek-2022)

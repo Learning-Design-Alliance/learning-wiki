@@ -72,3 +72,4 @@ Authors' interpretation (type e): the absence of raised in-class pressure may re
 - [Flipped classroom shifts study time toward pre-class preparation and away from post-class review, with no difference in total studying time](fc-study-time-reallocation-total-equal.md) — related
 - [The micro-video flipped classroom model imposes substantially increased preparation time and pressure on both teachers and students](micro-video-flipped-classroom-preparation-burden.md) — related
 - [Pre-class self-study in the inverted classroom increased the learning burden for a substantial minority of students](inverted-classroom-increased-learning-burden.md) — related
+- [FC-SNAPPS did not increase satisfaction with preceptor competence or learning burden relative to lecture-based teaching](fc-snapps-no-difference-instructor-competence-burden.md) — related

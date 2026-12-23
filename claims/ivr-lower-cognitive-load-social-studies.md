@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Huda S. Alazmi · Ghader M. Alemtairy 2024: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i?` The IVR group reported significantly lower general cognitive load than the control group (t = 3.54, p = 0.032); no effect size was printed for this comparison in the reporting text. [→ Huda S. Alazmi · Ghader M. Alemtairy 2024](#huda-s-alazmi-ghader-m-alemtairy-2024)

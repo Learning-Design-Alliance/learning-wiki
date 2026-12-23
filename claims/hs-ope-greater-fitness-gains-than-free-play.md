@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Wu H 2024: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` After a ten-week intervention, both the Hello Sunshine and ordinary PE groups improved significantly more than the free play group in standing long jump, 10-m shuttle run, and balance beam walking. [→ Wu H 2024](#wu-h-2024)
@@ -50,3 +51,4 @@ Three-group quasi-experimental trial in Haikou kindergartens analysed with a mix
 - [Experimental-group children significantly improved balance beam, 10-m turnback run, and standing long jump performance after the innovative course](cl-experimental-group-motor-skill-gains.md) — related
 - [The multisport group showed a significantly larger increase in standing long jump performance than the control group over nine months](standing-long-jump-greater-increase-msg.md) — related
 - [An 11-week '11 for Health' football program produced greater baseline-adjusted gains than standard physical education in balance, jump, and agility among Turkish fifth-graders](11-for-health-physical-performance-gains-turkish-children.md) — related
+- [Physical fitness indicators — height, vital capacity, standing long jump and 50-m sprint time — are significantly correlated with 25-m breaststroke kick time at baseline in university students](fitness-indicators-correlate-breaststroke-kick-time.md) — related

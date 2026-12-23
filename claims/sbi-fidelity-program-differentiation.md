@@ -60,3 +60,4 @@ Videotaped-lesson fidelity coding (7-item procedural measure, inter-rater reliab
 - [SBI students reliably outperformed controls on solving simple algebraic equations (find X)](sbi-find-x-equation-solving-g87.md) — related
 - [General education teachers can implement Tier 1 SRSD with fidelity, and teachers and students view it as socially valid](teacher-implemented-srsd-fidelity-social-validity.md) — related
 - [Classroom observations confirmed the curricula were enacted differently: JUMP teachers spent substantially more time on direct instruction while business-as-usual teachers spent more time facilitating](observed-instructional-activity-differs-by-curriculum.md) — related
+- [Within the Treatment group, implementation fidelity was positively associated with mathematics achievement gains](implementation-fidelity-associated-with-math-gains.md) — related

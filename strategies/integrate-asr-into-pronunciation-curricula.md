@@ -43,7 +43,8 @@ Based on their findings, the authors advise schools to "use asr in the curricula
 - [Amount of ASR practice (days per week, session length) showed no observable difference in pronunciation improvement](../claims/no-dose-response-asr-practice-time.md) [~M]
 
 ## Related Strategies
-- 
+
+- [Integrate text-to-speech tools into EFL instruction to give learners repeated native-like pronunciation models beyond teacher contact time](integrate-tts-tools-efl-reading-practice.md)
 
 ## Examples
 -

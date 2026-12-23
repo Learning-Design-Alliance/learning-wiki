@@ -73,3 +73,4 @@ Pearson correlations in the male subsample; these were the only significant corr
 - [A significant serial indirect effect runs from physical activity through mental health to cognitive ability to academic performance, despite the non-significant activity-to-mental-health path](serial-chain-mediation-mind-body.md) — related
 - [Cognitive ability at follow-up significantly mediates the association between baseline extracurricular physical activity and later academic performance in adolescents with high BMI](cognitive-ability-mediation-physical-activity-academic.md) — related
 - [Intergroup fitness differences appear in boys but not girls](fitness-mobile-use-differences-boys-only.md) — related
+- [Body weight and sit-and-reach flexibility were not significantly associated with 25-m breaststroke kick time in university students](weight-flexibility-not-associated-kick-time.md) — related

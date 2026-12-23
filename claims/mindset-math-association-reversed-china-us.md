@@ -86,3 +86,4 @@ Six pairwise comparisons of PISA mathematics scores by mindset response per coun
 - [Students who took the MOOC reported significantly higher growth mindset, perceptions of mathematics as creative, and lower fear of math than control students](mooc-improved-math-mindset-beliefs.md) — related
 - [Students who took the mathematical-mindset MOOC achieved significantly higher scores on SBAC mathematics assessments than control students](mooc-treatment-higher-sbac-math-scores.md) — related
 - [Self-reflection lowers fear of negative evaluation for growth-mindset learners but raises it for fixed-mindset learners (Study 1)](self-reflection-mindset-fear-negative-evaluation-interaction.md) — related
+- [Within the Treatment group, growth mindset was moderately associated with mathematics gains](growth-mindset-moderately-associated-with-math-gains.md) — related

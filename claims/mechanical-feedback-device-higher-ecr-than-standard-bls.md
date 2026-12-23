@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Pavo N 2016: the intervention came bundled with another change (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q3 i?` ECR was significantly higher in the mfCPR group than in the sCPR control group (0.35 vs. 0.27, p = 0.018). [→ Pavo N 2016](#pavo-n-2016)

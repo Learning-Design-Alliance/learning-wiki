@@ -49,3 +49,4 @@ Psychophysiological recording (Biopac MP36) during the 7-minute exposure in both
 - [Background construction noise elevates tonic skin conductance, with intermittent noise producing larger responses than continuous noise](noise-tonic-gsr-intermittent-highest.md) — related
 - [During relaxation training, DeLight biofeedback lowered heart rate and skin conductance responses to baseline levels while graphic biofeedback did not](delight-lower-hr-and-arousal-than-graphic.md) — related
 - [A five-minute nature relaxation video reliably returns participants to baseline arousal after VR exposure](relaxation-video-restores-baseline-arousal.md) — related
+- [During the personalized-learning phase, skin conductance response frequency was significantly higher in the experimental class than the control class (d = 2.76)](scrf-higher-personalized-phase.md) — related

@@ -45,6 +45,6 @@ Quasi-experimental pre/post study with 51 experimental-group health students exp
 ## Related Claims
 - [2D video also significantly increased positive attitudes toward people with schizophrenia, with a smaller effect than VR](2d-video-increases-attitudes-toward-schizophrenia.md) — related
 - [Both VR and 2D video increased empathic feelings toward people with schizophrenia, but the increase was statistically significant only in the 2D video control group](empathic-feelings-significant-only-control-group.md) — related
-- [VR exposure improved mental health knowledge (MAKS part I) significantly in the experimental group despite no explicit diagnostic information provided](vr-improves-maks-knowledge-part-i.md) — related
+- [Self-reported mental health knowledge (MAKS part I) rose significantly in the group that used VR, although no explicit diagnostic information was provided](vr-improves-maks-knowledge-part-i.md) — related
 - [VR group showed a significantly larger pre-to-post gain in total QCAE empathy than the 2D video group, while cognitive empathy changed significantly only in the control group](qcae-total-gain-favors-vr-cognitive-empathy-control-only.md) — related
 - [VR training improved mental health knowledge in two non-randomized studies but showed no statistically significant effect on diagnostic recognition in a cohort study](vr-training-knowledge-nonrandomized-mixed.md) — related

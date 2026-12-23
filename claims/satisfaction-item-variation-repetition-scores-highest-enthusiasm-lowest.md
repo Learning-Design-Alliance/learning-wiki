@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Pawarisa Abu Rmelah & Pornchai Pornwiriyakit 2023: no comparison group · Pawarisa Abu Rmelah & Pornchai Pornwiriyakit 2023 (2): no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` The highest-rated satisfaction item was that the repetition technique significantly improved scores in listening comprehension tests, with an average score of 4.98. [→ Pawarisa Abu Rmelah & Pornchai Pornwiriyakit 2023](#pawarisa-abu-rmelah-pornchai-pornwiriyakit-2023)

@@ -34,6 +34,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
 > **Currency** · newest study 2022 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Design limits** · Lubis 2022 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` The experimental class mean for environmental literacy (83.5556) was higher than the control class mean (74.0370); Table 5 does not label these means as pretest or posttest values. [→ Lubis 2022](#lubis-2022)

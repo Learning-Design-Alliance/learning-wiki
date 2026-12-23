@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Huda S. Alazmi · Ghader M. Alemtairy 2024: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i?` After a six-week quasi-experiment, the IVR group outscored the control group on the AEC post-test (ANCOVA p = 0.001). [→ Huda S. Alazmi · Ghader M. Alemtairy 2024](#huda-s-alazmi-ghader-m-alemtairy-2024)
@@ -48,3 +49,4 @@ Quasi-experiment with 24 experimental and 24 control seventh-grade students; ANC
 - [The IVR and control groups showed equivalent social studies prior knowledge before the intervention, with no significant pre-test difference](ivr-pretest-equivalent-prior-knowledge.md) — related
 - [Seventh-grade students taught social studies with the ABSL approach scored significantly higher on post-test academic achievement than students in two traditionally taught control groups, with a large effect size](absl-social-studies-posttest-achievement-higher.md) — related
 - [Students in IVR-based social studies lessons reported high multimodal presence across physical, social, and self-presence dimensions](ivr-high-multimodal-presence-social-studies.md) — related
+- [Sixth-graders taught the Solar System through immersive VR attained significantly higher adjusted post-test achievement than students taught the same content traditionally, controlling for pre-test scores](vr-solar-system-higher-adjusted-achievement.md) — related

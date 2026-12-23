@@ -115,3 +115,8 @@ Same Mini-CEX assessment in the RCT. Two domains showed "no statistically signif
 - [AI-assisted training is associated with better clinical and operational skill assessment, with a large pooled effect that is stable under leave-one-out analysis and small-sample adjustment](ai-training-improves-clinical-skill-assessment.md) — a broader claim this one bears on
 - [Two further trials' skill outcomes, which could not be pooled, both favoured AI assistance](unpooled-skill-outcomes-favour-ai.md) — related
 - [Emergency medicine trainees receiving a medical humanism–centered curriculum show higher posttraining humanistic competence than conventionally trained peers](humanism-centered-curriculum-higher-hpas-hsp-em-trainees.md) — related
+- [AI-CAS-PBL students scored higher than conventional PBL and LBL students on all four post-intervention clinical reasoning rubric outcomes](ai-cas-pbl-higher-clinical-reasoning-rubric.md) — related
+- [FC combined with SNAPPS produced significantly higher Mini-CEX scores in history taking, physical examination, condition assessment, and clinical judgment](fc-snapps-higher-minicex-core-competencies.md) — related
+- [FC-SNAPPS showed no significant advantage over lecture-based teaching in doctor-patient communication or professional behavior](fc-snapps-no-gain-communication-professionalism.md) — related
+- [No significant SBL-LBL difference in Mini-CEX pre-procedure preparation or communication and humanistic care](minicex-no-difference-communication-preparation.md) — related
+- [SBL interns scored significantly higher than LBL interns in six Mini-CEX technical and professional domains](sbl-higher-minicex-technical-domains.md) — related

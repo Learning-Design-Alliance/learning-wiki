@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i0` negligible
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Antonio L. González-Gómez 2021: the intervention came bundled with another change (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i0` Anger management increased significantly after the intervention in the experimental group compared to the control group, with a printed effect size of η²p < 0.01. [→ Antonio L. González-Gómez 2021](#antonio-l-gonzalez-gomez-2021)

@@ -51,3 +51,4 @@ Descriptive analysis of the learner perception questionnaire (Cronbach Alpha = .
 - [Qualitative themes: efficiency and peer influence drive AI use, while confidence and rule ambiguity shape students' perceptions of dependence](qualitative-themes-ai-writing-motivation-dependence.md) — related
 - Participants perceived explicit FS instruction as effective, rating it 4.1 out of 5.0 overall. — related
 - [Participating school students reported increased confidence that doctors may be useful sources of help and perceived doctors as more approachable](school-students-perceived-doctors-as-more-approachable-help-sources.md) — related
+- [Student perceptions were descriptively more favorable in the STEM PjBL group across all six questionnaire items, with the largest differences on lesson clarity and connection between theory and practice](pjbl-optics-descriptive-perception-differences.md) — related

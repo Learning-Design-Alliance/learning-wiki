@@ -78,3 +78,5 @@ Wilcoxon signed-rank tests on self-reported perceived competence (15 items, Cron
 - [Confidence improvements with moulage are widely reported but reach statistical significance in only a minority of studies](moulage-confidence-gains-inconsistent.md) — related
 - [A game-based simulation workshop significantly increased radiology residents' self-efficacy for knowledge assessment and hands-on skills](se-gains-after-game-based-simulation-radiology.md) — a narrower finding that bears on this claim
 - [Self-efficacy improved significantly across all 16 measured research-skill domains after the virtual workshop series, with the largest gains in statistical analysis items](virtual-rw-self-efficacy-improvement-16-domains.md) — related
+- [Self-confidence questionnaire totals were higher after high-fidelity simulation than before it among 177 complete pairs](post-simulation-confidence-endorsement-increase-nursing-simulation.md) — related
+- [A confidence–competence mismatch was observed after VR training, with perceived abilities exceeding objective performance in some domains](vr-bess-confidence-competence-mismatch.md) — related

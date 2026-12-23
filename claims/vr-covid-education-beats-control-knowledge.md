@@ -37,7 +37,7 @@ Yongkang Xing, Zhanti Liang, Conor Fahy, Jethro Shell, Kexin Guan, Yuxi Liu and 
 
 `q2 · i?` · `causal · r1`
 
-Contrast experiment with 80 bachelor students at two Chinese colleges, randomly divided into four groups of 20 (VR, desktop, brochure, no media); one-way MANOVA in Excel on questionnaire scores. The article reports the between-group differences as significant, with the printed p-values 0.0068, 0.0014 and 0.0148, and no effect size.
+Contrast experiment with 80 bachelor students at two Chinese colleges, chosen at random and divided into four groups of 20 (the article does not say the division was random) (VR, desktop, brochure, no media); one-way MANOVA in Excel on questionnaire scores. The article reports the between-group differences as significant, with the printed p-values 0.0068, 0.0014 and 0.0148, and no effect size.
 
 > "The p-values of the user score for Group A and D is 0.0068. The p-values for Group B and D is 0.0014. The p-values for Group C and D is 0.0148. The data indicates that the difference in the user score between the experimental groups and the control group is significant."
 

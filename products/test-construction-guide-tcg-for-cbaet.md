@@ -22,7 +22,7 @@ A researcher-developed 16-session training manual that guides trainers and pract
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Cognitive behavioral active engagement training significantly improved primary school teachers' test item construction skills relative to a waitlist control at posttest and at both follow-ups](../claims/cbaet-improves-test-construction-skills.md) [+M]
+- [Cognitive behavioral active engagement training raised primary school teachers' self-reported test item construction skills relative to a waitlist control at posttest and at both follow-ups](../claims/cbaet-improves-test-construction-skills.md) [+M]
 
 ## Related Products and Programmes
 -

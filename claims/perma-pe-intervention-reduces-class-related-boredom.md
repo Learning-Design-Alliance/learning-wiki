@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2022 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Zheng Jie 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i3` Chinese college students who received the positive education intervention reported significantly lower post-test class-related academic boredom than control students, with a large effect size. [→ Zheng Jie 2022](#zheng-jie-2022)
@@ -53,3 +54,4 @@ Same quasi-experimental study (86 experimental, 87 control). The univariate test
 - [The PERMA-based positive education intervention produced a significant multivariate difference across learning-related boredom, class-related boredom, and intrinsic motivation combined](perma-pe-intervention-omnibus-manova-effect.md) — related
 - [A 13-week PERMA-based positive education intervention significantly reduced learning-related academic boredom among Chinese college students relative to a control group](perma-pe-intervention-reduces-learning-related-boredom.md) — related
 - [AI-equipped writing instruction increases positive academic emotions relative to non-equipped instruction at post-intervention](grammarly-ai-increases-positive-emotions.md) — related
+- [Post-test academic boredom scores are reported as lower in the experimental group than the control group across all dimensions](engagement-program-lower-posttest-academic-boredom.md) — a broader claim this one bears on

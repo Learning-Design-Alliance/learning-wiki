@@ -60,3 +60,4 @@ Quasi-experimental comparison of four teaching units in the 2021/2022 academic y
 - [Across the three unit exams, exam performance was significantly higher in the blended learning semester than in the traditional baseline semester (partial η2 = 0.14)](blended-semester-higher-exam-performance.md) — related
 - [Flipped classroom teaching significantly improves medical students' physiology final exam scores compared with traditional lecture teaching](fc-improves-physiology-exam-scores.md) — related
 - [Continuously reviewing learning objectives is associated with significantly higher grades in flipped classrooms](reviewing-learning-objectives-higher-grades.md) — related
+- [A BOPPPS-based peer instruction approach was associated with higher final physiology examination scores than lecture-based teaching in a class-based quasi-experiment](boppps-peer-instruction-higher-physiology-exam-scores.md) — related

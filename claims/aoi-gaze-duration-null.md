@@ -52,3 +52,4 @@ Same eye-tracking experiment. The article reports a non-significant main effect,
 - [Descriptive eye-movement results point to Times New Roman fonts, blue font colour, large titles, Banner layout and underline-free links as the most attention-attracting samples](descriptive-element-attention-winners.md) — related
 - [The Symptoms area of interest is the most fixated zone across all medical cases in terms of fixation duration](symptoms-aoi-most-fixated-medical-cases.md) — related
 - [Experts show longer fixation durations only in ELN videos, with no overall expertise main effect](fixation-duration-expertise-video-interaction.md) — related
+- [Visual attention differs significantly across areas of interest within the graphical alcohol intervention, with the most fixation and visit time on upper quadrants](eye-tracking-aoi-attention-differences-graphical-intervention.md) — related

@@ -37,7 +37,8 @@ A set of concrete classroom accommodations for older learners' physical challeng
 - access to beginning ESL instruction despite sensory and physical limitations
 
 ## Related Strategies
-- 
+
+- [Adapt board game materials cognitively and sensorially for older adult learners: high-contrast boards, large bold fonts, one concept per card, dialect-supported wording, and short sessions](cognitive-adaptations-board-game-older-adults.md)
 
 ## Examples
 -

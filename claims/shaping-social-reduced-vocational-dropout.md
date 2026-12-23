@@ -50,3 +50,4 @@ Non-randomized controlled trial with four intervention and six matched-control s
 - [Twelve Together has potentially positive effects on staying in school, based on a lower (non-significant) dropout rate than control](twelve-together-potentially-positive-staying-in-school.md) — related
 - [Check & Connect increases credits accrued (progressing in school) in one RCT](check-and-connect-increases-credits-progressing.md) — related
 - [Check & Connect has statistically significant positive effects on staying in school for high school students with disabilities](check-and-connect-reduces-dropout-staying-in-school.md) — related
+- [A synergistic social work–ethnic education intervention is associated with a larger reduction in dropout risk at follow-up than usual support among male Zhuang vocational students](synergistic-intervention-lower-dropout-risk-vocational.md) — a narrower finding that bears on this claim

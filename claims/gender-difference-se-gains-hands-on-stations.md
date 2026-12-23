@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Maria Fatima Ali 2021: the intervention came bundled with another change (gamification and simulation-based teaching were delivered together) (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` In the fast chase skills station, the self-efficacy mean difference was 27.18 for males versus 18.33 for females (p = 0.024). [→ Maria Fatima Ali 2021](#maria-fatima-ali-2021)

@@ -94,3 +94,4 @@ Spearman correlation between SUS score and skill-test completion-time mean diffe
 - [Pilot participants rated the CAI highly usable and effective for nutritional assessment learning](cai-pilot-high-usability-effectiveness-ratings.md) — related
 - [Web analytics of Platform 1 over one year revealed a 72.64% bounce rate and average engagement under 39 seconds, exceeding usability concerns](web-analytics-high-bounce-rate-design-platform.md) — related
 - [SUS scores that remain marginal can still accompany a statistically significant difference between two system versions](marginal-sus-significant-difference-caveat.md) — related
+- [Experimental-group learners reported generally positive perceptions of the chatbot across usability, learning, and pedagogy, with speech recognition identified as the main weakness](arabibot-positive-perceptions-speech-recognition-weakness.md) — reports the opposite

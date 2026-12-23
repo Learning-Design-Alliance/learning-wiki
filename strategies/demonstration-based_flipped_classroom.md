@@ -73,6 +73,7 @@ The strategy combines two evidence-backed mechanisms: observing a modeled perfor
 - [Implement flipped learning via pre-class audiovisual content, in-class practical activities, and post-class digital reinforcement](flipped-learning-three-phase-implementation-strategy.md)
 - [Deliver DST-based video lectures through a flipped classroom sequence of pre-test, self-paced video viewing, and post-test](dst-flipped-pretest-video-posttest-strategy.md)
 - [Use observation-based interventions with expert, familiar models to support sport learning, anticipation, and rehabilitation](observation-based-intervention-sport-strategy.md)
+- [Use Camtasia Studio to produce pre-class interactive videos that free class time for active learning](camtasia-pre-class-videos-strategy.md)
 
 ## Examples
 - Engineering courses using screencasts to demonstrate CAD software techniques, then dedicating lab sessions to instructor-supervised modeling tasks.

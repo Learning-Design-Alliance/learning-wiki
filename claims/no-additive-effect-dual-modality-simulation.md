@@ -53,3 +53,4 @@ In the RCT, the combined modality group did not outperform the single-modality g
 - [An interactive practice exercise with expert-normed feedback did not improve AGREE II outcomes over a tutorial alone or a PDF User's Manual in this randomized trial](elearning-practice-exercise-no-benefit-over-manual.md) — related
 - [Instructor-led VR training alone appeared sufficient, whereas co-regulated VR training alone was markedly insufficient](instructor-vr-sufficient-crl-insufficient-alone.md) — related
 - [Combining expressive writing with arousal reappraisal yields no additional benefit over either intervention alone](combined-expressive-writing-reappraisal-no-added-benefit.md) — related
+- [No differences were observed between groups in either theoretical or practical performance at the short-term assessment two days after instruction](vr-bobath-no-short-term-between-group-differences.md) — related

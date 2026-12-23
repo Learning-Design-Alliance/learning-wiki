@@ -50,3 +50,4 @@ Independent-samples t-test comparing perceptions of 52 randomly assigned advance
 - [Non-significant revision differences consistently favored the AI-label group for deletions and additions, while re-ordering slightly favored the teacher-label group](other-revision-types-ai-favoring-trend.md) — related
 - [Under blind conditions, students rated GenAI feedback more positively than tutor-generated feedback, with a statistically significant difference only on Genuineness favouring GenAI](genai-feedback-rated-higher-genuineness-blind.md) — related
 - [Both instructor and AI-generated feedback were perceived positively, with instructor feedback rated higher descriptively on all four perception dimensions](both-feedback-types-perceived-positively.md) — related
+- [Students rated LLM-generated explanations more favorably than instructors across all evaluation dimensions](students-rate-llm-explanations-favorably-instructors-cautious.md) — related

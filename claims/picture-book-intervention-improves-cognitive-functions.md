@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Wang J 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i3` After the intervention, sustained attention duration, attention span, visuospatial score and working memory were significantly higher and Stroop reaction time significantly shorter in the experimental group than the control group, with Cohen's d 1.16–1.98. [→ Wang J 2026](#wang-j-2026)

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Alamäki 2021: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Among students with no prior VR experience, 85% reported positive affective first impressions, but 46% reported technical challenges and 33% poor headset quality. [→ Alamäki 2021](#alamaki-2021)
@@ -54,3 +55,4 @@ Open-ended responses from the 33 first-time VR users were openly coded into them
 - [Participants rate the vENC app positively, with ease of navigation lower and some VR-mode discomfort reported](venc-participant-feedback-acceptable.md) — related
 - [Students reported mostly positive experiences with video-based assignments, but technical issues posed a barrier to embracing this approach](vba-positive-experience-technical-barriers.md) — related
 - [Using low-cost cardboard VR headsets increased negative 360°-video experiences compared with watching without a headset](low-cost-vr-headset-increases-negative-experience.md) — related
+- [Participant feedback favors the VR format for engagement and realism while noting discomfort, and favors 2D video for familiarity](participant-feedback-immersive-video-themes.md) — related

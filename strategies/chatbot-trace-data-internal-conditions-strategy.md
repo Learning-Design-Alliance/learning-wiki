@@ -44,6 +44,7 @@ Among its recommendations for future research, the review proposes that chatbots
 - [Combine subjective and objective multimodal measurement (self-report, facial expression, physiological data) to capture academic emotions during learning](multimodal-academic-emotion-measurement.md)
 - [Use behavioral data alongside self-report measures when assessing trait mindfulness in adolescents](behavioral-data-trait-mindfulness-assessment.md)
 - [Use log data to capture PjBL learning processes and student profiles](log-data-for-pjbl-learning-processes.md)
+- [Use brief digital SRL trainings combining explicit instruction with reflection, and design adaptive, temporally sensitive SRL support for adolescent learners](adaptive-temporally-sensitive-srl-support-adolescents.md)
 
 ## Examples
 -

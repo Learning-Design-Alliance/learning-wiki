@@ -50,3 +50,4 @@ Exploratory item-level analysis across the six clinical vignettes in the pilot t
 - [Substituting open-ended performance tasks alone produced no significant quantitative-reasoning gains in Study 1](study1-performance-tasks-alone-no-qr-gains.md) — related
 - [Both PLAN A and control trainees improve significantly on case-based airway assessment from pre- to post-training](plan-a-within-group-pre-post-gains-both-groups.md) — related
 - [In item-level vignette analysis, e-LbC students outperformed lecture students in 10 of 15 vignettes, significantly in 8](elbc-vignette-level-outperformance.md) — reports the opposite
+- [Exploratory post-hoc analysis: novice and non-novice residents differed significantly on ORSIM scenario 4 but not on scenarios 3 and 5](novice-nonnovice-orsim-scenario4-difference.md) — related

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Peng-Hsu Chen 2024: the intervention came bundled with another change (The VR group received a longer intervention than the video group) (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i?` On the REA Form for Older Adults, the VR group (89.10 ± 3.04) scored significantly higher than the 2D video group (86.93 ± 4.43), a 2.17-point difference (p < 0.05). [→ Peng-Hsu Chen 2024](#peng-hsu-chen-2024)
@@ -51,3 +52,4 @@ Between-group comparison of evaluation skills measured post-intervention with th
 - [Oral placement therapists viewing unmodified 2D lecture video scored higher on a knowledge test than those viewing modified stereoscopic 3D VR video (92.00% vs 77.80% average)](vr-video-lower-knowledge-test-than-2d-lecture.md) — related
 - [Middle-school students taking a virtual field trip via a 3D HMD report higher presence than students taking the same trip as a 2D video](hmd-virtual-field-trip-higher-presence-than-2d-video.md) — related
 - [Metaverse-based interactive VR instruction is associated with higher overall anatomy test performance than a conventional 2D online lecture](metaverse-vr-higher-overall-anatomy-test-performance.md) — related
+- [Test accuracy of constellation recognition does not differ significantly across 2D, 3D planetarium, and VR learning environments](vr-no-accuracy-advantage-constellation-test.md) — related

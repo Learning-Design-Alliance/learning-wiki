@@ -49,3 +49,4 @@ Qualitative text analysis of assessor free-text comments using EKWords V.2.0.1, 
 - [Qualitative feedback raised concerns about perceived lack of experience for certain tasks, such as complex endodontic treatment and communication skills](qualitative-concerns-experience-epas.md) — related
 - [Thematic analysis of focus groups and open-ended responses identified immersion, clinical communication practice and safe decision-making environments as key perceived benefits](vr-pilot-qualitative-benefit-themes.md) — related
 - [The Japanese SPRAT shows a two-factor structure (clinical care and psychosocial skills) congruent with the UK original](japanese-sprat-two-factor-uk-congruence.md) — related
+- [Qualitative analysis identified interactivity, visual format, and practical applicability as main strengths and excessive group size as the dominant weakness](masscas-qualitative-strengths-weaknesses.md) — related

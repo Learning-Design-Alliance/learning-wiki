@@ -44,6 +44,7 @@ A variant of percentile representation selects an informative threshold and depi
 
 - [Present intervention effects as differential pre-post change rather than posttest-only differences](differential-prepost-change-representation.md)
 - [Represent intervention effects in percentile form on a norming distribution or the control distribution](percentile-representation-intervention-effects.md)
+- [Group learners by a criterion-referenced institutional passing threshold and use proficient peers as a descriptive benchmark, not an inferential control](criterion-referenced-70-percent-cohort-grouping-strategy.md)
 
 ## Examples
 -

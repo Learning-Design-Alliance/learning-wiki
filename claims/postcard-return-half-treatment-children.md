@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q2`
 > **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Kim 2008: no comparison group (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q2 i?` Postcard return data indicate that about half of the children in each of the three treatment conditions read part or all of at least one matched book. [→ Kim 2008](#kim-2008)

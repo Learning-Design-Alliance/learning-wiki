@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Succar et al. 2013: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q3 i?` In an RCT of 188 medical students, the within-subject improvement in ophthalmic knowledge score was significantly greater in the VOC intervention group (mean improvement 3.5, 95%CI 3.0–4.0) than in the control group (mean improvement 2.0, 95%CI 1.3–2.6), P<0.001. [→ Succar et al. 2013](#succar-et-al-2013)

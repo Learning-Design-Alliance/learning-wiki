@@ -52,3 +52,4 @@ In the same crowdsourced vignette experiment, the first MANOVA's victim-age main
 - [Perception measures of social distance, treatment amenability, perceived recidivism, and sentencing severity are mostly significantly intercorrelated](perception-measures-intercorrelations.md) — related
 - [The omnibus multivariate effect of the digital game delivery method on the two achievement outcomes was non-significant with a small printed effect size (Partial η² = .04)](manova-omnibus-dgbl-effect-negligible.md) — related
 - [The age of the book protagonist (child vs. adult) did not significantly affect 3-year-olds' distraction behavior in Experiment 1](protagonist-age-no-significant-distraction-effect.md) — related
+- [The overall multivariate group-by-wave interaction did not reach significance, and interactions for depression, anxiety, stress, and teamwork perceptions were not statistically significant](null-interactions-distress-teamwork.md) — related

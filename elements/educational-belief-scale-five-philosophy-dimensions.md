@@ -50,7 +50,8 @@ A self-report instrument the article uses to measure teachers' educational philo
 - 
 
 ## Examples
--
+
+- [Offer philosophical inquiry-based workshops as opportunities for in-service teachers to reflect on educational beliefs, interpreted cautiously](../strategies/philosophical-inquiry-teacher-pd-strategy.md)
 
 ## Key Sources
 - Isikgoz, Mustafa Enes. (2020). Analysis on Philosophical Beliefs of Physical Education and Sports Teachers towards Education in Terms of Different Variables. TOJET: The Turkish Online Journal of Educational Technology, November 2020, Special issue. https://eric.ed.gov/?id=ED608853

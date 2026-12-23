@@ -46,6 +46,7 @@ Based on the review findings, the author proposes five suggestions for practitio
 ## Related Strategies
 
 - [Use regulated, supervised interactive tablet games as a low-cost stimulation support for early childhood educators](regulated-tablet-games-early-educator-support.md)
+- [Select preschool educational mobile games using four explicit criteria: age suitability, educational category, task content conducive to the targeted mental processes, and positive teacher and parent views](four-criteria-selecting-preschool-educational-mobile-games.md)
 
 ## Examples
 -

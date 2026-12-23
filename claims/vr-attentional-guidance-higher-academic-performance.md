@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i1` small
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Pingping Wen 2024: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i1` The attentional guidance group scored significantly higher on a lecturer-graded 100-point task (M = 81.03 vs M = 78.15), with a medium effect size. [→ Pingping Wen 2024](#pingping-wen-2024)

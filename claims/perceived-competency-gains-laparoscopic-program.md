@@ -54,3 +54,4 @@ Self-report questionnaire (Module 2, six items, 5-point Likert scale) on perceiv
 - [Self-rated competency scores rose from pre-test to post-test for all technical skills after the online surgical skills course, in one uncontrolled pre-post study](self-rated-competency-improves-online-course.md) — related
 - [Practicing laparoscopic skills in a simulated environment is reported to yield good acceptance and improved technical skills](simulated-practice-improves-technical-skills.md) — a broader claim this one bears on
 - [Residents' self-rated laparoscopic skill improved significantly after the training program (Likert 1.3 to 2.7, p=0.000)](resident-self-rated-laparoscopic-skill-improved-after-training.md) — related
+- [A confidence–competence mismatch was observed after VR training, with perceived abilities exceeding objective performance in some domains](vr-bess-confidence-competence-mismatch.md) — related

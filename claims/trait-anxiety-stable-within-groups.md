@@ -53,3 +53,4 @@ Secondary endpoint analysis in the randomized trial. The control group showed hi
 - [Pre-procedural 360-degree VR education prevents the increase in STAI state anxiety seen in controls awaiting percutaneous PFO or ASD closure](vr-education-prevents-state-anxiety-increase-pfo-asd.md) — related
 - [At follow-up, STAI state anxiety was significantly lower in the VR group than in the control group](vr-group-lower-state-anxiety-at-follow-up.md) — related
 - [Within the VR group, state and trait anxiety decreased significantly from pre-test to post-test, while the control group showed no significant change](vr-group-within-group-anxiety-decrease-control-null.md) — reports the opposite
+- [Within-group changes differed between groups: the Kahoot group reduced test anxiety, state anxiety, trait anxiety, and total CSI scores, while the paper-based group reduced only test anxiety](kahoot-within-group-changes-versus-paper.md) — related

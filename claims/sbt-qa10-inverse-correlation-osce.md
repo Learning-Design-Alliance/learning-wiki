@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Lesselroth Blake 2024: no comparison group · Lesselroth Blake 2024 (2): no comparison group (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q2 i?` In multiple regression, the SBT-QA10 item "I felt part of the team" was significantly negatively associated with pre-CC OSCE total scores both pre- (coefficient -1.8, SE 0.77; P=.047; R2=0.41) and post- (coefficient -3.2, SE 0.54; P<.001; R2=0.81). [→ Lesselroth Blake 2024](#lesselroth-blake-2024)

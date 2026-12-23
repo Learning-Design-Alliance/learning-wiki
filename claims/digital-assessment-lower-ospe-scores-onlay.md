@@ -49,3 +49,5 @@ Quasi-experimental comparison of two consecutive cohorts (31 conventional, 32 di
 - [Adjacent-tooth damage was recorded more frequently in the digitally assisted cohort (50.0% vs 22.6%), and pass rates were lower (25.0% vs 51.6%)](adjacent-damage-and-pass-rate-differences.md) — related
 - [Uniform circumferential shoulder width was recorded as fulfilled less frequently in the digitally assisted cohort (53.1% vs 93.5%)](shoulder-width-criterion-lower-digital.md) — related
 - [The occlusal-reduction criterion was recorded as met in 71.0% of conventional preparations but 0% of digitally assessed preparations, contributing −2.84 points to the score difference](occlusal-reduction-criterion-zero-digital.md) — related
+- [Exploratory analysis: median scores for procedure preparation and execution were higher in the digital learning environment group](exploratory-preparation-execution-medians-favor-digital.md) — related
+- [Post-training practical skill scores were significantly lower (better) in the integrated group than the conventional group, with a medium-to-large effect size](integrated-group-lower-skill-scores-mann-whitney.md) — related

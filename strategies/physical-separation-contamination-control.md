@@ -38,7 +38,8 @@ The trial used concrete contamination controls when both conditions came from th
 - protecting the internal validity of comparisons between teaching methods
 
 ## Related Strategies
-- 
+
+- [Physically separate delivery and simultaneous examination to minimise contamination between teaching-method groups](separate-delivery-simultaneous-exam-contamination-control.md)
 
 ## Examples
 -

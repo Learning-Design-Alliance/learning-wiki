@@ -54,3 +54,4 @@ Univariate analysis of the 185-nurse survey using independent t-tests for dichot
 - [Nurses' acceptance of QR codes as a workplace microlearning tool was at a moderate level (M = 66.08, SD = 16.62)](qr-code-microlearning-moderate-acceptance-nurses.md) — related
 - [No significant statistical correlation was found between nursing students’ mean empathy scores and demographic and academic variables](no-demographic-correlation-empathy-scores.md) — related
 - [Knowledge scores at two months differed significantly by gender, with no significant relationship between personal characteristics and knowledge before or immediately after the program](gender-knowledge-two-month-difference.md) — related
+- [Knowledge improvement from microlearning showed no significant association with demographic variables in this sample](no-demographic-association-knowledge-gain.md) — related

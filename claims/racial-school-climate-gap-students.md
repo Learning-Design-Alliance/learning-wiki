@@ -86,3 +86,4 @@ Two reports using Cal-SCHLS data from different years confirmed significant conn
 - [International and Asian-American students report a dominator more often than white American students, and lower course grades predict more dominator reports](demographics-predict-dominator-reporting.md) — related
 - [Race and ethnicity receive meaningful but unclustered attention, with indigenous and multiracial student populations neglected](race-ethnicity-considered-indigenous-multiracial-neglected.md) — related
 - [Asian, Hispanic, and White students’ IPLS drawings differ in which elements they depict most and least centrally, with large effect sizes](racial-differences-drawing-centrality.md) — related
+- [Demographic predictors of post-learning performance differed by modality: race was marginally related in the VR group only, and prior VR experience was unequally distributed by race](demographics-race-vr-experience-equity.md) — related

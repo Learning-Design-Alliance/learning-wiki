@@ -59,3 +59,6 @@ Randomized two-group comparison during a 4-week gynecological internship in Jiax
 - [Interns taught with 3D printing + PBL achieved significantly higher post-class theoretical examination scores than interns taught with traditional methods](3d-printing-pbl-higher-post-class-theoretical-scores.md) — related
 - [PBL combined with CBL yielded higher ICD encoding examination scores than traditional lecture-based teaching](pbl-cbl-higher-icd-encoding-exam-scores.md) — related
 - [DPC group outperformed the traditional group on the post-quiz (P < 0.01)](dpc-postclass-quiz-outperformed-traditional.md) — related
+- [The intervention class achieved higher theoretical examination and overall course scores than the control class](cdio-gamified-higher-theoretical-and-course-scores.md) — related
+- [PBL-CBL-RISE integrated teaching raised post-internship practical assessment scores significantly higher than traditional instruction](pbl-cbl-rise-higher-practical-scores-pharmacy-interns.md) — related
+- [PBL-CBL-RISE integrated teaching raised post-internship theoretical knowledge scores significantly higher than traditional instruction in pharmacy interns](pbl-cbl-rise-higher-theoretical-scores-pharmacy-interns.md) — related

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Abdulghani HM 2021: the intervention came bundled with another change (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` Item writing flaws declined from 12.5% (5/40) to 3.0% (1/33) of exam SAQs after the workshop. [→ Abdulghani HM 2021](#abdulghani-hm-2021)

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Using Padlet in collaborative learning significantly raises EFL learners' communication skills relative to traditional instruction after six weeks"
-description: "Using Padlet in collaborative learning significantly raises EFL learners' communication skills relative to traditional instruction after six weeks"
+title: "EFL learners who used Padlet in collaborative learning reported significantly higher communication skills than traditionally taught learners after six weeks"
+description: "EFL learners who used Padlet in collaborative learning reported significantly higher communication skills than traditionally taught learners after six weeks"
 id: padlet-raises-efl-communication-skills-posttest
 status: review
 generated:
@@ -28,14 +28,15 @@ sources:
     rigour: 2
 ---
 
-# Using Padlet in collaborative learning significantly raises EFL learners' communication skills relative to traditional instruction after six weeks
+# EFL learners who used Padlet in collaborative learning reported significantly higher communication skills than traditionally taught learners after six weeks
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Mahmud 2023 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
-`q2 i?` After six weeks, the Padlet experimental group scored substantially and significantly higher than the control group on the communication scale (M = 36.475 vs M = 22.150, p < 0.05). [→ Mahmud 2023](#mahmud-2023)
+`q2 i?` After six weeks, the Padlet experimental group scored substantially and significantly higher than the control group on the communication scale (M = 36.475 vs M = 22.150, p < 0.05) (self-reported). [→ Mahmud 2023](#mahmud-2023)
 `q2 i?` Experimental-group learners reported frequent communication practices on post-test items, including presentations through the Padlet wall at M = 4.51. [→ Mahmud 2023 (2)](#mahmud-2023-2)
 
 ## Evidence
@@ -66,4 +67,4 @@ Descriptive post-test communication items in the experimental group, with learne
 ## Related Claims
 - [EFL learners who used Padlet in group work held positive perceptions of it as a collaborative learning tool](efl-learners-positive-perceptions-padlet-collaboration.md) — related
 - [Before the experiment, the Padlet and control groups were statistically equivalent on collaboration and communication, with low baseline skill levels](padlet-groups-equivalent-low-baseline-pretest.md) — related
-- [Using Padlet in collaborative learning significantly raises EFL learners' collaboration skills relative to traditional instruction after six weeks](padlet-raises-efl-collaboration-skills-posttest.md) — related
+- [EFL learners who used Padlet in collaborative learning reported significantly higher collaboration skills than traditionally taught learners after six weeks](padlet-raises-efl-collaboration-skills-posttest.md) — related

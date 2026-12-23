@@ -53,3 +53,4 @@ Descriptive comparison across models on Type C shared-option questions, reported
 - [Chinese-language optimization gives DeepSeek no measurable advantage over ChatGPT on the Chinese-language audiologist examination](deepseek-no-chinese-advantage-taqe.md) — related
 - [DeepSeek's detailed explanations yielded higher social science post-test gains than ChatGPT (25.9% vs 17.7%)](deepseek-social-science-posttest-advantage.md) — related
 - [Neither ChatGPT nor DeepSeek is universally superior; model performance across educational contexts is task-contingent](no-universal-model-superiority-task-contingency.md) — a broader claim this one bears on
+- [DeepSeek-V3 achieved the highest and most stable AHTQS accuracy among the three benchmarked LLMs](deepseek-v3-highest-stable-ahtqs-accuracy.md) — related

@@ -49,3 +49,4 @@ Secondary safety and knowledge outcomes of the randomized trial: "did not differ
 - [Mitral valve simulator performance scores increase with training level, from general surgery residents to cardiothoracic residents to attending surgeons](greenhouse-scores-increase-with-training-level.md) — related
 - [More experienced surgeons rate knowledge of imaging anatomy and spatial perception as more important pre-operative general skills than trainees do](experience-level-differences-general-skill-importance-ratings.md) — related
 - [IVR-trained residents scored higher on verbal questioning about pathology recognition and procedural decision-making than video-trained controls](ivr-training-higher-verbal-questioning-scores.md) — reports the opposite
+- [In the hospital setting, video-based training received significantly higher Safety and Learning ratings than IVR after adjustment](hospital-video-higher-safety-learning-than-ivr.md) — related

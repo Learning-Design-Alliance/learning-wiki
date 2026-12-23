@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Oladejo 2023: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Oladejo 2023 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` On the retention test conducted four weeks after the posttest, each of the CTCA groups (face-to-face and blended) outperformed the lecture-method comparison group in electrochemistry achievement. [→ Oladejo 2023](#oladejo-2023)

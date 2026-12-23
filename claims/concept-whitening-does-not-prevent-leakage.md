@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Mahinpei 2021: no comparison group · Mahinpei 2021 (2): no comparison group (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` Despite satisfying all three purity criteria reported by Chen et al., a CW model's latent dimensions predict all three concepts with over 95% accuracy. [→ Mahinpei 2021](#mahinpei-2021)

@@ -42,7 +42,7 @@ The authors recommend adapting this training method "without spatiotemporal cons
 ## Claims
 
 - [The metaverse simulation program increased nursing students' communication ability more than an online lecture alone](../claims/metaverse-simulation-increases-communication-ability.md) [+W]
-- [The metaverse simulation program increased nursing students' critical thinking ability more than an online lecture alone](../claims/metaverse-simulation-increases-critical-thinking.md) [+W]
+- [Nursing students' self-reported critical thinking disposition rose more after a metaverse simulation program than after an online lecture alone](../claims/metaverse-simulation-increases-critical-thinking.md) [+W]
 - [A metaverse-based early onset schizophrenia nursing simulation program increased nursing students' knowledge more than an online lecture alone](../claims/metaverse-simulation-increases-schizophrenia-knowledge.md) [+W]
 - [The metaverse simulation program did not improve learning self-efficacy or learning satisfaction and confidence relative to an online lecture alone](../claims/metaverse-simulation-no-self-efficacy-satisfaction-gains.md) [~W]
 

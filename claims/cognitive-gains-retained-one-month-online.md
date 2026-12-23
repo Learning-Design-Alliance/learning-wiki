@@ -52,3 +52,4 @@ Bonferroni post-hoc pairwise comparisons following the repeated-measures ANOVA. 
 - [ICU nurses' MDRO infection control knowledge scores rose from baseline to 2 weeks and remained elevated at 3 months in a one-group pre-post study of repeated education](repeated-education-increased-mdro-knowledge-icu-nurses.md) — related
 - [Knowledge gains from both Jigsaw and traditional teaching persist to three months, with a small decline from post-intervention](knowledge-retention-three-months-both-methods.md) — related
 - [Knowledge scores decrease significantly four weeks after VR training but remain significantly higher than before training across all knowledge categories](vr-lv-knowledge-retention-four-weeks.md) — related
+- [Knowledge scores were higher at one-month follow-up than pretest after microlearning, with no significant difference from immediate posttest in one single-group pre-post study](microlearning-knowledge-retained-one-month.md) — related

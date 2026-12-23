@@ -48,3 +48,4 @@ In the RHOME-VR between-subjects study, decomposing learning revealed significan
 - [Immersive VR yields higher user experience, technology acceptance, and presence than desktop VR and slideshow controls in the RHOME-VR study](ivr-higher-ux-acceptance-presence-rhome-vr.md) — related
 - [VR learning produced higher hedonic-quality and overall user-experience ratings than slideshow learning](vr-higher-hedonic-user-experience.md) — related
 - [IVR presentation did not outperform desktop VR on spatial knowledge acquisition despite more accurate spatial representation](ivr-no-advantage-spatial-knowledge.md) — reports the opposite
+- [Embodied VR produces larger cultural knowledge gains than a content-equivalent slideshow among cultural novices](embodied-vr-knowledge-gains-qiang-festival.md) — reports the opposite

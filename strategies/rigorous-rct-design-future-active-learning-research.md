@@ -78,6 +78,8 @@ The review recommends that future research adopt more rigorous methodologies, in
 - [Design active learning research with clear definitions, versatile measures, and longitudinal controlled pre-post designs](active-learning-research-design-recommendations.md)
 - [Strengthen empathy intervention research through multicentre trials, dimension-specific reporting, data triangulation and monitoring](empathy-research-design-recommendations.md)
 - [Conduct a large, well-designed, preferably multicenter RCT of virtual simulation for competent and safe clinical robotic-assisted surgery](multicenter-rct-robotic-simulator-efficacy.md)
+- [Design recommendations for future school-based curriculum evaluations using cluster designs](future-cluster-design-recommendations-strategy.md)
+- [Future PPE training research should use randomized designs, validated instruments and objective educational outcomes](randomized-designs-objective-outcomes-for-ivr-research.md)
 
 ## Examples
 -

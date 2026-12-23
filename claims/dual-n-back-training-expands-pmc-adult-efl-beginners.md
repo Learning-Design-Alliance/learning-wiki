@@ -54,3 +54,4 @@ Randomized experiment with 126 adult beginner EFL learners assigned to control a
 - [Experimental groups outperformed control groups on the nonword recognition test at post-test](nwrc-posttest-experimental-outperformed-control.md) — a narrower finding that bears on this claim
 - [Experimental groups outperformed control groups on the nonword repetition test at post-test](nwrp-posttest-experimental-outperformed-control.md) — a narrower finding that bears on this claim
 - [A 4-week VWM intervention produced significantly greater verbal working memory capacity gains in students with SLD than no intervention](vwm-intervention-greater-vwm-capacity-gains-sld.md) — related
+- [Gesture-based Leap Motion instruction improved Grade 12 EFL learners' working memory capacity more than traditional instruction over six weeks.](gesture-based-efl-working-memory-gains.md) — related

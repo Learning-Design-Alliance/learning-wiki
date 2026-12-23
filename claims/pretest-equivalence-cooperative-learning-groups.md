@@ -58,3 +58,4 @@ Baseline ANOVA on the 40-item psychology achievement test administered to both i
 - [The experimental and control groups were not equivalent at pre-test, with more positive results in the experimental group](pre-test-nonequivalence-robotics-groups.md) — reports the opposite
 - [Experimental and control groups were statistically equivalent on the pre-test before the flipped classroom treatment](pretest-equivalence-flipped-groups.md) — related
 - [Internal and external locus of control groups were statistically equivalent on the achievement pretest before the flipped learning treatment](flipped-pretest-homogeneity-internal-external.md) — related
+- [No statistically significant between-group difference in pre-test optics scores was detected between the STEM PjBL and control classes](pjbl-optics-no-pretest-group-difference.md) — related

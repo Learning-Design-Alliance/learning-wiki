@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Kratochvil T 2023: the intervention came bundled with another change (a redesign of the whole ICT coursework, alongside the gamification); groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i2` Students in the gamified ICT course scored moderately higher on course grade points than students in the non-gamified version of the course (d = 0.73). [→ Kratochvil T 2023](#kratochvil-t-2023)

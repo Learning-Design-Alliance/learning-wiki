@@ -51,6 +51,7 @@ A concrete integration recipe proposed by the study's participants for exploitin
 - [Use iVR refresher training before infrequently performed procedures to refresh skill and knowledge](ivr-refresher-before-rare-procedures-strategy.md)
 - [Use a briefing–simulation–debriefing structure around a clinical virtual simulator scenario in a case-based lesson](briefing-simulation-debriefing-cvs-strategy.md)
 - [Deliver spaced-education refresher training via daily SMS prompts and participant-initiated IVR calls on simple phones](ivr-sms-daily-prompt-spaced-questions-strategy.md)
+- [Embed iVR safety training as an add-on of four weather-visibility train scenarios built around a calculated evacuation-time and minimum-visibility checklist task](four-scenario-visibility-evacuation-ivr-add-on-strategy.md)
 
 ## Examples
 -

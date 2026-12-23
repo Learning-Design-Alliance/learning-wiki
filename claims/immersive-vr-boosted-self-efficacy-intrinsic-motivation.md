@@ -86,3 +86,6 @@ The review reports, citing Makransky et al. (2019), a comparison of three learni
 - [Flow positively affects intrinsic motivation, situational interest, and self-efficacy in VR nursing training](flow-boosts-motivation-interest-self-efficacy.md) — related
 - [Highly immersive didactic VR significantly improves mental states in young adulthood, raising activation, excitement, tone and euphoria and reducing asthenia](high-immersion-vr-improves-mental-states.md) — related
 - [Affective outcomes are the most consistently reported benefit of VR-based learning, appearing in 48.6% of primary studies](vr-affective-outcomes-most-consistently-reported.md) — a broader claim this one bears on
+- [Students rated the immersive VR flight-simulation experience higher than the desktop experience on realism, immersion/usability, satisfaction/value, and overall training quality](vr-flight-sim-favorable-experience.md) — related
+- [VR-supported physics instruction produced significantly higher learner motivation than conventional laboratory instruction](vr-instruction-higher-learner-motivation.md) — related
+- [VR-supported physics laboratory instruction produced significantly higher conceptual comprehension than conventional laboratory instruction in secondary physics](vr-sims-higher-conceptual-comprehension-secondary-physics.md) — related

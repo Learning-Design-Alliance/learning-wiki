@@ -70,3 +70,4 @@ Same pattern match analysis, reporting the highest-rated clusters. Figure 4 capt
 - [Importance and feasibility ratings of NbSP teaching actions show high agreement (Pearson r = 0.93) among stakeholders](importance-feasibility-congruence-r-093-nbsp.md) — related
 - [Stakeholders prefer students experience social prescriptions in real nature with community organizations, viewing VR as an addition rather than a replacement](prefer-direct-nature-experience-over-virtual.md) — related
 - [Stakeholder statements cluster into seven themes for NbSP pedagogy, with highest congruence in nature self-development and nature-connection clusters](seven-stakeholder-clusters-nbsp-pedagogy.md) — related
+- [Students identified a shift from theory-oriented to application-oriented teaching content as the most important focus of environmental health teaching reform (40.66%)](application-oriented-reform-top-priority.md) — related

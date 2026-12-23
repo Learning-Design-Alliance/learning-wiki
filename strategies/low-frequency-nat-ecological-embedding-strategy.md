@@ -59,6 +59,7 @@ The article recommends embedding EF training within ecologically valid academic 
 - [Design technology-based ASD social skills studies to embed the child's real-world environment and measure generalization and maintenance of skills](real-world-environment-and-generalization-measures-asd-tech-studies.md)
 - [Organizing, defining and prioritizing science-fair project tasks as a way to stimulate ADHD students' executive function](science-fair-task-organization-executive-function.md)
 - [Capitalize on VR's benefits for self-reflection within interpersonal settings, and carefully validate gamified translations of neurocognitive tasks before implementation](vr-self-reflection-and-validate-gamified-translation.md)
+- [Organize future VR cognitive-training programs into separate executive-function modules matched to child profiles](modular-ef-training-program-design-strategy.md)
 
 ## Examples
 -

@@ -41,6 +41,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Duncan et al. 2017: groups were assigned but students were analysed as independent · Duncan et al. 2017 (2): groups were assigned but students were analysed as independent · Duncan et al. 2017 (3): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i?` The gain for construct B (genes as instructions for proteins) was the greatest of the five constructs, as was its spread. [→ Duncan et al. 2017](#duncan-et-al-2017)

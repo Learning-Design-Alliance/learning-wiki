@@ -41,6 +41,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Gauthier 2024: no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` PN quality significantly predicted conceptual change in the GBL group (R 2 = 0.22, p = 0.009) but not in the SIM group (R 2 = 0.03, p = 0.599). [→ Gauthier 2024](#gauthier-2024)

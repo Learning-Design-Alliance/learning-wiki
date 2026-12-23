@@ -62,4 +62,4 @@ Participant S6's FGD report on cognitive disequilibrium during the transition to
 
 
 ## Related Claims
-- [DCI fostered metalinguistic lexical sensitivity and reduced foreign-language anxiety by letting students validate choices with corpus data](dci-lexical-sensitivity-and-confidence.md) — related
+- [Students taught with DCI reported attending more to sentence patterns in the corpus and feeling less anxious because they could validate choices with corpus data](dci-lexical-sensitivity-and-confidence.md) — related

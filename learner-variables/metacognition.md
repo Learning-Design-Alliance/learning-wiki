@@ -13,7 +13,7 @@ generated:
 # Metacognition
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 223 claims (147 show a difference, 44 mixed, 32 no difference) · 165 studies (84 causal, 26 associational, 19 review, 12 qualitative, 12 theoretical, 7 quant-synthesis, 5 design), `q1`–`q4` · 40 of 165 report an effect size · 221 claims rest on one study
+> **Evidence** · 231 claims (155 show a difference, 44 mixed, 32 no difference) · 171 studies (90 causal, 26 associational, 19 review, 12 qualitative, 12 theoretical, 7 quant-synthesis, 5 design), `q1`–`q4` · 44 of 171 report an effect size · 228 claims rest on one study
 
 ## Description
 Metacognition is knowing about and managing one's own cognition. It has two sides: knowledge (what a learner knows about how they learn, what they do and do not understand, and which strategies suit a task) and regulation (planning an approach, monitoring progress and comprehension, and adjusting when it is not working). It is usually measured by self-report inventories of strategy awareness, by parent and teacher rating scales, and by comparing a learner's confidence judgements with their actual performance (calibration).
@@ -275,9 +275,17 @@ It overlaps heavily with [self-regulation](self-regulation.md), of which monitor
 - [PBL is reported to foster self-regulated learning and metacognitive capability, including ownership and monitoring of learning](../claims/pbl-fosters-self-regulated-learning-metacognition-pharmacy.md) [+M] — measured as an outcome of the instruction studied
 - [Students with high baseline metacognitive awareness reported higher self-perceived creativity than moderately aware peers, with no statistically significant between-group differences in problem-solving, strategy use, group metacognition, or knowledge](../claims/cpssm-high-mai-higher-self-perceived-creativity.md) [~M] — learners who differ on it differ in outcomes
 - [Interaction mode shifts metacognitive calibration: voice command users show overconfidence and VR controller users underconfidence](../claims/interaction-mode-confidence-bias-voice-overconfidence.md) [~M] — measured as an outcome of the instruction studied
-- [Metacognitive support delivered via a pedagogical agent in a flipped classroom produces statistically significantly higher self-regulation skills than no such support](../claims/pedagogical-agent-metacognitive-support-raises-self-regulation.md) [+M] — measured as an outcome of the instruction studied
+- [Students given metacognitive support by a pedagogical agent in a flipped classroom reported significantly higher self-regulation than students without it](../claims/pedagogical-agent-metacognitive-support-raises-self-regulation.md) [+M] — measured as an outcome of the instruction studied
 - [Emotional calibration in simulation has both positive and negative implications: balanced confidence is optimal, excessive or absent confidence is problematic](../claims/emotional-calibration-confidence-double-edged-simulation.md) [~M] — learners who differ on it differ in outcomes
 - [In Study 2, inference training improved metacognitive awareness of taught homonym knowledge more than implicit reading exposure](../claims/study2-metacognitive-awareness-taught-homonyms.md) [+M] — measured as an outcome of the instruction studied
+- [A brief digital SRL training raised secondary students’ self-reported metacognitive awareness, including planning and monitoring awareness](../claims/srl-training-raises-adolescent-metacognitive-awareness.md) [+W] — measured as an outcome of the instruction studied
+- [An 8-week chess training program significantly increased metacognitive awareness in children aged 9–12 relative to a passive control group](../claims/chess-training-increases-metacognitive-awareness.md) [+M] — measured as an outcome of the instruction studied
+- [Argumentation scaffold improved social metacognitive knowledge and judgments, independent of role assignment](../claims/scaffold-social-metacognition-knowledge-judgments.md) [+W] — measured as an outcome of the instruction studied
+- [Both parental metacognitive talk gains and child metacognition gains are maintained at six-month follow-up](../claims/metacognitive-talk-effects-maintained-six-months.md) [+M] — measured as an outcome of the instruction studied
+- [Enhancing parental metacognitive talk improves toddlers' early metacognition measured via eye-tracking](../claims/parental-talk-improves-toddler-metacognition.md) [+M] — measured as an outcome of the instruction studied
+- [Gamification produces a small-to-medium effect on metacognitive regulation in undergraduate color education, measured four weeks post-intervention](../claims/gamification-metacognitive-regulation-color-education.md) [+W] — measured as an outcome of the instruction studied
+- [T1 metacognitive regulation mediates the longitudinal intervention effect on T3 motivation and achievement in a four-wave design](../claims/metacognitive-regulation-longitudinal-mediation-t3.md) [+M] — learners who differ on it differ in outcomes
+- [The chess-training effects on metacognitive awareness and social–emotional learning persisted after adjusting for baseline age differences](../claims/chess-effects-persist-age-adjusted.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Behavior Rating Inventory of Executive Function (BRIEF)** (Gioia et al., 2000): parent and teacher questionnaires whose metacognition index covers ages 5 to 18.

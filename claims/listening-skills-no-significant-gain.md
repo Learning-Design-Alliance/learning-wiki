@@ -45,4 +45,4 @@ Two-way ANOVA of the study's primary outcome, self-rated listening skill, in the
 
 
 ## Related Claims
-- [The communication lecture significantly improved understanding of patient communication and confidence in both online and face-to-face groups](lecture-main-effect-understanding-confidence-gains.md) — related
+- [Self-assessed understanding of patient communication and confidence rose significantly after the communication lecture in both online and face-to-face groups](lecture-main-effect-understanding-confidence-gains.md) — related

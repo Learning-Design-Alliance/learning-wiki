@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Paralikar S 2022: the comparison group also received the intervention (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q2 i?` Students strongly agreed the flipped classroom was an enjoyable way of learning that enhanced problem solving and analytical ability and developed teamwork and planning. [→ Paralikar S 2022](#paralikar-s-2022)
@@ -51,3 +52,4 @@ Post-class feedback from all 102 students on a 4-point Likert scale; Table 3 sho
 - [More flipped classroom residents self-reported improved communication, problem-solving, information-retrieval and teamwork abilities than lecture-based residents](fc-residents-self-reported-learning-ability-gains.md) — related
 - [Supplementary questionnaire responses from the experimental group indicate perceived gains in learning experience, problem-solving, cooperation, communication, and commitment](boppps-rain-classroom-supplementary-questionnaire-perceptions.md) — related
 - [Students held positive perceptions of the exhibit-making learning experience, reporting gains in analytical and teamwork skills](positive-student-perceptions-exhibit-making.md) — related
+- [BOPPPS-PBL students reported better course experience on problem-solving, analytic skills, teamwork and motivation](boppps-pbl-course-experience-gains.md) — related

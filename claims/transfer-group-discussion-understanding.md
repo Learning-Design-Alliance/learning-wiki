@@ -49,3 +49,4 @@ Experiment 3: 98 university students solved two transfer problems individually a
 
 ## Related Claims
 - [Peer instruction improves students' ability to solve novel problems and transfer knowledge](pi-improves-problem-solving-transfer.md) — related
+- [Exploratory analysis: all guideline-group participants improved versus 45% (knowledge) and 75% (performance) in the comparison group](guideline-vr-consistent-improvement-exploratory.md) — related

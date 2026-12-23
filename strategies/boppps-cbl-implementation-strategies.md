@@ -61,6 +61,7 @@ The authors recommend four implementation strategies for educators adopting BOPP
 - [Behaviour change workshops for clinicians built on an implementation of change model, the Theoretical Domains Framework, and selected behaviour change techniques](bci-workshop-design-tdf-behaviour-change-techniques.md)
 - [Future trials should use factorial or multi-arm designs and control for instructor effects before widespread implementation](future-multicentre-factorial-designs-boppps-cbl-strategy.md)
 - [Adopt BOPPPS-based blended teaching in foundational nursing courses with institutional technology and faculty-development support](adopt-boppps-blended-nursing-with-institutional-support.md)
+- [Support faculty development and student scaffolding when implementing the PBL-CBL-RISE model, especially in resource-limited settings](pbl-cbl-rise-implementation-support-strategy.md)
 
 ## Examples
 -

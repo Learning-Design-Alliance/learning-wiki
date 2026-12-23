@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2`–`i3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Ziyang Huang 2026: no comparison group (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q3 i3` ITA showed a significant positive effect on learning satisfaction (β = 0.511, t = 3.462, p = 0.001, f² = 0.495). [→ Ziyang Huang 2026](#ziyang-huang-2026)

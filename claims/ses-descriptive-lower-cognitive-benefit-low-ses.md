@@ -49,3 +49,4 @@ Descriptive (non-inferential) comparison across nine studies reporting SES infor
 - [Teacher mediation interacts with SES: the SES gap in elaborated utterances appears only in the low-mediating classroom](mediation-ses-interaction-elaborated-utterances.md) — related
 - [Spatial skill-mathematics associations may be particularly strong for lower-SES children, suggesting spatial instruction could promote equity](spatial-instruction-equity-lower-ses.md) — related
 - [Only academic self-concept showed a pre-test imbalance between the IBL and CAI groups, and it was statistically adjusted](pretest-imbalance-asc-only.md) — related
+- [Lower-SES students in CR-DDL courses showed larger descriptive engagement gains, but effect modification is unverified (exploratory)](cr-ddl-lower-ses-engagement-gains-exploratory.md) — related

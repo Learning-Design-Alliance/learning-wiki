@@ -117,6 +117,7 @@ PBL situates learning in meaningful contexts, which supports motivation and know
 - [Flipped Classroom](../principles/flipped-learning.md) — frees class time for project work by moving direct instruction outside
 - [Direct Instruction](../patterns/direct-instruction.md) — the complementary high-guidance approach; effective PBL blends both
 - [Retain the conference-style paper with staged scaffolding: checkpoints, draft feedback, sample papers, and scope calibration](conference-paper-scaffolding-strategy.md)
+- [Implement an authentic engineering project within the regular instructional time allocated to a prescribed physics unit, with achievement assessed on context-free curriculum content](curriculum-time-embedded-engineering-project-strategy.md)
 
 ## Examples
 - **[PBLWorks (Buck Institute for Education)](https://www.pblworks.org)** — publishes the "gold standard" PBL design framework, project libraries, and rubrics used across K–12.

@@ -135,6 +135,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Reif's prescriptive problem-solving strategy as a standard for expert-like problem solving](../designs/reif-prescriptive-problem-solving-strategy.md)
 - [Schema-based instruction theoretical framework: an elaboration of schema theory integrating four instructional components](../designs/sbi-schema-theory-four-component-framework-proportional.md)
 - [Three-stage iSTEM problem-solving cycle](../designs/three-stage-istem-problem-solving-cycle.md)
+- [Polya’s four-stage problem-solving framework as the structural basis of the instructional approach](../designs/polya-four-stage-problem-solving-framework-go-approach.md)
 
 ## Key Sources
 - Bethany Rittle-Johnson, Emily R. Fyfe, and Abbey M. Loehr. (2016). Improving conceptual and procedural knowledge: The impact of instructional content within a mathematics lesson. British Journal of Educational Psychology, 86, 576–591. https://doi.org/10.1111/bjep.12124

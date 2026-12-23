@@ -49,3 +49,4 @@ Same multi-site RCT analyzing heterogeneous instructor-supplied engagement measu
 - [Instructor-designed AI showed no statistically significant effect on student satisfaction measured by course evaluations](no-satisfaction-effect-instructor-ai.md) — related
 - [Students who adopted GPT-4 showed an estimated positive exam-score benefit (LATE ∆=6.86pp, ES=0.40), not significant after correction](gpt4-adopters-exam-score-late.md) — related
 - [Adaptive web-based system treatment showed a small, statistically non-significant advantage over control on elementary algebra post-test scores (Hedges' g = .12)](adaptive-system-small-nonsignificant-algebra-posttest-effect.md) — related
+- [CR-DDL courses showed a larger increase in total engagement than standard LMS-based courses over the semester](cr-ddl-larger-total-engagement-gain.md) — related

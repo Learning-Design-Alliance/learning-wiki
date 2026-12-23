@@ -53,3 +53,5 @@ Randomized pilot study of 40 fifth-year dental students allocated 1:1 during an 
 - [Integrated online-PBL-CBL teaching improves six DOPS procedural dimensions but not overall DOPS performance](online-pbl-cbl-dops-six-dimensions-improved.md) — related
 - [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — related
 - [Procedural skill (DOPS) scores of digitally-CBL-trained novices do not differ significantly from traditionally trained specialists](digital-cbl-dops-scores-comparable.md) — related
+- [Residents in the integrated MES and DOPS programme scored higher on the 100-point practical examination than residents receiving traditional apprenticeship training](mes-dops-programme-higher-practical-examination-score.md) — related
+- [Residents in the integrated programme scored higher on the end-of-rotation summative DOPS assessment and improved more from baseline DOPS than residents in traditional apprenticeship training](mes-dops-programme-higher-summative-dops-score.md) — related

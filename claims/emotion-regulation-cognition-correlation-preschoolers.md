@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Wang J 2026: no comparison group; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i3` Pearson correlations between the four emotional regulation indicators and core cognitive indicators ranged r = 0.426–0.578 (p < 0.01), with the strongest positive correlation between regulation strategy usage rate and sustained attention duration. [→ Wang J 2026](#wang-j-2026)

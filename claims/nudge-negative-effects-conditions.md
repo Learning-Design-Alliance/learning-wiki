@@ -53,3 +53,4 @@ The review's synthesis of when nudging backfires in education settings, stated a
 - [Nudging interventions in education often have positive effects on education-related decisions](nudging-education-often-positive-effects.md) — related
 - [Largest nudge effects occur for individuals most affected by the targeted behavioural barrier](nudge-effects-largest-for-most-affected.md) — related
 - [Text-message nudges achieving impacts of the same order as remote remedial instruction indicates motivation itself carries much of remote-learning effectiveness](nudge-impacts-match-remedial-instruction-order.md) — related
+- [Thematic analysis identified exemplary peer mentorship, tiered bidirectional knowledge transfer, and transformation of positive peer pressure into intrinsic motivation as three interrelated potential mechanisms of the model](three-mechanisms-cross-grade-collaborative-learning.md) — related

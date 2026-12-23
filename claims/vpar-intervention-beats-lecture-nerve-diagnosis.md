@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Chahartangi F 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` The intervention group had an adjusted odds ratio of 3.75 for correct diagnostic responses versus the control group (95% CI: 1.77–7.95, p = 0.0004). [→ Chahartangi F 2026](#chahartangi-f-2026)

@@ -55,3 +55,4 @@ Gender comparison by t-test among blended-learning students; Table 3 prints male
 - [Female participants tended to outperform male participants in online SRL, while no substantial age differences were found](gender-difference-online-srl-females.md) — related
 - [Female EFL learners outperform male peers in vocabulary learning, with a significant gender effect (F(1,168)=28.40, partial η²=.145)](female-learners-outperform-males-vocabulary-gain.md) — reports the opposite
 - [No statistically significant gender main effect on EFL reading comprehension post-test scores in the Libyan blended learning study](no-gender-main-effect-reading-posttest-libya.md) — related
+- [No significant gender difference in Algebra performance among students taught with Gagné's instructional strategy after adjusting for pretest scores](gagne-strategy-gender-neutral-algebra-performance.md) — related

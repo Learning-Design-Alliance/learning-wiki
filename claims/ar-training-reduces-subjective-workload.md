@@ -70,3 +70,5 @@ Meta-analysis of two studies measuring subjective workload with the NASA Task Lo
 - [AR telestration reduces subjective workload and stress during laparoscopic training (NASA-TLX)](ar-telestration-reduces-subjective-workload.md) — a narrower finding that bears on this claim
 - [Real-time feedback increased subjective workload in both resuscitation tasks](subjective-workload-increased-with-feedback.md) — reports the opposite
 - [Skin conductance response amplitude correlates moderately with temporal demand during VR training](scramp-temporal-demand-correlation.md) — related
+- [AI-CAS-PBL students reported lower perceived cognitive workload than conventional PBL students](ai-cas-pbl-lower-cognitive-workload.md) — a narrower finding that bears on this claim
+- [Claims of overall cognitive-load reduction from VR in higher education should be treated with caution despite workload and learning benefits](vr-cognitive-load-reduction-caution.md) — related

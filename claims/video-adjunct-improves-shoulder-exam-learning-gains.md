@@ -68,3 +68,4 @@ Score gains in the same randomised trial: the video adjunct group improved by 20
 - [First-year medical students who completed an integrated blended-learning course scored higher on a video-based shoulder examination than students in a lecture-and-self-study control group](integrated-blended-learning-improves-shoulder-exam-performance.md) — related
 - [Face-to-face seminar teaching outperformed both the video tutorial and the textbook for shoulder examination scores](seminar-beats-video-and-textbook-shoulder-examination.md) — related
 - [Pre-intervention examination scores did not differ significantly between the randomised groups](pre-intervention-scores-no-significant-group-difference.md) — related
+- [No significant difference between training groups on the shoulder portion of the physical exam (p = 0.263)](shoulder-portion-no-significant-difference.md) — reports the opposite

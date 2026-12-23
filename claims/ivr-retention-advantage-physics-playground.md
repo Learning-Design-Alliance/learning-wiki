@@ -50,3 +50,4 @@ In the four-week high-school Physics Playground deployment (74 students, class-l
 - [IVR serious games produce better evacuation knowledge retention and transfer than traditional training approaches](ivr-sgs-better-knowledge-retention-transfer-than-traditional.md) — related
 - [Knowledge differences between IVR and textbook groups were no longer statistically significant four weeks after the intervention](ivr-knowledge-advantage-not-maintained-at-4-weeks.md) — related
 - [VR-trained participants retain more knowledge after four weeks (89%) than traditionally trained participants (72%)](vr-training-knowledge-retention-four-weeks.md) — related
+- [VR group showed higher one-week knowledge retention than lecture group (d = 1.53)](vr-higher-one-week-retention.md) — related

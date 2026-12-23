@@ -34,6 +34,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2022 · checked against its sources 2026-12-11 (automated, 2 of 2 entries) · not reviewed by a person
+> **Design limits** · Bubchaiya 2022: groups were assigned but students were analysed as independent · Bubchaiya 2022 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Thai sixth graders who received word part strategy instruction significantly outperformed control students on the posttest of the Test of Word Part use, with no pretest difference. [→ Bubchaiya 2022](#bubchaiya-2022)

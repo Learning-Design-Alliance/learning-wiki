@@ -41,6 +41,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Benoit Tonnetti and Vanessa Lentillon-Kaestner 2023 (2): no comparison group · Benoit Tonnetti and Vanessa Lentillon-Kaestner 2023 (3): no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` In project 1, SI factors were mainly influenced by the context of the activity rather than by participants' II. [→ Benoit Tonnetti and Vanessa Lentillon-Kaestner 2023](#benoit-tonnetti-and-vanessa-lentillon-kaestner-2023)

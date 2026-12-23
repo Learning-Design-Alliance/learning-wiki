@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Núñez-Pacheco 2023: no comparison group; the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q1 i?` In open-ended survey responses, participants said the platform helps them improve scientific writing because it contains examples based on real articles, provides a structured approach, and is dynamic and enjoyable. [→ Núñez-Pacheco 2023](#nunez-pacheco-2023)

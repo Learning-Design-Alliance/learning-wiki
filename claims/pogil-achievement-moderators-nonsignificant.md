@@ -51,3 +51,4 @@ Meta-regression of the achievement omnibus effect by class size and discipline (
 - [POGIL's achievement effect is smaller in chemistry (g = 0.22) than in other STEM disciplines (g = 0.40)](pogil-effect-smaller-in-chemistry.md) — related
 - [Substantial heterogeneity between studies in the effects of interventions on teacher self-efficacy](substantial-heterogeneity-teacher-self-efficacy-interventions.md) — related
 - [Effect sizes show substantial residual heterogeneity across and within studies of dialogue-based CALL](dialogue-based-call-heterogeneity-substantial.md) — related
+- [Study effects of STEM–PjBL in solar energy education are heterogeneous, with moderate overall I² but high residual heterogeneity](stem-pjbl-solar-studies-heterogeneity.md) — a narrower finding that bears on this claim

@@ -78,3 +78,6 @@ The article reports significant between-group differences on medical interviewin
 - [The ADDIE-based flipped classroom group outperformed the traditional-teaching group on all seven Mini-CEX clinical competence domains](addie-flipped-classroom-mini-cex-all-domains-neurology-residents.md) — related
 - [Flipped classroom approaches do not significantly, consistently, or meaningfully improve medical student examination performance, despite positive student perceptions of learning gains](fc-inconsistent-exam-performance-gains.md) — related
 - [Two further trials' skill outcomes, which could not be pooled, both favoured AI assistance](unpooled-skill-outcomes-favour-ai.md) — related
+- [FC combined with SNAPPS produced significantly higher Mini-CEX scores in history taking, physical examination, condition assessment, and clinical judgment](fc-snapps-higher-minicex-core-competencies.md) — related
+- [Integrated flipped classroom and Mini-CEX model raises total OSCE scores and most individual OSCE station scores in undergraduate endocrinology](flipped-mini-cex-osce-station-outcomes.md) — related
+- [VR use was followed by significant pre-to-post gains in six of seven generic competency dimensions (r = 0.35–0.45)](vr-gains-six-of-seven-generic-competencies.md) — related

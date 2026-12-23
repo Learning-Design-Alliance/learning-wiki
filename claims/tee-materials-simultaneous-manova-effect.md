@@ -47,5 +47,5 @@ Multivariate hypothesis test (Table 6) in the same 64-student quasi-experiment; 
 - [Academic and Critical Literacy](../learner-variables/academic-and-critical-literacy.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Culturally integrated TEE-model Pancasila and Civic Education teaching materials significantly improve secondary students’ cultural literacy competence compared with conventional materials](tee-cultural-materials-improve-cultural-literacy.md) — related
+- [Secondary students taught with culturally integrated TEE-model Pancasila and Civic Education materials reported higher cultural literacy than students taught with conventional materials](tee-cultural-materials-improve-cultural-literacy.md) — related
 - [Culturally integrated TEE-model Pancasila and Civic Education teaching materials significantly improve secondary students’ critical thinking skills compared with conventional materials](tee-cultural-materials-improve-critical-thinking.md) — a narrower finding that bears on this claim

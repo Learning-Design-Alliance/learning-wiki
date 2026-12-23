@@ -51,3 +51,4 @@ Multiple regression on z-standardized post-test epistemic curiosity controlling 
 - [In the treatment condition, both epistemic curiosity and situational interest increased after problem presentation and decreased after the explanatory text](treatment-condition-arousal-decrease.md) — related
 - [Experimental and control groups showed no significant difference in total self-concept at post-test after the tablet-game intervention](no-group-difference-total-self-concept-posttest.md) — related
 - [Tablet-based video analysis produced no group differences in interest or curiosity, unlike the prior smartphone study](met-video-analysis-no-interest-curiosity-effect.md) — reports the opposite
+- [The citizen science intervention did not significantly change elementary students' epistemic beliefs about the source of scientific knowledge](cs-intervention-no-effect-source-epistemic-beliefs.md) — related

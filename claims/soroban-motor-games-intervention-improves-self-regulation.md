@@ -1,0 +1,48 @@
+---
+type: claim
+title: A 12-week motor-games plus soroban abacus intervention improves self-regulation in first-cycle primary school children
+description: A 12-week motor-games plus soroban abacus intervention improves self-regulation in first-cycle primary school children
+id: soroban-motor-games-intervention-improves-self-regulation
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-23
+evidence_strength: moderate
+newest_evidence: 2026
+sources:
+  - id: carcelén-fraile-mdc-and-montánchez-torres-ml-2026
+    title: Carcelén-Fraile MdC and Montánchez-Torres ML 2026
+    q: 4
+    i: 3
+    kind: causal
+    rigour: 3
+---
+
+# A 12-week motor-games plus soroban abacus intervention improves self-regulation in first-cycle primary school children
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r3` · `q4` · `i3` large
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q4 i3` Post-intervention self-regulation scores were significantly higher in the experimental group than in the control group (Hedges' g = 0.91), and the experimental group improved significantly from baseline to post-test (dz = 0.53). [→ Carcelén-Fraile MdC and Montánchez-Torres ML 2026](#carcelen-fraile-mdc-and-montanchez-torres-ml-2026)
+
+## Evidence
+
+### Carcelén-Fraile MdC and Montánchez-Torres ML 2026
+
+Carcelén-Fraile MdC and Montánchez-Torres ML (2026) Impact of a physical–cognitive intervention on emotional regulation and school adjustment in primary school children. Front. Psychol. 17:1790797. https://doi.org/10.3389/fpsyg.2026.1790797
+
+`q4 · i3` · `causal · r3`
+
+Pre-registered randomized controlled trial with 82 first-cycle primary school children randomized to an experimental group (n = 41) receiving the 12-week intervention or a control group (n = 41); self-regulation was measured with the SRQ-C, showing "significantly higher in the experimental group" with Hedges' g = 0.91.
+
+> "post-intervention self-regulation scores were significantly higher in the experimental group compared with the control group, t(80) = 4.187, p < 0.001, Hedges' g = 0.91, 95% CI [0.45, 1.36]"
+
+## Discussion
+
+
+## Related Claims
+- [The combined intervention improves teacher-rated emotional regulation in young primary school children](soroban-motor-games-intervention-improves-emotional-regulation.md) — related
+- [Eight weeks of soroban abacus training improved concentration but not selective attention in primary school children](abacus-concentration-improved-attention-not.md) — related
+- [The intervention reduces emotional symptoms (SDQ) in an exploratory secondary analysis](soroban-intervention-reduces-emotional-symptoms-sdq.md) — related

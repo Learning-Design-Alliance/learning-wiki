@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Bluteau J 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q1 i?` The authors propose that flexible seating benefits students who already have good coping strategies, and that girls' stronger self-control, problem-solving and pro-social skills explain their better adaptation. [→ Bluteau J 2022](#bluteau-j-2022)

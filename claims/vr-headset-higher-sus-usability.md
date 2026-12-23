@@ -49,3 +49,4 @@ Post-intervention SUS comparison in the RCT. The article reports "no significant
 - [Immersive VR training was acceptable and usable, but cybersickness affected nearly half of participants](vr-training-acceptable-usable-cybersickness.md) — related
 - [Real-time online clinical practice improves images of the elderly with dementia (IED) in both VR and 2D groups, with no between-group difference](realtime-online-practice-improves-dementia-images.md) — related
 - [Students rated real-time VR as more replaceable by actual clinical practice (Q12), and text mining extracted 'realistic' as the VR group's characteristic word](vr-more-realistic-clinical-experience.md) — related
+- [Desktop delivery of SET-VR is rated significantly more usable than HMD delivery, though both formats rate highly on usability, authenticity, and acceptability](desktop-more-usable-than-hmd-setvr.md) — reports the opposite

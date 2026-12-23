@@ -59,3 +59,4 @@ Secondary analysis within the robust ANCOVA of the five-group experiment: the co
 - [Posttest learning outcomes and religious character correlate with pretest scores, with the pretest covariate significant for both outcomes](pretest-covariate-significant-both-outcomes.md) — a narrower finding that bears on this claim
 - [Higher pretest scores predict significantly better performance on all five assessment measures](pretest-scores-predict-assessment-performance.md) — a broader claim this one bears on
 - [Prior knowledge of probability calculation significantly predicts retention and transfer performance in the learning task.](prior-knowledge-predicts-probability-performance.md) — related
+- [Pretest achievement significantly predicted posttest Basic Science achievement](pretest-predicts-posttest-basic-science.md) — related

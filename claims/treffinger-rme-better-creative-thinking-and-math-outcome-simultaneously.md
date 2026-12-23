@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2021 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Ndiung 2021: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q3 i?` Students who learned mathematics through the Treffinger model with RME principles scored better simultaneously on creative thinking skill and mathematics learning outcome than students taught through the conventional model. [→ Ndiung 2021](#ndiung-2021)

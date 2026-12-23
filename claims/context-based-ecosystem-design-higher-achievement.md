@@ -108,3 +108,7 @@ Post-hoc comparison following the ANCOVA on post-test AT scores in the quasi-exp
 - [Skills learned from examples and problems were retained well over one year, with some advantage for the experimental groups](one-year-retention-example-learned-factoring-geometry.md) — related
 - [A seven-week soft skills program produced statistically significant large group effects on all four soft skills outcomes in gifted high school students](soft-skills-program-large-group-effects-gifted.md) — related
 - [Parent-reported school readiness after ANCOVA adjustment favored the intervention groups with a very large effect size (ηp2 = 0.791), which the authors flag for response-bias caution](parent-reported-gains-ancova-caution.md) — related
+- [A gain-score sensitivity analysis produced findings consistent with the ANCOVA results, showing greater improvement in the LBP group](gain-score-sensitivity-lbp-consistent.md) — related
+- [Seventh-graders taught with an inquiry-based tea-heritage package scored higher overall on TCH cognition at post-test than a conventionally taught class (r = 0.769)](ibl-overall-tch-cognition-advantage.md) — related
+- [The integrated theory–practice group showed greater skill improvement than the conventional group after baseline adjustment in a non-randomized cohort of undergraduates](integrated-model-greater-skill-improvement-ancova.md) — related
+- [PPA program produced favorable pre-to-post changes in mathematical, linguistic, and social competence (school readiness)](ppa-school-readiness-domain-gains.md) — related

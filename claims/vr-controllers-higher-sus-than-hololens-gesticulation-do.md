@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Michael Chan 2021: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` In a five-participant within-subjects usability study, the HTC Vive controller (M = 86.25/100) and Valve Index controller (M = 77.50/100) scored above the 68/100 usability threshold while Microsoft HoloLens 1 hand gesticulation scored far below it (M = 40/100). [→ Michael Chan 2021](#michael-chan-2021)

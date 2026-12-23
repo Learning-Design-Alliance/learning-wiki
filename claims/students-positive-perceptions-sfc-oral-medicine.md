@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Hong Y 2023: no comparison group · Hong Y 2023 (2): no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Most of the 94 SFC students found the semi-flipped classes interesting and attractive, with rich content and clear, focused lectures. [→ Hong Y 2023](#hong-y-2023)

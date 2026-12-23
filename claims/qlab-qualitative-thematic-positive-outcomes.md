@@ -71,3 +71,4 @@ Thematic coding of the Challenges and Barriers theme in the first two academic y
 - [Students cite research skill development, collaboration skills, active learning, and increased motivation as the most beneficial aspects of the PBL-based CRE](cre-open-ended-benefits.md) — related
 - [Qualitative analysis found predominantly positive perceptions of iVR, with real-time feedback the most valued element and lack of realism the main concern](qualitative-ivr-perceptions-feedback-valued-realism-concern.md) — related
 - [Perceived benefit of GenAI for learning was positive across all cohorts and by 2025 100% of respondents rated it positive or strongly positive](perceived-benefit-genai-learning-uniformly-positive-2025.md) — related
+- [Intervention students most often described the gamified activities as engaging, but 41.5% reported nervousness during gameplay](gamified-activities-engaging-but-nervousness-common.md) — related

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Sandrine Voillequin 2022: the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` Global satisfaction grade was significantly higher for virtual simulation (6.8 vs. 6.1, P = 0.009). [→ Sandrine Voillequin 2022](#sandrine-voillequin-2022)

@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Jang A 2021: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` Third-year nursing students who completed the Tanner-CJM-based UGIB simulation scenario showed a statistically significant increase in theoretical knowledge (p = 0.001) compared with the simulated control group's pretest. [→ Jang A 2021](#jang-a-2021)
@@ -43,7 +44,7 @@ Quasi-experimental comparison in a mixed methods study of 80 third-year nursing 
 
 
 ## Related Claims
-- [A Tanner-CJM-based UGIB simulation scenario produced a statistically significant increase in nursing students' clinical performance skills](cjm-ugib-simulation-performance-increase.md) — related
+- [Nursing students' self-rated clinical performance skills were significantly higher after a Tanner-CJM-based UGIB simulation scenario](cjm-ugib-simulation-performance-increase.md) — related
 - [The Tanner-CJM-based UGIB simulation scenario did not significantly increase nursing students' self-confidence](cjm-ugib-simulation-no-confidence-increase.md) — related
 - [Video analysis of the UGIB simulations found the noticing phase most frequently performed and the reflecting phase least frequently performed](video-analysis-noticing-most-reflecting-least.md) — related
 - [Video analysis of the UGIB simulations found the education domain most frequently performed and the anxiety domain least frequently performed](video-analysis-education-most-anxiety-least.md) — related

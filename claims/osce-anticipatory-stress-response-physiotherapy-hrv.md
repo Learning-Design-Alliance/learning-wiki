@@ -55,3 +55,4 @@ Observational study monitoring 86 final-year physiotherapy students with a Polar
 - [Brief didactic BTSF mental skills training did not change EM residents' objective stress measures (HRV, heart rate) during a simulated resuscitation](hrv-hr-no-difference-btsf-em-residents.md) — related
 - [Heart rate and HRV parameters (RMSSD, VLF) differed significantly between baseline resting and all active shooting difficulty levels](hr-hrv-baseline-versus-shooting-difficulties.md) — related
 - [Heart rate variability indexes (SDNN, RMSSD, LF/HF ratio) showed no statistically significant intra-group or inter-group differences during video learning](hrv-indexes-no-significant-differences.md) — related
+- [Heart rate variability showed greater descriptive variation across simulation phases in the experimental group, treated as exploratory](hrv-phase-variation-exploratory.md) — related

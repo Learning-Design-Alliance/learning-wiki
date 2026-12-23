@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Barbara D. DeBaryshe 2023: no comparison group · Barbara D. DeBaryshe 2023 (2): no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i2` Controlling for fall emergent writing, spring emergent writing was lower for children with an IEP (r = −0.22) and higher for older children and those with better school attendance (r = 0.34). [→ Barbara D. DeBaryshe 2023](#barbara-d-debaryshe-2023)

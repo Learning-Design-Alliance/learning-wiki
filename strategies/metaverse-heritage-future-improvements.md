@@ -43,6 +43,7 @@ Based on participant feedback and stated limitations, the article recommends sev
 - [Strengthen metaverse-based teaching by adding gamified, simulation, and collaborative activities, extending exposure, and using objective assessments](matosh-future-enhancement-strategies.md)
 - [Future educational LLM deployments: interactive multimodal environments, collaborative teacher-AI tools, and longitudinal feedback mechanisms](llm-education-future-enhancements-strategy.md)
 - [Future improvements: real-world user studies, advanced student modeling, and spaced repetition](future-work-user-studies-student-modeling-spaced-repetition.md)
+- [Employ metaverse environments in teaching cultural and media content, with follow-up studies on larger samples](employ-metaverse-cultural-media-teaching.md)
 
 ## Examples
 -

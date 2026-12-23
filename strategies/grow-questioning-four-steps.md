@@ -48,6 +48,7 @@ The article describes the GROW model as a method teachers can use to implement q
 ## Related Strategies
 
 - [Use the GROW model (Goal, Reality, Options, Will) to structure coaching conversations at the start and end of clinical teaching sessions](grow-model-clinical-session-coaching.md)
+- [Pair a TGfU unit with coeducational strategies: reflection sessions, pedagogical challenges, participation rules, and mixed-gender grouping](tgfu-coeducational-strategies-package.md)
 
 ## Examples
 -

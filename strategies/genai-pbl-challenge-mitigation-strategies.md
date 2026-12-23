@@ -51,6 +51,7 @@ The article's recommended responses to the risks of GenAI in PBL: rigorous valid
 - [Integrate retrieval-augmented generation fact-checking alongside batch delivery to reduce residual factual errors in LLM-based medical education](rag-fact-checking-medical-education.md)
 - [Teach learners to critically evaluate AI-generated content by cross-referencing reliable sources, questioning plausibility, and recognising hallucination signs](critical-evaluation-of-ai-generated-content-strategy.md)
 - [Implement AI-assisted imaging training through orientation, AI-assisted case exploration, explicit verification of AI outputs, and periodic AI-free assessments](ai-imaging-training-implementation-sequence.md)
+- [Two-indicator threshold protocol with stricter-signal conflict rule for boundary adjustment](two-indicator-threshold-boundary-protocol.md)
 
 ## Examples
 -

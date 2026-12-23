@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Kirsch J 2023: no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` 92.6% of students reported playing MC-Duell less than 1 h per week. [→ Kirsch J 2023](#kirsch-j-2023)

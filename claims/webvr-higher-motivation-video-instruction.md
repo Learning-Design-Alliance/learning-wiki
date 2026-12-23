@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Bhatt MW 2025: the intervention came bundled with another change (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q3 i3` On a 5-point scale the WebVR group reported M = 4.10 (SD = 0.58) versus M = 3.20 (SD = 0.64) for video-based learning, a significant difference with a large effect. [→ Bhatt MW 2025](#bhatt-mw-2025)

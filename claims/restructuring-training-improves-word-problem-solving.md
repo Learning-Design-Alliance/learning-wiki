@@ -54,4 +54,4 @@ Repeated measures ANOVA on Rasch-scaled word problem scores (N = 115) showed a s
 - [Repeated measures ANOVA shows significant time-of-testing effect and significant time-by-group interaction on word-problem scores](time-by-group-interaction-problem-solving-plan.md) — related
 - [Descriptively, the experimental group's strongest word problem solving gains from pretest to follow-up appeared for compare problems](strongest-descriptive-gains-compare-problems.md) — a narrower finding that bears on this claim
 - [Training effects on flexibility and word problem solving did not differ significantly between students with low and high language skills](training-effects-not-moderated-by-language-skills.md) — related
-- [SVVR training significantly improves inexperienced drug-use-prevention volunteers' problem-solving skills compared with no training](svvr-improves-volunteer-problem-solving.md) — related
+- [Inexperienced drug-use-prevention volunteers given SVVR training with group discussion reported larger gains in problem-solving than volunteers given no training](svvr-improves-volunteer-problem-solving.md) — related

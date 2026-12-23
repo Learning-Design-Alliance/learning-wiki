@@ -41,6 +41,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1` · `q3`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Sujiono 2023: the intervention came bundled with another change (The multicultural textbook was bundled with a predetermined contextual approach); groups were assigned but students were analysed as independent · Sujiono 2023 (2): groups were assigned but students were analysed as independent · Sujiono 2023 (3): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` One-way ANOVA showed significant differences in scientific paper writing skills between the experimental group and students in control groups 1 and 2. [→ Sujiono 2023](#sujiono-2023)

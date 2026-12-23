@@ -55,3 +55,4 @@ One-way MANCOVA comparing TROR, TR, and comparison groups on posttest rate and c
 - [Reading fluency gains from the paired reading program did not last at five-month follow-up](paired-reading-fluency-gains-not-maintained-follow-up.md) — related
 - [The omnibus pretest–posttest MANCOVA across all study variables did not reveal statistically significant differences between the SEM and TM-DI conditions](posttest-mancova-omnibus-non-significant.md) — related
 - [No significant group-by-time interaction in L2 reading comprehension: both groups changed at comparable rates](no-group-time-interaction-reading-comprehension.md) — related
+- [The combined-training advantage is statistically significant on the omnibus multivariate comparison and grows rather than fades over one year](combined-training-omnibus-effect-persists-one-year.md) — related

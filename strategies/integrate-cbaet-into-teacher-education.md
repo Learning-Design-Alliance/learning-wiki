@@ -40,8 +40,8 @@ The authors recommend that "CBAET intervention should be integrated into teacher
 
 ## Claims
 
-- [Cognitive behavioral active engagement training significantly improved primary school teachers' test item construction skills relative to a waitlist control at posttest and at both follow-ups](../claims/cbaet-improves-test-construction-skills.md) [+M]
-- [Years of practice significantly moderated teachers' test construction skill scores after CBAET, with teachers of 16 or more years scoring highest](../claims/years-of-practice-moderates-cbaet-gains.md) [+M]
+- [Cognitive behavioral active engagement training raised primary school teachers' self-reported test item construction skills relative to a waitlist control at posttest and at both follow-ups](../claims/cbaet-improves-test-construction-skills.md) [+M]
+- [Teachers' self-reported test construction skill scores differed significantly by years of practice, highest among teachers with 16 or more years; whether experience changes the effect of CBAET was not tested](../claims/years-of-practice-moderates-cbaet-gains.md) [+M]
 - [The CBAET and waitlist control groups showed no significant baseline differences in test construction skills or in demographic composition](../claims/cbaet-groups-baseline-equivalence.md) [+M]
 
 ## Related Strategies

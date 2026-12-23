@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · López-García A 2023: the intervention came bundled with another change (The historical-thinking unit was bundled with active methods and digital resources) · López-García A 2023 (2): the intervention came bundled with another change (The historical-thinking approach was bundled with active methods and digital resources) (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Post-test evaluations of effectiveness and transfer differed significantly between the experimental and control groups. [→ López-García A 2023](#lopez-garcia-a-2023)

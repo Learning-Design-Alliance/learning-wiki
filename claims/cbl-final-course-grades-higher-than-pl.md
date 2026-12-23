@@ -35,6 +35,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 3 causal `r1`–`r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Robledo-Rella V 2025: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Robledo-Rella V 2025 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent · Robledo-Rella V 2025 (3): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i?` For classical mechanics contents, the final course grade was better for the CBL model (85.7) than for the PL model (77.0). [→ Robledo-Rella V 2025](#robledo-rella-v-2025)

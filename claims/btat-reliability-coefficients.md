@@ -62,3 +62,4 @@ The BTAT, a researcher-developed instrument of 25 multiple-choice objective test
 - [SAQ test reliability (Kr-20) stayed above 0.84 before and after the workshop](saq-kr20-reliability-unchanged-above-084.md) — related
 - [Using the iLearnTech AI chatbot significantly improves junior secondary students' Basic Technology achievement](chatbot-improves-achievement-jss.md) — related
 - [The chatbot usability questionnaire and course tests showed high reliability in this study](chatbot-study-instruments-reliability.md) — related
+- [Assessment instruments for value attitudes and achievement showed acceptable internal consistency and scoring reliability](geogebra-study-assessment-instrument-reliability.md) — related

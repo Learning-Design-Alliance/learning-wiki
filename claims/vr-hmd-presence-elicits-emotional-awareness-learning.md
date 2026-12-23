@@ -65,3 +65,6 @@ Focus-group and observational data from the theme 'Playful and emotionally affec
 - [Students experience a higher sense of presence in immersive VR than in desktop VR when playing an educational conflict scenario (large effect)](immersive-vr-higher-sense-of-presence-than-desktop.md) — related
 - [Positive affect is higher in the immersive VR group than the desktop VR group both before and after the scenario (small-to-medium effects)](immersive-vr-higher-positive-affect-pre-post.md) — related
 - [Immersive videos produced a greater sense of presence, but students were significantly more likely to recommend non-immersive videos, found them easier to navigate and access, less overwhelming, and quicker to get accustomed to](presence-usability-perception-tradeoff.md) — related
+- [Perceived presence does not differ significantly between 360° video viewed on computers and 360° video viewed with VR glasses](presence-no-difference-computer-vs-vr-glasses.md) — related
+- [Viewing 360° news video through VR glasses produces a higher level of presence than viewing the same content in 2D format](vr-glasses-higher-presence-than-2d-video.md) — related
+- [The VR video was rewatched more often than the 2D video before the OSCE, suggesting greater appeal of the immersive format](vr-video-more-rewatches-than-2d.md) — related

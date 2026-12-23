@@ -50,6 +50,7 @@ In the conclusion the author recommends that curriculum designers and teachers "
 ## Related Strategies
 
 - [Incorporate key factors of integral listening-speaking instruction into EFL program development and curriculum reviews](curriculum-reviews-incorporate-integral-listening-speaking-factors.md)
+- [Integrate text-to-speech tools into EFL instruction to give learners repeated native-like pronunciation models beyond teacher contact time](integrate-tts-tools-efl-reading-practice.md)
 
 ## Examples
 -

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Sedlák M 2022: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q3 i1` The collaborative learning group scored significantly higher on the use of cognitive resources questionnaire (p = 0.046, ES = 0.223), covering discovery of new information, use of known information, and keeping important information in memory. [→ Sedlák M 2022](#sedlak-m-2022)

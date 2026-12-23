@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Vally et al. 2015: no comparison group (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q3 i?` The great majority of intervention carers attended all eight training sessions, indicating the programme was well received and feasible to deliver. [→ Vally et al. 2015](#vally-et-al-2015)
@@ -47,7 +48,7 @@ In the RCT, training was delivered weekly in 90-minute group sessions of four to
 ## Related Claims
 - [Dialogic book-sharing training produces substantially greater gains in infant sustained attention than no intervention, with a large effect](bs-training-sustained-attention-gain.md) — related
 - [Dialogic book-sharing training produces significantly greater gains in infant receptive vocabulary (words understood) than no intervention, as measured by carer report on the CDI](bs-training-cdi-comprehension-gain.md) — related
-- [Dialogic book-sharing training produces significantly greater gains in infant expressive vocabulary (words understood and vocalized) than no intervention](bs-training-cdi-expressive-gain.md) — related
+- [After dialogic book-sharing training, carers reported significantly greater gains in their infants' expressive vocabulary (words understood and vocalized) than carers given no intervention](bs-training-cdi-expressive-gain.md) — related
 - [Improvements in caregiver book-sharing behaviour mediate the intervention's impact on child language (one mediation analysis)](caregiver-book-sharing-competence-mediation.md) — related
 - [Book-sharing training generalises to a smaller improvement in carer sensitivity during toy play](book-sharing-training-toy-play-sensitivity-generalisation.md) — related
 - [Improvements in book-sharing carer behaviour, not toy-play behaviour, mediate intervention effects on infant language and attention](book-sharing-interactions-mediate-cognitive-gains.md) — related

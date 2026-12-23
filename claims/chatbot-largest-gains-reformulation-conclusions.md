@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Sysoyev 2023: the intervention came bundled with another change (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i?` The greatest between-group median differences were in reformulating and expressing ideas by other language means (КГ M=4.08, ЭГ M=4.76; t = 4.11) and in drawing conclusions (КГ M=3.84, ЭГ M=4.24; t = 1.80). [→ Sysoyev 2023](#sysoyev-2023)

@@ -47,3 +47,4 @@ Descriptive analysis of the voluntary 16-item, 5-point social presence questionn
 ## Related Claims
 - [Social presence shows the strongest association with metacognition in an online case-based course, while teaching presence shows no significant relationship](social-presence-strongest-metacognition-association-cbi.md) — related
 - [Students in IVR-based social studies lessons reported high multimodal presence across physical, social, and self-presence dimensions](ivr-high-multimodal-presence-social-studies.md) — related
+- [Students report high perceptions of the online program's instructional design, with teaching presence highest (mean 4.31) and social presence lowest (mean 3.68) on the community of inquiry survey](coi-presence-perceptions-online-ethics-program.md) — related

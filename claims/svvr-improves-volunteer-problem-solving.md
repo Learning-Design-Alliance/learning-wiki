@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "SVVR training significantly improves inexperienced drug-use-prevention volunteers' problem-solving skills compared with no training"
-description: "SVVR training significantly improves inexperienced drug-use-prevention volunteers' problem-solving skills compared with no training"
+title: "Inexperienced drug-use-prevention volunteers given SVVR training with group discussion reported larger gains in problem-solving than volunteers given no training"
+description: "Inexperienced drug-use-prevention volunteers given SVVR training with group discussion reported larger gains in problem-solving than volunteers given no training"
 id: svvr-improves-volunteer-problem-solving
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-22
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-12-22
 sources:
   - id: chiang-c-h-2021
     resource: "https://doi.org/10.2196/29862"
@@ -21,14 +20,15 @@ sources:
     rigour: 2
 ---
 
-# SVVR training significantly improves inexperienced drug-use-prevention volunteers' problem-solving skills compared with no training
+# Inexperienced drug-use-prevention volunteers given SVVR training with group discussion reported larger gains in problem-solving than volunteers given no training
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2021 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Chiang C-H 2021: the intervention came bundled with another change (read from the study by two models, 2026-12-22)
 
 ## Subclaims
-`q3 i?` In a randomized controlled trial, the experimental group showed a significant group × time interaction for problem-solving relative to controls (β=3.055; P=.03). [→ Chiang C-H 2021](#chiang-c-h-2021)
+`q3 i?` In a randomized controlled trial, the experimental group showed a significant group × time interaction for problem-solving relative to controls (β=3.055; P=.03) (self-reported). [→ Chiang C-H 2021](#chiang-c-h-2021)
 
 ## Evidence
 

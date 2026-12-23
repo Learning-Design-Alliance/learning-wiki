@@ -61,3 +61,4 @@ Meta-analysis of 7 studies (468 students) comparing satisfaction with teaching m
 - [IWCL+CBL students report higher satisfaction with the teaching model than LBL+CBL students](iwcl-cbl-higher-teaching-satisfaction.md) — related
 - [CBL is associated with improved learning interest and self-directed learning ability](cbl-improves-interest-self-directed-learning.md) — related
 - [MF + CBL students were more satisfied than LBL students with lecture content, teaching method and student self-efficacy](mf-cbl-satisfaction-three-dimensions.md) — related
+- [Student satisfaction with real case-based learning does not differ significantly from satisfaction with lecture-based teaching, with both groups reporting high levels](cbl-satisfaction-not-different-lbl-midwifery.md) — related

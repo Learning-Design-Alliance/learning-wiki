@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Vicente G. 2021: groups were assigned but students were analysed as independent · Vicente G. 2021 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` No significant multivariate pre-post change was observed within the control group (TGfU without questioning) for boys (p = 0.096) or girls (p = 0.398). [→ Vicente G. 2021](#vicente-g-2021)

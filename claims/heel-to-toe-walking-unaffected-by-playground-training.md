@@ -45,3 +45,4 @@ Gross-motor ANOVA result for the Heel-to-Toe Walking task in the same playground
 ## Related Claims
 - [Ten weekly one-hour playground sessions combining structured gross-motor activities and free play significantly improved four of six gross-motor tasks in five-year-olds compared with controls](playground-program-improves-four-of-six-gross-motor-tasks.md) — related
 - [Ten sessions of gross-motor playground training did not significantly change five-year-olds' fine-motor task performance, indicating limited transfer from gross- to fine-motor domains](no-fine-motor-gains-from-gross-motor-playground-training.md) — related
+- [Game-based motor gains concentrate in advanced motor tasks (hopping 5 times, standing on one leg 5 seconds, heel-to-toe walking), with no group differences on fundamental tasks](advanced-motor-tasks-game-gains.md) — reports the opposite

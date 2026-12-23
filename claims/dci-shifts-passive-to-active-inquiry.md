@@ -43,5 +43,5 @@ Qualitative strand of the convergent mixed-methods design: classroom observation
 
 
 ## Related Claims
-- [DCI fostered metalinguistic lexical sensitivity and reduced foreign-language anxiety by letting students validate choices with corpus data](dci-lexical-sensitivity-and-confidence.md) — related
+- [Students taught with DCI reported attending more to sentence patterns in the corpus and feeling less anxious because they could validate choices with corpus data](dci-lexical-sensitivity-and-confidence.md) — related
 - [Immediate feedback and self-reflection-driven engagement shifted novice nurses from passive to active participation in learning](mini-cex-dops-self-reflection-active-engagement.md) — related

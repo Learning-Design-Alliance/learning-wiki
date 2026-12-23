@@ -56,3 +56,4 @@ Four dimension-level ANOVAs on pre/post sub-scores found significant interaction
 - [Student interpreters who practiced with an automated scoring system outperformed the control group on total interpreting scores at post-test](automated-scoring-improves-interpreting-total-scores.md) — a broader claim this one bears on
 - [GenAI benefits vary across writing sub-tasks: organization and style improve marginally while policy logic shows no improvement](genai-subtask-differential-benefits.md) — related
 - [The article reports significant improvement specifically in coherence and APA-style citation in the AI-trained group](coherence-citation-significant-improvement.md) — related
+- [Differential improvements favoured the experimental group across all four communicative dimensions, most pronounced for communicative effectiveness and fluency](ai-lms-model-all-four-dimensions-improved.md) — related

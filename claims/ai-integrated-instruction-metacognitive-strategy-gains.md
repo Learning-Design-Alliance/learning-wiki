@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Yue Zhai & Behzad Nezakatgoo 2025: groups were assigned but students were analysed as independent · Yue Zhai & Behzad Nezakatgoo 2025 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i3` After controlling for pre-test scores, the AI-integrated experimental group outperformed the control group on all metacognitive strategy items, with effect sizes from η² = 0.21 to η² = 0.39. [→ Yue Zhai & Behzad Nezakatgoo 2025](#yue-zhai-behzad-nezakatgoo-2025)

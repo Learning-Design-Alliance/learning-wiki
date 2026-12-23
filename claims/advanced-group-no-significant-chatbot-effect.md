@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Silcheva 2023: the intervention came bundled with another change (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i?` At the control stage, the advanced experimental and advanced control groups did not differ significantly (χ2 = 4.709, p = 0.095); equivalence was not tested. [→ Silcheva 2023](#silcheva-2023)

@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Toto RL 2021: no comparison group (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i?` Most participants in the PediSepsisAR group (23/25, 92%) reported that the addition of AR enhanced their awareness of the patient's blood flow. [→ Toto RL 2021](#toto-rl-2021)

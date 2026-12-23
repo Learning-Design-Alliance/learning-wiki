@@ -53,3 +53,4 @@ Wilcoxon signed-rank test (used because Shapiro–Wilk indicated non-normal diff
 - [Control group showed no statistically significant pre-test to post-test change in critical thinking disposition](control-group-no-cctdi-change.md) — related
 - [Descriptive means moved in opposite directions: the treatment group's critical thinking disposition mean rose while the control group's fell](ctd-means-opposite-directions.md) — related
 - [TFC improved critical thinking disposition on the CTDI, with no significant improvement on the systematicity subscale](tfc-improves-critical-thinking-disposition.md) — related
+- [Within-group pre-to-post critical thinking change was significant in the structured AI feedback group but not in the instructor feedback group](within-group-critical-thinking-change-ai-significant-control-not.md) — related

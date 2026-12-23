@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Aarar 2025: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i?` Students' question-answering confidence rose significantly (p = 0.000) and free self-expression improved (p = 0.013) among DVZ participants. [→ Aarar 2025](#aarar-2025)
@@ -46,6 +47,6 @@ Wilcoxon analysis of seven social-skills questionnaire items in the DVZ group; "
 
 ## Related Claims
 - [Most student participants reported that debating via Zoom gave them courage to answer questions (74%) and let them express themselves freely (68.8%)](dvz-student-attitudes-courage-expression.md) — possibly the same claim (merge candidate)
-- [Among students, fluency, pronunciation, and language practice rose significantly from pre-test to post-test after debating via Zoom in one group with no comparison group, while topic definition and vocabulary usage showed no significant change](dvz-improves-speaking-skills.md) — related
+- [Students' self-rated fluency, pronunciation, and language practice rose significantly from pre-test to post-test after debating via Zoom in one group with no comparison group, while topic definition and vocabulary usage showed no significant change](dvz-improves-speaking-skills.md) — related
 - [Students' perceptions of debating via Zoom did not differ significantly by specialization or grade](dvz-attitudes-null-moderators.md) — related
 - [Debating via Zoom showed mixed effects on nonverbal communication skills, with the overall rating (weighted mean 57.4%) not reaching significance](dvz-nonverbal-communication-mixed.md) — related

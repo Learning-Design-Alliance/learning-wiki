@@ -24,6 +24,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Vallès-Català T 2023: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` LML-based MECG heterogeneous groups perform significantly better than random groups on 4 of 6 team-performance scales (effectiveness, uncertainty, interrelationship, maturity), and random groups never significantly outperform them. [→ Vallès-Català T 2023](#valles-catala-t-2023)

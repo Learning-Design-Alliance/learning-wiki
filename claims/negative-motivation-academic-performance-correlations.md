@@ -51,3 +51,5 @@ Correlational analysis (Spearman's rho, Table 3) of motivation dimensions agains
 - [Intrinsic motivation to achievement correlates positively with weight and height, and demotivation correlates positively with fat mass](body-composition-motivation-correlations.md) — related
 - [U16 soccer players show significantly lower intrinsic motivation and higher demotivation in the precompetitive context than at baseline training](precompetition-lowers-intrinsic-motivation-u16-soccer.md) — related
 - [An education-themed movie significantly improves teacher candidates' extrinsic motivation external regulation dimension of academic motivation](edu-themed-movie-extrinsic-external-regulation-significant.md) — reports the opposite
+- [External regulation and amotivation toward PE are strongly positively correlated with each other after the Service-Learning intervention](external-regulation-amotivation-correlated.md) — related
+- [Higher overall motivation was related to lower social justice awareness, and externally regulated motivation was negatively related to attitudes toward Mathematics](higher-motivation-lower-social-justice-awareness.md) — related

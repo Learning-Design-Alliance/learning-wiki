@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Jacob US 2021: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i3` ANCOVA showed a statistically significant main effect of treatment on the attention span of children with intellectual disability, with partial η2 = 0.962 reported as the effect size. [→ Jacob US 2021](#jacob-us-2021)

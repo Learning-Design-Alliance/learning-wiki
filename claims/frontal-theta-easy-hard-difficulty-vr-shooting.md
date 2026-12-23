@@ -49,3 +49,4 @@ Repeated-measures characterization study of ten police officers shooting in the 
 - [MRMR feature ranking identifies occipital alpha PSD as the most discriminative feature, followed by frontal gamma, high-beta, and theta](mrmr-occipital-alpha-top-feature.md) — related
 - [Heart rate and HRV parameters (RMSSD, VLF) differed significantly between baseline resting and all active shooting difficulty levels](hr-hrv-baseline-versus-shooting-difficulties.md) — related
 - [VR-based language learning significantly increases EFL learners' cognitive absorption measured by EEG alpha/beta ratio](vr-increases-efl-cognitive-absorption-eeg.md) — related
+- [VR learners showed significantly lower relative theta power and significantly higher relative beta power at Fp1 than PC learners](vr-theta-down-beta-up-fp1.md) — related

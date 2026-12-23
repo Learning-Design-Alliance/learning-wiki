@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Alkhudair N. 2024: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q3 i?` Significantly more experimental-arm students were satisfied or strongly satisfied across five 5-point Likert variables (p < 0.001), except environment (p = 0.493). [→ Alkhudair N. 2024](#alkhudair-n-2024)

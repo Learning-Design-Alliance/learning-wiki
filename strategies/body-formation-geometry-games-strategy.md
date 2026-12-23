@@ -48,6 +48,7 @@ A concrete activity recipe from the program's main and final lesson parts: pupil
 ## Related Strategies
 
 - [Music and Dance Integration](music_and_dance_integration.md)
+- [Engineering design task combining digital modelling with physical validation of calculations](haystack-roof-design-task-digital-physical-validation.md)
 
 ## Examples
 -

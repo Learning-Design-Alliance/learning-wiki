@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Item-level post-test results show significant intervention-group advantages on specific knowledge, confidence, and ability items in all three learning areas
-description: Item-level post-test results show significant intervention-group advantages on specific knowledge, confidence, and ability items in all three learning areas
+title: "Item-level post-test results show significant intervention-group advantages on specific self-rated knowledge, confidence, and ability items in all three learning areas"
+description: "Item-level post-test results show significant intervention-group advantages on specific self-rated knowledge, confidence, and ability items in all three learning areas"
 id: whatsapp-item-level-significant-improvements
 status: review
 generated:
@@ -18,14 +18,15 @@ sources:
     rigour: 2
 ---
 
-# Item-level post-test results show significant intervention-group advantages on specific knowledge, confidence, and ability items in all three learning areas
+# Item-level post-test results show significant intervention-group advantages on specific self-rated knowledge, confidence, and ability items in all three learning areas
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Jafree SR 2022: the intervention came bundled with another change (read from the study by two models, 2026-12-10)
 
 ## Subclaims
-`q3 i?` Specific items show greater mean values and significant results in the intervention group, including knowledge of what is part of infection prevention and control (p = 0.001), knowledge regarding COVID-19 infection and spread (p = 0.016), and knowledge in defining skilled nurse leadership (p < 0.001). [→ Jafree SR 2022](#jafree-sr-2022)
+`q3 i?` Specific items show greater mean values and significant results in the intervention group, including knowledge of what is part of infection prevention and control (p = 0.001), knowledge regarding COVID-19 infection and spread (p = 0.016), and knowledge in defining skilled nurse leadership (p < 0.001) (self-reported). [→ Jafree SR 2022](#jafree-sr-2022)
 
 ## Evidence
 
@@ -47,7 +48,7 @@ Post-intervention item-level t-tests from the RCT (n = 208) comparing control an
 
 ## Related Claims
 - [After ANCOVA adjustment for confounders, the WhatsApp intervention significantly improved infection prevention and control and leadership and communication scores, but not COVID-19 knowledge](ancova-significant-two-of-three-domains.md) — related
-- [Nurses in a WhatsApp-based continued-learning intervention group show significantly higher post-intervention means than controls in all three learning areas](whatsapp-intervention-higher-posttest-means-all-areas.md) — a broader claim this one bears on
+- [Nurses in a continued-learning intervention delivered by WhatsApp and Zoom rated themselves significantly higher than controls did in all three learning areas](whatsapp-intervention-higher-posttest-means-all-areas.md) — a broader claim this one bears on
 - [Two further confidence items favored the simulator group only at the P<.10 level, while 19 survey questions showed no significant differences](hss-marginal-items-and-null-items.md) — related
 - [Self-assessed confidence in managing urgent laryngectomy care improved post-training but the composite gain did not reach statistical significance](confidence-gains-not-significant-post-simulation.md) — related
 - [Overall knowledge scores did not differ significantly by sepsis training level or highest qualification, with differences only at item level](no-overall-knowledge-score-group-differences.md) — related

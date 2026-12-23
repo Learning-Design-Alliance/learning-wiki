@@ -55,3 +55,4 @@ Post-training anonymous questionnaire (60 of 65 recovered, Cronbach's α = 0.891
 - [Residents reported very high satisfaction with the team-based simulation course (96.3 ± 3.7 of 100)](high-resident-satisfaction-simulation.md) — related
 - [All 19 students gave favorable feedback on the e-learning resources, with average ratings of 8 or higher on every survey question](favorable-student-feedback-ohns-e-learning-survey.md) — related
 - [Residents rated the simulation session highly (4.29 presentation, 4.41 content) and gave positive qualitative feedback](residents-rate-defibrillator-simulation-highly.md) — related
+- [Students rated the MassCas session highly on methodology, knowledge acquisition, and skills acquisition self-efficacy (medians 10, 10, 9)](masscas-high-self-efficacy-dimensions.md) — related

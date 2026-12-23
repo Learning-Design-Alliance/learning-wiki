@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Yang C 2023: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` The micro-course/flipped-classroom group outperformed the traditionally taught control group on the closed-book final theory examination. [→ Yang C 2023](#yang-c-2023)
@@ -48,3 +49,4 @@ Closed-book final theory examination comparing two intact classes (micro-course/
 - [Micro-course plus flipped classroom students reported significantly higher satisfaction than traditionally taught controls on learning interest, theoretical understanding, and communication skills](micro-course-fc-higher-satisfaction-interest-understanding-communication.md) — related
 - [Semi-flipped classroom students achieved significantly higher weighted final-exam scores than traditional-course controls](sfc-improved-final-exam-scores-oral-medicine.md) — related
 - [Integrated online-PBL-CBL teaching yields higher total theoretical examination scores than traditional lecture-based teaching in breast surgery education](online-pbl-cbl-higher-theoretical-exam-scores-breast-surgery.md) — related
+- [Emergency medicine interns taught with flipped classroom plus SNAPPS achieved significantly higher theoretical examination scores at discharge than lecture-based peers, with no baseline difference](fc-snapps-higher-theoretical-score-discharge.md) — related

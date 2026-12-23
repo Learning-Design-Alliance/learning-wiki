@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Sanches-Ferreira M 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i3` A significant interaction between the intervention and pre-intervention performance level (ηp2 = 0.160) indicated accuracy gains were greater for students below 90% accuracy than for students at or above 90%. [→ Sanches-Ferreira M 2022](#sanches-ferreira-m-2022)

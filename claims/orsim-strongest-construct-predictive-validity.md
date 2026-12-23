@@ -52,3 +52,5 @@ Review synthesis of Baker (2016), an expert–novice discrimination study of the
 - [Most reviewed simulation studies demonstrated face and content validity, but few assessed construct or predictive validity](simulation-validity-face-content-yes-predictive-rare.md) — a broader claim this one bears on
 - [A simulation-based FOI test on a portable VR simulator demonstrates strong validity evidence across all five sources in Messick's framework](vr-simulator-foi-test-strong-validity-evidence.md) — related
 - [A 40-minute AI-guided simulation-based training intervention did not significantly improve clinical bronchoscopy performance in intermediate and experienced bronchoscopists](ai-simulation-training-no-clinical-bronchoscopy-gain.md) — related
+- [Prior FBI experience within 1 year was significantly associated with almost all operative-skill outcome variables](fbi-experience-predicts-operative-skills.md) — related
+- [Post-training ORSIM simulator performance did not differ significantly between the 3D-printed and manikin groups across five scenarios](orsim-no-between-group-difference.md) — related

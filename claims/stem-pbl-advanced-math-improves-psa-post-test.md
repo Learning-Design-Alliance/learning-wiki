@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i2` medium
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Wang J and Somasundram P 2025: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Wang J and Somasundram P 2025 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i?` An independent samples t-test found a statistically significant difference between the two groups' post-test scores. [→ Wang J and Somasundram P 2025](#wang-j-and-somasundram-p-2025)

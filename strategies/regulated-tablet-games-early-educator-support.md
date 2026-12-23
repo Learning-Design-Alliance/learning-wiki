@@ -52,6 +52,7 @@ The authors recommend that, if used in a regulated way, interactive technologies
 
 - [Support gamified learning implementation with teacher training, technical preparedness, and regular tool evaluation](gamification-implementation-support-strategy.md)
 - [Five implementation suggestions for tablet-based DGBL in preschools](five-suggestions-tablet-dgbl-implementation.md)
+- [Deploy simplified AR gamification in space-constrained urban kindergartens using ordinary tablets and minimal teacher training](low-cost-ar-gamification-feasible-deployment-strategy.md)
 
 ## Examples
 -

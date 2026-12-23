@@ -24,6 +24,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3` · `i2` medium
 > **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Mishra I and Orosz G 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i2` PBL students scored significantly higher than SBL students on the combined 12-item posttest, with Hedges' g = 0.78, 95% CI [0.19, 1.36]. [→ Mishra I and Orosz G 2026](#mishra-i-and-orosz-g-2026)

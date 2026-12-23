@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Barlocco De La Vega S 2025: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Barlocco De La Vega S 2025 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q3 i?` Mean chest compression depth was greater in the manikin group (50.3 mm) than in the mixed reality group (46.6 mm). [→ Barlocco De La Vega S 2025](#barlocco-de-la-vega-s-2025)

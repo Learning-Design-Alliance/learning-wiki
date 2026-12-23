@@ -57,3 +57,4 @@ Longitudinal model estimates in the RCT (41 students scored at both post-interve
 - [STI knowledge scores rose by 3.846 points from pre-test to post-test 2 at the 15-day follow-up in one group with no comparison group (p < 0.001)](previna-sti-knowledge-gain-retained-15-days.md) — related
 - [No significant difference between post and one-month follow-up cognitive achievement scores, both significantly higher than pretest](cognitive-gains-retained-one-month-online.md) — related
 - [Objective anatomy knowledge scores declined slightly from pre- to post-intervention in both metacognitive awareness groups](cpssm-knowledge-slight-decline.md) — related
+- [Knowledge scores were higher at one-month follow-up than pretest after microlearning, with no significant difference from immediate posttest in one single-group pre-post study](microlearning-knowledge-retained-one-month.md) — related

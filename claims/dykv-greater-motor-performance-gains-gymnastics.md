@@ -34,6 +34,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2` · `i2` medium
 > **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
+> **Design limits** · Ghorbel A 2026: groups were assigned but students were analysed as independent · Ghorbel A 2026 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i2` The DYKV group's mean floor-routine improvement was larger than the TA group's (ΔDYKV = 5.66 ± 2.72 points, 76.69% vs. ΔTA = 3.43 ± 3.42 points, 37.58%), a difference the article reports as a medium effect (ηp² = 0.096). [→ Ghorbel A 2026](#ghorbel-a-2026)

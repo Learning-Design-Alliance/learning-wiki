@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Liliana Salvador and Margarida Alves Martins 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q1 i?` Episode transcripts show children reasoning by analogy from name letters, such as mapping /u/ to 'o' from 'Tiago', and peers using name letters to validate hypotheses about initial sounds. [→ Liliana Salvador and Margarida Alves Martins 2026](#liliana-salvador-and-margarida-alves-martins-2026)

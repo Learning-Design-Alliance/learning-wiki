@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2024 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Lin 2024: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` After controlling for gender, GEE analysis showed significant positive intervention effects on conceptual (β = 0.09), attitudinal (β = 0.14), and critical (β = 0.21) media literacy. [→ Lin 2024](#lin-2024)

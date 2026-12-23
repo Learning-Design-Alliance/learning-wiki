@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Pambudi 2022: no comparison group (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i3` Spearman rank correlation between post-motivation and post-test achievement in the experimental group was ρ = 0.764, significant at the 1% level and in the high band; the authors report this as contributing 58.37% to achievement improvement. [→ Pambudi 2022](#pambudi-2022)

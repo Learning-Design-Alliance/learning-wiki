@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3` · `i1` small
 > **Currency** · newest study 2022 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Alan Chi Keung Cheung 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i1` Experimental-group teachers scored higher than control-group teachers on differentiated teaching at posttest, controlling for pretest (d = 0.24). [→ Alan Chi Keung Cheung 2022](#alan-chi-keung-cheung-2022)

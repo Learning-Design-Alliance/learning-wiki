@@ -70,3 +70,4 @@ Tukey's HSD post hoc comparisons: each experimental group differed from control 
 - [Interviewed students attributed QBI's attentional gains to structured unpredictability from incrementally placed quiz prompts](qbi-structured-unpredictability-attention.md) — related
 - Students in the cloud-platform group reported significantly positive learning satisfaction across all measured domains — related
 - [P-MASE students showed higher learning engagement (platform logins, valid discussion posts) and higher simulated ED waiting-time reduction than controls](pmase-higher-engagement-and-ed-optimization-performance.md) — related
+- [Perceived social interaction gains differed by course, with Agricultural Structures II reporting 4.80 and Machine Elements 2.80](course-difference-perceived-interaction.md) — related

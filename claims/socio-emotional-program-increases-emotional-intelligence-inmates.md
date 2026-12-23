@@ -52,4 +52,4 @@ Post-treatment between-group contrast (program vs waiting-list control) on the t
 - [An emotional intelligence program significantly increased adolescent emotional intelligence (attention, clarity, repair) relative to control](ei-program-increases-adolescent-ei.md) — related
 - [The programme produced no statistically significant pretest-posttest changes in emotion perception, understanding, or regulation in the experimental group, while the control group showed significant changes](programme-no-emotional-intelligence-gains-experimental-group.md) — related
 - [A socio-emotional competences program significantly increases self-esteem in male inmates relative to a waiting-list control group](socio-emotional-program-increases-self-esteem-inmates.md) — related
-- [A socio-emotional competences program significantly increases social skills in male inmates relative to a waiting-list control group](socio-emotional-program-increases-social-skills-inmates.md) — related
+- [Male inmates in a socio-emotional competences program reported significantly higher social skills than a waiting-list control group](socio-emotional-program-increases-social-skills-inmates.md) — related

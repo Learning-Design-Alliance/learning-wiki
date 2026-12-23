@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Yesnazar 2025: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i?` The experimental class significantly outperformed the control class on the post-test author-designed assessment of cognitive, regulatory, communicative, and personal learning skills. [→ Yesnazar 2025](#yesnazar-2025)

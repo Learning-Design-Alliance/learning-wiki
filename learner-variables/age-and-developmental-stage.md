@@ -13,7 +13,7 @@ generated:
 # Age and Developmental Stage
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 312 claims (205 show a difference, 66 mixed, 41 no difference) · 260 studies (105 associational, 56 causal, 39 quant-synthesis, 33 review, 13 theoretical, 9 design, 5 qualitative), `q1`–`q4` · 36 of 260 report an effect size · 309 claims rest on one study
+> **Evidence** · 313 claims (206 show a difference, 66 mixed, 41 no difference) · 261 studies (105 associational, 57 causal, 39 quant-synthesis, 33 review, 13 theoretical, 9 design, 5 qualitative), `q1`–`q4` · 36 of 261 report an effect size · 310 claims rest on one study
 
 ## Description
 Age and developmental stage cover a learner's chronological age, grade level, and the cognitive, language and social development that comes with them. Research uses them as a predictor (growth curves, when skills emerge), as a moderator (an approach that works for older students but not younger ones, or for adults but not children) and to define a population (early childhood, adolescents, adult learners). Age is often a stand-in for what actually matters, such as prior knowledge, reading skill or self-regulation, so a finding that differs by age is a reason to ask which of those it reflects.
@@ -357,6 +357,7 @@ Age and developmental stage cover a learner's chronological age, grade level, an
 - [Prior experimental evidence on simulated death is divided and drawn almost exclusively from novice learners, pointing to developmental stage as the critical moderator](../claims/simulated-death-evidence-divided-novice-learners.md) [~W] — an instructional effect differs with it
 - [The FLEX immersive platform was rated significantly more fun than the desktop, especially by younger children](../claims/flex-rated-more-fun.md) [+W] — an instructional effect differs with it
 - [Developmental stage (younger vs. older) does not significantly moderate within- or cross-language metalinguistic awareness relations, though one path difference emerged descriptively](../claims/developmental-stage-no-significant-moderation.md) [-M] — an instructional effect differs with it
+- [Older age was inversely associated with Satisfaction and Experience scores regardless of training group](../claims/age-inverse-satisfaction-experience.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Does being older at school entry, or older than one's classmates, give a lasting achievement advantage?* [Being a year older at kindergarten entry leads to higher initial achievement](../claims/older-entry-higher-initial-achievement.md) [+M]

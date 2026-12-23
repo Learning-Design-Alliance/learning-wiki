@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Oportus-Torres R 2024: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Oportus-Torres R 2024 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Intra- and inter-subject effects for SRL showed statistically significant differences in measurements before and after the intervention, and between groups. [→ Oportus-Torres R 2024](#oportus-torres-r-2024)

@@ -54,3 +54,4 @@ Interview case from the belief-versus-behavior analysis: participant P16 express
 - [Students have submitted wrong or conflicting GenAI-generated information in assignments (authors' own experience)](genai-hallucination-wrong-student-submissions.md) — related
 - [A strict confidentiality protocol in the Training Manual prevented the tutor from revealing its operational instructions when prompted during testing](training-manual-confidentiality-protocol-adherence.md) — related
 - [Strict laboratory rules combined with a no-show reputation system can effectively reduce variability in the number of participants who show up for sessions](no-show-reputation-system-showup-variability.md) — related
+- [GenAI ethics literacy gains peaked during model instability in the urban-sociology course, consistent with regulated exposure rather than blanket prohibition](ethics-literacy-peaks-during-restricted-exposure.md) — related

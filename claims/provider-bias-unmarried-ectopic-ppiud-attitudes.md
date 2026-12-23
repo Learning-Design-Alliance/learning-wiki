@@ -51,3 +51,4 @@ McNemar tests on the 96-provider panel (Table 3): unmarried women 17.7% to 41.7%
 - [Untrained providers showed spillover improvements in attitudes and PPIUD counseling despite receiving no training](spillover-effect-untrained-providers.md) — related
 - [Providers' knowledge, attitude, and practice scores rose from baseline to 6-month follow-up after PPIUD training, in one single-group pre-post study](ppiud-training-improved-provider-kap-scores-six-months.md) — a broader claim this one bears on
 - [Provider knowledge that pregnancy chance while using a copper IUD is under 1% was poor and dropped significantly by 24 months](provider-knowledge-iud-pregnancy-risk-poor-declining.md) — related
+- [After psychoeducation, almost 60% of residents held a positive attitude toward discussing patients' remaining life expectancy, up from less than 45% before](life-expectancy-discussion-attitude-improved-after-psychoeducation.md) — related

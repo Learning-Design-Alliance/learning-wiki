@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Pooja Ajayan 2025: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i3` Students in the experimental group scored significantly higher than control-group students on the chemical kinetics post-activity assessment (p < 0.001), a large effect size. [→ Pooja Ajayan 2025](#pooja-ajayan-2025)

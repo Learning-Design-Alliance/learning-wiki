@@ -80,6 +80,7 @@ The article states that the observed decline in knowledge and skills at 3 months
 - [Use quantified decay benchmarks to schedule refresher training before skill proficiency declines](refresher-training-decay-benchmarks.md)
 - [Schedule recurring, posting-targeted IPC refresher training throughout internship rather than a single entry-level session](recurring-posting-targeted-ipc-refresher-training.md)
 - [Spaced, low-dose high-frequency refresher sessions to strengthen long-term retention of BLS skills in paramedical staff](strategy-spaced-low-dose-high-frequency-bls-refresher.md)
+- [Use the dengue board game as a supplementary workplace education strategy, with refresher sessions or repeated gameplay to sustain knowledge](board-game-supplementary-refresher-strategy-dengue.md)
 
 ## Examples
 -

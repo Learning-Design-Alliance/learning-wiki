@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A five-day camp intervention produced a significant Time × Group interaction, with camp participants improving more than controls in life skills and subjective wellbeing
-description: A five-day camp intervention produced a significant Time × Group interaction, with camp participants improving more than controls in life skills and subjective wellbeing
+title: "After a five-day camp, participants' self-reported life skills and subjective wellbeing rose more than those of controls (significant Time × Group interaction)"
+description: "After a five-day camp, participants' self-reported life skills and subjective wellbeing rose more than those of controls (significant Time × Group interaction)"
 id: camp-time-group-interaction-life-skills-wellbeing
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-12
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-12
 sources:
   - id: koçak-gn-2025
     resource: "https://doi.org/10.3389/fpsyg.2025.1634943"
@@ -29,11 +28,11 @@ sources:
     rigour: 2
 ---
 
-# A five-day camp intervention produced a significant Time × Group interaction, with camp participants improving more than controls in life skills and subjective wellbeing
+# After a five-day camp, participants' self-reported life skills and subjective wellbeing rose more than those of controls (significant Time × Group interaction)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i2` medium
-> **Currency** · newest study 2025 · checked against its sources 2026-12-12 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The mixed-design ANOVA showed a significant Time × Group interaction, F(1, 86) = 8.185, p = 0.005, indicating the pre-to-post change differed between the experimental and control groups. [→ Koçak GN 2025](#kocak-gn-2025)

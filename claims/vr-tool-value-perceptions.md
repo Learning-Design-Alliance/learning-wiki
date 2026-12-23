@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Campos E 2022: no comparison group (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i?` More than 90% of students agreed it would be great to have VR at home; agreement was lower (65–77%) on items asking for extra work such as attending the lab voluntarily. [→ Campos E 2022](#campos-e-2022)

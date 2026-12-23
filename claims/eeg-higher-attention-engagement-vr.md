@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Omer Emin Cinar 2024: the intervention came bundled with another change (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i?` The sample group's average EEG attention value (0.48) exceeded the control group's (0.4), and its average engagement value (0.54) exceeded the control group's (0.51). [→ Omer Emin Cinar 2024](#omer-emin-cinar-2024)

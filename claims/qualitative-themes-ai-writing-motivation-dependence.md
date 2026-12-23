@@ -81,3 +81,4 @@ Semi-structured interviews with eight purposively selected respondents, each las
 - [Thematic analysis of student reflections identifies four themes on AI integration, including human-AI synergy and over-reliance risks](gci-reflections-four-themes.md) — related
 - [Qualitative: RL-condition participants valued initial failure before AI access, while Always-condition participants reported laziness and dependence](qualitative-themes-initial-failure-vs-dependence.md) — related
 - [Word frequency survey: cooperation and participation terms dominated students' perceptions, while “Improve feedback efficiency” was rarely selected](plam-word-frequency-cooperation-participation.md) — related
+- [Qualitative analysis found students shifted from rule-based reasoning toward recognition of legal ambiguity, structured evidence-based argumentation, and deeper perspective-taking](qualitative-thematic-shifts.md) — related

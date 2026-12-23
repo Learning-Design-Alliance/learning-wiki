@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Wernhuar Tarng 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i?` The VR group scored lower on learning anxiety (p = 0.001) and overall cognitive load, with a significant item-level difference on training stress (p = 0.028). [→ Wernhuar Tarng 2022](#wernhuar-tarng-2022)

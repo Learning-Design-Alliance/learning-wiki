@@ -48,6 +48,7 @@ The article's Educational Impact and Implications Statement recommends that "edu
 ## Related Strategies
 
 - [Support STEM students' motivation by accounting for the lasting impact of prior experiences with math](support-stem-motivation-via-prior-math-experiences.md)
+- [Incorporate mentoring, early clinical exposure, and active learning approaches to support motivation during early academic transitions](motivation-support-early-academic-transitions.md)
 
 ## Examples
 -

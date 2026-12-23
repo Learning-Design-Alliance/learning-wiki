@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Arents V 2021: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q2 i?` There was no significant difference between the 360° VR video group and the conventional group in anxiety experienced the first time they attended a CS in person. [→ Arents V 2021](#arents-v-2021)
@@ -50,3 +51,5 @@ Anxiety was measured on a 7-point Likert scale in the general information questi
 - [Medical students highly appreciated the 360° VR video of a caesarean section and recommended more VR videos for future training](360-vr-video-high-student-appreciation.md) — related
 - [Students reported that VR-based orientation to the clinic layout relieved anxiety when they had not yet been exposed to clinics, but offered little extra once they had clinical experience.](vr-orientation-useful-before-clinical-exposure.md) — related
 - [All four preparation modalities reduced self-reported MRI anxiety, with no significant difference between conditions](all-modalities-reduce-mri-anxiety.md) — related
+- [The anxiety-reducing benefit of VR-360 education did not persist after radiation therapy treatment initiation](vr360-anxiety-benefit-not-sustained-after-treatment-start.md) — related
+- [VR-360 education produced a significantly greater short-term reduction in anticipatory anxiety than conventional nurse-led education at the first follow-up after CT simulation](vr360-education-short-term-anxiety-reduction-rt.md) — reports the opposite

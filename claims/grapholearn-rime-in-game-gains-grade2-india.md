@@ -72,3 +72,5 @@ Repeated-measures ANOVA on the in-game tasks found significant time, group, and 
 - [Real word reading progressed to an equivalent extent for the top-half GG Rime players and the business-as-usual control group](gg-rime-real-word-reading-equivalent-top-half.md) — related
 - [For the top half of GraphoGame Rime players in the RCT, playing the game led to significantly more progress in phonic decoding than business-as-usual, with a small effect size](gg-rime-top-half-phonic-decoding-gains.md) — related
 - [Game-based play is the most common modality of play-based learning, used in about 30% of reviewed studies](game-based-most-common-pbl-modality.md) — related
+- [The Phonics+GL group improved more than the Phonics only group on paper-based letter sound knowledge and on all in-game measures](gl-rime-added-value-letter-sound-knowledge.md) — related
+- [Phonics only and Phonics+GL groups improved more than a business-as-usual control group on phonological awareness and reading measures over five months](phonics-intervention-groups-outgain-control-grade1-esl.md) — related

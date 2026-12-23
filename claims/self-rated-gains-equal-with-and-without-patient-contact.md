@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Henrik Heitmann 2022: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` Changes in students' self-ratings of knowledge and skills from T0 to T1 did not differ significantly between groups (all p > 0.05), with Bayesian tests providing moderate to strong evidence against a difference. [→ Henrik Heitmann 2022](#henrik-heitmann-2022)

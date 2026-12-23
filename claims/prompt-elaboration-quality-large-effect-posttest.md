@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q3` · `i3` large
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Klopp 2020: no comparison group (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q3 i3` In the experimental condition, the quality of prompt elaboration had a positive, large effect on posttest argumentation competence (η² = 0.24). [→ Klopp 2020](#klopp-2020)

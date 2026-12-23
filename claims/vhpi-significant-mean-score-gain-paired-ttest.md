@@ -76,3 +76,4 @@ Paired samples t-test for the 75 control-group pre-service teachers taught by co
 - [The experimental group's pre-to-post achievement gain was statistically significant (t = 9.79473, P = 0.0001)](experimental-group-significant-prepost-gain.md) — related
 - [Differences between the paired experimental groups and between the paired control groups are not statistically significant on achievement or retention tests](synectics-groups-homogeneous-no-within-condition-differences.md) — related
 - [Both the adaptive and the conventional tutoring groups achieved significantly higher post-test than pre-test scores](within-group-pre-post-gains-both-groups.md) — reports the opposite
+- [The experimental group made statistically significant gains in van Hiele geometric thinking after 13 weeks of van Hiele-based instruction](van-hiele-instruction-significant-within-group-gains.md) — possibly the same claim (merge candidate)

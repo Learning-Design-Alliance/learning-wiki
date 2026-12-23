@@ -45,7 +45,7 @@ Quasi-experiment with 47 nurses; the MVOLA group (n = 23) was compared with a le
 
 
 ## Related Claims
-- [Mobile video online learning improved nursing staff's critical thinking more than lecture-based teaching (d = 0.38)](mvola-improves-critical-thinking.md) — related
+- [Nursing staff taught with mobile video online learning reported higher critical thinking than those taught by lecture (d = 0.38)](mvola-improves-critical-thinking.md) — related
 - [Mobile video online learning improved nursing staff's learning self-efficacy more than lecture-based teaching (d = 0.57)](mvola-improves-learning-self-efficacy.md) — related
 - [Mobile video online learning improved nursing staff's PPE learning achievement more than lecture-based teaching (d = 0.53)](mvola-improves-ppe-learning-achievement.md) — related
 - [Video-assisted teaching does not significantly reduce nursing students' state anxiety before ROM practice compared with traditional teaching alone](video-assisted-teaching-no-anxiety-difference-rom.md) — related

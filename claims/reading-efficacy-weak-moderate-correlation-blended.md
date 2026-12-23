@@ -50,3 +50,4 @@ Separate correlational analysis linking reading efficacy survey scores with MAP 
 - [Knowledge and practice scores correlate positively, and attitude correlates weakly with practice](knowledge-practice-spearman-correlation-wound-care.md) — related
 - [Anxiety weakly positively correlated with semester achievement in all subjects, but at the state exam only for Latvian language](weak-positive-anxiety-semester-correlation.md) — related
 - [Academic self-efficacy correlates with academic performance in online learning settings in four of six reviewed studies](ase-correlates-online-performance-four-of-six.md) — related
+- [Post-intervention knowledge scores correlate weakly-to-moderately with psychomotor skill scores, suggesting theoretical understanding and procedural performance are related but distinct](knowledge-skill-correlation-infection-control.md) — related

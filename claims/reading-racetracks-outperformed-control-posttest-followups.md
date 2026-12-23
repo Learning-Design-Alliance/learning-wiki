@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Anne Barwasser 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i3` Between-subjects analysis showed significant group differences at all post-pretest measurement times, with d = 5.29 at posttest, d = 3.39 at follow-up 1 and d = 2.55 at follow-up 2, favouring the reading racetracks group. [→ Anne Barwasser 2022](#anne-barwasser-2022)

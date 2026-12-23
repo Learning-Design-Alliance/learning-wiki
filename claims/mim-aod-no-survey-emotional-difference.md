@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Tang 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` A Likert-style survey of attitudes toward course interaction and satisfaction found no significant difference between the MIM and AOD groups on any surveyed aspect. [→ Tang 2022](#tang-2022)
@@ -49,3 +50,4 @@ Anonymous 15-item Likert-style survey adapted from Bailey (2002), completed by 2
 - [Students using MIM (WeChat) were more behaviorally engaged than students using AOD (Moodle forum), producing more messages and showing higher participation and interaction rates](mim-higher-behavioral-engagement-than-aod.md) — related
 - [The MIM group showed higher cognitive engagement than the AOD group, with more wayfinding interaction and more instances of the highest-level indicator creating](mim-more-creating-wayfinding-cognitive-engagement.md) — related
 - [Experimental-group students rated satisfaction, learning enthusiasm, comprehension, interaction, and interest in nephrology more favorably than control students](boppps-rain-classroom-favorable-student-evaluations.md) — related
+- [The experimental group showed significant group effects on emotional, behavioral, and cognitive learning engagement](ai-simulation-higher-learning-engagement.md) — related

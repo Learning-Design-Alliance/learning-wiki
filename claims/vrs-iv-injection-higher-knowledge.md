@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Ji Sun Lee 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` Nursing students who participated in VRS for IV injection had increased knowledge compared with those in the control group (p = 0.024). [→ Ji Sun Lee 2022](#ji-sun-lee-2022)

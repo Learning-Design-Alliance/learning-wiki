@@ -34,6 +34,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Design limits** · Djudin 2023: groups were assigned but students were analysed as independent · Djudin 2023 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Eleventh-grade students taught with the transfer of mathematics knowledge-model scored significantly higher on the physics problem-solving post-test than students taught with the conventional model. [→ Djudin 2023](#djudin-2023)

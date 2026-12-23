@@ -86,3 +86,5 @@ Mann-Whitney test on questionnaire pretest scores; mean ranks were 42.04 (experi
 - [Experimental and control groups were statistically equivalent on the pre-test before the flipped classroom treatment](pretest-equivalence-flipped-groups.md) — related
 - [The control and experimental groups were equivalent in academic achievement at pretest](sags-groups-equivalent-pretest.md) — related
 - [A pretest was used to measure grammatical knowledge and ensure homogeneity of the two groups before the chatbot treatment](grammar-pretest-homogeneity-check.md) — related
+- [Baseline pretest scores did not differ significantly between the experimental and control groups](proteus-study-baseline-pretest-equivalence.md) — related
+- [Baseline speaking self-efficacy and motivation did not differ significantly between the two intact classes before the intervention](ytvp-baseline-equivalence-two-intact-classes.md) — related

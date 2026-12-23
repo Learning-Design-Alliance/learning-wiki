@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Ješková 2022: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` A Hotelling T2 test found that scores in all six inquiry skills rose from pre-test to post-test in one group with no comparison group (T2 = 605.24, df1 = 6, df2 = 2301, p < 0.001). [→ Ješková 2022](#jeskova-2022)

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Thi Ngoc Yen Dang 2022: no comparison group; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q2 i?` Prior knowledge of general vocabulary, measured by the UVLT, appeared to make no significant contribution to the learning of single words and collocations. [→ Thi Ngoc Yen Dang 2022](#thi-ngoc-yen-dang-2022)

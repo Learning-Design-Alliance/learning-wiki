@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Dabbous M 2023: no comparison group · Dabbous M 2023 (2): no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` A majority of experimental-group students reported that the games motivated them to learn the course material more than class activities without games, and most recommended keeping educational games in the course. [→ Dabbous M 2023](#dabbous-m-2023)

@@ -94,3 +94,5 @@ Three-way interaction analysis including Treatment, pre-intervention exam score,
 - [More experienced employees derive greater benefits from adaptive training, contrary to a compensatory pattern](experience-moderates-adaptive-training-benefit.md) — related
 - [Post-task motivation and self-efficacy differences between DeepSeek-assisted and traditional-support conditions were larger among low-achieving than high-achieving students](ai-writing-support-benefits-larger-for-low-achievers.md) — related
 - [Exploratory post hoc analysis suggests larger GPT-associated retention benefits for lower-performing students](custom-gpt-lower-tier-retention-benefit.md) — related
+- [Whether AI literacy training effects differ by baseline self-efficacy remains an open empirical question not tested by this study](baseline-self-efficacy-differential-effects-open-question.md) — related
+- [Gains associated with digital scaffolding showed no statistically detectable moderation by prior GPA, interpreted strictly as absence of detectable moderation, not equivalence](no-detectable-gpa-moderation-competency-gains.md) — related

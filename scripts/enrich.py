@@ -407,7 +407,7 @@ def _reject_non_page_body(path: Path, content: str) -> None:
         )
 
 
-def verify_page_citations(path: Path, apply: bool = True) -> list[dict]:
+def verify_page_citations(path: Path, apply: bool = True, changed: list | None = None) -> list[dict]:
     """Resolve every DOI this page cites against Crossref and strip the ones
     that don't check out, BEFORE the page is treated as done.
 
@@ -538,7 +538,8 @@ def verify_page_citations(path: Path, apply: bool = True) -> list[dict]:
     # Loaded once for the three checks below: the page is not written between them, and each load
     # re-stats every page in the wiki (three per page was most of an ingest's run time, 2026-12-22).
     try:
-        by_doi = cc.load_by_doi(cc.load_all_citations())
+        # only the DOIs this page cites; `changed`, when a caller gives it, saves re-scanning the wiki
+        by_doi = cc.citations_by_doi({e["doi"] for e in cc.extract_citations(text, rel) if e.get("doi")}, changed)
     except Exception as e:
         print(f"  [citation cross-checks skipped: {e}]", file=sys.stderr)
         by_doi = {}
@@ -577,7 +578,8 @@ def verify_page_citations(path: Path, apply: bool = True) -> list[dict]:
     except Exception as e:
         print(f"  [metadata check skipped: {e}]", file=sys.stderr)
         diverged = []
-    _consensus = cc.token_consensus(by_doi) if diverged else {}
+    # the journal vote needs every DOI, not only this page's
+    _consensus = cc.token_consensus(cc.load_by_doi(cc.load_all_citations())) if diverged else {}
     for d in diverged:
         if d["severity"] != "conflict":
             continue          # "PNAS" vs "Proceedings of the ..." is house style

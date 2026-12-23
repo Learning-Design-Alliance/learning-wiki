@@ -61,6 +61,7 @@ A concrete design recipe drawn from the simulation training framework and the tr
 - [Use the interactive debriefing interface to valorize hunts: itineraries, safety discussion, alternatives and learner self-explanation](indys-debriefing-valorization-strategy.md)
 - [Design remote and virtual experiments for situational awareness and facilitated in-person social interaction](remote-lab-situational-awareness-recommendations.md)
 - [Enabling practices for remote facilitation: pre-briefing technical checks, technology orientation, rehearsal, and on-site support](remote-facilitation-enabling-practices.md)
+- [Embed iVR safety training as an add-on of four weather-visibility train scenarios built around a calculated evacuation-time and minimum-visibility checklist task](four-scenario-visibility-evacuation-ivr-add-on-strategy.md)
 
 ## Examples
 -

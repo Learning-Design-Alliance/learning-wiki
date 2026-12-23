@@ -51,3 +51,4 @@ Five-point Likert questionnaire (Cronbach's alpha 0.84 for the task-efficiency s
 - [Four distinct GenAI chatbot adoption personas emerge: Cautious Achievers, Skeptical Utilitarians, Disengaged Doubters, and Engaged Enthusiasts](four-genai-adoption-personas.md) — related
 - [A tailored AI training course plus informed AI use significantly improved physicians' perceptions of AI accuracy, time efficiency, training value, and willingness to adopt AI](ai-training-improves-physician-perceptions-of-ai.md) — related
 - [Students report stronger perceived improvement in efficient GenAI task execution than in evaluating GenAI outputs](efficiency-growth-exceeds-evaluation-growth.md) — related
+- [Restricted-zone value-judgment tasks showed a 31.4% GenAI output error rate versus 7.2% for similar cautious-zone tasks, consistent with but not proving the need for boundary setting](reverse-boundary-check-error-rate-contrast.md) — related

@@ -45,7 +45,7 @@ Randomized controlled trial in Khayelitsha; 91 dyads randomized (49 intervention
 
 
 ## Related Claims
-- [Dialogic book-sharing training produces significantly greater gains in infant expressive vocabulary (words understood and vocalized) than no intervention](bs-training-cdi-expressive-gain.md) — related
+- [After dialogic book-sharing training, carers reported significantly greater gains in their infants' expressive vocabulary (words understood and vocalized) than carers given no intervention](bs-training-cdi-expressive-gain.md) — related
 - [Dialogic book-sharing training improved child language, with receptive gains at post-test and expressive gains persisting at 6-month follow-up](bebs-child-language-gains.md) — related
 - [On a direct child comprehension measure, the training benefit was not quite significant by ANCOVA but a gain-score comparison showed a significant medium-sized benefit](bs-training-direct-comprehension-mixed.md) — related
 - [An eight-session, group-delivered, manualized dialogic book-sharing programme delivered by trained local community workers in isiXhosa achieved high attendance in an impoverished community](bs-training-programme-feasibility.md) — related

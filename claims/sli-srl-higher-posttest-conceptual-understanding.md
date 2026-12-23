@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2023 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Mirtachew T. Ali 2023: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Students taught with the SLI-SRL approach scored significantly higher on the post-test Chemistry Concept Test than students taught with regular instruction. [→ Mirtachew T. Ali 2023](#mirtachew-t-ali-2023)

@@ -43,7 +43,7 @@ Five-year follow-up questionnaire with a 14-item critical thinking construct (Ta
 
 
 ## Related Claims
-- [iGEM-based ACBL participants scored higher than matched controls on research-process abilities including literature processing, experimental design, presentation, and grant management](igem-acbl-research-ability-gains.md) — related
+- [iGEM-based ACBL participants rated their research-process abilities, including literature processing, experimental design, presentation, and grant management, higher than matched controls did](igem-acbl-research-ability-gains.md) — related
 - [iGEM participants rated active learning items significantly higher than controls](acbl-active-learning-gains.md) — related
 - [ACBL participants reported increased collaboration and communication skills](acbl-collaboration-communication-gains.md) — related
 - [Cooperative learning with Think-Pair-Share and RoundTable was followed by larger critical thinking gains than traditional teaching in 4th graders, in a two-class quasi-experiment](tps-roundtable-cooperative-learning-critical-thinking-gains.md) — related

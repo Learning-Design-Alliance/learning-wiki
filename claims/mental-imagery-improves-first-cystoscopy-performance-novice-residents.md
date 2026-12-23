@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2009 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Komesu Yuko 2009: the intervention came bundled with another change (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q3 i?` Residents randomized to mental imagery scored 2.3 LSM points (15.9%) higher on the Global Scale of Operative Performance for the first cystoscopy than controls (P = .03). [→ Komesu Yuko 2009](#komesu-yuko-2009)

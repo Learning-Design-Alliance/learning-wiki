@@ -54,3 +54,4 @@ Administration of the Erdogan et al. Web-based Educational Environmental Attitud
 - [Adults rated the LLM-powered iCub storytelling system as usable, with a total SUS score of 76.70 indicating good product usability](icub-storytelling-sus-76-good-usability.md) — related
 - [The Bloom classification UI shows low perceived workload and high usability in a 50-participant user study](bloom-ui-low-workload-high-usability.md) — related
 - [Learner acceptance of AI simulations is generally high, with System Usability Scale scores of 61.6 to 78.56 and 72%-93% willingness to recommend](ai-simulation-high-learner-acceptance.md) — related
+- [Post-simulation satisfaction and simulation design agreement ratings concentrated toward higher agreement categories](post-simulation-satisfaction-design-ratings-high-agreement.md) — related

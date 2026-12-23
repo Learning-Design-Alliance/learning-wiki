@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i0` negligible
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Wafubwa 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i0` A two-way ANCOVA showed no significant gender effect on mathematics posttest scores (p = 0.571, η2 = 0.002) and no significant gender × teaching approach interaction (p = 0.557, η2 = 0.002). [→ Wafubwa 2022](#wafubwa-2022)

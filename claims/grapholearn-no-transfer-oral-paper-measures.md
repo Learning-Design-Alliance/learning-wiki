@@ -76,3 +76,6 @@ Even on the GL-word reading task containing trained in-game items, "the GL group
 - [A 6-week GraphoLearn intervention produced faster word-reading development in second-grade struggling readers than school-provided support alone](gl-faster-word-reading-development.md) — related
 - [Widespread systematic phonics instruction and additional literacy support in classrooms may have weakened the intervention's effects on reading](rali-classroom-phonics-weakened-effects.md) — related
 - [Both GG Rime and GG Phoneme produced medium-to-large relative gains in reading, spelling and phonological skills compared with an untreated control group over a 12-week supplementary intervention.](graphogame-english-supplementary-intervention-gains.md) — related
+- [Amount of attendance at teacher-led phonics instruction predicted intervention groups' paper-based letter sound knowledge gains](attendance-predicts-letter-sound-gains.md) — related
+- [The Phonics+GL group improved more than the Phonics only group on paper-based letter sound knowledge and on all in-game measures](gl-rime-added-value-letter-sound-knowledge.md) — related
+- [Phonics only and Phonics+GL groups improved more than a business-as-usual control group on phonological awareness and reading measures over five months](phonics-intervention-groups-outgain-control-grade1-esl.md) — reports the opposite

@@ -49,3 +49,4 @@ Randomised controlled two-armed simulation trial (Study 1, primary endpoint) wit
 - [Skill scores decline within seven days after video-based acquisition, while self-study after an initial low score raises performance](skill-decline-seven-days-after-video.md) — related
 - [Watching a five-minute instructional video immediately before the first clinical UC performance does not significantly improve performance compared with no preparation](pre-performance-video-no-significant-gain-uc.md) — related
 - [Watching videotapes of expert surgeons improved medical students' subsequent procedure performance versus watching none](expert-videotape-modeling-improves-performance.md) — possibly the same claim (merge candidate)
+- [At the first assessment, final-year medical students who viewed an instructional video before radial artery puncture simulation significantly outperformed students without it](instructional-video-higher-first-assessment-puncture-performance.md) — related

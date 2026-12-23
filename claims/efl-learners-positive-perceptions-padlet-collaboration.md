@@ -64,7 +64,7 @@ The two lowest-scored perception statements were "Padlet did work as expected" (
 
 
 ## Related Claims
-- [Using Padlet in collaborative learning significantly raises EFL learners' collaboration skills relative to traditional instruction after six weeks](padlet-raises-efl-collaboration-skills-posttest.md) — related
+- [EFL learners who used Padlet in collaborative learning reported significantly higher collaboration skills than traditionally taught learners after six weeks](padlet-raises-efl-collaboration-skills-posttest.md) — related
 - [Chinese EFL undergraduates perceived WeChat as user-friendly for collaborative writing and reported improved confidence, vocabulary and grammar](efl-student-perceptions-wechat-collaborative-writing.md) — related
-- [Using Padlet in collaborative learning significantly raises EFL learners' communication skills relative to traditional instruction after six weeks](padlet-raises-efl-communication-skills-posttest.md) — related
+- [EFL learners who used Padlet in collaborative learning reported significantly higher communication skills than traditionally taught learners after six weeks](padlet-raises-efl-communication-skills-posttest.md) — related
 - [EFL students who used peer review report high acceptance of collaborative work, with 80% preferring group work and enjoying the process](peer-review-collaborative-work-perception-efl.md) — related

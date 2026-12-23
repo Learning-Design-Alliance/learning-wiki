@@ -59,3 +59,4 @@ Quasi-experimental pre-test–post-test study with non-equivalent control group;
 - [Blended learning and face-to-face groups show no significant difference in foundational ECG knowledge scores](bl-ecg-no-foundational-knowledge-difference.md) — related
 - [Blended learning was significantly more effective than self-directed learning for improving physicians' knowledge in two studies](blended-learning-more-effective-knowledge.md) — related
 - [ODE and blended learning show inconsistent effects on physicians' knowledge, skills, attitudes, satisfaction, and behavior change compared with self-directed or face-to-face learning](ode-inconsistent-effects-physician-training.md) — a broader claim this one bears on
+- [Blended learning produced no significant difference in practical skills scores or teaching satisfaction versus traditional teaching](blended-learning-no-difference-practical-skills-satisfaction.md) — related

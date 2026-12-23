@@ -73,3 +73,4 @@ Same absenteeism regression: household work "OR = 0.34, 95% CI [0.14, 0.85]" and
 - [Changes in family income and household structure predict higher odds of two or more school moves in elementary school, while family factors are not linked to a recent or single move](family-income-household-changes-predict-cumulative-school-moves.md) — related
 - [Family income is the strongest positive predictor of good academic performance among Haor secondary students](family-income-strongest-predictor-haor-academic-performance.md) — related
 - [Number of teachers is strongly associated with academic performance and absenteeism in Haor schools](teacher-shortage-associated-performance-absenteeism.md) — related
+- [The intervention is associated with lower chronic absenteeism but not with a statistically significant retention difference](synergistic-intervention-absenteeism-retention-vocational.md) — related

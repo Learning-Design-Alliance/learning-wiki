@@ -41,6 +41,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Fuchs 2023 (3): the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` On the RC outcome, the RCT condition × delivery mode interaction was not significant (p = .726), while the RCT condition effect was significant. [→ Fuchs 2023](#fuchs-2023)

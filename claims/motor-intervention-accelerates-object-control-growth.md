@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Capio 2024: groups were assigned but students were analysed as independent · Capio 2024 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` The two-arm randomised trial showed a significant time × intervention interaction for object control skills (p < 0.001). [→ Capio 2024](#capio-2024)

@@ -55,3 +55,4 @@ The editorial summarizes the third paper on post-secondary mathematics argumenta
 - [Prior research indicates argumentative scripts improve argumentation skill development but not participation and interactivity](argumentative-scripts-improve-skills-not-participation.md) — related
 - [Worked examples and argumentative feedback scripts improve argumentative essay quality and domain knowledge](worked-examples-scripting-improve-argumentative-essays.md) — related
 - [Learners with more elaborate internal collaboration scripts contribute more appropriate arguments in CSCL discussions](internal-scripts-guide-collaboration-quality.md) — related
+- [Within-group associations between prior domain knowledge and learning outcomes were more consistently positive in the experimental group](pk-outcome-associations-stronger-in-srl-training-group.md) — related

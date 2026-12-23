@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Khalafi A 2024: the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i3` Nurse anesthesia students taught with a spaced lecture scored significantly higher on learning outcome and retention than those taught with a conventional 90-minute lecture (p < 0.001, eta = 0.576). [→ Khalafi A 2024](#khalafi-a-2024)

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Klein A. J. 2020: no comparison group (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q2 i?` 25 of 25 (100%) intervention-group participants who completed the postsurvey reported they would recommend the curriculum to another trainee and reported learning from it. [→ Klein A. J. 2020](#klein-a-j-2020)

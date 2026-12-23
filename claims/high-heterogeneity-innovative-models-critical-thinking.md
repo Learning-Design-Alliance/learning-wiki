@@ -78,3 +78,4 @@ Heterogeneity test of the 19 coded studies using Q and I² statistics with a 95%
 - [The primary-outcome effect is reliable despite high heterogeneity (I2 = 78%)](self-concept-effect-reliable-despite-heterogeneity.md) — related
 - [Effect sizes show substantial residual heterogeneity across and within studies of dialogue-based CALL](dialogue-based-call-heterogeneity-substantial.md) — related
 - [Most perfectionism–criterion relationships show statistically significant heterogeneity across studies](heterogeneity-perfectionism-effect-sizes.md) — related
+- [Study effects of STEM–PjBL in solar energy education are heterogeneous, with moderate overall I² but high residual heterogeneity](stem-pjbl-solar-studies-heterogeneity.md) — a narrower finding that bears on this claim

@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1`–`r2` · `q2` · `i0`–`i3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Lyu S and Zhang W 2025: groups were assigned but students were analysed as independent · Lyu S and Zhang W 2025 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i3` Open physical games produced significantly higher overall fundamental motor skills than closed games at posttest (η2 = 0.156). [→ Lyu S and Zhang W 2025](#lyu-s-and-zhang-w-2025)
@@ -65,4 +66,4 @@ Posttest group effect on the stability skills subtest (standing on one foot, bal
 - [Neither sports games nor psychomotricity activities differed significantly from control in stability or overall motor competence post-intervention](no-post-group-differences-stability-overall-mc.md) — related
 - [Significant time-by-group interactions emerged for stability, locomotor, manipulative, and overall motor competence in the randomized trial](time-group-interactions-mc-domains.md) — related
 - [Structured sports games produce significantly higher post-intervention manipulative motor competence than psychomotricity activities and control in 5-year-old children](sg-greater-manipulative-mc-post-intervention.md) — related
-- [Open physical games improve children's social emotional skills more than closed physical games, except others' management](open-games-improve-social-emotional-skills.md) — related
+- [Children who played open physical games had higher self-reported social emotional skills than children who played closed physical games, except for others' management](open-games-improve-social-emotional-skills.md) — related

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Marco Bardus 2022: the intervention came bundled with another change (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` The participation grade in the 2018 pilot was higher than in 2019 and 2020 but similar to 2017, and differences across iterations were not statistically significant. [→ Marco Bardus 2022](#marco-bardus-2022)

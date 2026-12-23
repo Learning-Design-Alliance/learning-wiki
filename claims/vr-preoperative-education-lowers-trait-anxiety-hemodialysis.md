@@ -51,3 +51,4 @@ ANCOVA comparison in the same quasi-experiment (n = 30) showed post-test trait a
 - [At follow-up, STAI state anxiety was significantly lower in the VR group than in the control group](vr-group-lower-state-anxiety-at-follow-up.md) — related
 - [Simulation training does not significantly reduce anxiety or stress relative to theoretical instruction alone, though both improved within the simulation group](simulation-no-between-group-anxiety-stress-reduction.md) — related
 - [Surgical preference card training reduces trait anxiety among operating room nursing students compared with usual lecture training](spc-training-reduces-trait-anxiety.md) — related
+- [The experimental group showed significantly lower post-intervention trait anxiety than controls, the largest observed effect (partial η2 = 0.215)](pst-trait-anxiety-largest-effect.md) — related

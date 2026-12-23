@@ -61,3 +61,4 @@ Pretest-posttest control group experiment with 62 tenth-grade students randomly 
 - [Experimental-group students outperformed control-group students on all three quadratic-function conceptual outcomes of the post-test](geogebra-improves-quadratic-conceptual-outcomes.md) — a narrower finding that bears on this claim
 - [GeoGebra-integrated instruction produced significantly higher Grade 9 post-test achievement in quadratic functions than traditional chalk-and-talk instruction](geogebra-instruction-improves-quadratic-achievement.md) — related
 - [Students taught with GeoGebra-integrated instruction reported high motivation and positive perceptions toward learning quadratic functions](geogebra-instruction-raises-quadratic-motivation.md) — related
+- [GeoGebra-supported instruction produced significantly higher geometry achievement scores than conventional instruction, with a small effect](geogebra-instruction-higher-geometry-achievement.md) — related

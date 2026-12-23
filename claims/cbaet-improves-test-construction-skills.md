@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Cognitive behavioral active engagement training significantly improved primary school teachers' test item construction skills relative to a waitlist control at posttest and at both follow-ups"
-description: "Cognitive behavioral active engagement training significantly improved primary school teachers' test item construction skills relative to a waitlist control at posttest and at both follow-ups"
+title: "Cognitive behavioral active engagement training raised primary school teachers' self-reported test item construction skills relative to a waitlist control at posttest and at both follow-ups"
+description: "Cognitive behavioral active engagement training raised primary school teachers' self-reported test item construction skills relative to a waitlist control at posttest and at both follow-ups"
 id: cbaet-improves-test-construction-skills
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-10
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-12-10
 sources:
   - id: ede-mo-2021
     resource: "https://doi.org/10.1097/MD.0000000000026876"
@@ -37,16 +36,16 @@ sources:
     rigour: 2
 ---
 
-# Cognitive behavioral active engagement training significantly improved primary school teachers' test item construction skills relative to a waitlist control at posttest and at both follow-ups
+# Cognitive behavioral active engagement training raised primary school teachers' self-reported test item construction skills relative to a waitlist control at posttest and at both follow-ups
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2021 · checked against its sources 2026-12-10 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` At posttest, CBAET participants scored significantly higher on test construction skills than waitlist controls, with ηp2 = 0.323. [→ Ede MO 2021](#ede-mo-2021)
-`q3 i3` The effect persisted at first follow-up, with ηp2 = 0.377. [→ Ede MO 2021 (2)](#ede-mo-2021-2)
-`q3 i3` The effect persisted and grew at second follow-up, with ηp2 = 0.417. [→ Ede MO 2021 (3)](#ede-mo-2021-3)
+`q3 i3` At posttest, CBAET participants scored significantly higher on test construction skills than waitlist controls, with ηp2 = 0.323 (self-reported). [→ Ede MO 2021](#ede-mo-2021)
+`q3 i3` The effect persisted at first follow-up, with ηp2 = 0.377 (self-reported). [→ Ede MO 2021 (2)](#ede-mo-2021-2)
+`q3 i3` The effect persisted and grew at second follow-up, with ηp2 = 0.417 (self-reported). [→ Ede MO 2021 (3)](#ede-mo-2021-3)
 
 ## Evidence
 
@@ -84,4 +83,4 @@ Second follow-up ANCOVA showed the effect remained significant and larger than a
 
 
 ## Related Claims
-- [Years of practice significantly moderated teachers' test construction skill scores after CBAET, with teachers of 16 or more years scoring highest](years-of-practice-moderates-cbaet-gains.md) — related
+- [Teachers' self-reported test construction skill scores differed significantly by years of practice, highest among teachers with 16 or more years; whether experience changes the effect of CBAET was not tested](years-of-practice-moderates-cbaet-gains.md) — related

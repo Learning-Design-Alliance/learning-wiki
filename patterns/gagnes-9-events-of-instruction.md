@@ -130,11 +130,13 @@ This pattern is scoped to a bounded lesson on a structured target. Open inquiry,
 - [Merrill's First Principles of Instruction](4cid-four-component-instructional-design.md)
 
 ## Examples
+
 - A short online lesson that activates prior knowledge, teaches a new concept, and checks application with feedback.
 - Instructor-led technical training that sequences demonstration, practice, feedback, and transfer tasks.
 - [Dual CTML-CLT framework with Gagné's Nine Events guiding segmented-interactive video design](../designs/ctml-clt-gagne-framework-segmented-video.md)
 - [Gagne's nine-step model of instructional design applied to teaching procedural skills](../designs/gagne-nine-events-procedural-skills-teaching.md)
 - [Gagné's nine events of instruction as a design framework for interactive educational videos](../designs/gagnes-nine-events-video-design-framework.md)
+- [Deliver a six-week clinical pedagogical module in phases structured by Gagné's Nine Events of Instruction with summative practical assessment](../strategies/gagne-nine-events-six-week-clinical-module-strategy.md)
 
 ## Key Sources
 - Gagne, R. M. (1985). *The conditions of learning* (4th ed.). Holt, Rinehart and Winston.

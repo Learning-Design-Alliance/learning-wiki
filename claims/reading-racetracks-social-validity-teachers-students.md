@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Anne Barwasser 2022: no comparison group · Anne Barwasser 2022 (2): no comparison group (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` Six teachers rated the intervention positively across acceptance, understanding and feasibility on a 6-point Likert scale; no effect size is reported. [→ Anne Barwasser 2022](#anne-barwasser-2022)

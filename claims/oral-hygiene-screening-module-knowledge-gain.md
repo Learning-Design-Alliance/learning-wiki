@@ -49,3 +49,4 @@ Within-group t-test comparison for the oral hygiene screening module (Table 1): 
 - [Clinical knowledge scores across all training modules rose from pre-test to post-test after the interprofessional clinical skills boot camp, in one uncontrolled pre-post study, with a moderate effect size (Cohen's d = .77)](boot-camp-across-module-knowledge-gain.md) — a broader claim this one bears on
 - [Oral Hygiene Education showed a smaller but significant OSCE gain (p = .041, r = −0.386), attributed by the authors to a ceiling effect from high baseline scores](oral-hygiene-station-ceiling-effect.md) — related
 - [Escape room-based teaching produces significant knowledge gain (Cohen's d = 1.29) among undergraduate medical students on a pre-post assessment](escape-room-knowledge-gain-medical.md) — related
+- [Children's scores improved significantly in the Oral Hygiene Battle game but not in Little Monster Adventure](oral-hygiene-game-score-gains.md) — related

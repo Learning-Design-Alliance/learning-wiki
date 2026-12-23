@@ -36,7 +36,7 @@ sources:
 # Validity, Reliability, and Bias in Classroom Assessment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 574 claims (322 for, 222 mixed, 30 against) · 431 studies (134 associational, 104 design, 78 causal, 55 review, 37 theoretical, 17 quant-synthesis, 6 qualitative), `q1`–`q4` · 44 of 431 report an effect size · 562 claims rest on one study
+> **Evidence** · 575 claims (323 for, 222 mixed, 30 against) · 432 studies (134 associational, 104 design, 79 causal, 55 review, 37 theoretical, 17 quant-synthesis, 6 qualitative), `q1`–`q4` · 44 of 432 report an effect size · 563 claims rest on one study
 
 ## Conditional relationship
 
@@ -418,6 +418,7 @@ Claims linked to this page that do not bear on its relationship, a step or a sit
 - [Physical examination and procedural skills could not be adequately assessed virtually, a fundamental validity threat identified across all included studies](../claims/covid19-physical-exam-unassessable-virtually.md) [+W] — attached 2026-12-17 from McGrath Harry et al. (2026), which proposed "Validate pandemic-adapted assessments psychometrically before permanent adoption and retain in-person assessment of physical examination skills".
 - [VR simulator assessment scores significantly predict real-life training transfer performance in marine engineering (R2 adj = 0.436)](../claims/vr-assessment-predicts-real-life-transfer.md) [+W] — attached 2026-12-22 from Simen Hjellvik (2024), which proposed "Use VR simulator assessment as a concurrent-validity predictor of real-life competency before operating actual equipment"; tests this page's relationship.
 - [HMD VR and 3D desktop VR assessments show no significant difference in concurrent validity for predicting training transfer](../claims/hmd-vs-desktop-vr-transfer-validity-null.md) [~W] — attached 2026-12-22 from Simen Hjellvik (2024), which proposed "Use VR simulator assessment as a concurrent-validity predictor of real-life competency before operating actual equipment".
+- [Teacher ratings of student disruptions are strongly affected by the student group taught, whereas teacher self-ratings of their own instructional behaviors are less affected](../claims/student-group-effects-disruption-versus-self-ratings.md) [+W] — attached 2026-12-23 from Jung et al. (2026), which proposed "Match teaching-quality assessment scales to the intended conceptualization and combine multiple rating perspectives"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

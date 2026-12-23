@@ -26,7 +26,7 @@ The SECS is a higher-education assessment instrument developed by Capella-Peris 
 ### Claims
 - [Significant social entrepreneurship competency gains from pre-test to post-test in both intervention groups of PETE students, in a pre-post study without a comparison group](../claims/sl-sec-significant-prepost-gains-both-groups.md) [+M]
 - [SEC categories and features correlated positively and significantly, with all three category correlations and 92 of 136 feature correlations significant](../claims/sec-category-feature-positive-correlations.md) [~M]
-- [In one uncontrolled one-group pre-test/post-test study, pre-service teachers' social entrepreneurship competence overall and in all three feature categories was significantly higher at post-test than at pre-test after a physical education service-learning programme](../claims/sl-programme-improves-sec-pst.md) [+M]
+- [In one uncontrolled one-group pre-test/post-test study, pre-service teachers' self-reported social entrepreneurship competence, overall and in all three feature categories, was significantly higher after a physical education service-learning programme](../claims/sl-programme-improves-sec-pst.md) [+M]
 
 ## Related Products and Programmes
 -

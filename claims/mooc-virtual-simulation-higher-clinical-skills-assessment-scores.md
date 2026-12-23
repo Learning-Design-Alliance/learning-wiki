@@ -62,3 +62,4 @@ Quasi-experimental comparison of blended (n = 60) vs. traditional (n = 79) group
 - [CoI-based blended learning improved skill performance and management efficiency subscores of practical ability more than face-to-face teaching](coi-blended-learning-skill-performance-efficiency.md) — related
 - [Blended learning students achieved higher final statistics scores than on-site students, with a medium effect size (d = 0.43)](blended-higher-final-statistics-score.md) — related
 - [Blended BOPPPS–SPOC training produced significantly shorter operation time than traditional teaching in simulated skills assessment](blended-boppps-spoc-shorter-operation-time.md) — related
+- [Blended learning produced no significant difference in practical skills scores or teaching satisfaction versus traditional teaching](blended-learning-no-difference-practical-skills-satisfaction.md) — reports the opposite

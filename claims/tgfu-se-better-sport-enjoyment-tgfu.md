@@ -30,6 +30,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2023 · checked against its sources 2026-12-11 (automated, 2 of 2 entries) · not reviewed by a person
+> **Design limits** · Pan Y-H 2023: groups were assigned but students were analysed as independent · Pan Y-H 2023 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i2` TGfU-SE students reported higher sport enjoyment than TGfU students on achievement – intrinsic (η² = 0.05), non-achievement – intrinsic (η² = 0.06) and non-achievement – extrinsic (η² = 0.07). [→ Pan Y-H 2023](#pan-y-h-2023)

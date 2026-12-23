@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2023 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Flores-Chacón 2023: the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` The Wilcoxon hypothesis test at α = 0.05 yielded P = 0.000, so the article accepted H1 that the architecture of digital technologies improves teacher training in the SVA-Moodle of Unasam. [→ Flores-Chacón 2023](#flores-chacon-2023)

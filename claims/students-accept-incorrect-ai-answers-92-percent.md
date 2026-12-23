@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2024 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Gökhan Akçapınar 2024: no comparison group (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q3 i?` Of 36 students who received an incorrect AI answer, 33 (92%) answered incorrectly; 22 (61%) pasted the AI's response directly, and only 3 (8%) ignored it and answered correctly. [→ Gökhan Akçapınar 2024](#gokhan-akcapnar-2024)

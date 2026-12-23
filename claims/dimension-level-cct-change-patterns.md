@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Silva 2022: groups were assigned but students were analysed as independent · Silva 2022 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` The CL-only class had statistically significant higher post-test medians in analysis-a, synthesis, creativity-fluency, creativity-flexibility and creativity-originality. [→ Silva 2022](#silva-2022)

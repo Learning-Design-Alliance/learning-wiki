@@ -53,3 +53,4 @@ Between-group comparison in the same randomized experiment: summed pre-post diff
 - [Learning outcomes and usability did not differ between supervised in-person and remote take-home study modalities](scratch-quantum-modalities-no-difference.md) — related
 - [University students learn equally well from a desktop virtual reality science simulation completed at home as from the same simulation completed in a supervised classroom](simulation-learning-equivalent-home-classroom.md) — related
 - [Embodied pedagogical agents improve students' post-test performance in a 3D virtual world (GroupB 8.090 vs GroupA 6.750, p = 0.000)](embodied-agents-improve-virtual-world-post-test-performance.md) — related
+- [University students hold highly positive attitudes toward VR learning objects in both immersive and desktop modalities, with no significant difference](positive-attitudes-vr-both-modalities-no-difference.md) — related

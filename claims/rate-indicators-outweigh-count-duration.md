@@ -49,3 +49,4 @@ Observation from the indicator-weight analysis in Section 6.2; the authors sugge
 - [Fixation rate, saccade rate, and Chinese entrance exam score contributed most (>0.1) to the prediction model, while the blink family contributed least (<0.03)](indicator-weights-rate-indicators-highest.md) — a narrower finding that bears on this claim
 - [The MTJL eye-tracking model predicts online learners' reading ability with an average error of 4.91 out of 100 when randomly run 100 times](mtjl-predicts-reading-ability-error-4-91.md) — related
 - [Fixation parameters correlate with correctness-based task difficulty whereas blink parameters do not](fixation-not-blink-parameters-track-correctness-difficulty.md) — related
+- [Hard-to-read format elevates fixation count relative to control, but E2R differences are not significant](hard-to-read-elevates-fixation-count-not-e2r.md) — related

@@ -41,6 +41,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Al-Abdullatif AM 2023: the intervention came bundled with another change · Al-Abdullatif AM 2023 (2): the intervention came bundled with another change · Al-Abdullatif AM 2023 (3): the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Postgraduate students in the Bashayer experimental group reported higher cognitive learning strategy practice (M = 4.11) than the control group (M = 3.33) on the MSLQ post-test. [→ Al-Abdullatif AM 2023](#al-abdullatif-am-2023)

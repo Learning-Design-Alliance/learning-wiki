@@ -53,3 +53,5 @@ Primary-outcome analysis in a prospective, single-center randomized study of 89 
 - [The combined Peyton's four-step and flipped classroom intervention produced higher clinical case analysis scores than traditional teaching](peyton-flipped-higher-case-analysis-scores.md) — related
 - [Residents taught with Peyton's four-step approach plus flipped classroom and CBL scored higher on ultrasound skills assessment than residents taught with traditional methods](peyton-flipped-higher-skill-assessment-ultrasound.md) — related
 - [Residents in the modified Peyton group report higher teaching satisfaction across all surveyed dimensions](modified-peyton-higher-satisfaction.md) — related
+- [Median OSCE total scores did not differ between multimodal-training and conventional-training residents](osce-median-scores-no-difference.md) — related
+- [Self-rated CVC competence increased across all 8 domains after technology-enhanced multimodal training (within-resident, uncontrolled)](self-rated-cvc-competence-increased-multimodal-training.md) — related

@@ -24,6 +24,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2022 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Crespí P 2022: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` After a course using POL, first-year UFV students' total self-perceived transversal competence score increased significantly, with a large effect size (d = 0.98). [→ Crespí P 2022](#crespi-p-2022)
@@ -51,5 +52,5 @@ Single-group pre-test/post-test quasi-experiment with 309 first-year UFV student
 - [The flipped classroom methodology had a significant impact on the competence levels of the students, particularly competences linked to formal aspects, research and organisation](flipped-classroom-competence-development-gains-seville.md) — related
 - [Participation in a NextGenU/flipped classroom public health course was followed by a statistically significant increase in students' self-perceived EOH knowledge for every competency](flipped-nextgenu-self-perceived-knowledge-increase.md) — related
 - [First-year engineering students reported self-perceived entrepreneurial mindset skill growth across all three 3C areas after an open-ended socio-technical design challenge](fye-sociotechnical-challenge-em-growth-all-3c.md) — related
-- [A year of curricular individual mentoring significantly improved first-year students' intrapersonal competences from pre-test to post-test](ufv-mentoring-improved-intrapersonal-competences-prepost.md) — related
+- [First-year students' self-reported intrapersonal competences rose significantly from pre-test to post-test over a year of curricular individual mentoring](ufv-mentoring-improved-intrapersonal-competences-prepost.md) — related
 - [Program participants differ significantly in entrepreneurial mindset and business competences, but not in entrepreneurship's relationship with the labor market](cesq-anova-mindset-skills-significant-labor-market-not.md) — related

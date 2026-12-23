@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1` · `q2` · `i2` medium
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Hu T 2023: groups were assigned but students were analysed as independent · Hu T 2023 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i2` The between-group effect for self-regulated learning ability was also significant (partial η2 = 0.074). [→ Hu T 2023](#hu-t-2023)

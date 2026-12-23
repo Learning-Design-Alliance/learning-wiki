@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Gabriella Ferrara 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Gabriella Ferrara 2026 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i3` Third-grade EG scored higher than CG at post-test (Cohen's d = 1.680). [→ Gabriella Ferrara 2026](#gabriella-ferrara-2026)

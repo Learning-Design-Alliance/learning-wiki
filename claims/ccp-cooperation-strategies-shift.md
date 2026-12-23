@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2024 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Xinya Lin 2024: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Post-test scores for general and prosocial strategies were significantly higher than pre-test scores in the experimental group, and mandatory strategy scores significantly decreased; in the control group only mandatory strategies declined significantly. [→ Xinya Lin 2024](#xinya-lin-2024)

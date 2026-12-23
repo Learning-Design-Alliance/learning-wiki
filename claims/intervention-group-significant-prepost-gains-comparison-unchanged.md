@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2024 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Lin 2024: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Paired t-tests showed significant baseline-to-follow-up improvements in the intervention group for conceptual media literacy, critical media literacy, and persuasion resistance efficacy, with no significant changes in the comparison group. [→ Lin 2024](#lin-2024)

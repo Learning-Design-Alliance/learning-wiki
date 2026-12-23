@@ -49,3 +49,4 @@ In this pilot study of 40 trainees, pre- vs post-training comparisons on a stand
 - [After MR simulator training, the number of puncture attempts decreased from 3.10 ± 2.09 to 1.68 ± 0.94 (p = 0.0001).](mr-training-reduced-puncture-attempts.md) — related
 - [After MR simulator training, operation time decreased from 4.08 ± 1.96 min to 2.07 ± 0.92 min (p = 0.0001).](mr-training-reduced-operation-time.md) — related
 - [ICU nurses trained with ultrasound simulation achieve significantly higher practical operation scores than nurses taught traditionally](simulation-training-higher-practical-scores-icu-nurses.md) — related
+- [In a pilot RCT of medical interns, MR-glass-assisted mannequin training produced a higher baseline-adjusted total lumbar puncture skill score than mannequin-only training](mr-assisted-mannequin-training-higher-total-lp-score.md) — related

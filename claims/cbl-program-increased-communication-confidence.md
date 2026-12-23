@@ -45,7 +45,7 @@ In the nonequivalent control group pretest–posttest study, the "average score 
 
 
 ## Related Claims
-- [Case-based small-group emergency education increased care workers' emergency knowledge more than lecture-based education](cbl-program-increased-emergency-knowledge.md) — related
+- [Care workers given case-based small-group emergency education with simulator practice rated their emergency knowledge higher than those given lecture-based education](cbl-program-increased-emergency-knowledge.md) — related
 - [Case-based small-group emergency education increased care workers' self-efficacy in coping with emergencies more than lecture-based education](cbl-program-increased-coping-self-efficacy.md) — related
 - [Case-based small-group emergency education with practical training increased care workers' emergency performance more than lecture-based education](cbl-program-increased-emergency-performance.md) — related
-- [Case-based small-group emergency education increased care workers' emergency coping ability, including its basic life support and general first aid subscales](cbl-program-increased-emergency-coping-ability.md) — related
+- [Care workers given case-based small-group emergency education with simulator practice rated their emergency coping ability higher than controls, including its basic life support and general first aid subscales](cbl-program-increased-emergency-coping-ability.md) — related

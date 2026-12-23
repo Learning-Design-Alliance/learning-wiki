@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Cong Li 2022: the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Professional, legal and ethical practice, clinical nursing, leadership and nursing management, and specialty development all significantly improved after the personalized teaching strategies. [→ Cong Li 2022](#cong-li-2022)

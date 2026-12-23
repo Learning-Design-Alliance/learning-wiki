@@ -49,3 +49,4 @@ Maintenance phase of the single-case study: probes without instruction at schedu
 - [Ali showed a gradual accelerating trend to mastery (80% by Session 26) with slower initial response than the other participants](ali-gradual-trend-to-mastery-genai-instruction.md) — related
 - [GenAI-based visual instruction improved reading comprehension performance of all three Saudi students with dyslexia in a multiple-probe single-case design](genai-visual-instruction-improves-dyslexia-reading-comprehension.md) — a broader claim this one bears on
 - [Students' baseline performance of target behaviors was low (0% to 20%) and rose to 100%, maintained by Andy, Jane, and Joan during the maintenance condition](baseline-low-performance-maintained-100-percent.md) — related
+- [Acquired earthquake safety responding was maintained at 2-, 4-, and 8-week follow-up probes, with one score of 4 at 4 weeks](earthquake-skill-maintenance-8-weeks-asd.md) — related

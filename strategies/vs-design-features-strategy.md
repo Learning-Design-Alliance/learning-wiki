@@ -61,6 +61,7 @@ The article's discussion derives design recommendations from its subgroup and li
 - [Extend simulation-enhanced PBL with digital virtual simulation, 3D-printed skeletal models and intelligent assessment systems](digital-3d-printing-intelligent-orthopedic-simulation-strategy.md)
 - [Next step: add interaction with the trained tool inside the virtual environment and link it to the ongoing story](add-in-vr-tool-interaction-to-story-training.md)
 - [Use commercial off-the-shelf VR as a complementary practice device for safety-critical control training, prioritizing interaction design for complex controls over adding vibrotactile feedback](vr-complementary-practice-safety-critical-controls.md)
+- [Support novice users in VR heritage learning with clear structure, simple interaction patterns, and age-appropriate guidance](novice-vr-support-clear-structure-strategy.md)
 
 ## Examples
 -

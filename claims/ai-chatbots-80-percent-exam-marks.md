@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person · recheck by 2027: tool and model accuracy changes quickly
+> **Design limits** · Govender 2024: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Across 126 AI-generated responses to 42 exam questions, chatbots were awarded 178 of 222 possible marks (80.0%). [→ Govender 2024](#govender-2024)

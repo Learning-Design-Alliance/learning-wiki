@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Sottilare 2023: the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` Implementation of CICO produced medium-to-large Tau-U effect sizes for academic engagement (0.65, 0.58, 0.76) across the three students. [→ Sottilare 2023](#sottilare-2023)

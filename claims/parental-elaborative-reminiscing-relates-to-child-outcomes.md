@@ -52,3 +52,4 @@ A review that describes itself as "a systematic review of evidence" (no search s
 - [Intervention studies suggest elaborative style during reminiscing plays a causal role in children's language, narrative and theory-of-mind development](elaborative-reminiscing-interventions-causal-role.md) — related
 - Utterance-level micro-coding of reminiscing reveals outcome relationships that global coding may obscure, varying by participant gender and event type — related
 - [Elaborative reminiscing delivered by non-parents benefits children, with strongest effects for low-SES and lower-ability children](non-parent-elaborative-reminiscing-low-ses-benefits.md) — related
+- [Increases in parental metacognitive talk during play transfer to parent–child reminiscence conversations](metacognitive-talk-transfer-to-reminiscence.md) — related

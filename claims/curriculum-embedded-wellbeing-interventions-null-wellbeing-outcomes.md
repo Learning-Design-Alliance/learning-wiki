@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Rebecca Upsher 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` In random effects meta-analyses, intervention groups did not significantly improve mental wellbeing (SMD = 0.10), loneliness (SMD = −0.10), self-compassion (SMD = 0.20) or burnout (SMD = −0.10) compared with control groups. [→ Rebecca Upsher 2022](#rebecca-upsher-2022)

@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1`–`r2` · `q2` · `i0` negligible
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Albaloul O 2024: groups were assigned but students were analysed as independent · Albaloul O 2024 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i0` Mixed ANOVAs found no three-way interaction for interest-enjoyment (η = 0.008) or perceived competence (η = 0.001). [→ Albaloul O 2024](#albaloul-o-2024)

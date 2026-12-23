@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Mullender-Wijnsma et al. 2015: no comparison group (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q2 i?` On average children exercised at moderate-to-vigorous intensity during 60% of F&V lesson time, about 14 minutes of an average 23-minute lesson. [→ Mullender-Wijnsma et al. 2015](#mullender-wijnsma-et-al-2015)

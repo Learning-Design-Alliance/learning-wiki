@@ -50,3 +50,4 @@ Exploratory IPTW (using age, sex and education covariates) and bootstrap resampl
 - [All 4 principal between-group comparisons remain statistically significant after exploratory Holm correction, and bootstrap confidence intervals are consistent with conventional estimates](spoc-blended-package-sensitivity-analyses-robust.md) — related
 - [Under time-varying treatment-confounder feedback, outcome regression is biased while IPTW yields unbiased estimates](iptw-unbiased-under-treatment-confounder-feedback.md) — related
 - [Clinical theory scores did not differ significantly between CBL-SS and conventional teaching groups after FDR correction](cbl-ss-clinical-theory-no-difference.md) — related
+- [Class-aware sensitivity analyses yielded estimates of 5.32–6.42 skips and leave-one-class-out estimates of 5.87–6.92 skips, all directionally consistent with the primary estimate](sensitivity-analyses-directionally-consistent.md) — related

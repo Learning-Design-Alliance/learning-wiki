@@ -70,3 +70,4 @@ SSQ administered pre-training and after each scenario. The Expert group's increa
 - [The VR training dose was under 60 cumulative minutes across two sessions, with no reported cybersickness](vr-training-dose-under-60-minutes.md) — related
 - [Physical symptoms such as dizziness and nausea are common during VR MCI training and can degrade training quality for some users](vr-mci-training-physical-symptoms.md) — related
 - [Expert firefighters made more errors than novices during the VR scenarios, an unexpected and non-significant difference the authors link to the tutoring system's proximity warnings](vr-error-rate-expert-higher-unexpected.md) — related
+- [Cybersickness was common but mostly mild after VR training, with different estimates from a global question versus the SSQ](vr-training-cybersickness-common-mild.md) — related

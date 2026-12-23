@@ -41,6 +41,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Shahsavar Z 2024: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Shahsavar Z 2024 (2): the intervention came bundled with another change · Shahsavar Z 2024 (3): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` ANCOVA on post-test component scores showed the experimental group outperformed the control group in all writing components except language use, where the difference was insignificant (p > 0.05). [→ Shahsavar Z 2024](#shahsavar-z-2024)

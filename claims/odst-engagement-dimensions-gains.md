@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Weiwei Wang 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Weiwei Wang 2026 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i?` A one-way MANCOVA on the four posttest outcomes showed a significant multivariate Group effect favoring ODST; no effect size was printed for the omnibus test. [→ Weiwei Wang 2026](#weiwei-wang-2026)
@@ -70,3 +71,4 @@ Follow-up ANCOVAs on the three engagement subscales, each with its pretest as co
 - [PBL produces significantly higher overall student engagement than CTM across the four engagement dimensions in EFL speaking classes](pbl-significant-overall-engagement-manova.md) — related
 - [Interviewed ODST students attributed improved comprehension and persistence to multimodal scaffolds and narrative features, while control students described audio-only tasks as fast, monotonous, and discouraging](odst-interview-perception-themes.md) — related
 - [Within the ODST group, gains in listening comprehension were positively associated with increases in overall engagement (r = .47)](odst-listening-engagement-gain-correlation.md) — related
+- [The experimental group showed significant group effects on emotional, behavioral, and cognitive learning engagement](ai-simulation-higher-learning-engagement.md) — a broader claim this one bears on

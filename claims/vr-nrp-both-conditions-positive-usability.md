@@ -51,3 +51,4 @@ Questionnaire measures of ease of use and simulator sickness in the N=30 crossov
 - [VR simulation users reported higher self-confidence in specific NRP skills: proper mask placement and newborn response evaluation](vr-nrp-higher-confidence-nrp-skills.md) — related
 - [The VR simulation produced a significantly increased feeling of presence compared with 360-degree NRP video](vr-nrp-higher-presence-than-360-video.md) — related
 - [360° videos and conventional videos show no significant difference in perceived ease of use as visual training support](360-video-conventional-video-no-ease-of-use-difference.md) — related
+- [Perceived presence does not differ significantly between 360° video viewed on computers and 360° video viewed with VR glasses](presence-no-difference-computer-vs-vr-glasses.md) — related

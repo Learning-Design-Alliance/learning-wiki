@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person · recheck by 2027: tool and model accuracy changes quickly
+> **Design limits** · Aysegul Erten Taysi 2024: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Free-text comments fell into four themes: transition to clinical practice, self-confidence, anxiety, and perceptions of educator supervision. [→ Aysegul Erten Taysi 2024](#aysegul-erten-taysi-2024)

@@ -51,3 +51,4 @@ Post hoc pairwise comparisons from the one-way MANOVA compared the two technolog
 - [One-way MANOVA showed a statistically significant difference among the three instruction groups on the combined dependent variables (Wilk's lambda = 0.081)](call-mall-ftf-manova-omnibus-psychological-outcomes.md) — related
 - [CALL- and MALL-based instruction yielded significantly higher posttest self-efficacy than face-to-face instruction](call-mall-higher-self-efficacy-than-ftf.md) — related
 - [CALL- and MALL-based instruction yielded significantly higher posttest motivation than face-to-face instruction](call-mall-outperformed-ftf-motivation.md) — related
+- [Self-directed GenAI use does not significantly differ from traditional instruction on posttest Teaching Self-efficacy](self-directed-genai-no-efficacy-gain.md) — related

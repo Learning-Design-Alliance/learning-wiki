@@ -208,7 +208,7 @@ The sector, role or setting a scenario must be placed in before a learner recogn
 - [Students experienced SLI-based experiments as making chemistry more relevant by connecting classroom theory to daily-life contexts.](../claims/sli-experiments-made-chemistry-relevant.md) [+M] — measured as an outcome of the instruction studied
 - [Generic-domain AI tasks broaden divergent thinking while domain-specific tasks scaffold expertise but constrain creative exploration](../claims/domain-genericity-divergent-thinking-scaffolding.md) [~M] — an instructional effect differs with it
 - [Learning-curve literature suggests a certain number of repetitions is required for proficiency, favouring trainees with a workplace to themselves](../claims/learning-curve-repetitions-favour-solo-workplace.md) [+W] — learners who differ on it differ in outcomes
-- [ANCOVA controlling for pretest and age shows service-learning has a modest, domain-specific effect on Civic Action and Interpersonal Skills](../claims/sl-ancova-modest-domain-specific-effect.md) [+W] — an instructional effect differs with it
+- [ANCOVA controlling for pretest and age shows a modest, domain-specific advantage for service-learning on self-reported Civic Action and Interpersonal Skills](../claims/sl-ancova-modest-domain-specific-effect.md) [+W] — an instructional effect differs with it
 - [The control group showed negative normalized gains on some course-relevance items (Q14: -9.1%; Q17: -36.4%), suggesting traditional breadboard labs may not convey the course's broader significance](../claims/control-group-negative-normalized-gains.md) [~W] — measured as an outcome of the instruction studied
 
 ## The evidence by question

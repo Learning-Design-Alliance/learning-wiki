@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A 14-week technology-enhanced educational model significantly improved digital competence across all dimensions (η2 = 0.46) among Kazakhstani master's students, with the strongest development in content creation and problem-solving"
-description: "A 14-week technology-enhanced educational model significantly improved digital competence across all dimensions (η2 = 0.46) among Kazakhstani master's students, with the strongest development in content creation and p..."
+title: "Kazakhstani master's students' self-reported digital competence rose across all dimensions (η2 = 0.46) after a 14-week technology-enhanced educational model, most in content creation and problem-solving"
+description: "Kazakhstani master's students' self-reported digital competence rose across all dimensions (η2 = 0.46) after a 14-week technology-enhanced educational model, most in content creation and problem-solving"
 id: quasi-experimental-dc-gains-eta2-046
 status: review
 generated:
@@ -18,14 +18,14 @@ sources:
     rigour: 2
 ---
 
-# A 14-week technology-enhanced educational model significantly improved digital competence across all dimensions (η2 = 0.46) among Kazakhstani master's students, with the strongest development in content creation and problem-solving
+# Kazakhstani master's students' self-reported digital competence rose across all dimensions (η2 = 0.46) after a 14-week technology-enhanced educational model, most in content creation and problem-solving
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i3` Experimental-group master's students showed significant improvements in digital competence across all dimensions (η2 = 0.46), with particularly strong development in content creation and problem-solving competencies. [→ Bakirova Z 2026](#bakirova-z-2026)
+`q2 i3` Experimental-group master's students showed significant improvements in digital competence across all dimensions (η2 = 0.46), with particularly strong development in content creation and problem-solving competencies (self-reported). [→ Bakirova Z 2026](#bakirova-z-2026)
 
 ## Evidence
 
@@ -44,8 +44,9 @@ Quasi-experimental pre/post study with 236 master's students (118 experimental, 
 
 ## Related Claims
 - [Communication and collaboration, content creation, and security improved more in the experimental group, while the control group excelled in information and data management and problem-solving](area-specific-competence-gains-instagram-vs-control.md) — reports the opposite
-- [Gamified virtual dance favors information literacy, digital content creation and problem resolution posttest, but not communication or digital security](gamified-dance-digital-competence-dimensions-mixed-effects.md) — related
+- [Posttest self-ratings favored a gamified virtual dance group on information literacy, digital content creation and problem resolution, but not communication or digital security](gamified-dance-digital-competence-dimensions-mixed-effects.md) — related
 - [University students who created digital stories with generative-AI help rated their own collaborative problem-solving skills higher than students who created digital stories with traditional digital tools](gai-assisted-dst-improves-cps-skills.md) — related
-- [Collaborating with generative AI in a digital content contest enhanced university students’ creative problem-solving more than creating content with conventional digital tools](genai-collaboration-enhances-creative-problem-solving.md) — related
+- [University students who collaborated with generative AI in a digital content contest reported stronger creative problem-solving than those who created content with conventional digital tools](genai-collaboration-enhances-creative-problem-solving.md) — related
 - [Undergraduates using integrated collaborative digital tasks developed greater overall digital competence than a conventional-instruction control group in ecophysiology](integrated-digital-tasks-greater-digital-competence.md) — related
 - [The strongest digital-competence effects appeared in students' ability to independently and purposefully use digital tools within collaborative scientific inquiry](strongest-effects-independent-purposeful-digital-tool-use.md) — related
+- [Across all four assessed competency domains, the experimental group showed substantial pre-to-post gains relative to the control condition](digital-age-module-gains-across-four-domains.md) — related

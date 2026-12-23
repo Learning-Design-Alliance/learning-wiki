@@ -90,3 +90,4 @@ The article reports, citing Garbayo et al. (2023), a replication in high-fidelit
 - [Most first-semester medical students misjudge their oral anatomy exam performance: 35.5% overestimate, 46.0% underestimate, and only 18.5% assess themselves accurately](self-assessment-accuracy-distribution-first-semester.md) — related
 - [Among nursing students, 30 of 39 scored themselves lower than faculty on clinical competence in an OSCE evaluation](students-underestimate-competence-versus-faculty-osce.md) — reports the opposite
 - [Nurses were poorly calibrated, with both student and experienced nurses overconfident in clinical judgements during high-fidelity simulation](nurses-overconfident-poor-calibration.md) — related
+- [A confidence–competence mismatch was observed after VR training, with perceived abilities exceeding objective performance in some domains](vr-bess-confidence-competence-mismatch.md) — related

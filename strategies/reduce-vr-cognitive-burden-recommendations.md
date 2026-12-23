@@ -55,6 +55,7 @@ Based on the finding that VR referencing increased cognitive processing demands,
 - [Integrate radiological data into VR/AR for preoperative planning and intraoperative guidance, and extend VR/AR-supported anatomical knowledge to telemedicine](vr-ar-preoperative-intraoperative-telemedicine-integration.md)
 - [Conduct more research on augmented and virtual reality for anatomy learning before drawing overall conclusions about those techniques](more-research-augmented-virtual-reality-anatomy.md)
 - [Evaluate educational-technology adjuncts cautiously with longitudinal designs, matched teaching exposure, and validated outcomes before assuming visualization improves learning](cautious-evaluation-of-visualization-adjuncts.md)
+- [Deploy VR as an open educational resource for physiology sessions where visualization of internal systems matters](vr-open-resource-physiology-implementation-strategy.md)
 
 ## Examples
 -

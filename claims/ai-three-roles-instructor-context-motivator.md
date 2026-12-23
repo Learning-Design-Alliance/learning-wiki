@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Chen Chen and Yang (Frank) Gong 2025: no comparison group · Chen Chen and Yang (Frank) Gong 2025 (2): no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Interviewees saw the AI-assisted learning tool as playing three main roles: a knowledgeable instructor, a friendly learning context creator, and a passionate learning motivator. [→ Chen Chen and Yang (Frank) Gong 2025](#chen-chen-and-yang-frank-gong-2025)

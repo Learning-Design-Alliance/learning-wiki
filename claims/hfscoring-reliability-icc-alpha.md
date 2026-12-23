@@ -110,3 +110,6 @@ Reliability analysis of simulation scoring reported in Results (Table 3), based 
 - [Validity evidence for pandemic-adapted assessments was strikingly limited, confined to inter-rater reliability in a minority of studies](covid19-validity-evidence-limited.md) — related
 - [Blinded dual-rater scoring of assessments showed excellent inter-rater consistency (ICC = 0.938)](dual-rater-scoring-icc-0938.md) — related
 - [The adapted SPIKES-Based Performance Evaluation Checklist showed a reliability coefficient of 0.82, with positive correlations between the SPIKES subgroups and the measurement tool](spikes-checklist-reliability-alpha-082.md) — related
+- [Assessment instruments for value attitudes and achievement showed acceptable internal consistency and scoring reliability](geogebra-study-assessment-instrument-reliability.md) — related
+- [Graduation-project rubric assessment mapped four dimensions onto key sustainability competencies and achieved excellent interrater reliability (ICC = 0.87), though reviewers could not be blinded to cohort](graduation-rubric-assessment-icc-0-87.md) — a narrower finding that bears on this claim
+- [The administered instruments showed high internal consistency within the sample](nln-instrument-internal-consistency-sample.md) — related

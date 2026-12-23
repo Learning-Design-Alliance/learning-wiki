@@ -52,3 +52,4 @@ Narrative review of six studies of MBIs and emotion regulation with mixed result
 - [MBIs had positive effects on cognitive self-regulation in almost all reviewed studies of young children](mbi-positive-cognitive-regulation.md) — related
 - [Across all RCTs, mindfulness-based interventions significantly improve mindfulness, executive functioning, attention, depression, anxiety/stress and negative behaviours in youth, with small effect sizes](mbis-small-positive-effects-all-rcts-youth.md) — a broader claim this one bears on
 - [MBIs for teachers show most promise for the intermediary effect of emotion regulation, with larger and more frequently significant effects than for other outcomes](mbis-strongest-promise-teacher-emotion-regulation.md) — related
+- [The combined intervention improves teacher-rated emotional regulation in young primary school children](soroban-motor-games-intervention-improves-emotional-regulation.md) — related

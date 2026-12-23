@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · McArthur G 2015 (2): the intervention came bundled with another change (sight word training in the second eight-week block) (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q3 i3` Eight weeks of phonics training had a large significant valid training effect on word reading fluency (d = 0.89). [→ McArthur G 2015](#mcarthur-g-2015)

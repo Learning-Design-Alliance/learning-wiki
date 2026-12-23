@@ -67,3 +67,4 @@ Discussion interpretation: only minor discipline differences were found, so the 
 - [In CBL seminars clinical teachers predominantly pose initial, closed, reasoning questions](cbl-teachers-ask-initial-closed-reasoning-questions.md) — related
 - [A high proportion (median 54%) of teacher questions in CBL seminars receive no student response](cbl-high-student-non-response-54-percent.md) — related
 - [Students tend to ask more questions in seminars without an audience response system than with one](ars-fewer-student-questions.md) — related
+- [No significant posttest differences between internal medicine and surgery residents within the intervention group, an exploratory underpowered comparison](irac-training-exploratory-specialty-subgroup-null.md) — related

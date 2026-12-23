@@ -49,3 +49,4 @@ Descriptive comparison of pre/post standard deviations in the same quasi-experim
 - The treatment did not level out inter-subject differences and made the treatment group more diverse in second conditional performance — related
 - CTBL class became more homogeneous in proficiency while the GI class remained heterogeneous — related
 - [Game-based preparation reduces variability in residents' clinical competency levels before classroom training](game-preparation-reduced-competency-variability.md) — related
+- [Score dispersion decreased from pre-test to post-test among children in one uncontrolled pre-post study, with more homogeneous oral-language performance observed at post-test](oral-language-dispersion-reduction-homogeneity.md) — related

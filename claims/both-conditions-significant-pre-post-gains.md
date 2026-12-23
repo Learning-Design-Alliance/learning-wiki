@@ -48,3 +48,4 @@ Pre-test/post-test comparison in the between-subjects study; both conditions sho
 - [MetaRoundWorm participants achieved significantly higher immediate post-test scores than interactive-slides participants](vr-escape-room-higher-immediate-posttest-than-slides.md) — related
 - [MetaRoundWorm participants maintained significantly higher knowledge-retention scores at one-week follow-up than interactive-slides participants](vr-escape-room-higher-one-week-retention-than-slides.md) — related
 - [Learning time correlated negatively with test performance in the VR condition but positively in the slides condition](learning-time-correlation-opposite-directions-by-modality.md) — related
+- [Interaction with the VR gesture-learning totem produced a statistically significant short-term learning gain in gesture-meaning recognition (r = 0.81)](significant-learning-gain-gesture-meaning-recognition.md) — related

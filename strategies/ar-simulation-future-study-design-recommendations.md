@@ -54,6 +54,9 @@ The authors recommend that future research "should incorporate these metrics to 
 - [Target high-importance, low-preparedness procedures for curricular interventions, with simulation as a promising modality](target-gap-procedures-curricular-interventions-simulation.md)
 - [Improve assembly didactic materials and study the tool in controlled, longitudinal settings](improve-assembly-materials-controlled-longitudinal-followup.md)
 - [Future virtual CME efforts should add longitudinal follow-up, objective practice-change measures, and multilingual, adaptive access features](cme-longitudinal-followup-and-multilingual-access-strategy.md)
+- [Evaluate teaching-method effectiveness with objective outcome measures (pre/post knowledge tests and OSCE assessments), not perception questionnaires alone](objective-outcome-measures-teaching-evaluation-strategy.md)
+- [Evaluate educational interventions for OSCE preparation with broader outcome measures and designs that maximize questionnaire retention](osce-intervention-evaluation-broader-outcomes.md)
+- [Future PPE training research should use randomized designs, validated instruments and objective educational outcomes](randomized-designs-objective-outcomes-for-ivr-research.md)
 
 ## Examples
 -

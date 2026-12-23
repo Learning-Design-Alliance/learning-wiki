@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Uden L 2023: groups were assigned but students were analysed as independent · Uden L 2023 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Malaysian control students showed no statistically significant change in beliefs about physics and learning physics from pre-survey to post-survey. [→ Uden L 2023](#uden-l-2023)

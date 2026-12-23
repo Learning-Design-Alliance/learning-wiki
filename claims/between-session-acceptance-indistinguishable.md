@@ -48,3 +48,4 @@ Between-session comparison of construct scores across the three workshops (n = 3
 ## Related Claims
 - [Data disclosure of any format does not change students' acceptance of data collection by their university](disclosure-no-effect-acceptance.md) — related
 - [Course evaluation scores did not differ significantly across occupational groups](course-evaluation-no-occupational-difference.md) — related
+- [Technology acceptance differed significantly across the six training formats on all three TAM scales, with iVR classroom the only condition significantly different from training-as-usual on every scale after Bonferroni correction](tam-scales-differ-across-formats-ivr-classroom-consistent.md) — related

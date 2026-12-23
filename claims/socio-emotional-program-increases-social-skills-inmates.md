@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A socio-emotional competences program significantly increases social skills in male inmates relative to a waiting-list control group
-description: A socio-emotional competences program significantly increases social skills in male inmates relative to a waiting-list control group
+title: "Male inmates in a socio-emotional competences program reported significantly higher social skills than a waiting-list control group"
+description: "Male inmates in a socio-emotional competences program reported significantly higher social skills than a waiting-list control group"
 id: socio-emotional-program-increases-social-skills-inmates
 status: review
 generated:
@@ -28,15 +28,15 @@ sources:
     rigour: 1
 ---
 
-# A socio-emotional competences program significantly increases social skills in male inmates relative to a waiting-list control group
+# Male inmates in a socio-emotional competences program reported significantly higher social skills than a waiting-list control group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q3` · `i3` large
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` Post-treatment, the experimental group scored significantly higher than the waiting-list control group on the social skills variables, with a large multivariate effect. [→ Granados L 2023](#granados-l-2023)
-`q3 i3` Within the experimental group, pre-to-post gains were statistically significant in all social skills variables, large for four dimensions and medium for two. [→ Granados L 2023 (2)](#granados-l-2023-2)
+`q3 i3` Post-treatment, the experimental group scored significantly higher than the waiting-list control group on the social skills variables, with a large multivariate effect (self-reported). [→ Granados L 2023](#granados-l-2023)
+`q3 i3` Within the experimental group, pre-to-post gains were statistically significant in all social skills variables, large for four dimensions and medium for two (self-reported). [→ Granados L 2023 (2)](#granados-l-2023-2)
 
 ## Evidence
 

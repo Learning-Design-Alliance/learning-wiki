@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1`–`r2` · `q2` · `i3` large
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · van der Kuil MNA 2018: no comparison group · van der Kuil MNA 2018 (2): no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` Objective movement time correlated with enjoyment (mouse r = 0.43; keyboard r = 0.39) and presence (mouse r = 0.41; keyboard r = 0.40). [→ van der Kuil MNA 2018](#van-der-kuil-mna-2018)

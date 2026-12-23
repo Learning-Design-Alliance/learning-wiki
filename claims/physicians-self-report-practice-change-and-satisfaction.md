@@ -41,6 +41,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Burgon T 2021: no comparison group · Burgon T 2021 (2): no comparison group · Burgon T 2021 (3): no comparison group (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` 89% of survey respondents rated the overall quality of the material as good or excellent, and 76% reported that they plan to do something differently in their practice. [→ Burgon T 2021](#burgon-t-2021)

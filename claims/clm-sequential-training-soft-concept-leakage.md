@@ -42,6 +42,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2024**: tool and model accuracy changes quickly
+> **Design limits** · Mahinpei 2021: no comparison group · Mahinpei 2021 (2): no comparison group · Mahinpei 2021 (3): no comparison group (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` Soft concept representations of sequentially trained CLMs encode much more information than the concepts themselves, even when the concepts are irrelevant for the downstream task. [→ Mahinpei 2021](#mahinpei-2021)

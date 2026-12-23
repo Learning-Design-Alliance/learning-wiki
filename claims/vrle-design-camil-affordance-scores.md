@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Wheeler SG 2024: no comparison group · Wheeler SG 2024 (2): no comparison group (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q3 i?` Presence, agency and embodied learning composites fell in the High interval and extraneous cognitive load scores were very low, supporting H5.1. [→ Wheeler SG 2024](#wheeler-sg-2024)

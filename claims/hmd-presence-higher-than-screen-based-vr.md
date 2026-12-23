@@ -58,3 +58,5 @@ Authors' interpretive discussion (type e), not a tested comparison in this study
 - [VR gameplay significantly enhances nursing students' perceived self-location compared with non-VR gameplay](vr-enhances-perceived-self-location-nursing.md) — related
 - [Desktop VR can be more efficient and less uncomfortable than immersive HMD VR, though HMDs enhance perceived control and immersion](dt-vr-greater-efficiency-less-discomfort-than-hmd.md) — reports the opposite
 - [Immersive videos produced a greater sense of presence, but students were significantly more likely to recommend non-immersive videos, found them easier to navigate and access, less overwhelming, and quicker to get accustomed to](presence-usability-perception-tradeoff.md) — related
+- [Viewing 360° news video through VR glasses produces a higher level of presence than viewing the same content in 2D format](vr-glasses-higher-presence-than-2d-video.md) — a narrower finding that bears on this claim
+- [The VR video was rewatched more often than the 2D video before the OSCE, suggesting greater appeal of the immersive format](vr-video-more-rewatches-than-2d.md) — related

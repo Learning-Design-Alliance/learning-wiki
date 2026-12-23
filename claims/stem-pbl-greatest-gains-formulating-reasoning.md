@@ -1,0 +1,47 @@
+---
+type: claim
+title: The greatest posttest improvements under STEM–PBL were in formulating mathematical problems and mathematical reasoning
+description: The greatest posttest improvements under STEM–PBL were in formulating mathematical problems and mathematical reasoning
+id: stem-pbl-greatest-gains-formulating-reasoning
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-23
+evidence_strength: weak
+newest_evidence: 2026
+sources:
+  - id: abylkassymova-a-2026
+    title: Abylkassymova A 2026
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 1
+---
+
+# The greatest posttest improvements under STEM–PBL were in formulating mathematical problems and mathematical reasoning
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r1` · `q2`
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i?` Greatest improvements were observed in students' ability to formulate mathematical problems and engage in mathematical reasoning, with additional gains in identifying geometric objects in real-world contexts, decomposing three-dimensional figures, and interpreting results in practical situations. [→ Abylkassymova A 2026](#abylkassymova-a-2026)
+
+## Evidence
+
+### Abylkassymova A 2026
+
+Abylkassymova A, Zhumabay N and Yeskhozhayeva S (2026) Developing students' mathematical literacy through STEM–PBL: a quasi-experimental study. Front. Educ. 11:1928084. https://doi.org/10.3389/feduc.2026.1928084
+
+`q2 · i?` · `causal · r1`
+
+The article reports that "the greatest improvements were observed in students' ability to formulate mathematical problems and engage in mathematical reasoning"; the same report notes enhanced identification of geometric objects in authentic contexts, decomposition of complex three-dimensional figures, and interpretation of results in practical situations. No effect size is printed for these process-specific gains.
+
+> "The greatest improvements were observed in students' ability to formulate mathematical problems and engage in mathematical reasoning."
+
+## Discussion
+
+
+## Related Claims
+- [Students' formulating difficulties concentrate in transforming real-life situations into mathematical structures, identifying relationships and variables, and constructing representations](formulating-is-hardest-literacy-process.md) — related
+- [The DMG-STEM PBL advantage in perceived inquiry competence appears in planning, experimenting and data collection, and analyzing and concluding, but not in identifying questions, formulating hypotheses, or communicating](dmg-stem-pbl-inquiry-dimension-pattern.md) — related

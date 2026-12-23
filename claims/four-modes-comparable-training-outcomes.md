@@ -52,3 +52,4 @@ Quantitative analysis in a multimethods quasi-experimental longitudinal study co
 - [No significant differences between online and face-to-face students on the written assignment, electronic test, or examination](no-mode-differences-identical-assessments.md) — related
 - [The time × mode interaction did not significantly improve model fit for confidence or knowledge, indicating parallel trajectories across delivery modes](time-mode-interaction-null-supervision-training.md) — related
 - [Online and face-to-face interactive communication education showed no statistically significant group-by-time interaction on communication education outcomes](online-f2f-interaction-null-communication-outcomes.md) — a narrower finding that bears on this claim
+- [Confidence-Satisfaction motivation improved within all groups but did not differ significantly between delivery modes](confidence-satisfaction-no-group-by-time-difference.md) — related

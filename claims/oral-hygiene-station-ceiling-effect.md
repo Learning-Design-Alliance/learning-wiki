@@ -50,3 +50,4 @@ Wilcoxon signed-rank comparison for the Oral Hygiene Education station in the si
 - [Knowledge improvement varies across course modules, with the largest gains where baseline knowledge was lowest and a ceiling effect for the counselling-role module](cmv-elearning-module-level-knowledge-variation.md) — related
 - [Learning Assistants showed no significant increase in CTSR scores, which the authors attribute to ceiling effects from selective recruitment](la-ctsr-no-significant-increase.md) — related
 - [Students without clinical experience showed more significant improvement than students with clinical experience, attributed to a ceiling effect](clinical-experience-subgroup-improvement-ceiling-effect.md) — related
+- [No between-group differences were observed in clinical management or communication with parents stations, with a ceiling effect in the communication station](no-group-differences-management-communication-stations.md) — related

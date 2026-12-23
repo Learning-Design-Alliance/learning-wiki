@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Maltagliati AJ 2023: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Receptivity to the Spiraled Curriculum differed significantly across the three classes, with the intervention class (2022) rating 5.0 (SD 2.9) versus 8.2 for both control classes (2020 and 2021). [→ Maltagliati AJ 2023](#maltagliati-aj-2023)

@@ -39,7 +39,7 @@ After the SVVR training, the experimental group took part in a 20-minute group d
 
 ## Claims
 
-- [SVVR training significantly improves inexperienced drug-use-prevention volunteers' problem-solving skills compared with no training](../claims/svvr-improves-volunteer-problem-solving.md) [+W]
+- [Inexperienced drug-use-prevention volunteers given SVVR training with group discussion reported larger gains in problem-solving than volunteers given no training](../claims/svvr-improves-volunteer-problem-solving.md) [+W]
 - [SVVR training significantly improves inexperienced volunteers' self-efficacy for helping students quit drug use compared with no training](../claims/svvr-improves-volunteer-self-efficacy.md) [+W]
 
 ## Related Strategies

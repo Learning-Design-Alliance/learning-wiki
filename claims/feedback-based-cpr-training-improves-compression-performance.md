@@ -104,3 +104,4 @@ Synthesis across randomized trials in the review's instructional modality and fe
 - [Hand position accuracy during chest compressions was significantly higher in the VR CPR group than in the BLS group](vr-cpr-higher-hand-position-accuracy.md) — a narrower finding that bears on this claim
 - [Post-test chest compression rates and depths were mostly within ERC recommended ranges, with no significant differences between group sizes](post-test-compression-quality-within-recommended-ranges.md) — related
 - [VR psychomotor advantages in emergency nursing training are task-specific: large gains for CPR hand positioning but no significant between-group differences for decontamination skills](vr-psychomotor-task-specific-emergency-nursing.md) — a narrower finding that bears on this claim
+- [Guideline-based VR produced larger performance gains than commercial CPR VR content (r = 0.395, medium effect)](guideline-vr-larger-performance-gains-cpr.md) — related

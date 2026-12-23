@@ -50,6 +50,7 @@ The article prescribes concrete re-alignment actions triggered by indicator disc
 
 - [Instructor Feedback Loops](instructor-feedback-loops.md)
 - [Formative Feedback Loops](formative-feedback-loops.md)
+- [Implement an authentic engineering project within the regular instructional time allocated to a prescribed physics unit, with achievement assessed on context-free curriculum content](curriculum-time-embedded-engineering-project-strategy.md)
 
 ## Examples
 -

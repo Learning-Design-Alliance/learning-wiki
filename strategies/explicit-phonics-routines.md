@@ -59,8 +59,10 @@ Systematic, explicit phonics produces stronger word-reading and generalization o
 5. **Assess and regroup.** Use brief checks to confirm mastery before adding new correspondences; reteach or regroup students who have not mastered current patterns
 
 ## Related Strategies
+
 - [Cumulative review and spaced retrieval](../claims/spaced-practice-improves-retention.md) [+S] — the review segment of the routine depends on distributed retrieval for retention
 - Decodable text application — the bridge between isolated word work and authentic reading
+- [Test orthography-adapted sequencing and chunking in a trial to address grain-size mismatch in shared blending routines.](orthography-adapted-sequencing-chunking-trial-strategy.md)
 
 ## Examples
 - **[Sounds-Write](https://www.sounds-write.co.uk)** — a UK synthetic phonics program with a scripted four-part lesson routine (code, word-building, word-reading, sound swapping) and a fixed scope and sequence

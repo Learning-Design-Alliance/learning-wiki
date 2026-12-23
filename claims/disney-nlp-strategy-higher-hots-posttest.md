@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2020 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Amirnudin 2020: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q2 i?` After 12 weeks, the treatment group's HOTS post-test mean (M=70.65, SD=12.33) was significantly higher than the control group's (M=56.00, SD=9.81), t(38)=-6.39, p<0.05. [→ Amirnudin 2020](#amirnudin-2020)

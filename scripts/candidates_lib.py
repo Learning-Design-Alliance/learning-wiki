@@ -146,7 +146,12 @@ def from_contribution(contrib: dict, record: dict, run_id: str) -> dict:
 
 def append_candidates(rows: list) -> list:
     """Append rows not already in the ledger; returns the ids appended."""
-    have = load_candidates()
+    # only the shards these rows go to: a candidate's lines live in one shard
+    have = set()
+    for key in {shard_key(r["id"]) for r in rows}:
+        shard = CANDIDATES / f"{key}.ndjson"
+        if shard.exists():
+            have |= {json.loads(l)["id"] for l in shard.read_text(encoding="utf-8").splitlines() if l.strip()}
     new = [r for r in rows if r["id"] not in have]
     _append(CANDIDATES, new)
     return [r["id"] for r in new]

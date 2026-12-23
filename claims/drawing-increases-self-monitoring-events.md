@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2001 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Van Meter 2001: the intervention came bundled with another change (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q3 i?` PIC participants engaged in significantly more self-monitoring events than draw participants, a pattern repeated when drawing-only event categories were excluded. [→ Van Meter 2001](#van-meter-2001)

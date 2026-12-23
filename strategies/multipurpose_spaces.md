@@ -64,6 +64,7 @@ The physical environment functions as a channel of [instruction](../principles/c
 - [Acoustics and Noise Management](acoustics_and_noise_management.md) — the sensory precondition that determines whether simultaneous activities can coexist
 - [Flipped Classroom](../principles/flipped-learning.md) — in-class time shifts to interactive work, raising demand for reconfigurable space
 - [Retrofit existing computer or engineering labs into collaborative ALC-style spaces by rearranging furniture and adding commodity displays and whiteboards](retrofit-lab-into-economy-alc-strategy.md)
+- [Reorganise existing curricular spaces such as physical education as relational learning environments structured around paired interaction](reorganise-curricular-spaces-as-relational-environments.md)
 
 ## Examples
 - **SCALE-UP (North Carolina State University)** — purpose-built rooms with round tables for nine students, shared laptops, and whiteboards on the walls; replicated at hundreds of institutions ([https://www.ncsu.edu/per/scaleup.html](https://www.ncsu.edu/per/scaleup.html)).

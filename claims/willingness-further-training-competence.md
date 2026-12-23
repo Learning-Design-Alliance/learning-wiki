@@ -48,3 +48,4 @@ Univariate ANOVA (F2,2052=18.4, P<.001) in the 2055-nurse survey. In the regress
 - [Prior experience responding to infectious disease emergencies is associated with higher competence, but experience with other crises is not](infectious-disease-experience-score-difference.md) — related
 - [Chinese nurses' mean infectious disease emergency response competence score is 141.75 (SD 20.09), a moderate to above-average level after COVID-19 restrictions were lifted](nurse-competence-mean-141-75-post-covid.md) — related
 - [Higher frequency of infectious disease training sessions is associated with higher competence scores, with the largest coefficient at 5-9 sessions](training-frequency-competence-association.md) — related
+- [Self-reported willingness to actively learn more about Chinese culture rises from 28% pre-test to 60% post-test](active-learning-willingness-rise-28-to-60.md) — related

@@ -66,7 +66,7 @@ sources:
 # Signaling Principle
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 45 claims (25 for, 19 mixed, 1 against) · 39 studies (20 causal, 11 review, 5 quant-synthesis, 2 qualitative, 1 theoretical), `q1`–`q4` · 12 of 39 report an effect size · 41 claims rest on one study
+> **Evidence** · 46 claims (26 for, 19 mixed, 1 against) · 40 studies (21 causal, 11 review, 5 quant-synthesis, 2 qualitative, 1 theoretical), `q1`–`q4` · 12 of 40 report an effect size · 42 claims rest on one study
 
 ## Conditional relationship
 
@@ -185,6 +185,7 @@ Each question below links a general claim that gathers the studies behind it int
 - [Students in a VR lab with a 3D yellow arrow attentional guidance mechanism report lower cognitive load than students in an otherwise identical VR lab without it](../claims/vr-attentional-guidance-lower-cognitive-load.md) [+W] — attached 2026-12-22 from Pingping Wen et al. (2024), which proposed "Supplement VR labs with attentional guidance stimuli to reduce cognitive load and improve academic performance"; tests this page's relationship.
 - [In an IVR laboratory, signaling and prior knowledge interact significantly on cognitive load, with signals reducing load for low-prior-knowledge learners and increasing it for high-prior-knowledge learners (expertise reversal)](../claims/ivr-signaling-prior-knowledge-cognitive-load-interaction.md) [~M] — attached 2026-12-22 from Han J et al. (2023), which proposed "Tailor signaling in IVR laboratories to learners' prior knowledge: provide text annotations and color-change signals for low-prior-knowledge learners and only necessary signals for high-prior-knowledge learners"; tests this page's relationship.
 - [Signaling has no significant main effect on cognitive load, intrinsic motivation, or learning performance in an IVR laboratory](../claims/ivr-signaling-no-main-effect.md) [~M] — attached 2026-12-22 from Han J et al. (2023), which proposed "Tailor signaling in IVR laboratories to learners' prior knowledge: provide text annotations and color-change signals for low-prior-knowledge learners and only necessary signals for high-prior-knowledge learners".
+- [Full-width spaces provided a stronger facilitative effect on lexical recognition for low-proficiency Tibetan readers](../claims/full-width-spaces-stronger-facilitation-low-proficiency-readers.md) [+W] — attached 2026-12-23 from Zhang C et al. (2026), which proposed "Provide explicit external word-boundary cues (full-width interword spaces) when readers have weak word-segmentation skills in an unspaced script"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

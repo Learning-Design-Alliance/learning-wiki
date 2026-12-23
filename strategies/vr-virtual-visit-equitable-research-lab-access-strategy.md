@@ -53,6 +53,7 @@ The authors propose introducing virtual visits to research laboratories on a per
 - [Future implementation should add hands-on experiences in remote locations and interactive simulations or virtual laboratories](chatgpt-physics-future-implementation-recommendations.md)
 - [Use virtual field trips as a substitute for actual field trips when time, cost, or safety constraints prevent site visits, pairing them with real visits where possible](vft-substitute-when-constrained.md)
 - [Use VR ecological simulations to replace or supplement travel to real habitats for environmental education](vr-simulation-replaces-habitat-trips-environmental-education.md)
+- [Deploy low-cost smartphone-based VR with structured teacher guidance as a scalable, equitable route to improving STEM learning in resource-limited rural schools](low-cost-smartphone-vr-rural-stem-strategy.md)
 
 ## Examples
 -

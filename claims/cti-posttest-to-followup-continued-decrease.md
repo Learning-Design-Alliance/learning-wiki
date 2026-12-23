@@ -53,3 +53,4 @@ Paired t-test within the experimental group from post-test to follow-up in the r
 - [At posttest, the swimming-training group scored significantly lower on stress than the control group](posttest-stress-lower-swimming-than-control.md) — related
 - [A critical thinking intervention reduces perceived stress more than a waitlist control at post-test among adult education and extramural studies undergraduates](cti-reduces-stress-posttest-adult-education-undergraduates.md) — related
 - [A stressful-constraints program reduced worry from preintervention to postintervention, with no significant further change at follow-up](stressful-constraints-reduce-worry.md) — related
+- [In the experimental group, critical thinking scores did not significantly change from posttest to follow-up](ctss-gains-sustained-at-follow-up.md) — related

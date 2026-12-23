@@ -54,3 +54,4 @@ Inductive qualitative content analysis of co-design workshop data produced one m
 - [AI-supported adaptive systems are reported to enhance adult learner engagement, motivation, and outcomes when aligned with learner goals and prior knowledge](ai-adaptive-systems-enhance-adult-engagement.md) — related
 - [Immersive technologies such as virtual reality should reinforce, not substitute, the original educational action](vr-reinforcement-not-substitute.md) — related
 - [A four-quadrant FEA-supported experiential module was implemented across three heat transfer topics without formal assessment](elt-fea-module-implemented-three-topics-unassessed.md) — related
+- [Immersive environments can support experiential learning processes when pedagogically structured and aligned with curricular goals](immersive-environments-support-experiential-learning-when-structured.md) — related

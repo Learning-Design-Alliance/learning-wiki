@@ -65,6 +65,7 @@ Selection quality directly shapes cognitive load: poorly chosen or redundant mat
 - [Text Set Construction](text-set-construction.md) — a specific form of curation focused on multiple perspectives on one topic
 - [Class-sourcing: students curate and share resources, reviewed by faculty and peers](class-sourcing-student-curated-resources.md)
 - [Selecting making materials with wide property ranges that avoid textbook representations](craft-materials-wide-properties-avoid-textbook-representations.md)
+- [Select YouTube videos against predetermined pedagogical and contextual criteria before classroom use](ytvp-predetermined-video-selection-criteria-strategy.md)
 
 ## Examples
 - **[MERLOT](https://www.merlot.org)** — peer-reviewed repository of online teaching materials with user ratings and review metadata, institutionalizing curation criteria.

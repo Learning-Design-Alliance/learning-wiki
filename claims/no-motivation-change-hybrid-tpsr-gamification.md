@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2021 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Melero-Canas 2021: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` The hybrid program did not contribute significantly to the enhancement of intrinsic or extrinsic motivation or to the reduction of amotivation, as measured by the EME questionnaire, in the authors' summary; the results nonetheless report a significant time × group interaction for identified regulation, an extrinsic-motivation subscale (p = 0.033). [→ Melero-Canas 2021](#melero-canas-2021)
@@ -52,3 +53,4 @@ The article's summary of the motivation results from the EME scale (seven subsca
 - [A nine-month hybrid TPSR–gamification physical education program produced a significant Time × Group interaction on motivation, activity and fitness outcomes](time-group-interaction-hybrid-pe-outcomes.md) — reports the opposite
 - [Gamification did not change intrinsic motivation or amotivation in university PE students](gamification-no-intrinsic-motivation-amotivation-change.md) — related
 - [Gamification effects in PE vary by design: significant cognitive and motor learning gains without motivation change in judo, and intrinsic motivation gains with unchanged extrinsic motivation with ClassDojo](gamification-pe-heterogeneous-motivation-learning-effects.md) — related
+- [Amotivation decreased over time in both groups with no significant Time × Group interaction, so the reduction was not attributable to the intervention](amotivation-decrease-not-intervention-specific.md) — related

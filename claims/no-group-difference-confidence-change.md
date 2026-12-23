@@ -49,3 +49,4 @@ Between-group analysis of the randomized trial (VR n=79, HFS n=85) tested the gr
 - [Focus group interviews at 1 and 5 months suggest perceived transfer of desaturation management learning to clinical practice, with rising self-rated ability](fgi-perceived-learning-transfer.md) — related
 - [Self-rated confidence in managing oxygen desaturation rose from pre-test to post-test more than self-rated confidence in unrelated emergency scenarios among novice physicians](targeted-confidence-gain-exceeds-nontargeted.md) — related
 - [HFS participants reported higher overall satisfaction, tutor guidance, and authenticity than VR participants, though both groups were highly satisfied](hfs-higher-satisfaction-authenticity.md) — related
+- [Self-reported safe medication practice changed over time but the time-by-group interaction was not significant](vr-safe-practice-selfreport-inconclusive.md) — related

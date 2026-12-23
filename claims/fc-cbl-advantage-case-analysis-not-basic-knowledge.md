@@ -70,3 +70,4 @@ Same quiz analysis: basic theoretical knowledge (remember/understand items) show
 - [Students taught with flipped classroom combined with case-based learning scored higher on post-class quizzes than lecture-based classroom students in undergraduate pathology](fc-cbl-higher-post-quiz-scores-pathology.md) — a broader claim this one bears on
 - [The post-quiz advantage of the combined flipped classroom + PBL group is confined to clinical case analysis, with no significant difference in basic theoretical knowledge](flipped-pbl-advantage-clinical-case-analysis-only.md) — related
 - [No significant difference between FC and LBL groups on multiple-choice question scores](fc-no-difference-multiple-choice-scores.md) — related
+- [No significant difference was observed between the collaborative and control groups on basic knowledge (memory and comprehension) exam questions](collaborative-model-basic-knowledge-no-difference.md) — related

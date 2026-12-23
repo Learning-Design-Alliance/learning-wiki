@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Campos E 2022: the intervention came bundled with another change (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q3 i?` On the six visualization-focused items about angles between vectors and axes, the experimental group's normalized learning gain (0.27) exceeded the control group's (0.14). [→ Campos E 2022](#campos-e-2022)

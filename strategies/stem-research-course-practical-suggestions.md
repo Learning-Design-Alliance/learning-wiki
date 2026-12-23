@@ -40,7 +40,7 @@ The article's suggestions for practical application and further study: during ST
 
 ## Claims
 
-- [Undergraduate students' classroom action research competency was higher after implementing the STEM lesson plans than before](../claims/car-competency-increase-after-stem.md) [+W]
+- [Undergraduate students' self-rated classroom action research competency was higher after implementing the STEM lesson plans than before](../claims/car-competency-increase-after-stem.md) [+W]
 - [Undergraduate students' classroom action research competency, attitude toward research, and emotional quotient scores were significantly higher from pre-test to post-test in one uncontrolled pre-post study of STEM lesson plans (Multivariate Paired Hotelling's T-Square)](../claims/hotelling-t2-post-stem-gains-significant.md) [+W]
 - [Undergraduate students' attitude toward research conduction was significantly higher after implementing the STEM lesson plans than before](../claims/research-attitude-increase-after-stem.md) [+W]
 - [STEM education lesson plans for an undergraduate research course achieved an efficiency of 87.12/74.17, meeting the set 75/75 criteria](../claims/stem-lesson-plans-efficiency-87-12-74-17.md) [+W]

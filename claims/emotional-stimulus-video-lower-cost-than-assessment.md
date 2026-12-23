@@ -49,3 +49,4 @@ Authors' illustrative cost accounting in the Methods section: four instructors a
 - [The riAniMO approach was cost-saving, training 322 more HCPs and saving €61.7 per participant versus standard BLSD retraining](rianimo-cost-savings-per-participant.md) — related
 - [Both the emotional stimulus and the announced assessment interventions significantly improve chest-compression depth and rate after BLS training](both-interventions-improve-chest-compression-performance.md) — related
 - [Locally deployed AI-enhanced video production reduced per-video costs by 72–94% relative to traditional professional studio production](ai-enhanced-video-production-72-94-percent-cost-reduction.md) — related
+- [Producing the instructional video required minimal resources and enables reusable, standardized procedural teaching](instructional-video-low-cost-reusable-procedural-teaching.md) — related

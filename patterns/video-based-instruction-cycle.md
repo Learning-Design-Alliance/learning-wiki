@@ -148,6 +148,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Four-category interface design rationale: selecting a movie, browsing within-movie, playing, and social interactions](../designs/moviebrowser2-four-category-design-rationale.md)
 - [360° VR video workshop with pre-briefing and debriefing for communication and collaboration skills](../designs/vr360-communication-workshop-element.md)
 - [The RTVR instructional design framework for procedure-focused VR modules using 360-degree video](../designs/rtvr-instructional-design-framework.md)
+- [YouTube video platform-assisted instructional package for Communicative English Skills II](../designs/ytvp-assisted-speaking-instructional-package.md)
 
 ## Key Sources
 - Asogwa UD, Ofoegbu TO, Eseadi C, Ogbonna CS, Eskay M, Nji GC, Ngwoke OR, Nwosumba VC, Onah BI. (2020). The effect of a video-guided educational technology intervention on the academic self-concept of adolescent students with hearing impairment: Implications for physical education. Medicine. https://doi.org/10.1097/MD.0000000000021054

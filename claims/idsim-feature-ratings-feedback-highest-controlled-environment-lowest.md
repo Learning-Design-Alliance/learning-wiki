@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · van Tetering AAC 2021: no comparison group · van Tetering AAC 2021 (2): no comparison group (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` On the ID-SIM, feedback received the highest mean score and repetitive practice and controlled environment the lowest scores of the ten instructional design features. [→ van Tetering AAC 2021](#van-tetering-aac-2021)

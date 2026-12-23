@@ -66,6 +66,7 @@ Games work when the winning actions *are* the learning actions — when answerin
 - [Format learning activities as play using the three interrelated parameters of involvement, rules, and degrees of freedom](play-format-three-parameters.md)
 - [Use repeated computer-based map-game play as an engaging practice routine for social studies achievement](repeated-computer-game-practice-for-social-studies.md)
 - [Phase gamified activities from simple knowledge-retrieval games to complex platform-integrated tasks](phased-gamified-activity-progression.md)
+- [Wordwall practice games as reinforcement with flexible, student-requested repeated attempts](wordwall-reinforcement-flexible-repeated-attempts.md)
 
 ## Examples
 - **Kahoot!** ([kahoot.com](https://kahoot.com)) — multiple-choice quiz races with instant feedback; use team mode or pacing modes to reduce speed pressure

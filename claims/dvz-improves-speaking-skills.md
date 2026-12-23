@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Among students, fluency, pronunciation, and language practice rose significantly from pre-test to post-test after debating via Zoom in one group with no comparison group, while topic definition and vocabulary usage showed no significant change
-description: Among students, fluency, pronunciation, and language practice rose significantly from pre-test to post-test after debating via Zoom in one group with no comparison group, while topic definition and vocabulary usage showed no significant change
+title: "Students' self-rated fluency, pronunciation, and language practice rose significantly from pre-test to post-test after debating via Zoom in one group with no comparison group, while topic definition and vocabulary usage showed no significant change"
+description: "Students' self-rated fluency, pronunciation, and language practice rose significantly from pre-test to post-test after debating via Zoom in one group with no comparison group, while topic definition and vocabulary usage showed no significant change"
 id: dvz-improves-speaking-skills
 status: review
 generated:
@@ -20,14 +20,15 @@ sources:
     rigour: 1
 ---
 
-# Among students, fluency, pronunciation, and language practice rose significantly from pre-test to post-test after debating via Zoom in one group with no comparison group, while topic definition and vocabulary usage showed no significant change
+# Students' self-rated fluency, pronunciation, and language practice rose significantly from pre-test to post-test after debating via Zoom in one group with no comparison group, while topic definition and vocabulary usage showed no significant change
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Aarar 2025: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q2 i?` Fluency, pronunciation, and language practice rose significantly from pre-test to post-test in the DVZ group, while topic definition and vocabulary usage showed no significant change. [→ Aarar 2025](#aarar-2025)
+`q2 i?` Fluency, pronunciation, and language practice rose significantly from pre-test to post-test in the DVZ group, while topic definition and vocabulary usage showed no significant change (self-reported). [→ Aarar 2025](#aarar-2025)
 
 ## Evidence
 

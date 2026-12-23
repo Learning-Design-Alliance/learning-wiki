@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Yermaganbetova M 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i?` The experimental group studying via the AI-integrated platform achieved higher post-test scores than the control group following traditional instruction. [→ Yermaganbetova M 2026](#yermaganbetova-m-2026)

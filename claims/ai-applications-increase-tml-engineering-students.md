@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Engineering candidates' techno-mathematical literacy scores rose significantly from pre-test to post-test after a six-week AI applications intervention, in one uncontrolled pre-post study"
-description: "Engineering candidates' techno-mathematical literacy scores rose significantly from pre-test to post-test after a six-week AI applications intervention, in one uncontrolled pre-post study."
+title: "Engineering candidates' self-reported techno-mathematical literacy rose significantly from pre-test to post-test after a six-week AI applications intervention, in one uncontrolled pre-post study"
+description: "Engineering candidates' self-reported techno-mathematical literacy rose significantly from pre-test to post-test after a six-week AI applications intervention, in one uncontrolled pre-post study"
 id: ai-applications-increase-tml-engineering-students
 status: review
 generated:
@@ -18,14 +18,14 @@ sources:
     rigour: 1
 ---
 
-# Engineering candidates' techno-mathematical literacy scores rose significantly from pre-test to post-test after a six-week AI applications intervention, in one uncontrolled pre-post study
+# Engineering candidates' self-reported techno-mathematical literacy rose significantly from pre-test to post-test after a six-week AI applications intervention, in one uncontrolled pre-post study
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i2` After the six-week AI applications intervention, engineering candidates' TmL scores rose significantly from pre-test to post-test, with a paired Cohen's d of 0.48. [→ Beyazhancer R and Demir B 2025](#beyazhancer-r-and-demir-b-2025)
+`q2 i2` After the six-week AI applications intervention, engineering candidates' TmL scores rose significantly from pre-test to post-test, with a paired Cohen's d of 0.48 (self-reported). [→ Beyazhancer R and Demir B 2025](#beyazhancer-r-and-demir-b-2025)
 
 ## Evidence
 

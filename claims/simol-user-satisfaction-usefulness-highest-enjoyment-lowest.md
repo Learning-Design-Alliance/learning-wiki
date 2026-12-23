@@ -34,6 +34,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2024 · checked against its sources 2026-12-11 (automated, 2 of 2 entries) · not reviewed by a person
+> **Design limits** · Buajeeb 2024 (2): the comparison group also received the intervention (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` Participants held positive perceptions of SimOL with no statistically significant differences between the two groups. [→ Buajeeb 2024](#buajeeb-2024)

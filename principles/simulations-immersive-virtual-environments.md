@@ -123,7 +123,7 @@ sources:
 # Simulations & Immersive Virtual Environments
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 659 claims (428 for, 205 mixed, 26 against) · 430 studies (213 causal, 83 review, 46 design, 45 quant-synthesis, 27 qualitative, 12 theoretical, 4 associational), `q1`–`q4` · 77 of 430 report an effect size · 652 claims rest on one study
+> **Evidence** · 663 claims (432 for, 205 mixed, 26 against) · 433 studies (216 causal, 83 review, 46 design, 45 quant-synthesis, 27 qualitative, 12 theoretical, 4 associational), `q1`–`q4` · 78 of 433 report an effect size · 656 claims rest on one study
 
 ## Conditional relationship
 
@@ -657,6 +657,10 @@ Read against this model on 2026-10-15 and again on 2026-10-19; the claims below 
 - [Positive affect is higher in the immersive VR group than the desktop VR group both before and after the scenario (small-to-medium effects)](../claims/immersive-vr-higher-positive-affect-pre-post.md) [+W] — attached 2026-12-23 from Lønne Tuva Fjærtoft et al. (2023), which proposed "Recommend immersive VR over desktop VR in higher-education learning situations where boosting engagement matters".
 - [A university science-lab experiment found higher presence (d = 1.30) with lower learning (d = 0.80 favoring the comparator) and higher cognitive load under IVR](../claims/ivr-presence-higher-learning-lower-science-lab.md) [~W] — attached 2026-12-23 from Muhammad Shahzad (2026), which proposed "Adopt IVR for university learning only where the target competency cannot be learned as cheaply by other means, and align outcomes, design, and comparator"; tests this page's relationship.
 - [VR-trained trainees outperform lecture-trained trainees on all three post-training OSCE stations and on total OSCE score in mass casualty management](../claims/vr-training-higher-osce-all-stations.md) [+W] — attached 2026-12-23 from Zhe Li et al. (2026), which proposed "Use immersive, interactive simulation rather than passive lecture formats when teaching time-critical triage and prioritization skills"; tests this page's relationship.
+- [Guideline-based VR produced larger performance gains than commercial CPR VR content (r = 0.395, medium effect)](../claims/guideline-vr-larger-performance-gains-cpr.md) [+M] — attached 2026-12-23 from Yurim Oh et al. (2026), which proposed "Five UX design guidelines for teaching procedural knowledge in educational VR, derived via cross-media message design transfer".
+- [Metaverse-based training produced significantly higher OSCE clinical competency scores than traditional training across emergency skill stations](../claims/metaverse-training-higher-osce-scores-than-traditional.md) [+W] — attached 2026-12-23 from SHAIKH et al. (2026), which proposed "Include immersive metaverse technologies in the academic toolset for clinical skills training".
+- [VR-supported physics laboratory instruction produced significantly higher conceptual comprehension than conventional laboratory instruction in secondary physics](../claims/vr-sims-higher-conceptual-comprehension-secondary-physics.md) [+W] — attached 2026-12-23 from Enǎchescu et al. (2026), which proposed "Integrate immersive VR as a pedagogical catalyst within reflective, teacher-mediated instructional design aligned with curricular goals"; tests this page's relationship.
+- [VR-supported physics instruction produced significantly higher learner motivation than conventional laboratory instruction](../claims/vr-instruction-higher-learner-motivation.md) [+W] — attached 2026-12-23 from Enǎchescu et al. (2026), which proposed "Integrate immersive VR as a pedagogical catalyst within reflective, teacher-mediated instructional design aligned with curricular goals".
 
 ## Objective and learner-valued goal
 

@@ -69,3 +69,4 @@ Same RCT's Retention Assessment, emailed three days post-session and designed to
 - [Across all learning-experience survey measures, Learn Your Way was rated more positively than the Digital Reader, with several differences statistically significant](learn-your-way-survey-more-positive-ratings.md) — related
 - [Students using Learn Your Way scored significantly higher on an immediate recall assessment than students using a digital textbook](learn-your-way-better-immediate-recall.md) — related
 - [Learn Your Way students also scored significantly higher on a delayed long-term recall assessment 3-7 days after learning](learn-your-way-better-long-term-recall.md) — related
+- [Digital-textbook practice produced higher day 7 knowledge scores than printed practice, though retention magnitude was not estimated](digital-textbook-higher-day7-knowledge.md) — related

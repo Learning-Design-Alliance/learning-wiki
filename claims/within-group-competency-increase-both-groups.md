@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Clinical competency scores increased significantly within both the Mini-CEX and portfolio groups over the course
-description: Clinical competency scores increased significantly within both the Mini-CEX and portfolio groups over the course
+title: "Self-reported clinical competency scores increased significantly within both the Mini-CEX and portfolio groups over the course"
+description: "Self-reported clinical competency scores increased significantly within both the Mini-CEX and portfolio groups over the course"
 id: within-group-competency-increase-both-groups
 status: review
 generated:
@@ -20,14 +20,15 @@ sources:
     rigour: 1
 ---
 
-# Clinical competency scores increased significantly within both the Mini-CEX and portfolio groups over the course
+# Self-reported clinical competency scores increased significantly within both the Mini-CEX and portfolio groups over the course
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Motefakker S 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
-`q2 i?` Mean clinical competency scores increased significantly from before to after the intervention in both groups (paired t-test P = 0.001 in the intervention group and P = 0.0006 in the control group). [→ Motefakker S 2022](#motefakker-s-2022)
+`q2 i?` Mean clinical competency scores increased significantly from before to after the intervention in both groups (paired t-test P = 0.001 in the intervention group and P = 0.0006 in the control group) (self-reported). [→ Motefakker S 2022](#motefakker-s-2022)
 
 ## Evidence
 

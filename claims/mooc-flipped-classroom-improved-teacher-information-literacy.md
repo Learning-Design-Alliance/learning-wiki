@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A MOOC based on flipped classroom methodology significantly improved primary teachers' information and information literacy competence (pretest 2.68 to posttest 3.59)"
-description: "A MOOC based on flipped classroom methodology significantly improved primary teachers' information and information literacy competence (pretest 2.68 to posttest 3.59)"
+title: "Primary teachers' self-reported information literacy competence rose from pretest (2.68) to posttest (3.59) after a MOOC based on flipped classroom methodology, in one group with no comparison group"
+description: "Primary teachers' self-reported information literacy competence rose from pretest (2.68) to posttest (3.59) after a MOOC based on flipped classroom methodology, in one group with no comparison group"
 id: mooc-flipped-classroom-improved-teacher-information-literacy
 status: review
 generated:
@@ -30,7 +30,7 @@ sources:
     rigour: 1
 ---
 
-# A MOOC based on flipped classroom methodology significantly improved primary teachers' information and information literacy competence (pretest 2.68 to posttest 3.59)
+# Primary teachers' self-reported information literacy competence rose from pretest (2.68) to posttest (3.59) after a MOOC based on flipped classroom methodology, in one group with no comparison group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 3 causal `r1` · `q2`

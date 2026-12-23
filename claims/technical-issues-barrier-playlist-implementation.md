@@ -152,3 +152,6 @@ Observational and interview study of four after-school sites; educators reported
 - [Respondents treat chatbot malfunctions as a technological issue, defining the technology discourse negatively](chatbot-technology-discourse-negative-definition.md) — a narrower finding that bears on this claim
 - [Students and teachers using online platforms encounter challenges including unstable internet connections and the need to self-organise the learning process](online-learning-challenges-connectivity-self-organisation.md) — related
 - [Poor pedagogical design is a main barrier type in online education](poor-pedagogical-design-hinders-online-learning.md) — related
+- [Students' challenges with dynamic visualization (limited ICT skills, device access, technical problems) were largely transitional and diminished with practice](dynamic-visualization-challenges-transitional-with-practice.md) — related
+- [Participants identified limited game features and technical constraints as weaknesses of the GBL module.](gbl-module-qualitative-weaknesses-features-technical.md) — related
+- [Qualitative responses attribute unchanged or decreased perceived safety to structural learning barriers (time constraints, material navigation, lack of feedback) and individual factors (prior knowledge, cognitive load)](qualitative-barriers-perceived-safety.md) — related

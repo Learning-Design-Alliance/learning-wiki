@@ -62,3 +62,4 @@ In the four-course pre–post comparison, the combined condition (structured lea
 - [Students who only kept learning diaries showed a decrease in their motivation](diary-only-motivation-decrease.md) — related
 - [Strategy Instruction Improves Learning](strategy-instruction-improves-learning.md) — related
 - [The mixed VR intervention and the information-session-only intervention both produced positive effects on phonetographic surface, vocal effort, and self-efficacy](both-interventions-improve-phonetographic-surface-vocal-effort-self-efficacy.md) — related
+- [Adding the serious game also raises self-regulated learning scores for clinical nursing practice relative to theoretical instruction alone](pph-serious-game-higher-self-regulated-learning.md) — related

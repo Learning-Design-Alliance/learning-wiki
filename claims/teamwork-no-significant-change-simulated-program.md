@@ -64,7 +64,7 @@ Authors' interpretation in the practical implications section, not a tested resu
 
 
 ## Related Claims
-- [The authors interpret expert supervision and accompaniment as key factors in the observed competence development](expert-supervision-interpreted-as-key-factor.md) — related
-- [A supervised simulated-patient accompaniment program produced statistically significant pre-post improvements in nine of ten evaluated competencies among third-year psychology students](supervised-simulated-patient-program-improved-nine-competencies.md) — a broader claim this one bears on
+- [The authors interpret expert supervision and accompaniment as key factors in the gains in self-reported competence they observed, which the uncontrolled design does not test](expert-supervision-interpreted-as-key-factor.md) — related
+- [Third-year psychology students' self-reports improved significantly on nine of ten competencies from before to after a supervised simulated-patient accompaniment program](supervised-simulated-patient-program-improved-nine-competencies.md) — a broader claim this one bears on
 - [Gatekeeper behaviors (identifying, approaching, and referring distressed student veterans) trended upward from before to after training, but did not reach statistical significance on the composite measure, in one uncontrolled pre-post study.](voc-training-gatekeeper-behavior-trend.md) — related
 - [Decision making was the one critical thinking dimension that did not significantly improve under ARDESOS v.2, unlike problem solving](decision-making-not-significantly-improved-v2.md) — related

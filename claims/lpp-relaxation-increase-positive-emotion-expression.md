@@ -24,6 +24,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2023 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Dias Rodrigues A 2023: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Over 12 weeks, positive emotion expression change scores differed between groups, with the loose parts play group and the relaxation group improving while the waitlist control group declined. [→ Dias Rodrigues A 2023](#dias-rodrigues-a-2023)
@@ -55,4 +56,4 @@ Between-group comparison of 12-week change scores in a quasi-experiment with 62 
 - [Loose parts play reduced salivary cortisol acutely during the 24th session, with no overall pre–post or between-group differences](lpp-acute-cortisol-decrease-24th-session.md) — related
 - [Preschool PATHS increased observer-rated prosocial skills during play relative to wait-list control](paths-preschool-prosocial-play-gain.md) — related
 - [Parents reported a decrease in preschoolers' emotion communication over the 10-week period](out-to-in-emotion-communication-decrease.md) — reports the opposite
-- [A socio-emotional competences program significantly increases social skills in male inmates relative to a waiting-list control group](socio-emotional-program-increases-social-skills-inmates.md) — related
+- [Male inmates in a socio-emotional competences program reported significantly higher social skills than a waiting-list control group](socio-emotional-program-increases-social-skills-inmates.md) — related

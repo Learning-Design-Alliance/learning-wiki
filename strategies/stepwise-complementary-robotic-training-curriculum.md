@@ -106,6 +106,7 @@ The review recommends that training modalities be combined in a progressive curr
 - [Proficiency-gated training combining a short theoretical module with supervised surgeries until operative competence is certified](proficiency-gated-supervised-surgery-training.md)
 - [Sequence co-regulated VR practice before instructor-regulated live-tissue training to allow productive struggle](productive-struggle-before-instruction-surgery.md)
 - [Use virtual labs to prepare students for wet lab work rather than interleaving virtual and hands-on work in a single session](virtual-lab-preparation-for-wet-lab-work.md)
+- [Use VR as a procedural practice environment combined with lecture instruction and follow-up written reinforcement tasks](vr-as-complement-blended-fidic-sequence.md)
 
 ## Examples
 -

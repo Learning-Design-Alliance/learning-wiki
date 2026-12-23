@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Lisabeth Marie Santana 2023: groups were assigned but students were analysed as independent · Lisabeth Marie Santana 2023 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` The tutorial group scored 84% on the post-test while the nontutorial group scored 40%, with both groups at 23% on the pretest. [→ Lisabeth Marie Santana 2023](#lisabeth-marie-santana-2023)
@@ -70,3 +71,4 @@ The article's normalized-gain analysis, defined as (%<post-test> − %<pretest>)
 - [In a controlled study, introductory students taught with tutorials performed significantly better on post-tests than traditionally taught students, who showed no significant improvement from pre-test to post-test](tutorials-improve-conductor-insulator-posttest-performance.md) — a broader claim this one bears on
 - [Compared to traditionally taught students, 24% more tutorial students correctly depicted the induced charge configuration on a conducting shell with a point charge outside](tutorials-24-percent-more-correct-charge-configuration.md) — related
 - [Tutorial and comparison groups performed comparably on the pre-test after traditional lecture-based instruction (p = 0.6)](superposition-tutorial-groups-comparable-pretest.md) — related
+- [Hybrid multimodal instruction produced significant post-test differences in four conceptual domains in the first cohort but only in conductors and insulators in the second cohort](hybrid-multimodal-posttest-differences-vary-across-cohorts.md) — related

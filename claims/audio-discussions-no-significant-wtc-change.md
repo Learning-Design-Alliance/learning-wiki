@@ -59,3 +59,4 @@ Repeated-measures Wilcoxon signed-rank analysis of Part 2 self-assessment WTC sc
 - [ESL learners' self-reported Willingness to Communicate scores rose from pre-test to post-test within the Debate and Philosophy Inquiry groups over a semester](debate-and-pi-increase-esl-wtc.md) — related
 - [Control-group learners showed no statistically significant change in Willingness to Communicate from pre-test to post-test](control-group-wtc-unchanged.md) — related
 - [Culture-based activities increase student willingness to participate](culture-activities-increase-participation.md) — related
+- [Self-reported willingness to actively learn more about Chinese culture rises from 28% pre-test to 60% post-test](active-learning-willingness-rise-28-to-60.md) — related

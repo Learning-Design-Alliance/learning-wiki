@@ -97,3 +97,5 @@ OSCE with five standardized stations, rated independently by three assessors per
 - [Five-Step Model instruction is associated with higher OSCE clinical competency across all three stations (Hedges' g = 0.75–1.46)](five-step-model-higher-osce-clinical-competency.md) — related
 - [Mastery-based instruction and a multimodal problem-oriented teaching strategy outperformed standard formats](cognitive-enrichment-pocus-formats-superior.md) — related
 - [On CORE sub-station scores, the control group scored higher on physical examination findings but no sub-station difference was statistically significant](jigsaw-core-substations-null.md) — related
+- [FC combined with SNAPPS produced significantly higher Mini-CEX scores in history taking, physical examination, condition assessment, and clinical judgment](fc-snapps-higher-minicex-core-competencies.md) — related
+- [The summative OSCE advantage favors interaction-linked stations (history-taking, physical examination, behavioral skills), but not the complementary-investigations station](osce-advantage-station-specific-ra.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A 15-week PBL geometry course significantly improved problem-solving skills compared with traditional instruction
-description: A 15-week PBL geometry course significantly improved problem-solving skills compared with traditional instruction
+title: "Students in a 15-week PBL geometry course rated their problem-solving gains significantly higher than students given traditional instruction"
+description: "Students in a 15-week PBL geometry course rated their problem-solving gains significantly higher than students given traditional instruction"
 id: pbl-improves-problem-solving-geometric-construction
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-12-11
 sources:
   - id: tursynkulova-e-2023
     title: Tursynkulova E 2023
@@ -19,11 +18,11 @@ sources:
     rigour: "?"
 ---
 
-# A 15-week PBL geometry course significantly improved problem-solving skills compared with traditional instruction
+# Students in a 15-week PBL geometry course rated their problem-solving gains significantly higher than students given traditional instruction
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
-> **Currency** · newest study 2023 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students taught with PBL rated their problem-solving gains significantly higher than students receiving traditional instruction in solving geometric construction problems. [→ Tursynkulova E 2023](#tursynkulova-e-2023)
@@ -47,7 +46,7 @@ Quasi-experimental t-test comparison after a 15-week PBL geometry course; the co
 - [Problem Solving](../learner-variables/problem-solving.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [A 15-week PBL geometry course significantly improved creativity skills compared with traditional instruction](pbl-improves-creativity-geometric-construction.md) — related
+- [Students in a 15-week PBL geometry course rated their creativity gains significantly higher than students given traditional instruction](pbl-improves-creativity-geometric-construction.md) — related
 - [In an RCT, pharmacy students taught with PBL rated their own problem-solving and self-directed learning significantly higher on a questionnaire than LBL students did](pbl-rct-higher-problem-solving-self-directed-learning.md) — related
-- [PBL did not significantly improve critical thinking, logical reasoning, or decision-making skills](pbl-no-significant-gain-critical-thinking-logical-reasoning-decision-making.md) — related
+- [Students' self-rated gains in critical thinking, logical reasoning and decision-making did not differ significantly between PBL and traditional instruction](pbl-no-significant-gain-critical-thinking-logical-reasoning-decision-making.md) — related
 - [PBL combined with computer simulation significantly improves students’ problem-solving skills compared with PBL only and conventional instruction](pbl-simulation-improves-problem-solving-physics.md) — related

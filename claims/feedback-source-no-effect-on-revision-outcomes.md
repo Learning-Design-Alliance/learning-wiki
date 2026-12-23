@@ -80,3 +80,5 @@ In the same ANCOVA, initial essay quality was a significant covariate, F(1, 64) 
 - [Students did not show evidence of self-revising when asked to write short first drafts without a forced paired revision assignment](no-self-revision-without-forced-paired-assignment.md) — reports the opposite
 - [Peer feedback training improves writing outcomes but not always assessment knowledge](peer-feedback-training-improves-writing.md) — related
 - [The written peer feedback condition produced higher argumentative essay quality than the unwritten and managed conditions](written-peer-feedback-condition-superior-essay-quality.md) — reports the opposite
+- [Both AI-generated and teacher feedback produced higher revised-essay quality than a no-feedback control in undergraduate argumentative writing](ai-and-teacher-feedback-beat-control-revised-essay-quality.md) — related
+- [AI-generated feedback was statistically equivalent to teacher feedback on revised-essay quality within a prespecified ±0.35 SD margin](ai-feedback-equivalent-to-teacher-on-performance.md) — related

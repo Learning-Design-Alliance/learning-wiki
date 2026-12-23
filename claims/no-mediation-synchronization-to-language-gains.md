@@ -41,6 +41,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Siller 2013: no comparison group (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q3 i?` Short-term gains in maternal synchronization (T1 to T2) did not significantly predict long-term gains in expressive language (T1 to T3). [→ Siller 2013](#siller-2013)

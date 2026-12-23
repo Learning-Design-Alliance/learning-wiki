@@ -49,3 +49,4 @@ Theoretical prediction from the TCO, presented with Table 4 (Model of Right-Left
 - [Hemispheric dissociation: right hemisphere sensitive to stage differences, left hemisphere to task differences](eeg-hemispheric-stage-task-dissociation.md) — related
 - [Left IPS connectivity with right IPS, superior parietal lobule, and fusiform gyrus increases over childhood](ips-posterior-connectivity-increases-longitudinally.md) — related
 - [Children with higher math ability maintain consistently higher inter-hemispheric IPS connectivity over development](higher-math-ability-higher-interhemispheric-ips-connectivity.md) — related
+- [Before intervention, ninth-grade students with right-hemisphere (holistic-visual) dominance scored significantly higher in spatial imagination than left-hemisphere-dominant (sequential-analytical) peers](pretest-spatial-gap-favors-visual-dominance.md) — a narrower finding that bears on this claim

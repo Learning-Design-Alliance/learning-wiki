@@ -66,6 +66,7 @@ The article's VRS session recipe combines collaborative drills with structured r
 - [Use VR for physics topics in which visualization is essential, and keep sessions around 30–60 minutes](vr-for-visualization-essential-topics-strategy.md)
 - [Pair VR scenario training with structured group and panel discussions to consolidate learning](vr-training-with-group-panel-discussions.md)
 - [Implement XR case simulations with a simulation checklist, fiction contract, structured debriefing, and a competence-oriented approach delivered by a competent simulation faculty](xr-simulation-checklist-fiction-contract-debriefing-strategy.md)
+- [Structure each VR history session as orientation, guided exploration, scenario interaction, and reflective debriefing](vr-history-session-four-phase-structure.md)
 
 ## Examples
 -

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Degen 2022: no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` At follow-up, intervention participants rated the workshops well on the study's grading scale, with physician leaders giving the highest ratings. [→ Degen 2022](#degen-2022)

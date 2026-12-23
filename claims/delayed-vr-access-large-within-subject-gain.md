@@ -48,3 +48,4 @@ Paired samples t test comparing control group (n = 25 analyzed) acquisition OMP 
 - [Teacher candidates trained with lecture, modeling, and VR practice complete more correct FCT steps at post-test and maintenance than lecture-and-modeling controls](vr-fct-training-outperforms-lecture-modeling.md) — related
 - [Mixed-design ANOVA on FCT acquisition shows large main effects of time and treatment and a large time-by-group interaction favoring differential change](vr-fct-anova-interaction-effect.md) — related
 - [VR-trained and control teacher candidates do not differ significantly on generalization probes to untaught content at training, despite higher VR-group scores](vr-fct-generalization-no-significant-difference.md) — related
+- [Self-perceived knowledge, confidence, and usefulness of FCT improved over time in both training groups, with no group differences](skil-self-report-time-effect-no-group-difference.md) — related

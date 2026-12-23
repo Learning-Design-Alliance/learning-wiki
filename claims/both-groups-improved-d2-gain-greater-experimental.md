@@ -53,3 +53,5 @@ Descriptive statistics in Table 1 show D2 gains in both groups (e.g., D2-TOT exp
 - [The experimental group showed significant pre-to-post improvements in D2 total effectiveness (d = 0.62) and concentration (d = 0.48)](d2-tet-con-improved-experimental-group.md) — related
 - [Eight weeks of soroban abacus training improved concentration but not selective attention in primary school children](abacus-concentration-improved-attention-not.md) — related
 - [Rope-skipping improved d2 attention accuracy (TN-E) relative to control, with a medium interaction effect](rope-skipping-improves-d2-tn-e-accuracy.md) — related
+- [The control group showed no statistically significant change over time on either outcome, though its confidence intervals did not exclude small changes](control-group-change-not-significant-both-outcomes.md) — reports the opposite
+- [Participation in a 12-week sports-based cognitive game development program produced a greater improvement in selective attention (d2 TN-E) than no intervention in active athletes](sports-cognitive-game-program-improves-selective-attention.md) — related

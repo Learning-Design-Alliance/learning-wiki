@@ -67,3 +67,4 @@ Within-group pre/post comparison in the VR-trained subgroup (n = 22) using a 15-
 - [Teachers completing the online self-training modules achieved 90/90 post-test scores significantly higher than their pre-test scores](teacher-self-training-modules-posttest-gains.md) — related
 - [The VR sample group's scores were significantly higher at post-test than pre-test (mean 5.88 to 9.25), based on a within-group pre-test/post-test comparison](vr-sample-significant-prepost-gain.md) — related
 - [Mean correct response rate on the 13-item test rose from 46.6% to 66.3% after the educational video](correct-response-rate-46-6-to-66-3.md) — related
+- [Usability testing showed 80% knowledge accuracy, 100% module completion, and about 11.5 minutes mean lesson completion time](epst-knowledge-completion-efficiency.md) — related

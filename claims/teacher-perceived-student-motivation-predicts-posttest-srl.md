@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Schuler 2024: no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` Students' motivation as perceived by teachers had a significant effect on reported SRL activities in the post-test. [→ Schuler 2024](#schuler-2024)

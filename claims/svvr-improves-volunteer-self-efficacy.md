@@ -45,5 +45,5 @@ Randomized controlled trial (N=68) using generalized estimating equations found 
 
 
 ## Related Claims
-- [SVVR training significantly improves inexperienced drug-use-prevention volunteers' problem-solving skills compared with no training](svvr-improves-volunteer-problem-solving.md) — related
+- [Inexperienced drug-use-prevention volunteers given SVVR training with group discussion reported larger gains in problem-solving than volunteers given no training](svvr-improves-volunteer-problem-solving.md) — related
 - [SVVR training does not significantly improve teamwork among inexperienced volunteers compared with no training](svvr-no-teamwork-improvement.md) — related

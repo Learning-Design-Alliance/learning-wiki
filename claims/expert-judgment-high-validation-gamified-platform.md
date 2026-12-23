@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Núñez-Pacheco 2023: no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Three expert judges rated all 12 platform-evaluation questions at the High level, with the highest means on content appropriateness and value questions and on instructional-quality question 10. [→ Núñez-Pacheco 2023](#nunez-pacheco-2023)
@@ -52,3 +53,4 @@ Expert-judgment validation using an adapted 12-question questionnaire covering d
 - [In expert validation with 11 experts, most items of a 20-item virtual simulation scenario for teaching Standard Precautions reached content validity indices above 0.80, while four item ratings were 0.73](virtual-simulation-scenario-standard-precautions-cvi-above-080.md) — related
 - [Expert focus group rated the model appropriate at the highest level](expert-evaluation-model-appropriateness.md) — related
 - [Engineering students using the gamified platform Call for Papers for Engineers achieved higher scientific-writing knowledge post-test scores than control students, with a large effect size](gamified-platform-higher-scientific-writing-posttest.md) — related
+- [The educational content dimension reached the highest posttest scores among the four software-evaluation dimensions, while the authors note haptic feedback does not directly support content-related judgments](educational-content-highest-dimension.md) — related

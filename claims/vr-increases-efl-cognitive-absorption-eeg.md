@@ -48,3 +48,4 @@ Within-subject neurophysiological experiment with 33 Taiwanese EFL learners who 
 - [EFL learners achieve better learning outcomes in VR-based than non-VR-based language learning](vr-better-efl-learning-outcomes.md) — related
 - [Random Forest and SHAP analyses identify Gamma and Beta band power at temporal and frontal channels (T3, P3, F7, T4, T4, F8, F7) as the most critical features for EEG familiarity classification](gamma-beta-temporal-frontal-familiarity-biomarkers.md) — related
 - [Frontal theta activity differed significantly between easy and hard VR shooting difficulty levels in trained police officers](frontal-theta-easy-hard-difficulty-vr-shooting.md) — related
+- [VR learners showed significantly lower relative theta power and significantly higher relative beta power at Fp1 than PC learners](vr-theta-down-beta-up-fp1.md) — related

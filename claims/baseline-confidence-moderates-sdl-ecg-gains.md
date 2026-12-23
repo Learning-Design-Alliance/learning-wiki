@@ -53,3 +53,4 @@ Secondary analysis relating pre-intervention self-reported confidence (4-point L
 - [Only 17.7% of nurses had good patient safety practice before training, rising to 79.6% after the intervention](low-baseline-practice-rises-after-training.md) — related
 - [The effect of the ECG email curriculum on test performance varied significantly by number of cardiology rotations, benefiting cardiology-naive learners most](ecg-curriculum-benefit-varies-by-cardiology-rotations.md) — related
 - [Baseline interest in cardiology and self-reported ECG confidence did not correlate with ECG test improvement](interest-and-confidence-not-correlated-with-improvement.md) — reports the opposite
+- [A single 30-minute self-learning session significantly improves high-risk ACS ECG interpretation and decision-making knowledge in both format groups](thirty-minute-self-learning-improves-acs-knowledge.md) — related

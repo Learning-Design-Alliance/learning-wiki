@@ -57,3 +57,5 @@ Task-trainer performance evaluation after the lecture in the randomized trial: C
 - [Simulation-trained students performed lumbar punctures faster than bedside-trained students, though the difference was not statistically significant](ar-simulation-shorter-procedure-duration.md) — related
 - [62.5% of participants had no prior lumbar puncture experience and only 2 of 40 had prior simulator-based LP training.](participant-baseline-lp-experience-low.md) — related
 - [Neurosurgical residents trained with the Perk Station outperformed controls on lumbar puncture distance, needle insertion time and tissue damage](perk-station-lumbar-puncture-outperformance.md) — related
+- [No statistically significant difference in OSCE lumbar puncture scores among medical students taught with 360° VR video, 2D video, or PowerPoint lecture](no-osce-score-difference-vr-2d-lecture-lp.md) — related
+- [VR instruction yielded more consistent (lower-variance) overall performance than lecture, though total scores did not differ significantly](vr-more-consistent-total-scores.md) — related

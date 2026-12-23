@@ -42,6 +42,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1`–`r2` · `q3` · `i1`–`i3`
 > **Currency** · newest study 2025 · checked against its sources 2026-12-22 (automated, 3 of 3 entries) · not reviewed by a person
+> **Design limits** · Rogge 2025: groups were assigned but students were analysed as independent · Rogge 2025 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q3 i3` At Stage III, the Time main effect was large (η2p = 0.30) and the Time × Condition interaction reached only trend level (F(2, 51) = 2.63, p = 0.082, η2p = 0.09). [→ Rogge 2025](#rogge-2025)

@@ -107,3 +107,4 @@ Single cross-sectional simulation study (Silva et al. 2011) comparing a six-stat
 - [Criterion validity of the mini-CEX and the clinical encounter card is supported by strong and significant correlations with other valid assessments](mini-cex-clinical-encounter-card-criterion-validity-correlations.md) — related
 - [Integrative achievement test scores correlated at roughly 0.90 with exam scores, indicating high validity of both context-based and traditional test formats](cbt-traditional-test-validity-correlations.md) — related
 - [Adding the AMTES platform score to two prior physical-examination course scores increases cross-validated prediction of OSCE scores (ΔR2=0.096)](amtes-incremental-prediction-prior-exams.md) — related
+- [The researcher-developed English achievement test shows strong criterion-related validity against prior semester examination scores](achievement-test-criterion-validity-r598.md) — related

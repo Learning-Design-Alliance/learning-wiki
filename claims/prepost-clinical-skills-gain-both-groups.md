@@ -48,5 +48,5 @@ Paired pre-/post-test comparisons on the Clinical Evaluation Instrument in both 
 - [Mini Cex Improves Nurse Anesthesia Clinical Skills](mini-cex-improves-nurse-anesthesia-clinical-skills.md)
 - [With the pre-test controlled, ANCOVA showed a significant difference between the mini-CEX and conventional groups in management skills](ancova-management-skills-group-difference.md) — related
 - [Nurse anesthesia students reported high satisfaction with mini-CEX formative assessment (76.3 out of 95)](high-satisfaction-minicex-nurse-anesthesia.md) — related
-- [Clinical competency scores increased significantly within both the Mini-CEX and portfolio groups over the course](within-group-competency-increase-both-groups.md) — related
+- [Self-reported clinical competency scores increased significantly within both the Mini-CEX and portfolio groups over the course](within-group-competency-increase-both-groups.md) — related
 - [Clinical competency improved with a greater slope under Mini-CEX evaluation than under portfolio evaluation](mini-cex-steeper-competency-slope-than-portfolio.md) — related

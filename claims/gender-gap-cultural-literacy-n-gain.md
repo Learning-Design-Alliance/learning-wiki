@@ -45,4 +45,4 @@ Descriptive N-gain analysis by gender from the same field test (Table 5, Figure 
 ## Related Claims
 - [Male secondary students showed higher critical thinking N-gain than female students in both experimental and control groups](gender-gap-critical-thinking-n-gain.md) — related
 - [Male secondary students report significantly higher STEM career interest than female students across AI, computer science, and engineering at baseline](baseline-male-higher-stem-career-interest-ai-literacy.md) — related
-- [Culturally integrated TEE-model Pancasila and Civic Education teaching materials significantly improve secondary students’ cultural literacy competence compared with conventional materials](tee-cultural-materials-improve-cultural-literacy.md) — related
+- [Secondary students taught with culturally integrated TEE-model Pancasila and Civic Education materials reported higher cultural literacy than students taught with conventional materials](tee-cultural-materials-improve-cultural-literacy.md) — related

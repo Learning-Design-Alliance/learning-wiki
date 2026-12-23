@@ -55,3 +55,4 @@ Quasi-experimental equivalent post-test only control group study of 60 eleventh-
 - [A Generative Learning-based biology module improves students' analytical thinking skills more than a conventional module](generative-learning-module-improves-analytical-thinking.md) — related
 - [Structured inquiry improves students' analyzing competence more than conventional teaching](structured-inquiry-improves-analyzing-competence.md) — related
 - [Metacognitive questioning produces higher post-intervention biology test scores than conventional classroom instruction in eighth-grade biology](metacognitive-questioning-biology-comprehension-gains.md) — related
+- [The INSPIRE learning model produced higher posttest problem-solving skills than discovery learning and guided inquiry among Grade 10 biology students (p < 0.05)](inspire-higher-problem-solving-posttest.md) — related

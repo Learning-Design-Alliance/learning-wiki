@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Amal Ahmed Elbilgahy and Fadiyah Jadid Alanazi 2025: no comparison group (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i3` The Intellectual, Eagerness and Health Skepticism domain of the opinions questionnaire showed a strong positive correlation with the overall Critical Thinking Ability Scale (r = 0.674, p < 0.001). [→ Amal Ahmed Elbilgahy and Fadiyah Jadid Alanazi 2025](#amal-ahmed-elbilgahy-and-fadiyah-jadid-alanazi-2025)

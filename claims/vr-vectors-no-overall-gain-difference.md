@@ -24,6 +24,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Campos E 2022: the intervention came bundled with another change (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q3 i?` On the complete 14-item pre-post questionnaire, control and experimental groups had similar normalized learning gains (0.38 and 0.36), with no significant difference. [→ Campos E 2022](#campos-e-2022)

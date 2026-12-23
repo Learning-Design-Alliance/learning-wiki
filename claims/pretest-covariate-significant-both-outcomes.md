@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Irwandi 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` The pretest covariate was significant for learning outcome (Sig. .007) and for religious character (Sig. .000), meaning higher pretest scores predicted higher posttest scores. [→ Irwandi 2022](#irwandi-2022)
@@ -54,3 +55,4 @@ ANCOVA covariate result from the same quasi-experiment: the pretest covariate fo
 - [Pretest scores strongly predict posttest essay performance in the planning experiment](pretest-covariate-strong-effect-essay-posttest.md) — a broader claim this one bears on
 - [Pretest scores significantly predicted posttest scores, supporting the pretest as an ANCOVA covariate in this study](pretest-covariate-significant-ancova-games-study.md) — a broader claim this one bears on
 - [Pretest (initial achievement) covariate significantly predicted posttest physics achievement](pretest-covariate-physics-achievement.md) — a broader claim this one bears on
+- [Pretest achievement significantly predicted posttest Basic Science achievement](pretest-predicts-posttest-basic-science.md) — related

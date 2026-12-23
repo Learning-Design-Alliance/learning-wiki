@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Ali Moazami-Goodarzi 2021: no comparison group · Ali Moazami-Goodarzi 2021 (2): no comparison group (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` Ninety-seven percent of teachers reported satisfaction with the overall Roundies program at post-test. [→ Ali Moazami-Goodarzi 2021](#ali-moazami-goodarzi-2021)

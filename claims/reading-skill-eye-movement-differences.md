@@ -84,3 +84,4 @@ Narrative review reporting an oculomotor study of oral and silent reading fluenc
 
 ## Related Claims
 - [The number of ocular fixations per line may serve as an index of acts of attention in children's reading](ocular-fixations-index-of-attention-reading.md) — related
+- [High-proficiency Tibetan readers showed larger saccade amplitudes, fewer fixations, and shorter total reading time than low-proficiency readers](tibetan-proficiency-main-effect-eye-movements.md) — a narrower finding that bears on this claim

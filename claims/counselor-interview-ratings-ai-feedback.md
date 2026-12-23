@@ -52,3 +52,4 @@ Post-experimental semi-structured interviews with the experimental group followi
 - [Students found AI effective for ideation and formatting but unreliable for practical experimental details](ai-effective-ideation-unreliable-practical-details.md) — related
 - [Students' main AI challenges are content reliability and depth, and most expect AI to serve as tutor, creative partner, and critical thinking partner rather than mere content generator](student-critical-ai-role-expectations.md) — related
 - [Interviewed students reported chatbots helped refine research questions, summarise studies, suggest ideas and propose methodological strategies](chatbot-supports-research-question-refinement-interviews.md) — related
+- [Two external raters rated LLM-generated news main points around 3.5-3.8 of 5 on readability, completeness, relevance, precision, and trustworthiness](conewsreader-summarizer-usability-ratings.md) — related

@@ -53,3 +53,5 @@ Two-way ANCOVA (Table 9) treated pretest scores as a covariate; the printed cova
 - [Group (AR vs non-AR) had no significant impact on math post-test scores when pre-test was the covariate](ancova-group-no-significant-impact-math-posttest.md) — related
 - [Pretest and posttest metacognitive scores correlated significantly (r = 0.359), supporting use of the pretest as covariate](pretest-posttest-correlation-metacognitive-covariate.md) — related
 - [Posttest learning outcomes and religious character correlate with pretest scores, with the pretest covariate significant for both outcomes](pretest-covariate-significant-both-outcomes.md) — a narrower finding that bears on this claim
+- [Pre-test scores significantly predict post-test achievement, underscoring the need to tailor instruction to initial knowledge levels](pre-test-covariate-predicts-achievement.md) — possibly the same claim (merge candidate)
+- [Pretest achievement significantly predicted posttest Basic Science achievement](pretest-predicts-posttest-basic-science.md) — related

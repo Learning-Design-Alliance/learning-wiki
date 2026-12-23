@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Ali Mert Şendil 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` The training group outperformed the control group on all physical performance outcomes after ANCOVA adjustment, with medium-to-large partial eta squared effect sizes (0.55–0.79). [→ Ali Mert Şendil 2026](#ali-mert-sendil-2026)

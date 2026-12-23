@@ -49,3 +49,4 @@ Two-month delayed post-test in the same 65-student single-group longitudinal stu
 - [Delayed post-test scores remained significantly higher than pre-test scores after C-IVAL, in one group with no comparison group](c-ival-long-term-gains.md) — related
 - [Vocabulary knowledge gained from eight encounters persisted over two weeks, with no significant immediate-to-delayed test differences](vocabulary-gains-persist-two-weeks.md) — related
 - [Phase 1 participants retained their knowledge gains at a 4-week follow-up, with a slight nonsignificant decline from post-test.](venomventure-4week-retention.md) — related
+- [Gains from the AI-literacy intervention were 86% retained at a three-month delayed post-test, with the between-group difference remaining significant (t = 6.82, p < 0.01)](delayed-post-test-86-percent-retention.md) — related

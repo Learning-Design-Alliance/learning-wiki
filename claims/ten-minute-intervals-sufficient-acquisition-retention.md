@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Khalafi A 2024: the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q1 i?` The authors conclude from their results that 10-minute intervals in a lecture seem sufficient to promote knowledge acquisition and retention. [→ Khalafi A 2024](#khalafi-a-2024)

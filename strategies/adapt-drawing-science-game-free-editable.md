@@ -53,6 +53,7 @@ The complete game "in Portuguese and English versions is available for free and 
 - [Implement active learning grassroots-style in developing-country universities using open educational resources, local context-rich editing, and students' smartphones](grassroots-active-learning-open-resources-smartphones-strategy.md)
 - [Five-step cross-cultural adaptation procedure: forward translation, back-translation, expert committee review, pre-test, and test-retest](five-step-questionnaire-cross-cultural-adaptation.md)
 - [Translate ready-made science outreach material into under-served languages using local professional astronomers](translate-outreach-material-into-underserved-languages.md)
+- [Culturally localize gamified learning tools beyond language translation, aligning with local pedagogical values](culturally-localize-gamification-strategy.md)
 
 ## Examples
 -

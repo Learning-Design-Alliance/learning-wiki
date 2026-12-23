@@ -59,3 +59,4 @@ Authors' observational report (type e) of the 35-session program: students were 
 - [Both performance groups felt peer assessment motivated their learning and mutual professional development](peer-assessment-motivates-mutual-learning.md) — related
 - [Giving every student a different dataset enabled peer helping and feedback between classmates](different-datasets-enable-peer-feedback.md) — related
 - [Observed cooperative lessons enacted the five CL principles, with strongest observer agreement on positive interdependence and individual accountability](lesson-observation-confirmed-five-cl-principles.md) — related
+- [Student social validity responses were generally favorable, with highest agreement for small-group or partner work and mixed responses on graphing](student-social-validity-favorable.md) — related

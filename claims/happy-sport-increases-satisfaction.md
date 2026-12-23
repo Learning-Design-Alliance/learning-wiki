@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Ros-Morente 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i1` Children who followed the Happy Sport program showed significantly higher satisfaction than those who did not, with a small effect size (ŋp2 = 0.035). [→ Ros-Morente 2022](#ros-morente-2022)

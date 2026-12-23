@@ -68,3 +68,4 @@ Rubric-based task completion data from the usability testing rounds, mapped to A
 - [Adapted SUS scores indicated above-average usability, with the round 2 median of 77.5 exceeding the industry average of 68](sus-median-77-5-above-average-usability.md) — related
 - [Focused rubric refinement that made required physics and scoring conditions explicit reduced AI–official disagreements on targeted questions (e.g., Grover item MAD 1.1 to 0.4 marks, r 0.70 to 0.82)](explicit-rubric-conditions-reduce-ai-disagreement.md) — related
 - [Usability testing flagged eight items for problems such as overlapping content, ambiguous phrasing and restricted applicability](usability-issues-flagged-items.md) — related
+- [Multistakeholder CBPR representation (caregivers, clinicians, lived experience) identified design considerations that single-partner approaches overlook](multistakeholder-design-requirements-tbi.md) — related

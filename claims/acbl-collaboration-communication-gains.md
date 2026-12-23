@@ -46,4 +46,4 @@ Post-training questionnaire on collaboration and communication (nine items, Tabl
 - [Participation in the iGEM competition develops students' lab, research, communication, project-management, and interdisciplinary teamwork skills](igem-participation-skill-development.md) — related
 - [Project-based learning is widely used in SynBio course designs and is associated with improved achievement, motivation, conceptual understanding, and collaboration skills](pbl-synbio-course-effectiveness.md) — related
 - [ACBL participants increased critical thinking test scores significantly more than controls over five-year follow-up](acbl-critical-thinking-gains.md) — related
-- [iGEM-based ACBL participants scored higher than matched controls on research-process abilities including literature processing, experimental design, presentation, and grant management](igem-acbl-research-ability-gains.md) — related
+- [iGEM-based ACBL participants rated their research-process abilities, including literature processing, experimental design, presentation, and grant management, higher than matched controls did](igem-acbl-research-ability-gains.md) — related

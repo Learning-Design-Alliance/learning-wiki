@@ -57,6 +57,7 @@ The article recommends that nursing education deliberately cultivate compassion,
 - [Use role-playing as a teaching method for clinical-skills training of operating room nursing students and revise the curriculum to include empathy](role-playing-teaching-method-or-nursing-curriculum.md)
 - [Use role play in science teaching to develop empathy and problem-solving while conveying global citizenship](role-play-astronomy-global-citizenship-strategy.md)
 - [Enhance empathy training through structured communication workshops and guided reflective activities woven into the simulation curriculum](structured-communication-workshops-empathy-training.md)
+- [Integrate self-compassion-based strategies (guided reflection, mindfulness exercises, emotional regulation techniques) into mental preparation programs for young athletes](integrate-self-compassion-youth-mental-preparation-strategy.md)
 
 ## Examples
 -

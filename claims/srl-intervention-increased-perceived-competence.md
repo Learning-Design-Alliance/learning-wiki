@@ -34,6 +34,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q3` · `i1` small
 > **Currency** · newest study 2023 · checked against its sources 2026-12-11 (automated, 2 of 2 entries) · not reviewed by a person
+> **Design limits** · Cunha J 2023: groups were assigned but students were analysed as independent · Cunha J 2023 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i1` A significant group x time interaction emerged for perceived competence, F(1, 177) = 6.994, p < 0.01, η2p = 0.038, a small effect by the article's benchmarks. [→ Cunha J 2023](#cunha-j-2023)

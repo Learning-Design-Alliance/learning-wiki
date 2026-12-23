@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Szilvia Szilágyi 2024: the intervention came bundled with another change · Szilvia Szilágyi 2024 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` First-year Computer Science Engineering students taught with the four-stage model achieved significantly better results on the cycloidal-curves post-test than the traditionally taught control group (Mann–Whitney U = 247). [→ Szilvia Szilágyi 2024](#szilvia-szilagyi-2024)
@@ -70,3 +71,4 @@ Descriptive statistics for the same quasi-experiment's post-test scores: "The 95
 - [Computer-assisted mathematics instruction through a computer algebra system at the transformation level produces higher parabola achievement than traditional teaching with ICT at the replacement level](cami-cas-transformation-beats-replacement-parabola-achievement.md) — related
 - [Multimedia-supported 7E model materials produced significantly higher post-test achievement than traditional teaching in fifth-grade science](multimedia-7e-posttest-advantage.md) — related
 - [Flipped classroom instruction produced higher achievement posttest scores than traditional instruction in an instructional technologies course for pre-service mathematics teachers](flipped-classroom-higher-achievement-preservice-math.md) — related
+- [The experimental group's post-test mathematical reasoning scores were significantly higher than the control group's](hbmr-experimental-beats-control-posttest.md) — related

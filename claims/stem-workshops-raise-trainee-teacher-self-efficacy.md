@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Guadalupe Martínez-Borreguero 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` Both methodologies produced statistically significant intra-group increases in teaching self-efficacy, but the inter-group post-test comparison favoured the experimental group. [→ Guadalupe Martínez-Borreguero 2022](#guadalupe-martinez-borreguero-2022)

@@ -51,6 +51,7 @@ The article's implementable session recipe runs in three phases. Phase 1 spends 
 - [Implement SST as pre-class self-study, a scenario simulation with role players and mannequin deterioration, debriefing, and post-class personalized feedback](sst-session-recipe-emergency-residents.md)
 - [Run in-situ simulation sessions in five stages from pre-briefing to immediate feedback](five-stage-insitu-simulation-session-structure.md)
 - [Standardized-patient simulation sessions with demonstration, practice, self-evaluation, teacher evaluation, and reflection diaries](sp-simulation-session-structure-nursing.md)
+- [Wrap the VR video observation in a structured 10-minute pre-briefing and 15-minute reflective debriefing following simulation standards](vr-prebriefing-debriefing-structure-strategy.md)
 
 ## Examples
 -

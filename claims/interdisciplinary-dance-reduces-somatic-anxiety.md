@@ -55,3 +55,4 @@ Repeated measures ANOVA on the somatic anxiety subscale of the Competitive State
 - [Student satisfaction correlates positively with self-confidence and negatively with somatic and cognitive anxiety](satisfaction-correlates-self-confidence-anxiety.md) — related
 - The subject-taught control group showed no significant knowledge increase while the interdisciplinary test group did — related
 - [The eight-month physical education program reduced somatic anxiety in experimental-group children in both First and Second Grade](pe-program-reduced-somatic-anxiety.md) — related
+- [The experimental group showed significantly lower post-intervention somatic anxiety than controls, but with the smallest effect of the nine outcomes (partial η2 = 0.051)](pst-somatic-anxiety-small-effect.md) — related

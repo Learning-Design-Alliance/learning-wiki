@@ -50,3 +50,4 @@ Fine-grained item-level examination of the significant factors in the quasi-expe
 - [Professor-student relationship quality correlates with multiple civic engagement outcomes in both directions](professor-relationship-quality-civic-engagement-bidirectional.md) — related
 - [Positive relationships with professors, community partners, and peer mentors are associated with increased intention to be civically engaged](positive-relationships-increase-civic-engagement-intention.md) — related
 - [Social justice pedagogies may not always transform structures nor make a uniform difference to all students, and the study's purposive sample limits generalisation](social-justice-pedagogy-limits-generalisation.md) — related
+- [Service-Learning significantly increases student teachers' socioeducational commitment, including awareness of social justice and socioeducational action](service-learning-increases-socioeducational-commitment.md) — related

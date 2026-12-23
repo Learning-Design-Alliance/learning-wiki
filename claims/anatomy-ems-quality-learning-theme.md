@@ -55,3 +55,4 @@ Thematic analysis of semi-structured interviews with 8 EMS students and 4 staff 
 - [Student paramedics reported that the realism of a group-based simulation assessment enhanced their engagement, decision-making and confidence](realism-enhanced-engagement-decision-confidence.md) — related
 - [Representative learning design preserves perception-action coupling needed for real-world clinical skill](representative-learning-design-clinical.md) — related
 - [AI-enhanced VR platforms offer immersive learning environments in three-dimensional space](ai-enhanced-vr-platforms-offer-immersive-learning-environments.md) — related
+- [VR-group students qualitatively perceived greater understanding, motivation, immersion, and reduced anticipatory anxiety for LP OSCE preparation](vr-positive-perceived-educational-value-qualitative.md) — related

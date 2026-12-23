@@ -52,6 +52,7 @@ The authors recommend integrating quantum computing into the undergraduate curri
 - [Embed GenAI into existing pedagogical strategies instead of undertaking full curriculum redesign](embed-genai-into-existing-pedagogical-strategies.md)
 - [Develop modular quantum sensing curricular resources that integrate into existing undergraduate quantum-related courses](modular-quantum-sensing-curricular-resources.md)
 - [Use a satellite-data-driven, web-accessible dose tool to connect space-weather theory with real-time radiation-protection practice for undergraduates](satellite-driven-realtime-tool-teaching-space-radioprotection.md)
+- [Reorganise existing curricular spaces such as physical education as relational learning environments structured around paired interaction](reorganise-curricular-spaces-as-relational-environments.md)
 
 ## Examples
 -

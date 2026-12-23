@@ -142,3 +142,5 @@ One-group pre-test/post-test study of 106 preregistration pharmacist trainees us
 - [Memorization improved from pretest to posttest but declined significantly by the 7-day retention test](poem-recall-gain-then-decline.md) — related
 - [Active mediation scores in the trained group continued rising from posttest to follow-up, a pattern the authors call a sleeper effect](parent-training-sleeper-effect.md) — related
 - [Sustained knowledge gains at 4-week follow-up were observed only in the intervention group; the control group's improvement was temporary and strongly dependent on baseline scores](sustained-followup-gains-only-intervention.md) — related
+- [The indicator 'instructions for medication use' showed reduced performance at delayed follow-up despite overall gains](instructions-for-medication-use-declined-at-followup.md) — a narrower finding that bears on this claim
+- [Self-rated self-achievement scores did not differ significantly between post-test and two-week follow-up in the experimental group](self-achievement-sustained-two-week-follow-up.md) — related

@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Dong L 2022: the intervention came bundled with another change · Dong L 2022 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i3` Posttest motivation differed significantly among the CALL, MALL, and FTF groups, with a large effect (partial eta squared = 0.82). [→ Dong L 2022](#dong-l-2022)

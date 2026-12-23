@@ -92,3 +92,4 @@ A synthesis of 29 intervention studies (1994–2004) with Grades 6–12 students
 - [Remedial reading programs show effects around 0.49 for struggling readers and 0.54 for more severe difficulties](remedial-reading-programs-effectful-struggling-readers.md) — related
 - [Anticipatory reading guides significantly improve reading comprehension scores for third-grade struggling readers compared to traditional instruction.](anticipatory-reading-guides-improve-third-grade-comprehension.md) — related
 - [Long, closely repeated interventions were favored in positive outcomes, but short modules can also be useful because they fit and are reusable across contexts](duration-long-favored-short-modules-useful.md) — related
+- [Easy-to-Read text format yields higher reading comprehension than hard-to-read format in university students without cognitive disabilities](e2r-format-higher-comprehension-than-hard-to-read.md) — related

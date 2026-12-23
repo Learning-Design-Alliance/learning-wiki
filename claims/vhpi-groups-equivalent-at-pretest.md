@@ -93,3 +93,6 @@ Chi-square test on the 2×4 contingency table of group by van Hiele level (VHL 0
 - [No significant pre-intervention difference in creative thinking scores between the experimental and control groups](pjbl-tps-pretest-no-significant-difference.md) — related
 - [No significant pre-test difference in basic knowledge between the spaced and conventional groups](pretest-no-difference-spaced-conventional-anesthesia.md) — related
 - [Post-test knowledge scores of experimental group teachers were significantly higher than control group teachers, after baseline equivalence was established](dildav-pilot-posttest-between-group-difference.md) — related
+- [Experimental and control groups were statistically equivalent on critical thinking skills at pretest](ctss-pretest-equivalence-groups.md) — related
+- [Before instruction, pre-service teachers in both groups were predominantly at the lower van Hiele levels of geometric thinking](pst-low-van-hiele-levels-at-entry.md) — related
+- [The experimental group made statistically significant gains in van Hiele geometric thinking after 13 weeks of van Hiele-based instruction](van-hiele-instruction-significant-within-group-gains.md) — related

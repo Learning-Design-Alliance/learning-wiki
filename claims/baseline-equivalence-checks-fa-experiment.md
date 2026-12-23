@@ -52,3 +52,4 @@ Prior to testing the FA effect, the study checked control variables in the whole
 - [Baseline equivalence held between conditions, but both groups scored far below the grade 8 proficiency cut score](assistments-baseline-equivalence-proficiency-gap.md) — related
 - [Treatment and control groups were statistically equivalent at baseline on math scores, gender, and age](rori-study-baseline-equivalence.md) — possibly the same claim (merge candidate)
 - [The two compared dental classes did not differ significantly in gender composition or previous scores at baseline](baseline-equivalence-cariology-cohorts.md) — related
+- [The control and experimental groups did not differ significantly at baseline in AI competence-level distribution](ticii-baseline-comparability.md) — related

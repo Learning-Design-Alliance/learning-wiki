@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The authors interpret expert supervision and accompaniment as key factors in the observed competence development
-description: The authors interpret expert supervision and accompaniment as key factors in the observed competence development
+title: "The authors interpret expert supervision and accompaniment as key factors in the gains in self-reported competence they observed, which the uncontrolled design does not test"
+description: "The authors interpret expert supervision and accompaniment as key factors in the gains in self-reported competence they observed, which the uncontrolled design does not test"
 id: expert-supervision-interpreted-as-key-factor
 status: review
 generated:
@@ -20,14 +20,15 @@ sources:
     rigour: 1
 ---
 
-# The authors interpret expert supervision and accompaniment as key factors in the observed competence development
+# The authors interpret expert supervision and accompaniment as key factors in the gains in self-reported competence they observed, which the uncontrolled design does not test
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Gallo-Giunzioni K 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q1 i?` The authors conclude that expert supervision enhanced learning and fostered development of key competencies for future professional practice. [→ Gallo-Giunzioni K 2026](#gallo-giunzioni-k-2026)
+`q1 i?` The authors conclude that expert supervision enhanced learning and fostered development of key competencies for future professional practice (self-reported). [→ Gallo-Giunzioni K 2026](#gallo-giunzioni-k-2026)
 
 ## Evidence
 
@@ -45,5 +46,5 @@ Authors' interpretation in the Discussion of their pre-post quasi-experimental s
 
 
 ## Related Claims
-- [A supervised simulated-patient accompaniment program produced statistically significant pre-post improvements in nine of ten evaluated competencies among third-year psychology students](supervised-simulated-patient-program-improved-nine-competencies.md) — a narrower finding that bears on this claim
+- [Third-year psychology students' self-reports improved significantly on nine of ten competencies from before to after a supervised simulated-patient accompaniment program](supervised-simulated-patient-program-improved-nine-competencies.md) — a narrower finding that bears on this claim
 - [Teamwork showed no significant pre-post change in the supervised simulated-patient program, unlike the other nine competencies](teamwork-no-significant-change-simulated-program.md) — related

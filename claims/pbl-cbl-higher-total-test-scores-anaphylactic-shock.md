@@ -66,3 +66,4 @@ Randomized two-group trial of 100 nursing undergraduates (n=50 per group) compar
 - [Course satisfaction was significantly higher in the DDBOO group than in the LBL group](ddboo-higher-course-satisfaction.md) — related
 - [Undergraduate occupational therapy interns taught with a multi-component BOPPPS-CBL programme scored significantly higher on post-test theoretical knowledge than interns receiving traditional lecture-based learning](boppps-cbl-higher-post-test-theoretical-knowledge-ot-interns.md) — related
 - [BOPPPS-based blended teaching yields higher total semester performance than conventional lecture-based teaching in undergraduate nursing students](boppps-blended-higher-semester-performance.md) — related
+- [AI-CAS-PBL students scored higher on post-test lipid metabolism knowledge and clinical application analysis than conventional PBL and LBL students](ai-cas-pbl-higher-post-test-knowledge-and-application.md) — related

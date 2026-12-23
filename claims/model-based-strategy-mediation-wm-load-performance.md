@@ -69,3 +69,4 @@ Monte Carlo simulation with 1000 replications using the observed path coefficien
 - [Participants earned higher corrected reward rates under low WM load than high WM load in a two-stage RL task](low-wm-load-higher-corrected-reward-rate.md) — related
 - [Model-based strategy use and intelligence positively predict RL learning performance, while WM load negatively predicts it](mixing-weight-intelligence-predict-rl-performance.md) — related
 - [The effect of tool type on hypervideo product quality is partially mediated by performing fewer macro-actions](macro-actions-mediate-tool-effect-on-product-quality.md) — related
+- [Calibration accuracy partially mediates the relation between functional isomorphism and carrier adaptation, and conditional strategy knowledge buffers the effect of distance](calibration-mediation-knowledge-moderation.md) — related

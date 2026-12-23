@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Case-based small-group emergency education increased care workers' emergency coping ability, including its basic life support and general first aid subscales"
-description: "Case-based small-group emergency education increased care workers' emergency coping ability, including its basic life support and general first aid subscales"
+title: "Care workers given case-based small-group emergency education with simulator practice rated their emergency coping ability higher than controls, including its basic life support and general first aid subscales"
+description: "Care workers given case-based small-group emergency education with simulator practice rated their emergency coping ability higher than controls, including its basic life support and general first aid subscales"
 id: cbl-program-increased-emergency-coping-ability
 status: review
 generated:
@@ -28,14 +28,15 @@ sources:
     rigour: 2
 ---
 
-# Case-based small-group emergency education increased care workers' emergency coping ability, including its basic life support and general first aid subscales
+# Care workers given case-based small-group emergency education with simulator practice rated their emergency coping ability higher than controls, including its basic life support and general first aid subscales
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Soon-Ok Kim 2021: the intervention came bundled with another change (practical training using a simulator) · Soon-Ok Kim 2021 (2): the intervention came bundled with another change (practical training using a simulator) (read from the study by two models, 2026-12-10)
 
 ## Subclaims
-`q2 i?` At posttest, the experimental group's emergency coping ability score was significantly higher than the control group's. [→ Soon-Ok Kim 2021](#soon-ok-kim-2021)
+`q2 i?` At posttest, the experimental group's emergency coping ability score was significantly higher than the control group's (self-reported). [→ Soon-Ok Kim 2021](#soon-ok-kim-2021)
 `q2 i?` Both subscales of emergency coping ability, basic life support performance and general first aid, were significantly higher in the experimental group. [→ Soon-Ok Kim 2021 (2)](#soon-ok-kim-2021-2)
 
 ## Evidence
@@ -66,5 +67,5 @@ Subscale analysis in the same study: the "basic life support performance score i
 ## Related Claims
 - [Case-based small-group emergency education increased care workers' confidence in communication more than lecture-based education](cbl-program-increased-communication-confidence.md) — related
 - [Case-based small-group emergency education increased care workers' self-efficacy in coping with emergencies more than lecture-based education](cbl-program-increased-coping-self-efficacy.md) — related
-- [Case-based small-group emergency education increased care workers' emergency knowledge more than lecture-based education](cbl-program-increased-emergency-knowledge.md) — related
+- [Care workers given case-based small-group emergency education with simulator practice rated their emergency knowledge higher than those given lecture-based education](cbl-program-increased-emergency-knowledge.md) — related
 - [Case-based small-group emergency education with practical training increased care workers' emergency performance more than lecture-based education](cbl-program-increased-emergency-performance.md) — related

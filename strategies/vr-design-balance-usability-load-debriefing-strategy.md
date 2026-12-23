@@ -79,6 +79,9 @@ The authors recommend that future VR simulations "incorporate prebriefing, intui
 - [Design balanced IVR learning environments that incorporate SRL elements, explicit metacognitive instruction, and adaptive scaffolds](balanced-ivr-srl-design-strategy.md)
 - [Incorporate a debriefing process after neurosurgical simulation, with attention to exo-virtual debrief design](debriefing-after-neurosurgical-simulation.md)
 - [Design VR learning with clear objectives, learner understanding, and emphasized relevant information to reduce cognitive load and improve acceptance](vr-learning-clear-objectives-usability-strategy.md)
+- [Support novice users in VR heritage learning with clear structure, simple interaction patterns, and age-appropriate guidance](novice-vr-support-clear-structure-strategy.md)
+- [Add an active sandbox familiarisation phase before formal VR scenarios](sandbox-familiarisation-before-formal-vr-scenarios.md)
+- [Selectively deploy VR for topics where immersive visualization adds clear instructional value, with teachers central to implementation](selective-teacher-guided-vr-deployment-strategy.md)
 
 ## Examples
 -

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Liao 2023: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i2` After adjusting for pretest scores, the sport education group's adjusted interpersonal interaction mean (M = 3.95) exceeded the direct instruction group's (M = 3.57), F = 6.66, p < 0.05, η2 = 0.07. [→ Liao 2023](#liao-2023)

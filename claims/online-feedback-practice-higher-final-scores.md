@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Dao V-P 2025: groups were assigned but students were analysed as independent · Dao V-P 2025 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i?` Students taught laboratory practice through the asynchronous online feedback practice model achieved higher average final scores than students taught through face-to-face practice. [→ Dao V-P 2025](#dao-v-p-2025)

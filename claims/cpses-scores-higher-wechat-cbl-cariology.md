@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Li Li 2021: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` Experimental-group students' CPSES cavity preparation scores (82.51, SD 6.82) were significantly higher than control-group scores (77.19, SD 5.98). [→ Li Li 2021](#li-li-2021)

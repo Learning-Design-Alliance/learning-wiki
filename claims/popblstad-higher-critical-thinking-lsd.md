@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Supratman 2021: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` LSD posthoc comparisons showed POPBLSTAD students' critical thinking skills were higher than STAD by 21.22%, POPBL by 16.11%, and conventional learning by 39.38%. [→ Supratman 2021](#supratman-2021)

@@ -46,7 +46,7 @@ Generalized additive modeling of game-use data from intervention participants, a
 
 ## Related Claims
 - [Higher cumulative Safe City game scores predict greater reductions in internalizing problems at 3 months postintervention](safe-city-game-score-internalizing.md) — related
-- [Spot the Danger and Matching mini-game performance predicts improvements in safety knowledge at 1 and 3 months postintervention](safe-city-minigame-performance-safety-knowledge.md) — related
+- [Among players, Spot the Danger and Matching mini-game performance predicts improvements in self-reported safety knowledge at 1 and 3 months postintervention](safe-city-minigame-performance-safety-knowledge.md) — related
 - [No relationship between Safe City game use parameters and changes in externalizing problems at 1 or 3 months](safe-city-no-externalizing-effect.md) — related
-- [MCQ mini-game performance shows curvilinear associations with safety knowledge gains and predicts internalizing improvements](safe-city-mcq-curvilinear-outcomes.md) — related
+- [Among players, MCQ mini-game performance shows curvilinear associations with gains in self-reported safety knowledge and predicts internalizing improvements](safe-city-mcq-curvilinear-outcomes.md) — related
 - [No significant differences between the Safe City game arm and the booklet control arm in mean changes in safety or psychosocial outcomes](safe-city-rct-null-group-differences.md) — related

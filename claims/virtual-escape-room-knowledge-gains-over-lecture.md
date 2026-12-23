@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2022 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Dimeo SP 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` Residents improved pre- vs post-quiz scores significantly for escape room content (UCI 77.8% to 88.9%, p = 0.028; Prisma 73.81% to 89.68%, p = 0.002) but not for lecture content (UCI p = 0.460; Prisma p = 0.236). [→ Dimeo SP 2022](#dimeo-sp-2022)

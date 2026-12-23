@@ -24,6 +24,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2024 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Dai S 2024: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Covariance analysis revealed significant differences between the experimental and control groups in both motor cognition and physical fitness awareness, with experimental girls and boys each outscoring their control counterparts. [→ Dai S 2024](#dai-s-2024)

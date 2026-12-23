@@ -53,3 +53,5 @@ Usability was assessed with the validated User Experience Questionnaire-Short (8
 - [Adding pedagogy to the teacher and pragmatism to the learner increases learning efficiency of goal-conditioned agents across all tested modalities](pedagogy-pragmatism-increase-gc-agent-efficiency.md) — related
 - [Participants rate HFS debriefing as providing significantly better feedback than the VR module](hfs-feedback-better-than-vr.md) — related
 - [Children's UX descriptions with tablet and math application split into pragmatic aspects (functionality, technical, ease of use) and hedonic experiences (enjoyable, exciting, confusing, upsetting)](children-ux-pragmatic-hedonic-categorisation.md) — related
+- [IVR usability was rated around 9 out of 10, with slightly higher scores in primary care than the hospital](ivr-usability-around-nine-higher-primary-care.md) — related
+- [The VR group rated engagement and usability higher than the traditional training group](vr-group-higher-engagement-usability.md) — reports the opposite

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Reneker Jennifer C. 2020: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q3 i?` Experimental-group athletes improved significantly more than controls on smooth pursuit, saccades, near-point convergence, peripheral vision, visual figure, joint position target, and neuromotor maze (p values between <0.0001 and 0.005), while cervical posture and balance exercises showed no significant training effect. [→ Reneker Jennifer C. 2020](#reneker-jennifer-c-2020)

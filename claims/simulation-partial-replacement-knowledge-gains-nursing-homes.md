@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2`–`i3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Olaussen C 2022 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q3 i2` Knowledge improvement from pre- to post-test was significantly higher in the intervention group than the control group with a medium to large effect size (Hedges' g = 0.6). [→ Olaussen C 2022](#olaussen-c-2022)

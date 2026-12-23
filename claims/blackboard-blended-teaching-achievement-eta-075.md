@@ -81,3 +81,4 @@ Effect-size estimation reported in the Results and Discussion section of the sam
 - [Integrating flipped learning with ICT tools produced significantly higher academic achievement than traditional instruction in a secondary ADT computing module](flipped-learning-ict-higher-adt-achievement.md) — related
 - [Blended teaching significantly enhances college students’ overall English proficiency by 9.2% relative to traditional teaching](blended-teaching-9-percent-overall-efl-gain.md) — related
 - [Effect sizes of mathematical software do not differ meaningfully by research class level, with all three levels showing very high effects](software-effect-by-class-level.md) — related
+- [The reported effect of the Camtasia-supported flipped program on self-achievement was very large (η² = 0.9795, d = 13.62)](camtasia-flipped-eta-squared-effect-size.md) — related

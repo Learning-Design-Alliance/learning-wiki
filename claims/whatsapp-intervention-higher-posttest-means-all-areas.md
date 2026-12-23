@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Nurses in a WhatsApp-based continued-learning intervention group show significantly higher post-intervention means than controls in all three learning areas
-description: Nurses in a WhatsApp-based continued-learning intervention group show significantly higher post-intervention means than controls in all three learning areas
+title: "Nurses in a continued-learning intervention delivered by WhatsApp and Zoom rated themselves significantly higher than controls did in all three learning areas"
+description: "Nurses in a continued-learning intervention delivered by WhatsApp and Zoom rated themselves significantly higher than controls did in all three learning areas"
 id: whatsapp-intervention-higher-posttest-means-all-areas
 status: review
 generated:
@@ -18,14 +18,15 @@ sources:
     rigour: 2
 ---
 
-# Nurses in a WhatsApp-based continued-learning intervention group show significantly higher post-intervention means than controls in all three learning areas
+# Nurses in a continued-learning intervention delivered by WhatsApp and Zoom rated themselves significantly higher than controls did in all three learning areas
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Jafree SR 2022: the intervention came bundled with another change (read from the study by two models, 2026-12-10)
 
 ## Subclaims
-`q3 i?` At post-intervention the intervention group's mean values are higher than the control group's for infection prevention and control, COVID-19 knowledge, and leadership and communication, and all three domains show significant results. [→ Jafree SR 2022](#jafree-sr-2022)
+`q3 i?` At post-intervention the intervention group's mean values are higher than the control group's for infection prevention and control, COVID-19 knowledge, and leadership and communication, and all three domains show significant results (self-reported). [→ Jafree SR 2022](#jafree-sr-2022)
 
 ## Evidence
 
@@ -44,5 +45,5 @@ Randomized-controlled trial of 208 nurses (106 intervention, 102 control) in Lah
 
 ## Related Claims
 - [After ANCOVA adjustment for confounders, the WhatsApp intervention significantly improved infection prevention and control and leadership and communication scores, but not COVID-19 knowledge](ancova-significant-two-of-three-domains.md) — reports the opposite
-- [Item-level post-test results show significant intervention-group advantages on specific knowledge, confidence, and ability items in all three learning areas](whatsapp-item-level-significant-improvements.md) — a narrower finding that bears on this claim
+- [Item-level post-test results show significant intervention-group advantages on specific self-rated knowledge, confidence, and ability items in all three learning areas](whatsapp-item-level-significant-improvements.md) — a narrower finding that bears on this claim
 - [Socio-demographic characteristics show no significant association with post-intervention learning except that BSc-degree nurses improved more than Diploma holders in leadership and communication](bsc-nurses-greater-leadership-learning-gains.md) — related

@@ -35,6 +35,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 3 causal `r1` · `q2` · `i2` medium
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Korlat S 2024 (3): the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Compared to participants in the control group, participants in the experimental group achieved higher scores on the third physics test (radioactivity thematic unit). [→ Korlat S 2024](#korlat-s-2024)

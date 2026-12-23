@@ -62,3 +62,4 @@ In the same randomized ANOVA design, the within-subjects test-time factor showed
 - [Real-world practice yields higher instrument-identification accuracy than tablet-based simulation or text-based study, with all conditions declining after one week](real-world-practice-beats-tablet-text-accuracy.md) — related
 - [Comprehension of the same instructional material does not differ between audiobook and e-text modes, but declines after two weeks](audiobook-etext-equivalent-comprehension-decline.md) — related
 - [Retention of CVS declined over one week in the reading condition but remained stable in the self-generation condition](retention-decline-reading-stable-generation.md) — related
+- [Digital-textbook practice produced higher day 7 knowledge scores than printed practice, though retention magnitude was not estimated](digital-textbook-higher-day7-knowledge.md) — related

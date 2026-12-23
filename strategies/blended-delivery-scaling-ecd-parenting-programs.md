@@ -52,6 +52,7 @@ This strategy pairs alternating home visits with telephone calls so a government
 - [Weekly home visits by trained community health workers teaching parenting skills as an early childhood stimulation strategy for disadvantaged children in developing countries](weekly-community-health-worker-home-visit-stimulation.md)
 - [Utilize Text Messaging for Parent Engagement](utilize_text_messaging_for_parent_engagement.md)
 - [Nurse-led multi-session training combining a hospital session with repeated home visits and follow-up phone calls](nurse-led-hospital-home-visit-training-strategy.md)
+- [Seven-week parent training combining e-learning modules with supervised online sessions to increase metacognitive talk](seven-week-elearning-parent-metacognitive-talk-training.md)
 
 ## Examples
 -

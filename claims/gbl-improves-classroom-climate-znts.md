@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Rodríguez-Ferrer JM 2023: groups were assigned but students were analysed as independent · Rodríguez-Ferrer JM 2023 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` After the GBL program, post-test ANOVA yielded statistically significant differences between the control group and the experimental groups in all classroom climate variables, in favor of the experimental groups. [→ Rodríguez-Ferrer JM 2023](#rodriguez-ferrer-jm-2023)

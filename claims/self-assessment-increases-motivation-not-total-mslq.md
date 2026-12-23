@@ -77,3 +77,4 @@ The same paired t-test analysis (Table 2, n = 65) shows the motivation post mean
 - [Both feedback types increased self-efficacy, test anxiety and cognitive/metacognitive strategy scores; extrinsic motivation rose only in the VDO-feedback group](feedback-improves-motivation-and-learning-strategies.md) — related
 - [No statistically significant pre-test–post-test differences in Motivational Beliefs and Self-Regulation Strategies construct means during the 2019–2020 emergency remote teaching semester](pbl-prepost-srl-constructs-no-difference-2020.md) — related
 - [The adaptive gamified group reported higher post-study intrinsic motivation and self-efficacy than the control group](adaptive-gamification-intrinsic-motivation-self-efficacy-gains.md) — related
+- [Post-intervention motivation increased from 2.83 to 4.12 and correlated with writing improvement (r = 0.49)](corpus-instruction-motivation-gain.md) — related

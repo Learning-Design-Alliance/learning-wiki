@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Ali Darejeh 2025: the intervention came bundled with another change (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q3 i?` NASA-TLX mental demand, physical demand, and effort were all significantly lower in VR than in the physical lab. [→ Ali Darejeh 2025](#ali-darejeh-2025)

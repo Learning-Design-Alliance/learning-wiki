@@ -54,6 +54,7 @@ The article recommends addressing the shortage of simulation tutors by having ne
 - [Peer-led continuing-education workshops by skillful iPad users to reduce the computer-proficiency gap](peer-led-ipad-workshops-reduce-proficiency-gap.md)
 - [Use junior doctors as near-peer tutors in roles beyond teaching delivery, including program design and organisation](junior-doctors-design-deliver-near-peer-revision-programs.md)
 - [Adopt trained peer-led debriefing as a supplementary strategy for high-fidelity simulation teaching](peer-led-debriefing-supplementary-strategy.md)
+- [Prepare peer tutors and form balanced groups when implementing peer-led skill instruction](peer-tutor-preparation-balanced-groups-strategy.md)
 
 ## Examples
 -

@@ -48,3 +48,4 @@ Pre-test descriptive analysis of all 96 participants before random assignment to
 ## Related Claims
 - [Most entering pre-service teachers in the sample were at van Hiele Levels 0–2, and none attained Level 5 before or after instruction](ghanaian-pts-low-van-hiele-levels-no-level-5.md) — related
 - [All three instructional groups improved on the van Hiele levels after the eight-week intervention, with L2 gains of 31.3% (NVH-CI), 50% (VH-PL) and 68.8% (VH-GSU)](all-groups-improved-vanhiele-posttest.md) — related
+- [Before instruction, pre-service teachers in both groups were predominantly at the lower van Hiele levels of geometric thinking](pst-low-van-hiele-levels-at-entry.md) — related

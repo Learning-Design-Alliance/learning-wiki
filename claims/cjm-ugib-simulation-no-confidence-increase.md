@@ -46,4 +46,4 @@ Quasi-experimental comparison of the simulated control group's pretest (n = 39) 
 - [A Tanner-CJM-based UGIB simulation scenario produced a statistically significant increase in nursing students' theoretical knowledge](cjm-ugib-simulation-knowledge-increase.md) — related
 - [The flipped-learning briefing increased nursing students' self-confidence in performing neonatal emergency nursing relative to the control group](flipped-briefing-increased-self-confidence.md) — related
 - [No statistically significant between-group difference in posttest total self-confidence or perceived stress after high-fidelity simulation versus theoretical instruction](hfs-no-posttest-between-group-difference-confidence-stress.md) — related
-- [A Tanner-CJM-based UGIB simulation scenario produced a statistically significant increase in nursing students' clinical performance skills](cjm-ugib-simulation-performance-increase.md) — related
+- [Nursing students' self-rated clinical performance skills were significantly higher after a Tanner-CJM-based UGIB simulation scenario](cjm-ugib-simulation-performance-increase.md) — related

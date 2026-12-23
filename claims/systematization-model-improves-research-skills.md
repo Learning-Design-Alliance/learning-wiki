@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Applying the four-component systematization model produced significantly higher post-test research skills in a quasi-experiment
-description: Applying the four-component systematization model produced significantly higher post-test research skills in a quasi-experiment
+title: "Education students' self-reported research skills were significantly higher at post-test after applying the four-component systematization model"
+description: "Education students' self-reported research skills were significantly higher at post-test after applying the four-component systematization model"
 id: systematization-model-improves-research-skills
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-12-22
 sources:
   - id: guerra-ayala-mj-2023
     title: Guerra Ayala MJ 2023
@@ -19,14 +18,14 @@ sources:
     rigour: 1
 ---
 
-# Applying the four-component systematization model produced significantly higher post-test research skills in a quasi-experiment
+# Education students' self-reported research skills were significantly higher at post-test after applying the four-component systematization model
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In a quasi-experimental pre-test/post-test study of 289 education students, applying the four-component systematization model produced significantly higher post-test research skills (Wilcoxon asymptotic significance 0.000). [→ Guerra Ayala MJ 2023](#guerra-ayala-mj-2023)
+`q2 i?` In a quasi-experimental pre-test/post-test study of 289 education students, applying the four-component systematization model produced significantly higher post-test research skills (Wilcoxon asymptotic significance 0.000) (self-reported). [→ Guerra Ayala MJ 2023](#guerra-ayala-mj-2023)
 
 ## Evidence
 

@@ -52,6 +52,7 @@ The article recommends creating professional development opportunities for in-se
 - [Train L2 teachers in social media and digital literacy through pre- and in-service teacher education](l2-teacher-social-media-digital-literacy-training.md)
 - [Train language instructors in L2 digital literacy within pre- and in-service teacher education](instructor-l2-digital-literacy-training.md)
 - [Integrate digital cultural detective games into teacher training curricula to build cultural competency](integrate-detective-games-teacher-training-curricula.md)
+- [Formally integrate and sustain digital-age teaching modules in pre-service teacher education with monitoring, capacity building, and tool provision](formal-integration-digital-age-teacher-education-strategy.md)
 
 ## Examples
 -

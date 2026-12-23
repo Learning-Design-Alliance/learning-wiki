@@ -13,7 +13,7 @@ generated:
 # Executive Function
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 236 claims (140 show a difference, 52 mixed, 44 no difference) · 148 studies (55 causal, 45 associational, 23 review, 18 quant-synthesis, 6 theoretical, 1 design), `q1`–`q4` · 43 of 148 report an effect size · 230 claims rest on one study
+> **Evidence** · 238 claims (142 show a difference, 52 mixed, 44 no difference) · 150 studies (57 causal, 45 associational, 23 review, 18 quant-synthesis, 6 theoretical, 1 design), `q1`–`q4` · 44 of 150 report an effect size · 232 claims rest on one study
 
 ## Description
 Executive function covers inhibitory control, updating working memory, and shifting between tasks or rules. It is measured by performance tasks (such as the Stroop, Flanker and dimensional card-sort tasks) and by teacher or parent ratings. It develops through childhood and adolescence, predicts school readiness and achievement, moderates designs that load self-direction on learners, and is the target of training programmes, whose effects rarely transfer beyond the trained tasks. It underlies [self-regulation](self-regulation.md) and [attention](attention.md) and overlaps with [working memory](working-memory.md).
@@ -274,6 +274,8 @@ Executive function covers inhibitory control, updating working memory, and shift
 - [Music intervention produces smaller and less robust gains in preschool cognitive flexibility than in inhibitory control or working memory](../claims/music-intervention-modest-cognitive-flexibility-gains.md) [~M] — measured as an outcome of the instruction studied
 - [PE interventions improved inhibitory control and cognitive flexibility, with greater cognitive flexibility gains in the interdisciplinary group](../claims/pe-improved-ic-cf-ig-cf-gains.md) [+W] — measured as an outcome of the instruction studied
 - [The nursery rhyme group showed a significant inhibitory-control advantage over control only at follow-up, possibly reflecting its simple, repetitive rhythmic structure](../claims/nursery-rhyme-inhibitory-control-follow-up-effect.md) [~M] — measured as an outcome of the instruction studied
+- [A 16-session Lumosity and Tetris game program produced higher post-test executive function scores than control in Saudi preschool children aged 5-6](../claims/digital-games-improve-executive-functions-preschool.md) [+W] — measured as an outcome of the instruction studied
+- [Joint phonological-awareness and executive-function training improves the executive functions themselves, with persistent one-year effects](../claims/combined-training-improves-executive-functions.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does a child's executive function predict achievement, and through what?* [Children's executive function at the beginning of pre-kindergarten predicts growth in mathematics achievement across the pre-kindergarten year](../claims/ef-predicts-preschool-math-growth.md) [+M]

@@ -65,3 +65,4 @@ Randomised trial with 84 undergraduates at one Dutch university, in which all fo
 - [Five of six SRL subdomain scores were significantly higher at posttest than pretest in the measured sample, while goal-setting scores did not change significantly](srl-subdomains-improved-except-goal-setting.md) — a narrower finding that bears on this claim
 - [A 10-week intracurricular intervention increased SRL in EFL undergraduates during emergency remote teaching](srl-intervention-increased-srl-efl-undergraduates.md) — related
 - [Significant Time x Intervention Condition interaction for all 10 outcome measures in both conditions](time-condition-interaction-all-ten-outcomes.md) — reports the opposite
+- [A brief digital SRL training raised secondary students’ self-reported metacognitive awareness, including planning and monitoring awareness](srl-training-raises-adolescent-metacognitive-awareness.md) — related

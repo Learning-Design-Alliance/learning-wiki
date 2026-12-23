@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A Social-Emotional Skills Training Program delivered in physical education classes significantly improved the social-emotional skills of youth school students (significant Group × Time interaction, η2 p = 0.33)
-description: A Social-Emotional Skills Training Program delivered in physical education classes significantly improved the social-emotional skills of youth school students (significant Group × Time interaction, η2 p = 0.33)
+title: "Youth school students' self-reported social-emotional skills developed more favorably with a Social-Emotional Skills Training Program in physical education classes than without it (significant Group × Time interaction, η2 p = 0.33)"
+description: "Youth school students' self-reported social-emotional skills developed more favorably with a Social-Emotional Skills Training Program in physical education classes than without it (significant Group × Time interaction, η2 p = 0.33)"
 id: sel-training-pe-youth-schools-significant-interaction
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-06
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-12-06
 sources:
   - id: malinauskas-r-and-malinauskiene-v-2021
     title: Malinauskas R and Malinauskiene V 2021
@@ -19,14 +18,15 @@ sources:
     rigour: 2
 ---
 
-# A Social-Emotional Skills Training Program delivered in physical education classes significantly improved the social-emotional skills of youth school students (significant Group × Time interaction, η2 p = 0.33)
+# Youth school students' self-reported social-emotional skills developed more favorably with a Social-Emotional Skills Training Program in physical education classes than without it (significant Group × Time interaction, η2 p = 0.33)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2021 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Malinauskas R and Malinauskiene V 2021: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-06)
 
 ## Subclaims
-`q3 i3` The Group by Time interaction of the RM-MANOVA was significant (Wilks' Lambda = 0.67; F(10,93) = 4.51; p = 0.00), with a large effect size η2 p = 0.33, indicating the training program changed pretest-to-posttest development differently between the experimental and control groups. [→ Malinauskas R and Malinauskiene V 2021](#malinauskas-r-and-malinauskiene-v-2021)
+`q3 i3` The Group by Time interaction of the RM-MANOVA was significant (Wilks' Lambda = 0.67; F(10,93) = 4.51; p = 0.00), with a large effect size η2 p = 0.33, indicating the training program changed pretest-to-posttest development differently between the experimental and control groups (self-reported). [→ Malinauskas R and Malinauskiene V 2021](#malinauskas-r-and-malinauskiene-v-2021)
 
 ## Evidence
 

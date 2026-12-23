@@ -49,3 +49,4 @@ Secondary outcome: six learners per group, drawn at random, were video-recorded 
 - [Global Ratings Scale total and domain scores did not differ significantly between IVR-trained and video-trained residents, nor did cadaveric task completion time](grs-and-cadaveric-time-null-results-ivr.md) — related
 - [Blinded video assessment showed good inter-rater reliability for checklist scores but poor, non-significant reliability for GRS scores](inter-rater-reliability-checklist-good-grs-poor.md) — related
 - [Multimodal active learning (flipped classroom plus modified Peyton's 4-steps during simulation) did not produce better composite learning outcomes than simulation alone for CVC insertion training](multimodal-active-learning-no-better-composite-cvc.md) — a broader claim this one bears on
+- [Median OSCE total scores did not differ between multimodal-training and conventional-training residents](osce-median-scores-no-difference.md) — related

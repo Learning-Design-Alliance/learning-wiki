@@ -55,3 +55,5 @@ Null finding from the logistic-regression and pairwise correlation analyses repo
 - [Post-exam anxiety is inversely correlated with OSCE score: students with the lowest post-OSCE anxiety achieved better scores](post-exam-anxiety-inversely-correlated-osce-score.md) — related
 - [Pre-exam anxiety did not correlate with OSCE score, and women reported higher pre-exam anxiety than men](pre-exam-anxiety-no-score-link-gender-difference.md) — a narrower finding that bears on this claim
 - [Test anxiety does not correlate with previous or impending academic performance in medical school](test-anxiety-uncorrelated-with-academic-performance.md) — possibly the same claim (merge candidate)
+- [Gender was not associated with OSCE scores or baseline state anxiety in this cohort](osce-gender-no-association.md) — related
+- [No statistically significant correlation was found between STAI-State anxiety and OSCE2 performance in either group](stai-osce-no-correlation.md) — a narrower finding that bears on this claim

@@ -35,6 +35,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 causal `r1`, 1 qualitative `r?` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Ngai SS-y 2023 (2): no comparison group · Ngai SS-y 2023 (3): no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` NGO leaders and social workers reported struggling to grasp the entire HKBM (Community) framework at an early stage, hindering implementation. [→ Ngai SS-y 2023](#ngai-ss-y-2023)

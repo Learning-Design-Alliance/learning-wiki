@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Evangelos Galanis 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` On the standardized composite of serve, groundstroke, and volley scores, the time × group interaction was significant (η2 = 0.37), with the intervention group performing better than controls. [→ Evangelos Galanis 2026](#evangelos-galanis-2026)

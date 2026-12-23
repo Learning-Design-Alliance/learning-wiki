@@ -68,3 +68,4 @@ Teacher interviews on attitudes: although TBL "had a higher class preparation wo
 - [TBL is associated with higher satisfaction, positive attitudes and motivation versus lecture, but preferences are mixed](tbl-feeling-of-learning-satisfaction-mixed.md) — a broader claim this one bears on
 - [Teacher preparation time for the flipped classroom was roughly three times that of the traditional classroom, contributing to teacher reluctance](flipped-classroom-teacher-preparation-burden.md) — related
 - [Teachers viewed the flipped classroom favourably overall but raised workload and student-preparation concerns, with experienced flipped teachers more receptive](fc-teacher-perception-workload-resistance.md) — related
+- [Intervention students report higher teaching satisfaction but perceive a heavier workload, with about 16 versus 7 hours of out-of-class learning](flipped-mini-cex-satisfaction-workload-paradox.md) — related

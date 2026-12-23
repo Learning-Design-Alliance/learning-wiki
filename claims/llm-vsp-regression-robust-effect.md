@@ -70,3 +70,7 @@ Multivariate linear regression on the matched sample (n=80) adjusting for baseli
 - [The flipped classroom score advantage remained significant after adjusting for baseline covariates, and gender was independently associated with examination scores](mooc-flipped-adjusted-score-advantage.md) — related
 - [The association between the humanism-centered approach and higher humanistic competence remains significant after adjustment for baseline characteristics](adjusted-regression-humanism-hpas-hsp.md) — related
 - [In multivariable regression, group membership remained a significant positive predictor of post-test scores on five of six outcomes after demographic covariates](regression-confirms-group-predictor.md) — related
+- [The integrated theory–practice group showed greater skill improvement than the conventional group after baseline adjustment in a non-randomized cohort of undergraduates](integrated-model-greater-skill-improvement-ancova.md) — related
+- [The group effect on post-test CFS remained significant after ANCOVA adjustment for baseline scores, department, and academic year](pk-ancova-group-effect.md) — related
+- [ANCOVA adjustment for baseline imbalance left significant post-test group differences on every outcome but did not remove design concerns](ppa-ancova-adjusted-robustness.md) — related
+- [Intervention effects on self-defense capacity remained robust after baseline-adjusted ANCOVA](pst-effects-robust-to-baseline-adjustment.md) — related

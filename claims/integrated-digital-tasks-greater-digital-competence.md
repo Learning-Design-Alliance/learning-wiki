@@ -46,4 +46,4 @@ Quasi-experiment in an ecophysiology course: experimental group did inquiry-base
 
 ## Related Claims
 - [The strongest digital-competence effects appeared in students' ability to independently and purposefully use digital tools within collaborative scientific inquiry](strongest-effects-independent-purposeful-digital-tool-use.md) — related
-- [A 14-week technology-enhanced educational model significantly improved digital competence across all dimensions (η2 = 0.46) among Kazakhstani master's students, with the strongest development in content creation and problem-solving](quasi-experimental-dc-gains-eta2-046.md) — related
+- [Kazakhstani master's students' self-reported digital competence rose across all dimensions (η2 = 0.46) after a 14-week technology-enhanced educational model, most in content creation and problem-solving](quasi-experimental-dc-gains-eta2-046.md) — related

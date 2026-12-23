@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Kim 2020: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` In one group, grades did not significantly change from the first to the second activity in proportion, composition or creativity after a second chance to iterate; hypothesis H2a was rejected. [→ Kim 2020](#kim-2020)

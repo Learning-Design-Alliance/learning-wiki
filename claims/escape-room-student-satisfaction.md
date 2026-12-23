@@ -57,3 +57,4 @@ Descriptive statistics (means, SDs) from the 15-item evaluation questionnaire co
 - [Classroom observation: collaborative TPS/m-Learning lessons showed more active students, presentation courage, and a fun learning atmosphere](observed-engagement-gains-tps-mlearning.md) — related
 - [ICU new nurses were satisfied with escape room training and mostly willing to repeat it](escape-room-satisfaction-willingness-icu-new-nurses.md) — related
 - [Experiments and questionnaires were the dominant evaluation methods for ILEs, with evaluations showing improved performance and engagement but usability issues](ile-review-evaluation-methods-outcomes.md) — a broader claim this one bears on
+- [Students reported high post-intervention learning satisfaction and self-confidence after the digital escape room](toddmed-high-satisfaction-self-confidence.md) — related

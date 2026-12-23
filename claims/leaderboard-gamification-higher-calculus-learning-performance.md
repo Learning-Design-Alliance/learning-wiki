@@ -41,6 +41,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Ortiz-Rojas 2025: groups were assigned but students were analysed as independent · Ortiz-Rojas 2025 (2): groups were assigned but students were analysed as independent · Ortiz-Rojas 2025 (3): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Repeated-measures ANOVA revealed a significant main difference in condition over time on learning performance. [→ Ortiz-Rojas 2025](#ortiz-rojas-2025)

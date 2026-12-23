@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2025 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Ali Darejeh 2025: the intervention came bundled with another change (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q3 i?` NASA-TLX frustration was significantly higher in VR (M = 5.06) than in the physical lab (M = 1.71). [→ Ali Darejeh 2025](#ali-darejeh-2025)

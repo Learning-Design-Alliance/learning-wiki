@@ -42,8 +42,8 @@ The article recommends that future emergency education for care workers pair cas
 
 - [Case-based small-group emergency education increased care workers' confidence in communication more than lecture-based education](../claims/cbl-program-increased-communication-confidence.md) [+W]
 - [Case-based small-group emergency education increased care workers' self-efficacy in coping with emergencies more than lecture-based education](../claims/cbl-program-increased-coping-self-efficacy.md) [+W]
-- [Case-based small-group emergency education increased care workers' emergency coping ability, including its basic life support and general first aid subscales](../claims/cbl-program-increased-emergency-coping-ability.md) [+W]
-- [Case-based small-group emergency education increased care workers' emergency knowledge more than lecture-based education](../claims/cbl-program-increased-emergency-knowledge.md) [+W]
+- [Care workers given case-based small-group emergency education with simulator practice rated their emergency coping ability higher than controls, including its basic life support and general first aid subscales](../claims/cbl-program-increased-emergency-coping-ability.md) [+W]
+- [Care workers given case-based small-group emergency education with simulator practice rated their emergency knowledge higher than those given lecture-based education](../claims/cbl-program-increased-emergency-knowledge.md) [+W]
 - [Case-based small-group emergency education with practical training increased care workers' emergency performance more than lecture-based education](../claims/cbl-program-increased-emergency-performance.md) [+W]
 
 ## Related Strategies

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Irwanto Irwanto 2025: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i3` Posttest academic achievement was significantly higher in the VR group (M = 11.44, SD = 2.062) than the control group (M = 8.98, SD = 2.198), t(84) = 5.363, p < 0.001, d = 1.15. [→ Irwanto Irwanto 2025](#irwanto-irwanto-2025)

@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Izadpanah S 2024: groups were assigned but students were analysed as independent · Izadpanah S 2024 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i3` Smart technology significantly affects elementary EFL learners' academic seriousness; the ANCOVA group effect corresponds to a partial eta squared of 0.271 printed in Table 5. [→ Izadpanah S 2024](#izadpanah-s-2024)

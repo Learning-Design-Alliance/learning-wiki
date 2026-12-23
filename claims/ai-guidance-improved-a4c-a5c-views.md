@@ -51,3 +51,4 @@ Randomized controlled trial sub-analysis of specific view scores in the proficie
 - [No statistically significant differences between AI-enhanced and non-AI groups on the other individual echocardiography views](ai-guidance-no-gain-other-echocardiography-views.md) — related
 - [Fellow image quality matched technicians for PLAX and A5C views but was significantly worse for the A3C view](fellow-image-quality-a3c-worse.md) — related
 - [AI guidance improved handheld ultrasound acquisition, while unsupervised device provision did not improve proficiency](handheld-ultrasound-ai-guidance-unsupervised-practice.md) — a broader claim this one bears on
+- [Digital-textbook practice produced higher A4C image-interpretation mini-OSCE scores than printed practice in introductory echocardiography](digital-textbook-higher-a4c-mini-osce.md) — related

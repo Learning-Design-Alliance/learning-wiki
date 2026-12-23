@@ -62,3 +62,4 @@ Same RCT; clinical thinking exam worth 100 points using a novel case not previou
 - [Flipped classroom residents achieve higher post-training theoretical test scores, with equivalent pre-training baseline scores](fc-higher-post-training-theoretical-scores.md) — related
 - [CBL-PBL training yields substantially higher professional knowledge test scores than LBL](cbl-pbl-higher-professional-knowledge-test-scores.md) — related
 - [BOPPPS effect on knowledge examination scores is larger for undergraduates (SMD 1.75) than for university graduates (SMD 0.80)](boppps-kes-larger-effect-undergraduates-than-graduates.md) — related
+- [BOPPPS-PBL students earned significantly higher total course scores than LBL students in clinical pharmacotherapeutics](boppps-pbl-higher-total-course-scores.md) — related

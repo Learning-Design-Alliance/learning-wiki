@@ -46,5 +46,5 @@ The same ANCOVA analysis of the two course groups (PL, 24; DL, 47) for creative 
 
 ## Related Claims
 - [Both the GenAI group and the conventional-tools group showed significant pre-to-post gains in creative problem-solving and creative curiosity](both-groups-gains-creative-constructs-pre-post.md) — related
-- [Collaborating with generative AI in a digital content contest enhanced university students’ creative problem-solving more than creating content with conventional digital tools](genai-collaboration-enhances-creative-problem-solving.md) — related
+- [University students who collaborated with generative AI in a digital content contest reported stronger creative problem-solving than those who created content with conventional digital tools](genai-collaboration-enhances-creative-problem-solving.md) — related
 - [Solving a creative problem-solving task with ChatGPT is perceived as easier and requires less mental effort, but is not more interesting](chatgpt-lower-perceived-difficulty-effort-no-interest.md) — related

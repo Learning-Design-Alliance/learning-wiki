@@ -52,3 +52,4 @@ Likert-scale podcasting contribution questionnaire given to the 17 male experime
 - [Students value video podcasts mainly for convenience of on-the-go, anywhere learning](podcast-valued-for-convenience.md) — a narrower finding that bears on this claim
 - [Saudi EFL students reported positive motivation toward podcast-based listening learning (overall M = 3.77)](podcast-motivation-positive-efl-students.md) — related
 - [Participants held positive attitudes toward both listening practices, with LBRWL attitudes relatively stronger than RWL attitudes](positive-attitudes-lbrwl-stronger.md) — related
+- [Experimental-group analysts reported predominantly positive perceptions of the AI component's usefulness, acceptance, and productivity potential, with mixed views on role replacement](analyst-perceptions-ai-component-survey.md) — related

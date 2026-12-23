@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q3` · `i3` large
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Elzeky MEH 2022: no comparison group (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q3 i3` At T2 in the study group, confidence correlated with skills knowledge (r = 0.373) and skills performance (r = 0.247), and skills performance correlated with skills knowledge (r = 0.409). [→ Elzeky MEH 2022](#elzeky-meh-2022)

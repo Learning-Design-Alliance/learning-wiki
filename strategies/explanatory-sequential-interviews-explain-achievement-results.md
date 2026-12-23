@@ -38,7 +38,7 @@ This strategy implements a mixed-methods explanatory sequential design: first ru
 
 ## Claims
 
-- [Interview themes indicated PBL produced deeper and more meaningful learning, increased specialty knowledge, and provided more enjoyable and active learning](../claims/pbl-deeper-meaningful-enjoyable-learning-interviews.md) [+W]
+- [In interviews, students said PBL gave them deeper and more meaningful learning, more specialty knowledge, and more enjoyable and active learning](../claims/pbl-deeper-meaningful-enjoyable-learning-interviews.md) [+W]
 - [Students in a problem-based learning class showed higher academic achievement in a postgraduate research methods course than students in a lecture-based learning class](../claims/pbl-higher-achievement-research-methods-quasiexperiment.md) [+W]
 - [Interview themes indicated PBL increased students' thesis-project skills, enhanced their autonomy and independence, and promoted their dignity and status](../claims/pbl-thesis-skills-autonomy-dignity-interviews.md) [+W]
 

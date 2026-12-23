@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2024 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Seyedeh Nayereh Falahan 2024: the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Immediately and one month after the intervention, the virtual PBL group scored significantly higher than the control group on CPR performance (P < 0.001). [→ Seyedeh Nayereh Falahan 2024](#seyedeh-nayereh-falahan-2024)

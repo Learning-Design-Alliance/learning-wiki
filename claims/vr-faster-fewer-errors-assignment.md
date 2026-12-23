@@ -51,3 +51,4 @@ ANOVA of in-game performance times and recorded errors for the VR (n = 40) and D
 - [The augmented-cues VR group completed the first real trial significantly faster than the no-training control group, while the conventional VR group's advantage was not statistically significant](atv-first-trial-faster-than-real-only-control.md) — related
 - [Greater video game familiarity was associated with reduced travel times and reduced errors on both platforms](game-familiarity-faster-travel-fewer-errors.md) — related
 - [No significant knowledge-score difference between the VR-device group and the desktop group, with VR slightly lower and harder to complete](vr-vs-desktop-no-significant-difference-covid-system.md) — reports the opposite
+- [Adaptive video passthrough enabled faster controller learning with fewer errors than animated virtual controllers](passthrough-faster-controller-learning-fewer-errors.md) — related

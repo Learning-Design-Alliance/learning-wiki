@@ -101,3 +101,4 @@ Qualitative thematic analysis of open-ended responses independently coded by two
 - [Learners strongly preferred VR training, citing hazard-free practice, repeatability, and embedded step-by-step guidance](learner-preference-vr-hazard-free-repeatable.md) — related
 - [Qualitative student reflections indicate that perceptions of attention, relevance, confidence, and satisfaction were enhanced by XR-immersive labs](xr-labs-reflections-arcs-enhanced.md) — related
 - [Blended-learning students' open-ended feedback requested more practice time, more pathological cases, and a brief review of online theory at the session start](blended-student-feedback-themes.md) — related
+- [Thematic analysis of student feedback identified engagement and integration benefits of the three-step model alongside implementation barriers of digital practice time and equipment access](student-feedback-themes-three-step.md) — related

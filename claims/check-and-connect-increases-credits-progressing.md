@@ -56,3 +56,4 @@ The 1998 randomized trial in Minneapolis public high schools (92 students in the
 - [ALAS increases the likelihood that high-risk students remain enrolled in school at the end of the intervention](alas-staying-in-school-positive-end-of-intervention.md) — related
 - [Check & Connect mentoring had no detectable impact on engagement, academic progress, dropout, or graduation for at-risk general education high school students](check-connect-no-impact-general-education-at-risk.md) — related
 - [The Shaping the Social intervention reduced school dropout in vocational education over 2 years (36% vs 40%; OR = 0.86)](shaping-social-reduced-vocational-dropout.md) — related
+- [A synergistic social work–ethnic education intervention is associated with a larger reduction in dropout risk at follow-up than usual support among male Zhuang vocational students](synergistic-intervention-lower-dropout-risk-vocational.md) — related

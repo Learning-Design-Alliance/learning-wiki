@@ -46,6 +46,7 @@ The article argues that examining EDA and its relationship to regulation is chal
 ## Related Strategies
 
 - [Develop a reliable coding scheme as a distinct stage of an SLA meta-analysis](develop-reliable-coding-scheme-sla-meta-analysis.md)
+- [Use instructional event timestamps to define event-boundary EDA comparisons between conditions](event-boundary-eda-timestamp-strategy.md)
 
 ## Examples
 -

@@ -53,6 +53,7 @@ As a future study perspective, the authors propose integrating Large Scale Langu
 - [Future direction: more dynamic adaptation of virtual patients to contextual factors for a diverse, adaptable learning experience](dynamic-vp-contextual-adaptation-future-direction.md)
 - [Use dynamically generated AI assessments to enable future studies of expert tutors in natural contexts](ai-generated-assessments-expert-tutor-studies.md)
 - [Integrate LLM-driven avatars and multimodal feedback to enable dynamic, context-dependent sales dialogue practice](llm-avatars-future-vr-sales-training.md)
+- [Configure an AI tutor with a machinist persona and scaffolded, proximity-triggered dialogue in a virtual workshop](ai-tutor-scaffolded-machinist-dialogue.md)
 
 ## Examples
 -

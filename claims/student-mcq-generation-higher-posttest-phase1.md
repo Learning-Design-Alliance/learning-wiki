@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q4` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Pankaj Gupta 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q4 i3` In Phase 1 (dental restorative composites), the intervention group scored significantly higher on the post-test than the control group (d = 1.38). [→ Pankaj Gupta 2026](#pankaj-gupta-2026)

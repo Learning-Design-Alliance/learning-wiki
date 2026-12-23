@@ -54,3 +54,5 @@ Only-posttest static-group comparison of 140 grade-ten students (70 PBL, 70 CL) 
 - [Problem-based learning produces significantly higher lateral thinking skill gains than conventional instruction in high school biology](pbl-higher-lateral-thinking-gains-biology.md) — related
 - [PBL combined with computer simulation significantly improves students’ creative thinking skills compared with PBL only and conventional instruction](pbl-simulation-improves-creative-thinking-physics.md) — related
 - [The RANDAI learning model has a statistically significant effect on pre-service biology teachers' critical thinking skills.](randai-ancova-effect-critical-thinking.md) — related
+- [The experimental group significantly outperformed the control group on the final critical thinking test (η² = 0.80)](experimental-outperformed-control-final-test.md) — related
+- [Grade 11 students taught with STEM–PBL achieved significantly higher mathematical literacy outcomes than students receiving conventional instruction](stem-pbl-higher-mathematical-literacy-grade-11.md) — related

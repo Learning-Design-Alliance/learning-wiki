@@ -1,0 +1,49 @@
+---
+type: claim
+title: Self-directed GenAI use does not significantly differ from traditional instruction on posttest Teaching Self-efficacy
+description: Self-directed GenAI use does not significantly differ from traditional instruction on posttest Teaching Self-efficacy
+id: self-directed-genai-no-efficacy-gain
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-23
+evidence_strength: moderate
+newest_evidence: 2026
+sources:
+  - id: wang-x-2026
+    title: Wang X 2026
+    q: 3
+    i: "?"
+    kind: causal
+    rigour: 2
+---
+
+# Self-directed GenAI use does not significantly differ from traditional instruction on posttest Teaching Self-efficacy
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r2` · `q3`
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q3 i?` The pairwise difference between the self-directed GenAI use group and the traditional instruction group on posttest Teaching Self-efficacy was not statistically significant (p = .648); equivalence was not tested. [→ Wang X 2026](#wang-x-2026)
+
+## Evidence
+
+### Wang X 2026
+
+Wang X, Chen C and Li S (2026) Enhancing pre-service teachers' GenAI literacy and teaching self-efficacy through teacher-guided GenAI use: a quasi-experimental study. Front. Educ. 11:1955702. https://doi.org/10.3389/feduc.2026.1955702
+
+`q3 · i?` · `causal · r2`
+
+Post hoc pairwise comparison from the self-efficacy ANCOVA in the same 102-participant quasi-experiment; the self-directed group's adjusted mean (70.7) did not significantly differ from the traditional group's (69.0), p = .648.
+
+> "The difference between the traditional instruction group and the self-directed GenAI use group was not significant, p = .648."
+
+## Discussion
+
+
+## Related Claims
+- [Self-directed GenAI use does not significantly differ from traditional instruction on posttest GenAI literacy](self-directed-genai-no-literacy-gain.md) — related
+- [Teacher-guided GenAI use yields higher adjusted posttest Teaching Self-efficacy than both comparison groups, with a modest effect](teacher-guided-genai-higher-self-efficacy.md) — related
+- [Teacher-guided GenAI use yields higher adjusted posttest GenAI literacy than both self-directed GenAI use and traditional instruction](teacher-guided-genai-higher-literacy.md) — related
+- [No statistically significant difference between the CALL group and the MALL group on motivation, anxiety, or self-efficacy](no-call-mall-difference-psychological-gains.md) — related

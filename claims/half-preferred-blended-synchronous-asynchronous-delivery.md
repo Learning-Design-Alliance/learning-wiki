@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Meixun Zheng 2021: no comparison group (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q3 i?` For preferred delivery method, about half of students in each class chose a combination of synchronous and asynchronous online learning. [→ Meixun Zheng 2021](#meixun-zheng-2021)

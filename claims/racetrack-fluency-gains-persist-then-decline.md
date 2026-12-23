@@ -41,6 +41,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3` · `i0`–`i3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Anne Barwasser 2022: groups were assigned but students were analysed as independent · Anne Barwasser 2022 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i3` Bonferroni pairwise comparisons showed the treatment group's increase in words read correctly versus pretest remained significant at follow-up 1 (d = 4.09) and follow-up 2 (d = 3.59). [→ Anne Barwasser 2022](#anne-barwasser-2022)

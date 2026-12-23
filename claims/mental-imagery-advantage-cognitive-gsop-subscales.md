@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2009 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Komesu Yuko 2009: the intervention came bundled with another change (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q3 i?` Imagery-group ratings exceeded controls in 3 of 6 GSOP items: knowledge of instrument, flow of operation, and knowledge of procedure; respect for tissue, time and motion, and instrument handling did not differ significantly. [→ Komesu Yuko 2009](#komesu-yuko-2009)

@@ -48,6 +48,7 @@ Based on the Optimal Development Zone finding, the authors recommend differentia
 - [Provide structured end-of-exercise tasks with model solutions in introductory coding courses](structured-end-of-exercise-tasks-strategy.md)
 - [Provide differentiated scaffolding in chatbot-supported game-based learning: challenging open tasks for high achievers, specific cues and engaging videos for low achievers](differentiated-scaffolding-chatbot-game-learning.md)
 - [Proficiency-tailored scaffolding and negotiation cues during chatbot interaction](proficiency-tailored-scaffolding-negotiation-cues.md)
+- [Assess baseline cognitive profiles and personalize training through differentiated content and tiered complexity modules](baseline-cognitive-profile-personalized-training-strategy.md)
 
 ## Examples
 -

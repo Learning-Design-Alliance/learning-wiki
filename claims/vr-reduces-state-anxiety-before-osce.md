@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Concannon Brendan Joseph MSc 2020: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i2` At TP2 (one week before the OSCE), YesVR students showed significantly less state anxiety than NoVR students (Cohen d=0.65). [→ Concannon Brendan Joseph MSc 2020](#concannon-brendan-joseph-msc-2020)
@@ -55,3 +56,5 @@ Prospective, experimental, nonrandomized controlled trial of 49 first-year OT st
 - [Participation in a peer-led mock OSCE significantly reduced state anxiety during the summative OSCE among fifth-semester medical students](peer-led-mock-osce-reduces-state-anxiety.md) — related
 - [Greater total study time was associated with higher peak state anxiety, with no significant difference in study time between groups](study-time-correlates-with-peak-anxiety.md) — related
 - [Direction of anxiety findings varies with the comparator: immersive interventions favoured over usual preparation, but facilitated simulation favoured over immersive technology](comparator-determines-anxiety-finding-direction.md) — a broader claim this one bears on
+- [No statistically significant difference in anxiety change (STAI-Y1) between the three teaching modalities before an LP OSCE](no-stai-anxiety-change-difference-three-modalities.md) — related
+- [VR-group students qualitatively perceived greater understanding, motivation, immersion, and reduced anticipatory anxiety for LP OSCE preparation](vr-positive-perceived-educational-value-qualitative.md) — related

@@ -48,3 +48,4 @@ Thematic analysis of open-ended questionnaires via Google Forms after the experi
 - [Participants rated the Metaverse Lanna Dance platform as acceptable and good in usability, with an average SUS score of 77](metaverse-lanna-sus-usability.md) — related
 - [A single-session Metaverse-based Lanna Dance learning environment significantly improved participants' knowledge acquisition](metaverse-lanna-knowledge-gains.md) — related
 - [In one single-group pre-post study, self-reported intrinsic motivation scores rose from pre-test to post-test across perceived competence, interest, and effort after Metaverse-based Lanna Dance learning](metaverse-lanna-intrinsic-motivation.md) — related
+- [Media students' understanding of cultural content rose significantly from pre-test to post-test after a metaverse-based learning experience, in one uncontrolled pre-post study](metaverse-understanding-pre-post-improvement.md) — related

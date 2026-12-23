@@ -49,3 +49,4 @@ Post-experience UTAUT questionnaire (EE, PE, BITU, ATUT items on a 7-point Liker
 - [Focus-group participants report that VR-based pedagogical agents positively impacted their learning through engagement and deep understanding](vr-pas-focus-groups-positive-learning-experience.md) — related
 - [Learning gains do not differ significantly between VR-based and computer-based pedagogical agents](no-significant-learning-gain-difference-vr-vs-desktop-pas.md) — related
 - [Learners using both VR-based and computer-based pedagogical agents achieve statistically significant learning gains](pa-vr-significant-learning-gains-both-modalities.md) — related
+- [Both training modalities were rated favorably for acceptability, effectiveness, and ease of use, with no significant group differences in social validity](social-validity-favorable-both-modalities.md) — related

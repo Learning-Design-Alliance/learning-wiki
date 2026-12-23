@@ -51,3 +51,4 @@ Pilot RCT OSCE results for the shoulder pain scenario: between-group Mann–Whit
 - [Audio-recorded OSCE assessment cannot capture non-verbal communication, a stated limitation of the trial](audio-recording-limits-nonverbal-assessment.md) — related
 - [History-taking and patient-education OSCE components improve after both modules, while patient-physician interaction improves only after the SP module](ppi-component-improves-only-after-sp-module.md) — related
 - [Some active-comparator studies did not show AI-VP superiority: overall OSCE differences were not statistically significant in one pilot RCT comparing AI chatbot with peer role-play](ai-chatbot-not-superior-peer-role-play-osce.md) — related
+- [No significant difference between training groups on the shoulder portion of the physical exam (p = 0.263)](shoulder-portion-no-significant-difference.md) — related

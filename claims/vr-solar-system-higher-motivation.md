@@ -1,0 +1,68 @@
+---
+type: claim
+title: Students taught the Solar System through VR reported significantly higher post-test motivation toward science learning than traditionally taught students, controlling for pre-test motivation
+description: Students taught the Solar System through VR reported significantly higher post-test motivation toward science learning than traditionally taught students, controlling for pre-test motivation
+id: vr-solar-system-higher-motivation
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-23
+evidence_strength: moderate
+newest_evidence: 2026
+sources:
+  - id: deefallah-alshorman-2026
+    resource: "https://doi.org/10.18178/ijiet.2026.16.11.2745"
+    title: "Deefallah Alshorman, Hebah Alkhasoneh, Wael Mohammad Alshurman, and Rakez Al-Ararah. (2026). Exploring the Effects of Virtual Reality-based Learning on Motivation and Academic Achievement in Elementary Education. International Journal of Information and Education Technology, Vol. 16, No. 11, 2026. https://doi.org/10.18178/ijiet.2026.16.11.2745"
+    author: Deefallah Alshorman, Hebah Alkhasoneh, Wael Mohammad Alshurman, and Rakez Al-Ararah
+    q: 2
+    i: 3
+    kind: causal
+    rigour: 2
+  - id: deefallah-alshorman-2026-2
+    resource: "https://doi.org/10.18178/ijiet.2026.16.11.2745"
+    title: "Deefallah Alshorman, Hebah Alkhasoneh, Wael Mohammad Alshurman, and Rakez Al-Ararah. (2026). Exploring the Effects of Virtual Reality-based Learning on Motivation and Academic Achievement in Elementary Education. International Journal of Information and Education Technology, Vol. 16, No. 11, 2026. https://doi.org/10.18178/ijiet.2026.16.11.2745"
+    author: Deefallah Alshorman, Hebah Alkhasoneh, Wael Mohammad Alshurman, and Rakez Al-Ararah
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 2
+---
+
+# Students taught the Solar System through VR reported significantly higher post-test motivation toward science learning than traditionally taught students, controlling for pre-test motivation
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i3` large
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i3` Adjusted post-test motivation on a five-point scale was 4.36 for the VR group versus 3.57 for the control group, F(1, 43) = 31.75, p < 0.001, partial η² = 0.42. [→ Deefallah Alshorman 2026](#deefallah-alshorman-2026)
+
+## Evidence
+
+### Deefallah Alshorman 2026
+
+Deefallah Alshorman, Hebah Alkhasoneh, Wael Mohammad Alshurman, and Rakez Al-Ararah. (2026). Exploring the Effects of Virtual Reality-based Learning on Motivation and Academic Achievement in Elementary Education. International Journal of Information and Education Technology, Vol. 16, No. 11, 2026. https://doi.org/10.18178/ijiet.2026.16.11.2745
+
+`q2 · i3` · `causal · r2`
+
+One-factor ANCOVA on post-test motivation (Dede and Yaman scale, Arabic translation, α = 0.83) with pre-test motivation as covariate, in the same two intact classes. Adjusted means were "4.36 for the experimental group" and "3.57 for the control group" with non-overlapping confidence intervals.
+
+> "the adjusted difference favored the experimental condition and reached significance, F(1, 43) = 31.75, p < 0.001, partial η² = 0.42."
+
+### Deefallah Alshorman 2026 (2)
+
+Deefallah Alshorman, Hebah Alkhasoneh, Wael Mohammad Alshurman, and Rakez Al-Ararah. (2026). Exploring the Effects of Virtual Reality-based Learning on Motivation and Academic Achievement in Elementary Education. International Journal of Information and Education Technology, Vol. 16, No. 11, 2026. https://doi.org/10.18178/ijiet.2026.16.11.2745
+
+`q2 · i?` · `causal · r2`
+
+Baseline motivation equivalence in the same quasi-experiment: pre-test motivation did not differ between groups (t(44) = 0.22, p = 0.82) before the intervention.
+
+> "The students’ mean pre-test motivation scores were M = 3.18 (SD = 0.46) for the experimental group (n = 23) and M = 3.15 (SD = 0.49) for the control group (n = 23). This baseline gap was again non-significant, t(44) = 0.22, p = 0.82"
+
+## Discussion
+
+
+## Related Claims
+- [TIBLEP students achieved significantly higher adjusted post-test achievement than traditionally taught students, F(1, 180) = 133.83, p < .001, partial η2 = .426](tiblep-higher-achievement-ancova.md) — related
+- [Sixth-graders taught the Solar System through immersive VR attained significantly higher adjusted post-test achievement than students taught the same content traditionally, controlling for pre-test scores](vr-solar-system-higher-adjusted-achievement.md) — related
+- [After the VR sessions, students reported very positive perceptions of VR, with subdimension means from 4.18 to 4.45 on a five-point scale and most students agreeing it was useful, enjoyable, easy to use, and engaging](vr-solar-system-student-perceptions-positive.md) — related

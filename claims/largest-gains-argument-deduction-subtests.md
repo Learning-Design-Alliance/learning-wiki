@@ -45,3 +45,4 @@ Post-program CTT-I results for the 42 experimental-group educators: "only 8 resp
 ## Related Claims
 - [Effect sizes for critical thinking gains were substantially higher in ARDESOS v.2 than in v.1, with practical reasoning (d=.83) and deduction (d=.63) the largest](ardesos-v2-larger-effect-sizes-than-v1.md) — related
 - [The ARDESOS v.2 program significantly improved pre-to-post performance on the PENCRISAL critical thinking test across the whole scale and all factors except decision making](ardesos-v2-significant-pre-post-gains-except-decision-making.md) — related
+- [All three measured critical thinking dimensions rose from pre-test to post-test, with the largest gain in evaluation of multiple perspectives, in one uncontrolled pre-post study](ctr-dimension-level-gains.md) — related

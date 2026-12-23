@@ -56,6 +56,8 @@ The authors recommend that emergency-medicine training programs pair fully immer
 - [Embed repeated exposure to diverse disaster triage scenarios in training to build adaptive decision-making](repeated-diverse-scenario-exposure-triage-strategy.md)
 - [Identify specific scenarios, learner populations and domains where VR surpasses or enhances traditional trauma training before integrating it into curricula](targeted-vr-integration-trauma-curricula-strategy.md)
 - [Use realistic simulations, virtual technologies, and interprofessional exercises as core delivery methods for disaster preparedness training](simulation-virtual-interprofessional-core-delivery-strategy.md)
+- [Combine immersive VR technology with development of participants' psychological resources when training for high-stress decision-making](combine-vr-with-psychological-resources-strategy.md)
+- [Run brief low-cost gamified tabletop MCI sessions with structured debriefing, limiting group size to 10–15 and considering role rotation](low-cost-tabletop-mci-session-strategy.md)
 
 ## Examples
 -

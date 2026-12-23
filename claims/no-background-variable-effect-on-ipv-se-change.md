@@ -50,3 +50,4 @@ ANOVA on difference scores (post-test minus pre-test) with background variables 
 - [Academic success shows no statistically significant association with gender, marital status, GPA, academic year, residence status, or income adequacy](demographics-null-associations-academic-success.md) — related
 - [No significant baseline differences in engagement, positive emotions, or academic emotions by most demographic variables](no-demographic-differences-baseline-nursing-engagement-emotions.md) — related
 - [No sociodemographic variable was associated with pre-intervention CENVE scores or with the pre-post differences in scores](no-sociodemographic-association-cenve-scores.md) — related
+- [Exploratory subgroup analyses find no statistically significant differences in SPICES improvement by field of study, gender, marital status, age group, or GPA](no-subgroup-differences-spices-improvement.md) — related

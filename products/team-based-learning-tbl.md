@@ -49,7 +49,7 @@ A structured collaborative-learning framework supported by the Team-Based Learni
 - [TBL promoted classroom engagement but did not seem associated with better learning outcomes](../claims/tbl-engagement-not-better-outcomes.md) [~M]
 - [More than two-thirds of included studies report improved academic performance with team-based learning compared to traditional lecture-based teaching across health professions](../claims/tbl-improves-academic-performance-health-professions.md) [+M]
 - [Team-based learning improves learner engagement relative to lecture-based teaching, including a large printed engagement effect in one included study](../claims/tbl-improves-engagement.md) [+M]
-- [TBL improves nursing students' problem-solving ability in high-risk pregnancy nursing compared with instructor-centered lectures](../claims/tbl-improves-problem-solving-high-risk-pregnancy.md) [+M]
+- [Nursing students' self-reported problem-solving ability in high-risk pregnancy nursing rose more with TBL than with instructor-centered lectures](../claims/tbl-improves-problem-solving-high-risk-pregnancy.md) [+M]
 - [TBL improves nursing students' self-directed learning ability in high-risk pregnancy nursing compared with lectures](../claims/tbl-improves-self-directed-learning-nursing.md) [+M]
 - [TBL improves nursing knowledge of high-risk pregnancy, especially analysis-focused and problem-solving items rather than short-answer items](../claims/tbl-improves-nursing-knowledge-analysis-items.md) [+M]
 - [Three sessions of TBL did not significantly improve nursing students' communication ability relative to lectures](../claims/tbl-no-communication-effect-three-sessions.md) [-M]

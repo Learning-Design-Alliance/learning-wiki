@@ -56,3 +56,4 @@ Repeated Mini-CEX assessment of the 21 experimental-group residents at admission
 - [DOPS scores of community general-practice residents rose significantly from admission to 2 and 4 weeks of training in one uncontrolled pre-post study](dops-scores-improve-community-resident-training.md) — related
 - [Mini-CEX scores of community general-practice residents rose significantly from admission to 2 and 4 weeks of formative-assessment training in one uncontrolled pre-post study](mini-cex-scores-improve-community-resident-training.md) — related
 - [Effects of Mini-CEX and DOPS on learners' reactions (Kirkpatrick level 1) are heterogeneous](minicex-dops-learner-reactions-heterogeneous.md) — related
+- [Within the experimental group, longitudinal assessments from baseline through mid-rotation to post-rotation showed progressive improvement across theoretical, practical, and DOPS scores](mes-dops-longitudinal-within-group-improvement.md) — related

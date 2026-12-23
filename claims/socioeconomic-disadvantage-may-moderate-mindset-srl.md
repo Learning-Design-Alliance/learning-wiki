@@ -55,3 +55,4 @@ The review's summary statement of its moderation findings, based on subgroup res
 - [Growth mindset beliefs are positively associated with academic achievement in nearly all nations, with stronger associations among structurally disadvantaged students](growth-mindset-achievement-association-global.md) — reports the opposite
 - [When growth mindset teaching is isolated as the only difference between treatment and active control, achievement does not significantly differ, suggesting effort encouragement and other co-occurring factors may drive apparent effects](isolated-mindset-ingredient-null.md) — related
 - [No theoretically-meaningful moderators of the growth mindset intervention effect were significant](no-significant-theoretical-moderators.md) — related
+- [Within the Treatment group, growth mindset was moderately associated with mathematics gains](growth-mindset-moderately-associated-with-math-gains.md) — related

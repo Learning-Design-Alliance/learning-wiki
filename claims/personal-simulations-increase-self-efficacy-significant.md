@@ -60,3 +60,4 @@ Pre-post paired-samples t-test analysis of 20 interns' self-efficacy questionnai
 - [Informants across professions reported enhanced self-efficacy and reduced stress after multi-professional PPH simulation training](enhanced-self-efficacy-reduced-stress-pph-simulation.md) — related
 - [STP2 participation was not associated with changes in disability identity or academic self-efficacy, and knowledge gains were unrelated to symptom change](stp2-null-disability-identity-self-efficacy.md) — reports the opposite
 - [Online group career counseling increased self-efficacy in university students](ogcc-training-increased-self-efficacy.md) — related
+- [Clinicians' self-efficacy rose and their negative beliefs about exposure fell after VR practice with a distressed virtual patient that followed didactic training, while their exposure knowledge did not change](setvr-experiential-improves-self-efficacy-beliefs-not-knowledge.md) — related

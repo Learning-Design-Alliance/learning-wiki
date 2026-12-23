@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Weiwei Wang 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Weiwei Wang 2026 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i3` After covariate adjustment, the ODST class significantly outperformed the control class on the posttest of authentic listening comprehension (ηp² = 0.22). [→ Weiwei Wang 2026](#weiwei-wang-2026)

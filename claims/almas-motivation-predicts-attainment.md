@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Dabbous 2022: no comparison group (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i2` Among game-based learners, ALMAS scores correlated significantly with the total class average (r = 0.350, p = 0.001). [→ Dabbous 2022](#dabbous-2022)

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Manuel B. Garcia 2023: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q3 i3` One-way repeated-measures ANOVA showed statistically significant changes in content recall over time for G1 (F[3, 267] = 50.84, partial η² = 0.36) and G2 (F[3, 267] = 135.70, partial η² = 0.60). [→ Manuel B. Garcia 2023](#manuel-b-garcia-2023)

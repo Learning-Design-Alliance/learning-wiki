@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Alexandra Aster 2025: the intervention came bundled with another change (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q3 i?` IMI perceived-choice autonomy ratings did not differ significantly between DIVINA (Mdn = 4.29) and EMERGE (Mdn = 4.43). [→ Alexandra Aster 2025](#alexandra-aster-2025)

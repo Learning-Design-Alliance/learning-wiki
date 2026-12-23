@@ -102,3 +102,5 @@ The author-designed PAESIS, treated as a temporary unvalidated questionnaire, sh
 - [Positive affect was higher and negative affect lower with dynamic wayfinding cues, with significant group differences on both GEQ measures](wayfinding-cues-affect-vr.md) — related
 - [Wayfinding cues showed no significant effects on competence, flow, or immersion in a VR flood-evacuation serious game](wayfinding-no-effect-competence-flow-immersion.md) — related
 - [Educators and children with SpLD showed high technology acceptance of the five serious games across two interview sessions](spld-serious-games-high-tam-acceptance.md) — related
+- [Guideline-based VR was rated more usable than commercial CPR VR content (SUS, r = 0.385, medium effect)](guideline-vr-higher-sus-usability.md) — related
+- [Among VR completers, game experience favored VR: higher competence, higher flow, and lower tension versus the Video Group](vr-game-experience-competence-flow-tension-older-adults.md) — related

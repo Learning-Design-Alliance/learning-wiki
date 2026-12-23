@@ -9,6 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-23
 sources:
   - id: li-mu-2026
     resource: "https://doi.org/10.1186/s12909-026-08712-y"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Overall satisfaction with the training was 96.11%; course design, content, feedback and effectiveness scored 100% while course objectives (88%) and evaluation standards (87%) ranked lowest. [→ Li Mu 2026](#li-mu-2026)

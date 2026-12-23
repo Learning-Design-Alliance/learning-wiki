@@ -60,3 +60,4 @@ Welch t-tests and Wilcoxon rank-sum tests on the CTDI-CV (Cronbach's alpha = 0.8
 - [Exploratory CT domain-level associations with weekly assignment and case presentation performance are nominal and do not survive FDR adjustment](ct-domain-nominal-associations-fdr-nonsignificant.md) — related
 - [Critical thinking disposition and self-directed learning ability are not independently associated with theory examination scores in nursing interns after covariate adjustment](ct-sdl-not-associated-theory-exam-nursing-interns.md) — related
 - [Self-directed learning and critical thinking disposition show no independent association with comprehensive end-of-rotation instructor evaluations](sdl-ct-not-associated-instructor-evaluation.md) — related
+- [AI-CAS-PBL students reported higher self-efficacy and higher critical-thinking disposition than conventional PBL students](ai-cas-pbl-higher-self-efficacy-critical-thinking.md) — related

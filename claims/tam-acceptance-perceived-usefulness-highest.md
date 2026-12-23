@@ -60,3 +60,4 @@ Reaction-level technology-acceptance survey using a 21-item questionnaire adapte
 - [Female students reported positive attitudes toward online active learning strategies across cognitive, emotional, and behavioral dimensions](positive-attitudes-online-active-strategies-pe.md) — related
 - [Students report gamified EFL/ESL activities as enjoyable and motivating, with low-to-moderate anxiety](students-report-enjoyment-low-moderate-anxiety-gamified-efl.md) — related
 - [Participants who completed VRPST report high technology acceptance across usefulness, ease of use, and behavioral intention](vrpst-high-technology-acceptance.md) — related
+- [TAM motivation was positive for usefulness and concentration but behavioral intention for long-term use was only moderate](tam-motivation-moderate-behavioral-intention.md) — related

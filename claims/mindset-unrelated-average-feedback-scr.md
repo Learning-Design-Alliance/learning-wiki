@@ -50,3 +50,4 @@ Linear mixed model predicting mean feedback-related SCR∆ (Table 3). The model 
 - [Feedback-related SCR∆ was larger for negative than positive feedback and larger in grade 4 than in grade 3](negative-feedback-scr-larger-grade4.md) — related
 - [Students preferring the challenging task showed a marginally smaller initial feedback-related physiological response that habituated faster, in both grades](task-preference-initial-feedback-scr-habituation.md) — related
 - [Mindset, task preference and most physiological responses showed small to moderate stability across the two grade years](mindset-preference-physiology-two-year-stability.md) — related
+- [During the personalized-learning phase, skin conductance response frequency was significantly higher in the experimental class than the control class (d = 2.76)](scrf-higher-personalized-phase.md) — related

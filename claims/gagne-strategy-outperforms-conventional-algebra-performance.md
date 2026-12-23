@@ -1,0 +1,51 @@
+---
+type: claim
+title: "Students taught Algebra with Gagné's instructional strategy significantly outperformed those taught with the conventional method after adjusting for pretest scores, with a large effect"
+description: "Students taught Algebra with Gagné's instructional strategy significantly outperformed those taught with the conventional method after adjusting for pretest scores, with a large effect"
+id: gagne-strategy-outperforms-conventional-algebra-performance
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-23
+evidence_strength: moderate
+newest_evidence: 2026
+sources:
+  - id: anietimfon-ew-2026
+    resource: "https://doi.org/10.3389/feduc.2026.1747651"
+    title: "Anietimfon EW, Zakariya YF, Idris IO and Falalu MK (2026). Effects of Gagné's instructional model on performance and retention in Algebra among secondary school students in Nigeria. Front. Educ. 11:1747651. https://doi.org/10.3389/feduc.2026.1747651"
+    author: Anietimfon EW, Zakariya YF, Idris IO and Falalu MK
+    q: 2
+    i: 3
+    kind: causal
+    rigour: 2
+---
+
+# Students taught Algebra with Gagné's instructional strategy significantly outperformed those taught with the conventional method after adjusting for pretest scores, with a large effect
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i3` After statistically controlling for pretest differences, students taught with Gagné's instructional strategy scored significantly higher on an Algebra posttest than students taught with the conventional method (partial η² = .577). [→ Anietimfon EW 2026](#anietimfon-ew-2026)
+
+## Evidence
+
+### Anietimfon EW 2026
+
+Anietimfon EW, Zakariya YF, Idris IO and Falalu MK (2026). Effects of Gagné's instructional model on performance and retention in Algebra among secondary school students in Nigeria. Front. Educ. 11:1747651. https://doi.org/10.3389/feduc.2026.1747651
+
+`q2 · i3` · `causal · r2`
+
+Quasi-experiment with 382 senior secondary students in two intact classes; posttest scores analysed with Quade's non-parametric ANCOVA using pretest as covariate because normality assumptions failed. Descriptives: "Experimental: M = 22.26, SD = 5.35; Control: M = 12.99, SD = 4.54".
+
+> "That is, Quade's ANCOVA produced a large effect, F(1, 380) = 518.11, p < .001, partial η2 = .577."
+
+## Discussion
+
+
+## Related Claims
+- [No significant gender difference in Algebra performance among students taught with Gagné's instructional strategy after adjusting for pretest scores](gagne-strategy-gender-neutral-algebra-performance.md) — related
+- [Both blended learning and problem-based learning produced significantly higher algebra achievement than traditional lecture method, while BL and PBL did not differ significantly](bl-pbl-outperform-tlm-algebra.md) — related
+- [Grade-7 students taught algebra through Vygotsky's social constructivist approach achieved statistically significantly better posttest outcomes than students taught through traditional one-way teaching](social-constructivist-algebra-posttest-significant.md) — related
+- [Within the experimental group, students' Algebra scores rose slightly from posttest to post-posttest over a two-week retention interval, with only a trivial change](gagne-strategy-retained-algebra-two-weeks.md) — related

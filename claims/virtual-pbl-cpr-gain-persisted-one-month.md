@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Seyedeh Nayereh Falahan 2024: the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` The experimental group improved significantly in CPR performance from baseline to one month after the intervention (p < 0.001), whereas the control group did not (P > 0.05). [→ Seyedeh Nayereh Falahan 2024](#seyedeh-nayereh-falahan-2024)

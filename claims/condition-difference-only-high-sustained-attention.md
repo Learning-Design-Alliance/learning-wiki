@@ -70,3 +70,4 @@ Independent t-test on combined VR and PC recall comparing SART median-split grou
 - [Sustained attention, not learning condition, was the strongest predictor of children's word recall](sart-strongest-predictor-word-recall.md) — related
 - [PC-based passive viewing yielded higher word recall than embodied VR assembly training in school-aged children](pc-beats-vr-word-recall-children.md) — related
 - [VR behavioural measures (word gaze, assembly time, rotation) did not predict word learning outcomes](vr-behavioural-measures-null-prediction.md) — related
+- [VR and PC groups showed no significant differences in analogy, logical thinking, or creative thinking tests](vr-no-difference-analogy-logic-creative.md) — related

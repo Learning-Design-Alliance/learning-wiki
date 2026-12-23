@@ -41,6 +41,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1`–`r2` · `q3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Kliziene Irina 2021 (3): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q3 i?` First Grade experimental-group personality anxiety decreased significantly from pre-test to post-test (F = 5.195, p < 0.05). [→ Kliziene Irina 2021](#kliziene-irina-2021)

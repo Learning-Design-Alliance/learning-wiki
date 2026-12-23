@@ -48,3 +48,4 @@ Score dispersion in end-of-rotation modified DOPS performance was compared betwe
 - [A structured microskill stepwise progression model improves end-of-rotation tooth extraction competence compared with traditional apprenticeship-based teaching.](microskill-stepwise-progression-improves-tooth-extraction-competence.md) — related
 - [Mark dispersion narrowed in the treated half alone, with the Part 2 standard deviation falling from 7.09 to 5.03 while Part 1's was unchanged](dispersion-narrowed-treated-half.md) — related
 - [Stepwise task progression was reported in five of ten included studies and identified as important for skills training](stepwise-task-progression-in-dp-sbst.md) — related
+- [Residents in the integrated programme scored higher on the end-of-rotation summative DOPS assessment and improved more from baseline DOPS than residents in traditional apprenticeship training](mes-dops-programme-higher-summative-dops-score.md) — related

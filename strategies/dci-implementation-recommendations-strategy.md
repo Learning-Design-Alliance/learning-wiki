@@ -44,7 +44,7 @@ The article's conclusion gives three actionable recommendations for implementing
 ## Claims
 
 - [DCI implementation faced technical friction from unstable connectivity and a steep corpus-literacy learning curve students experienced as increased workload](../claims/dci-implementation-barriers-friction.md) [-M]
-- [DCI fostered metalinguistic lexical sensitivity and reduced foreign-language anxiety by letting students validate choices with corpus data](../claims/dci-lexical-sensitivity-and-confidence.md) [+M]
+- [Students taught with DCI reported attending more to sentence patterns in the corpus and feeling less anxious because they could validate choices with corpus data](../claims/dci-lexical-sensitivity-and-confidence.md) [+M]
 - [The DCI model produced a statistically significant between-group difference in ESP post-test scores over conventional instruction, with a very large effect size (Cohen's d = -1.933)](../claims/dci-model-improves-esp-posttest-scores.md) [+W]
 - [The DCI experimental group showed greater score homogeneity (lower coefficient of variation) than the control group, narrowing the gap between high and low achievers](../claims/dci-reduces-achievement-gap-cv.md) [+W]
 - [DCI shifted classroom engagement from passive reception to active, data-driven inquiry](../claims/dci-shifts-passive-to-active-inquiry.md) [+W]

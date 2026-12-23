@@ -56,3 +56,4 @@ ANCOVA on the oral imitation test immediate posttest for the three groups (n = 3
 - [Pretest scores significantly predict posttest scores across CF types and outcome measures](pretest-scores-predict-posttest-scores.md) — related
 - [Metalinguistic feedback outperforms recasts on the immediate post-test, but the two do not differ significantly on the delayed post-test](metalinguistic-beats-recasts-immediate-not-delayed.md) — reports the opposite
 - Acting as a Language Teacher Assistant did not significantly change successful students' English achievement in either direction — related
+- [Both prompt and control groups showed significant pretest-to-posttest gains in declarative and procedural knowledge, with no between-group posttest differences](no-posttest-difference-proximity-prompts-vr.md) — related

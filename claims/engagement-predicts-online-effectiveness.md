@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Meixun Zheng 2021: no comparison group (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q3 i?` Regression analyses showed a significantly positive relationship between perceived engagement with faculty and classmates and perceived course effectiveness, with r2 ranging 0.22 to 0.77 across courses. [→ Meixun Zheng 2021](#meixun-zheng-2021)

@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person · recheck by 2027: tool and model accuracy changes quickly
+> **Design limits** · Unnikrishnan Radhakrishnan 2024: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i2` SCRAmp correlated positively with NASA-TLX temporal demand (ρ=0.323, p=.018). [→ Unnikrishnan Radhakrishnan 2024](#unnikrishnan-radhakrishnan-2024)

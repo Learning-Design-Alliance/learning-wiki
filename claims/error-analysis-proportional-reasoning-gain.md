@@ -36,6 +36,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 3 causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2022 · checked against its sources 2026-12-10 (automated, 3 of 3 entries) · not reviewed by a person
+> **Design limits** · Khasawneh AA 2022: groups were assigned but students were analysed as independent · Khasawneh AA 2022 (2): groups were assigned but students were analysed as independent · Khasawneh AA 2022 (3): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` Seventh-graders taught the proportion unit through error analysis-based learning scored significantly higher on the proportional reasoning post-test than the control group (p < 0.05). [→ Khasawneh AA 2022](#khasawneh-aa-2022)

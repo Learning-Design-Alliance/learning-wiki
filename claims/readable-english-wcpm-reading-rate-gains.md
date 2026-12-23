@@ -30,6 +30,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q3` · `i1`–`i2`
 > **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Design limits** · Coggins JV 2023: groups were assigned but students were analysed as independent · Coggins JV 2023 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i2` Across combined grades 3-5, Readable English students showed significantly greater WCPM reading-rate growth than typical practice (Amplify CKLA) students, with a moderate effect size and the biggest disparity in fourth grade. [→ Coggins JV 2023](#coggins-jv-2023)

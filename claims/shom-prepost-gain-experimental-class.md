@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Wiyarsi A 2021: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i2` Paired t-test showed a significant difference in students' SHOM before and after SSI-inquiry learning in the experimental class, with a moderate effect (d = 2.94, effect size 0.662). [→ Wiyarsi A 2021](#wiyarsi-a-2021)

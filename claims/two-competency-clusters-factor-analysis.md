@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Dong Dong 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Two principal components explained 76.8% of variance: the first (site analysis 0.826, design thinking 0.872, spatial composition 0.753) accounted for 46.3%, the second (technical application 0.812, communication 0.895) for 30.5%. [→ Dong Dong 2026](#dong-dong-2026)

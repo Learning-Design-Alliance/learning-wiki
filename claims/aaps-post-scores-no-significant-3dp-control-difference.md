@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1` · `q2` · `i1` small
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Monroy-Peláez ÁR 2025: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Monroy-Peláez ÁR 2025 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i?` An independent two-sample t-test found no statistically significant difference between control and experimental groups in post-survey AAPS scores. [→ Monroy-Peláez ÁR 2025](#monroy-pelaez-ar-2025)

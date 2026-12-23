@@ -30,6 +30,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q3`
 > **Currency** · newest study 2021 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
+> **Design limits** · Veresov N 2021: groups were assigned but students were analysed as independent · Veresov N 2021 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i?` No significant effects of any play condition on gains in cognitive flexibility and working memory were registered. [→ Veresov N 2021](#veresov-n-2021)

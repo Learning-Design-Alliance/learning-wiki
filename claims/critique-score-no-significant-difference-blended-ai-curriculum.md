@@ -60,3 +60,4 @@ Independent t-test of CASP-rubric critique scores, double-rated (Cohen's kappa a
 - [AI chatbot use produced no significant difference in student engagement compared with traditional instruction](ai-chatbots-no-engagement-difference.md) — related
 - [AI chatbot use produced no significant difference in learning outcomes compared with traditional instruction in a higher education quasi-experiment](ai-chatbots-no-learning-outcome-difference.md) — possibly the same claim (merge candidate)
 - [Decision-tree chatbot support produced no statistically significant improvement in Excel test performance compared with traditional instruction](decision-tree-chatbot-no-significant-achievement-gain.md) — related
+- [After controlling for pretest performance, students receiving AI-supported iterative feedback earned higher design quality scores than students in teacher-led critique](aiff-higher-design-quality-than-teacher-led-critique.md) — related

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Moattari M 2014: no comparison group (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i?` Usability ratings ranged 2.96–4.23 and quality ratings 3.58–4.37 on a 5-point scale; overall course evaluation was the highest-rated usability variable and computer use the lowest. [→ Moattari M 2014](#moattari-m-2014)

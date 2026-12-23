@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Bai J 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i3` Except for standing broad jump and body flexion, the other four motor skill indexes showed a significant time × condition interaction favoring the intervention group. [→ Bai J 2022](#bai-j-2022)
@@ -51,5 +52,5 @@ Repeated measures ANOVAs on six motor skill tests in the pilot cluster RCT; the 
 - [Experimental-group children significantly improved balance beam, 10-m turnback run, and standing long jump performance after the innovative course](cl-experimental-group-motor-skill-gains.md) — related
 - [Standing long jump improved significantly more in the multiple activities group than in every other group after intervention](ma-standing-long-jump-exceeds-all-groups.md) — related
 - [Twelve-year-olds in the play-based after-school program improved standing long jump performance relative to regular physical education (group×time interaction, F(1,46) = 5.30, p = 0.03)](play-based-program-improved-standing-long-jump.md) — related
-- [Open physical games improve children's social emotional skills more than closed physical games, except others' management](open-games-improve-social-emotional-skills.md) — related
+- [Children who played open physical games had higher self-reported social emotional skills than children who played closed physical games, except for others' management](open-games-improve-social-emotional-skills.md) — related
 - [Structured/organized physical activity interventions improve total motor development and jumping but not running, hopping, catching, or kicking in one clustered RCT](structured-pa-motor-gains-limited-to-total-score-and-jumping.md) — related

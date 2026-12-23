@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Christian Elsenbast 2024: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` Involvement was highly negatively correlated with External Regulation (r = -0.67) and Amotivation (r = -0.53) only in the VR group; the MR group showed high negative correlations of VR Sickness with Intrinsic Motivation (r = -0.53) and Usability (r = -0.63). [→ Christian Elsenbast 2024](#christian-elsenbast-2024)
@@ -53,3 +54,4 @@ Holm-adjusted Pearson correlations reported separately per group in the Results 
 - [Amotivation is significantly lower in the MR group with haptic manikin than in the VR group, with no other significant group differences](mr-group-lower-amotivation-than-vr-group.md) — related
 - [Paramedic trainees in VR and MR team training report high intrinsic motivation, acceptable spatial presence, and near-acceptable usability](paramedic-vr-mr-high-motivation-presence-usability.md) — related
 - [Superiority of MR over VR for paramedic team training could not be shown by this study](mr-superiority-not-shown-over-vr.md) — related
+- [Situational motivation improved in the combined and music-only conditions versus control, with no motivational change in the control group](warm-up-strategies-situational-motivation-gains.md) — related

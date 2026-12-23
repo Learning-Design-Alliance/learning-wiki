@@ -53,3 +53,4 @@ Pearson correlation analysis among experimental-group students relating satisfac
 - [Achievement in mathematics word problems correlates positively with five attitude dimensions and negatively with anxiety](attitude-achievement-correlations-word-problems.md) — related
 - Reading attitude, learning satisfaction, and reading effectiveness are significantly positively correlated, and reading attitude positively predicts reading effectiveness — related
 - [State anxiety correlated positively with satisfaction and self-confidence only in the control group (r = 0.221, p = 0.030), not in the intervention group](anxiety-satisfaction-correlation-control-only.md) — related
+- [Effects were larger for cognitive and state anxiety than for somatic anxiety, and state-anxiety effects (η2p = 0.108) were smaller than trait-anxiety effects (η2p = 0.215) in this program](pst-cognitive-versus-somatic-state-versus-trait-anxiety-pattern.md) — related

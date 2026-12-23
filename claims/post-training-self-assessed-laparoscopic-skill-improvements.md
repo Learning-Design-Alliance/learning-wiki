@@ -65,3 +65,4 @@ Pre-/post-training self-assessment using a 10-point Likert scale among the enrol
 - [Haptic technology with force feedback efficiently trained hand-eye coordination and spatial reasoning in junior dental students](haptic-technology-force-feedback-dental-training.md) — related
 - [Eye-tracking feedback accelerated practitioner feedback and improved student procedure efficiency](eye-tracking-speeds-feedback-loop.md) — related
 - [Eight days of immersive Beat Saber VR training significantly improves eye–hand coordination and its accuracy (TPED) in amateur e-athletes](vr-beat-saber-training-improves-ehc-tped-esports.md) — related
+- [A confidence–competence mismatch was observed after VR training, with perceived abilities exceeding objective performance in some domains](vr-bess-confidence-competence-mismatch.md) — related

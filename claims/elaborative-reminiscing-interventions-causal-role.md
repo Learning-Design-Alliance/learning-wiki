@@ -51,3 +51,4 @@ The review attributes this to Taumoepeau and Reese (2013), an intervention train
 ## Related Claims
 - [Parental elaborative style during reminiscing relates to children's vocabulary, narrative skills, autobiographical memory, and social-emotional skills](parental-elaborative-reminiscing-relates-to-child-outcomes.md) — related
 - [Elaborative reminiscing delivered by non-parents benefits children, with strongest effects for low-SES and lower-ability children](non-parent-elaborative-reminiscing-low-ses-benefits.md) — a narrower finding that bears on this claim
+- [Increases in parental metacognitive talk during play transfer to parent–child reminiscence conversations](metacognitive-talk-transfer-to-reminiscence.md) — related

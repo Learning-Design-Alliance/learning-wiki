@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q3`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Sottilare 2023 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` In one group with no comparison group, Evan's parent use of the DRC rose from 13% to 92% of sessions after an accountability tracking sheet was added to morning check-in. [→ Sottilare 2023](#sottilare-2023)

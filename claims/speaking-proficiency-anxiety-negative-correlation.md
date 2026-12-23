@@ -58,3 +58,4 @@ Pearson correlation computed on the same forty participants' posttest scores. Th
 - [Eight weeks of emotion regulation training was associated with a multivariate group difference in adjusted speaking anxiety, academic engagement, and oral performance among Chinese undergraduate EFL learners](ert-efl-multivariate-outcome-association.md) — related
 - [Emotion regulation training was associated with higher oral performance after baseline adjustment in Chinese undergraduate EFL learners](ert-efl-oral-performance-improvement.md) — related
 - [Emotion regulation training was associated with lower speaking anxiety after baseline adjustment in Chinese undergraduate EFL learners](ert-efl-speaking-anxiety-reduction.md) — related
+- [Control of learning beliefs and test anxiety are essentially uncorrelated in this undergraduate sample at both pretest and posttest](control-beliefs-test-anxiety-uncorrelated.md) — related

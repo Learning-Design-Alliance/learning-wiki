@@ -51,3 +51,5 @@ An ANCOVA with pre-test exploratory scores as covariate found "the effect of the
 - [Inquiry-based science activities increased spontaneous exploratory play in preschoolers relative to controls](inquiry-based-science-increases-preschool-exploratory-play.md) — related
 - [Lower pretest exploratory levels predicted greater gains, but the group difference in this relationship was not significant](pretest-levels-predict-gain-not-significant-interaction.md) — possibly the same claim (merge candidate)
 - [Pretest (initial achievement) covariate significantly predicted posttest physics achievement](pretest-covariate-physics-achievement.md) — related
+- [Pre-test scores significantly predict post-test achievement, underscoring the need to tailor instruction to initial knowledge levels](pre-test-covariate-predicts-achievement.md) — related
+- [Pretest achievement significantly predicted posttest Basic Science achievement](pretest-predicts-posttest-basic-science.md) — related

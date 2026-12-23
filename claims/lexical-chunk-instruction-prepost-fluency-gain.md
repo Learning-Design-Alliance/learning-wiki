@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Albelihi HHM 2022: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` The experimental group's speaking fluency improved significantly from pre-test to post-test, with a mean gain of 2.04 and a two-tailed significance value of 0.000. [→ Albelihi HHM 2022](#albelihi-hhm-2022)

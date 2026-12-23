@@ -55,3 +55,4 @@ Wilcoxon Signed Ranks Test on the 44-student experimental group's pre- and post-
 - [Within the experimental group, achievement scores rose significantly from pre-test to post-test after Multiple Intelligence Theory-based instruction](mi-group-pretest-posttest-gain.md) — related
 - [The experimental group's academic achievement rose significantly from pre-test to post-test under activity-based poster teaching](poster-group-significant-pre-post-gain.md) — related
 - The experimental group's ESP scores improved significantly from pre-test to post-test under clicker use, while the control group's did not — related
+- [Within the VR experimental group, pretest-to-posttest scores improved significantly (Z = –2.564, p = .010)](vr-group-significant-within-group-gain.md) — related

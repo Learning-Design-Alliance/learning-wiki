@@ -41,6 +41,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Yang C 2023: groups were assigned but students were analysed as independent · Yang C 2023 (2): groups were assigned but students were analysed as independent · Yang C 2023 (3): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` On post-course questionnaire items Q1-Q3, very satisfied/satisfied ratings were significantly more frequent in the experimental group than in the control group. [→ Yang C 2023](#yang-c-2023)

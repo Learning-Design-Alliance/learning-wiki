@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Alharbi F 2020: no comparison group (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q3 i?` 70% of participants were satisfied and 76.7% preferred PB-ARS; 83.3% reported they would be more likely to prepare for future lectures if PB-ARS was used. [→ Alharbi F 2020](#alharbi-f-2020)

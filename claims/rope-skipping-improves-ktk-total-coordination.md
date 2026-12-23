@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2` · `i2` medium
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Deng L 2024: the intervention came bundled with another change · Deng L 2024 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` After the 10-week intervention, KTK total scores were significantly higher in the rope-skipping group than in the control group. [→ Deng L 2024](#deng-l-2024)

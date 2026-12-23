@@ -46,3 +46,4 @@ The review reports this second-hand from Swanson et al. (1996), a study whose re
 
 ## Related Claims
 - [Knowledge gains persisted one month post-intervention despite a slight decline, remaining above pre-intervention levels](knowledge-gains-persisted-one-month-post-intervention.md) — related
+- [The largest 6-month knowledge gains occurred in the items hardest at baseline, all rehearsed during the simulation, while one inverse item declined](hardest-items-largest-gains-rehearsed-domains.md) — related

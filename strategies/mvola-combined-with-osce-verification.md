@@ -39,7 +39,7 @@ For future implementation, the authors recommend pairing the MVOLA with a formal
 
 ## Claims
 
-- [Mobile video online learning improved nursing staff's critical thinking more than lecture-based teaching (d = 0.38)](../claims/mvola-improves-critical-thinking.md) [+W]
+- [Nursing staff taught with mobile video online learning reported higher critical thinking than those taught by lecture (d = 0.38)](../claims/mvola-improves-critical-thinking.md) [+W]
 - [Mobile video online learning improved nursing staff's learning self-efficacy more than lecture-based teaching (d = 0.57)](../claims/mvola-improves-learning-self-efficacy.md) [+M]
 - [Mobile video online learning improved nursing staff's PPE learning achievement more than lecture-based teaching (d = 0.53)](../claims/mvola-improves-ppe-learning-achievement.md) [+M]
 - [Mobile video online learning reduced nursing staff's PPE-related learning anxiety more than lecture-based teaching (d = 0.60)](../claims/mvola-reduces-ppe-learning-anxiety.md) [+M]

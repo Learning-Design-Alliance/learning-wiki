@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i1` small
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Mendo-Lázaro S 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i1` Within the control group, learning and achievement goals decreased significantly (p < 0.001) while social reinforcement goals increased significantly (p = 0.006, d = 0.34). [→ Mendo-Lázaro S 2022](#mendo-lazaro-s-2022)

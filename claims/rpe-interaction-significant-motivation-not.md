@@ -69,3 +69,5 @@ Figure-based observation in Results: "Fig 1(I) shows that the RPE scores were si
 - [Twenty weeks of classroom PA breaks did not significantly improve children's updating or inhibition regardless of cognitive engagement or exertion level](pa-breaks-no-updating-inhibition-gains.md) — related
 - [A 30-minute incongruent Stroop task successfully induced mental fatigue in basketball players](stroop-induced-mental-fatigue-successfully.md) — related
 - [Mindfulness training preserved attention focus and shift and raised mindfulness state scores under mental fatigue](mindfulness-preserved-attention-and-mindfulness-state.md) — related
+- [Internal load showed a dissociated pattern under constraints-led training: perceived fatigue fell significantly more while average heart rate and session-RPE did not differ](internal-load-dissociation-fatigue.md) — related
+- [Ratings of perceived exertion showed no significant main effects of time, group, or time × group across the intervention](rpe-no-significant-effects.md) — reports the opposite

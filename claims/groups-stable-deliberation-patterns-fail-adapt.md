@@ -57,3 +57,4 @@ Figure 9 analysis of sequence distribution across triggering phases showed most 
 - [Most learners (68%) maintain the same inquiry-strategy cluster across two different simulations, indicating stable rather than task-specific approaches](inquiry-cluster-stability-across-simulations.md) — related
 - [Teams that go through the SSRL phases tend to be more successful in learning in and adapting to new situations](ssrl-phases-team-adaptation-success.md) — reports the opposite
 - [Less experienced teachers' talk about process is almost exclusively in the initiation-response-feedback (IRF) format, limiting social-regulatory group dynamics](irf-dominates-novice-teacher-process-talk.md) — related
+- [Structural isomorphism of regulatory-event transition networks declines less steeply with distance than functional activation, chiefly among trained students](structural-isomorphism-more-stable-than-activation.md) — related

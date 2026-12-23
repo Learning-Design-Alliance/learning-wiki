@@ -56,3 +56,4 @@ Pre–post questionnaire study of 35 pre-service teachers in a semester-long sem
 - [The individualized learning design intervention positively affected teacher students' attitudes towards inclusive education (d = .373)](individualized-design-improves-attitudes-inclusive-education.md) — related
 - [The individualized learning design intervention positively affected teacher students' self-efficacy towards inclusive education (d = .356)](individualized-design-improves-self-efficacy-inclusive-education.md) — related
 - [The intervention did not significantly change the affective dimension of attitudes toward disability](awareness-intervention-no-affective-change.md) — related
+- [Self-perceived competitiveness showed no significant between-group effect on inclusive attitudes, though every competitiveness group improved significantly from pre-test to post-test](competitiveness-no-significant-effect-descriptive-pattern.md) — related

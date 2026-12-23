@@ -46,7 +46,7 @@ Independent t-tests in the quasi-experiment (N = 58) found no significant betwee
 
 ## Related Claims
 - [The metaverse simulation program increased nursing students' communication ability more than an online lecture alone](metaverse-simulation-increases-communication-ability.md) — related
-- [The metaverse simulation program increased nursing students' critical thinking ability more than an online lecture alone](metaverse-simulation-increases-critical-thinking.md) — related
+- [Nursing students' self-reported critical thinking disposition rose more after a metaverse simulation program than after an online lecture alone](metaverse-simulation-increases-critical-thinking.md) — related
 - [A metaverse-based early onset schizophrenia nursing simulation program increased nursing students' knowledge more than an online lecture alone](metaverse-simulation-increases-schizophrenia-knowledge.md) — related
 - [Simulation-assisted application increases nursing students' satisfaction and self-confidence in learning compared with clinical practice alone](simulation-raises-nursing-satisfaction-self-confidence.md) — related
 - [In an RCT of ICU nurses summarised by a scoping review, the simulation-based education group improved within-group in knowledge, confidence and competence but did not differ from the video-only control at 6 weeks](sbe-icu-within-group-gains-no-between-group.md) — related

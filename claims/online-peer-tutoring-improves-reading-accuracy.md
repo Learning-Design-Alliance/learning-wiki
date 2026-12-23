@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3` · `i2` medium
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Sanches-Ferreira M 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i2` After controlling for pre-test scores, the online peer tutoring intervention had a significant effect on reading accuracy (η2p = 0.071). [→ Sanches-Ferreira M 2022](#sanches-ferreira-m-2022)

@@ -55,3 +55,4 @@ Thematic analysis (NVivo 11) of open questionnaire responses from the MR group i
 - [Open-ended responses identified four themes, with bolded words reported as helpful and pictures as distracting for both textbook types](open-ended-textbook-perception-themes.md) — related
 - [A quarter of students reported learning the VR tool itself as a takeaway, and most cited personal factors rather than VR when sessions were unhelpful](vr-as-lesson-in-itself.md) — related
 - [Most VR-group students reported the tour as immersive, confidence-building, and helpful for visualising abstract concepts](vr-tour-qualitative-feedback-themes.md) — related
+- [Participants cited immersion, interactivity, and accessibility as engagement factors in post-test qualitative feedback](immersion-interactivity-accessibility-drivers.md) — related

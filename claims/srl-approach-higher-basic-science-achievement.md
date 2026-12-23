@@ -49,3 +49,4 @@ Quasi-experimental pretest posttest non-equivalent control group study with four
 - There is no significant interaction between gender and teaching method on students' achievement in Basic Science — related
 - Among students taught Basic Science with the self-regulated learning approach, there is no significant difference between male and female achievement — related
 - [Home related science activities enhanced junior secondary students' basic science performance better than utilizing only school science or classroom activities](home-related-science-activities-improve-basic-science-performance.md) — related
+- [Laboratory-based pedagogy significantly improves junior secondary students' adjusted posttest Basic Science achievement over conventional teacher-centred instruction](lbp-improves-basic-science-achievement.md) — related

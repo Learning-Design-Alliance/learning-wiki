@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Antti Koskinen 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q3 i2` After controlling for pre-intervention fraction self-efficacy, the agent condition reported higher situational self-efficacy than the notation condition (ƞ2p = 0.06). [→ Antti Koskinen 2022](#antti-koskinen-2022)

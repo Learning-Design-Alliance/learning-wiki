@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Malinauskas R and Malinauskiene V 2021: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q3 i2` Univariate RM-MANOVA tests showed the experimental group outperformed the control group posttest on utilization (η2 p = 0.124, medium), appraisal (η2 p = 0.039), emotional understanding (η2 p = 0.052), optimism (η2 p = 0.048), and total emotional skills (η2 p = 0.073). [→ Malinauskas R and Malinauskiene V 2021](#malinauskas-r-and-malinauskiene-v-2021)
@@ -47,4 +48,4 @@ Univariate RM-MANOVA follow-up tests comparing experimental (n = 49) and control
 
 ## Related Claims
 - [Following the intervention, experimental-group students scored higher than controls on all four social skills and total social skills, with effects from small to medium](sel-training-pe-social-skills-outcomes.md) — related
-- [A Social-Emotional Skills Training Program delivered in physical education classes significantly improved the social-emotional skills of youth school students (significant Group × Time interaction, η2 p = 0.33)](sel-training-pe-youth-schools-significant-interaction.md) — a broader claim this one bears on
+- [Youth school students' self-reported social-emotional skills developed more favorably with a Social-Emotional Skills Training Program in physical education classes than without it (significant Group × Time interaction, η2 p = 0.33)](sel-training-pe-youth-schools-significant-interaction.md) — a broader claim this one bears on
