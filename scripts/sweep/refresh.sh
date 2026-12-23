@@ -28,3 +28,4 @@ for s in "${@:-pmc eric openalex arxiv hci}"; do
   done
 done
 python3 scripts/sweep/rebuild_queues.py
+python3 scripts/sweep/rank_hci.py --drop --queue eval/runs/queues/sweep-refresh.ndjson   # the interface rule (INCLUSION.md)

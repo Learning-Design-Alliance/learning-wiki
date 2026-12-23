@@ -437,6 +437,7 @@ def main():
     # the evidence-dimensions tags, for the MCP `situations` tool and the site's
     # "Design for a situation" pages.
     # checks.md is the fifth: how claims are checked and how far each check has reached.
+    # pooled-estimates.md: published meta-analyses' own pooled effects, side by side.
     # claim-index/ is the sixth: each claim's coded scope and printed effect sizes, per finding.
     # None reads another's output, so they run together, three at a time (each holds up to ~2 GB).
     # check=True: a generator that crashes must stop the run, not leave last
@@ -449,7 +450,8 @@ def main():
 
     with ThreadPoolExecutor(3) as pool:
         for out in pool.map(generate, ("build_claim_index.py", "build_reverse_index.py", "build_evidence_report.py",
-                                       "build_wiki_index.py", "build_check_report.py", "build_situation_index.py")):
+                                       "build_wiki_index.py", "build_check_report.py", "build_situation_index.py",
+                                       "build_pooled_estimates.py")):
             print(out, end="")
 
     print(f"\nDone. {total_pages} content pages across {len(PAGE_TYPES)} types.")

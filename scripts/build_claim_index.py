@@ -113,9 +113,12 @@ METRICS = [   # (name, pattern for the label before "=")
     ("delta", r"(?:Glass'?s?\s*Δ|\bΔ)"),
     ("ES", r"(?:\bES\b|effect\s+size)"),
 ]
-EFFECT_RE = [(name, re.compile(label + r"\s*(?:\(\s*\d+\s*\))?\s*(?:=|≈|of|:)\s*(" + NUM + r")", re.I if name not in ("g", "d", "r", "OR", "RR", "R2", "SMD", "ES") else 0))
+EFFECT_RE = [(name, re.compile(label + r"\s*(?:\(\s*\d+\s*\))?\s*(?:=|≈|of|:" + (r"|(?=[−-]?\d*\.\d)" if name == "SMD" else "") + r")\s*(" + NUM + r")", re.I if name not in ("g", "d", "r", "OR", "RR", "R2", "SMD", "ES") else 0))
              for name, label in METRICS]
-CI_RE = re.compile(r"(?:9[05]\s*%\s*)?CI\s*[:=]?\s*[\[(]?\s*(" + NUM + r")\s*(?:,|;|–|—|to|-)\s*(" + NUM + r")\s*[\])]?")
+CI_RE = re.compile(r"(?:9[05]\s*%\s*)?(?:Cr?I|(?:confidence|credible)\s+interval)\s*(?:[:=,]|of|from)?\s*[\[(]?\s*(" + NUM
+                   + r")\s*(?:,|;|–|—|to|-|∼|~)\s*(" + NUM + r")\s*[\])]?")
+# What may stand between an effect and its own interval: its p, z, t, k, n, SE, Q or I², and the "95%" itself.
+CI_GAP = re.compile(r"(?:\b(?:p|P|z|Z|k|K|n|N|SE|se|Q|I2|I²|I\^2)\s*[=<>≤]\s*[−-]?\d*[.,]?\d+\s*%?|\b9[059]\s*%)")
 BARE = re.compile(r"^\s*(" + NUM + r")\s*$")
 
 
@@ -140,7 +143,9 @@ def parse_effects(text: str) -> list:
                 continue
             ci = None
             c = CI_RE.search(text, m.end(), m.end() + 60)
-            if c:
+            # Another number in between means the interval is that number's: "TBL SMD = 2.77; SBL (2.64, 95% CI
+            # 1.28-4.00)" gave 2.77 the interval of 2.64 (2026-12-23).
+            if c and not re.search(r"\d", CI_GAP.sub("", text[m.end():c.start()])):
                 lo, hi = _f(c.group(1)), _f(c.group(2))
                 if lo is not None and hi is not None:
                     ci = [lo, hi]
