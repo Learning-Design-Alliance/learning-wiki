@@ -49,3 +49,4 @@ Review conclusion comparing gamified and non-gamified conditions: "The level of 
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — a broader claim this one bears on
 - [Introducing gamification in a biomedical engineering nanotechnology course is associated with a higher pass rate than the non-gamified control year (100% vs 70.6%)](gamification-nanotechnology-course-higher-pass-rate.md) — related
 - Students expressed satisfaction, engagement and motivation with all three systems, with final average assessments of 4.28, 4.61 and 4.47 out of 5. — related
+- [Bonus-task participation in a gamified course fell across chapters when the tasks required moving to an external platform](bonus-task-participation-fell-with-external-platform-gamified-course.md) — related

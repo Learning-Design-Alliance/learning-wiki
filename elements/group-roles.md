@@ -90,6 +90,7 @@ Roles improve the quality of collaboration when they distribute *cognitive* work
 - [Run in-class group assignments with rotating member roles, ID-integrated problems, and JEDI ground rules reinforced by role holders](../strategies/rotating-roles-jedi-ground-rules-group-work.md)
 - [Randomly rotate peer educator duties among all members of a small group rather than selecting educators](../strategies/randomly-rotate-peer-educator-duties.md)
 - [Assign students into groups of four with distinct roles during XR labs to reduce inactive waiting time](../strategies/xr-lab-group-roles-reduce-inactive-time.md)
+- [Rotate coordinator, secretary, reporter and materials roles in STEM practicals](../strategies/rotate-four-team-roles-stem-practicals.md)
 
 ## Key Sources
 - Johnson, D. W., & Johnson, R. T. (2009). An educational psychology success story: Social interdependence theory and cooperative learning. *Educational Researcher, 38*(5), 365–379. [doi:10.3102/0013189X09339057](https://doi.org/10.3102/0013189X09339057)

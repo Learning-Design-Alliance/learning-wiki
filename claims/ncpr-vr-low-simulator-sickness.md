@@ -94,3 +94,6 @@ Safety outcome from the feasibility study (n = 32), with SSQ administered before
 - [Feasibility results motivate three practical safeguards for community VR deployment: motion-sensitivity prescreening, gradual exposure, and on-site support](three-safeguards-community-vr-deployment-older-adults.md) — related
 - [Cybersickness was common but mostly mild after VR training, with different estimates from a global question versus the SSQ](vr-training-cybersickness-common-mild.md) — related
 - [Cybersickness was low among VR completers, but motion-sickness and technical exclusions were non-trivial and qualify the safety profile](vrsq-low-completers-attrition-limits-feasibility.md) — related
+- [In older adults doing VR-only cognitive training over 16 weeks, reported discomfort peaks around week 8](older-adults-vr-only-training-discomfort-peaks-around-week-eight.md) — reports the opposite
+- [Most healthy students report absent or slight sickness symptoms after about 30 minutes of seated VR memory tasks designed without self-motion](seated-vr-memory-tasks-without-self-motion-few-self-reported-sickness-symptoms.md) — related
+- [Audio and visual format did not significantly change simulator sickness or most presence ratings in a virtual classroom; only experienced realism differed](virtual-classroom-format-presence-sickness-null.md) — related

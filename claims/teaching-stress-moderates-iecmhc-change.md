@@ -9,6 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-23
 sources:
   - id: trigg-2026
     resource: "https://doi.org/10.1002/imhj.70079"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Significant teaching-stress-by-time interactions were observed for child SDQ and DECA behavior problems, DECA self-regulation and total protective factors, and PERM fear of accountability, hopelessness, and classroom disruption, plus classroom-wide behavior problems. [→ Trigg 2026](#trigg-2026)
@@ -72,3 +73,5 @@ Decomposition of the significant DECA behavioral-concerns interaction using esti
 - [Larger class size was consistently associated with poorer child and classroom outcomes across all measures in the models.](larger-classrooms-poorer-iecmhc-outcomes.md) — related
 - [Only one of three actual behaviors — looking at children from the perspective of a child in need of support — improved significantly; recognizing children and consulting other teachers did not](one-behavior-improved-others-null.md) — related
 - [Post-intervention, the experimental group showed positive changes across all key parameters, with the most pronounced growth in cognitive interest and learning-behavioral engagement and more moderate executive regulation dynamics](constructive-play-intervention-positive-changes-experimental-group.md) — related
+- [Teachers' self-reported job stress, coping and confidence with challenging behavior did not differ between mental health consultation and an obesity-prevention program after 14 weeks](mental-health-consultation-no-difference-teacher-stress-coping-confidence.md) — related
+- [Teacher-rated protective factors rose in all three groups, with no greater gain under mental health consultation than under an obesity-prevention program](preschool-protective-factors-rose-alike-consultation-obesity-prevention.md) — related

@@ -90,3 +90,4 @@ Between-group comparison in the receptive-test results of the quasi-experiment. 
 ## Related Claims
 - [Both the experimental and control groups improved significantly from pretest to posttest on the study's second vocabulary measure, and the experimental group scored significantly higher at posttest](multimodal-vocabulary-posttest-advantage-thai-primary.md) — related
 - [Receptive vocabulary scores rose significantly from pre-test to post-test within both paper-flashcard and digital-flashcard groups over 12 weeks](pf-df-significant-rv-gains.md) — related
+- [Thai first and second graders' English vocabulary scores rise from pre-test to post-test over 16 hours of multimodal lessons, in one group with no comparison group](multimodal-vocabulary-lessons-thai-grade-1-2-prepost.md) — related

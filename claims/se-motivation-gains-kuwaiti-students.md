@@ -109,3 +109,4 @@ Follow-up paired t-tests showed a significant change in pressure/tension for Kuw
 - [Motivation and autonomy were consistently higher in Sport Education seasons, while discipline-related variables showed no differences between models](se-higher-motivation-autonomy-no-discipline-differences.md) — related
 - [Perceived motivation did not show direct effects on learning outcomes, contrary to the expectations of the CAMIL model](vr-motivation-no-direct-learning-effect.md) — related
 - [Autonomous motivation increased in the DYKV group but decreased in the traditional approach group during the gymnastics unit](dykv-autonomous-motivation-increased-ta-decreased.md) — related
+- [A twelve-week programme joining school subjects with sport, arts and community activities raises self-reported intrinsic motivation more than traditional teaching](formal-non-formal-program-larger-rise-in-self-reported-intrinsic-motivation.md) — related

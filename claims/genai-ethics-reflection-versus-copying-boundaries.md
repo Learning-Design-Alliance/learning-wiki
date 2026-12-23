@@ -124,3 +124,6 @@ One student's account in the ethics theme of the same 25-student interview study
 - [Productive genAI use was associated with limiting it to small, well-understood steps and double-checking its output](productive-genai-use-small-steps-verification.md) — related
 - [The authors hypothesize that artifact-level GenAI guidance will increase students' sense of agency and engagement with their own learning](artifact-level-guidance-student-agency-hypothesis.md) — related
 - A majority of students demand involvement in their institutions' AI decision-making, but few believe the university actively seeks their feedback. — related
+- [Students in a socio-formative educational management course describe judging management decisions by their social and ethical consequences, not efficiency alone](management-students-describe-ethical-social-view-after-socio-formative-course.md) — related
+- [Interviewed students said that writing prompts for an AI co-writer shifted their effort from grammar to strategy and required clear thinking](students-report-prompting-ai-cowriter-shifts-effort-grammar-to-strategy.md) — related
+- [Vocational students describe more interaction in a blended English course but also off-task browsing and copied answers on phones](vocational-students-blended-english-more-interaction-off-task-phone-use.md) — related

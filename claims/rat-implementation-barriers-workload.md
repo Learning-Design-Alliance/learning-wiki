@@ -49,3 +49,4 @@ Narrative review of barriers reported across included RaT studies; the authors i
 - [Key barriers to SBE implementation are lack of knowledge or training, lack of awareness of resources, limited time and resources, and limited institutional support](sbe-barriers-knowledge-time-institutional-support.md) — related
 - [Resource mismatch, missing incentives, and discontinuous post-training support constrain the sustainability of training transfer](resource-mismatch-and-support-discontinuity-constrain-transfer.md) — related
 - [Lack of time is the most frequently mentioned barrier to implementing a digital communication training for oncological HCP](time-barrier-digital-communication-training.md) — related
+- [Student-teachers in school-based service-learning projects report strain from balancing coursework with placements and want more preparation](student-teachers-report-workload-role-strain-service-learning.md) — related

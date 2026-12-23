@@ -50,3 +50,4 @@ A theoretically derived condition from the article's cognitive load analysis of 
 - [The collective working memory effect: group learning is more efficient than individual learning for high-complexity tasks, but individual learning is more efficient for low-complexity tasks](collective-working-memory-effect-complexity-dependent.md) — related
 - [Collaborative learning is beneficial or detrimental depending on individual and situational factors](collaborative-learning-conditionally-beneficial.md) — a broader claim this one bears on
 - Virtual teams find it harder to develop shared mental models and transactive memory systems — related
+- [Working in cooperative triads on a complex writing task shows no significant difference from individual work in rated mental load or learning efficiency](triads-vs-individual-writing-mental-load-efficiency-no-difference.md) — related

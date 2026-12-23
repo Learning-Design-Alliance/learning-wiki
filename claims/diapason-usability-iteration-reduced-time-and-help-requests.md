@@ -51,3 +51,4 @@ Behavioral video analysis (The Observer XT) of two usability tests with healthy 
 - [Heuristic evaluation and usability study findings were applied in an iterative redesign of an LIS library Web site to better serve its special academic library population](ucd-lis-site-iterative-redesign.md) — a broader claim this one bears on
 - [Release 1 usability testing identified lack of clarity of the edit button as the cause of task failures and unacceptable completion times](shake-hand-release1-edit-button-problem.md) — related
 - [Health professionals reported no significant usability problems with the website mock-up while end-users encountered visual design issues](website-evaluation-professionals-endusers.md) — related
+- [After a prototype redesign, more users of a food-waste learning platform completed tasks with the ideal number of steps, in one group with no comparison](more-users-completed-food-waste-platform-tasks-by-ideal-path-after-redesign.md) — related

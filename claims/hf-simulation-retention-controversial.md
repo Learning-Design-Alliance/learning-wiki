@@ -70,3 +70,4 @@ The review's narrative synthesis of the two trials reporting long-term outcomes.
 - [VR has a significant effect on long-term retention compared with traditional 2-D videos](vr-significant-long-term-retention.md) — related
 - [VR and 2-D videos have similar effects on short-term retention, with VR providing no extra retention performance](vr-2d-video-similar-short-term-retention.md) — related
 - [No differences were observed between groups in either theoretical or practical performance at the short-term assessment two days after instruction](vr-bobath-no-short-term-between-group-differences.md) — related
+- [Studies of evidence-based practice teaching rarely test whether learning lasts or whether patients benefit](ebp-teaching-studies-rarely-test-long-term-or-patient-outcomes.md) — related

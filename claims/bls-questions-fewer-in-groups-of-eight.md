@@ -50,3 +50,4 @@ Teaching-session observation in the randomized study, counting question/answer-d
 - [Tutor interventions per student did not differ significantly across BLS training groups of three, five and eight students](tutor-interventions-comparable-across-bls-group-sizes.md) — related
 - [Groups of five or eight students conducted more unrelated conversations during BLS training than groups of three](unrelated-conversations-more-in-larger-bls-groups.md) — related
 - [Post-test BLS OSCE scores and pass rates were comparable across training groups of three, five and eight students per tutor](bls-osce-scores-pass-rates-comparable-group-sizes-3-5-8.md) — related
+- [Medical students in a biochemistry elective ask for more hands-on training time and exposure to advanced laboratory techniques](biochemistry-elective-students-ask-more-hands-on-advanced-techniques.md) — related

@@ -13,7 +13,7 @@ generated:
 # Collaboration
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 243 claims (186 show a difference, 37 mixed, 20 no difference) · 211 studies (84 causal, 34 review, 28 qualitative, 23 associational, 21 design, 13 quant-synthesis, 8 theoretical), `q1`–`q3` · 24 of 211 report an effect size · 241 claims rest on one study
+> **Evidence** · 248 claims (189 show a difference, 37 mixed, 22 no difference) · 215 studies (88 causal, 34 review, 28 qualitative, 23 associational, 21 design, 13 quant-synthesis, 8 theoretical), `q1`–`q3` · 25 of 215 report an effect size · 246 claims rest on one study
 
 ## Description
 Collaboration is the ability to work with a diverse group toward a common goal: putting forward one's own ideas, listening to others' thoughts and needs, being flexible and compromising, and sharing responsibility for the result. It is measured in several ways, including observation, self-report, rating scales, standardised measures and performance tasks.
@@ -299,6 +299,11 @@ It overlaps with [social awareness and relationship skills](social-awareness-and
 - [Instructor-rated learning performance differed among the three groups in course engagement, teamwork collaboration, problem-solving ability, and overall performance](../claims/mdtbl-instructor-rated-engagement-teamwork-problem-solving-differences.md) [+W] — measured as an outcome of the instruction studied
 - [Students in peer-led swimming instruction reported higher satisfaction, learning initiative, collaborative communication and self-rated swimming skill than students in traditional instruction](../claims/peer-led-higher-satisfaction-and-learning-experience.md) [+W] — measured as an outcome of the instruction studied
 - [Students in the AI–VR+peer configuration more frequently described collaborative sense-making, normalization of uncertainty, and reduced emotional threat in qualitative reflections](../claims/peer-config-reflections-collaborative-sensemaking.md) [+W] — measured as an outcome of the instruction studied
+- [After a single virtual reality trauma session, nursing teams' teamwork, role allocation and patient transport subscores did not change significantly](../claims/single-vr-trauma-session-no-change-teamwork-role-allocation-subscores.md) [-M] — measured as an outcome of the instruction studied
+- [Eight weeks of gamified biosignal missions show no statistically significant difference in self-rated collaboration, problem-solving or communication](../claims/gamified-biosignal-stem-missions-no-difference-in-social-skills.md) [-M] — measured as an outcome of the instruction studied
+- [Of five social dimensions, teamwork and collaboration rose most and peer interaction least across an immersive VR module, in one group with no comparison group](../claims/teamwork-largest-self-reported-gain-immersive-vr-module-one-group.md) [+W] — measured as an outcome of the instruction studied
+- [Pharmacy students rate a team quiz-game seminar higher for engagement and teamwork than an open-ended discussion seminar](../claims/students-rate-team-quiz-game-seminar-more-engaging-than-discussion.md) [+M] — measured as an outcome of the instruction studied
+- [Pharmacy students rate teamwork lower in an online discussion seminar with breakout rooms than in an in-person team quiz game](../claims/online-breakout-seminar-teamwork-rated-lower-than-in-person-game.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Measuring Student Collaboration** (Evans et al., 2020): a guide to collaboration measures of several types: observation, self-report, rating scales, standardised measures and performance assessments.

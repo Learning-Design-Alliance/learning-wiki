@@ -98,3 +98,4 @@ Section 8 calibration analysis with reliability diagrams binned by predicted and
 - [DKT+ regularization addresses two DKT deficits: failure to reconstruct observed interactions and inconsistent knowledge-state transitions across time steps.](dkt-plus-regularization-addresses-reconstruction-and-transition-consistency.md) — related
 - [Machine coding shows a systematic offset dependent on the measured prevalence EC, which can be calibrated with a best-fit function S(EC)](systematic-offset-function-of-ec-calibration.md) — related
 - The meta-trained model's predictive probabilities are well calibrated, with confidence and accuracy both rising as more questions are asked — related
+- [AUC does not detect miscalibrated predictions, so it is unsuitable as the only metric for skill models that drive mastery decisions](auc-ignores-calibration-student-skill-models.md) — related

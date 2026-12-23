@@ -62,3 +62,4 @@ Online CCTDI-CV survey administered 1 week after each training phase to the same
 - [Critical thinking skills, measured by CTDI-CV, showed no statistically significant improvement after the flipped classroom](ctdi-cv-no-critical-thinking-improvement.md) — related
 - [Third-year medical students at Peking University showed a positive average critical thinking disposition (mean CTDI-CV 297.72)](positive-ct-disposition-medical-students.md) — related
 - [Improvement in critical thinking disposition does not directly equate to improvement in actual critical thinking skills, per the article's own limitation](inclination-not-skills-limitation.md) — related
+- [Critical thinking disposition rises from weak to positive on its scale in one group taking an ARCS-designed nursing course, with no comparison group](arcs-nursing-course-critical-thinking-disposition-rises-pre-to-post.md) — related

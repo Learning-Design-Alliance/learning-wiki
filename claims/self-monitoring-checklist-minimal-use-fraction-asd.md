@@ -51,3 +51,4 @@ Observational record from the intervention phase: 'the list was only referred to
 ## Related Claims
 - [A VM intervention package with concrete manipulatives, a self-monitoring checklist, and a comprehension check improved proper-fraction problem-solving accuracy in primary school students with ASD](vm-package-improved-fraction-accuracy-asd.md) — related
 - [Four of five students with ASD generalised fraction problem-solving to whole proper fractions, while the second participant scored 0% in his single generalisation session](vm-package-generalisation-whole-proper-fractions-asd.md) — related
+- [A review reports that three elementary students with autism improve on Cartesian product problems after adapted conceptual model-based instruction and carry the strategy to two-step problems](comps-asd-students-generalize-two-step-word-problems.md) — related

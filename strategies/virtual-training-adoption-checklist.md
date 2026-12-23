@@ -56,6 +56,7 @@ The review proposes a ten-item checklist guiding institutions through adopting v
 - [Adopt HMD VR simulation to expand surgical training access for institutions without bioskills labs](hmd-vr-institutional-simulation-access-strategy.md)
 - [Tiered community-hospital adaptation: retain the PBL+CBL closed loop, omit 3D reconstruction content](community-hospital-cttm-omission-adaptation.md)
 - [Adopt mentorship as a supplementary strategy in resource-constrained perioperative education, adapted to institutional needs, with peer mentoring as a promising model](peer-mentoring-supplementary-strategy-resource-constrained-perioperative.md)
+- [Phased adoption of immersive VR in distance courses](phased-adoption-immersive-vr-distance-courses.md)
 
 ## Examples
 -

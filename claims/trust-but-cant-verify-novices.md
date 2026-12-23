@@ -60,3 +60,4 @@ Interview and log analysis of self-identified beginners in the AI-enabled sectio
 - [Participants value AI tools like ChatGPT for doubt resolution but cross-check against verified platforms, and most still balance AI with human guidance](ai-tools-doubt-resolution-cross-checking.md) — related
 - [Physics educators without programming experience can use ChatGPT and Cursor to generate a functional interactive Python teaching tool for square wave synthesis](llm-assisted-tool-development-non-programmer-educators.md) — related
 - Pilot course observations are consistent with the three-phase inoculation cycle — related
+- [Nursing students said that finding errors in AI-generated scripts made them question and verify AI information, though overruling the AI could feel hard](nursing-students-verifying-ai-generated-scripts-prompts-questioning.md) — related

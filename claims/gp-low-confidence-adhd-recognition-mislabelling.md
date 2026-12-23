@@ -73,3 +73,4 @@ Symptom-recognition assessment findings from two studies (Australia 2002, UK 200
 - Difficult communication between primary care, secondary care, patients and other stakeholders creates delays and confusion in the ADHD diagnostic process — related
 - [GPs' ADHD knowledge is insufficient for identification and pathway guidance, and misconceptions about ADHD persist in primary care](gp-adhd-knowledge-gaps-and-misconceptions.md) — a broader claim this one bears on
 - Unclear, variable ADHD diagnosis pathways and scarce services, especially for adults, hinder UK primary care referral — related
+- [In a voluntary survey, general practitioners give the lowest and mental health professionals the highest mean ratings to a module on the GP's role in ADHD care](gps-rate-gp-role-adhd-module-lower-than-mental-health-professionals.md) — related

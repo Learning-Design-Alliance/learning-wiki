@@ -9,6 +9,7 @@ generated:
   at: 2026-09-26
 evidence_strength: weak
 newest_evidence: 2022
+source_checked: 2026-12-23
 sources:
   - id: naval-2022
     resource: "https://doi.org/10.3390/educsci12040240"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students in integrated quality projects using service-learning reported improvements in self-efﬁcacy, self-esteem, positive attitudes towards school, and increased community-participation behaviors. [→ Naval 2022](#naval-2022)
@@ -103,3 +104,4 @@ A second reviewed finding attributes greater social responsibility, community aw
 - [Self-reported teamwork rose only among service-learning students, while self-reported leadership rose in both groups and civic-social competences show no between-group differences at posttest](sl-teamwork-gain-eg-only-leadership-both-groups.md) — related
 - [76.19% of trainees came to value the identity-building role of musical styles through the service-learning project](sl-identity-building-musical-styles-76.md) — a narrower finding that bears on this claim
 - [Service-Learning in higher education is reported to foster pro-social attitudes, civic engagement, well-being, and competences beyond mastery of a body of knowledge](sl-pathways-attitudes-competences-wellbeing.md) — a broader claim this one bears on
+- [Student-teachers in a school-based service-learning project report lower self-efficacy for instruction and student engagement than peers in the standard programme](project-service-learning-lower-self-efficacy-instruction-engagement.md) — reports the opposite

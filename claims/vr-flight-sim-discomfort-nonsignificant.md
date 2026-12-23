@@ -49,3 +49,4 @@ Discomfort records collected during Phase 2 of the classroom study, with group f
 - [VR use in anatomy learning can cause adverse effects and disorientation for some learners](vr-anatomy-adverse-effects-cybersickness.md) — related
 - [Motion sickness after the iVR experience was negligible for most participants, but a minority felt significant discomfort](ivr-motion-sickness-negligible-minority-discomfort.md) — related
 - [Undergraduate aeronautical engineering students in an immersive VR flight-simulation condition achieved higher posttest theory scores than students in an instructionally equivalent desktop condition](vr-flight-sim-higher-posttest-theory.md) — related
+- [Dizziness or discomfort in VR leads some pre-service teachers to stop early and miss content](motion-discomfort-in-vr-makes-some-pre-service-teachers-stop-and-miss-content.md) — related

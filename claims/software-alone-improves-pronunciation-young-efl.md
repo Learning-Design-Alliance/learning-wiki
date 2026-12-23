@@ -49,3 +49,4 @@ Paired-samples t test on pretest/posttest scores for the 20 students in Group 2 
 - [Guided ASR practice improves overall pronunciation accuracy of Korean EFL learners more than ordinary classroom pronunciation practice alone](asr-guided-practice-improves-overall-pronunciation-accuracy.md) — related
 - Third-grade EFL students taught pronunciation with ASR software significantly outperformed peers taught with regular instruction — related
 - [Self-correction improves EFL learners' pronunciation significantly over a semester of narrative tasks](self-correction-improves-efl-pronunciation.md) — related
+- [Fourteen weeks of lecture-based pronunciation teaching was followed by no significant change in Chinese undergraduates' pronunciation scores](lecture-based-pronunciation-teaching-no-significant-change-non-english-majors.md) — related

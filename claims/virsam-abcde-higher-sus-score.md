@@ -53,3 +53,4 @@ Usability secondary outcome from the randomized controlled trial questionnaire. 
 - [The slideshow condition received higher usability (SUS) ratings than the VR application despite both scoring above the usability benchmark](slideshow-higher-sus-than-vr.md) — related
 - [System Usability Scale scores were similar for group practice in VR and with physical equipment](sus-similar-vr-tp-group-practice.md) — reports the opposite
 - [Students rate the AVARES virtual world with embodied agents as more usable and a better learning experience (SUS 79 vs 72)](sus-usability-higher-with-agents.md) — related
+- [Medical students rate a VR protective-equipment game as more usable than an instructional video controlled inside a headset](vr-ppe-game-rated-more-usable-than-instructional-video-watched-in-headset.md) — related

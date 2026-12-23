@@ -53,3 +53,4 @@ In the limitations and risks category of the grounded model, coded from the elev
 - [AI detectors are reported as linguistically biased, unreliable, and psychologically damaging in student discourse](ai-detectors-reported-unreliable-biased.md) — related
 - [The author argues false negatives are potentially more damaging than false positives in promotion decisions](false-negatives-more-damaging-promotion.md) — related
 - [False accusation risk varies widely across detection tools, from zero for half the tools to half of all positive classifications for GPT Zero](ai-detector-false-accusation-risk.md) — related
+- [Bangladeshi university students worry about plagiarism when writing with LLM chatbots, and unclear university rules add to the stress](bangladeshi-students-plagiarism-worries-llm-writing-unclear-university-rules.md) — possibly the same claim (merge candidate)

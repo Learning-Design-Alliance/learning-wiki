@@ -103,3 +103,4 @@ In the same exploratory regressions, "Only learning preference had a significant
 - [Pre-intervention examination scores did not differ significantly between the randomised groups](pre-intervention-scores-no-significant-group-difference.md) — related
 - [Overall performance post-test scores did not differ significantly between groups unadjusted (P-value = 0.16), but the covariate-adjusted ANCOVA showed a significant difference in post-test performance](eportfolio-performance-posttest-ns-ancova-significant.md) — related
 - [Exploratory analysis: all guideline-group participants improved versus 45% (knowledge) and 75% (performance) in the comparison group](guideline-vr-consistent-improvement-exploratory.md) — related
+- [Adding a seminar with silent robot-drawing videos to usual teaching showed no statistically significant difference in trochoid exam scores](robot-drawing-videos-added-to-teaching-no-significant-trochoid-gain.md) — related

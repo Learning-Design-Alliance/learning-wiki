@@ -51,3 +51,4 @@ Simulator Sickness Questionnaire completed by the MetaRoundWorm group after the 
 - [VR sickness in the system is minimal overall (SSQ total 12.88), with nausea lowest and oculomotor symptoms most significant](photon-fusion-minimal-vr-sickness-ssq.md) — reports the opposite
 - [Simulator sickness was low (median SSQ 1.9) with no serious adverse events](ncpr-vr-low-simulator-sickness.md) — reports the opposite
 - [VR-based simulation significantly increases simulator sickness whereas computer-based simulation does not](vr-simbie-increases-simulator-sickness.md) — related
+- [Self-reported simulator sickness does not differ between outdoor and indoor virtual wheelchair driving or between experienced and first-time users](wheelchair-simulator-sickness-no-difference-outdoor-indoor-or-experience.md) — related

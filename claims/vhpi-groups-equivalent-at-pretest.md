@@ -96,3 +96,5 @@ Chi-square test on the 2×4 contingency table of group by van Hiele level (VHL 0
 - [Experimental and control groups were statistically equivalent on critical thinking skills at pretest](ctss-pretest-equivalence-groups.md) — related
 - [Before instruction, pre-service teachers in both groups were predominantly at the lower van Hiele levels of geometric thinking](pst-low-van-hiele-levels-at-entry.md) — related
 - [The experimental group made statistically significant gains in van Hiele geometric thinking after 13 weeks of van Hiele-based instruction](van-hiele-instruction-significant-within-group-gains.md) — related
+- [After four weeks, kindergarten children taught with app-based and paper origami scored higher on a geometric concepts test than children taught the standard curriculum](digital-paper-origami-kindergarten-geometric-concepts-scores.md) — related
+- [Creative geometric thinking scores rose from pre- to post-test in kindergarten classes that did digital and paper origami](origami-kindergarten-creative-geometric-thinking-pre-post-rise.md) — related

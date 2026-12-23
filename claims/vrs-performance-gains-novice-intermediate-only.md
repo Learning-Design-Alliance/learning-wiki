@@ -60,3 +60,4 @@ Review reports on one included study (Thomsen): significant improvement of OSACS
 - [The review reports VR simulation steepens the learning curve, but studies disagree on whether experienced surgeons or novices improve faster](vr-learning-curve-experience-level-disagreement.md) — related
 - [On the simulator's first exercise, expert and intermediate surgeons completed the trajectory faster than inexperienced interns and novices](experts-intermediates-faster-exercise1.md) — related
 - [Virtual reality simulators showed construct validity by differentiating technical skill levels from novice to expert clinicians](virtual-reality-construct-validity-skill-levels.md) — related
+- [Novice dancers gained more in expert-rated performance than advanced dancers after virtual reality practice of a simple pop routine](novices-gained-more-than-advanced-dancers-vr-pop-dance.md) — related

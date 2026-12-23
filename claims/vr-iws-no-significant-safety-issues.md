@@ -9,6 +9,7 @@ generated:
   at: 2026-10-29
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-23
 recheck_by: 2027
 sources:
   - id: herrera-2024
@@ -25,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person · recheck by 2027: tool and model accuracy changes quickly
+> **Currency** · newest study 2024 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2027: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Across 21 participants, only one 6-year-old with intellectual disability felt dizzy and uncomfortable in session 1, which did not recur in session 2; no significant safety issues were identified. [→ Herrera 2024](#herrera-2024)
@@ -76,3 +77,5 @@ Safety evaluation in the multisite trial used exclusion criteria (seizures, migr
 - [Most VR-group students reported cybersickness symptoms, most commonly dizziness and headaches](cybersickness-middle-school-vr.md) — reports the opposite
 - [Immersive VR is highly feasible for young adults with Down syndrome, with mild and short-lived cybersickness](vr-feasibility-down-syndrome-mild-cybersickness.md) — related
 - [Cybersickness was low among VR completers, but motion-sickness and technical exclusions were non-trivial and qualify the safety profile](vrsq-low-completers-attrition-limits-feasibility.md) — related
+- [Dizziness or discomfort in VR leads some pre-service teachers to stop early and miss content](motion-discomfort-in-vr-makes-some-pre-service-teachers-stop-and-miss-content.md) — related
+- [Many first-time VR users feel dizzy in a VR navigation lesson, most often in its smooth-movement and flying games](smooth-movement-and-flying-in-vr-navigation-lesson-dizziness-first-time-users.md) — related

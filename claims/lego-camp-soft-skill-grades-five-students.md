@@ -47,3 +47,4 @@ Case-study grading of five students (ages 8-10, Grades 1-3, no prior robotics-ki
 ## Related Claims
 - [Engineering skills can be developed in children aged 7-10 through constructivist Lego simple-machines activities, per a five-student case study](engineering-skills-teachable-ages-7-10-case-study.md) — related
 - [Students reported satisfaction with the Lego camp and showed observed improvements in motor, creative, social and communication skills](lego-camp-student-satisfaction-observed-gains.md) — related
+- [Parents described structured summer day camps as giving children social learning, physical activity and stimulation they lacked at home](parents-perceive-summer-day-camp-social-learning-benefits.md) — related

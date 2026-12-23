@@ -47,7 +47,7 @@ sources:
 # Game-based Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 157 claims (97 for, 57 mixed, 3 against) · 123 studies (68 causal, 19 quant-synthesis, 19 review, 9 design, 4 theoretical, 3 associational, 1 qualitative), `q1`–`q4` · 38 of 123 report an effect size · 148 claims rest on one study
+> **Evidence** · 163 claims (101 for, 58 mixed, 4 against) · 125 studies (70 causal, 19 quant-synthesis, 19 review, 9 design, 4 theoretical, 3 associational, 1 qualitative), `q1`–`q4` · 40 of 125 report an effect size · 154 claims rest on one study
 
 ## Conditional relationship
 
@@ -220,6 +220,12 @@ Claims read against this model that do not change it. Each says what it is and w
 - [76.2% of intervention students reported positive perceptions of the puzzle-based GBL experience](../claims/positive-perceptions-puzzle-gbl-cardiology.md) [+W] — attached 2026-12-17 from Tafti Faezeh Dehghani et al. (2026), which proposed "Educational games are most effective when game mechanics reflect the cognitive demands of the target practice rather than relying primarily on motivational features".
 - [The serious mini-game platform increased adolescents' flow experience more than an informational booklet, which in turn raised enjoyment and perceived learning](../claims/mini-game-platform-raises-flow-enjoyment-perceived-learning.md) [+W] — attached 2026-12-23 from De Jans et al. (2019), which proposed "Balance game challenge with player skill to induce flow in game-based learning".
 - [Both online and offline game-based instruction produced measurable math and geography gains in Grade 1 classes, with no statistically significant between-group difference](../claims/grade1-game-format-no-significant-difference.md) [~W] — attached 2026-12-23 from Arif et al. (2026), which proposed "Integrate digital and non-digital games complementarily in early-grade instruction rather than treating them as competing formats".
+- [Upper-secondary students report more autonomy when a finance game uses strategic rather than random mechanics, whichever reflection prompts they get](../claims/strategic-game-mechanics-autonomy-experience-finance-game.md) [+M] — attached 2026-12-23 from Liane Platz (2025), which proposed "Pair strategic freedom in a game with guided reflection".
+- [Students report more competence with strategic finance-game mechanics than with random mechanics plus generic reflection prompts](../claims/strategic-game-mechanics-competence-experience-finance-game.md) [+W] — attached 2026-12-23 from Liane Platz (2025), which proposed "Pair strategic freedom in a game with guided reflection".
+- [Students report more relatedness with strategic mechanics plus direct reflection prompts than with random mechanics plus generic prompts](../claims/strategic-mechanics-direct-prompts-relatedness-finance-game.md) [+W] — attached 2026-12-23 from Liane Platz (2025), which proposed "Pair strategic freedom in a game with guided reflection".
+- [The type of reflection prompt alone, direct or generic, shows no significant difference in students' reported competence or autonomy during a finance game](../claims/reflection-prompt-type-alone-no-basic-needs-difference.md) [~W] — attached 2026-12-23 from Liane Platz (2025), which proposed "Pair strategic freedom in a game with guided reflection".
+- [Psychology students taught infant development with weekly board games score higher on a knowledge test than lecture-taught students at posttest and follow-up](../claims/board-games-vs-lecture-infant-development-knowledge-psychology-students.md) [+M] — attached 2026-12-23 from Boonroungrut Chinun (2025), which proposed "Weekly cooperative board-game series on infant milestones"; tests this page's relationship.
+- [Students report that some educational board games leave parts of the content uncovered for individual players](../claims/some-board-game-designs-leave-content-gaps-for-players.md) [-M] — attached 2026-12-23 from Boonroungrut Chinun (2025), which proposed "Weekly cooperative board-game series on infant milestones".
 
 ## Objective and learner-valued goal
 

@@ -50,3 +50,4 @@ Group × time estimates from the repeated-measures MANOVA on the DSVQ observed-v
 - Parents' post-test suffered-violence scores differed significantly by group, with contradictory direction across analyses — related
 - [A 16-week TPSR-SEL program significantly raises students' emotional intelligence total scores relative to a control group](tpsr-sel-program-raises-emotional-intelligence.md) — related
 - [A social responsibility education program significantly improves the respect component among football sports school students](sr-program-improves-respect-sports-school.md) — related
+- [Young athletes who report more exposure to violence in sport also report more aggressive behaviour and more favourable attitudes toward violence](exposure-to-violence-in-sport-associated-with-youth-athlete-aggression.md) — related

@@ -80,3 +80,4 @@ Adjective rating scale results from the same post-test questionnaire; the articl
 - [VLEYE receives an average SUS score of about 85.67, corresponding to an adjective rating of about Excellent](vleye-sus-score-85-67-excellent.md) — related
 - [Participants rated the Metaverse Lanna Dance platform as acceptable and good in usability, with an average SUS score of 77](metaverse-lanna-sus-usability.md) — related
 - [Applying User Centered Design to the MTsN 33 Jakarta e-learning website raised the average SUS score from 48.71 (Not Acceptable, Poor) to 82.00 (Acceptable, Excellent)](ucd-redesign-sus-improvement-mtsn33-elearning.md) — related
+- [Students' usability ratings of a VR chemistry laboratory rose from before to after a redesign adding a tutorial, tool descriptions and undo, in one group with no comparison group](vr-chemistry-lab-usability-ratings-rise-after-tutorial-tool-labels-and-undo-are-added.md) — related

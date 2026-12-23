@@ -66,3 +66,4 @@ Bonferroni-adjusted post hoc comparisons of estimated marginal means probing the
 ## Related Claims
 - [Course access significantly increased evaluation self-efficacy, with GPT access alone showing a marginal, non-significant effect](course-access-increased-evaluation-self-efficacy.md) — related
 - [The combined Course + GPT condition produced the smallest self-efficacy gain among treatment groups, with post-test means below both single-modality groups](combined-condition-smallest-self-efficacy-gain.md) — related
+- [Access to a RAG AI tutor makes no statistically significant difference to self-reported individual interest or self-efficacy in an undergraduate course](rag-ai-tutor-no-significant-self-reported-interest-self-efficacy.md) — related

@@ -50,3 +50,4 @@ Utterance counts from all 10 dyads across two tasks; the discussion attributes m
 - [Semiempty concept mapping dyads use substantive historical and metahistorical concepts more often than summary-writing dyads](concept-mapping-more-historical-metahistorical-concepts.md) — related
 - [Interaction during semiempty concept mapping shows higher transactivity: less elicitation and more externalization and integration than summary writing](concept-mapping-higher-transactivity-integration.md) — related
 - [Teacher-guided whole-class discussions show more contextualization, explanatory questions, and abstract concepts than student dyad discussions](whole-class-more-contextualization-than-dyads.md) — related
+- [Vocational students describe more interaction in a blended English course but also off-task browsing and copied answers on phones](vocational-students-blended-english-more-interaction-off-task-phone-use.md) — related

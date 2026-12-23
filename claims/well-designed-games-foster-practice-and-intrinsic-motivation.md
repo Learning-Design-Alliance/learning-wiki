@@ -100,3 +100,4 @@ Authors' interpretation in the section on games as a culture medium: game enviro
 - [Experiential and instrumental gamification outcomes are not necessarily consistent, and hybrid coopetition optimizes both](hybrid-coopetition-optimizes-dual-outcomes.md) — related
 - [Gamification may backfire when competition or rewards shift attention and motivation away from the learning task](gamification-attention-shift-overjustification-caution.md) — related
 - [Each of the three basic psychological needs demonstrates incremental predictive validity for psychological growth, internalization, and well-being](basic-needs-incremental-predictive-validity-sdt-work.md) — related
+- [The type of reflection prompt alone, direct or generic, shows no significant difference in students' reported competence or autonomy during a finance game](reflection-prompt-type-alone-no-basic-needs-difference.md) — related

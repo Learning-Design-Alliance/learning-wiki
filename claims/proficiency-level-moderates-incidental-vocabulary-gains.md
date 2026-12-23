@@ -55,3 +55,4 @@ Review reports Tekmen and Daloglu (2006): intermediate, upper-intermediate and a
 - [For high-proficiency L2 readers, feedback type had no significant effect on online reading comprehension](high-proficiency-no-feedback-type-effect.md) — related
 - [High-proficiency students made the largest vocabulary gains from gloss use, followed by mid and low proficiency students, in both productive and receptive knowledge](high-proficiency-largest-gloss-gains.md) — related
 - [Format B's advantage over Format A held significantly for low and mid proficiency readers but was not statistically significant for high proficiency readers](proficiency-moderates-format-b-advantage.md) — related
+- [Direct and indirect arts vocabulary teaching showed no significant post-test difference at any English proficiency level from elementary to upper-intermediate](direct-indirect-vocabulary-no-difference-by-cefr-level-arts-students.md) — related

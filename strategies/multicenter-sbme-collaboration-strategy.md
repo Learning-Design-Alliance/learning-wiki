@@ -52,6 +52,7 @@ The article recommends that neurocritical care fellowships overcome capability a
 ## Related Strategies
 
 - [Support faculty e-learning adoption through institutional support, faculty development, ownership policies, and a learning-outcome-mapped shared repository](institutional-support-strategy-e-learning-resources.md)
+- [Graded case library from basic training to research innovation](graded-case-library-basic-training-to-research-innovation.md)
 
 ## Examples
 -

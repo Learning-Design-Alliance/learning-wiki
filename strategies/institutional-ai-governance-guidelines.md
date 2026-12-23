@@ -55,6 +55,7 @@ For institutions, the review recommends a governance triad: clear academic integ
 - [Establish transparent ethical guidelines and faculty development for AI use in postgraduate coursework](ethical-ai-integration-guidelines-faculty-development-strategy.md)
 - [Institutions should adopt equity-informed GenAI policies, require AI-use disclosure, and educate reviewers on World Englishes variation](equity-informed-genai-policies-and-reviewer-education.md)
 - [Ground AI integration in higher education on core principles of human agency, academic freedom, transparency, ethics, inclusivity, and critical thinking](core-principles-ai-integration-higher-education.md)
+- [Introduce chatbots within an institutional framework that supports faculty and protects human teaching](institutional-framework-for-chatbot-integration-higher-education.md)
 
 ## Examples
 -

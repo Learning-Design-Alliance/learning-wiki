@@ -14,7 +14,7 @@ grain_size: course
 # AI Tutoring
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 466 claims (213 for, 196 mixed, 57 against) · 322 studies (136 causal, 60 review, 43 design, 28 theoretical, 22 quant-synthesis, 17 associational, 16 qualitative), `q1`–`q4` · 70 of 322 report an effect size · 449 claims rest on one study
+> **Evidence** · 467 claims (214 for, 196 mixed, 57 against) · 323 studies (137 causal, 60 review, 43 design, 28 theoretical, 22 quant-synthesis, 17 associational, 16 qualitative), `q1`–`q4` · 71 of 323 report an effect size · 450 claims rest on one study
 
 ## Description and scope
 
@@ -346,6 +346,7 @@ Claims linked to this pattern that the model above does not use. All were read a
 - [Three elementary teachers rated the design principles maximally usable for lesson planning](../claims/usability-evaluation-teachers-rated-principles-helpful.md) [+W] — attached 2026-12-23 from Jihee Han et al. (2024), which proposed "Ten-principle design framework for elementary English speaking lessons using AI chatbots".
 - [A step-by-step chatbot-practice method outperformed traditional instruction on seven of ten foreign language speech skills](../claims/chatbot-practice-improves-seven-speech-skills.md) [+W] — attached 2026-12-23 from Sysoyev et al. (2023), which proposed "Seven-stage method integrating chatbot practice with in-class analysis of dialogue transcripts"; tests this page's relationship.
 - [Decision-tree chatbot support produced no statistically significant improvement in Excel test performance compared with traditional instruction](../claims/decision-tree-chatbot-no-significant-achievement-gain.md) [~W] — attached 2026-12-23 from Smutny P et al. (2026), which proposed "Deploy educational chatbots strategically as supplementary support for factual course content rather than broad primary instruction"; tests this page's relationship.
+- [Undergraduates given staged chatbot speaking practice on top of English classes score higher on a speaking test than those with classes only](../claims/staged-chatbot-speaking-practice-added-to-class-raises-efl-speaking-scores-undergraduates.md) [+M] — attached 2026-12-23 from Ikramova Aziza Aminovna (2026), which proposed "Four-stage chatbot speaking cycle: preparation, practice, interaction, reflection"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

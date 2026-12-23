@@ -52,3 +52,4 @@ Observational heart rate variability comparison during the first patient assessm
 - [Repeated individual patient observations progressively lower parasympathetic activity within each simulation scene](repeated-observation-lowers-hf-peer-simulation.md) — related
 - [Stress increases during every high-fidelity simulation session and decreases during and after debriefing, regardless of repetition regimen](stress-increases-during-simulation-decreases-debriefing.md) — related
 - [Physiological stress markers (SCL and nsSCR) increased significantly from baseline during VR emergency scenarios, peaking in the repetition phase](eda-stress-markers-elevated-vr-emergency-training.md) — related
+- [Heart rate variability markers shift from resting values during both virtual reality and mannequin pericardiocentesis practice, with markers pointing in different directions](simulated-pericardiocentesis-shifts-heart-rate-variability-from-rest.md) — related

@@ -80,3 +80,4 @@ Preference survey administered after participants viewed all three conditions in
 - Participants overwhelmingly prefer VR for molecular manipulation tasks, citing depth perception, walking around the molecule, and two-handed control — related
 - [Participants preferred the VR condition over the paper condition despite the VR task being more difficult](vr-preferred-over-paper-mci-dementia.md) — related
 - [Most participants prefer VR for investigative interview training, with 76% rating it the most realistic environment](participants-prefer-vr-most-realistic.md) — related
+- [People who watch a recording of a virtual environment recognize more of its objects than people who explore it by PC, while VR explorers differ from neither](watching-recorded-virtual-tour-better-object-recognition-than-exploring-by-pc.md) — related

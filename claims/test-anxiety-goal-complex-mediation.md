@@ -63,3 +63,6 @@ The review reports Elliot and McGregor's (1999) undergraduate study measuring tr
 - [Higher trait test anxiety predicts lower exam points but more non-exam points among control students](test-anxiety-predicts-lower-exam-points-higher-nonexam-points.md) — related
 - [Approach motivations are associated with higher academic achievement and avoidance motivations with lower academic achievement](approach-goals-higher-avoidance-lower-achievement.md) — related
 - [Performance-avoid goals negatively predict academic efficacy and positively predict avoiding help-seeking and test anxiety, but do not significantly predict self-regulated learning](performance-avoid-goals-predict-maladaptive-outcomes.md) — related
+- [Test anxiety is higher among students who use avoidance coping and hold performance-avoidance goals](avoidance-coping-and-avoidance-goals-higher-test-anxiety-meta.md) — related
+- [Test anxiety correlates negatively with grade point average and, more strongly, with university entrance exam performance](test-anxiety-gpa-standardized-exams-negative-meta.md) — related
+- [The cognitive (worry) component of test anxiety correlates more strongly with academic performance than the affective or physiological component](worry-component-test-anxiety-stronger-than-physiological-meta.md) — related

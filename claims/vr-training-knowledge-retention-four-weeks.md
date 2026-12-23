@@ -54,3 +54,4 @@ Four-week follow-up in the quasi-experimental study: participants retook the kno
 - [The VR group's four-week retention advantage over traditional instruction was smaller but statistically significant after baseline adjustment](vr-four-week-retention-advantage-fidic.md) — related
 - [VR group showed higher one-week knowledge retention than lecture group (d = 1.53)](vr-higher-one-week-retention.md) — related
 - [Knowledge retention remains at 85.2% four weeks after VR-based weaving training, versus 69.4% for controls](vr-weaving-knowledge-retention-four-weeks.md) — related
+- [A one-week trial reports better vocabulary retention with a VR quest system than with traditional methods, but prints no scores or statistical tests](vr-quest-language-system-retention-reported-without-data.md) — related

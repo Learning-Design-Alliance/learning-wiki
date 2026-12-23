@@ -22,7 +22,7 @@ sources:
 # Social Emotional Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 89 claims (61 for, 23 mixed, 5 against) · 86 studies (41 causal, 18 review, 16 quant-synthesis, 5 associational, 4 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 30 of 86 report an effect size · 75 claims rest on one study
+> **Evidence** · 92 claims (62 for, 25 mixed, 5 against) · 89 studies (44 causal, 18 review, 16 quant-synthesis, 5 associational, 4 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 32 of 89 report an effect size · 78 claims rest on one study
 
 ## Description and scope
 
@@ -166,6 +166,9 @@ Claims this page cited before the 2026-10-05 rewrite, or that bear on it, which 
 - [The Calmamente SEL program improved family-reported assertiveness in the overall elementary sample](../claims/calmamente-family-reported-assertiveness-gain.md) [+W] — attached 2026-12-11 from Coelho V et al. (2023), which proposed "Embed SEL into the curriculum and daily classroom practices when strengthening SEL in elementary school settings"; tests this page's relationship.
 - [Experimental-group students achieve significantly higher academic performance than controls, with a large effect size](../claims/ei-integration-does-not-harm-academic-performance.md) [+W] — attached 2026-12-13 from Gilar-Corbi et al. (2018), which proposed "Develop emotional intelligence within the regular curriculum rather than as a separate course".
 - [An eight-session curriculum-integrated EI programme produces significantly higher post-test self-reported EI (EQ-i) than control, with a large effect size](../claims/ei-programme-improves-eq-i-posttest-trainee-teachers.md) [+W] — attached 2026-12-13 from Gilar-Corbi et al. (2018), which proposed "Develop emotional intelligence within the regular curriculum rather than as a separate course"; tests this page's relationship.
+- [A 13-session personal, social and emotional skills programme at basketball schools raised male adolescents' self-reported positive behaviour skills more than no programme](../claims/basketball-school-skills-programme-self-reported-positive-behaviour.md) [+W] — attached 2026-12-23 from Pocius E et al. (2025), which proposed "Have trained coaches teach social and emotional skills within sport settings"; tests this page's relationship.
+- [A ten-lesson social and emotional learning program did not significantly reduce teacher-observed physical, verbal or relational aggression in children aged 5–9 compared with control classes](../claims/ten-lesson-sel-program-no-reduction-teacher-observed-aggression-ages-5-9-poland.md) [~W] — attached 2026-12-23 from Kołodziejczyk et al. (2025), which proposed "Plan for transfer and longer exposure when social-emotional lessons aim to reduce aggression".
+- [A 16-week school SEL programme in rural China is followed by a larger rise in self-reported self-esteem than in a comparison school, not detected five months later](../claims/rural-china-sel-program-short-term-self-esteem-gain-fades.md) [~W] — attached 2026-12-23 from Jiameng Li et al. (2025), which proposed "Deliver rural school SEL in small groups, shorter lessons and with families and teachers involved".
 
 ## Illustrative design instance and observation record
 

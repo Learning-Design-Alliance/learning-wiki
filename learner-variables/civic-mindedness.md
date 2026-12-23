@@ -13,7 +13,7 @@ generated:
 # Civic Mindedness
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 74 claims (53 show a difference, 10 mixed, 11 no difference) · 43 studies (26 causal, 7 associational, 3 review, 3 qualitative, 3 theoretical, 1 quant-synthesis), `q1`–`q4` · 14 of 43 report an effect size · 70 claims rest on one study
+> **Evidence** · 81 claims (60 show a difference, 10 mixed, 11 no difference) · 46 studies (28 causal, 8 associational, 3 review, 3 qualitative, 3 theoretical, 1 quant-synthesis), `q1`–`q4` · 16 of 46 report an effect size · 77 claims rest on one study
 
 ## Description
 Civic mindedness is a learner's orientation toward their community: seeing themselves as someone who can contribute, being informed about and attentive to the needs and goals of others (including needs that differ from their own), and joining with others to pursue shared aims. It includes thinking critically about civic content and social movements and about the democratic systems that govern communities, including the inequities those systems can produce and how they might be addressed. Prosocial behaviour, acting with others in mind, is described as one of its foundations. It is measured with sets of civic-outcome instruments for elementary classrooms (knowledge, thinking, dispositions and participation) and with critical-consciousness scales for older adolescents and adults.
@@ -117,6 +117,13 @@ It is related to [social awareness and relationship skills](social-awareness-and
 - [Item-level analysis shows Civic Action gains reflect intentions for future civic activity rather than current participation, and Social Justice shifts concern structural inequality](../claims/sl-gains-driven-by-future-civic-intentions.md) [~W] — measured as an outcome of the instruction studied
 - [Service-learning students differ from controls in Civic Action, Political Awareness and Social Justice Attitudes, with small effect sizes](../claims/sl-control-differences-civic-action-political-awareness.md) [+M] — measured as an outcome of the instruction studied
 - [Service-Learning significantly increases student teachers' socioeducational commitment, including awareness of social justice and socioeducational action](../claims/service-learning-increases-socioeducational-commitment.md) [+M] — measured as an outcome of the instruction studied
+- [A basketball school skills programme raised male adolescents' self-reported personal and social responsibility more than no programme](../claims/basketball-skills-programme-self-reported-responsibility.md) [+M] — measured as an outcome of the instruction studied
+- [A basketball school skills programme raised male adolescents' self-reported prosocial behaviour towards teammates and opponents more than no programme](../claims/basketball-skills-programme-self-reported-prosocial-behaviour.md) [+M] — measured as an outcome of the instruction studied
+- [Among self-reported social skills in a basketball school programme, effects were largest for cooperation and empathy](../claims/basketball-skills-programme-largest-effects-cooperation-empathy.md) [+M] — measured as an outcome of the instruction studied
+- [Civic knowledge test scores rose more among Maranao adults in barangays that had four mobile civic education sessions than in matched comparison barangays](../claims/mobile-civic-sessions-larger-civic-knowledge-gains-maranao.md) [+M] — measured as an outcome of the instruction studied
+- [Self-rated internal political efficacy rose more among Maranao adults in barangays that had mobile civic education sessions than in matched comparison barangays](../claims/mobile-civic-sessions-higher-self-rated-political-efficacy.md) [+M] — measured as an outcome of the instruction studied
+- [Stated intent to take part in civic life rose more among Maranao adults in barangays that had mobile civic education sessions than in matched comparison barangays, by less than knowledge did](../claims/mobile-civic-sessions-higher-participatory-intent.md) [+M] — measured as an outcome of the instruction studied
+- [Young athletes who report more prosocial behaviour report less aggressive behaviour and less exposure to violence in sport](../claims/prosocial-behaviour-associated-with-less-aggression-young-athletes.md) [+W] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Civic Outcomes for Elementary School** (Chi et al., 2006): instruments for civic knowledge, thinking, dispositions and participation in elementary classrooms.

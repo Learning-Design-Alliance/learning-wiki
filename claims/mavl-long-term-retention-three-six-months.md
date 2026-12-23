@@ -69,3 +69,4 @@ Narrative review attributing this 6-month retention finding to Boroughani et al.
 - [Spaced Practice Improves Retention](spaced-practice-improves-retention.md) — a broader claim this one bears on
 - [Spaced retrieval practice (successive relearning) produced multi-year retention of foreign language vocabulary in adults, as reported by the review](spaced-retrieval-multiyear-vocabulary-retention.md) — related
 - [Spaced repetition via mobile platforms improves both immediate recall and delayed retention (review citing Lei and Reynolds, 2022)](spaced-repetition-mobile-immediate-delayed-retention.md) — a broader claim this one bears on
+- [Preschoolers taught vocabulary through structured, educator-led role-play scored higher on a vocabulary posttest than peers taught the same words with flashcards, repetition and worksheets](structured-role-play-vs-flashcards-preschool-vocabulary-scores.md) — related

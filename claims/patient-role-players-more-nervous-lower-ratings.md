@@ -48,3 +48,4 @@ Group comparison by role played within the evaluation of 182 students, tested wi
 - [Female students reported more nervousness but higher gained-competence ratings than male students](gender-differences-nervousness-and-competence-gains.md) — related
 - [Students express far more desire for additional simulated-patient practice than for additional role-play](students-want-more-sp-practice.md) — related
 - [Most students reported learning to manage difficult communication situations after the role-play course](students-report-difficult-situation-learning-gains.md) — related
+- [Advanced basketball players rated tactical and technical visualisation in VR as more important than beginners did](advanced-players-rate-vr-tactical-visualisation-higher-than-beginners.md) — related

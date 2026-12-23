@@ -53,3 +53,4 @@ Paired t-tests and point-biserial correlations on document-level median feature 
 - [Elevated detector scores track long-token and Academic Word List density, with numeric and non-alphabetic token ratios correlating negatively](detector-scores-track-long-token-and-awl-density.md) — related
 - [LLM interfaces elicit learning inputs with significantly higher word count and lexical diversity (CTTR) than search interfaces](llm-richer-input-word-count-cttr.md) — related
 - [GAI-assisted academic writing significantly improves the quality of student texts, especially coherence, discursive organization, lexical richness, and argumentation, and strengthens self-editing autonomy](gai-assisted-writing-improves-text-quality-synthesis.md) — related
+- [Prompting GPT-4 through four writing phases yields essays with greater lexical diversity than a single holistic prompt](phase-guided-prompting-gives-lexically-more-diverse-gpt-4-essays.md) — related

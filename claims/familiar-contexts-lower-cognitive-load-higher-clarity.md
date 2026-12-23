@@ -47,3 +47,4 @@ Descriptive analysis of Engagement and Cognitive Clarity Questionnaire responses
 ## Related Claims
 - [Cultural familiarity of word problems predicts higher engagement, lower anxiety, and greater perceived relevance of tasks](cultural-familiarity-predicts-engagement-anxiety-relevance.md) — related
 - [Culturally familiar mathematics word problems produce significantly higher problem-solving accuracy than culturally unfamiliar problems in multilingual Ghanaian classrooms](culturally-familiar-word-problems-higher-math-performance.md) — related
+- [Students report higher test anxiety when tests seem difficult, are presented as consequential, or are of an unfamiliar kind](perceived-difficulty-evaluative-tests-higher-test-anxiety-meta.md) — related

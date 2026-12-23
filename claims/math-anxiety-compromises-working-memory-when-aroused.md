@@ -72,3 +72,4 @@ Participants did two-column addition alone or with a letter-recall secondary tas
 - [In a cross-sectional model, working memory fully mediated the associations of math anxiety and attention with children's non-verbal Numerical Operations](wm-fully-mediates-anxiety-attention-numerical-operations.md) — related
 - [Assessment methods unintentionally impose differing working-memory demands that confound measurement of the target construct (test impurity), biasing results along a gradient of students' WM capacity](assessment-test-impurity-working-memory-confound.md) — related
 - [Probabilistic task elements significantly increase an operator's memory workload](probabilistic-tasks-increase-operator-memory-workload.md) — related
+- [Errors on carrying additions under heavy memory load rise most in the highest math-anxious group, the review reports](math-anxiety-errors-rise-under-memory-load-carrying.md) — related

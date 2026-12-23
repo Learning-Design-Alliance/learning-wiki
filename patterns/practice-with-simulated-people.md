@@ -14,7 +14,7 @@ grain_size: unit
 # Practice with Simulated People
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 323 claims (183 for, 120 mixed, 20 against) · 183 studies (69 causal, 37 review, 26 design, 22 qualitative, 17 quant-synthesis, 8 associational, 4 theoretical), `q1`–`q4` · 35 of 183 report an effect size · 314 claims rest on one study
+> **Evidence** · 328 claims (185 for, 122 mixed, 21 against) · 185 studies (70 causal, 37 review, 27 design, 22 qualitative, 17 quant-synthesis, 8 associational, 4 theoretical), `q1`–`q4` · 36 of 185 report an effect size · 319 claims rest on one study
 
 ## Description and scope
 
@@ -260,6 +260,11 @@ Read against the model on 2026-10-19; these bear on the page but do not change a
 - [The role-play group scored higher than the mannequin group on the post-test MCQ](../claims/role-play-higher-post-test-mcq.md) [+W] — attached 2026-12-23 from Jeevan Pereira · Adam Zaneen · S B Kaushik · Rashmi Jain (2026), which proposed "Use role-play simulation rather than mannequin-only simulation to teach neck stabilization skills to final-year medical students"; tests this page's relationship.
 - [The role-play group scored higher than the mannequin group on the OSCE at post-test and at one-month follow-up](../claims/role-play-higher-osce-post-and-one-month.md) [+W] — attached 2026-12-23 from Jeevan Pereira · Adam Zaneen · S B Kaushik · Rashmi Jain (2026), which proposed "Use role-play simulation rather than mannequin-only simulation to teach neck stabilization skills to final-year medical students"; tests this page's relationship.
 - [Role-play training fostered empathy toward patients, with more favourable feedback on patient-perspective items than mannequin training](../claims/role-play-fostered-empathy-patient-perspective.md) [+W] — attached 2026-12-23 from Jeevan Pereira · Adam Zaneen · S B Kaushik · Rashmi Jain (2026), which proposed "Use role-play simulation rather than mannequin-only simulation to teach neck stabilization skills to final-year medical students".
+- [Master's students who presented to a disruptive simulated audience in VR rate the role-play as having helped them train communication skills](../claims/students-rate-vr-hostile-audience-role-play-helpful-for-communication-skills.md) [+W] — attached 2026-12-23 from Patrick Querl et al. (2025), which proposed "Calm-then-hostile audience role-play for presentation and de-escalation practice".
+- [Students report feeling psychologically safer in a VR presentation role-play than in a real lecture situation](../claims/students-report-more-psychological-safety-presenting-in-vr-than-in-real-lecture.md) [+W] — attached 2026-12-23 from Patrick Querl et al. (2025), which proposed "Calm-then-hostile audience role-play for presentation and de-escalation practice".
+- [Students criticise artificial, exaggerated avatar reactions in a VR de-escalation role-play, and one worries they set wrong expectations for real conflict](../claims/artificial-avatar-reactions-main-student-criticism-of-vr-de-escalation-role-play.md) [-W] — attached 2026-12-23 from Patrick Querl et al. (2025), which proposed "Calm-then-hostile audience role-play for presentation and de-escalation practice".
+- [Students rehearsing an oral assessment report a higher workload with a virtual teacher in VR than with a human teacher or alone](../claims/virtual-teacher-oral-rehearsal-higher-self-reported-workload-than-human.md) [~W] — attached 2026-12-23 from Ersilia Vallefuoco et al. (2025), which proposed "Plan for extra workload and weaker connection when a virtual human replaces a human partner in practice"; tests this page's relationship.
+- [Answer accuracy in a rehearsed oral assessment does not differ significantly between a virtual teacher, a human teacher and rehearsing alone](../claims/oral-assessment-answer-accuracy-no-difference-virtual-human-alone.md) [~M] — attached 2026-12-23 from Ersilia Vallefuoco et al. (2025), which proposed "Plan for extra workload and weaker connection when a virtual human replaces a human partner in practice"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

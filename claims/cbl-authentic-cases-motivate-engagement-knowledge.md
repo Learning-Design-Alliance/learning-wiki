@@ -60,3 +60,4 @@ The review reports, citing the qualitative study of Al-bedaery (2024), that part
 - [Role-playing geriatric patients navigating a fragmented care system increased preclinical medical students' understanding of integrated care](gps-care-role-play-increased-ic-understanding.md) — a narrower finding that bears on this claim
 - Students overwhelmingly valued industry integration, with 92% valuing authentic workforce insights and behavioral strengths rated highest (95%) — related
 - [Patients reported that playing the VR game gave them insight into their own behavior, their triggers, and the behavior of others](vr-game-fostered-self-reflection-insight.md) — related
+- [Preschool vocabulary gains varied descriptively across role-play scenarios, with the largest median gain in a doctor's office scenario and the smallest in a family dinner scenario](preschool-vocabulary-gain-varies-by-role-play-scenario.md) — related

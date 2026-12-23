@@ -46,4 +46,4 @@ Authors' interpretation and proposed remedial plan following the low SO F score 
 
 ## Related Claims
 - [Advancement to WRL 7 was observed only after industry-embedded exposure, not additional coursework](wrl-6-to-7-gated-by-industry-embedded-exposure.md) — related
-- [Philanthropic Studies case: ePortfolio moved from a capstone-only final project (2013) to four required courses (by 2017), described as the foundation for fully integrating it into the curriculum](philanthropic-studies-epportfolio-curricular-integration.md) — related
+- [Philanthropic Studies case: ePortfolio moved from a capstone-only final project (2013) to four courses (by 2017), described as the foundation for fully integrating it into the curriculum](philanthropic-studies-epportfolio-curricular-integration.md) — related

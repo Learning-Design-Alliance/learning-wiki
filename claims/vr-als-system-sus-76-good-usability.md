@@ -71,3 +71,4 @@ Standardized SUS questionnaire administered to the 101 participants (Fig. 4 dist
 - [Users rated the gesture-learning totem as highly usable, with a System Usability Scale median of 82.5, above the threshold of 68](sus-median-82-5-gesture-totem.md) — related
 - [System Usability Scale ratings did not differ meaningfully between the 360° video and 2D conditions (p = 0.25), and both exceeded the SUS = 68 benchmark](sus-usability-comparable-360-vs-2d.md) — related
 - [The VR system's usability fell below the commonly cited acceptability threshold of 68](vr-medication-system-usability-below-threshold.md) — related
+- [Advanced dancers rated a virtual reality dance trainer somewhat less usable than beginners and intermediate dancers did](advanced-dancers-rated-vr-dance-system-less-usable.md) — a narrower finding that bears on this claim

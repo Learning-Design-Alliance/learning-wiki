@@ -62,3 +62,4 @@ Mixed ANOVA on the SMS-28 external regulation subscale in the two-group study (N
 
 ## Related Claims
 - [An 8-week PMR plus mental imagery program produced greater improvements in Y-Balance dynamic postural control than regular handball training alone in cadet female players](pmr-imagery-improves-ybt-lq-handball.md) — related
+- [Self-reported motives for studying shifted from getting a diploma toward knowledge and professional mastery among students using MOODLE for one month](moodle-group-study-motives-shift-from-diploma-to-knowledge.md) — related

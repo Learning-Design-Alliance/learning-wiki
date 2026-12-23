@@ -54,3 +54,4 @@ Quasi-experiment with 60 experimental and 60 control grade-six students taught o
 - [Gains in receptive and productive vocabulary did not differ significantly between the paper-flashcard-with-VLS group and the digital-flashcard group](no-significant-difference-pf-vls-vs-df.md) — related
 - [Thai grade-six EFL students held very positive attitudes toward using digital flashcards for vocabulary learning](thai-primary-students-positive-attitudes-digital-flashcards.md) — related
 - [Six weeks of AI-generated contextual flashcards via Anki produced significantly larger within-group sentence-level fluency gains than traditional instruction](ai-flashcards-anki-larger-within-group-gains.md) — related
+- [Preschoolers taught vocabulary through structured, educator-led role-play scored higher on a vocabulary posttest than peers taught the same words with flashcards, repetition and worksheets](structured-role-play-vs-flashcards-preschool-vocabulary-scores.md) — related

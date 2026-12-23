@@ -60,3 +60,4 @@ The review reports, citing Jenifer et al. (2023) and Muradoglu et al. (2025), th
 - [Children aged 3–6 on average associated math with their own gender, indicating in-group favoritism rather than stereotype endorsement](young-children-math-own-gender-in-group-preference.md) — related
 - [Fields perceived to require innate brilliance are male-dominated, and fixed mindsets disproportionately harm girls' math performance](brilliance-beliefs-linked-to-male-dominated-fields.md) — related
 - [Parents who endorse math-gender stereotypes underestimate daughters' and overestimate sons' math ability, shaping children's ability beliefs and career choices](parental-math-gender-stereotypes-children-ability-beliefs.md) — related
+- [By year end, girls holding traditional gender beliefs had lower math achievement the more math-anxious their female teacher was, the review reports](teacher-math-anxiety-girls-stereotype-achievement.md) — related

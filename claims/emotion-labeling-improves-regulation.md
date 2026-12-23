@@ -77,3 +77,4 @@ Kircanski, K., Lieberman, M. D., & Craske, M. G. (2012). Feelings into words: Co
 - Sex instruction should work by countering motives with motives, using fear, disgust, self-respect and desire for the regard of others against sexual carelessness — related
 - The divergence between attendance and anxiety effects may reflect increased school exposure, which improves attendance quickly but may raise anxiety short-term — related
 - [Psychophysiological signals such as pupillometry and skin conductance reveal cognitive overload that self-report misses](psychophysiological-signals-reveal-hidden-overload.md) — related
+- [Emotional validation may suit shame and sadness better than fear and anxiety, where exposure may help more](emotional-validation-fit-depends-on-emotion.md) — related

@@ -84,3 +84,4 @@ Interview finding in the student-facing AI concerns section. The executive direc
 - [Teachers at a December 2013 regional symposium raised wide-ranging concerns about implementing the NGSS, including intensive professional development needs, time management, differentiation, and assessment fit](teacher-concerns-ngss-implementation-symposium.md) — related
 - [Educators proactively raise that LLMs could inhibit student social development and erode student-teacher trust](educators-concern-student-social-development.md) — a narrower finding that bears on this claim
 - [Teacher attitudes toward gamification are context-dependent, ranging from professional-competency gains to concerns about classroom control and exam scores](teacher-attitudes-gamification-context-dependent.md) — related
+- [Adopting chatbots often increases rather than reduces educators' workload at first, a review reports](chatbots-can-increase-educator-workload-early-review.md) — related

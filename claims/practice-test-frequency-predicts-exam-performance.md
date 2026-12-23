@@ -76,3 +76,4 @@ Hierarchical regression in Study 2 (n = 111, practice tests plus immediate indiv
 - [The number of questions a student asked during TQ sessions significantly predicted final exam performance above reasoning ability and attendance](questions-asked-predict-final-exam.md) — related
 - [Adding elaborate spoken feedback to ARS questions in lectures does not significantly improve final exam performance compared with ARS questions without feedback](elaborate-feedback-ars-no-exam-gain.md) — related
 - [Adding self-assessment questions did not lead to better exam performance in 2023](saqs-no-exam-improvement.md) — related
+- [Students who chose a voluntary narrative gamified track scored higher on the common exam than traditional-track students in an introductory computer technology course](voluntary-gamified-track-higher-exam-scores-intro-computer-technology.md) — related

@@ -56,3 +56,4 @@ The study inspected the prevalent directionality of the anxiety-performance link
 - [The association between math anxiety and math performance is significant in Grade 3 after accounting for general anxiety](math-anxiety-performance-link-significant-grade-3.md) — related
 - [Enjoyment correlates positively (r = .31), and boredom, mathematics anxiety and test anxiety negatively (r = −.23 to −.28), with mathematics achievement](achievement-emotions-and-anxiety-correlate-with-math-achievement.md) — related
 - [Math anxiety's direct effect on math performance emerges in grade 4 but not grade 3, suggesting a developmental trajectory](math-anxiety-direct-effect-emerges-grade-4.md) — reports the opposite
+- [Whether low math achievement leads to math anxiety or the reverse is unresolved, with longitudinal modelling favouring earlier low achievement](low-math-achievement-precedes-math-anxiety-longitudinal.md) — reports the opposite

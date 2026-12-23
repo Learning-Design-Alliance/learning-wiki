@@ -49,3 +49,4 @@ The authors report presenting model-discovery strategies and applying them to a 
 - [LFA discovered that backward application of the circle area formula is a distinct, harder skill with no transfer from forward application](lfa-circle-area-backward-separate-skill.md) — a narrower finding that bears on this claim
 - [Learning-curve analysis of tutor logs revealed a flaw in the algebra cognitive model's handling of equations of the form ax = b when the coefficient is 1, and the tutor now provides targeted extra practice on that skill](learning-curve-revealed-coefficient-one-flaw.md) — related
 - [LFA finds alternative cognitive models with better statistical fit than the original Geometry Area Unit model](lfa-improves-cognitive-model-fit.md) — related
+- [Data collected by a tutor that uses a student model to declare mastery can hide that model’s own flaws](mastery-learning-data-can-hide-student-model-flaws.md) — a narrower finding that bears on this claim

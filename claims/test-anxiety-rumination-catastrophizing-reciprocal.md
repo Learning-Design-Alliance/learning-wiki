@@ -67,3 +67,4 @@ The same CCLPM results show catastrophizing, like rumination, in a positive cycl
 - [Contemporaneous effects modeling captures test anxiety-emotion regulation dynamics that twelve-month lagged models miss](contemporaneous-modeling-captures-er-dynamics.md) — a broader claim this one bears on
 - [Rumination and achievement show positive lagged reciprocal relations](rumination-achievement-positive-reciprocal.md) — related
 - [Test anxiety precedes subsequent emotion regulation in unidirectional relations: positive to acceptance and self-blame, negative to refocus on planning and positive reappraisal](test-anxiety-predicts-subsequent-regulation-strategies.md) — related
+- [Pre-service teachers who ruminated more during an internship reported more emotional exhaustion and more insecurity about their professional behavior](rumination-higher-exhaustion-insecurity-teaching-internship.md) — related

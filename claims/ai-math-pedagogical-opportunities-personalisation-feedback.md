@@ -109,3 +109,4 @@ Review synthesis of feedback mechanisms across included studies. The authors sta
 - [Intelligent tutoring systems address specific learning gaps and adaptively respond to the evolving needs of each student](intelligent-tutoring-systems-address-learning-gaps-and-adapt-to-each-student.md) — a narrower finding that bears on this claim
 - [AI-supported adaptive learning and generative AI can personalize content, explanations, practice, and feedback to individual learning requirements](ai-personalized-learning-pathways-inclusion.md) — possibly the same claim (merge candidate)
 - [AI tutors can reduce faculty grading time by more than 30% (review synthesis)](ai-tutors-reduce-grading-time-over-30-percent.md) — related
+- [AI assistive tools can reduce barriers to learning for students with disabilities by offering several forms of content and interaction, a literature review argues](ai-assistive-tools-reduce-learning-barriers-literature-argument.md) — related

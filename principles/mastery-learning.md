@@ -18,7 +18,7 @@ sources:
 # Mastery Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 48 claims (23 for, 22 mixed, 3 against) · 41 studies (13 causal, 7 quant-synthesis, 7 review, 6 theoretical, 4 design, 2 associational, 2 qualitative), `q1`–`q4` · 7 of 41 report an effect size · 43 claims rest on one study
+> **Evidence** · 50 claims (25 for, 22 mixed, 3 against) · 42 studies (13 causal, 7 quant-synthesis, 7 review, 7 theoretical, 4 design, 2 associational, 2 qualitative), `q1`–`q4` · 7 of 42 report an effect size · 45 claims rest on one study
 
 ## Conditional relationship
 
@@ -99,6 +99,8 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [For difficult knowledge components in real grammar-practice data, the effort-score analysis suggests a mastery threshold of 0.95 is a reasonable compromise](../claims/threshold-0-95-reasonable-compromise.md) [~M] — attached 2026-12-10 from Experimental analysis of mastery learning criteria, which proposed "Give mastery threshold setting significant attention and use effort-score graphs to choose thresholds".
 - [Commonly used mastery thresholds conflate the degree of achieved knowledge with the uncertainty of the knowledge estimate](../claims/mastery-threshold-conflates-knowledge-and-uncertainty.md) [+W] — attached 2026-12-10 from Radek Pelánek (2017), which proposed "Mastery decisions should explicitly separate the estimated degree of knowledge from the uncertainty of the estimate".
 - [89% of interviewed PARLO teachers reported that reassessment opportunities led directly to better student learning of mathematics content.](../claims/parlo-reassessment-teacher-theme.md) [+W] — attached 2026-12-11 from Kramer et al. (2022), which proposed "Rate students on each learning outcome as not-yet-proficient, proficient, or high-performance based on their best work, and allow reassessment for full credit after further learning.".
+- [Over a series of learning tasks, time on task rises for students given extra time and help to mastery and falls for students given none](../claims/mastery-learning-time-on-task-rises-conventional-falls.md) [+W] — attached 2026-12-23 from Bloom (1974), which proposed "Give extra time and corrective help on the early units of a sequence".
+- [Under mastery learning, differences among students in the time needed to reach criterion shrink over successive sequential units](../claims/mastery-learning-narrows-variation-in-time-to-criterion.md) [+W] — attached 2026-12-23 from Bloom (1974), which proposed "Give extra time and corrective help on the early units of a sequence".
 
 ## Objective and learner-valued goal
 

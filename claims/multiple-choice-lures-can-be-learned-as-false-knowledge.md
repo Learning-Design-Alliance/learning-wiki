@@ -9,7 +9,6 @@ generated:
   at: 2026-09-24
 evidence_strength: weak
 newest_evidence: 2017
-source_checked: 2026-11-05
 sources:
   - id: karpicke-2017
     resource: "https://doi.org/10.1016/B978-0-12-809324-5.21055-9"
@@ -33,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2`–`r3` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2017 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The chapter reports, citing Roediger and Marsh (2005), that on a later cued recall test students tended to produce incorrect responses they had selected on the initial multiple-choice test. [→ Karpicke 2017](#karpicke-2017)
@@ -123,3 +122,4 @@ The chapter reports Marsh et al. (2009), with college students answering SAT II 
 - [Without feedback (Experiment 1), an intervening multiple-choice test boosted final retention more than an intervening short-answer test, regardless of final test format](exp1-mc-test-beats-sa-test-without-feedback.md) — related
 - [Wrong responses on intervening multiple-choice tests propagated to the final test, and corrective feedback diminished this negative effect of MC lures](mc-lures-propagate-false-answers-feedback-diminishes.md) — a narrower finding that bears on this claim
 - [Correct-answer feedback after errors greatly improves later recall, but feedback after correct responses makes essentially no difference](feedback-essential-only-after-errors.md) — related
+- [Telling children the correct answer after an error leads to better recall on the next test than asking them to guess again or choose from options without feedback](corrective-feedback-beats-second-guess-children-errors.md) — related

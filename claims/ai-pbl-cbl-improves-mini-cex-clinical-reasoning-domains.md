@@ -120,3 +120,5 @@ Same Mini-CEX assessment in the RCT. Two domains showed "no statistically signif
 - [FC-SNAPPS showed no significant advantage over lecture-based teaching in doctor-patient communication or professional behavior](fc-snapps-no-gain-communication-professionalism.md) — related
 - [No significant SBL-LBL difference in Mini-CEX pre-procedure preparation or communication and humanistic care](minicex-no-difference-communication-preparation.md) — related
 - [SBL interns scored significantly higher than LBL interns in six Mini-CEX technical and professional domains](sbl-higher-minicex-technical-domains.md) — related
+- [Interns taught with problem-based learning and mini-CEX feedback rate their own self-learning, literature searching and teamwork higher than interns taught with lectures and rounds](pbl-mini-cex-urology-interns-self-rated-learning-skills.md) — related
+- [Medical students are rated higher on history taking and overall competence when interviewing a human standardized patient than a text-based AI one](rated-medical-interview-performance-higher-with-human-than-text-ai-standardized-patient.md) — related

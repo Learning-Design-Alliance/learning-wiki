@@ -68,3 +68,4 @@ Quasi-experimental comparison of immediate posttest scores: experimental group (
 - [Authentic video materials significantly improve vocabulary learning of Iranian EFL learners compared with no video treatment](authentic-video-improves-efl-vocabulary.md) — related
 - [Instructional video materials significantly improve vocabulary learning of Iranian EFL learners compared with no video treatment](instructional-video-improves-efl-vocabulary.md) — related
 - [Song-based instruction significantly improved intermediate EFL learners' vocabulary post-test scores compared with traditional instruction](songs-improve-efl-vocabulary-posttest.md) — related
+- [Preschoolers taught vocabulary through structured, educator-led role-play scored higher on a vocabulary posttest than peers taught the same words with flashcards, repetition and worksheets](structured-role-play-vs-flashcards-preschool-vocabulary-scores.md) — related

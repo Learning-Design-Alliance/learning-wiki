@@ -87,3 +87,4 @@ Null result on the self-assessed knowledge outcome (0–10 scale) from Session O
 - [ESL didactics significantly increase students' behavioral, emotional, and cognitive engagement](esl-increases-student-engagement-all-components.md) — related
 - [The Lego® simulation significantly increased situational interest-feeling (enjoyment) relative to the control condition, with a medium effect size](lego-simulation-increased-si-feeling.md) — related
 - [Hands-on 3D model instruction significantly increased situational affective outcomes — lesson enjoyment, model construction interest, perceived mastery, perceived utility, and modeling skill need — relative to conventional instruction](affective-gains-3d-phage-model.md) — related
+- [Access to a RAG AI tutor makes no statistically significant difference to self-reported individual interest or self-efficacy in an undergraduate course](rag-ai-tutor-no-significant-self-reported-interest-self-efficacy.md) — related

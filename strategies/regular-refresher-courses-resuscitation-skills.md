@@ -78,6 +78,7 @@ Because the study observed that resuscitation skills and patient safety attitude
 - [Spaced, low-dose high-frequency refresher sessions to strengthen long-term retention of BLS skills in paramedical staff](strategy-spaced-low-dose-high-frequency-bls-refresher.md)
 - [Provide long-term post-training support mechanisms such as online forums or booster sessions to maintain parents' mediation skills](post-training-booster-support-for-parents.md)
 - [Schedule cricothyroidotomy retraining at intervals shorter than six months, such as one to three months or flash in-situ sessions](retraining-intervals-shorter-than-six-months-cricothyroidotomy.md)
+- [Repeat VR trauma team training every six months with rotating roles](repeat-vr-trauma-team-training-rotating-roles.md)
 
 ## Examples
 -

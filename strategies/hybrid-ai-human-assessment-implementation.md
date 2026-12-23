@@ -76,6 +76,7 @@ The article's implications recommend that institutions "avoid positioning AI as 
 - [Use an AI-human collaborative workflow in which LLMs draft MCQs and human experts review, revise, and approve items before examination use](ai-human-collaborative-mcq-workflow.md)
 - [Implement automated XR performance scoring as hybrid formative feedback with limited expert review](hybrid-xr-automated-formative-feedback-pocus.md)
 - [Position AI-generated feedback as a supplementary, preparatory tool before teacher evaluation rather than as a replacement for teacher feedback](ai-feedback-preparatory-tool-strategy.md)
+- [Let AI comment on early drafts and instructors on later ones](ai-feedback-early-drafts-instructor-feedback-later-drafts-writing-course.md)
 
 ## Examples
 -

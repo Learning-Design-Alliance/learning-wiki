@@ -65,6 +65,7 @@ Narrative provides psychologically safe distance: learners can discuss a charact
 - [Acting-Role-Play](acting-role-play.md) — extends character perspective-taking into embodied practice
 - [Active-Listening](active-listening.md) — the facilitation stance that keeps discussion open and respectful
 - [Guided-question and emotional-appreciation routine for narrative text comprehension](guided-questions-emotional-appreciation-routine.md)
+- [Pair emotionally rich literature with guided emotional reflection](pair-emotionally-rich-literature-with-guided-emotional-reflection.md)
 
 ## Related Elements
 - [Assigned Readings](../elements/assigned-readings.md) — the story selection and delivery mechanism

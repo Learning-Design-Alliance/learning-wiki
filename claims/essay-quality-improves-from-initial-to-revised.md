@@ -84,3 +84,4 @@ Repeated-measures ANOVA across the three conditions (total N = 70) showed a sign
 - [Competence valuation decreases from before to after the task regardless of feedback type](competence-valuation-decreases-over-task.md) — related
 - [Online peer feedback intervention significantly improved argumentative essay quality from the draft phase to the revision phase](online-peer-feedback-improves-argumentative-essay-quality.md) — a narrower finding that bears on this claim
 - [Both AI-generated and teacher feedback produced higher revised-essay quality than a no-feedback control in undergraduate argumentative writing](ai-and-teacher-feedback-beat-control-revised-essay-quality.md) — related
+- [Essay scores rise more in a writing section with immediate AI feedback and more revision cycles than in a section with teacher feedback returned after about ten days](essay-scores-rise-more-in-ai-feedback-section-than-delayed-teacher-feedback-section.md) — related

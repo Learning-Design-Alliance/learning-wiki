@@ -9,7 +9,7 @@ generated:
   at: 2026-09-26
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: martella-2021
     resource: "https://jlect.com/"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2021 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 4 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
@@ -39,7 +39,7 @@ Martella, A. M., Lovett, M. C., & Ramsay, L. (2021). Implementing active learnin
 
 `q2 · i?` · `review · r2`
 
-Systematic review of 57 comparison studies (88 active learning conditions) from three DBER journals, 2014-2018. The review reports that "79.5% of active learning conditions contained a lecture component" and that 72.4% devoted at least 20% of main class time to lecture; percentages are descriptive, no effect size.
+Systematic review of 57 articles reporting 59 comparison studies (88 active learning conditions) from three DBER journals, 2014-2018. The review reports that "79.5% of active learning conditions contained a lecture component" and that 72.4% devoted at least 20% of main class time to lecture; percentages are descriptive, no effect size.
 
 > "We also found that despite the “active learning versus lecture” dichotomy, 79.5% of active learning conditions contained a lecture component (in the class, at home, or both)."
 

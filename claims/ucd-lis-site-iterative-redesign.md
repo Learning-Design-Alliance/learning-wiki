@@ -9,7 +9,7 @@ generated:
   at: 2026-12-22
 evidence_strength: moderate
 newest_evidence: 2006
-source_checked: 2026-12-22
+source_checked: 2026-12-23
 sources:
   - id: manzari-2006
     resource: "https://doi.org/10.6017/ital.v25i3.3348"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r?` · `q2`
-> **Currency** · newest study 2006 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2006 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Findings from a heuristic evaluation and a usability study were applied in an iterative redesign of the LIS library Web site. [→ Manzari 2006](#manzari-2006)

@@ -13,7 +13,7 @@ generated:
 # Interest
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 365 claims (261 show a difference, 59 mixed, 45 no difference) · 253 studies (113 causal, 66 associational, 27 review, 21 design, 13 qualitative, 7 quant-synthesis, 6 theoretical), `q1`–`q4` · 64 of 253 report an effect size · 358 claims rest on one study
+> **Evidence** · 369 claims (263 show a difference, 59 mixed, 47 no difference) · 257 studies (116 causal, 66 associational, 28 review, 21 design, 13 qualitative, 7 quant-synthesis, 6 theoretical), `q1`–`q4` · 65 of 257 report an effect size · 362 claims rest on one study
 
 ## Description
 Interest is a learner's attraction to a topic. Research separates individual interest, a lasting disposition a learner brings, from situational interest, which material or activity sparks in the moment and which can grow into individual interest over time. Interest is measured by self-report, choice and persistence. It predicts attention, depth of processing and course choice, it moderates the effect of materials (seductive details catch interest without helping learning), and it is an outcome of designs that show relevance or give learners choice. It is a narrower case of [motivation](motivation.md).
@@ -410,6 +410,10 @@ Interest is a learner's attraction to a topic. Research separates individual int
 - [Emotionally designed animated scaffolding agents increased players' situational interest more than mathematical notation scaffolds](../claims/animated-scaffolding-agents-increase-situational-interest.md) [+M] — measured as an outcome of the instruction studied
 - [No significant media type or segmentation effects on Interest/Enjoyment, which was rated high across all experimental conditions](../claims/no-media-segmentation-effect-interest-enjoyment.md) [-M] — measured as an outcome of the instruction studied
 - [Neither VR nor video significantly changed maintained interest in classroom management](../claims/maintained-interest-unchanged-vr-video.md) [-M] — measured as an outcome of the instruction studied
+- [A video and writing task meant to raise control, value and enjoyment raises 7th graders' self-reported control but not their self-reported value or enjoyment](../claims/control-value-video-writing-manipulates-control-not-value.md) [-M] — measured as an outcome of the instruction studied
+- [Access to a RAG AI tutor makes no statistically significant difference to self-reported individual interest or self-efficacy in an undergraduate course](../claims/rag-ai-tutor-no-significant-self-reported-interest-self-efficacy.md) [-M] — measured as an outcome of the instruction studied
+- [Adolescents rated a session combining physical education, motor imagery and English as more enjoyable than any other combination, and motor imagery alone as least enjoyable](../claims/self-reported-enjoyment-highest-combined-pe-imagery-english-lowest-imagery-alone.md) [+M] — measured as an outcome of the instruction studied
+- [Readers with more personal interest in a topic represent more of a text's meaning and less of its exact wording](../claims/interested-readers-store-meaning-less-verbatim.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Does seeing a task as interesting, important or useful raise the effort learners invest in it?* [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](../claims/task-value-increases-motivation-and-engagement.md) [+M]

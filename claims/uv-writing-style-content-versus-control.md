@@ -9,6 +9,7 @@ generated:
   at: 2026-10-23
 evidence_strength: moderate
 newest_evidence: 2019
+source_checked: 2026-12-23
 sources:
   - id: priniski-2019
     resource: "https://doi.org/10.1037/edu0000343"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q3`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Compared with control summaries, UV assignments used more first- and second-person pronouns (β = 0.56, p < .001), more social processes content (β = 0.37, p < .001), more cognitive processes content (β = 0.28, p < .001), and higher articulated utility value (β = 0.66, p < .001). [→ Priniski 2019](#priniski-2019)
@@ -58,3 +59,5 @@ Exploratory content analyses in the RCT used LIWC dictionaries and hand-coded ar
 - [Prosocial utility-value prompts increase prosocial and communion word use relative to the standard personal-relevance prompt](prosocial-uvi-prompts-increase-prosocial-and-communion-words.md) — related
 - [Utility-value assignments produce longer, less analytic, and more personally focused writing than summary-only control assignments](uvi-writing-longer-less-analytic-more-personal-than-control.md) — related
 - [A utility-value writing intervention in introductory biology benefited all students and especially first-generation underrepresented minority students](utility-value-intervention-intro-biology-first-gen-urm.md) — related
+- [Undergraduates write longer essays with more cognitive process words when asked how a biology topic applies to their life and others than when asked to summarise course material](utility-value-essays-longer-more-cognitive-words-than-summary-essays.md) — related
+- [Students in online upper-level biology courses who write utility value essays are slightly more active on the course site than students who write course summaries](utility-value-writing-more-course-site-activity-online-upper-level-biology.md) — related

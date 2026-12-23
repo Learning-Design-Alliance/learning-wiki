@@ -52,3 +52,4 @@ The meta-umbrella review's synthesis of the 11 umbrella reviews states there "se
 - [The review finds insufficient evidence to support the long-term benefits of gamification in educational contexts](insufficient-evidence-long-term-benefits-gamification.md) — related
 - [Short-term, non-longitudinal training programmes pose challenges for estimating long-term skill retention](short-term-training-challenges-long-term-skill-retention.md) — a broader claim this one bears on
 - [No longitudinal studies or RCTs demonstrate that AI-acquired skills transfer to the operating room](no-longitudinal-evidence-ai-skill-transfer-or.md) — related
+- [A bibliometric review of 223 articles concludes that virtual simulation teaching has been evaluated for short-term effects but lacks empirical studies of long-term effects](virtual-simulation-education-research-lacks-long-term-effects.md) — a narrower finding that bears on this claim

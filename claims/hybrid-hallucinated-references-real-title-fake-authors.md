@@ -62,3 +62,4 @@ Discussion-section analysis of the 30 verified hallucinated references. The arti
 - [ChatGPT users report fabricated references and wrong sources from auto-generated literature content](chatgpt-fabricated-references-wrong-sources.md) — a broader claim this one bears on
 - [GPT-3 fabricates plausible-looking but fake references and apparently invents the research studies they cite](gpt3-fabricates-fake-references.md) — related
 - [LLMs returned false citations, links, or paper summaries about 20% of the time during graduate literature research](llm-false-citations-twenty-percent.md) — related
+- [Some university students using LLM chatbots for academic writing encounter fabricated citations that look real](students-encounter-fabricated-citations-from-llm-chatbots-in-academic-writing.md) — related

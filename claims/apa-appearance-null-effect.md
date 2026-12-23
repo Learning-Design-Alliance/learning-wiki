@@ -64,3 +64,4 @@ Review reports Moreno et al.'s (2001) detailed comparison of two learning condit
 - [Embedding a parsimonious non-interactive animated pedagogical agent in an instructional video does not significantly improve primary school pupils' retention or transfer performance](pa-no-learning-effect-primary.md) — related
 - [Scale-transformation (breathing animation) visual feedback significantly raises perceived interest and preference compared with no feedback, but not understanding or remembering](scale-transformation-feedback-interest-preference-significant.md) — related
 - [Audio feedback shows major effects on interest, understanding, and remembering, and is judged most suitable for remembering](audio-feedback-most-suitable-for-remembering.md) — related
+- [Making a scripted VR instructor look human shows no significant difference in self-reported overall presence or in the other social presence scales](human-like-vr-agent-no-difference-overall-presence.md) — related

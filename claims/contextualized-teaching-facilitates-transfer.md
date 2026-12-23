@@ -196,3 +196,4 @@ Facilitator subtheme from interviews; participants reported that case-based teac
 - [Engagement with authentic community health issues supported students' perceived growth in community health nursing competencies](authentic-community-issues-competency-growth.md) — a narrower finding that bears on this claim
 - [Insufficient integration between virtual and real-life tools causes users to prefer the No VR option](insufficient-vr-integration-prefers-no-vr.md) — a narrower finding that bears on this claim
 - [Virtual simulations and excursions in the Metaverse help students learn complex concepts and real-world situations more engagingly](metaverse-simulations-excursions-engagement.md) — related
+- [Trainees in a VR leadership program say action planning and supervisor involvement would help them carry skills over to work](vr-leadership-trainees-ask-for-action-planning-and-supervisor-involvement-to-aid-transfer.md) — related

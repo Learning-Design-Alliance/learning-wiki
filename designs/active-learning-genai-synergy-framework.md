@@ -64,3 +64,4 @@ The article's theoretical contribution positions generative AI tools within Kolb
 
 ## Key Sources
 - Rashid S, Malik S, Ghauri F. (2025). The Active Learning–GenAI Synergy Framework: Ethical Integration of Generative AI in EFL/ESL Writing in Resource-Constrained Contexts. F1000Research. https://doi.org/10.12688/f1000research.171435.1
+- Shaista Rashid, Sadia Malik and Fatima Ghauri. (2026). The Active Learning–GenAI Synergy Framework: Ethical Integration of Generative AI in EFL/ESL Writing in Resource-Constrained Contexts. F1000Research, 14:1210 [version 2]. https://doi.org/10.12688/f1000research.171435.2

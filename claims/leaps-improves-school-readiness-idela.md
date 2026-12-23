@@ -50,3 +50,4 @@ Cluster-randomised controlled trial in Sindh, Pakistan (10 villages; 340 childre
 - [After nine months, LEAPS children reported significantly higher health, hygiene and nutrition knowledge and practices than control children](leaps-health-knowledge-higher.md) — related
 - [LEAPS effect sizes on IDELA subtests ranged from 0.1 for fine and gross motor skills to 0.6 for socioemotional skills](leaps-idela-subtest-effect-gradient.md) — related
 - [On the hardest cognitive flexibility task (DCCS level three), intervention children scored significantly lower than control children, though fewer control children progressed to that task](leaps-cognitive-flexibility-final-subset-lower.md) — related
+- [A free Montessori-based preschool for marginalised girls in rural northern Nigeria raises assessed school readiness by more than one standard deviation compared with no preschool programme](montessori-preschool-marginalized-girls-nigeria-school-readiness.md) — related

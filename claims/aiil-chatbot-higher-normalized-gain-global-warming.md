@@ -9,6 +9,7 @@ generated:
   at: 2026-12-22
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-23
 sources:
   - id: kusuma-2024
     resource: "https://doi.org/10.21067/mpej.v8i1.8942"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The chatbot-based experimental group attained a normalized gain of 0.87 (high category) while the control group attained 0.60 (medium category). [→ Kusuma 2024](#kusuma-2024)

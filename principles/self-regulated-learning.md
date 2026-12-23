@@ -35,7 +35,7 @@ sources:
 # Self-Regulated Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 213 claims (99 for, 103 mixed, 11 against) · 149 studies (62 causal, 27 review, 23 associational, 18 quant-synthesis, 13 theoretical, 5 design, 1 qualitative), `q1`–`q4` · 41 of 149 report an effect size · 200 claims rest on one study
+> **Evidence** · 214 claims (100 for, 103 mixed, 11 against) · 150 studies (63 causal, 27 review, 23 associational, 18 quant-synthesis, 13 theoretical, 5 design, 1 qualitative), `q1`–`q4` · 41 of 150 report an effect size · 201 claims rest on one study
 
 ## Conditional relationship
 
@@ -176,6 +176,7 @@ Claims read against the model above that do not bear on its relationship, steps 
 - [Students given metacognitive support by a pedagogical agent in a flipped classroom reported significantly higher self-regulation than students without it](../claims/pedagogical-agent-metacognitive-support-raises-self-regulation.md) [+M] — attached 2026-12-22 from Karaoğlan Yılmaz et al. (2017), which proposed "Support self-regulation directly when learning depends on it, rather than assuming students already possess the skill"; tests this page's relationship.
 - [Self-regulation skills are important for students to successfully complete the online learning process of the flipped classroom model](../claims/self-regulation-needed-for-flipped-classroom-online-success.md) [+W] — attached 2026-12-22 from Karaoğlan Yılmaz et al. (2017), which proposed "Support self-regulation directly when learning depends on it, rather than assuming students already possess the skill".
 - [Training in Wolters' motivational regulation strategies modestly raises control of learning beliefs, with borderline support due to low subscale reliability and weak robustness checks](../claims/motivational-regulation-training-raises-control-learning-beliefs.md) [+W] — attached 2026-12-23 from Mahboobeh Fouladchang (2026), which proposed "Universities may offer brief group-based motivational regulation training through counseling and student development services for students troubled by test anxiety, pending replication"; tests this page's relationship.
+- [A freshman class taught a self-regulatory reading method scored higher on goal-setting and on reflecting and adjusting than a comparison class](../claims/self-regulatory-reading-class-higher-goal-setting-reflection-scores-yunnan.md) [+W] — attached 2026-12-23 from Jiaoying Ji et al. (2025), which proposed "Train teachers to guide students in setting goals, monitoring progress and adjusting strategies"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

@@ -51,3 +51,4 @@ Classification results from 280 participants (140 female, 140 male) using eye-tr
 - [Random forest algorithms yielded the best classification performance in K–8 MMLA studies comparing multiple machine learning models](mmla-k8-random-forest-best-performance.md) — related
 - [Machine learning methods outperformed logistic regression in classification accuracy across reviewed studies](ml-outperforms-logistic-regression-aied.md) — related
 - [Eye-tracking data analysis employs classification, regression and clustering ML paradigms that are interpretable and computationally efficient for educational real-time use but require manual feature engineering](ml-paradigms-for-et-in-education.md) — a broader claim this one bears on
+- [General eye-movement features separate architecture majors from non-majors above chance but only modestly](eye-movement-features-only-modestly-separate-architecture-majors.md) — related

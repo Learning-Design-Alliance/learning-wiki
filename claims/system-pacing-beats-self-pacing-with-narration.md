@@ -51,3 +51,4 @@ Randomized 2×2 experiment with 235 biology students learning about photosynthes
 - [Visual cognitive style, pacing, and visualization interact: highly developed visualizers learn poorer with self-paced static pictures than with system-paced static pictures](triple-interaction-visual-style-pacing-visualization.md) — related
 - [No significant effects of verbal cognitive style on learning outcome in the pacing and visualization experiment](verbal-cognitive-style-null-learning-outcome.md) — related
 - [Text-graphic composite modality yields the highest knowledge acquisition efficiency despite moderate cognitive load](text-graphic-composite-optimal-learning-efficiency.md) — related
+- [Spoken text with pictures beats printed text when the system sets the pace but not significantly when learners do](modality-effect-system-paced-not-self-paced-70-comparisons.md) — related

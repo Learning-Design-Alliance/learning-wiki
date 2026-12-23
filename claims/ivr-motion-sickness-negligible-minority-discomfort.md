@@ -77,3 +77,4 @@ Simulator Sickness Questionnaire administered to the experimental group after th
 - [Simulator motion cues at the tested levels induced minimal motion sickness, with 95% of participants scoring low on the MISC scale](minimal-motion-sickness-motion-cues.md) — related
 - [Discomfort such as dizziness or vertigo was reported more often in the immersive VR condition than in the desktop condition, though the difference was not statistically significant](vr-flight-sim-discomfort-nonsignificant.md) — related
 - [Cybersickness was low among VR completers, but motion-sickness and technical exclusions were non-trivial and qualify the safety profile](vrsq-low-completers-attrition-limits-feasibility.md) — related
+- [Dizziness or discomfort in VR leads some pre-service teachers to stop early and miss content](motion-discomfort-in-vr-makes-some-pre-service-teachers-stop-and-miss-content.md) — related

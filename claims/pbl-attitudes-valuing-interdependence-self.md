@@ -9,7 +9,7 @@ generated:
   at: 2026-10-02
 evidence_strength: moderate
 newest_evidence: 2013
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: murray-harvey-2013
     resource: "https://eric.ed.gov/?id=EJ1108330"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2013 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Teacher education students' written reflections on PBL group work yielded three attitude sub-categories: valuing others' perspectives, interdependence, and learning about self. [→ Murray-Harvey 2013](#murray-harvey-2013)
@@ -71,7 +71,7 @@ Qualitative analysis of written reflections from Australian teacher education st
 - [Participants reported that diverse perspectives raised new questions and affirmed educator contributions](participant-feedback-diverse-perspectives.md) — related
 - [Students enact agency toward groups by fostering relational awareness, building interpersonal relationships, holding dialogue, and seeing from other perspectives](agency-toward-groups-actions.md) — related
 - [PBL students gave positive feedback on the implementation of PBL in a nine-question Likert survey](pbl-positive-student-feedback-survey.md) — related
-- [PBL in small groups supports creativity through openness to new ideas, handling problems from different angles, and imagining various solutions](pbl-small-group-creativity.md) — related
+- [Interviewed about small-group PBL, six pre-service teachers mentioned being open to new ideas, handling problems from different angles and imagining various solutions](pbl-small-group-creativity.md) — related
 - [Students describe structured reflection and journaling as supporting self-awareness, recognition of behavioral patterns, and reoriented future actions](structured-reflection-self-awareness-growth.md) — related
 - [Qualified listening within the action research process made dental students feel heard and valued and surfaced problems that would otherwise remain unnoticed.](qualified-listening-fostered-trust-and-surfaced-overlooked-issues.md) — related
 - [Introverted students reported PBL collaboration as both their main difficulty and a valued training ground for expressing opinions](introvert-students-pbl-collaboration-growth.md) — related

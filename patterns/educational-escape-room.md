@@ -14,7 +14,7 @@ grain_size: lesson
 # Educational Escape Room
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (19 for, 9 mixed, 2 against) · 12 studies (5 causal, 3 review, 2 qualitative, 2 design), `q2`–`q3` · 4 of 12 report an effect size · 30 claims rest on one study
+> **Evidence** · 33 claims (21 for, 10 mixed, 2 against) · 13 studies (6 causal, 3 review, 2 qualitative, 2 design), `q1`–`q3` · 5 of 13 report an effect size · 33 claims rest on one study
 
 ## Description and scope
 
@@ -93,6 +93,7 @@ This pattern fits a bounded session for applying and integrating content that ha
 4. **Debrief and assessment** (consolidate): [Formative Assessment](../elements/formative-assessment.md). A post-activity knowledge check and reflection survey connect the game experience to the learning goals.
 
 ## Further evidence, not yet read against this model
+
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [Students rated the interdisciplinary escape room positively, with the highest ratings for recommendation to peers, fun, relevance, and learning atmosphere](../claims/escape-room-student-satisfaction.md) [+M]
 - [Students rated the Eurogame escape room concept positively: 80% rated the room concept very important, EPs and the VP system good (80%), motivating (87%), and felt significantly challenged (76%)](../claims/eerp-acceptance-ratings.md) [+M]
@@ -102,6 +103,9 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [A virtual escape room improved EM residents' knowledge more than a lecture, but motivation advantages varied by site](../claims/virtual-escape-room-versus-lecture-resident-knowledge.md) [+M]
 - [Master's students taught with gamified educational escape rooms showed significant group differences in absence of negative effect compared with traditionally taught peers](../claims/escape-rooms-absence-negative-effect-differences.md) [~M]
 - [Qualitative thematic analysis yielded three categories — motivation, group cohesion, and engagement — linked to the escape-room experience](../claims/escape-room-qualitative-motivation-cohesion-engagement.md) [+W]
+- [A high school class that learned the history of Earth and life through an escape room gained more on a knowledge test than a class taught by lecture](../claims/escape-room-vs-lecture-high-school-earth-history-knowledge-gains.md) [+M] — attached 2026-12-23 from Alicia Giner-Baixauli et al. (2025), which proposed "Era-by-era escape room for geological time"; tests this page's relationship.
+- [In an escape room on Earth history, students linked their recall to the themed rooms that represented geological eras](../claims/students-attribute-recall-to-era-themed-rooms-escape-room.md) [+W] — attached 2026-12-23 from Alicia Giner-Baixauli et al. (2025), which proposed "Era-by-era escape room for geological time".
+- [Students in an Earth history escape room reported that the time available was too short to complete the challenges well](../claims/students-report-too-little-time-in-earth-history-escape-room.md) [~W] — attached 2026-12-23 from Alicia Giner-Baixauli et al. (2025), which proposed "Era-by-era escape room for geological time".
 
 ## Related Patterns
 - [Game-Based Mastery Learning](game-based-mastery-learning.md): gates progress on mastery over a game structure; the escape room is a single time-boxed run with one chain and a shared end.

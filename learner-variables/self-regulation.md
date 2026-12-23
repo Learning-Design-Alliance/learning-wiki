@@ -13,7 +13,7 @@ generated:
 # Self-Regulation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 323 claims (226 show a difference, 58 mixed, 39 no difference) · 242 studies (98 causal, 52 associational, 45 review, 19 quant-synthesis, 13 theoretical, 12 qualitative, 3 design), `q1`–`q4` · 49 of 242 report an effect size · 311 claims rest on one study
+> **Evidence** · 327 claims (230 show a difference, 58 mixed, 39 no difference) · 246 studies (102 causal, 52 associational, 45 review, 19 quant-synthesis, 13 theoretical, 12 qualitative, 3 design), `q1`–`q4` · 50 of 246 report an effect size · 315 claims rest on one study
 
 ## Description
 Whether a learner can plan, monitor and adjust without the structure being supplied for them. It decides whether a multi-week deliverable survives without scaffolding and pacing support. The finding that matters most for design is that self-monitoring is unreliable by default: learners judge fluency rather than learning, and confident misjudgement is the normal case rather than the exception [-M]. So the design job is supplying the external signal, not exhorting reflection.
@@ -382,6 +382,10 @@ Whether a learner can plan, monitor and adjust without the structure being suppl
 - [Enhancing parental metacognitive talk improves toddlers' early metacognition measured via eye-tracking](../claims/parental-talk-improves-toddler-metacognition.md) [+M] — measured as an outcome of the instruction studied
 - [Joint phonological-awareness and executive-function training improves the executive functions themselves, with persistent one-year effects](../claims/combined-training-improves-executive-functions.md) [+M] — measured as an outcome of the instruction studied
 - [Students reported transferring goal setting and error analysis strategies from the MLP-SRL math program to other school subjects and daily life](../claims/mlp-srl-strategy-transfer-science.md) [+W] — measured as an outcome of the instruction studied
+- [A freshman class taught a self-regulatory reading method scored higher on goal-setting and on reflecting and adjusting than a comparison class](../claims/self-regulatory-reading-class-higher-goal-setting-reflection-scores-yunnan.md) [+M] — measured as an outcome of the instruction studied
+- [Elite athletes trained in combined breathing control and self-talk rated their concentration, confidence and goal setting higher than control athletes one week before competition](../claims/breathing-self-talk-athletes-self-rated-concentration-confidence-goal-setting.md) [+M] — measured as an outcome of the instruction studied
+- [In college student-athletes, attention training and cognitive restructuring showed gains by week four, while goal setting and emotional regulation took until week six](../claims/attention-training-cognitive-restructuring-gains-by-week-four-athletes.md) [+M] — measured as an outcome of the instruction studied
+- [Students taught a large general education course with team-based learning reported slightly higher self-monitoring than a lecture-taught cohort, after adjusting for pre-test scores](../claims/team-based-learning-large-class-higher-self-reported-self-monitoring-than-lecture.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does a learner's self-regulation predict achievement, and how strongly?* [Self Regulated Learning Predicts Achievement](../claims/self-regulated-learning-predicts-achievement.md) [+S]

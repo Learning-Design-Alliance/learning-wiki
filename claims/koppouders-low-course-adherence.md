@@ -52,3 +52,4 @@ Adherence monitoring in the pilot cohort of 59 course starters. The article repo
 - Financial incentives of £30 per session increased parental attendance at Parent Academy sessions — related
 - Intervention parents interviewed in the process evaluation reported liking the SPOKES programme and believing it improved their children's reading — related
 - [Fidelity of implementation of early language curricula varies widely across teachers and studies](wide-variability-foi-early-language-curricula.md) — a broader claim this one bears on
+- [Half of the parents assigned to a weekly face-to-face media-reduction programme withdrew, and those who stayed were more likely to be highly educated](half-of-parents-withdraw-from-weekly-face-to-face-programme.md) — related

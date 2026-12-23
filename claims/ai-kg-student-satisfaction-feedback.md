@@ -49,3 +49,4 @@ Post-experiment survey of the experimental group using a brief, unvalidated ques
 - [Students rated ChatGPT highly for completing activities more quickly, among the highest-scoring survey items in both courses](chatgpt-rated-high-for-speed-of-completion.md) — related
 - [GAI is rated highly effective for supporting cognitive presence by 85.71% of surveyed marketing educators](gai-rated-highly-effective-cognitive-presence.md) — related
 - [Participants reported high satisfaction with the e-learning course](high-satisfaction-elearning-course.md) — related
+- [Average achievement of skill and quality objectives was higher in a remote sensing course after an AI-supported 5E redesign, with a smaller difference for knowledge objectives](ai-supported-5e-blended-course-higher-skill-objective-achievement-than-earlier-semesters.md) — related

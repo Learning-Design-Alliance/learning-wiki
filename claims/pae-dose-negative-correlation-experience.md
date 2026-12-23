@@ -70,3 +70,4 @@ Same retrospective cohort analysis. The article reports a moderate negative DAP 
 - [No significant group difference in procedure time or number of fluoroscopic images; experienced surgeons used more fluoroscopy, which the authors argue should not compromise care quality](no-significant-difference-time-fluoroscopy-count.md) — reports the opposite
 - [Simulation training reduces fluoroscopy time and cumulative air kerma but not dose area product in resident angiography procedures](st-reduces-fluoroscopy-time-and-radiation-dose.md) — related
 - [Simulation and conventional training groups did not differ in procedural duration, fluoroscopy time, or radiation dose](no-difference-procedure-time-fluoroscopy-radiation.md) — related
+- [Operating room staff may be trained to use fluoroscopy without specific training in radiation safety](operating-room-staff-trained-in-fluoroscopy-often-lack-radiation-safety-training.md) — related

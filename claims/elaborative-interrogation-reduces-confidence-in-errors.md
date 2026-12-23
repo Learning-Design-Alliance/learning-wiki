@@ -77,3 +77,4 @@ Experiment 2 certainty analysis: three-way strategy-by-accuracy-by-certainty int
 - [Analysis of errors in VSA examinations is possible and affords greater insight into students' knowledge and understanding than SBA analysis](vsa-error-analysis-possible-insight.md) — related
 - [Children with lower prior certainty beliefs benefited more from the intervention than those with higher prior certainty beliefs](lower-prior-certainty-benefited-more.md) — related
 - [Confidence ratings provided no additional insights into the recognition effects in Experiment 1](confidence-ratings-no-additional-insights.md) — reports the opposite
+- [Adults are more likely to report complete certainty in their answers one month after learning from a live simulated patient than after learning from a narrated text](simulated-patient-learning-more-absolute-confidence-one-month.md) — related

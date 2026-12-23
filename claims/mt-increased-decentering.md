@@ -51,3 +51,4 @@ Three-arm RCT (n = 95); MT increased decentering, the distanced perspective subs
 - [Both MT and PST equally improved athletes' emotional control in training and competition](shared-emotional-control-improvement.md) — related
 - [Both training forms improved action orientation and reduced state orientation after failure, with uncertain magnitudes](both-trainings-improved-action-orientation-after-failure.md) — related
 - [Both training forms improved attention control in training and competition, with mixed effects on cognitive interference](shared-attention-control-improvement.md) — related
+- [The four randomised trials of mindfulness training in adult athletes identified by one protocol all report gains, but the evidence is thin and quality limited](mindfulness-trials-adult-athletes-all-report-gains-with-quality-limits.md) — a broader claim this one bears on

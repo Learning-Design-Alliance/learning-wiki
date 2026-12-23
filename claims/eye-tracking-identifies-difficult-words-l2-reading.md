@@ -51,3 +51,4 @@ Study of 10 native Japanese speakers learning English who read 10 TOEIC passages
 - [In an initial eye-tracking study, time on action predicted self-explanation (16-second threshold) and gaze shifts were most reliable at detecting its absence](initial-study-time-and-gaze-predict-self-explanation.md)
 - [Only a minority of teacher educators interpreted a critical classroom-management incident as theoretically expected, despite marked eye-tracking differences](wyss-critical-incident-rarely-interpreted-as-expected.md) — related
 - [Unknown words are read significantly longer than known control words in all four eye-tracking measures](targets-read-longer-than-controls-all-measures.md) — related
+- [Gaze-triggered word translation shows no statistically significant difference in how many fixations non-native readers make](gaze-triggered-word-translation-does-not-detectably-change-number-of-fixations.md) — related

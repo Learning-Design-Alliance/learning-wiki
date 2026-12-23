@@ -174,6 +174,7 @@ Imitation right after the model, unaided immediate performance, delayed retentio
 - An instructor models a complete solution path before learners solve a similar problem with support.
 - A clinical trainer demonstrates a procedure while narrating the key decision points.
 - [Video modeling examples with expert narration revealing covert cognitive processing](../strategies/video-modeling-examples-expert-narration.md)
+- [Teach first-time users of an unfamiliar application with short task videos before they transact](../strategies/task-videos-before-first-blockchain-transaction.md)
 
 ### Illustrative
 

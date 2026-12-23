@@ -50,3 +50,4 @@ Experimental study with 60 adult female Iranian pre-intermediate EFL learners di
 - [Presentation strategy instruction produces significantly higher reading comprehension post-test scores than ordinary strategy-based instruction for Iranian intermediate EFL learners](presentation-strategy-improves-efl-reading-comprehension.md) — related
 - Comic pictures may help struggling readers reach good readers' pace through greater picture use — related
 - [Using comics as a literary-didactic method did not significantly improve primary pupils' reading comprehension or ability to perceive text incoherence compared to control instruction](comics-no-effect-reading-literacy.md) — related
+- [High school EFL students using a Text CNN reading tool alongside usual teaching had a higher mean reading comprehension score afterwards than students taught by usual methods alone](text-cnn-reading-tool-higher-mean-reading-comprehension.md) — related

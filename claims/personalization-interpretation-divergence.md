@@ -49,3 +49,4 @@ Qualitative analysis of questionnaire responses in the Results section of the ac
 - [Qualitative interviews with oncology professionals and patient representatives yielded eight topic areas for an e-learning course on PRO measures](eight-topic-areas-pro-e-learning-interviews.md) — related
 - [Both end-user groups considered the proof-of-concept easy to use](proof-of-concept-ease-of-use.md) — related
 - [Framework constructs were validated as appropriate for deriving personalized courses in two contrasting clinical use cases](framework-validated-two-use-cases.md) — related
+- [Few participants reported perceiving a power differential when clinicians and patients co-designed online without announced roles](few-perceive-hierarchy-anonymous-wiki-codesign-clinicians-patients.md) — related

@@ -13,7 +13,7 @@ generated:
 # Gender
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 786 claims (412 show a difference, 208 mixed, 166 no difference) · 564 studies (308 associational, 164 causal, 32 review, 23 quant-synthesis, 17 design, 12 theoretical, 8 qualitative), `q1`–`q4` · 79 of 564 report an effect size · 775 claims rest on one study
+> **Evidence** · 787 claims (413 show a difference, 208 mixed, 166 no difference) · 565 studies (308 associational, 165 causal, 32 review, 23 quant-synthesis, 17 design, 12 theoretical, 8 qualitative), `q1`–`q4` · 79 of 565 report an effect size · 776 claims rest on one study
 
 ## How to read this page
 
@@ -918,6 +918,7 @@ Gender is recorded in most education studies, usually as a binary category taken
 - [No significant group × gender interaction on posttest cognitive load: the effect of assessment type did not vary by gender](../claims/aaam-no-group-gender-interaction-cognitive-load.md) [-M] — an instructional effect differs by group
 - [The intervention's motivational effects did not differ by gender: no significant Group × Gender interactions on interest, attitudes, or self-efficacy](../claims/kortam-2026-no-gender-moderation.md) [-M] — an instructional effect differs by group
 - [No significant gender or Group × Gender effects on SGTM outcomes, with limited power for interactions](../claims/sgtm-no-gender-moderation-low-power.md) [-M] — an instructional effect differs by group
+- [In the soccer-based unit, girls showed a larger normalized gain than boys, while gains in the comparison group were similar](../claims/soccer-stem-unit-larger-normalized-gain-girls-than-boys.md) [+M] — an instructional effect differs by group
 
 ## The evidence by question
 - *Do girls and boys differ in mathematics and reading achievement, by how much, and where in the distribution?* [Across nations, boys outperform girls in mathematics by a small average margin while girls outperform boys in reading by a margin three times larger](../claims/pisa-sex-differences-math-small-reading-three-times-larger.md) [+M]

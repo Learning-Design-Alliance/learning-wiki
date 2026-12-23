@@ -59,3 +59,4 @@ Voluntary anonymous end-of-course survey answered by 160 of 215 students (74% re
 - [Students in the games group reported positive attitudes toward gamification's benefit, motivation, and engagement](positive-student-attitudes-gamification-ppe.md) — related
 - [Experimental-group students expressed satisfaction with the gamified platform, with CSUQ item means ranging from 5.28 to 6.16 and similar factor means](csuq-satisfaction-gamified-writing-platform.md) — related
 - [74% of experimental-group students reported that the platform encouraged more active engagement than traditional methods](74-percent-motivation-ai-platform.md) — related
+- [The share of students reporting increased motivation declined by the third chapter of a gamified course track while reported satisfaction stayed high](reported-motivation-gains-declined-across-chapters-gamified-track.md) — reports the opposite

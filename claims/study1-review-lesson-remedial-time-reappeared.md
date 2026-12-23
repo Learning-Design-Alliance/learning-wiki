@@ -47,3 +47,4 @@ Observational records from the 10-day experiment; on lesson 10, a review of all 
 ## Related Claims
 - [In a 10-day classroom mastery experiment, achievement reached mastery levels but learning-time trends did not decrease as mastery theory predicts](study1-achievement-mastery-without-time-variability-reduction.md) — related
 - [Experienced remediation teachers spend about ten minutes having groups rephrase and explore MCQ stems before answering, versus about one minute for other teachers](experienced-teachers-extend-question-rephrasing.md) — related
+- [The share of learning time spent on remediation stays substantial across four chapters of mastery learning](mastery-remedial-time-does-not-vanish-across-four-chapters.md) — related

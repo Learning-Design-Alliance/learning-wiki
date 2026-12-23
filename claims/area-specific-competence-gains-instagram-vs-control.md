@@ -55,3 +55,4 @@ Concluding summary of the quasi-experimental pretest–post-test study: "communi
 - [Both the experimental and control groups showed significant intragroup score gains from pretest to post-test](intragroup-digital-competence-gains-both-groups.md) — related
 - [Kazakhstani master's students' self-reported digital competence rose across all dimensions (η2 = 0.46) after a 14-week technology-enhanced educational model, most in content creation and problem-solving](quasi-experimental-dc-gains-eta2-046.md) — reports the opposite
 - [Pre-service teachers given a digital-age teaching module rated their competence higher than controls in all four assessed domains](digital-age-module-gains-across-four-domains.md) — related
+- [Eight weeks of gamified biosignal missions show no statistically significant difference in self-rated collaboration, problem-solving or communication](gamified-biosignal-stem-missions-no-difference-in-social-skills.md) — related

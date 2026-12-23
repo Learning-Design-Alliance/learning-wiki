@@ -55,3 +55,4 @@ Evaluation using the System Usability Scale compared the old e-learning system w
 - [Older adults rated the KOKU digital programme with excellent usability and high acceptability](koku-high-usability-acceptability.md) — related
 - Design approaches must adapt to the diverse needs of users and systems — a broader claim this one bears on
 - [Design quality relates to user perception of products](design-quality-relates-user-perception.md) — related
+- [Users' usability rating of a food-waste learning platform prototype rose from 63.8 to 79.0 on the System Usability Scale after a redesign based on their feedback, in one group with no comparison](food-waste-learning-platform-usability-rating-rose-after-redesign.md) — related

@@ -78,3 +78,4 @@ F(1, 152) = 3.97, p = .048, g2p = .03, respectively."
 - [Only children in the conceptual instruction condition improved from post-test to retention test](conceptual-condition-knowledge-gains-posttest-to-retention.md) — related
 - [Instruction order shaped in-lesson process measures: instruct–practice yielded higher problem-solving accuracy, while solve–instruct yielded more answer changes](instruction-order-effects-intervention-process-measures.md) — related
 - [Order of instruction (before vs. after problem-solving) did not affect knowledge outcomes and did not interact with instruction type](instruction-order-no-effect-math-equivalence-second-grade.md) — reports the opposite
+- [In problem solving before instruction, a goal to find out and justify a method leads to better conceptual knowledge than a goal to find the answer](learning-goals-vs-problem-solving-goals-before-instruction-conceptual-knowledge.md) — related

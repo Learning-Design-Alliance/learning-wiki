@@ -55,6 +55,7 @@ The authors propose that cardiology training programs help novices develop targe
 - [Teach novices where to look in clinical circumstances and use Eye Movement Modelling Examples rather than instructing faster looking](teach-where-to-look-emme.md)
 - [Use differences in visual behavior to identify potential ECG interpretation failures and feed them back to practitioners in training scenarios](eye-tracking-feedback-ecg-training-scenarios.md)
 - [Use eye-tracking gaze data to deliver targeted, on-the-spot feedback in clinical skills training](gaze-based-targeted-feedback-strategy.md)
+- [Use experienced nurses' gaze patterns to design training for novices](use-expert-gaze-patterns-to-train-novice-nurses.md)
 
 ## Examples
 -

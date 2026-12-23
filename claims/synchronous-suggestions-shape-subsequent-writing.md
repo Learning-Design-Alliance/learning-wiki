@@ -61,3 +61,4 @@ In the thematic analysis of interviews (§5.1.3), participants valued suggestion
 - First-generation collaborative writing tools have disappeared but shaped contemporary collaboration platforms — related
 - [Script&Shift rated marginally higher than chat on maintaining original voice, with no significant difference on the AI-did-not-replace-my-writing item](voice-preservation-marginal-no-difference-replacement.md) — related
 - [Students welcomed the professional writers’ specialist expertise, encouragement and help with idea generation in co-taught lessons](professional-writers-expertise-welcomed-students.md) — related
+- [Interviewed students said that writing prompts for an AI co-writer shifted their effort from grammar to strategy and required clear thinking](students-report-prompting-ai-cowriter-shifts-effort-grammar-to-strategy.md) — related

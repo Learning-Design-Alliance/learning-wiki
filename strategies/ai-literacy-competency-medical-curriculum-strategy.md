@@ -58,6 +58,7 @@ The review recommends a three-part practice response to its synthesis: treat LLM
 - [Adopt a differentiated integration strategy for GenAI in undergraduate medical education rather than uniform adoption](differentiated-genai-integration-strategy.md)
 - [Replace prohibition with transparent declaration of GAI use and redesign assessment tasks toward deep reflection and critical analysis](transparency-declaration-gai-use-strategy.md)
 - [Academic institutions should develop LLM-use guidelines, subscribe to detection tools, provide training, and favor assessment for learning](institutional-guidelines-training-llm-use.md)
+- [Replace recall-heavy tests in foundational sciences with tasks that reward reasoning](replace-recall-heavy-tests-with-reasoning-tasks-foundational-sciences.md)
 
 ## Examples
 -

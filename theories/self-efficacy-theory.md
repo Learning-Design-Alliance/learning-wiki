@@ -275,6 +275,7 @@ High self-efficacy for a task produces three effects, each with an upside and a 
 - [Support self-efficacy through positive reinforcement, peer modeling, constructive feedback, and early mastery experiences](../strategies/self-efficacy-support-strategies-clinical-skills.md)
 - [Base clinical teacher training on Bandura's four sources of self-efficacy to enhance physicians' teaching self-efficacy and their ability to detect student competencies](../strategies/teacher-training-self-efficacy-sources-strategy.md)
 - [Design palliative care interventions to target Bandura's four sources of self‐efficacy alongside knowledge building](../strategies/four-sources-selfefficacy-palliative-care-training.md)
+- [Build confidence and lower the perceived cost of study time within self-regulated learning training](../strategies/srl-training-target-self-efficacy-and-opportunity-cost.md)
 
 ## Key Sources
 - Bandura, A. (1977). Self-efficacy: Toward a unifying theory of behavioral change. *Psychological Review, 84*, 191–215. [doi:10.1037/0033-295x.84.2.191](https://doi.org/10.1037/0033-295x.84.2.191)

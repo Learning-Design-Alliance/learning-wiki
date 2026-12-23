@@ -53,3 +53,4 @@ Observation across the two University sessions with 15–16-year-olds: many exam
 - [Substantially shortening and simplifying Proposal C signiﬁcantly improved students' understanding of its wording without reducing motivation understanding](simplifying-proposal-c-improved-wording-understanding.md) — related
 - [The author observes that student audiences pay more attention to peer-delivered astronomy talks than to the same topic in a teacher's lecture](peer-delivered-astronomy-talks-higher-attention.md) — a broader claim this one bears on
 - [Students successfully planned and conducted a public outreach observing session independently](students-public-outreach-session.md) — related
+- [Students identified long sessions, after-school timing and too much theory relative to practice as the main barriers in sonification workshops](sonification-workshop-barriers-duration-theory-practice-balance.md) — related

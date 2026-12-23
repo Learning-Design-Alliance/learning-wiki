@@ -51,3 +51,4 @@ A narrative synthesis of prior implementation research (cited sources 10, 20-21)
 - [Working-group synthesis identified four crosscutting research themes for OpenSciEd](four-themes-openscied-research-agenda.md) — related
 - [Most surveyed teachers make small customizations to OpenSciEd materials often or daily, commonly to shorten lessons, increase engagement, support prior knowledge and increase relevance](teacher-customizations-storyline-curriculum.md) — related
 - [Teacher-researchers realized the complexities of problems they once felt had simplistic solutions and felt increased responsibility to address them](action-research-complexity-realization.md) — related
+- [Most early childhood education students adapted AI-generated mathematics plans poorly to the classroom context and to assessment](preservice-teachers-poor-adaptation-ai-plans-context-assessment.md) — related

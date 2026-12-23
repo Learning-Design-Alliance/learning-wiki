@@ -49,3 +49,5 @@ Qualitative interview study in Zomba district. Some participants wanted regular 
 - [Health workers strongly desire regular refresher and observation-based training to improve iCCM knowledge and skills](refresher-training-demand-iccm.md) — related
 - [Baseline-only training was insufficient for sustained measurement accuracy; healthcare workers recommended refresher training](refresher-training-needed-for-muac-accuracy.md) — related
 - [Lay health workers receiving a tailored onsite knowledge translation intervention uniformly described it as valuable and reported improved confidence and ability in their TB care role](lhw-tailored-kt-intervention-valuable.md) — reports the opposite
+- [Shared devices, power cuts and weak networks are the access problems lay health workers in Malawi expect with tablet-based training](device-power-network-access-blended-training-malawi.md) — related
+- [Lay health workers in Malawi want face-to-face sessions alongside tablet lessons for questions, practice and feedback](lay-health-workers-want-face-to-face-practice-feedback-malawi.md) — related

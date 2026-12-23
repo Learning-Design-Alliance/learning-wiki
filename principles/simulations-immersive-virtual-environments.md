@@ -123,7 +123,7 @@ sources:
 # Simulations & Immersive Virtual Environments
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 663 claims (432 for, 205 mixed, 26 against) · 433 studies (216 causal, 83 review, 46 design, 45 quant-synthesis, 27 qualitative, 12 theoretical, 4 associational), `q1`–`q4` · 78 of 433 report an effect size · 656 claims rest on one study
+> **Evidence** · 666 claims (432 for, 208 mixed, 26 against) · 435 studies (218 causal, 83 review, 46 design, 45 quant-synthesis, 27 qualitative, 12 theoretical, 4 associational), `q1`–`q4` · 79 of 435 report an effect size · 659 claims rest on one study
 
 ## Conditional relationship
 
@@ -661,6 +661,9 @@ Read against this model on 2026-10-15 and again on 2026-10-19; the claims below 
 - [Metaverse-based training produced significantly higher OSCE clinical competency scores than traditional training across emergency skill stations](../claims/metaverse-training-higher-osce-scores-than-traditional.md) [+W] — attached 2026-12-23 from SHAIKH et al. (2026), which proposed "Include immersive metaverse technologies in the academic toolset for clinical skills training".
 - [VR-supported physics laboratory instruction produced significantly higher conceptual comprehension than conventional laboratory instruction in secondary physics](../claims/vr-sims-higher-conceptual-comprehension-secondary-physics.md) [+W] — attached 2026-12-23 from Enǎchescu et al. (2026), which proposed "Integrate immersive VR as a pedagogical catalyst within reflective, teacher-mediated instructional design aligned with curricular goals"; tests this page's relationship.
 - [VR-supported physics instruction produced significantly higher learner motivation than conventional laboratory instruction](../claims/vr-instruction-higher-learner-motivation.md) [+W] — attached 2026-12-23 from Enǎchescu et al. (2026), which proposed "Integrate immersive VR as a pedagogical catalyst within reflective, teacher-mediated instructional design aligned with curricular goals".
+- [Medical students given realistic virtual hands put on gloves more often in a VR skin cancer screening than students given green hands, while hand disinfection and door closing do not differ significantly](../claims/realistic-virtual-hands-more-glove-use-vr-skin-cancer-screening.md) [~M] — attached 2026-12-23 from Anna Junga et al. (2025), which proposed "Choose the look of virtual hands by the learning outcome: realistic for hand-related medical routines, interface-coloured for quick orientation"; tests this page's relationship.
+- [Green virtual hands that match the interface colour go with faster first navigation in a medical VR simulation than realistic hands, but not with a shorter total simulation time](../claims/green-virtual-hands-faster-first-navigation-medical-vr-not-total-time.md) [~M] — attached 2026-12-23 from Anna Junga et al. (2025), which proposed "Choose the look of virtual hands by the learning outcome: realistic for hand-related medical routines, interface-coloured for quick orientation"; tests this page's relationship.
+- [Self-reported engagement in a Hotel English course rose from pre-test to post-test with both immersive and desktop VR, with larger descriptive rises in immersive VR](../claims/immersive-vr-larger-self-reported-engagement-rise-than-desktop-vr-hotel-english.md) [~W] — attached 2026-12-23 from Meng Huan (2025), which proposed "Use desktop VR for scenario-based language practice when immersive equipment is out of reach".
 
 ## Objective and learner-valued goal
 

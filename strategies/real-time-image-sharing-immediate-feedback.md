@@ -46,7 +46,8 @@ The strategy equips every student microscope with networked digital imaging so t
 - [DMIS students evaluated the system's functions positively and unanimously endorsed its necessity and future use](../claims/dmis-positive-functional-evaluation.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Watch and coach microscope use when online images replace part of slide work](guide-microscope-use-when-online-images-replace-slides.md)
 
 ## Examples
 -

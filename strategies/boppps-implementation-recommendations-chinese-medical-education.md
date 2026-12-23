@@ -48,7 +48,7 @@ To better apply the BOPPPS strategy in Chinese medical education, the authors re
 ## Claims
 
 - [BOPPPS teaching yields significantly higher teaching satisfaction than LBL (OR 3.64)](../claims/boppps-higher-teaching-satisfaction-vs-lbl.md) [+W]
-- [BOPPPS teaching significantly improves comprehensive ability scores compared with LBL (SMD 1.22)](../claims/boppps-improves-comprehensive-ability-scores-vs-lbl.md) [+W]
+- [In Chinese medical education, students taught with BOPPPS scored significantly higher on comprehensive ability than students taught with LBL (SMD 1.22)](../claims/boppps-improves-comprehensive-ability-scores-vs-lbl.md) [+W]
 - [BOPPPS teaching significantly improves final knowledge examination scores compared with LBL with a large effect (SMD 1.56)](../claims/boppps-improves-knowledge-examination-scores-vs-lbl.md) [+W]
 - [BOPPPS teaching significantly improves skill scores compared with lecture-based learning in Chinese medical education (SMD 1.15)](../claims/boppps-improves-skill-scores-vs-lbl.md) [+W]
 - [BOPPPS effects on knowledge scores differ by course content, with the largest significant advantages in pathology (SMD 3.13) and internal medicine (SMD 2.01)](../claims/boppps-kes-effect-varies-by-course-content.md) [+W]

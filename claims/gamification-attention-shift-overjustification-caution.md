@@ -56,3 +56,4 @@ Authors' interpretation in the review's discussion, not a tested result. The rev
 - [Functionally superfluous extrinsic incentives undermine later interest in activities of initial intrinsic interest](superfluous-extrinsic-incentives-undermine-later-interest.md) — related
 - [Collaborative gains from active methodologies rely on structured roles, clear goals, shared rubrics, and teacher guidance](collaborative-gains-rely-on-structure-and-teacher-guidance.md) — related
 - [The novelty effect produces short-term motivational gains from gamification that decline with further exposure](gamification-novelty-effect-short-term-gains.md) — a narrower finding that bears on this claim
+- [College students report that surroundings they find personally interesting, such as nearby talk or familiar music, draw their attention away from reading](readers-say-personally-interesting-surroundings-draw-attention-from-reading.md) — related

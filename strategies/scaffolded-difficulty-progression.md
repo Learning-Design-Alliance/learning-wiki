@@ -73,6 +73,7 @@ Tasks pitched too high overload working memory and produce failure-driven diseng
 - [Set team task difficulty so students must solve tasks through dynamic interaction rather than simple distribution of shares](challenging-team-tasks-dynamic-interaction-strategy.md)
 - [Stepped evaluation exercise for assessing pseudoscientific claims at increasing levels of difficulty](stepped-pseudoscience-evaluation-exercise-strategy.md)
 - [Stage-gated practice: time each operation stage separately, give per-stage feedback, reinforce weak stages, and only then advance to the next stage](segmented-stage-gating-feedback-reinforcement.md)
+- [Fade visual guidance as movement accuracy rises and add support where a learner struggles](fade-vr-movement-guidance-as-accuracy-rises.md)
 
 ## Examples
 - **[4C/ID](../patterns/4cid-four-component-instructional-design.md)** — Ten Steps to Complex Learning sequences whole learning tasks from low to high complexity while support fades from worked examples to conventional tasks.

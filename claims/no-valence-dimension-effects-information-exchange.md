@@ -51,3 +51,4 @@ Study 2 (N = 125) manipulated approach and avoidance versions of mastery and per
 - [Performance goals lead to less utilization of low-quality information than mastery or no goals, mediated by perceived information quality](performance-goals-disregard-low-quality-information.md) — related
 - [Performance goals enhance utilization of high-quality information received from an exchange partner](performance-goals-increase-high-quality-information-utilization.md) — related
 - [Performance goals produce less openness in information giving than mastery or no goals](performance-goals-reduce-information-giving-openness.md) — related
+- [Positive emotions during classroom video analysis predict self-assessed reflection but not the quality of written reflection](positive-emotions-predict-self-assessed-not-written-reflection.md) — related

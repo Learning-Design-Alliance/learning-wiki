@@ -60,3 +60,4 @@ The instructor's post-hoc verification of the three citations embedded in the Ge
 - [GPT-3 fabricates plausible-looking but fake references and apparently invents the research studies they cite](gpt3-fabricates-fake-references.md) — related
 - [Confabulation risk is highest for AI tutoring and lowest for AI-as-student use](confabulation-risk-varies-by-ai-use-case.md) — related
 - [LLMs such as GPT-4 generate citations that do not exist or are irrelevant to the topic, per studies the article cites](llms-generate-nonexistent-or-irrelevant-citations.md) — possibly the same claim (merge candidate)
+- [Some university students using LLM chatbots for academic writing encounter fabricated citations that look real](students-encounter-fabricated-citations-from-llm-chatbots-in-academic-writing.md) — related

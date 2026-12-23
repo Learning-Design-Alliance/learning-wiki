@@ -58,3 +58,4 @@ Thematic analysis of semi-structured group interviews with the four GenARch team
 - [Students used AI for dynamic brainstorming and ideation, progressing from overcoming writer's block to refining style and rhetorical goals](ai-dynamic-brainstorming-ideation.md) — related
 - [Theorists use analogies to generate new project ideas and to overcome conceptual challenges](theorists-analogies-generate-ideas-overcome-challenges.md) — related
 - [Students found GenAI-generated storyboards unhelpful and returned to traditional pen-and-paper sketching](genai-storyboards-unhelpful-return-sketching.md) — reports the opposite
+- [Architecture majors viewing architectural scenes tend to look more at structural elements, while non-majors look more at signboards and human figures](architecture-majors-look-at-structure-nonmajors-at-signs-and-figures.md) — related

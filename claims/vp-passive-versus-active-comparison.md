@@ -10,7 +10,7 @@ generated:
   at: 2026-10-17
 evidence_strength: weak
 newest_evidence: 2019
-source_checked: 2026-12-05
+source_checked: 2026-12-23
 sources:
   - id: kononowicz-aa-2019
     resource: "https://doi.org/10.2196/14676"
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q2`
-> **Currency** · newest study 2019 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 
@@ -90,3 +90,4 @@ Exploratory visual analysis of albatross plots (Figures 6 and 7) after planned s
 - [Virtual patient simulations are at least as effective as traditional education for knowledge outcomes (pooled SMD=0.11)](vp-vs-traditional-knowledge-smd-011.md)
 - [A meta-analysis found blended learning in the health professions seems more effective or at least as effective as traditional instruction for knowledge acquisition](blended-learning-meta-analysis-knowledge-acquisition.md) — related
 - [VR outperforms video, blended teaching, and lectures in exploratory comparator subgroups, but shows no significant advantage over books or physical models](vr-comparator-subgroup-effects.md) — related
+- [Medical students report a stronger feeling of learning after a large-group interactive session than after a passive lecture](medical-students-report-higher-feeling-of-learning-interactive-session.md) — related

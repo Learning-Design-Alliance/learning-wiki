@@ -53,3 +53,4 @@ Exploratory outcome: participants completed the NASA-TLX after the second TABLT 
 - [Specialized physiotherapists reported lower mental demand and higher perceived skill than the other groups under ultrasound guidance](specialists-lower-mental-demand-ultrasound-needling.md) — related
 - [Volumetric playback significantly reduced mental workload, effort, and frustration compared with the avatar cue, but not compared with non-embodied cues](volumetric-reduced-workload-versus-avatar.md) — related
 - [VR-based instruction lowered NASA-TLX mental demand relative to traditional lecture among senior technical university students](vr-lower-mental-demand-nasa-tlx.md) — related
+- [Perceived task workload does not differ significantly between a VR protective-equipment game and an instructional video](no-significant-difference-perceived-workload-vr-ppe-game-vs-video.md) — related

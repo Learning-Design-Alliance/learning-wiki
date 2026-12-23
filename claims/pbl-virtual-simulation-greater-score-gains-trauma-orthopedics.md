@@ -100,3 +100,4 @@ Within-group before-to-after score gains in the same assessor-blinded RCT of 50 
 - [Simulation-integrated PBL produced greater improvement in appropriate oxygen use than PBL alone, while venous access gains were comparable](simulation-integrated-pbl-oxygen-use-improvement.md) — related
 - [The experimental group started with a lower pre-test mean but achieved a higher post-test mean than the control group](smrpg-pre-post-descriptives-law-groups.md) — related
 - [Unadjusted comparisons likewise favored digital-textbook practice on all three outcomes, with post-test Cohen's d = 0.873](unadjusted-outcomes-favor-digital-textbook.md) — related
+- [A pharmacy class that prepares for a laboratory session with a virtual simulation scores higher on knowledge, operation and design tests than a class using routine preview](virtual-simulation-pre-lab-higher-pharmacokinetics-test-scores.md) — related

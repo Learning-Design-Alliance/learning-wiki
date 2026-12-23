@@ -53,3 +53,4 @@ The review's application-related challenges section states that "using LLMs in d
 - [Educators proactively raise concerns that LLMs could inhibit student learning, especially critical thinking, and most respond by limiting classroom LLM use](educators-concern-llms-inhibit-student-learning.md) — related
 - Most edtech providers do not explore harms arising from human-LLM interactions such as academic dishonesty — related
 - [Critical thinking and clinical judgment are identified as central indicators of readiness for autonomous dental hygiene practice](critical-thinking-clinical-judgment-readiness-indicator.md) — related
+- [Bangladeshi university students worry about plagiarism when writing with LLM chatbots, and unclear university rules add to the stress](bangladeshi-students-plagiarism-worries-llm-writing-unclear-university-rules.md) — related

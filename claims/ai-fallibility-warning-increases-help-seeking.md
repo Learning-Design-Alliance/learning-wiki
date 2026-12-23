@@ -70,3 +70,5 @@ Classroom experiment at a secondary school in Tokyo with 252 seventh-grade stude
 - [Infants strategically ask for help to avoid making mistakes in a nonverbal memory-monitoring paradigm](infants-strategically-ask-for-help-to-avoid-mistakes.md) — related
 - [Student model changes can modify a tutoring system beyond problem selection, driving the creation of new problems and hint messages](student-model-changes-drive-tutor-content.md) — related
 - [Children who requested help for early unsolved puzzles solved more later puzzles on their own, especially under task goals](early-help-seeking-predicts-later-independent-solving.md) — related
+- [Errors by an AI tutor make some eighth graders anxious and unsure whether the mistake is theirs or the tool's](ai-tutor-errors-student-anxiety-algebra-interviews.md) — related
+- [Some eighth graders say private practice with an AI tutor lets them admit confusion they would hide from teacher and classmates](private-ai-tutor-practice-less-shyness-algebra-interviews.md) — related

@@ -49,3 +49,4 @@ Independent-samples t test on unexposed phrasal verbs comparing control (mean 6.
 - [Cognitive-linguistic instruction of phrasal verbs outperforms translation for exposed phrasal verbs among intermediate Iranian EFL learners](cognitive-linguistics-outperforms-translation-exposed-pvs.md) — related
 - A 20-item multiple-choice check confirmed participants were almost completely unfamiliar with the target phrasal verbs before treatment — related
 - [Selecting less-frequent versus most-productive particles made no meaningful difference to cognitive-linguistic treatment outcomes](particle-selection-no-meaningful-difference.md) — related
+- [First-year engineering students who practised with chatbots daily outside class ended with higher phrasal-verb skills than classmates who had lessons only](daily-chatbot-practice-higher-phrasal-verb-skills-engineering.md) — related

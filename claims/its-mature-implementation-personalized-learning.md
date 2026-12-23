@@ -76,3 +76,4 @@ The review's Research Question 6 synthesis of nine ITS studies, which the review
 - [Intelligent tutoring systems address specific learning gaps and adaptively respond to the evolving needs of each student](intelligent-tutoring-systems-address-learning-gaps-and-adapt-to-each-student.md) — possibly the same claim (merge candidate)
 - [AI-supported adaptive learning and generative AI can personalize content, explanations, practice, and feedback to individual learning requirements](ai-personalized-learning-pathways-inclusion.md) — a broader claim this one bears on
 - [AI tutors can improve student retention by up to 21% through personalized, adaptive feedback (review synthesis)](ai-tutors-retain-up-to-21-percent.md) — related
+- [AI assistive tools can reduce barriers to learning for students with disabilities by offering several forms of content and interaction, a literature review argues](ai-assistive-tools-reduce-learning-barriers-literature-argument.md) — related

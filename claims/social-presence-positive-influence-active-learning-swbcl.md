@@ -50,3 +50,4 @@ PLS-SEM hypothesis test with 416 students in blended business courses; the path 
 - [Social presence influences how social interaction unfolds in online group learning, which in turn affects learning outcomes](social-presence-shapes-online-group-interaction-and-outcomes.md) — related
 - [Teacher-student interaction positively influences active learning directly and via emotional engagement](teacher-student-interaction-active-learning.md) — related
 - [SEM paths: interaction positively predicts physical presence and agency, which drive intrinsic motivation and engagement, and engagement predicts learning outcomes](sem-paths-presence-motivation-engagement.md) — related
+- [In an exploratory path model, students' self-reported presence predicted all six training-process ratings, while agency did not show the expected positive links](presence-predicts-self-reported-training-process-mocap-agency-does-not.md) — a broader claim this one bears on

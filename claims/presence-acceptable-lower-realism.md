@@ -49,3 +49,5 @@ Presence was measured with the 13-item IPQ after VR sessions in the pilot study.
 - [The IVR application performed better than average on all IPQ subscales compared to igroup database reference data](ivr-ipq-above-average-presence.md) — related
 - [Sense of presence in the 3D mode was moderate (involvement, realism, and spatial presence below 5 out of 7) with no differences between groups, attributed to a static virtual world](rineo-3d-presence-moderate-static-world.md) — related
 - [Intervention-group students reported moderate presence in the VSP, highest for spatial presence and lowest for perceived realism](moderate-presence-ipq-vsp.md) — related
+- [Experienced and first-time wheelchair users rate a virtual outdoor route as more acceptable and easier to use for simulator driving than a virtual home interior](outdoor-virtual-wheelchair-environment-rated-more-acceptable-than-indoor.md) — related
+- [Interaction technique makes no significant difference to students’ reported presence, hedonic quality or errors when working with a chart in VR](vr-chart-interaction-technique-no-detected-difference-presence-hedonic-errors.md) — related

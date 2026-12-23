@@ -80,3 +80,4 @@ Bonferroni post hoc within-group pairwise comparisons of knowledge scores in the
 - [Sustained knowledge gains at 4-week follow-up were observed only in the intervention group; the control group's improvement was temporary and strongly dependent on baseline scores](sustained-followup-gains-only-intervention.md) — related
 - [The indicator 'instructions for medication use' showed reduced performance at delayed follow-up despite overall gains](instructions-for-medication-use-declined-at-followup.md) — related
 - [Both instructional groups improved significantly from pre-test to immediate post-test and declined significantly by four weeks, with larger gains and larger decline in the VR group](within-group-score-trajectories-fidic-vr-traditional.md) — related
+- [One week after virtual reality dance practice ended, average performance stayed close to its end-of-training level without further practice](vr-pop-dance-performance-one-week-retention.md) — related

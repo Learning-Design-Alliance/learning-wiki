@@ -84,3 +84,4 @@ GEE model predicting negative valence monitoring duration from physiological mea
 - [Participants in the VR condition showed on average less physiological arousal during training than those in the physical condition](vr-training-lower-physiological-arousal.md) — related
 - [Controller interaction imposes lower cognitive load in pattern design, while natural interaction imposes lower cognitive load in craft process simulation](cognitive-load-flips-across-design-and-simulation-phases.md) — related
 - Physiological arousal declined significantly across the lesson in both the personalized-learning and conventional-instruction classes — related
+- [In ancestral-house VR scenes, emotional behaviour brings higher self-rated arousal and larger pupils than neutral behaviour](emotional-behaviour-in-ancestral-house-vr-scenes-raises-rated-arousal-over-neutral-behaviour.md) — related

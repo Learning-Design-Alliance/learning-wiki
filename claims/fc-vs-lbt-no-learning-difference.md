@@ -75,3 +75,4 @@ Bonferroni post hoc analysis of learning scores in the three-group quasi-experim
 - [The flipped classroom approach significantly enhanced students' self-efficacy for weaving compared with traditional teacher-centred teaching](fc-enhances-weaving-self-efficacy.md) — related
 - [Flipped classroom instruction improves undergraduate course success more than traditional instruction](flipped-classroom-improves-course-success.md) — reports the opposite
 - [Online blended flipped case-study teaching achieved significantly higher academic performance than live broadcast teaching, while blended roleplay teaching did not differ significantly](online-blended-case-studies-outperform-live-broadcast-performance.md) — related
+- [Changes in self-rated caregiving competence do not differ significantly between a flipped, case-based gerontology course and a lecture-based one](self-rated-caregiving-competence-change-flipped-case-vs-lecture-no-difference.md) — related

@@ -118,3 +118,4 @@ Same assessor-blinded RCT of 50 clinical medical students. Teaching effectivenes
 - [Intervention-group students rated the blended model significantly higher than the traditional model on paired 10-point retrospective ratings (p < 0.001)](paired-ratings-blended-over-traditional.md) — related
 - [Post-simulation satisfaction and simulation design agreement ratings concentrated toward higher agreement categories](post-simulation-satisfaction-design-ratings-high-agreement.md) — related
 - [VR-based instruction produced significantly higher procedural skill scores than lecture-based instruction in powder bed fusion learning among undergraduates](vr-procedural-skills-pbf-quasi-experiment.md) — related
+- [Pharmacy students who score higher on a virtual simulation test also score higher in the following hands-on laboratory assessments](virtual-simulation-test-score-predicts-hands-on-lab-performance.md) — related

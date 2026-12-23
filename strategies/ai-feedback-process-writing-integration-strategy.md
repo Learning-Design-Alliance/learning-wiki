@@ -58,6 +58,7 @@ The article's procedure: students receive explicit genre instruction, draft inde
 - [Deploy AI writing assistants as supplementary formative feedback between instructor evaluations](aigc-supplementary-formative-feedback-strategy.md)
 - [Draft-first hybrid feedback protocol: unassisted initial draft, guided Copilot interaction, then teacher evaluation](draft-first-copilot-feedback-protocol.md)
 - [Position AI-generated feedback as a supplementary, preparatory tool before teacher evaluation rather than as a replacement for teacher feedback](ai-feedback-preparatory-tool-strategy.md)
+- [Let AI comment on early drafts and instructors on later ones](ai-feedback-early-drafts-instructor-feedback-later-drafts-writing-course.md)
 
 ## Examples
 -

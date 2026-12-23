@@ -42,6 +42,7 @@ The program sequences practice so students first encounter the decodable texts i
 - [Explicit Systematic Phonics Instruction](explicit-systematic-phonics-instruction.md)
 - [Guided Reading](guided-reading.md)
 - [Take Home Book Bags](take-home-book-bags.md)
+- [Send dolls home for free play several times a week](send-dolls-home-for-free-play.md)
 
 ## Examples
 -

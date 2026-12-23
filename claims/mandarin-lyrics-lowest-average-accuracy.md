@@ -65,3 +65,4 @@ Post hoc comparison within the listener groups of the same experiment: "the accu
 - [Non-listeners show lower reading comprehension accuracy than listeners when music is present](non-listeners-more-disrupted-by-lyrical-music.md) — related
 - [Music type by text language interaction: same-language lyrics reduce reading comprehension accuracy more than different-language lyrics](same-language-lyrics-greater-reading-distraction.md) — related
 - [Background music with lyrics impaired reading comprehension and listening performance, especially under high linguistic load](lyrical-bgm-interference.md) — a broader claim this one bears on
+- [Background music with lyrics lowers recall and reading comprehension relative to silence, with smaller and less consistent decrements for instrumental music, a mini-review reports](lyrical-music-recall-reading-costs-esports-review.md) — related

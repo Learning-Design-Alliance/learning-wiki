@@ -48,6 +48,7 @@ This strategy holds that prioritizing wellbeing is "as much a shift of mindset a
 - [Affirmation Repetition](affirmation_repetition.md)
 - [Integrate mindfulness throughout the school day via mindful moments, pausing before reacting, and reflective norms](integrate-mindfulness-schoolwide-daily-routines.md)
 - [Deep slow breathing (including the 4-7-8 method) as a pre-procedure stress-management technique for trainees performing time-critical procedures](deep-slow-breathing-attenuates-procedural-stress.md)
+- [Attach stress management practice to students' existing religious and daily routines](attach-stress-practice-to-prayer-and-daily-routines.md)
 
 ## Examples
 -

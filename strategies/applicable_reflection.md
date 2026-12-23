@@ -69,6 +69,7 @@ Applicable reflection converts experience into transferable self-knowledge by pr
 - [Design lessons around all four ELT stages and ask application-oriented reflection questions](elt-four-stage-lesson-design-strategy.md)
 - [Feed-forward of student learning needs prior to clinical placements to support fitness to practise](feed-forward-student-needs-before-placements.md)
 - [Report to Future Researchers: a cross-semester reflection assignment that feeds prior cohorts' advice into course onboarding](report-to-future-researchers-strategy.md)
+- [What, so what, now what guiding questions for clinical reflection](what-so-what-now-what-guiding-questions-clinical-reflection.md)
 
 ## Examples
 - A composition instructor returns drafts with comments, then asks: "What did you learn from your last writing assignment, and how will you apply it to your next one?" Students paste their answers at the top of the next draft, making the reflection operational.

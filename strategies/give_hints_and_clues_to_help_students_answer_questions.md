@@ -71,6 +71,7 @@ Hinting is a form of [Scaffolding](../principles/scaffolding.md) delivered in th
 - [Sequence lightly scaffolded hints before heavily scaffolded hints so scaffolding fades](light-then-heavy-scaffolded-hints.md)
 - [Question-driven lab report that lets students decide which measurements to perform](question-driven-report-student-liberty-strategy.md)
 - [Author hint messages that tell the same information the scaffolding questions ask](tell-hints-matched-to-scaffold-questions.md)
+- [Give graduated animated prompts after each wrong answer in reasoning tasks for autistic children](graduated-animated-prompts-after-errors-autistic-reasoning-tasks.md)
 
 ## Examples
 - **Khan Academy** (https://www.khanacademy.org) — math exercises offer a sequence of hints, each revealing one step; the final hint is a fully worked step, and hint use is tracked as a signal of struggle.

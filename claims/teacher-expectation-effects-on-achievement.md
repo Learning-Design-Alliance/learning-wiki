@@ -101,3 +101,4 @@ For learning designers, the practical implication is risk management, not exploi
 - [Teachers' trial-by-trial predictions about learners' performance track the actual performance of an independent sample of learners](teacher-predictions-track-independent-learner-performance.md) — related
 - [Rosenthal and Jacobson's classroom experiment found manipulated teacher expectations raised late-bloomer students' IQ scores](pygmalion-classroom-experiment-iq-gains.md) — related
 - [Positive teacher expectations, support and motivation have progressive effects on students, particularly lower-income students](teacher-expectations-support-lower-income-students.md) — related
+- [Interventions on teachers’ expectations have a small positive average effect on student achievement, with mixed results across studies](teacher-expectation-interventions-student-achievement-synthesis.md) — related

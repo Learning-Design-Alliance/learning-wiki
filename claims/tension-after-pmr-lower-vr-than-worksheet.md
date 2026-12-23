@@ -48,3 +48,4 @@ Randomized feasibility comparison of 11 VR-group and 15 worksheet-group healthy 
 - [Self-evaluation execution rates indicate most participants performed self-training roughly as scheduled, with no significant difference between VR and worksheet groups](self-evaluation-execution-rates-adherence.md) — related
 - [The six-session VR training reduced perceived stress after training relative to untreated baselines](vr-biofeedback-game-reduces-perceived-stress.md) — related
 - [Each VR training session increased momentary relaxation from pre-session to post-session, equally across sessions](vr-biofeedback-game-sessions-increase-momentary-relaxation.md) — related
+- [Students who relax with a personalised VR scene rate themselves less tense afterwards than students who relax with guided imagery](personalised-vr-relaxation-lower-rated-tension-than-guided-imagery.md) — related

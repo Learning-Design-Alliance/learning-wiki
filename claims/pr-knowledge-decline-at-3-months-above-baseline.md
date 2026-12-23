@@ -103,3 +103,4 @@ Of 17 completers, 13 (76%) completed the 3-month follow-up. Wilcoxon signed-rank
 - [No consistent pattern links the timing of case-orientation calibration to subsequent scoring outcomes, though one-month follow-ups showed sustained improvements](calibration-timing-no-consistent-pattern.md) — related
 - [Postprogram changes were maintained at 3-month follow-up, with participants reporting ongoing benefits](three-month-followup-maintained-benefits-cand.md) — related
 - [TB knowledge scores at 3–5-month follow-up remained above baseline, though not all follow-up comparisons reached statistical significance](tuberculosis-alert-knowledge-retention-follow-up.md) — related
+- [Self-efficacy and cognitive flexibility ratings show no detected change two months after metamemory training, in a trained class with no comparison class at follow-up](no-detected-change-two-months-after-metamemory-training-without-comparison-class.md) — related

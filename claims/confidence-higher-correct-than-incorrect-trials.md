@@ -53,3 +53,4 @@ Experiment 1 (65 Hungarian adults, 40 general-knowledge trials with two answer o
 - [Heuristic cues — response time, familiarity, problem complexity, and context reinstating — guide opting-out decisions](heuristic-cues-guide-opting-out.md) — related
 - [Metacognitive instruction improved monitoring accuracy (discrimination) on a conceptual physics test](metacognitive-instruction-monitoring-discrimination.md) — a narrower finding that bears on this claim
 - [Test-taking behaviour provides accurate self-monitoring cues: deferral, response time, flagging and answer changing relate to correctness](test-taking-behaviour-cues-accurate-monitoring.md) — a narrower finding that bears on this claim
+- [Children in Grades 3 to 6 judge accurately which of their general knowledge answers are correct](grade-3-6-children-confidence-tracks-answer-correctness.md) — related

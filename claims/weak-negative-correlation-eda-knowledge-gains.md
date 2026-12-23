@@ -67,3 +67,4 @@ Quadratic regression analyses in the same correlation study: "some plots visuall
 - [Physiological stress markers (SCL and nsSCR) increased significantly from baseline during VR emergency scenarios, peaking in the repetition phase](eda-stress-markers-elevated-vr-emergency-training.md) — related
 - [Perceived stress and estimated learning success showed minimal correlation with objective knowledge gains in VR training](subjective-objective-measures-decoupled-vr-training.md) — related
 - A moderate negative correlation between SBP change from before to during VR immersion and knowledge gain suggests lower physiological arousal may accompany stronger learning (exploratory) — related
+- [Self-reported academic stress and study habits show no significant correlation with physiological stress markers in final-year medical students during procedural simulation](self-reported-academic-stress-not-correlated-with-physiological-stress-simulation.md) — related

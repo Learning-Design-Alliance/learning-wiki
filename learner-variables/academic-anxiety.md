@@ -13,7 +13,7 @@ generated:
 # Academic Anxiety
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 399 claims (261 show a difference, 72 mixed, 66 no difference) · 259 studies (96 causal, 87 associational, 33 review, 16 quant-synthesis, 10 design, 9 qualitative, 8 theoretical), `q1`–`q4` · 63 of 259 report an effect size · 386 claims rest on one study
+> **Evidence** · 406 claims (267 show a difference, 72 mixed, 67 no difference) · 262 studies (96 causal, 87 associational, 34 review, 17 quant-synthesis, 10 design, 9 qualitative, 9 theoretical), `q1`–`q4` · 66 of 262 report an effect size · 393 claims rest on one study
 
 ## Description
 Academic anxiety is fear or tension aroused by a subject or by being evaluated in it. The research mostly studies three forms: mathematics anxiety, test anxiety and foreign-language anxiety, each measured with self-report scales. Anxiety predicts lower performance, partly because worry takes up [working memory](working-memory.md); it moderates instructional effects (timed or high-stakes formats hurt anxious learners more); and it is an outcome that some designs reduce, such as low-stakes practice testing and expressive writing before an exam. It is a narrower case of [affect regulation](affect-regulation.md).
@@ -454,6 +454,13 @@ Academic anxiety is fear or tension aroused by a subject or by being evaluated i
 - [The workshop did not significantly reduce OSCE2 exam-related state anxiety, with numerically higher anxiety in the intervention group](../claims/osce-tutoring-anxiety-not-reduced.md) [-M] — measured as an outcome of the instruction studied
 - [Training in Wolters' motivational regulation strategies significantly reduces posttest test anxiety among undergraduate students after adjustment for pretest scores](../claims/motivational-regulation-training-reduces-test-anxiety.md) [+M] — measured as an outcome of the instruction studied
 - [Within-group changes differed between groups: the Kahoot group reduced test anxiety, state anxiety, trait anxiety, and total CSI scores, while the paper-based group reduced only test anxiety](../claims/kahoot-within-group-changes-versus-paper.md) [~M] — measured as an outcome of the instruction studied
+- [A meta-analysis reviewed in the paper found that digital games alone had a negligible effect on mathematics anxiety](../claims/digital-games-alone-negligible-effect-math-anxiety-review.md) [-W] — measured as an outcome of the instruction studied
+- [Higher math anxiety is associated with taking fewer high school math courses and with lower intent to enrol in college math](../claims/math-anxiety-math-avoidance-enrollment.md) [+M] — learners who differ on it differ in outcomes
+- [Interventions for mathematics anxiety moderately reduced anxiety and improved performance in a 50-study meta-analysis reviewed in the paper](../claims/math-anxiety-interventions-moderate-anxiety-and-performance-effects-review.md) [+M] — measured as an outcome of the instruction studied
+- [Interventions that combine mathematics skill work with anxiety regulation showed the largest reductions in mathematics anxiety in a meta-analysis reviewed in the paper](../claims/combined-math-skill-and-anxiety-regulation-largest-anxiety-reduction-review.md) [+M] — measured as an outcome of the instruction studied
+- [Test anxiety correlates negatively with classroom test performance at every school level, most strongly in the middle grades](../claims/test-anxiety-classroom-test-performance-peaks-middle-grades-meta.md) [+M] — learners who differ on it differ in outcomes
+- [Test anxiety correlates negatively with grade point average and, more strongly, with university entrance exam performance](../claims/test-anxiety-gpa-standardized-exams-negative-meta.md) [+M] — learners who differ on it differ in outcomes
+- [The cognitive (worry) component of test anxiety correlates more strongly with academic performance than the affective or physiological component](../claims/worry-component-test-anxiety-stronger-than-physiological-meta.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Do learners with higher anxiety about a subject or a test achieve less in it?* [Math anxiety has a small-to-moderate negative correlation with math achievement (r = −.28) in a meta-analysis of correlations from 223 studies](../claims/math-anxiety-degrades-performance.md) [+M]

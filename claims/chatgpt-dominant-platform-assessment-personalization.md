@@ -66,3 +66,4 @@ Narrative synthesis of the 22 included studies' use cases. The review identifies
 - ChatGPT was the most commonly used GenAI tool in reviewed programming education research — related
 - [College STEM students report high adoption of generative AI tools, predominantly free versions of frontier LLMs](high-student-genai-adoption-free-llms.md) — related
 - AI has been widely adopted in graduate and vocational medical physics education, especially radiation therapy planning and medical image analysis — related
+- [Which AI tool pre-service teachers used was related to how they adapted lesson objectives and competences, with no significant difference for context, content, methods or assessment](ai-tool-type-related-to-adaptation-of-objectives-not-context-assessment.md) — related

@@ -53,3 +53,4 @@ Quasi-experimental two-group post-test study in undergraduate nursing ECG educat
 - [Trainee nurses taught ECG arrhythmia interpretation with the CRISP method in a flipped classroom scored significantly higher one week after training than nurses taught by lecture-based learning](crisp-flipped-ecg-scores-higher-one-week.md) — related
 - [Blended learning students spend significantly longer studying ECG than face-to-face students](bl-ecg-longer-study-time.md) — related
 - [Medical students taught histology with a flipped-classroom blended model scored significantly higher on the end-of-course exam than students taught conventionally in a randomized trial](flipped-classroom-higher-histology-exam-scores.md) — related
+- [Residents who drew ECG patterns from memory after a lecture score higher on an ECG interpretation test than an earlier cohort taught by lecture only](drawing-ecg-from-memory-vs-lecture-only-resident-test-scores.md) — related

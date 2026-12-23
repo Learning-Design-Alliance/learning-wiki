@@ -9,7 +9,7 @@ generated:
   at: 2026-09-26
 evidence_strength: moderate
 newest_evidence: 2003
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: martin-2003
     resource: "https://eric.ed.gov/?id=ED484984"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2003 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2003 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Including practice with feedback in computer-based instruction significantly raises posttest achievement -->
 
 ## Subclaims
@@ -40,7 +40,7 @@ Martin, F., Klein, J., & Sullivan, H. (2003). Effects of Instructional Events in
 
 `q3 · i?` · `causal · r2`
 
-Experiment with 256 undergraduate computer literacy students randomly assigned within pretest blocks to six lesson versions. The ANOVA yielded "F (5, 250) = 11.689, p <.01"; Scheffe tests showed the four practice-including groups (means above 17) significantly outperformed the two without practice (below 15).
+Experiment with 256 undergraduate computer literacy students in 18 class sections; the sections were blocked by mean pretest score and one class in each block was randomly assigned to each of the six lesson versions. Classes were assigned, not individual students. The ANOVA yielded "F (5, 250) = 11.689, p <.01"; Scheffe tests showed the four practice-including groups (means above 17) significantly outperformed the two without practice (below 15).
 
 > "A one -way ANOVA conducted on the po sttest data yielded a significant difference between the treatment groups on the posttest, F (5, 250) = 11.689, p <.01. Follow -up Scheffe tests revealed that each of the four groups with means scores above 17, as listed above and shown in the table, scored  significantly higher than the two groups identified above that scored below 15."
 

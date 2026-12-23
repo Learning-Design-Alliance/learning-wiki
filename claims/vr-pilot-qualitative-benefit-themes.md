@@ -134,3 +134,6 @@ Braun and Clarke thematic analysis of two post-course focus groups (five and six
 - [VR-group students qualitatively perceived greater understanding, motivation, immersion, and reduced anticipatory anxiety for LP OSCE preparation](vr-positive-perceived-educational-value-qualitative.md) — related
 - Qualitative focus-group themes on immersion, interaction, and conceptual clarity converged with the quantitative gains — related
 - VR-group participants reported enhanced realism, professional confidence, reflective thinking, and decision-making in qualitative findings — related
+- [Coaches and lecturers want VR basketball training that makes players take match-like decisions rather than follow instructions passively](coaches-want-vr-drills-requiring-match-decisions.md) — related
+- [Interviewed emergency nurses said they practised repeatedly without consumables and tried different team roles during virtual reality trauma training](nurses-report-vr-trauma-training-repeatable-practice-multiple-roles.md) — related
+- [Open-ended dialogue with generative AI characters in game-based learning can deepen exploration but makes learning outcomes harder to predict and evaluate](open-ended-genai-characters-deepen-exploration-but-make-learning-hard-to-evaluate.md) — related

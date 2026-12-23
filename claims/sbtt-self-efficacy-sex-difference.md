@@ -49,3 +49,4 @@ Three-way repeated measures ANOVA on matched self-efficacy questionnaires (n=102
 - [In the 1-minute CPR test, men performed deeper chest compressions than women while women achieved better full chest recoil, both within recommendations](sex-differences-compression-depth-recoil.md) — related
 - [Male and female subjects responded differently, confounding interpretation](sex-differences-confound-attitude-change.md) — related
 - [Men reported higher monitoring judgments on health math problems than women, even accounting for performance accuracy](gender-difference-monitoring-judgments-health-math.md) — related
+- [University students given a persona-based AI interface for 14 days report a larger rise in self-efficacy than a control group in one small experiment](students-report-larger-self-efficacy-gain-after-14-days-with-persona-based-ai-interface.md) — related

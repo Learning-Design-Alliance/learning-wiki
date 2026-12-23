@@ -72,3 +72,4 @@ Classroom-based study with 9th-grade students learning the concept of variance; 
 - [Transfer occurs when acquisition conditions are met, via a low road of varied practice to automaticity and a high road of mindful abstraction](low-road-high-road-transfer-mechanisms.md) — a broader claim this one bears on
 - [Concept-only instruction produced the greatest procedural transfer in a laboratory equivalence study](concept-only-instruction-greatest-procedural-transfer.md) — related
 - [The integrated group outperformed the conventional group on case-based problem-solving and transfer tasks but not on multiple-choice questions](integrated-better-transfer-not-mcq.md) — related
+- [In problem solving before instruction, a goal to find out and justify a method leads to better conceptual knowledge than a goal to find the answer](learning-goals-vs-problem-solving-goals-before-instruction-conceptual-knowledge.md) — related

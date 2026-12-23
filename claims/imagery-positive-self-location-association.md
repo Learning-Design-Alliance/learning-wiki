@@ -53,3 +53,4 @@ In the moderated mediation model, visuospatial imagery (measured by a 7-item MEC
 - [The indirect advantage of IVR over desktop VR on semantic knowledge through self-location and enjoyment depends on learners' visuospatial imagery level](moderated-mediation-imagery-semantic.md) — related
 - [Higher-visuospatial-ability learners experienced lower motion sickness in Desktop-VR, with a tendency for an interaction with format](vsa-motion-sickness-desktop-vr.md) — related
 - [Subjective presence did not differ between HMD and triple-monitor conditions, and objective and subjective presence measures were uncorrelated](subjective-presence-no-display-difference-uncorrelated-measures.md) — related
+- [Memory for a virtual environment correlates with visuospatial working memory but not with how immersed people felt](visuospatial-working-memory-not-immersion-correlates-with-memory-for-virtual-environments.md) — related

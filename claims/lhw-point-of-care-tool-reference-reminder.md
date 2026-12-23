@@ -47,3 +47,4 @@ Qualitative interview study of trained lay health workers in Zomba, Malawi. One 
 ## Related Claims
 - [Lay health workers receiving a tailored onsite knowledge translation intervention uniformly described it as valuable and reported improved confidence and ability in their TB care role](lhw-tailored-kt-intervention-valuable.md) — related
 - [Multi-modal training combining role-plays with immediate feedback, field practice and participatory teaching contributed to early competence development](multimodal-training-role-plays-feedback-field-practice.md) — related
+- [Lay health workers in Malawi expect self-paced tablet lessons to help them learn because they can review and repeat difficult parts](lay-health-workers-value-self-paced-tablet-training-malawi.md) — related

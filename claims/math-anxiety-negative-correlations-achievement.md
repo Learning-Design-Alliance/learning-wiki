@@ -79,3 +79,4 @@ The authors' own study of "some 80 undergraduates" measured math anxiety and WRA
 - [Math anxiety correlates negatively with math performance across studies published 2000-2018](meta-analytic-negative-math-anxiety-performance-link.md) — related
 - [The affective dimension of mathematics anxiety is more strongly negatively correlated with mathematics achievement than the cognitive dimension in school students](affective-dimension-more-negative-achievement-correlation.md) — a narrower finding that bears on this claim
 - [Mathematics anxiety is more closely related to test anxiety than to academic performance, but is not reducible to test or general anxiety](math-anxiety-related-to-test-anxiety-not-reducible.md) — related
+- [Test anxiety correlates negatively with classroom test performance at every school level, most strongly in the middle grades](test-anxiety-classroom-test-performance-peaks-middle-grades-meta.md) — related

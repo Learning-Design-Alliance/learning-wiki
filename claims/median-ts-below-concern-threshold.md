@@ -51,3 +51,4 @@ Descriptive finding from the Discussion of the same study's group statistics (co
 - [VR sickness was minimal and unchanged by training (pretest and posttest means both 0.44)](vr-sickness-minimal-unchanged.md) — related
 - [Prior PCATD-based simulator exposure does not reduce simulator sickness after VR flight simulation relative to a control group](pcatd-exposure-no-vr-sickness-reduction.md) — related
 - [Post-exposure simulation sickness scores were in an acceptable range and not significantly different from participants' prior simulation sickness scores](vr-ssq-acceptable-range.md) — related
+- [Instructors and student pilots report that the absence of physical motion feedback limits VR flight practice, notably in critical moments](no-motion-feedback-limits-vr-flight-practice.md) — related

@@ -62,3 +62,4 @@ The paper reports, citing Gerlich (2025), Lee et al. (2025), and Kosmyna et al. 
 - [Naive use of LLM assistants in educational game design risks opaque automation that diminishes instructor agency and increases educators' verification workload](opaque-llm-automation-diminishes-instructor-agency.md) — a narrower finding that bears on this claim
 - [Increased AI support in creative tasks correlates with decreased human creative autonomy](ai-support-agency-tradeoff-creativity.md) — related
 - Students reported using AI for proofreading, assignment structuring, and literature summarization, freeing cognitive bandwidth for higher tasks — related
+- [In immersive environments with AI, lower user control can reduce mental workload but may weaken agency, while greater control often raises engagement and cognitive load](user-control-versus-ai-autonomy-trades-agency-against-load-in-immersive-environments.md) — related

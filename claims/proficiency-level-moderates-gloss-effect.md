@@ -52,3 +52,4 @@ Moderator analysis across three proficiency subgroups (elementary N=7, intermedi
 - [CHLS self-study significantly benefited advanced-level students but not intermediate- or lower-level students](chls-benefits-advanced-learners-only.md) — related
 - [The percentage of text glossed significantly differentiates effect sizes, with the highest mean for more than 50% glossing (1.13) and the second highest for less than 5% (0.85), but a much smaller mean for 5-10% (0.20)](glossing-percentage-groups-significant-difference.md) — related
 - Error correction feedback produces significant gains across all six collocation categories at advanced and intermediate levels but none at the elementary level — related
+- [Direct and indirect arts vocabulary teaching showed no significant post-test difference at any English proficiency level from elementary to upper-intermediate](direct-indirect-vocabulary-no-difference-by-cefr-level-arts-students.md) — related

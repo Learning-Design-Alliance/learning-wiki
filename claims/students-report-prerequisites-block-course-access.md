@@ -72,3 +72,4 @@ Same section: students suggest options like a journalism English course fulfilli
 - [Knowledge decay can be compensated with a thoughtful sequence of courses](decay-compensated-by-sequencing.md) — related
 - [Students’ decisions to take or not take a recommended prerequisite were driven largely by factors unrelated to learning, such as scheduling and program rules](prerequisite-enrollment-reasons-mostly-non-learning.md) — related
 - [Physics Ph.D. students found required core coursework generally not relevant to their research](physics-phd-core-coursework-not-relevant-to-research.md) — related
+- [Interviewed students put an optional wellbeing programme behind compulsory coursework even when they found it relevant](optional-wellbeing-programme-deprioritised-against-compulsory-work.md) — related

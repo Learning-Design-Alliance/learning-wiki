@@ -62,3 +62,4 @@ This study's honest null result (contingency did not predict uptake) is as impor
 - [Coached peer review improves the specificity of reviewer comments and receivers' uptake of feedback](coached-peer-review-improves-comment-quality-and-uptake.md) — related
 - [Regular and explicit teacher addressing of metacognitive strategies is linked to students applying more metacognitive strategies over time](explicit-metacognitive-addressing-increases-student-strategy-use.md) — related
 - [In Experiment 1, the teacher who best applied constructivist principles (teacher 3) had students with the highest mathematics scores](constructivist-practice-level-relates-to-student-performance.md) — related
+- [Students who see a virtual teacher as a social agent answer it more accurately than students who see it as a tool](seeing-virtual-teacher-as-social-agent-goes-with-more-accurate-answers.md) — related

@@ -53,3 +53,4 @@ Qualitative observation from videotaped sessions. The article describes this as 
 - [EFL students report that games reduce speaking stress and improve speaking skills](games-reduce-speaking-stress-improve-skills.md) — related
 - [Anxiety in foreign language classroom learning experiences is linked with oral performance among Japanese EFL learners](flca-linked-with-oral-performance-japanese-efl.md) — related
 - [The researcher observed reduced speaking anxiety and free expression in the voice-message chat rooms](reduced-anxiety-voice-chat-rooms.md) — possibly the same claim (merge candidate)
+- [Thai primary students say working in groups on vocabulary games makes them less afraid of mistakes](group-vocabulary-games-less-fear-of-mistakes-thai-primary.md) — related

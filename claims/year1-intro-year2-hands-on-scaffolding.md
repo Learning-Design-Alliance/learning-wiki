@@ -50,3 +50,4 @@ A scaffolding-across-the-curriculum theme from the focus group thematic analysis
 - [A focus group of radiotherapy education experts favoured the end-to-end case study approach using an anthropomorphic phantom in simulation-based learning](focus-group-favors-end-to-end-phantom-sbl.md) — a broader claim this one bears on
 - [Scaffolded task progression shifts novice reasoning from local completion toward diagnosis and systematic debugging as task demands increase](scaffolded-task-progression-diagnostic-shift.md) — related
 - [Students recommend integrating computer-based simulation cases into each course to make learning more concrete](students-recommend-simulation-in-each-course.md) — related
+- [Medical students in a biochemistry elective ask for more hands-on training time and exposure to advanced laboratory techniques](biochemistry-elective-students-ask-more-hands-on-advanced-techniques.md) — related

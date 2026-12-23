@@ -53,3 +53,4 @@ Cognitive consequences study from the author's lab comparing pretest-to-posttest
 - A single session of mental rotation training improves math calculation performance in 6- to 8-year-olds — related
 - Mental rotation training did not generalize to a broader spatial relations test — related
 - [People off-load cognitive work onto the environment, as shown in Tetris, block-copying, and map-task studies](off-loading-cognitive-work-onto-environment.md) — related
+- [Online origami lessons did not significantly change elementary students' spatial visualization, spatial attention, mental rotation or spatial transformation scores](online-origami-lessons-no-effect-spatial-skill-tests-elementary.md) — related

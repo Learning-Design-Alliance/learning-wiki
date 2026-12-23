@@ -46,3 +46,4 @@ Single-factor ANCOVA on post-test speaking and listening scores with pre-test as
 - [Competition in the LINE ChatBot environment did not significantly affect learners' extrinsic motivation](competition-no-effect-extrinsic-motivation.md) — related
 - [LINE ChatBot contextual conversation exercises were followed by slightly higher speaking and listening post-test scores in both the competition and no-competition groups](line-chatbot-speaking-listening-gains.md) — related
 - [Students' English listening and speaking frequency increased in each experimental class after the experiment](cle-peer-teaching-student-listening-speaking-increased.md) — related
+- [Korean college students who chat with an English chatbot as homework score higher on a standardized listening test than classmates who do not](chatbot-homework-higher-toeic-listening-korean-college.md) — related

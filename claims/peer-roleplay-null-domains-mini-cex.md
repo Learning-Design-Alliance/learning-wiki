@@ -55,3 +55,4 @@ Same Wilcoxon rank-sum comparison of simulation (N = 64) versus control (N = 26)
 - [MASK-ED™ simulation showed no significant effect on practical or written examination performance compared with role-play with peers](masked-ed-no-effect-practical-written-exams.md) — related
 - [Five MASK-ED™ simulation tutorials produced no significant improvement in physiotherapy students' clinical performance (APP) during work-integrated learning compared with role-play with peers](masked-ed-no-effect-app-clinical-performance.md) — related
 - [With the pre-test controlled, ANCOVA showed a significant difference between the mini-CEX and conventional groups in management skills](ancova-management-skills-group-difference.md) — related
+- [Medical students are rated higher on history taking and overall competence when interviewing a human standardized patient than a text-based AI one](rated-medical-interview-performance-higher-with-human-than-text-ai-standardized-patient.md) — related

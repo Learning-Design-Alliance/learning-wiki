@@ -144,3 +144,4 @@ One-group pre-test/post-test study of 106 preregistration pharmacist trainees us
 - [Sustained knowledge gains at 4-week follow-up were observed only in the intervention group; the control group's improvement was temporary and strongly dependent on baseline scores](sustained-followup-gains-only-intervention.md) — related
 - [The indicator 'instructions for medication use' showed reduced performance at delayed follow-up despite overall gains](instructions-for-medication-use-declined-at-followup.md) — a narrower finding that bears on this claim
 - [Self-rated self-achievement scores did not differ significantly between post-test and two-week follow-up in the experimental group](self-achievement-sustained-two-week-follow-up.md) — related
+- [One week after virtual reality dance practice ended, average performance stayed close to its end-of-training level without further practice](vr-pop-dance-performance-one-week-retention.md) — related

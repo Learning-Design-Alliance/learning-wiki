@@ -60,3 +60,4 @@ Repeated-measures ANOVA (Group × Time) in the same 16-week quasi-experimental s
 - [At post-test the program group outscored the control group on planning but not on verbal fluency, although fluency also rose within the program group](active-values-improved-planning-not-fluency.md) — related
 - [A 4-week VWM intervention produced significantly greater verbal working memory capacity gains in students with SLD than no intervention](vwm-intervention-greater-vwm-capacity-gains-sld.md) — related
 - [A low-GI breakfast improved short-term memory in girls only on the backward digit span task, with a significant treatment × sex interaction](low-gi-breakfast-short-term-memory-girls.md) — related
+- [The advantage of abacus-trained children was clearest on forward and backward digit recall](abacus-training-children-larger-digit-recall-gains.md) — related

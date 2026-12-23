@@ -70,3 +70,4 @@ Authors' argument that AI can offload part of personalized feedback in large cla
 - [Accurate LLM solution diagnosis does not reliably produce pedagogically actionable feedback, with lowest rubric scores on error identification and actionability](accurate-diagnosis-not-actionable-feedback.md) — related
 - [Formative participants preferred post-session debriefing over in-session interruption, with timing treated as contingent on error severity](feedback-timing-post-session-debrief-preference.md) — related
 - [Mirroring dashboards improved teacher situational awareness while alerting-and-guiding dashboards reduced teacher workload and frustration](mirroring-alerting-dashboards-teacher-withitness.md) — related
+- [Engineering students report that project assignments can be too large and that mentor feedback comes too late to correct mistakes](engineering-students-report-overloaded-projects-late-feedback.md) — a narrower finding that bears on this claim

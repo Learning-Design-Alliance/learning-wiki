@@ -85,3 +85,4 @@ Experiment 4, 98 online adults randomly assigned to curiosity or subjective-unce
 - [Confidence is not a reliable indicator of diagnostic competency for certain lesion types, notably facial nerve palsy (case 7)](overconfidence-on-difficult-oral-cancer-cases.md) — related
 - [Students engaged most thoroughly with feedback when their confidence mismatched the outcome, especially when highly confident answers were wrong](confidence-outcome-mismatch-drives-feedback-engagement.md) — related
 - [Without feedback, participants are most wrong precisely when most confident; feedback restores confidence calibration](feedback-calibrates-confidence-ai-detection.md) — related
+- [Children more often say they knew the answer all along after high-confidence errors than after low-confidence errors, though not reliably in every experiment](children-claim-knew-it-all-along-high-confidence-errors.md) — related

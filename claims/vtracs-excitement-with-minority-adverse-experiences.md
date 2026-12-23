@@ -65,3 +65,5 @@ Theme 1 (expression of excitement) in the results: participants without prior VR
 - [First-time low-cost VR users report predominantly positive initial impressions alongside technical challenges and physiological problems](first-time-low-cost-vr-mixed-initial-impressions.md) — possibly the same claim (merge candidate)
 - [The most frequent potential challenges of IVR in physics education are discomfort, unreliable interaction, orchestration issues, high costs, and extraneous cognitive load](ivr-challenges-physics-learning-review.md) — a broader claim this one bears on
 - [Participant feedback favors the VR format for engagement and realism while noting discomfort, and favors 2D video for familiarity](participant-feedback-immersive-video-themes.md) — related
+- [Dizziness or discomfort in VR leads some pre-service teachers to stop early and miss content](motion-discomfort-in-vr-makes-some-pre-service-teachers-stop-and-miss-content.md) — related
+- [Many first-time VR users feel dizzy in a VR navigation lesson, most often in its smooth-movement and flying games](smooth-movement-and-flying-in-vr-navigation-lesson-dizziness-first-time-users.md) — related

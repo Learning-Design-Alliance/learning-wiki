@@ -57,3 +57,4 @@ Authors' stated limitations: no control group; a "small sample size from a singu
 - Long-term outcomes of GTA teaching (junior-doctor proficiency, patient safety, patient satisfaction) were not measured, and no predefined cost-effectiveness threshold exists for educational outcomes — related
 - [The evidence for PBL plus skeletal simulation is preliminary: single-center, short-term, with unvalidated self-designed scales](pbl-skeletal-simulation-evidence-preliminary-limits.md) — a narrower finding that bears on this claim
 - The picture book intervention's long-term stability and generality are unestablished: regional convenience sample, no active control, and uncontrolled confounders — related
+- [Studies of evidence-based practice teaching rarely test whether learning lasts or whether patients benefit](ebp-teaching-studies-rarely-test-long-term-or-patient-outcomes.md) — related

@@ -69,3 +69,4 @@ Narrative synthesis in the review's student-advantages section. The review repor
 - [Educational chatbots offer continuous interaction with instructional support and feedback tailored to individual needs](chatbots-continuous-interaction-tailored-feedback.md) — possibly the same claim (merge candidate)
 - [Educational chatbots provide targeted, immediate assistance and constant access to online STEM content at any time](chatbots-targeted-immediate-assessment-stem.md) — related
 - [Review finds VR enables personalized learning by adapting academic content to individual students' needs and paces](vr-personalizes-content-for-inclusion.md) — related
+- [AI and assistive technologies can support skills, motivation and independence for students in special needs schools, a descriptive review argues](ai-assistive-tech-special-schools-skills-motivation-review.md) — related

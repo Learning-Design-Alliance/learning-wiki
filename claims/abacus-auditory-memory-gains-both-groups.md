@@ -54,3 +54,4 @@ Repeated-measures analysis of the AIM in the randomized trial: "Post hoc compari
 - [Impulsivity decreased in the abacus group but increased in the control group over the intervention](abacus-impulsivity-decreased-in-eg.md) — related
 - [Creativity improved in the abacus group while the control group worsened](abacus-creativity-improved-eg.md) — related
 - [Cognitive outcomes changed differently between the abacus and control groups over time, shown by a significant DV × Time × Group interaction](abacus-dv-time-group-interaction.md) — related
+- [Primary school children with four months of abacus training gained slightly more on a combined working memory score than children at schools without the training](abacus-training-children-slightly-larger-working-memory-gains.md) — related

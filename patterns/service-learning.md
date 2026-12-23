@@ -14,7 +14,7 @@ grain_size: course
 # Service-Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 33 claims (23 for, 8 mixed, 2 against) · 24 studies (16 causal, 3 design, 2 review, 2 qualitative, 1 associational), `q1`–`q3` · 3 of 24 report an effect size · 29 claims rest on one study
+> **Evidence** · 36 claims (24 for, 10 mixed, 2 against) · 26 studies (17 causal, 3 qualitative, 3 design, 2 review, 1 associational), `q1`–`q3` · 4 of 26 report an effect size · 32 claims rest on one study
 
 ## Description and scope
 
@@ -122,6 +122,9 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [The impact of service-learning on civic competencies differs across institutional contexts: significant institution × group interactions](../claims/sl-effects-context-dependent-institution-interaction.md) [~M] — attached 2026-12-23 from Díaz K et al. (2026), which proposed "Service-learning should be designed with high-quality reflection and curriculum integration rather than relying on service intensity alone".
 - [Descriptive outcomes of service-learning diverge by country: Chilean experimental group higher than controls on all six dimensions, Ecuadorian results mixed](../claims/sl-descriptive-outcomes-diverge-by-country.md) [~W] — attached 2026-12-23 from Díaz K et al. (2026), which proposed "Service-learning should be designed with high-quality reflection and curriculum integration rather than relying on service intensity alone".
 - [Service-Learning significantly increases intrinsic motivation toward Physical Education but only in the intention-to-treat analysis](../claims/service-learning-increases-intrinsic-motivation-pe.md) [+W] — attached 2026-12-23 from Sánchez-Polán et al. (2027), which proposed "Service-Learning design must attend to discipline-specific integration so that each subject domain yields motivational and attitudinal gains".
+- [Physical therapy students who taught a school health workshop as service-learning describe learning to adapt explanations to children and gaining confidence](../claims/physical-therapy-students-service-learning-adapt-explanations-children.md) [+W] — attached 2026-12-23 from Sandra Calvo et al. (2025), which proposed "Student-Led School Health Workshop as Service-Learning".
+- [Student-teachers in a school-based service-learning project report lower self-efficacy for instruction and student engagement than peers in the standard programme](../claims/project-service-learning-lower-self-efficacy-instruction-engagement.md) [~W] — attached 2026-12-23 from Assylzhan Yessimbekova et al. (2025), which proposed "Pair authentic teaching projects with support for confidence".
+- [Student-teachers in school-based service-learning projects report strain from balancing coursework with placements and want more preparation](../claims/student-teachers-report-workload-role-strain-service-learning.md) [~W] — attached 2026-12-23 from Assylzhan Yessimbekova et al. (2025), which proposed "Pair authentic teaching projects with support for confidence".
 
 ## Related Patterns
 - [Learning by Producing](../patterns/learning-by-producing-pattern.md): the learner makes an artefact as the route to learning, but it need not answer a community partner's need or involve diagnosis, partner planning and reflection on civic values.

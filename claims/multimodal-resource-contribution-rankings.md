@@ -59,3 +59,4 @@ Survey of 149 novice veterinary students rating five preparatory resource catego
 - [Visual learning styles are dominant among surveyed physics students, reaching 53.06% at SHS A](visual-learning-style-dominant-physics-survey.md) — related
 - [Students rate visual representation and better perception of complex information as the main contributions of infographics](infographics-perceived-benefits-visual-representation.md) — related
 - [Students rated visual instruction significantly higher than auditory or kinesthetic instruction for IV catheter teaching](visual-instruction-rated-highest.md) — related
+- [Ratings of digital and production resources correlate strongly with engineering students' self-rated skill in using engineering tools and technologies](digital-production-resources-predict-engineering-tool-skill-ratings.md) — related

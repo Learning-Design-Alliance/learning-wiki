@@ -80,3 +80,4 @@ The review's cross-study synthesis of 10 teaching-and-learning-method studies ca
 - [Flipped experiential students reported far more complete lack of confidence in self-care topics than traditional students](not-confident-at-all-reports-flipped-group.md) — related
 - [After one exposure to self-care material, traditional didactic students outperformed flipped experiential students (66% vs. 55%)](one-exposure-didactic-outperformed-flipped-rotation.md) — related
 - The article compares PBL with other experiential approaches to teaching and identifies challenges ahead — related
+- [Students in a gerontology course with activity leading and community visits say these gave them experience other courses did not](gerontology-students-value-activity-leading-community-visits.md) — a narrower finding that bears on this claim

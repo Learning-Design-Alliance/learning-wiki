@@ -13,7 +13,7 @@ generated:
 # Four-Phase Model of Interest Development
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 31 claims (18 for, 12 mixed, 1 against) · 31 studies (19 causal, 5 associational, 4 theoretical, 1 quant-synthesis, 1 review, 1 design), `q1`–`q3` · 9 of 31 report an effect size · 30 claims rest on one study
+> **Evidence** · 33 claims (20 for, 12 mixed, 1 against) · 32 studies (19 causal, 5 associational, 4 theoretical, 2 quant-synthesis, 1 review, 1 design), `q1`–`q3` · 10 of 32 report an effect size · 32 claims rest on one study
 
 ## Description
 Interest, distinct from effort, is a source of intrinsic motivation: when students learn from interest rather than pure effort, they devote more attention to the topic and tend to use more thoughtful learning strategies ([Hidi & Renninger, 2006](https://doi.org/10.1207/s15326985ep4102_4); Hidi, 2001). The distinction between interest and effort is often artificial in practice — the two commonly blend, as when a student works hard at a skill they also genuinely enjoy — but the useful instructional target is to draw on interest as much as possible so that required effort stays within a reasonable, sustainable range.
@@ -85,6 +85,8 @@ The model is widely cited but only partially validated: it has received limited 
 - [Collaborative VPs sessions show no significant change in situational interest across time points, and interest was higher than in lecture and independent VPs sessions at 10, 30 and 40 minutes but not at 20](../claims/collaborative-vps-si-stable-higher.md) [~W] — attached 2026-11-07 from Fuoad Sura Ali et al. (2022), which proposed "Knowledge-deprivation and trigger-maintenance accounts of situational interest development during learning sessions".
 - [Situational interest (SI) factors were mainly influenced by the activity context rather than by II, with exceptions in the PE test sequences](../claims/si-context-over-individual-interest-regressions.md) [~W] — attached 2026-12-11 from Benoit Tonnetti et al. (2023), which proposed "Three-factor situational interest and three-factor individual interest theory of motivation".
 - [At baseline, older preschoolers' overall cognitive interest was medium-level and uneven, with situational interest noticeably stronger than individual interest](../claims/baseline-situational-interest-exceeds-individual-interest.md) [+W] — attached 2026-12-23 from Auyezova A et al. (2026), which proposed "Constructive play as a mechanism transforming situational curiosity into stable individual cognitive interest".
+- [Readers' personal interest in a topic is modestly related to how much they learn from a text about it](../claims/personal-topic-interest-text-learning-correlation-27.md) [+M] — attached 2026-12-23 from Schiefele (1999), which proposed "Personal interest as feeling and value beliefs about a topic".
+- [Texts or passages that readers rate as more interesting are learned better](../claims/text-interestingness-text-learning-correlation-33.md) [+M] — attached 2026-12-23 from Schiefele (1999), which proposed "Personal interest as feeling and value beliefs about a topic".
 
 ## Related Theories
 - [ARCS Model of Motivational Design](arcs-model.md) — Keller's Attention category operationalizes the triggering and maintaining of situational interest as design tactics

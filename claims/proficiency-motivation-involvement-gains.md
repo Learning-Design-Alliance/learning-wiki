@@ -86,3 +86,4 @@ The review reports a meta-analysis of twelve studies (six published, six unpubli
 - [Learners' prior vocabulary knowledge significantly predicts incidental collocation learning gains](prior-vocabulary-knowledge-predicts-collocation-gains.md) — related
 - [The resulting models explain substantially more variance in learning gains than the original ILH, especially at the within-study level](resulting-models-explain-more-variance-than-original-ilh.md) — related
 - [Prior vocabulary knowledge appears to moderate CD effects: greater vocabulary knowledge tends to benefit from contextually varied input, which may adversely affect lower-proficiency learners](prior-vocab-knowledge-moderates-cd-benefit.md) — related
+- [Direct and indirect arts vocabulary teaching showed no significant post-test difference at any English proficiency level from elementary to upper-intermediate](direct-indirect-vocabulary-no-difference-by-cefr-level-arts-students.md) — related

@@ -57,3 +57,4 @@ UEQ-S data from both conditions of the quantitative study (44 participants). The
 - [Children's UX descriptions with tablet and math application split into pragmatic aspects (functionality, technical, ease of use) and hedonic experiences (enjoyable, exciting, confusing, upsetting)](children-ux-pragmatic-hedonic-categorisation.md) — related
 - [The virtual tour received significantly higher user experience ratings than traditional material on all UEQ subscales and performed above the benchmark](vt-higher-user-experience-ueq-all-subscales.md) — related
 - The VR group rated engagement and usability higher than the traditional training group — related
+- [Interaction technique makes no significant difference to students’ reported presence, hedonic quality or errors when working with a chart in VR](vr-chart-interaction-technique-no-detected-difference-presence-hedonic-errors.md) — related

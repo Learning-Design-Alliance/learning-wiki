@@ -14,7 +14,7 @@ grain_size: lesson
 # Human-Gated AI Collaboration
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 31 claims (17 for, 14 mixed) · 22 studies (10 causal, 3 qualitative, 3 design, 2 review, 2 associational, 2 theoretical), `q1`–`q4` · 5 of 22 report an effect size · 30 claims rest on one study
+> **Evidence** · 33 claims (19 for, 14 mixed) · 24 studies (10 causal, 4 design, 3 review, 3 qualitative, 2 associational, 2 theoretical), `q1`–`q4` · 5 of 24 report an effect size · 32 claims rest on one study
 
 ## Description and scope
 
@@ -112,7 +112,9 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [College students envisioned over 100 AI usages in project-based learning serving six purposes, from automating tedious tasks to guiding learning](../claims/envisioned-ai-usage-six-purposes-pbl.md) [~M]
 - [Transitions among higher-order collaborative behaviors were observed from pre-test to post-test after role design in human-GAI collaboration, among 58 students in 16 teams with no comparison group](../claims/role-design-facilitates-higher-order-behavior-transitions.md) [~M]
 - [University students who created digital stories with generative-AI help rated their own collaborative problem-solving skills higher than students who created digital stories with traditional digital tools](../claims/gai-assisted-dst-improves-cps-skills.md) [~M]
-- [All AI-generated case drafts required expert correction, with a mean of 1.65 medical errors and 2.43 logical inconsistencies per case](../claims/genai-cbl-hallucination-audit.md) [+W] — attached 2026-12-17 from Waseem J et al. (2026), which proposed "Human-in-the-loop expert verification is required when GenAI generates clinical teaching cases".
+- [All AI-generated case drafts required expert correction, with a mean of 1.65 medical errors and 2.43 logical inconsistencies per case](../claims/genai-cbl-hallucination-audit.md) [+W] — attached 2026-12-17 from Su P et al. (2026), which proposed "Human-in-the-loop expert verification is required when GenAI generates clinical teaching cases".
+- [Biased or opaque AI systems can disadvantage students with disabilities when teachers cannot examine or adjust their recommendations, a literature review argues](../claims/biased-opaque-ai-can-disadvantage-students-with-disabilities.md) [+W] — attached 2026-12-23 from Marcelo Máximo Purificação et al. (2026), which proposed "Use AI to inform, not replace, teachers' decisions in inclusive classrooms".
+- [GPT-4 makes score calculation errors when grading exam answers, most often on a dosage calculation item with many half-mark steps](../claims/gpt-4-score-calculation-errors-highest-on-dosage-item.md) [+W] — attached 2026-12-23 from Wuan Shuen Yap et al. (2025), which proposed "Use GPT-4 grading in parallel with human graders, not in place of them".
 
 ## Related Patterns
 - [AI Tutoring](../patterns/ai-tutoring.md): the AI is the main source of instruction in a dialogue; here the AI is a bounded contributor and the human holds criteria and the final decision.

@@ -67,3 +67,4 @@ Authors' inferential summary across both academic years of the quasi-experiment,
 ## Related Claims
 - [No significant difference in number of basic or pneumatic otoscopic exams performed by medical students based on training method (task trainer, video, or peer practice)](otoscopy-training-method-no-difference-exam-counts.md) — related
 - [Free riders earned significantly lower grades than students in the active constructive and social interactive trajectories, whose achievement levels were statistically indistinguishable.](free-riders-lower-grades-two-active-trajectories-equal.md) — related
+- [Team-based learning students in a large class reported higher motivation than lecture students only when their initial motivation was below a threshold](team-based-learning-motivation-advantage-only-low-pretest-students-large-class.md) — related

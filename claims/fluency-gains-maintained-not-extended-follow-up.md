@@ -59,3 +59,4 @@ Follow-up assessment conducted 5 months after the 12-week intervention ended. Th
 - [Cognitive achievement gains were maintained at one-month follow-up, with no significant difference between post-test and follow-up scores](qr-cooperative-learning-retention-one-month.md) — related
 - [Both groups maintain proficiency at a retention session 7–14 days after training without refresher instruction](retention-maintained-seven-to-fourteen-days-endoscopy.md) — related
 - [A calculation strategy intervention improved calculation fluency on multi-digit, derived-fact problems in children with comorbid fluency problems](calculation-intervention-improves-calculation-fluency-comorbid.md) — related
+- [One year after a three-month one-to-one numeracy programme, at-risk Swedish pupils no longer calculate or solve problems significantly better than pupils taught as usual](numeracy-tutoring-calculation-problem-solving-advantage-fades-one-year.md) — related

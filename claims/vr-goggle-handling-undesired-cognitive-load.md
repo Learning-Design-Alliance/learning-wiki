@@ -49,3 +49,4 @@ Authors' interpretation in the discussion, not a separately tested result: they 
 - [Extraneous load showed low internal consistency (α = 0.283), limiting its interpretability in this VR anatomy context](incarne-extraneous-load-poor-reliability.md) — related
 - [The authors attribute the absent additive effect to possible cognitive overload of novice learners exposed to multiple complex modalities simultaneously](cognitive-overload-explanation-dual-modality.md) — a broader claim this one bears on
 - [Prior single-exposure IVR studies show mixed cognitive outcomes: affective gains without cognitive benefits (Parong & Mayer) and short-lived retention gains (Christopoulos)](ivr-single-exposure-mixed-cognitive-outcomes.md) — related
+- [Background scents during a VR vocabulary task show no significant effect on immediate German vocabulary scores compared with no scent](background-scent-vr-no-immediate-vocabulary-effect.md) — related

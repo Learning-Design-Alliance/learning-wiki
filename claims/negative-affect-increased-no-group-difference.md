@@ -69,3 +69,4 @@ The same ANOVA found no significant condition-by-time interaction (F(1, 132) = 0
 - [Physiological stress markers (SCL and nsSCR) increased significantly from baseline during VR emergency scenarios, peaking in the repetition phase](eda-stress-markers-elevated-vr-emergency-training.md) — related
 - [Students experience a higher sense of presence in immersive VR than in desktop VR when playing an educational conflict scenario (large effect)](immersive-vr-higher-sense-of-presence-than-desktop.md) — related
 - [Desktop VR participants had significantly more previous experience with their device than immersive VR participants](desktop-group-higher-previous-device-experience.md) — related
+- [Firefighters' self-reported positive affect rose from before to after VR training scenarios while negative affect stayed unchanged, in one group with no comparison group](firefighters-positive-affect-rose-during-vr-training.md) — reports the opposite

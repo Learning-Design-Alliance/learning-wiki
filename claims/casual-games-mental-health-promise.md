@@ -49,3 +49,4 @@ The review reports, citing Pine and colleagues [2020], a meta-analysis of 13 stu
 - Many students reported stress, anxiety and related wellbeing challenges while studying online, with over 50% of respondents naming stress or anxiety as key challenges — related
 - [Excessive smartphone use in childhood is linked to higher levels of perceived depression, anxiety, and stress and unregulated emotional states, while educational applications and games drive pupils' motivation and engagement.](screen-use-risks-and-benefits-childhood.md) — related
 - [Examiner variability (66.7% of studies) and student anxiety (41.2%) are the most frequently reported challenges of oral examinations](examiner-variability-top-challenge.md) — related
+- [A meta-analysis reviewed in the paper found that digital games alone had a negligible effect on mathematics anxiety](digital-games-alone-negligible-effect-math-anxiety-review.md) — related

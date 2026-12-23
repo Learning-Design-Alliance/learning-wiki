@@ -55,6 +55,7 @@ The article describes a concrete two-stage classroom recipe. In stage one, stude
 - [Photo elicitation assignment inviting students to photograph and reflect on their identities in STEM](photo-elicitation-stem-identity-assignment.md)
 - [Two-phase classroom session: individual exploration followed by collective competition](two-phase-individual-then-competition-session.md)
 - [Combine teacher-recorded photos and videos with peer discussion and reflective dialogue to enhance young children's metacognition](photo-video-sharing-discussion-metacognition-strategy.md)
+- [Photo-elicitation interviews to design outdoor play with young children](photo-elicitation-co-design-outdoor-play.md)
 
 ## Examples
 -

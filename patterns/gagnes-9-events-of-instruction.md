@@ -137,6 +137,7 @@ This pattern is scoped to a bounded lesson on a structured target. Open inquiry,
 - [Gagne's nine-step model of instructional design applied to teaching procedural skills](../designs/gagne-nine-events-procedural-skills-teaching.md)
 - [Gagné's nine events of instruction as a design framework for interactive educational videos](../designs/gagnes-nine-events-video-design-framework.md)
 - [Deliver a six-week clinical pedagogical module in phases structured by Gagné's Nine Events of Instruction with summative practical assessment](../strategies/gagne-nine-events-six-week-clinical-module-strategy.md)
+- [Gagné's instructional strategy: a sequenced nine-event framework aligning instruction with cognitive processes](../designs/gagne-nine-events-instructional-strategy.md)
 
 ## Key Sources
 - Gagne, R. M. (1985). *The conditions of learning* (4th ed.). Holt, Rinehart and Winston.

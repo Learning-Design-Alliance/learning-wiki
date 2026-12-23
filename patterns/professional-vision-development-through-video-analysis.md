@@ -14,7 +14,7 @@ grain_size: unit
 # Professional Vision Development through Video Analysis
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (13 for, 15 mixed, 2 against) · 16 studies (7 causal, 3 associational, 2 review, 2 design, 1 qualitative, 1 theoretical), `q1`–`q3` · 6 of 16 report an effect size · 30 claims rest on one study
+> **Evidence** · 31 claims (13 for, 16 mixed, 2 against) · 17 studies (8 causal, 3 associational, 2 review, 2 design, 1 qualitative, 1 theoretical), `q1`–`q3` · 6 of 17 report an effect size · 31 claims rest on one study
 
 ## Description and scope
 
@@ -108,12 +108,14 @@ The pattern is scoped to training what learners notice and how they interpret cl
 6. **Transfer** (own practice): [Video-Based Reflection](../elements/video-based-reflection.md). Learners analyze recordings of their own teaching, with stimulated recall, to apply the framework to their practice.
 
 ## Further evidence, not yet read against this model
+
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [Video-based professional development positively affects classroom interactions and assessment practices](../claims/vbpd-positive-effects-classroom-interactions.md) [+M]
 - [Experienced teachers can deduce student engagement profiles from visual observation, while beginning teachers struggle](../claims/experienced-teachers-deduce-engagement-profiles-visually.md) [+M]
 - [Expert teachers interpret complex classroom phenomena more accurately and fluidly than novices and postulants](../claims/expert-teachers-interpret-classroom-phenomena-better.md) [+M]
 - [An expert appraisal workshop of an early VER prototype by twenty international experts stressed the importance of annotation to connect rubric and video](../claims/expert-workshop-stressed-annotation-importance.md) [+W]
 - [Video cases increase the number of design patterns from the pattern language 'Teaching' that pre-service teachers mention in written advice.](../claims/video-cases-increase-pattern-language-teaching.md) [+M]
+- [The article argues that showing an expert's raw fixations is precise but may overload novices, while attention maps are lighter but may lose detail](../claims/raw-fixation-versus-attention-map-gaze-display-tradeoff.md) [~W] — attached 2026-12-23 from Martin Gartmeier et al. (2026), which proposed "Expert-gaze video, written reflection and AI feedback cycle for ward-round training".
 
 ## Related Patterns
 - [Cognitive Apprenticeship](cognitive-apprenticeship.md): moves from expert modelling to learner performance across any domain; this pattern is specific to training perception with video, and its end point is analysis of own recorded practice.

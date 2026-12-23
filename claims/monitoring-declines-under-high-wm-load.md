@@ -50,3 +50,4 @@ The review reports, citing Bryce et al. 2023, that a study which "experimentally
 - [Perceptual metacognitive efficiency declines with age in healthy adults aged 18–84, even when task performance is controlled](perceptual-metacognitive-efficiency-declines-with-age.md) — related
 - [Memory metacognitive efficiency shows a non-significant negative relationship with age](memory-metacognitive-efficiency-nonsignificant-age-decline.md) — related
 - [Metacognitive regulation of learning imposes additional cognitive load (metacognitive load) on top of the load of actual learning](metacognitive-load-additional-load.md) — related
+- [Errors on carrying additions under heavy memory load rise most in the highest math-anxious group, the review reports](math-anxiety-errors-rise-under-memory-load-carrying.md) — related

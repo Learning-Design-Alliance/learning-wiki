@@ -67,3 +67,4 @@ Same path model: "PEOU showed no direct effect on AT" (β = −0.009, p = 0.922)
 - [Perceived usefulness partially mediates the effect of perceived ease of use on behavioral intention to use m-learning apps](pu-partially-mediates-peou-bi.md) — related
 - [Perceived usefulness and perceived ease of use of GenAI tools significantly predict teachers' attitudes and behavioural intention](usefulness-ease-predict-attitude-intention-genai.md) — related
 - [Perceived ease of use positively influenced attitudes toward using the AVDS tool](peou-positive-impact-attitude-avds.md) — reports the opposite
+- [Students' game experience does not predict their attitude to financial planning after a one-day finance game](finance-game-attitude-financial-planning-limited-difference.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-23
 sources:
   - id: nguyen-phuong-bao-tran-2025
     resource: "https://doi.org/10.12688/f1000research.170296.1"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Multiple experiments found that background music with lyrics impaired reading comprehension and listening performance on high linguistic-load tasks. [→ Nguyen Phuong Bao Tran 2025](#nguyen-phuong-bao-tran-2025)
@@ -78,3 +79,4 @@ The review reports a Taiwanese university study as a moderator example: instrume
 - [Music type by text language interaction: same-language lyrics reduce reading comprehension accuracy more than different-language lyrics](same-language-lyrics-greater-reading-distraction.md) — a narrower finding that bears on this claim
 - [Average reading comprehension accuracy is lowest in the Mandarin music condition for both listening-habit groups](mandarin-lyrics-lowest-average-accuracy.md) — a narrower finding that bears on this claim
 - [Non-listeners show lower reading comprehension accuracy than listeners when music is present](non-listeners-more-disrupted-by-lyrical-music.md) — a narrower finding that bears on this claim
+- [Background music with lyrics lowers recall and reading comprehension relative to silence, with smaller and less consistent decrements for instrumental music, a mini-review reports](lyrical-music-recall-reading-costs-esports-review.md) — possibly the same claim (merge candidate)

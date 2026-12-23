@@ -96,3 +96,4 @@ Cluster RCT in Indonesian midwifery students (TBL = 62; LBL = 53) reported in th
 - [The literature on team-based learning in nursing and midwifery higher education is limited and inconclusive, with no significant negative student experiences identified](tbl-literature-limited-and-inconclusive-no-negative-experiences.md) — related
 - [TBL and lecture-based learning showed no significant difference in immediate post-class test scores (ITT1)](tbl-itt1-no-immediate-advantage.md) — related
 - [Team-based learning produced significantly higher test scores than lecture-based learning on a test taken one week after class (ITT2)](tbl-itt2-retention-advantage-over-lbl.md) — related
+- [Team-based learning students in a large class reported higher motivation than lecture students only when their initial motivation was below a threshold](team-based-learning-motivation-advantage-only-low-pretest-students-large-class.md) — related

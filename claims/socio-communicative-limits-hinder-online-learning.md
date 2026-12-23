@@ -9,7 +9,7 @@ generated:
   at: 2026-12-22
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-12-22
+source_checked: 2026-12-23
 sources:
   - id: romero-2025
     resource: "https://doi.org/10.55214/25768484.v9i4.6605"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r?` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Difficulties associated with the lack of social interaction and emotional support in digital environments are highlighted as a barrier to online learning. [→ Romero 2025](#romero-2025)

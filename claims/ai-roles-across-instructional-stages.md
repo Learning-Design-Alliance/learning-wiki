@@ -53,3 +53,4 @@ Phenomenological qualitative phase: thematic analysis of semi-structured Zoom in
 - [Medical games are used mainly as complementary devices reinforcing traditional teaching rather than replacing it](games-complementary-not-replacement.md) — related
 - [Visualization functions as a planning and implementation tool, not only for assessing program output](visualization-planning-and-implementation-tool.md) — related
 - [Teacher guidance strengthened confidence mainly for structured GenAI-supported design tasks but did not remove uncertainty in unpredictable teaching situations](guided-confidence-task-specific.md) — related
+- [Early childhood education students who planned mathematics learning situations with AI tools and prompt instruction scored slightly higher than classes planning without AI](ai-supported-lesson-planning-slightly-higher-performance-preservice-early-childhood.md) — related

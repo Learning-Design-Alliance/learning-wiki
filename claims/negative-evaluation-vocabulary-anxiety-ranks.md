@@ -56,3 +56,4 @@ Same Shiraz questionnaire survey (n=154); Table 1 reports fear of being negative
 - [The authors claim that making teachers' own mistakes, struggles, and fears central to the curriculum lessens students' fear of making mistakes in a new endeavor](teacher-self-disclosure-normalizes-mistakes.md) — related
 - EFL learners rank speaking as the skill most urgently needing improvement, with pragmatic routines the top speaking sub-skill — related
 - [Before the flipped classes, students reported specific learning pain points including fear of public speaking, unfamiliarity with the method, and PPT-making difficulty](dt-flipped-pre-survey-pain-points.md) — related
+- [Self-rated English speaking anxiety and fear of mistakes fell over 12 weeks among undergraduates practising with a chatbot, with no comparison group figures reported](speaking-anxiety-ratings-fall-over-twelve-weeks-of-chatbot-practice-no-comparison-reported.md) — related

@@ -94,3 +94,4 @@ Eta Square computed from the t value for differences between means; the reported
 - Spanish B1 learners taught equivocal words through joke-telling retained more vocabulary on a two-week delayed post-test than learners taught the same items conventionally — related
 - [Cooperation between English instructors and subject-matter instructors in co-teaching supports ESP project work](team-teaching-esp-project-work-qassim.md) — related
 - [The DCI model produced a statistically significant between-group difference in ESP post-test scores over conventional instruction, with a very large effect size (Cohen's d = -1.933)](dci-model-improves-esp-posttest-scores.md) — related
+- [A vocational secondary class taught English vocabulary through Community of Inquiry based blended learning scored higher on the post-test than a class taught face to face](coi-blended-learning-higher-vocabulary-scores-vocational-efl.md) — related

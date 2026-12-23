@@ -49,7 +49,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 2 theoretical `r3`, 1 review `r2`, 1 qualitative `r1` · `q1`–`q2`
-> **Currency** · newest study 2026 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · 3 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 
@@ -320,3 +320,4 @@ The trial itself (Bastani et al. 2025, PNAS) tested students in the closing, clo
 - [RL-timed GenAI access yields higher objective post-test scores than unrestricted access in higher education students](rl-timed-genai-access-beats-always-allow-posttest.md) — related
 - [Adaptive LLM-guided problem sequencing improves unassisted final exam performance by 0.156 SD relative to a fixed easy-to-hard sequence](adaptive-problem-sequencing-exam-gain-0-15sd.md) — related
 - [GenAI assistance can create a performance paradox: it helps students perform better while supported, but removing the support significantly lowers their performance](genai-performance-paradox-removing-support-lowers-performance.md) — possibly the same claim (merge candidate)
+- [A review of AI chatbots in higher education reports positive effects on learning outcomes that vary across contexts and subjects](chatbot-higher-education-learning-gains-review-inconsistent.md) — reports the opposite

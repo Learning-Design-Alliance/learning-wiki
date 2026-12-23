@@ -59,3 +59,4 @@ The author's commentary synthesis of the Special Issue studies, which combined s
 - [Eye tracking methodology can provide useful insights into the amount of attention given to targeted structures in focus on form activities.](eye-tracking-useful-for-focus-on-form-attention.md) — a narrower finding that bears on this claim
 - Eye-tracking offers opportunities for geometry education, including insights into the sensory/cognitive dichotomy and real-time supportive feedback based on eye movement data — related
 - [Mobile eye-tracking has overtaken fixed eye-tracking in professional-vision research, trading lower sampling rates for classroom ecological validity](mobile-overtakes-fixed-et-pv.md) — a narrower finding that bears on this claim
+- [Eye-tracking findings from one medical task or context should be generalised to others only with caution](gaze-data-task-specific-not-sole-basis-for-judgement.md) — related

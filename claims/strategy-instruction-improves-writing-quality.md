@@ -138,3 +138,4 @@ Open questions for future evidence entries include the durability of effects aft
 - [Students welcomed the professional writers’ specialist expertise, encouragement and help with idea generation in co-taught lessons](professional-writers-expertise-welcomed-students.md) — related
 - [The Self-Regulated Strategy Development model for teaching writing strategies yielded ES 0.84, exceeding the ES of 0.51 for other approaches to teaching writing strategies](srsd-writing-es-084-vs-other-strategies-051.md) — possibly the same claim (merge candidate)
 - [Meta-analyses identify effective writing and mathematics instructional practices with moderate effect sizes](writing-mathematics-effective-practices-effect-sizes.md) — a broader claim this one bears on
+- [Whether debating comes before or after SRSD writing lessons makes no significant difference to ninth graders' argumentative text quality](debate-before-or-after-srsd-no-difference-in-text-quality.md) — related

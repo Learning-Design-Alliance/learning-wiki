@@ -62,3 +62,5 @@ The review's narrative synthesis of game-based studies (Table 1 and Table 2) rep
 - [A 6-week nutrition board game intervention significantly increased grade-7 students' total nutrition knowledge scores](board-game-increased-nutrition-knowledge.md) — a narrower finding that bears on this claim
 - [Significant knowledge gains occurred in food-and-nutrients and food-pyramid dimensions but not in food safety and package](board-game-knowledge-dimension-gains-uneven.md) — a narrower finding that bears on this claim
 - [Game-based play is the most common modality of play-based learning, used in about 30% of reviewed studies](game-based-most-common-pbl-modality.md) — related
+- [Children playing a lunchtime nutrition game wasted less food and were rated less picky at lunch than children in a class with no game](lunchtime-alternate-reality-game-less-food-waste-picky-eating.md) — a narrower finding that bears on this claim
+- [Meal duration at school lunch shortened more in a class playing a nutrition game than in a class with no game, although both shortened](lunchtime-alternate-reality-game-shorter-meal-duration.md) — a narrower finding that bears on this claim

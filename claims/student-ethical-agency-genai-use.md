@@ -107,3 +107,4 @@ The review reports, citing Barus et al. (2025), that the policy and training vac
 - [AI use interacts with self-efficacy in a self-reinforcing dependency cycle, and produces AI guilt and AI entitlement reflecting normative tension around effort and authorship](ai-emotional-harms-self-efficacy-guilt.md) — related
 - [The authors hypothesize that artifact-level GenAI guidance will increase students' sense of agency and engagement with their own learning](artifact-level-guidance-student-agency-hypothesis.md) — related
 - [AI use raised ethical dilemmas about empathy and academic integrity while fostering metacognitive reflection through fact-checking](ai-ethics-dilemmas-metacognitive-fact-checking.md) — related
+- [Students in a socio-formative educational management course describe judging management decisions by their social and ethical consequences, not efficiency alone](management-students-describe-ethical-social-view-after-socio-formative-course.md) — related

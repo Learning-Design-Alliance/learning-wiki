@@ -51,3 +51,4 @@ Descriptive results from the 35-item usability questionnaire (test-retest 0.81) 
 - [Students rated the 2-day mCLEIMS course very highly, with global satisfaction of 4.93 on a 5-point scale and item scores from 4.79 to 4.96](mcleims-high-satisfaction-ratings.md) — related
 - [Students rated the virtual simulation system highly across learning effectiveness, usability, instructional value, and satisfaction (means above 4.2/5; Cronbach's α > 0.80)](vs-irrigation-questionnaire-high-acceptability.md) — related
 - [Participants rated the EBP course highly on materials, methods, relevance, clarity and applicability, with course duration rated lowest](ebp-course-high-satisfaction-ratings.md) — related
+- [Teachers rate the usability of a UDL-based design chatbot as moderate, highest for usefulness and lowest for reliability and security](udl-chatbot-usability-rated-moderate-highest-usefulness-lowest-reliability-security.md) — related

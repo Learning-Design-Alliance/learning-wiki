@@ -57,3 +57,4 @@ Quasi-experimental comparison of final closed-book physiology exam scores betwee
 - [Sandwich teaching did not significantly improve final exam scores compared with traditional lecture teaching](sandwich-teaching-no-significant-exam-gain.md) — related
 - [Most flipped-classroom students perceived improved knowledge acquisition and learning abilities after the physiology course](fc-student-perceived-gains-physiology.md) — related
 - [Flipped classroom shows increased short-term summative test scores compared to traditional classroom, but long-term effects are insignificant](flipped-classroom-short-term-score-gains-long-term-insignificant.md) — a broader claim this one bears on
+- [A medical student cohort taught pathology with a knowledge-graph flipped classroom scored slightly higher on the course exam than the previous lecture-taught cohort](knowledge-graph-flipped-pathology-slightly-higher-exam-scores.md) — related

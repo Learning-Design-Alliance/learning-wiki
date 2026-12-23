@@ -62,3 +62,4 @@ In Experiment 1, conditions did not differ in mean performance on any of the tes
 - [In Study 1, self-explanation alone did not improve critical reading comprehension relative to reading-only control](self-explanation-alone-no-comprehension-gain.md) — related
 - [The significant difference on the integrative achievement test does not by itself demonstrate better performance because task content differed between groups](integrative-test-difference-not-interpretable.md) — related
 - [Spontaneous typed self-explaining produced no learning advantage over a time-controlled read-only condition](no-learning-benefit-spontaneous-typed-self-explaining.md) — related
+- [A short self-paced rereading phase does not significantly improve 7th graders' text comprehension, with or without a prior control-raising task](control-value-intervention-no-rereading-gain-difference-grade-7.md) — related

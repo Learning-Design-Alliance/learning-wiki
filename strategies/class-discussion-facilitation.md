@@ -71,6 +71,7 @@ Discussion improves outcomes when it requires learners to generate explanations 
 - [Use a variety of talk formats — whole-class, small group, and pair work — strategically to encourage participation](varied-talk-formats-whole-class-small-group-pair.md)
 - [Seed discussions with simpler related questions when small groups are missing a critical idea](seeding-discussions-related-questions-strategy.md)
 - [Seed ideas during small-group time and promote inter-student discussion as dominant discourse](seeding-inter-student-discussion-strategy.md)
+- [Learning, Asking, Thinking, Debating, Acting class sequence](learning-asking-thinking-debating-acting-class-sequence.md)
 
 ## Patterns That Use This Strategy
 - [Discussion-Based Learning](../principles/collaborative-learning.md) — the parent pattern; facilitation is its operational core

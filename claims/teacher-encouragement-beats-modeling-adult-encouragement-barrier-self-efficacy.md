@@ -48,3 +48,4 @@ Randomized experiment with 161 fourth graders from three elementary schools assi
 - [Modeling games and conflict resolution skills alone was insufficient to increase children's confidence to overcome barriers to active recess play](modeling-games-alone-insufficient-recess-self-efficacy.md) — related
 - No significant treatment-by-gender interaction and no pretreatment gender differences in recess physical activity self-efficacy — related
 - No treatment outperformed modeling on adult encouragement barrier self-efficacy — related
+- [Boys with obesity report more enjoyment of passing games when their physical education teacher encourages them verbally than when the teacher stays silent](verbal-encouragement-passing-games-self-reported-enjoyment-obese-boys.md) — related

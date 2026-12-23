@@ -1,7 +1,7 @@
 ---
 type: claim
-title: VR-based training produces better decision-making outcomes than traditional scenario training in high-stress occupations
-description: VR-based training produces better decision-making outcomes than traditional scenario training in high-stress occupations
+title: "People trained in VR for high-stress occupations did better on decision-making measures than those given traditional scenario training"
+description: "People trained in VR for high-stress occupations did better on decision-making measures than those given traditional scenario training"
 id: vr-training-outperforms-scenario-training-decision-skills
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-23
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-23
 sources:
   - id: sich-2026
     resource: "https://doi.org/10.46502/issn.1856-7576/2026.20.02.15"
@@ -20,11 +21,11 @@ sources:
     rigour: "?"
 ---
 
-# VR-based training produces better decision-making outcomes than traditional scenario training in high-stress occupations
+# People trained in VR for high-stress occupations did better on decision-making measures than those given traditional scenario training
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q3`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Participants receiving VR training obtained better results in situational awareness, speed of situation analysis, decision accuracy, and emotional self-regulation than the traditional scenario training group, with statistically significant between-group differences. [→ Sich 2026](#sich-2026)
@@ -37,7 +38,7 @@ Sich, R., Reznik, O., Olytskyi, O., Biliavets, A., & Horpynych, P. (2026). Entor
 
 `q3 · i?` · `causal · r?`
 
-Controlled training study with 300 participants divided into an experimental VR-training group and a control traditional-scenario group; the article reports "diferencias estadísticamente significativas entre los grupos" with better VR-group outcomes across four measures. No effect sizes are printed for the group differences.
+Controlled training study with 300 participants divided into an experimental VR-training group and a control traditional-scenario group; the article reports "diferencias estadísticamente significativas entre los grupos" with better VR-group outcomes across four measures. The English abstract lists only the first three measures as group differences and gives emotional self-regulation as a predictor of outcomes. No effect sizes are printed for the group differences.
 
 > "El análisis de los resultados mostró diferencias estadísticamente significativas entre los grupos. Los participantes que recibieron entrenamiento en un entorno de RV obtuvieron mejores resultados en cuanto a conciencia situacional, velocidad de análisis de situaciones, precisión en la toma de decisiones y autorregulación emocional."
 

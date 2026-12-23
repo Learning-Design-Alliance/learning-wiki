@@ -50,3 +50,4 @@ The article's framing argument states that changed circumstances "require new an
 - [Students want curriculum connected to real life, careers, and life skills, and report that the majority of the high school curriculum lacks real-world application](students-want-curricular-relevance-and-life-skills.md) — related
 - Hospital administrators depend on digital technology in their day-to-day work, with self-reported reliance ranging from 50% to full dependency — a narrower finding that bears on this claim
 - [Real-life complex tasks carry high intrinsic cognitive load, requiring new load-management methods](real-life-tasks-high-intrinsic-load-need-management.md) — related
+- [Among future educational managers, group work with international colleagues went with a larger change in intercultural competence than in digital or strategic competence](international-group-work-larger-change-intercultural-competence-managers.md) — a narrower finding that bears on this claim

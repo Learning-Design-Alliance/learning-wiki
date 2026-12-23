@@ -65,3 +65,4 @@ Authors' observational reflection from a single cohort of two high-school studen
 - [Debugging code was the most common use of genAI among student groups, but its efficiency meant students skipped learning to identify errors themselves](genai-debugging-most-common-use-efficiency-tradeoff.md) — related
 - Pilot course observations are consistent with the three-phase inoculation cycle — related
 - [Humans have a tendency to accept AI explanations with a less critical view](humans-accept-explanations-less-critically.md) — reports the opposite
+- [Nursing students said that finding errors in AI-generated scripts made them question and verify AI information, though overruling the AI could feel hard](nursing-students-verifying-ai-generated-scripts-prompts-questioning.md) — related

@@ -54,3 +54,4 @@ Descriptive baseline data collected before the internship began, in both trial g
 - [Academic achievement correlated inversely with depression, anxiety, stress, and hyperarousal, most strongly with stress (r = −0.632)](inverse-correlation-mental-health-gpa-wartime-students.md) — related
 - [GAD-7 and PSS declined significantly over time in both groups, but treatment-by-time interactions were not significant](gad7-pss-time-decline-no-group-interaction.md) — related
 - [Higher stress is associated with lower academic progress among operating room students](stress-associated-lower-academic-progress-or-students.md) — related
+- [Lower depression scores after a student stress management programme than in the comparison group are hard to attribute to the programme because the groups differed at the start](stress-program-depression-difference-baseline-imbalance.md) — related

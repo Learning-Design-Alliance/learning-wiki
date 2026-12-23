@@ -74,3 +74,4 @@ The review reports the 3-year longitudinal comparison of PRiSE participants agai
 - Three years after participating, PRiSE students report lasting beneficial experiences they draw upon in subsequent education — a narrower finding that bears on this claim
 - [PRiSE students undertake physics and STEM degrees at significantly higher rates than national statistics for A-Level physics students](prise-physics-stem-degree-destinations.md) — a narrower finding that bears on this claim
 - [After 6-month PRiSE projects, students' confidence in relevant scientific topics and methods substantially and statistically significantly increases](prise-student-confidence-increases.md) — related
+- [Students randomly assigned to a multi-day hands-on STEM programme report higher STEM motivation than students in the regular curriculum, after it and three months later](multi-day-stem-program-between-group-motivation.md) — related

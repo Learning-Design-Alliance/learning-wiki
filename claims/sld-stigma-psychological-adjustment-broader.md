@@ -56,3 +56,4 @@ Systematic review of 12 stigma studies (936 participants; 52 correlation coeffic
 - [Greater SLD stigma is generally associated with less optimal psychological adjustment, though most outcomes could not be meta-analyzed](sld-stigma-psychological-adjustment-heterogeneous.md) — possibly the same claim (merge candidate)
 - Post-graduate students moved from searching for coping and adaptation strategies to considering e-learning a new opportunity for the quality of educational life — related
 - [Better coping is associated with less perceived depression consequences of dyslexia, but not with perceived anxiety or academic consequences](coping-reduces-perceived-depression-consequences-only.md) — related
+- [Students with higher self-esteem and self-efficacy report lower test anxiety](self-esteem-self-efficacy-inverse-test-anxiety-meta.md) — related

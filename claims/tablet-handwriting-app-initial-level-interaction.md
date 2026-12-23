@@ -57,3 +57,4 @@ Between-groups quasi-experiment with 233 kindergarteners in 22 classes (tablet g
 - Change in communication skills over time differed by cohort depending on the specific Interview Rating Scale item (three-way interaction) — related
 - [When an app level became too challenging, kindergarten children abandoned the app or used trial and error to advance, with weaker children doing so more often](overly-challenging-apps-trigger-abandonment-or-trial-and-error.md) — related
 - [The intervention's change over time was significantly moderated by students' baseline knowledge scores, with weaker baseline dependence than in the control group](baseline-score-moderation-knowledge-change.md) — related
+- [Portuguese preschoolers in a six-week cursive letter programme gained more cursive letter knowledge than children in their usual kindergarten routine](cursive-letter-programme-preschool-letter-knowledge-gains.md) — related

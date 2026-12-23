@@ -64,3 +64,4 @@ Covariate results from Model 2 of the hierarchical regression (n = 1,552 belongi
 - Gender significantly predicts academic performance: boys score higher on cognitive aptitudes, girls higher on emotional aptitudes and GPA at all three timepoints, and gender explains 8.85% of T3 GPA variance — related
 - [At both timepoints boys reported higher well-being but obtained lower grades than girls](gender-gaps-wellbeing-grades.md) — related
 - [A brief belonging reappraisal intervention raises sixth-grade GPAs and reduces failing grades during the middle school transition](belonging-reappraisal-improves-gpa-middle-school.md) — related
+- [Perceived teacher support is more strongly associated with expectancy and subject value for girls than for boys in middle school](teacher-support-motivation-association-stronger-girls-middle-school.md) — related

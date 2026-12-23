@@ -47,3 +47,4 @@ One-way ANOVA on pretest reading comprehension of the 90 screened participants b
 - [Pop music with lyrics lowers reading comprehension accuracy compared to no music](lyrics-music-lowers-reading-comprehension.md) — related
 - [Average reading comprehension accuracy is lowest in the Mandarin music condition for both listening-habit groups](mandarin-lyrics-lowest-average-accuracy.md) — related
 - [Non-listeners show lower reading comprehension accuracy than listeners when music is present](non-listeners-more-disrupted-by-lyrical-music.md) — related
+- [Background music with lyrics lowers recall and reading comprehension relative to silence, with smaller and less consistent decrements for instrumental music, a mini-review reports](lyrical-music-recall-reading-costs-esports-review.md) — related

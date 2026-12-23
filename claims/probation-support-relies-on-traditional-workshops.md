@@ -60,3 +60,4 @@ From the provider strategy analysis: partners' professional development consiste
 - [Providing books and a single workshop without ongoing coaching did not improve prekindergarten classroom quality](minimal-books-workshop-intervention-insufficient.md) — related
 - [Caregivers trained via workshops and coaching acquire language facilitation strategies and maintain most of them at follow-up](caregivers-acquire-maintain-strategies.md) — related
 - [Short-duration training with casually employed, minimally prepared trainers could not equip teachers: TQI-SEP's 6-day trainer and 21-day teacher training](tqi-sep-short-training-inadequate.md) — a narrower finding that bears on this claim
+- [School clubs and projects led by coached teachers were rated higher after a professional development course, while projects in conventionally trained schools changed little](coached-cpd-school-non-formal-project-quality-vs-conventional.md) — related

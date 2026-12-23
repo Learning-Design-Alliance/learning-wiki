@@ -96,3 +96,4 @@ Evaluation 1, an online between-subject user study with four conditions (reading
 - [Ruffle&Riley users rated their perceived pre- and post-activity knowledge significantly higher than reading participants](rr-higher-perceived-knowledge-than-reading.md) — related
 - [Ruffle&Riley was rated significantly more helpful for understanding, remembering, and support, and more enjoyable and coherent, than the QA chatbot conditions](rr-higher-learning-experience-ratings-than-qa-chatbots.md) — related
 - [Students learning with LLM-personalized content scored higher on a post-session knowledge assessment than students using standardized materials](page-personalized-content-knowledge-assessment-gain.md) — related
+- [Chatting with an English chatbot as homework gives no detectable advantage on a standardized reading test](chatbot-homework-no-detectable-toeic-reading-advantage.md) — related

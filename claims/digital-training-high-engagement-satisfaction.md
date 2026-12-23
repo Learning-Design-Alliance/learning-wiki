@@ -74,3 +74,5 @@ Descriptive posttraining evaluation survey in the enhanced arm only. "Most parti
 - [Engagement with interactive H5P online activities was low relative to formative MCQs, with 30% completion of case study activities and 65% of weekly MCQs in 22/23](h5p-online-engagement-lower-than-mcqs.md) — related
 - [Community health workers reported high satisfaction with tablet-based training, with battery life and video pausing the main technical issues](chw-satisfaction-tablet-training-technical-issues.md) — related
 - [Lay health workers reported improved clinical skills — patient-provider relationships, patient education, follow-up — plus increased confidence and satisfaction with their work](lhw-reported-clinical-skill-gains-confidence.md) — related
+- [Lay health workers in Malawi expect self-paced tablet lessons to help them learn because they can review and repeat difficult parts](lay-health-workers-value-self-paced-tablet-training-malawi.md) — related
+- [Lay health workers in Malawi want face-to-face sessions alongside tablet lessons for questions, practice and feedback](lay-health-workers-want-face-to-face-practice-feedback-malawi.md) — related

@@ -155,3 +155,4 @@ Observational and interview study of four after-school sites; educators reported
 - [Students' challenges with dynamic visualization (limited ICT skills, device access, technical problems) were largely transitional and diminished with practice](dynamic-visualization-challenges-transitional-with-practice.md) — related
 - Participants identified limited game features and technical constraints as weaknesses of the GBL module. — related
 - [Qualitative responses attribute unchanged or decreased perceived safety to structural learning barriers (time constraints, material navigation, lack of feedback) and individual factors (prior knowledge, cognitive load)](qualitative-barriers-perceived-safety.md) — related
+- [Browser and firewall problems were a main barrier to taking part in an online co-design process that required one specific browser](browser-firewall-barriers-online-codesign-participation.md) — related

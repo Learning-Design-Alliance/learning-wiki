@@ -89,3 +89,5 @@ Mini-CEX rated independently by three faculty raters (mean Cohen's κ = 0.74) fo
 - [AI-assisted platform training was followed by a substantial pre-to-post diagnostic score gain in the experimental resident group (P = 0.002, Cohen’s d=-1.44)](ai-platform-breast-ultrasound-experimental-gain.md) — related
 - [Two further trials' skill outcomes, which could not be pooled, both favoured AI assistance](unpooled-skill-outcomes-favour-ai.md) — related
 - [Students' self-ratings rose significantly on six of seven generic competency dimensions after a term using VR, with no comparison group (r = 0.35–0.45)](vr-gains-six-of-seven-generic-competencies.md) — related
+- [Interns taught with small-group problem-based learning and mini-CEX feedback score higher on a urology theory test after two weeks than interns taught with lectures and rounds](pbl-mini-cex-urology-interns-higher-theory-score.md) — related
+- [Interns taught with problem-based learning and mini-CEX feedback rate their own self-learning, literature searching and teamwork higher than interns taught with lectures and rounds](pbl-mini-cex-urology-interns-self-rated-learning-skills.md) — related

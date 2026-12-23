@@ -88,3 +88,4 @@ Same questionnaire: no significant group difference on self-active study (P = .2
 - [Students rated learning motivation, understanding, interaction, and clinical skills significantly higher in the PBL–CBL group than in the traditional group](pbl-cbl-higher-survey-ratings-than-lecture.md) — related
 - Teachers express support for improved PBL, with over 83.3% reporting improved clinical teaching quality and student autonomous learning — related
 - [PBL-CBL-RISE interns outperformed controls across all five comprehensive competency dimensions, with teamwork improvement the most modest](pbl-cbl-rise-five-competency-dimensions.md) — related
+- [Self-rated critical thinking, self-confidence, problem solving and willingness to serve older adults rose within a flipped, case-based gerontology cohort but not significantly within a lecture cohort](self-rated-caregiving-competence-rose-within-flipped-case-group.md) — related

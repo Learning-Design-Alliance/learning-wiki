@@ -1,0 +1,9 @@
+---
+type: revisions
+page: ../claims/preschoolers-asd-self-monitoring-accuracy-hand-counter.md
+---
+
+# Revision history: [claims/preschoolers-asd-self-monitoring-accuracy-hand-counter](../claims/preschoolers-asd-self-monitoring-accuracy-hand-counter.md)
+
+### 2026-12-23 · ingest · process:wiki-ingest
+Ingested from oa-w4410207189 (Using Self-Management to Teach Social Interactions to Preschoolers with Autism Spectrum Disorder During Recess in School Settings) via eval_harness.py + ingest_extractions.py

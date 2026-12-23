@@ -79,3 +79,5 @@ Table 1 of the cluster-randomized trial reports baseline prerequisite (Human Ana
 - [Experimental-group students scored significantly higher than controls on the first (midterm) exam](srl-lms-higher-midterm-exam-score.md) — related
 - [No significant difference between groups on the second (final) exam, with the control group's median higher](srl-lms-no-final-exam-difference.md) — related
 - [Experimental-group students outperformed control-group students on midterm exam determinant tasks, with a small effect size (means 3.14 vs 2.5 out of 7, r = 0.16)](determinant-gbl-medium-term-midterm-advantage.md) — related
+- [A medical student cohort taught pathology with a knowledge-graph flipped classroom scored slightly higher on the course exam than the previous lecture-taught cohort](knowledge-graph-flipped-pathology-slightly-higher-exam-scores.md) — related
+- [Pre-service teachers' scores on a smartphone inquiry project correlated moderately with their exam scores in the same physiology course](smartphone-inquiry-project-scores-correlate-with-exam-scores.md) — related

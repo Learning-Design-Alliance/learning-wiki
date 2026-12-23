@@ -9,7 +9,7 @@ generated:
   at: 2026-10-18
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-04
+source_checked: 2026-12-23
 sources:
   - id: stefan-a-schreder-2025
     resource: "https://doi.org/10.1007/s11251-025-09716-9"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r3` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-04 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` High-tech VAD equipment led some participants to feel stressed, under pressure, and inhibited from showing natural behaviour; fear of being exposed with recorded mistakes applied to both VAD types. [→ Stefan A. Schreder 2025](#stefan-a-schreder-2025)
@@ -129,3 +129,4 @@ Participant quotation (FG 10, P 4) illustrating the emotional risk common to bot
 - [Some students found the greater freedom and reduced teacher direction unhelpful, preferring structure, planning time or their own judgement](some-students-found-greater-writing-freedom-unhelpful.md) — related
 - [In limited-resource clinical settings, psychological safety in simulation functions as a necessary compensatory mechanism for hierarchies and risk that inhibit learner action](psychological-safety-compensatory-mechanism-simulation.md) — reports the opposite
 - [Students in the AI–VR+peer configuration more frequently described collaborative sense-making, normalization of uncertainty, and reduced emotional threat in qualitative reflections](peer-config-reflections-collaborative-sensemaking.md) — related
+- [Errors by an AI tutor make some eighth graders anxious and unsure whether the mistake is theirs or the tool's](ai-tutor-errors-student-anxiety-algebra-interviews.md) — related

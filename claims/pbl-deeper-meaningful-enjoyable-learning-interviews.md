@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-23
 sources:
   - id: kaeedi-2023
     resource: "https://doi.org/10.53761/1.20.5.07"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Thematic analysis of the interviews showed that PBL led to deeper and more meaningful learning. [→ Kaeedi 2023](#kaeedi-2023)
@@ -53,3 +54,4 @@ Semi-structured interviews gathered to gain deeper insight into the quantitative
 - [Interview themes indicated PBL increased students' thesis-project skills, enhanced their autonomy and independence, and promoted their dignity and status](pbl-thesis-skills-autonomy-dignity-interviews.md) — related
 - [Instructors perceive that experiential learning cultivates enjoyment, satisfaction, and self-confidence through peer and community engagement (beauty)](instructors-enjoyment-peer-community-engagement.md) — related
 - [EFL students perceive PBL as enhancing engagement through four themes: interest and enjoyment, focused concentration and effort, cognitive strategy use, and proactive contribution](pbl-four-qualitative-engagement-themes.md) — related
+- [Interviewed graduate nursing students attribute gains in active learning and thinking to group tasks, discussion and evidence-based case work in an ARCS-designed course](nursing-students-credit-arcs-course-participation-and-case-tasks.md) — related

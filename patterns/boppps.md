@@ -14,7 +14,7 @@ grain_size: lesson
 # BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 34 claims (25 for, 7 mixed, 2 against) · 18 studies (14 causal, 3 quant-synthesis, 1 qualitative), `q2`–`q3` · 9 of 18 report an effect size · 34 claims rest on one study
+> **Evidence** · 35 claims (25 for, 8 mixed, 2 against) · 19 studies (15 causal, 3 quant-synthesis, 1 qualitative), `q2`–`q3` · 10 of 19 report an effect size · 35 claims rest on one study
 
 ## Description and scope
 
@@ -111,6 +111,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [BOPPPS-based blended teaching yields higher total semester performance than conventional lecture-based teaching in undergraduate nursing students](../claims/boppps-blended-higher-semester-performance.md) [+W] — attached 2026-12-23 from Yehua Dai et al. (2026), which proposed "BOPPPS six-phase lesson structure for active, student-centered instruction"; tests this page's relationship.
 - [BOPPPS-based blended teaching yields higher academic self-efficacy than conventional lecture-based teaching, in both learning-ability and learning-behavior domains](../claims/boppps-blended-higher-academic-self-efficacy.md) [+W] — attached 2026-12-23 from Yehua Dai et al. (2026), which proposed "BOPPPS six-phase lesson structure for active, student-centered instruction"; tests this page's relationship.
 - [BOPPPS-based blended teaching yields higher learning engagement than conventional lecture-based teaching across vigor, dedication, and concentration](../claims/boppps-blended-higher-learning-engagement.md) [+W] — attached 2026-12-23 from Yehua Dai et al. (2026), which proposed "BOPPPS six-phase lesson structure for active, student-centered instruction"; tests this page's relationship.
+- [Nursing interns taught with BOPPPS ward rounds and empathy mapping reported higher empathy and communication skills than interns in routine ward rounds](../claims/boppps-empathy-mapping-ward-rounds-self-reported-empathy-communication.md) [~W] — attached 2026-12-23 from Linyan He et al. (2026), which proposed "BOPPPS teaching ward round with bedside empathy mapping".
 
 ## Related Patterns
 - [Gagné's 9 Events of Instruction](gagnes-9-events-of-instruction.md): a longer event list for a lesson; BOPPPS has six phases and places the pre-assessment and post-assessment at fixed points.

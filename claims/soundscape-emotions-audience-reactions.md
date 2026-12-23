@@ -68,3 +68,4 @@ Authors' experiential report (type e) on audience reactions to the 20 solar-mass
 - [Musical culture shapes whether an educational sonification feels relatable and understandable to its audience](musical-culture-shapes-sonification-relatability.md) — a broader claim this one bears on
 - [Audiences perceived the original AUTSS sonifications as enjoyable and useful irrespective of their level of vision](autss-sonifications-enjoyable-useful-irrespective-of-vision.md) — related
 - Multi-parameter sonification of stellar evolution maps luminosity to frequency and temperature to vibrato rate, with vibrato proving efficient for discrimination — related
+- [Workshop experts reported that uneven music literacy among students makes sonification activities harder to run and potentially discriminatory](uneven-music-literacy-challenges-sonification-activities.md) — related

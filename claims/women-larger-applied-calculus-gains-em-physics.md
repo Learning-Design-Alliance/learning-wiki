@@ -52,3 +52,4 @@ Repeated survey analysis of matched General Physics II students earning an A (12
 - [Women's calculus self-efficacy significantly decreases over the semester while men's shows little change](women-calculus-self-efficacy-decrease.md) — related
 - [Female students report significantly lower physics self-efficacy and interest than male students at the start and end of introductory physics, with gaps widening over the semester](gender-gaps-self-efficacy-interest-widen-intro-physics.md) — related
 - [The survey instrument separates into three distinct scales: pure calculus, applied calculus, and calculus self-efficacy](three-scales-calculus-survey-validation.md) — related
+- [With generative AI in active learning, writing gains were larger among women than men, while under textbook instruction only men gained significantly](genai-active-learning-writing-gains-by-gender-pakistan.md) — related

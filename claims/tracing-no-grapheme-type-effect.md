@@ -46,3 +46,4 @@ Null result from the same app-log repeated measures ANOVAs on median tracing tim
 
 ## Related Claims
 - [Inconsistent graphemes and English-specific phonemes were more challenging: spelling was less accurate for inconsistent graphemes and letter search was slower for them and for English-specific ones](grapheme-type-difficulty-app-logs.md) — related
+- [Virtual search practice shows no group-specific gain on a standard computerised letter-search test](vr-search-practice-no-gain-on-computerised-visual-search.md) — related

@@ -45,3 +45,4 @@ Bonferroni-adjusted pairwise comparison from the mixed ANOVA's significant simpl
 ## Related Claims
 - [Fidelity and level of immersion interacted, as did fidelity and avatar, in determining object placement error](fidelity-immersion-avatar-interactions-placement-error.md) — a broader claim this one bears on
 - [HMD learning produced statistically significant higher object placement accuracy than desktop learning in the high detail virtual environment](hmd-beats-desktop-high-detail-object-location-memory.md) — related
+- [A motionless avatar standing at the front of a virtual classroom lengthens response time on one visual memory task but not on another](static-avatar-observer-virtual-classroom-slows-visual-memory-task.md) — related

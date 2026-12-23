@@ -59,3 +59,4 @@ NASA TLX self-assessments collected between tasks in the randomized controlled s
 - [VR-trained groups reported significantly higher real-task workload than the real-only control group, with no significant difference between the two VR groups](vr-trained-groups-higher-real-task-workload.md) — reports the opposite
 - [AR telestration reduces subjective workload and stress during laparoscopic training (NASA-TLX)](ar-telestration-reduces-subjective-workload.md) — related
 - [Overall NASA-TLX workload index did not differ significantly between VR and lecture groups](vr-overall-nasa-tlx-workload-null.md) — reports the opposite
+- [Students rehearsing an oral assessment report a higher workload with a virtual teacher in VR than with a human teacher or alone](virtual-teacher-oral-rehearsal-higher-self-reported-workload-than-human.md) — related

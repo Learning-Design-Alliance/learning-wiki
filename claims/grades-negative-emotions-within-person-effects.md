@@ -94,3 +94,6 @@ Same RI-CLPM models: several paths did not reach significance. The article notes
 - [Effects of math achievement on subsequent emotions are mediated by perceived competence, as posited in control-value theory](achievement-effects-on-emotions-mediated-by-competence.md) — related
 - [Prior perceived control in math positively predicts subsequent enjoyment and negatively predicts subsequent anger and boredom, with no significant reverse effects](control-appraisals-predict-subsequent-math-emotions.md) — related
 - [Enjoyment, anger, and boredom show fully reciprocal relations with math achievement across three waves](math-emotions-achievement-reciprocal.md) — related
+- [Achievement emotions and academic achievement are reciprocally linked within individual students over time](emotion-achievement-links-reciprocal-within-person.md) — a broader claim this one bears on
+- [Anger during achievement activities is linked to low, not high, perceived control](learning-anger-negatively-related-to-perceived-control.md) — related
+- [Whether low math achievement leads to math anxiety or the reverse is unresolved, with longitudinal modelling favouring earlier low achievement](low-math-achievement-precedes-math-anxiety-longitudinal.md) — related

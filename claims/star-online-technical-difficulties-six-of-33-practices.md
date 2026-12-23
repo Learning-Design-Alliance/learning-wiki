@@ -52,3 +52,4 @@ Evaluation of the online training component in the interview and process-evaluat
 - [Simulation interventions showed positive usability and feasibility, with technical preparation needs sometimes causing non-completion](usability-feasibility-technical-issues.md) — related
 - [A non-negligible proportion of students experienced technical difficulties with online access to the virtual reality platform](technical-difficulties-online-vr-access.md) — related
 - [Legal and technical issues are described as the main challenges of developing and using virtual patients](vp-challenges-legal-technical.md) — related
+- [Browser and firewall problems were a main barrier to taking part in an online co-design process that required one specific browser](browser-firewall-barriers-online-codesign-participation.md) — related

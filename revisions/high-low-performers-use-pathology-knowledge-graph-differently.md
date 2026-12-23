@@ -1,0 +1,9 @@
+---
+type: revisions
+page: ../claims/high-low-performers-use-pathology-knowledge-graph-differently.md
+---
+
+# Revision history: [claims/high-low-performers-use-pathology-knowledge-graph-differently](../claims/high-low-performers-use-pathology-knowledge-graph-differently.md)
+
+### 2026-12-23 · ingest · process:wiki-ingest
+Ingested from oa-w4411903621 (Research on the construction and application of pathology knowledge graph) via eval_harness.py + ingest_extractions.py

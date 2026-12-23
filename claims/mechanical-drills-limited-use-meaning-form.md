@@ -9,7 +9,7 @@ generated:
   at: 2026-09-28
 evidence_strength: weak
 newest_evidence: 2010
-source_checked: 2026-12-05
+source_checked: 2026-12-23
 sources:
   - id: robert-dekeyser-2010
     resource: "https://doi.org/10.6018/ijes/2010/1/114021"
@@ -25,10 +25,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
-> **Currency** · newest study 2010 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2010 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Audiolingual-style mechanical drills are of limited use because they do not engage learners in the target behavior of conceptualizing a meaning and expressing it through linguistic means. [→ Robert DeKeyser 2010](#robert-dekeyser-2010)
+`q1 i?` Audiolingual-style mechanical drills are of limited use because they do not teach learners to engage in the target behavior of conceptualizing a meaning and expressing it through linguistic means. [→ Robert DeKeyser 2010](#robert-dekeyser-2010)
 
 ## Evidence
 
@@ -38,9 +38,9 @@ Robert DeKeyser. (2010). Practice for Second Language Learning: Don't Throw out 
 
 `q1 · i?` · `theoretical · r2`
 
-Theoretical argument reviewing prior critiques (e.g. DeKeyser 1998; Krashen). The article argues repetitive drills fail because they do not teach "the target behavior of conceptualizing a meaning and expressing it through linguistic means".
+Theoretical argument reviewing prior critiques (e.g. DeKeyser 1998; Krashen). The article says it has often been argued that such drills are of limited use because they do not teach students to engage in "the target behavior of conceptualizing a meaning and expressing it through linguistic means".
 
-> "It has been argued many times that such drills are of limited use because they do not teach the student s to engage in the target behavior of conceptualizing a meaning and expressing it through linguistic means, let alone doing so in creative ways"
+> "It has been argued many times that such drills are of limited use because they do not teach the students to engage in the target behavior of conceptualizing a meaning and expressing it through linguistic means, let alone doing so in creative ways"
 
 ## Discussion
 

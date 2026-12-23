@@ -70,6 +70,7 @@ The review recommends that Arab universities integrate AI tools into EL2 instruc
 - [Structure assignments in which students obtain an AI explanation and then critically dissect it in class](dissect-ai-explanations-strategy.md)
 - [Integrate GAI tools like ChatGPT with technical support, pedagogical balance, and instructor guidance](strategy-gai-classroom-integration-support-balance.md)
 - [Position AI in teacher training as an auxiliary scaffold with explicit cultivation of critical audit ability](ai-auxiliary-scaffold-critical-audit-strategy.md)
+- [Teach prompt literacy and critical reflection for academic writing with chatbots](teach-prompt-literacy-and-critical-reflection-with-clear-ai-rules-for-academic-writing.md)
 
 ## Examples
 -

@@ -53,3 +53,4 @@ Findings on HMD use among the France-based learners provided low-cost VR spectac
 - [VR tour-based English lessons enhanced adult online learners' motivation, with spatial presence a key driver of situational interest](vr-tours-boost-adult-online-language-motivation.md) — related
 - [Most studies of XR head-mounted devices in medical education find HMD-based interventions effective](hmd-interventions-found-effective-majority.md) — related
 - [Training with AR- and VR-based HMDs is perceived as salient, motivating, and engaging](hmd-training-perceived-motivating-engaging.md) — reports the opposite
+- [Dizziness or discomfort in VR leads some pre-service teachers to stop early and miss content](motion-discomfort-in-vr-makes-some-pre-service-teachers-stop-and-miss-content.md) — related

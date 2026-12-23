@@ -82,3 +82,4 @@ The same correlational analysis tested teacher and child characteristics as mode
 - [Individual differences in pre-test performance and executive functions predicted the gains obtained by the training](pretest-performance-and-ef-predict-training-gains.md) — related
 - [Effects on preschool executive function were mixed across measures](ymp-executive-function-mixed-results.md) — related
 - [Behavioral performance EF measures (walk-a-line slowly, task orientation) moderate REDI intervention effects: children with lower initial behavioral EF benefit more](behavioral-ef-moderates-redi-benefit.md) — related
+- [Preschoolers who attended more role-play sessions did not show significantly larger vocabulary gains](role-play-session-attendance-preschool-vocabulary-gain-not-significant.md) — related

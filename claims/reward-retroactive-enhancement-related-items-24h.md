@@ -49,3 +49,4 @@ In Experiment 1 (n = 24), prereward-phase stimuli were presented before reward i
 - [A significant delay × category interaction indicates reward-related memory benefits, including retroactive ones, emerge only after a delay](delay-by-category-interaction-reward-memory.md) — related
 - [Reward motivation does not improve immediate recognition memory for rewarded or conceptually related items](no-immediate-reward-memory-benefit.md) — related
 - [Reward motivation enhances 24-h recognition memory for stimuli directly associated with high versus low reward](reward-enhances-recognition-high-reward-24h.md) — related
+- [The retroactive memory benefit of emotional learning appears on delayed tests but not on an immediate test](retroactive-emotional-memory-benefit-absent-immediate-test.md) — related

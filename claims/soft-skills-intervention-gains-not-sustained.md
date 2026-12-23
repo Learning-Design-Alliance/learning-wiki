@@ -110,3 +110,5 @@ The review attributes longitudinal findings to named recent investigations: Baug
 - [About two-thirds of empathy training studies demonstrate statistically significant empathy improvement](two-thirds-empathy-interventions-significant-improvement.md) — related
 - [The evidence for PBL plus skeletal simulation is preliminary: single-center, short-term, with unvalidated self-designed scales](pbl-skeletal-simulation-evidence-preliminary-limits.md) — related
 - [Long-term evidence of VR intervention effectiveness remains scarce, with novelty effects and insufficient durations as named gaps](vr-long-term-evidence-scarce.md) — a narrower finding that bears on this claim
+- [Studies of evidence-based practice teaching rarely test whether learning lasts or whether patients benefit](ebp-teaching-studies-rarely-test-long-term-or-patient-outcomes.md) — related
+- [A bibliometric review of 223 articles concludes that virtual simulation teaching has been evaluated for short-term effects but lacks empirical studies of long-term effects](virtual-simulation-education-research-lacks-long-term-effects.md) — related

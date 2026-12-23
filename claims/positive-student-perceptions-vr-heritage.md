@@ -46,3 +46,4 @@ Descriptive analysis of a 12-item, four-point Likert questionnaire (Cronbach's a
 ## Related Claims
 - [After the VR sessions, students reported very positive perceptions of VR, with subdimension means from 4.18 to 4.45 on a five-point scale and most students agreeing it was useful, enjoyable, easy to use, and engaging](vr-solar-system-student-perceptions-positive.md) — related
 - [The VR experience showed no significant gender differences in perceptions, but grade differences appeared only in prior VR familiarity](gender-grade-differences-vr-perceptions.md) — related
+- [History students gave only a middling rating to the idea that a VR visit could replace an excursion to a heritage building](students-doubt-vr-visit-replaces-history-excursion.md) — related

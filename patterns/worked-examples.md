@@ -14,7 +14,7 @@ grain_size: lesson
 # Worked Examples
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 42 claims (19 for, 21 mixed, 2 against) · 34 studies (18 causal, 6 review, 4 design, 4 theoretical, 2 quant-synthesis), `q1`–`q3` · 5 of 34 report an effect size · 38 claims rest on one study
+> **Evidence** · 44 claims (20 for, 22 mixed, 2 against) · 35 studies (19 causal, 6 review, 4 design, 4 theoretical, 2 quant-synthesis), `q1`–`q3` · 5 of 35 report an effect size · 40 claims rest on one study
 
 ## Description and scope
 
@@ -103,6 +103,8 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [The Lagrangian mechanics four-step example was tested in a 90-minute online seminar with satisfying student performance](../claims/lagrangian-example-90min-seminar-test.md) [+W] — attached 2026-11-19 from Philipp Scheiger et al. (2023), which proposed "Four-step worked-example sequence: fully elaborated example, written self-explanations, error finding and correction, then independent problem solving".
 - [Children studying integrated worked examples outperformed those studying split-source examples on acquisition and delayed similar-problem tests](../claims/integrated-beats-split-source-compare-problems.md) [+W] — attached 2026-11-23 from Wangari Mwangi et al. (1998), which proposed "Integrate solution steps into the relevant sections of word-problem story text rather than presenting them as a separate source".
 - [Integrated worked examples elicited more correct inferences and more solution-linked rereads than split-source examples](../claims/integrated-examples-inference-making-rereads.md) [+W] — attached 2026-11-23 from Wangari Mwangi et al. (1998), which proposed "Integrate solution steps into the relevant sections of word-problem story text rather than presenting them as a separate source".
+- [On far transfer probability problems, learners who generate both solutions and explanations and learners who receive both outperform learners who generate one and receive the other](../claims/matched-source-solutions-explanations-better-far-transfer-probability.md) [+W] — attached 2026-12-23 from Lovett (1992), which proposed "Keep the source of solutions and explanations together in practice"; tests this page's relationship.
+- [Solving practice problems or studying worked examples, with explanations given or self-generated, makes no significant difference to near transfer in introductory probability](../claims/practice-format-no-difference-near-transfer-probability.md) [~W] — attached 2026-12-23 from Lovett (1992), which proposed "Keep the source of solutions and explanations together in practice"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

@@ -48,3 +48,4 @@ Theoretical argument in the review's Summary and Limitations of Prior Frameworks
 - [Cognitive barriers—insufficient background knowledge or working memory capacity—impede productive engagement in generative learning activities](cognitive-barriers-impede-glas.md) — related
 - [The ICAP Framework was found effective for assessing potential for active learning in an asynchronous online environment and identifying where design improvements are needed](icap-effective-audit-tool-asynchronous-online.md) — related
 - All reviewed articles indicated research fed (re)design, but few specified how — related
+- [The article argues that ICAP classifies and explains engagement but does not tell designers how to enact active learning or draw on learners' prior experience](icap-limited-as-design-tool-for-mature-learners-argument.md) — a narrower finding that bears on this claim

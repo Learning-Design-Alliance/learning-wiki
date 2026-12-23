@@ -61,3 +61,4 @@ Subscale analysis of the Self-Directed Learning Skills Scale in the experimental
 - [PBL produces greater gains in self-directed learning ability than SDL in nursing students](pbl-greater-sdla-gains-than-sdl-nursing.md) — related
 - [Jigsaw-based education produced significantly higher posttest general self-efficacy scores than traditional teaching among first-year nursing students](jigsaw-higher-sse-self-efficacy.md) — related
 - [I3E intervention raises nursing interns' academic self-efficacy, including learning ability and learning behaviour subdomains](i3e-intervention-raises-academic-self-efficacy.md) — related
+- [Nursing students' self-reported learning motivation rose over a cooperative learning course while their self-reported learning strategies did not change significantly, in one group with no comparison group](self-reported-motivation-rose-learning-strategies-unchanged-cooperative-nursing-course.md) — related

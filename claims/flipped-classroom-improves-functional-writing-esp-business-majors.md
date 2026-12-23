@@ -55,3 +55,4 @@ Quasi-experiment with 51 third-year business majors (26 experimental, 25 control
 - [The flipped classroom significantly increased English test scores versus traditional teaching](flipped-classroom-raises-english-test-scores.md) — related
 - [Flipped instruction produces significantly higher paragraph writing posttest scores than non-flipped instruction among basic EFL users (small effect).](flipped-vs-nonflipped-writing-posttest.md) — related
 - [WeChat Public Platform-based instruction yields significantly higher Business English Writing post-test scores than traditional instruction for Chinese EFL undergraduates](wechat-wpp-improves-bew-posttest-performance.md) — related
+- [Chinese non-English-major undergraduates in a flipped pronunciation class scored higher on a pronunciation post-test than a class taught by lecture](flipped-pronunciation-module-higher-posttest-than-lecture-class.md) — related

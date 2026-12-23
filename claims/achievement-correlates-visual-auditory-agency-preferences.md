@@ -58,3 +58,4 @@ Pearson correlation analyses between Scientific Knowledge and Skills Test scores
 - [Students' perception that visual strategies are better than traditional methods strongly predicts their preference for using them.](perceived-usefulness-predicts-preference-for-visual-strategies.md) — related
 - [Auditory learning preference shows no apparent correlation with course grade, and low-auditory learners' under-performance in traditional settings is not statistically significant](auditory-preference-no-grade-correlation.md) — reports the opposite
 - [Visual word learning style preference does not positively predict reading comprehension aptitude](visual-word-style-not-predict-reading-aptitude.md) — related
+- [Students' learning-style, perceptual-channel and metacognitive-skill questionnaire scores are not significantly correlated with their general chemistry grades](learning-styles-metacognition-scores-uncorrelated-general-chemistry-grades.md) — reports the opposite

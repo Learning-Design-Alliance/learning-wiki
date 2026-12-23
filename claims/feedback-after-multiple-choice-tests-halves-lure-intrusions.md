@@ -9,7 +9,7 @@ generated:
   at: 2026-09-24
 evidence_strength: weak
 newest_evidence: 2017
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: karpicke-2017
     resource: "https://doi.org/10.1016/B978-0-12-809324-5.21055-9"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The chapter reports, citing Butler and Roediger (2008) and Butler et al. (2007), that feedback cut lure intrusions from 20% to roughly 10%, and immediate and delayed feedback were equally effective. [→ Karpicke 2017](#karpicke-2017)
@@ -81,3 +81,4 @@ The chapter reports studies where students restudied correct answers after multi
 - [Delayed feedback outperforms immediate feedback on delayed final tests of facts](delayed-feedback-better-than-immediate.md) — reports the opposite
 - [Correct-answer feedback after errors greatly improves later recall, but feedback after correct responses makes essentially no difference](feedback-essential-only-after-errors.md) — related
 - [Forced guessing when completely unsure does not impair learning as long as feedback is eventually provided](forced-guessing-harmless-with-feedback.md) — related
+- [Telling children the correct answer after an error leads to better recall on the next test than asking them to guess again or choose from options without feedback](corrective-feedback-beats-second-guess-children-errors.md) — related

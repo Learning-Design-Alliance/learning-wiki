@@ -60,3 +60,4 @@ Eye-tracking experiment in which 67 teachers viewed four authentic lesson videos
 - [Expert teachers show expertise-related eye movement patterns in some classroom tasks but not others, indicating task and context specificity](expert-teacher-gaze-context-specific.md) — related
 - [Classroom management self-efficacy and perceived cognitive load correlate with visual attention measures](self-efficacy-cognitive-load-correlate-attention.md) — related
 - [Experts show longer fixation durations only in ELN videos, with no overall expertise main effect](fixation-duration-expertise-video-interaction.md) — related
+- [Measures of how similarly viewers look or respond can be low in video scenes with several meaningful places to look, even when viewers are attentive](gaze-synchrony-low-in-scenes-with-several-meaningful-foci.md) — related

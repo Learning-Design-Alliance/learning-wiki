@@ -57,3 +57,4 @@ Hierarchical regression results (N = 525) with the three goal orientations enter
 - [In an ILE, both performance goals are significantly negatively correlated with the total number of times students use online help](performance-goals-negative-total-help-use-ile.md) — related
 - [The Direct Solution strategy was negatively predicted by mastery avoidance goals and positively predicted by performance avoidance goals.](direct-solution-predicted-by-mastery-and-performance-avoidance.md) — related
 - [Social demonstration-avoid goals were not related to avoidant help seeking](social-demonstration-avoid-null-avoidant-help-seeking.md) — related
+- [Test anxiety is higher among students who use avoidance coping and hold performance-avoidance goals](avoidance-coping-and-avoidance-goals-higher-test-anxiety-meta.md) — related

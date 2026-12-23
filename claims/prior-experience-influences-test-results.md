@@ -71,3 +71,4 @@ Group comparison using the study's baseline questionnaire in the same observatio
 - [Participants with previous AR experience show significantly lower training times for procedure 2, but the authors judge prior experience negligible overall](prior-ar-experience-lower-p2-training-time.md) — related
 - [Level of education and prior knowledge significantly influence anatomy post-test results, with training-completed participants outperforming those still in training](prior-knowledge-and-training-level-influence-post-test.md) — related
 - [Ergonomics-course knowledge correlated significantly with education level and work experience, while other courses' correlations were non-significant](ergonomics-course-knowledge-demographic-correlations.md) — related
+- [Undergraduates observed to be more engaged in a context clue vocabulary course have higher post-test vocabulary scores](engagement-correlates-post-test-vocabulary-context-clue-course.md) — related

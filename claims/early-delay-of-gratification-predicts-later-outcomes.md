@@ -91,3 +91,4 @@ The Watts, Duncan, and Quan (2018) replication is an important corrective to the
 - Delayed reactions reach different maxima across species, with raccoons requiring an ideational function stated in terms of habit for cats and dogs (Hunter) — related
 - [Environmental factors such as social support modulate classic individual-difference findings, including delay of gratification and heritability estimates](environmental-factors-modulate-individual-difference-findings.md) — a narrower finding that bears on this claim
 - [Preschool delay-of-gratification wait time predicts self-control ratings and outcomes more than a decade later](delay-of-gratification-wait-time-predicts-later-outcomes.md) — related
+- [Evidence is insufficient to say that cognitive tests predict an athlete's future performance, so general cognitive tests are not supported for talent selection](cognitive-tests-insufficient-evidence-predict-future-sport-performance.md) — related

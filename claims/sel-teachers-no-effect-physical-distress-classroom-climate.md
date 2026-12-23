@@ -50,3 +50,4 @@ Pooled random-effects analysis at time 2 across the teacher-targeted interventio
 - [SEL interventions for teachers show a statistically significant pooled effect on teachers' social and emotional competence (g = 0.59)](sel-teachers-social-emotional-competence-g059.md) — related
 - [CARE for Teachers improved teachers' adaptive emotion regulation, mindfulness, psychological distress, and time urgency in a cluster randomized trial](care-teachers-improves-teacher-social-emotional-outcomes.md) — related
 - [Publication bias is evident for the social and emotional competence and well-being effects of teacher SEL interventions](publication-bias-sel-teacher-sec-wellbeing.md) — related
+- [Whether mindfulness interventions for teachers improve classroom climate and instructional practices is uncertain, because significance depends on the analysis used](teacher-mindfulness-classroom-climate-effect-uncertain.md) — a narrower finding that bears on this claim

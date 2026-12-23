@@ -9,7 +9,7 @@ generated:
   at: 2026-12-22
 evidence_strength: moderate
 newest_evidence: 2012
-source_checked: 2026-12-22
+source_checked: 2026-12-23
 sources:
   - id: menon-2012
     resource: "https://doi.org/10.2340/16501977-0952"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2012 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2012 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Content analysis of clinician feedback during usability testing of StrokEngine generated five key facilitators and three key barriers to use, related to screen format, layout/organization, ease of navigation, quality of content, likelihood of future use, and system dysfunctions. [→ Menon 2012](#menon-2012)

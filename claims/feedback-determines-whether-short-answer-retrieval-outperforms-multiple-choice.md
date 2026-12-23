@@ -9,7 +9,7 @@ generated:
   at: 2026-09-24
 evidence_strength: mixed
 newest_evidence: 2017
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: karpicke-2017
     resource: "https://doi.org/10.1016/B978-0-12-809324-5.21055-9"
@@ -41,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · review `r3` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-11-05 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-23 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The chapter reports, citing Kang et al. (2007, Experiment 1), that without feedback students answered 86% of initial multiple-choice versus 54% of short-answer items correctly and did better on the final test after multiple-choice. [→ Karpicke 2017](#karpicke-2017)
@@ -112,3 +112,4 @@ The chapter reports Little et al. (2012), who found multiple-choice better witho
 - [Without feedback (Experiment 1), an intervening multiple-choice test boosted final retention more than an intervening short-answer test, regardless of final test format](exp1-mc-test-beats-sa-test-without-feedback.md) — a narrower finding that bears on this claim
 - [The effect of corrective feedback was more pronounced on items unretrievable at the intervening test, so more short-answer test items benefited from feedback](feedback-effect-pronounced-on-unretrievable-items.md) — related
 - [Without feedback, initial multiple-choice tests confer a greater long-term retention advantage than initial short-answer tests](no-feedback-multiple-choice-beats-short-answer.md) — possibly the same claim (merge candidate)
+- [Reviewing course history facts by a test with feedback leads to better recall 9 months later than re-reading them, among 8th graders](test-with-feedback-over-restudy-history-facts-9-months.md) — related

@@ -51,3 +51,4 @@ Preinstruction survey of the 124 first-year nursing students using the Pr-LEI pr
 - [Learning achievement in the fundamental nursing test is better when preferred and perceived environments fall in the same quadrant by the PCF method](pcf-congruence-better-fnlat-achievement.md) — related
 - [Students want anatomy concepts taught through both PBL and lectures](anatomy-preferred-via-both-pbl-and-lectures.md) — related
 - [Learning achievement in the fundamental nursing test is significantly better when students' preferred and perceived learning environments are congruent by the PCS distance method](pcs-congruence-better-fnlat-achievement.md) — related
+- [Students find several modules of a digital health curriculum in one day too intense, and the unfamiliar group and hybrid format hard at first](immune-patrol-students-find-compressed-pacing-too-intense.md) — related

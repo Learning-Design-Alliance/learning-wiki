@@ -81,3 +81,4 @@ Randomized trial of 87 residents (43 control, 44 experimental) over a four-week 
 - [Standardized residency trainees' knowledge scores rose from 74.47 +/- 7.99 to 92.80 +/- 5.19 over a 2-week integrated hematology rotation, in one single-group pre-post study](srt-knowledge-gain-integrated-hematology-package.md) — related
 - [I3E intervention improves comprehensive clinical assessment and theoretical examination scores](i3e-intervention-improves-clinical-performance-and-theoretical-scores.md) — related
 - [PBL-CBL-RISE integrated teaching raised post-internship theoretical knowledge scores significantly higher than traditional instruction in pharmacy interns](pbl-cbl-rise-higher-theoretical-scores-pharmacy-interns.md) — related
+- [Interns taught with small-group problem-based learning and mini-CEX feedback score higher on a urology theory test after two weeks than interns taught with lectures and rounds](pbl-mini-cex-urology-interns-higher-theory-score.md) — related

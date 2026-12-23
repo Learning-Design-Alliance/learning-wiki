@@ -98,3 +98,4 @@ The review's second barrier category states institutions "may lack the necessary
 - [Adoption of active methodologies faces workload, large-class, schedule, and assessment-alignment barriers, and effective implementation depends on teacher training and ongoing support](active-methodologies-barriers-and-teacher-training.md) — related
 - [Barriers to GbL integration are primarily institutional while enablers are primarily individual](institutional-barriers-individual-enablers-gbl.md) — related
 - Nursing undergraduate students perceive socio-emotional skills as secondary to academic content in their education — related
+- [Student-teachers in school-based service-learning projects report strain from balancing coursework with placements and want more preparation](student-teachers-report-workload-role-strain-service-learning.md) — related

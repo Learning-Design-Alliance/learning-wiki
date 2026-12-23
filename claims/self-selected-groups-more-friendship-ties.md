@@ -77,3 +77,4 @@ Comparative analysis of semester-end network surveys in four 9th- and 10th-grade
 - [Tenth-grade students are more likely than ninth graders to keep their original teammates and show higher team cooperation](tenth-graders-keep-original-groups-more.md) — related
 - [Initial team friendship was the only significant predictor of team friendship at semester end, explaining 71% of the variance](initial-team-friendship-predicts-semester-end-friendship.md) — related
 - [Randomly assigned groups showed higher within-team cooperation than self-selected groups after a semester of group work](randomly-assigned-groups-higher-within-team-cooperation.md) — related
+- [In two voluntary gamified course pilots, all withdrawals came from randomly assigned groups and none from self-selected groups](self-selected-groups-no-withdrawals-gamified-course-pilots.md) — related

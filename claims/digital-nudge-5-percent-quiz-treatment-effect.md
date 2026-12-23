@@ -45,5 +45,5 @@ Quasi-experimental regression discontinuity design study with a follow-up survey
 
 
 ## Related Claims
-- [Few first-year students voluntarily participated in the gamified online learning activities despite being nudged toward them](low-voluntary-gamified-participation.md) — related
+- [Few lower-scoring first-year students used optional gamified practice quizzes despite repeated email nudges](low-voluntary-gamified-participation.md) — related
 - [The study demonstrates the effectiveness of nudging students to complete L2 learning activity](nudging-effective-for-l2-activity-completion.md) — a broader claim this one bears on

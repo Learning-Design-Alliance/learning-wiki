@@ -71,3 +71,4 @@ Qualitative focus-group study: six in-person focus groups with 47 BSN students a
 - [SP educators' often-unseen methodological expertise underpins the effectiveness and safety of simulation-based learning yet remains underrepresented in scholarship](sp-educator-hidden-expertise-underpins-simulation.md) — related
 - [Age-simulation standardized patients are perceived as authentic and evoke familial associations that heighten empathetic engagement](sp-age-simulation-authenticity-familial-associations.md) — related
 - [SP scenarios with video reflection improve empathy and caring behaviors, but gaps persist between students' intended and observed behaviors](sp-empathy-caring-intent-observation-gap.md) — related
+- [Playing patients and relatives drew some nursing students' attention to patients' feelings, but others felt awkward at first and focused on performing correctly](role-switching-simulation-nursing-students-perspective-initial-discomfort.md) — related

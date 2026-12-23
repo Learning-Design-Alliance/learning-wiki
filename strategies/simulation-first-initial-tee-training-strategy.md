@@ -52,6 +52,7 @@ The authors recommend simulation-based TEE training for beginners acquiring psyc
 ## Related Strategies
 
 - [Use an echocardiography training simulator for initial skill acquisition before scanning real patients](strategy-simulator-first-echo-training.md)
+- [Teach echocardiography in monthly stages with heart models, 4D images and student mind maps](echocardiography-monthly-stages-heart-models-student-mind-maps.md)
 
 ## Examples
 -

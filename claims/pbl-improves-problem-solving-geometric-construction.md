@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-23
 sources:
   - id: tursynkulova-e-2023
     title: Tursynkulova E 2023
@@ -22,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students taught with PBL rated their problem-solving gains significantly higher than students receiving traditional instruction in solving geometric construction problems. [→ Tursynkulova E 2023](#tursynkulova-e-2023)

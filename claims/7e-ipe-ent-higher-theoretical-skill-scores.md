@@ -67,3 +67,4 @@ Same quasi-experimental comparison for the clinical operational skill assessment
 - [Nursing students taught with the 7E instructional model during clinical probation earned higher theoretical knowledge, practical skills and total course scores than students taught with traditional teaching](7e-model-higher-course-grades-nursing-probation.md) — related
 - [The experimental group scored significantly higher than the control group on the practical course operation examination](flipped-virtual-simulation-higher-operation-exam-scores.md) — related
 - [Nurse job esteem was higher across all five dimensions in the integrated 7E group than in the traditional teaching group](7e-ipe-ent-job-esteem-higher.md) — related
+- [University students using MOODLE for ideological and political education scored higher on a knowledge test after one month than students using no digital technologies](moodle-group-higher-political-education-test-score-one-month.md) — related

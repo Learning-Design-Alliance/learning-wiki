@@ -50,3 +50,4 @@ Experiment 1, a laboratory study with 29 Columbia University students answering 
 - [Participants hyper'correct' false feedback when they had erred initially, showing vulnerability to misinformation after errors](hypercorrection-false-feedback-after-errors.md) — related
 - [When told the truth value of feedback, false information following correct responses had no effect on final correct recall](informed-truth-value-eliminates-false-feedback-decrement.md) — related
 - [The hypercorrection effect persists over a 1-week delay: higher-confidence errors are more likely to be corrected at both short and long retention intervals](hypercorrection-effect-persists-one-week.md) — related
+- [Given corrective feedback, children in Grades 3 to 6 are more likely to correct errors they made with high confidence than errors made with low confidence](grade-3-6-children-hypercorrect-high-confidence-errors.md) — related

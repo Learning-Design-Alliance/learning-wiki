@@ -55,3 +55,4 @@ Fifteen-item five-point Likert questionnaire in Thai and English, given to the 6
 - [Iranian EFL learners taught via Telegram held significantly positive attitudes toward using it for English learning](positive-attitudes-toward-telegram-efl.md) — related
 - EG learners held generally positive attitudes toward multimodal phrase-learning materials — related
 - [Thai primary school students expressed high agreement about word part strategy instruction, with an overall attitude mean of 4.10 (S.D. = 0.79)](thai-primary-student-attitudes-word-part-instruction.md) — related
+- [Some Thai primary students remain anxious about answering or pronouncing English words aloud even in playful multimodal lessons](pronunciation-tasks-anxiety-multimodal-vocabulary-thai-primary.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-23
 sources:
   - id: nabeela-c-2025
     resource: "https://doi.org/10.1186/s12909-025-06946-w"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students favoured practical experience over traditional lecture-based tutorials and suggested mock patients and simulated scenarios as low-stakes ways to rehearse clinical techniques. [→ Nabeela C 2025](#nabeela-c-2025)
@@ -66,3 +67,4 @@ Focus-group theme on practical experience: students wanted opportunities to prac
 - [Interactive engagement techniques are reported to dramatically outperform traditional lectures in promoting retention in astronomy instruction](interactive-engagement-outperforms-lectures-astronomy-retention.md) — related
 - [Teachers in the AMACA training expressed high satisfaction with the flipped-roles approach, valued hands-on demonstration over theoretical training, and were surprised by ungraded students' engagement](teachers-satisfaction-flipped-roles-hands-on-training.md) — related
 - [Students experience the AI-simulated patient as a psychologically safe environment that lets them practise challenging communication skills more freely than with real patients](ai-simulation-safe-practice-environment.md) — related
+- [The authors argue that realistic virtual medical scenes let students repeatedly practise complex clinical operations without risk, where practice with people is risky, costly and limited](virtual-medical-scenes-allow-repeated-risk-free-practice-argument.md) — possibly the same claim (merge candidate)

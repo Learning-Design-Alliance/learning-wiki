@@ -146,3 +146,5 @@ The review reports, citing Frederiksen et al. (2020) in surgical training, that 
 - [University students hold highly positive attitudes toward VR learning objects in both immersive and desktop modalities, with no significant difference](positive-attitudes-vr-both-modalities-no-difference.md) — related
 - [VR instruction yielded more consistent (lower-variance) overall performance than lecture, though total scores did not differ significantly](vr-more-consistent-total-scores.md) — related
 - [Students in the multi-sensory VR condition reported higher engagement than traditionally instructed students, without excessive cognitive load](vr-multisensory-engagement-cognitive-load.md) — related
+- [In immersive generative AI systems, excessive explanations may interrupt immersion, increase cognitive load or create only superficial understanding](excessive-ai-explanations-may-interrupt-immersion-and-add-load.md) — related
+- [Learners who enjoy a virtual-reality lesson more report less distracting (extraneous) cognitive load](ivr-enjoyment-negatively-related-to-extraneous-load.md) — related

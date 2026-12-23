@@ -54,3 +54,4 @@ Qualitative content analysis of open-ended survey responses from 110 students, c
 - [Stakeholders perceive the SP programme as a safe, standardised educational strategy that addresses ethical, cultural and exposure barriers of practising on real patients](stakeholders-perceive-sp-programme-safe-standardised.md) — related
 - [Students favoured practical, hands-on experience over lecture-based tutorials and saw simulation, including VR, as a safe way to practise without consequences for real patients.](practical-experience-preferred-over-lectures.md) — related
 - [Students emphasise feedback after simulations as crucial, with feedback from professional actors offering the patient's viewpoint especially valued](actor-simulation-feedback-crucial.md) — related
+- [Students report feeling psychologically safer in a VR presentation role-play than in a real lecture situation](students-report-more-psychological-safety-presenting-in-vr-than-in-real-lecture.md) — related

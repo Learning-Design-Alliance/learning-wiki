@@ -52,3 +52,4 @@ Parent interview responses in the study of the three-week transition program. Fa
 - [Parents who attended APTT, took the spring survey, or spoke multiple languages at home tended to agree more strongly that they felt a strong connection to their child's preschool](aptt-spring-multilingual-parents-felt-more-connected.md) — related
 - [Meeting peers from other districts and instructors' academic credibility were the most valued features of the fellowship programme](peer-meetings-instructor-credibility-most-valued-features.md) — related
 - [Longitudinal interviews and surveys indicate Compass students felt supported academically and personally and stayed socially connected](compass-survey-community-support.md) — related
+- [Parents described structured summer day camps as giving children social learning, physical activity and stimulation they lacked at home](parents-perceive-summer-day-camp-social-learning-benefits.md) — related

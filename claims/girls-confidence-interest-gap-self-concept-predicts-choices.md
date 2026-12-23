@@ -195,3 +195,4 @@ Correlational evidence cited in the overview (Simpkins and Davis-Kean 2005; Upde
 - [Boys report higher mathematics interest than girls across grades 5-9, with a steeper decline for girls around grade 7 but no gender difference in trajectory curvature](gender-gap-math-interest-levels-similar-trajectories.md) — a narrower finding that bears on this claim
 - [Gender, culture and religion affected children's experience with new technological devices, with three girls reluctant to use the tablet for cultural and religious reasons](gender-culture-religion-affect-children-device-experience.md) — related
 - [Students tended to choose same-gender role models, an effect larger among female students](same-gender-role-model-selection.md) — related
+- [By year end, girls holding traditional gender beliefs had lower math achievement the more math-anxious their female teacher was, the review reports](teacher-math-anxiety-girls-stereotype-achievement.md) — related

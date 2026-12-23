@@ -70,3 +70,4 @@ Author's interpretation (type e) of why the intercultural adaptation items under
 - [The social responsibility measurement model required the most item removals, with global justice and personal responsibility items dropped in the Vietnamese context](social-responsibility-model-items-removed-vietnam.md) — related
 - The measurement model showed adequate reliability and convergent validity, and BI and UB models showed substantial explanatory power — related
 - [Intercultural development progress occurred for students in intentionally designed courses regardless of whether study away was a component](idi-progress-regardless-of-study-away.md) — related
+- [Among future educational managers, group work with international colleagues went with a larger change in intercultural competence than in digital or strategic competence](international-group-work-larger-change-intercultural-competence-managers.md) — related

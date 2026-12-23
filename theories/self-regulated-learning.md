@@ -22,7 +22,7 @@ sources:
 # Self-Regulated Learning
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 352 claims (177 for, 160 mixed, 15 against) · 265 studies (85 causal, 77 associational, 34 review, 24 quant-synthesis, 17 qualitative, 15 theoretical, 13 design), `q1`–`q4` · 66 of 265 report an effect size · 331 claims rest on one study
+> **Evidence** · 356 claims (181 for, 160 mixed, 15 against) · 266 studies (86 causal, 77 associational, 34 review, 24 quant-synthesis, 17 qualitative, 15 theoretical, 13 design), `q1`–`q4` · 66 of 266 report an effect size · 335 claims rest on one study
 
 ## Description
 Self-Regulated Learning (SRL) explains learning as a cyclical process in which learners set goals, choose strategies, monitor progress, and reflect on outcomes in order to improve later performance. Rather than treating learning as passive reception, SRL emphasizes that effective learners actively manage attention, effort, strategy use, and feedback across time.
@@ -400,6 +400,10 @@ A second, complementary formulation comes from clinical and addiction-behavior r
 - [Chatbot-assisted self-regulated learning improves EFL learners' receptive knowledge of collocations more than traditional instruction](../claims/chatbot-srl-improves-collocation-knowledge.md) [+W] — attached 2026-12-22 from Mahmoud Omar Jalambo et al. (2025), which proposed "Integrated Theoretical Framework for AI Chatbot-Assisted Vocabulary Learning".
 - [An eight-week MLP-SRL intervention significantly increases high school students’ self-regulation scores relative to a control group following the existing curriculum](../claims/mlp-srl-increases-self-regulation.md) [+W] — attached 2026-12-23 from Rukiye Aydoğan (2026), which proposed "Zimmerman's cyclical self-regulated learning model as the organizing framework for mathematics instruction".
 - [Adding process feedback to gamification yields a marginal, specification-sensitive increment over gamification alone](../claims/process-feedback-increment-over-gamification-marginal.md) [+W] — attached 2026-12-23 from Shao et al. (2026), which proposed "SDT–SRL integration framework extended to AI-by-gamification hybrid interventions".
+- [When learners may restudy only half the items, they choose those they do not know and skip those they do](../claims/learners-choose-unknown-items-decline-known-items-for-restudy.md) [+W] — attached 2026-12-23 from Metcalfe et al. (2005), which proposed "Region of Proximal Learning model of study time".
+- [Among items they do not yet know, learners choose easier items earlier and more often than difficult ones](../claims/learners-study-easiest-unknown-items-first.md) [+W] — attached 2026-12-23 from Metcalfe et al. (2005), which proposed "Region of Proximal Learning model of study time".
+- [Choosing among items they have just failed on a test, learners restudy those they judge closer to being learned](../claims/learners-restudy-items-judged-closer-to-learned.md) [+W] — attached 2026-12-23 from Metcalfe et al. (2005), which proposed "Region of Proximal Learning model of study time".
+- [Learners spend longer on items they judge less well learned, but those with short overall study times spend relatively less on the items judged least learned](../claims/study-time-tapers-lowest-judged-items-short-study-learners.md) [+W] — attached 2026-12-23 from Metcalfe et al. (2005), which proposed "Region of Proximal Learning model of study time".
 
 ## The evidence by question
 

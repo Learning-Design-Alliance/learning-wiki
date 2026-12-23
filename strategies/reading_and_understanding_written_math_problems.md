@@ -69,6 +69,7 @@ Word-problem failure is often a comprehension failure rather than an arithmetic 
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — connecting the problem's story to familiar situations supports the situation model
 - [Annotating](../principles/annotating.md) — marking quantities and relationships in the problem text is the individual form of this routine
 - [Four-step schema teaching procedure: memorize codes, create narratives, convert schemas to equations, then train translation both ways](four-step-schema-teaching-implementation.md)
+- [Teach word problems by mapping their quantities into one model equation](represent-word-problems-in-model-equation-comps-strategy.md)
 
 ## Examples
 - **Cognitively Guided Instruction (CGI)** — Teachers sequence addition/subtraction and multiplication/division problem types by difficulty and elicit children's informal solution strategies before formal notation ([CGI for Math](../principles/responsive-teaching.md)).

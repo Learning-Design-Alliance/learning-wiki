@@ -57,3 +57,5 @@ Reported result of a quasi-experimental, propensity-score-matched comparison of 
 - [AWE systems embedded in comprehensive instructional programs with teacher support show stronger writing outcomes](awe-embedded-instructional-programs.md) — related
 - [No statistically significant difference in writing quality between SRSD instruction alone and SRSD plus the SRL story-tool](srsd-vs-srsd-story-tool-null-h3.md) — related
 - [Fourth graders receiving any of the three writing interventions showed higher writing quality than students in the comparison condition](writing-intervention-groups-beat-comparison-h1.md) — related
+- [Whether debating comes before or after SRSD writing lessons makes no significant difference to ninth graders' argumentative text quality](debate-before-or-after-srsd-no-difference-in-text-quality.md) — related
+- [Combined debating and SRSD lessons show no significant advantage over regular lessons in the statistical test of ninth graders' argumentative text quality, though quality rises over time](debate-plus-srsd-no-significant-group-by-time-effect-on-writing.md) — related

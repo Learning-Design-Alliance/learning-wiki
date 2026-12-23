@@ -78,6 +78,7 @@ Culturally responsive teaching improves engagement and achievement when cultural
 - [Incorporate student cultural identities and perspectives into course content to build personal relevance](incorporate-cultural-identities-personal-relevance.md)
 - [Integrate Islamic values into science lessons by inserting relevant Qur'an/Hadith verses, revealing benefits of Islamic worship, and demonstrating Allah's power in natural objects](insert-verses-reveal-worship-benefits-demonstrate-majesty.md)
 - [Invite community professionals (clerics) into inquiry lessons to connect subject matter with religious character values](invite-community-professionals-into-inquiry-lessons.md)
+- [Prepare students for a pop culture case before teaching with it](prepare-students-before-pop-culture-case.md)
 
 ## Examples
 - **Funds of Knowledge project (Moll et al., Tucson, AZ)** — Teachers visited students' households, documented community knowledge (farming, mechanics, carpentry), and built math and literacy lessons around those practices.

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: BOPPPS teaching significantly improves comprehensive ability scores compared with LBL (SMD 1.22)
-description: BOPPPS teaching significantly improves comprehensive ability scores compared with LBL (SMD 1.22)
+title: "In Chinese medical education, students taught with BOPPPS scored significantly higher on comprehensive ability than students taught with LBL (SMD 1.22)"
+description: "In Chinese medical education, students taught with BOPPPS scored significantly higher on comprehensive ability than students taught with LBL (SMD 1.22)"
 id: boppps-improves-comprehensive-ability-scores-vs-lbl
 status: review
 generated:
@@ -9,7 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-12-22
+source_checked: 2026-12-23
 sources:
   - id: ma-x-2022
     resource: "https://doi.org/10.3389/fmed.2022.975229"
@@ -21,14 +21,14 @@ sources:
     rigour: 3
 ---
 
-# BOPPPS teaching significantly improves comprehensive ability scores compared with LBL (SMD 1.22)
+# In Chinese medical education, students taught with BOPPPS scored significantly higher on comprehensive ability than students taught with LBL (SMD 1.22)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i3` large
-> **Currency** · newest study 2022 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i3` Compared with the traditional LBL model, BOPPPS teaching significantly improves comprehensive ability scores (SMD 1.22, 95% CI 0.85–1.59). [→ Ma X 2022](#ma-x-2022)
+`q3 i3` In Chinese medical education, students taught with BOPPPS had significantly higher comprehensive ability scores than students taught with the traditional LBL model (SMD 1.22, 95% CI 0.85–1.59). [→ Ma X 2022](#ma-x-2022)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Ma X, Zeng D, Wang J, Xu K and Li L. (2022). Effectiveness of bridge-in, objecti
 
 `q3 · i3` · `quant-synthesis · r3`
 
-Meta-analysis of 19 included studies (1,141 BOPPPS vs 1,104 LBL students) using a random-effects model because of significant statistical heterogeneity (I2 = 94%). Comprehensive ability scores were "signiﬁcantly improved in the BOPPPS teaching strategy group" with pooled SMD = 1.22 (95% CI 0.85–1.59, P < 0.00001).
+Meta-analysis of BOPPPS teaching in Chinese medical education; of its 41 studies, 34 were randomized trials and 7 were cohort studies compared with the previous year. The comprehensive ability result pools 19 studies (1,141 BOPPPS vs 1,104 LBL students) using a random-effects model because of significant statistical heterogeneity (I2 = 94%). Comprehensive ability scores were "signiﬁcantly improved in the BOPPPS teaching strategy group" with pooled SMD = 1.22 (95% CI 0.85–1.59, P < 0.00001).
 
 > "In this meta-analysis, the CAS by a mean of 1.22 were signiﬁcantly improved in the BOPPPS teaching strategy group compared with that of the traditional LBL model (95%CI: 0.85–1.59; P < 0.00001)."
 

@@ -59,3 +59,4 @@ Quasi-experimental study of 120 vocational college students in two intact classe
 - [CCMT gains were significant in knowledge of persons, knowledge of tasks, planning, monitoring, and evaluation, but not in debugging, prediction, or knowledge of strategies](ccmt-subdimension-gains-mixed.md) — related
 - [Formative assessment instruction raised students' metacognitive awareness ratings compared with conventional teaching](formative-assessment-raises-metacognitive-awareness.md) — related
 - [A brief digital SRL training raised secondary students’ self-reported metacognitive awareness, including planning and monitoring awareness](srl-training-raises-adolescent-metacognitive-awareness.md) — related
+- [Self-reported metacognitive awareness differed significantly on only one of eight dimensions, conditional knowledge, between mentored and unmentored flipped jigsaw classes](peer-mentorship-added-to-flipped-jigsaw-self-reported-metacognition-conditional-only.md) — related

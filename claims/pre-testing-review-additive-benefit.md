@@ -47,3 +47,4 @@ Within-subjects main effect of pre-testing review in the same ANOVA; the article
 ## Related Claims
 - [Generating answers before searching online improves recall of searched information compared with immediate searching](thinking-before-googling-improves-recall.md) — related
 - [Acute PA before mathematics testing shows mixed effects: 10- and 20-min exercise breaks raised math scores but 5-min breaks did not, and pre-test PA sessions helped in two of four studies](acute-pa-timing-dose-math-performance.md) — related
+- [Five minutes of reviewing notes before a delayed retest is followed by higher free-response scores whichever way the notes were taken](note-review-free-response-gain-no-tool-condition-interaction.md) — related

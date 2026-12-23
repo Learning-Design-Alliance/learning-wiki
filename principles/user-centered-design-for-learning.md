@@ -19,7 +19,7 @@ sources:
 # User-Centered Design for Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 76 claims (61 for, 14 mixed, 1 against) · 63 studies (33 design, 11 causal, 8 qualitative, 5 associational, 4 review, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 4 of 63 report an effect size · 73 claims rest on one study
+> **Evidence** · 79 claims (63 for, 15 mixed, 1 against) · 64 studies (33 design, 12 causal, 8 qualitative, 5 associational, 4 review, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 4 of 64 report an effect size · 76 claims rest on one study
 
 ## Conditional relationship
 
@@ -172,6 +172,9 @@ Read against the model on 2026-10-19; these three are relevant but do not change
 - [VR Forge and IN Tiles showed no significant difference in ease of use but differed significantly in workflow, with VR Forge rated lower](../claims/vr-forge-vs-in-tiles-comparison.md) [~W] — attached 2026-12-23 from Horst R et al. (2022), which proposed "Design VR-nugget-based authoring environments with both immersive and desktop UI technologies, requiring frequent alternation"; tests this page's relationship.
 - [Spatial authoring tasks via desktop UI in VR Forge were perceived as counter-intuitive, with Q7 rated lowest](../claims/vr-forge-spatial-tasks-counter-intuitive.md) [+W] — attached 2026-12-23 from Horst R et al. (2022), which proposed "Design VR-nugget-based authoring environments with both immersive and desktop UI technologies, requiring frequent alternation"; tests this page's relationship.
 - [Design quality relates to user perception of products](../claims/design-quality-relates-user-perception.md) [+W] — attached 2026-12-23 from Pushparani MK et al. (2025), which proposed "Effective UI/UX embodies simplicity, consistency, responsiveness, and user-centric functionality".
+- [Secondary students favour a wall-mounted chart operated by controller in VR and rate it more practical to use than walking on a floor chart or touching a wall chart by hand](../claims/students-favour-wall-chart-with-controller-in-vr-nuclide-task.md) [+W] — attached 2026-12-23 from Janine Zöllner et al. (2025), which proposed "Show large charts in VR on a wall that learners can operate from a distance with a controller".
+- [Selecting items by walking on a floor chart in VR takes students longer than using a controller or a wall chart](../claims/walking-on-floor-chart-in-vr-takes-longer-than-controller-or-wall.md) [+W] — attached 2026-12-23 from Janine Zöllner et al. (2025), which proposed "Show large charts in VR on a wall that learners can operate from a distance with a controller".
+- [Interaction technique makes no significant difference to students’ reported presence, hedonic quality or errors when working with a chart in VR](../claims/vr-chart-interaction-technique-no-detected-difference-presence-hedonic-errors.md) [~W] — attached 2026-12-23 from Janine Zöllner et al. (2025), which proposed "Show large charts in VR on a wall that learners can operate from a distance with a controller".
 
 ## Objective and learner-valued goal
 
@@ -232,6 +235,7 @@ Rated usability, task success, understanding of what a screen shows, and learnin
 - [Improve LMS navigation by adding missing features and simplifying navigation structure based on user feedback](../strategies/improve-lms-navigation-user-feedback.md)
 - [Apply rigorous usability testing during the design process of any e-learning resource](../strategies/usability-testing-during-e-learning-design.md)
 - [Design VR learning with clear objectives, learner understanding, and emphasized relevant information to reduce cognitive load and improve acceptance](../strategies/vr-learning-clear-objectives-usability-strategy.md)
+- [Test a learning platform prototype with the same users in two rounds, then with experts](../strategies/two-iteration-usability-evaluation-of-learning-platform-prototypes.md)
 
 ## Key Sources
 - Earnshaw, Y., Tawfik, A. A., & Schmidt, M. (2018). User experience design. In R. West (Ed.), *Foundations of Learning and Instructional Design Technology*. EdTech Books. [https://edtechbooks.org/lidtfoundations/user_experience_design](https://edtechbooks.org/lidtfoundations/user_experience_design)

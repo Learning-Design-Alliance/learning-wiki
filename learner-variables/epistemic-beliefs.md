@@ -13,7 +13,7 @@ generated:
 # Epistemic Beliefs
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 110 claims (73 show a difference, 23 mixed, 14 no difference) · 77 studies (24 causal, 16 qualitative, 11 design, 9 review, 9 associational, 5 theoretical, 3 quant-synthesis), `q1`–`q4` · 6 of 77 report an effect size · 108 claims rest on one study
+> **Evidence** · 112 claims (73 show a difference, 24 mixed, 15 no difference) · 78 studies (25 causal, 16 qualitative, 11 design, 9 review, 9 associational, 5 theoretical, 3 quant-synthesis), `q1`–`q4` · 7 of 78 report an effect size · 110 claims rest on one study
 
 ## Description
 Epistemic (or epistemological) beliefs are what a learner takes knowledge and knowing to be. Learners who see knowledge as certain, simple and given by authority tend to read conflicting sources less critically and to expect quick answers; learners who see it as tentative and evidence-based integrate sources and argue more. Beliefs are measured by questionnaires and interviews and vary by domain. They predict comprehension of conflicting texts and argumentation, moderate inquiry-based designs, and are an outcome that instruction in the nature of science or in sourcing can change.
@@ -146,6 +146,8 @@ Epistemic (or epistemological) beliefs are what a learner takes knowledge and kn
 - [PBL did not significantly change 10th-grade students' attitudes and beliefs toward physics measured by the CLASS](../claims/pbl-no-significant-class-attitude-change.md) [-M] — measured as an outcome of the instruction studied
 - [The citizen science intervention did not significantly change elementary students' epistemic beliefs about the source of scientific knowledge](../claims/cs-intervention-no-effect-source-epistemic-beliefs.md) [-M] — measured as an outcome of the instruction studied
 - [The intervention showed no effects on measures assessing epistemic beliefs and a number of motivational outcomes](../claims/cs-intervention-no-motivational-effects.md) [-M] — measured as an outcome of the instruction studied
+- [Conceptual change about light is highest when a refutational text is read by students with high topic interest and more advanced beliefs about scientific knowledge](../claims/refutational-text-interest-epistemic-beliefs-interaction-light.md) [~M] — an instructional effect differs with it
+- [Fifth graders’ retention of facts stated in a text about light shows no significant difference by text type, topic interest or beliefs about knowledge](../claims/refutational-vs-traditional-text-factual-retention-null-light.md) [-M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Can instruction shift learners' views of how scientific knowledge is made and judged, and do the shifts last?* [Both instructional conditions produced statistically significant pre-test to post-test gains in NOS and SK views, with larger effect sizes in the experimental group](../claims/both-conditions-significant-prepost-gains-larger-experimental-effect-sizes.md) [+M]

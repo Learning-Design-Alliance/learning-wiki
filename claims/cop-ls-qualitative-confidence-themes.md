@@ -107,3 +107,4 @@ Content analysis of the same focus group discussions; the article reports the co
 - [Interviews revealed six themes: enhanced efficiency, improved quality, facilitated reflection, increased interaction, improved collaboration, and concerns about over-reliance](gai-dst-interview-six-themes.md) — related
 - [Friedman test indicated significant differences in self-efficacy across pre-test, post-test, and follow-up in the CoP plus LS group](cop-ls-se-friedman-omnibus.md) — related
 - [Reflective teaching journals revealed four recurring challenge themes, with most tutors self-rating their teaching as acceptable and reporting progressive improvement](pal-fa-reflective-journal-four-themes.md) — related
+- [Teachers’ self-efficacy is positively related to commitment to teaching, more so when self-efficacy is measured as Bandura defined it](teacher-self-efficacy-commitment-synthesis.md) — related

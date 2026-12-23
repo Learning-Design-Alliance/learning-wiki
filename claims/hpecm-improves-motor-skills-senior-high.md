@@ -65,3 +65,4 @@ Descriptive statistics by gender for 1-minute shooting, passing and cutting coor
 - [Multisport enriched PE produces no differential improvement in sport-specific basketball and soccer skills beyond a time effect in both groups](multisport-enriched-pe-no-sport-specific-skill-effects.md) — reports the opposite
 - [Post-test motor performance differences between the game-education and control groups favoured the experimental group](game-education-outperforms-daily-activity-posttest.md) — related
 - [The peer-teaching group scored higher than the control group on chest passing pedagogy already at pre-test, though the gap widened at post-test](chest-pass-pedagogy-pretest-difference.md) — related
+- [Physical practice sessions produced higher basketball passing accuracy than motor imagery alone in adolescents](physical-practice-session-passing-accuracy-exceeds-motor-imagery-alone.md) — related

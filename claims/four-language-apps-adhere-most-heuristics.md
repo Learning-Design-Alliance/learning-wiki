@@ -54,3 +54,4 @@ Expert inspection study in which the researchers, as design experts, tested four
 - [Heuristic evaluation of PEMT by three usability experts identified 127 violations with a mean severity of 3 on a 0-4 scale](pemt-heuristic-evaluation-127-violations.md) — related
 - [The authors report that the user-based heuristic evaluation method is an easier and more cost-effective way to evaluate the usability of educational websites](heuristic-evaluation-cost-effective-educational-websites.md) — related
 - [Heuristic evaluation of the draft eTRIO modules identified 37 usability issues, each rated for severity](etrio-heuristic-evaluation-37-issues.md) — related
+- [Trained student evaluators rate a campus-developed German learning app as less usable than Duolingo and Babbel](campus-built-german-app-rated-less-usable-than-duolingo-and-babbel-by-trained-students.md) — related

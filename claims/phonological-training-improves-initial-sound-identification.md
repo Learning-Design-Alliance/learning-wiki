@@ -69,3 +69,4 @@ Group contrast on the initial sound task after training: "no improvement was fou
 ## Related Claims
 - [An 11-week teacher-delivered phonological awareness intervention significantly improves kindergarten children's phoneme segmentation, letter knowledge, reading, and invented spelling](teacher-delivered-phoneme-awareness-kindergarten-improves-early-literacy.md) — related
 - [Phonological training with or without musical support produced significantly larger gains than traditional teaching on the letter-name reading task in young EFL learners](phonological-training-improves-efl-letter-naming.md) — related
+- [Kindergarteners taught with Starfall scored higher than a teacher-led group on initial phoneme identification, segmentation and deletion in English](starfall-kindergarten-initial-phoneme-segmentation-deletion-higher.md) — related

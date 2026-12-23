@@ -51,3 +51,4 @@ This review's discussion identifies the debriefing phase as where metacognition 
 - [Peer observation and structured debriefing are perceived by students as key opportunities for reflection and learning during simulation](debriefing-peer-observation-reflection.md) — related
 - [Miscalibrated self-assessment in learners risks cognitive bias, clinical reasoning errors, and adverse patient outcomes (theoretical argument)](dunning-kruger-overconfidence-clinical-risk.md) — related
 - [Metacognition in simulation-based education enhances clinical reasoning and decision-making and reduces cognitive biases among health profession learners](metacognition-simulation-enhances-clinical-reasoning.md) — related
+- [In a pilot diagnostic card game, the moderator's debrief after each round is observed to be a key moment for refining students' reasoning](moderator-debrief-key-learning-moment-diagnostic-card-game.md) — a narrower finding that bears on this claim

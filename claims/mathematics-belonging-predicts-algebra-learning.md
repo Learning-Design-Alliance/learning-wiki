@@ -91,3 +91,4 @@ The same follow-up study found "non-Asian racial and ethnic minority students re
 - [Time 1 competence expectancy and sense of belonging to math predicted algebra post-test scores](motivation-predicts-algebra-posttest.md) — possibly the same claim (merge candidate)
 - [Sense of belonging to math predicts intent to pursue math beyond other predictors](sense-of-belonging-predicts-math-intent.md) — related
 - [Growth mindsets were not associated with school belonging, contrary to predictions](growth-mindsets-no-belonging-effect.md) — related
+- [Perceived teacher support is the belonging factor most strongly associated with middle school students’ expectancy, and it adds to expectancy in predicting subject value](teacher-support-strongest-belonging-factor-motivation.md) — related

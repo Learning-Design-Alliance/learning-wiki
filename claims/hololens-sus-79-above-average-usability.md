@@ -80,3 +80,4 @@ SUS questionnaire completed by the eight HL-group students after tutorials. The 
 - [The VR education system scores statistically significantly higher on the System Usability Scale than traditional paper-based education, though the total is only average](vr-system-usability-scale-superior-but-average.md) — related
 - [The contextual VR condition was rated far more usable than the non-contextual condition on a modified SUS-style scale](contextual-vr-usability-4-62-noncontextual-2-96.md) — related
 - [Users rated the gesture-learning totem as highly usable, with a System Usability Scale median of 82.5, above the threshold of 68](sus-median-82-5-gesture-totem.md) — related
+- [Students' usability ratings of a VR chemistry laboratory rose from before to after a redesign adding a tutorial, tool descriptions and undo, in one group with no comparison group](vr-chemistry-lab-usability-ratings-rise-after-tutorial-tool-labels-and-undo-are-added.md) — related

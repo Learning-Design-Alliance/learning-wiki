@@ -13,7 +13,7 @@ generated:
 # Spatial Ability
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 173 claims (116 show a difference, 33 mixed, 24 no difference) · 108 studies (52 causal, 29 associational, 13 review, 9 quant-synthesis, 2 qualitative, 2 theoretical, 1 design), `q1`–`q4` · 29 of 108 report an effect size · 171 claims rest on one study
+> **Evidence** · 179 claims (121 show a difference, 33 mixed, 25 no difference) · 113 studies (56 causal, 29 associational, 14 review, 9 quant-synthesis, 2 qualitative, 2 theoretical, 1 design), `q1`–`q4` · 31 of 113 report an effect size · 177 claims rest on one study
 
 ## Description
 Spatial ability covers mental rotation, visualising objects from other viewpoints, holding visual-spatial information in memory and reasoning about the relations among shapes. It is measured with timed tasks (mental rotation, paper folding, embedded figures). It correlates moderately with mathematics and science achievement and is strongly associated with entry into and success in STEM fields, and training studies show it can be improved. It overlaps with [general cognitive ability](general-cognitive-ability.md) and with visual-spatial [working memory](working-memory.md).
@@ -219,6 +219,12 @@ Spatial ability covers mental rotation, visualising objects from other viewpoint
 - [Visuospatial memory improved over time in both groups, with no significant time × group interaction for the Corsi Block Test](../claims/life-kinetik-corsi-visuospatial-memory-non-significant.md) [+M] — measured as an outcome of the instruction studied
 - [Gesture-based instruction produced a significant posttest advantage in spatial reasoning for EFL learners over traditional instruction.](../claims/gesture-based-efl-spatial-reasoning-gains.md) [+M] — measured as an outcome of the instruction studied
 - [Spatial ability measured by the paper folding test was not a significant predictor of physical exam performance in either training condition](../claims/pft-not-significant-predictor-pe-performance.md) [-M] — learners who differ on it differ in outcomes
+- [Chemistry undergraduates using VR molecular modelling show larger gains on spatial reasoning tests than a group taught with lectures, model kits and desktop software](../claims/chemistry-undergraduates-vr-molecular-modelling-larger-spatial-test-gains-than-kits-and-desktop.md) [+M] — measured as an outcome of the instruction studied
+- [Collaborative model-building in an immersive virtual world is reported to improve spatial abilities](../claims/collaborative-virtual-model-building-spatial-abilities-review.md) [+M] — measured as an outcome of the instruction studied
+- [Creative geometric thinking scores rose from pre- to post-test in kindergarten classes that did digital and paper origami](../claims/origami-kindergarten-creative-geometric-thinking-pre-post-rise.md) [+W] — measured as an outcome of the instruction studied
+- [Memory for a virtual environment correlates with visuospatial working memory but not with how immersed people felt](../claims/visuospatial-working-memory-not-immersion-correlates-with-memory-for-virtual-environments.md) [+M] — learners who differ on it differ in outcomes
+- [Online origami lessons did not significantly change elementary students' spatial visualization, spatial attention, mental rotation or spatial transformation scores](../claims/online-origami-lessons-no-effect-spatial-skill-tests-elementary.md) [-M] — measured as an outcome of the instruction studied
+- [Spatial visualization and geometry scores rose from pre-test to post-test after a 12-week classroom origami program, while arithmetic did not, in one group with no comparison group](../claims/classroom-origami-lessons-pre-post-gains-spatial-visualization-geometry-not-arithmetic.md) [+M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

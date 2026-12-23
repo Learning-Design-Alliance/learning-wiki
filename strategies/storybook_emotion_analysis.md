@@ -63,6 +63,7 @@ Storybook discussion works because narrative provides emotionally rich but low-s
 - [Act It Out](../strategies/act_it_out.md) — embodied extension of character emotion work
 - [Active Listening](active-listening.md) — the facilitation stance that keeps discussion learner-driven
 - [Teachers facilitate peer interactions during storybook reading with open-ended questions and collaborative tasks](open-questions-collaborative-tasks-teacher-facilitation.md)
+- [Pair emotionally rich literature with guided emotional reflection](pair-emotionally-rich-literature-with-guided-emotional-reflection.md)
 
 ## Examples
 - **RULER Approach (Yale Center for Emotional Intelligence)** — uses children's literature with "Mood Meter" prompts so students analyze characters' feelings and locate them on a valence–arousal grid. [https://ei.yale.edu](https://ei.yale.edu)

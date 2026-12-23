@@ -113,6 +113,7 @@ The article recommends that effective institutional governance extend beyond pro
 - [Institutional governance: clear academic integrity guidelines, transparent AI disclosure norms and responsible data governance](institutional-ai-governance-guidelines.md)
 - [Integrate generative AI chatbots into ESL/EFL as complementary mediators under teacher-led, instructionally planned, ethically governed practice](teacher-mediated-human-centered-chatbot-integration-strategy.md)
 - [Establish institutional AI governance guidelines and redesign assessments to prioritize critical thinking and oral presentations over the final report](ai-governance-assessment-redesign-strategy.md)
+- [Introduce chatbots within an institutional framework that supports faculty and protects human teaching](institutional-framework-for-chatbot-integration-higher-education.md)
 
 ## Examples
 -

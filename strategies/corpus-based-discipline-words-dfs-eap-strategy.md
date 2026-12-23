@@ -55,6 +55,7 @@ The article recommends combining corpus-based word lists for a specific discipli
 
 - [Incorporate spaced-repetition MAVL tools into the EFL curriculum and guide hybrid use with traditional methods](incorporate-spaced-repetition-mavl-curriculum.md)
 - [Use digital flashcards as a deliberate vocabulary teaching method in EFL classrooms](digital-flashcards-deliberate-vocabulary-teaching-strategy.md)
+- [Arts vocabulary lessons built on discipline word-frequency lists](frequency-list-arts-vocabulary-lessons-esp.md)
 
 ## Examples
 -

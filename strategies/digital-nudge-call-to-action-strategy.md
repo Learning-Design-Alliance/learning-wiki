@@ -44,7 +44,7 @@ This strategy sends students a digital call to action that nudges them toward co
 ## Claims
 
 - [Digitally nudging students toward a gamified online learning tool produced a significant 5% treatment effect on quiz test performance among first-year Japanese university students](../claims/digital-nudge-5-percent-quiz-treatment-effect.md) [+W]
-- [Few first-year students voluntarily participated in the gamified online learning activities despite being nudged toward them](../claims/low-voluntary-gamified-participation.md) [~W]
+- [Few lower-scoring first-year students used optional gamified practice quizzes despite repeated email nudges](../claims/low-voluntary-gamified-participation.md) [~W]
 - [The study demonstrates the effectiveness of nudging students to complete L2 learning activity](../claims/nudging-effective-for-l2-activity-completion.md) [+W]
 
 ## Related Strategies

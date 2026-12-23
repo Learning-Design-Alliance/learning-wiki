@@ -51,3 +51,4 @@ The article reports, citing Byun and Joung (2018), a meta-analysis of 17 studies
 - [Digital game-based STEM education showed a moderate overall positive effect on students' learning achievement compared with non-digital game instruction (ES = 0.667)](digital-games-moderate-overall-effect-stem-achievement.md) — related
 - [DGBL research in mathematics education shows mixed findings, with some studies reporting positive effects and others no advantage over standard teaching](dgbl-mixed-findings-math.md) — related
 - [Evidence-based digital learning games for computer science in primary education are rare, with only two low-quality studies identified in a systematic review](dgbl-primary-computer-science-rare.md) — related
+- [A meta-analysis reviewed in the paper found that digital games alone had a negligible effect on mathematics anxiety](digital-games-alone-negligible-effect-math-anxiety-review.md) — related

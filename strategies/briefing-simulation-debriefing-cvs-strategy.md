@@ -61,6 +61,7 @@ The article describes a concrete lesson recipe: a 45-minute laboratory class in 
 - [Use a structured one-day simulation program combining pre-briefing, theoretical training, practical skills practice, scenario-based simulation, and video-based debriefing](structured-one-day-simulation-caregiver-training.md)
 - [Integrate IVR as warmup or refresher training with self-guided or peer-to-peer debriefs followed by facilitated large-group debriefing](ivr-warmup-refresher-self-guided-debrief-strategy.md)
 - [Integrate structured 90-minute PBLS simulation sessions with pre-briefing, hands-on scenario practice, and GAS-model debriefing into undergraduate nursing curricula](structured-pbls-simulation-session-structure.md)
+- [Teacher-framed algebra lesson with guided AI tutor work](teacher-framed-ai-tutor-algebra-lesson.md)
 
 ## Examples
 -

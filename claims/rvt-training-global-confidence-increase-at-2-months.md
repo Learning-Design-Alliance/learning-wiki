@@ -49,3 +49,4 @@ Repeated-measures ANOVA of the global communication self-confidence item in the 
 - [RVTs' seven-item communication self-confidence scores significantly increased by 2 months after a 5-day training programme, but not immediately after training](rvt-training-seven-item-confidence-increase-at-2-months.md) — possibly the same claim (merge candidate)
 - [Most participants who implemented their training reported increased self-value, empowerment and self-confidence](rvt-implementers-empowerment-confidence.md) — related
 - [Most participants held positive perceptions of the training programme immediately after completing it](rvt-positive-post-programme-perceptions.md) — related
+- [Self-reported STEM curiosity rises most three months after a multi-day STEM programme rather than immediately](multi-day-stem-program-delayed-self-reported-curiosity.md) — related

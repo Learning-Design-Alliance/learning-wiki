@@ -53,3 +53,4 @@ Review reports the Campbell and Moran (2014) study using a 17-inch notebook with
 - [Quiet eye training prolonged total fixation time during pressured putting](qe-training-prolongs-total-fixation-time.md) — related
 - [Experts show longer fixation durations only in ELN videos, with no overall expertise main effect](fixation-duration-expertise-video-interaction.md) — related
 - [Eye-tracking fixation patterns differed by modality during process simulation: natural-interaction users fixated the tie-dye fabric and virtual hand less long than controller users](fixation-patterns-differ-by-interaction-modality.md) — related
+- [Gaze-cued shooting practice reduces the number of fixations on hoop, backboard and net, while ordinary practice shows no significant change](gaze-cued-practice-reduces-fixation-count.md) — a narrower finding that bears on this claim

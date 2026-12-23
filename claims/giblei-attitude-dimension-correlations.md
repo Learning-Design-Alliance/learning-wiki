@@ -68,3 +68,4 @@ Pearson correlation analysis of posttest scores in both groups found enthusiasm 
 - [GIBLEI did not significantly change students' views of biology as a career](giblei-career-attitude-non-significant.md) — related
 - [GIBLEI promoted gender equity in biology attitudes while gender gaps persisted under traditional instruction](giblei-gender-equity-in-attitudes.md) — related
 - [Using virtual laboratories in university biology study is associated with stronger connections between students' research skills and their attitudes toward the learning environment](virtual-labs-stronger-research-skills-environment-attitude-link.md) — related
+- [Motivation measures are more interconnected among biology students who completed self-regulated learning training than among control students](motivation-variables-more-interconnected-after-srl-training-biology.md) — related

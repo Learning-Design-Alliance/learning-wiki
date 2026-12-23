@@ -54,3 +54,4 @@ In the randomized 2×2 experiment (N = 235), the GLM analysis with visual cognit
 - [Cognitive load shows a triple interaction with visual cognitive style, pacing, and visualization, driven by the static pictures condition](cognitive-load-triple-interaction-visual-style.md) — related
 - [Visual cognitive style, pacing, and visualization interact: highly developed visualizers learn poorer with self-paced static pictures than with system-paced static pictures](triple-interaction-visual-style-pacing-visualization.md) — related
 - [No significant effects of verbal cognitive style on learning outcome in the pacing and visualization experiment](verbal-cognitive-style-null-learning-outcome.md) — related
+- [Spoken text helps more with dynamic pictures than with static ones](modality-effect-larger-dynamic-than-static-pictures.md) — related

@@ -61,3 +61,4 @@ Thematic synthesis of 28 empirical studies (2015-2025) on teacher-AI co-design o
 - [IDs used GenAI as a design partner or personal assistant to streamline the design process](genai-design-partner-streamline-process.md) — related
 - [Fourteen types of teaching and learning methods/strategies were identified in ChatGPT-integrated lesson plans, led by cooperative learning (7/29)](fourteen-teaching-methods-chatgpt-lesson-plans.md) — related
 - [ChatGPT and DeepSeek show complementary pedagogical strengths in higher education: ChatGPT in creative ideation and motivation, DeepSeek in analytical accuracy](chatgpt-deepseek-complementary-strengths.md) — related
+- [Early childhood education students who planned mathematics learning situations with AI tools and prompt instruction scored slightly higher than classes planning without AI](ai-supported-lesson-planning-slightly-higher-performance-preservice-early-childhood.md) — related

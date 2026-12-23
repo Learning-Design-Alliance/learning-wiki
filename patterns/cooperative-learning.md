@@ -30,7 +30,7 @@ sources:
 # Cooperative Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 108 claims (73 for, 34 mixed, 1 against) · 89 studies (50 causal, 19 quant-synthesis, 7 review, 6 design, 4 theoretical, 2 associational, 1 qualitative), `q1`–`q4` · 29 of 89 report an effect size · 98 claims rest on one study
+> **Evidence** · 110 claims (74 for, 35 mixed, 1 against) · 90 studies (51 causal, 19 quant-synthesis, 7 review, 6 design, 4 theoretical, 2 associational, 1 qualitative), `q1`–`q4` · 30 of 90 report an effect size · 100 claims rest on one study
 
 ## Description and scope
 
@@ -157,6 +157,8 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Cooperative learning significantly increased 6th graders' self-efficacy in Portuguese](../claims/cooperative-learning-raises-portuguese-self-efficacy.md) [+W] — attached 2026-12-11 from Silva et al. (2024), which proposed "Use cooperative graffiti and roundtable to increase creative writing skills and self-efficacy beliefs"; tests this page's relationship.
 - [QR-code-supported cooperative learning significantly improved cognitive achievement from pre- to post-test, with a large repeated-measures effect, in a higher-education sport-technology course](../claims/qr-cooperative-learning-cognitive-gains.md) [+W] — attached 2026-12-12 from Rakha AH (2025), which proposed "Lesson-level design pattern: five cooperative learning techniques each supported by QR code technology".
 - [A structured, tech-supported Cooperative Learning intervention produced greater improvement in observed cooperative behaviour than business-as-usual instruction (significant time × group interaction).](../claims/tech-supported-cl-increases-observed-cooperative-behaviour.md) [+W] — attached 2026-12-17 from Zagni et al. (2026), which proposed "Three Cooperative Learning lesson formats (group inquiry, group project, jigsaw) each embedding all key design principles".
+- [Nursing students' self-reported creative thinking disposition rose from pre-test to post-test over a 14-week cooperative learning course, in one group with no comparison group](../claims/self-reported-creative-thinking-disposition-rose-cooperative-nursing-course-one-group.md) [+W] — attached 2026-12-23 from Dilek Erden (2026), which proposed "Cooperative patient-education planning course for nursing students"; tests this page's relationship.
+- [Nursing students' self-reported learning motivation rose over a cooperative learning course while their self-reported learning strategies did not change significantly, in one group with no comparison group](../claims/self-reported-motivation-rose-learning-strategies-unchanged-cooperative-nursing-course.md) [~W] — attached 2026-12-23 from Dilek Erden (2026), which proposed "Cooperative patient-education planning course for nursing students"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

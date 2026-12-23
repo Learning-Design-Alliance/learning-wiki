@@ -28,7 +28,7 @@ sources:
 # Flipped Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 268 claims (171 for, 91 mixed, 6 against) · 173 studies (113 causal, 24 quant-synthesis, 13 review, 12 design, 6 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 50 of 173 report an effect size · 256 claims rest on one study
+> **Evidence** · 271 claims (173 for, 92 mixed, 6 against) · 176 studies (116 causal, 24 quant-synthesis, 13 review, 12 design, 6 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 52 of 176 report an effect size · 259 claims rest on one study
 
 ## Conditional relationship
 
@@ -309,6 +309,9 @@ Claims from the calculus study behind a core claim, read on 2026-10-15 and left 
 - [The pass rate (score ≥ 60) was significantly higher in the MOOC-based flipped classroom group than in the lecture-based group](../claims/mooc-flipped-higher-pass-rate.md) [+W] — attached 2026-12-17 from Ding Haofeng et al. (2026), which proposed "Three-phase MOOC-based flipped classroom model: knowledge transfer before class, internalization during class, expansion after class"; tests this page's relationship.
 - [Inverted classroom students scored slightly higher on pathophysiology quizzes and final exams than traditional lecture-based students, but the differences were not statistically significant](../claims/inverted-classroom-pathophysiology-scores-not-significant.md) [~W] — attached 2026-12-22 from Hui Lin et al. (2021), which proposed "Inverted classroom pattern for pathophysiology: pre-class videos and team presentations followed by in-class discussion"; tests this page's relationship.
 - [Most inverted classroom students reported increased learning motivation, better content understanding, and improved self-learning and problem-solving abilities](../claims/inverted-classroom-improves-motivation-self-learning.md) [+W] — attached 2026-12-22 from Hui Lin et al. (2021), which proposed "Inverted classroom pattern for pathophysiology: pre-class videos and team presentations followed by in-class discussion".
+- [Chinese non-English-major undergraduates in a flipped pronunciation class scored higher on a pronunciation post-test than a class taught by lecture](../claims/flipped-pronunciation-module-higher-posttest-than-lecture-class.md) [+W] — attached 2026-12-23 from Zhang et al. (2025), which proposed "Flipped classroom module for English pronunciation"; tests this page's relationship.
+- [Self-rated critical thinking, self-confidence, problem solving and willingness to serve older adults rose within a flipped, case-based gerontology cohort but not significantly within a lecture cohort](../claims/self-rated-caregiving-competence-rose-within-flipped-case-group.md) [+M] — attached 2026-12-23 from Shang-Yu Yang et al. (2025), which proposed "Flipped gerontology course with case discussion, expert lecture and activity leading"; tests this page's relationship.
+- [Adding a flipped classroom to ECG drawing shows no significant difference in residents' ECG test scores compared with drawing alone](../claims/adding-flipped-classroom-to-ecg-drawing-no-significant-difference.md) [~W] — attached 2026-12-23 from Sung Heng-You et al. (2025), which proposed "Flipped ECG session built on microvideos and pre-submitted questions"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

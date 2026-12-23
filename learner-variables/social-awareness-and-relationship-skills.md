@@ -13,7 +13,7 @@ generated:
 # Social Awareness and Relationship Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 384 claims (247 show a difference, 80 mixed, 57 no difference) · 273 studies (119 causal, 53 review, 50 associational, 21 quant-synthesis, 18 qualitative, 7 design, 5 theoretical), `q1`–`q4` · 75 of 273 report an effect size · 375 claims rest on one study
+> **Evidence** · 391 claims (254 show a difference, 80 mixed, 57 no difference) · 276 studies (122 causal, 53 review, 50 associational, 21 quant-synthesis, 18 qualitative, 7 design, 5 theoretical), `q1`–`q4` · 79 of 276 report an effect size · 382 claims rest on one study
 
 ## Description
 Social awareness is the ability to take another person's perspective, read their feelings and understand the social norms of a setting; relationship skills are the ability to make and keep positive relationships, cooperate, communicate clearly and handle conflict. They are usually measured by parent, teacher and self-report rating scales of social-emotional competence, and by self-report scales of empathy and of how well a learner feels they fit in.
@@ -438,7 +438,14 @@ The page overlaps with [emotional intelligence](emotional-intelligence.md), whic
 - [The intervention produced significant effects across all three empathy subdimensions, with moderate effects on cognitive empathy and large effects on emotional and behavioral empathy](../claims/drama-literature-empathy-subdimension-effects.md) [+W] — measured as an outcome of the instruction studied
 - [The intervention reduces peer relationship problems (SDQ) in an exploratory secondary analysis](../claims/soroban-intervention-reduces-peer-relationship-problems-sdq.md) [+M] — measured as an outcome of the instruction studied
 - [Self-reported therapeutic relationship skills rose primarily during Phase One, with no additional statistically significant gain after the simulation phase](../claims/relational-skills-gain-phase-one-only.md) [+M] — measured as an outcome of the instruction studied
-- [VR-based learning significantly enhances student empathy compared to conventional instructional methods in history education](../claims/vr-enhances-student-empathy.md) [+W] — measured as an outcome of the instruction studied
+- [Students taught history with VR rated their empathy higher than a non-randomised group taught with text and lectures](../claims/vr-enhances-student-empathy.md) [+W] — measured as an outcome of the instruction studied
+- [A 13-session personal, social and emotional skills programme at basketball schools raised male adolescents' self-reported positive behaviour skills more than no programme](../claims/basketball-school-skills-programme-self-reported-positive-behaviour.md) [+M] — measured as an outcome of the instruction studied
+- [A basketball school skills programme had smaller effects on male adolescents' self-reported emotional skills than on cooperation](../claims/basketball-skills-programme-smaller-effects-emotional-skills.md) [+M] — measured as an outcome of the instruction studied
+- [A basketball school skills programme raised male adolescents' self-reported personal and social responsibility more than no programme](../claims/basketball-skills-programme-self-reported-responsibility.md) [+M] — measured as an outcome of the instruction studied
+- [A basketball school skills programme raised male adolescents' self-reported prosocial behaviour towards teammates and opponents more than no programme](../claims/basketball-skills-programme-self-reported-prosocial-behaviour.md) [+M] — measured as an outcome of the instruction studied
+- [A ten-lesson social and emotional learning program slightly increased how often teachers observed children aged 5–9 expressing anger constructively, compared with control classes](../claims/sel-program-increases-teacher-observed-constructive-anger-expression-ages-5-9-poland.md) [+W] — measured as an outcome of the instruction studied
+- [A ten-lesson social and emotional learning program slightly increased how often teachers observed children aged 5–9 naming their own and others' feelings, compared with control classes](../claims/sel-program-increases-teacher-observed-emotion-recognition-ages-5-9-poland.md) [+W] — measured as an outcome of the instruction studied
+- [Nursing interns taught with BOPPPS ward rounds and empathy mapping reported higher empathy and communication skills than interns in routine ward rounds](../claims/boppps-empathy-mapping-ward-rounds-self-reported-empathy-communication.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Devereux Student Strengths Assessment (DESSA)** (LeBuffe, Naglieri & Shapiro, 2012): parent or teacher rating of social-emotional competencies, including social awareness and relationship skills, from kindergarten to grade 8, with a short screening form (DESSA-mini).

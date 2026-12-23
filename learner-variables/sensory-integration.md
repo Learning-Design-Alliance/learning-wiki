@@ -13,7 +13,7 @@ generated:
 # Sensory Integration
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 24 claims (16 show a difference, 5 mixed, 3 no difference) · 14 studies (8 causal, 2 qualitative, 1 quant-synthesis, 1 review, 1 associational, 1 design), `q2`–`q3` · 4 of 14 report an effect size · 24 claims rest on one study
+> **Evidence** · 25 claims (17 show a difference, 5 mixed, 3 no difference) · 15 studies (9 causal, 2 qualitative, 1 quant-synthesis, 1 review, 1 associational, 1 design), `q2`–`q3` · 5 of 15 report an effect size · 25 claims rest on one study
 
 ## Description
 Sensory integration is the brain's capacity to receive, process and organise information arriving through several senses at once, such as sights, sounds, smells and touch, and turn it into appropriate physical and emotional responses. When it is difficult for a learner, sensory input can interfere with focusing on reading, writing or mathematics, and the LVN describes knock-on effects on peer relationships, participation in class activities and sleep, all of which can make learning and engagement harder. Learners can have higher or lower thresholds for input in a given sense, and difficulty can show as over-sensitivity or as sensory-motor difficulty. The LVN covers it from pre-kindergarten to grade 12, and notes that its link with mathematics performance weakens as children get older. It is measured with sensory profiles completed by parents, teachers or learners themselves, and with clinical test batteries of visual, tactile and kinaesthetic processing and motor performance. It overlaps with [self-regulation](self-regulation.md), since integration combines sensory processing with behavioural regulation, and with [learning disabilities and developmental differences](learning-disabilities.md).
@@ -59,6 +59,7 @@ Sensory integration is the brain's capacity to receive, process and organise inf
 - [MAST improves vestibular, tactile, and proprioceptive function in preschool children, with significant group × time interactions](../claims/mast-improves-sensory-integration.md) [+M] — measured as an outcome of the instruction studied
 - [VRG training outperformed standard occupational therapy on motor proficiency and sensory-integrative functions in children with Down syndrome](../claims/vrg-down-syndrome-motor-outperformed-ot.md) [+M] — measured as an outcome of the instruction studied
 - [Tactile simulation can bridge the sensory gap between physical and virtual heritage experiences](../claims/tactile-simulation-bridges-sensory-gap-virtual-heritage.md) [+M] — measured as an outcome of the instruction studied
+- [Preschoolers with moderate sensory integration challenges had better parent-rated sensory integration when half their therapy sessions were replaced by basketball training](../claims/basketball-plus-sensory-integration-therapy-parent-rated-sensory-function.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Sensory Profile 2 (SP2)** (Dunn, 2014): parent and teacher questionnaires on sensory processing, praxis and social participation from birth to about 15, in several languages.

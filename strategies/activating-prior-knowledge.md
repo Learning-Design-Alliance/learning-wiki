@@ -101,6 +101,7 @@ Retrieval of relevant prior knowledge at the start of instruction improves compr
 - [Use entry diagnostic assessment, online bridging resources and embedded contextual mathematical support to close the mathematics transition gap](maths-diagnostic-and-bridging-strategy.md)
 - [Integrative reconciliation closing activities to strengthen cognitive structure](integrative-reconciliation-closing-activities.md)
 - [Activate prior knowledge with open-ended questions, discussion, and predictions](open-ended-questions-prior-knowledge-science.md)
+- [Cognitively guided physics lesson with an advance organiser](cognitively-guided-physics-lesson-advance-organiser.md)
 
 ## Examples
 - **[KWL charts](https://www.readingrockets.org/strategies/kwl)** — a widely used reading-comprehension routine in which students list what they Know and Want to learn before reading, then return to record what they Learned.

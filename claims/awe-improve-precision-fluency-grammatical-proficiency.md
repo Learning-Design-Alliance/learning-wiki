@@ -70,3 +70,4 @@ Systematic literature review synthesizing 50 empirical studies published 2019–
 - [AWE effects on writing quality proper are mixed: several systems improved text quality, but PEG Writing showed no significant quality gains](awe-writing-quality-mixed.md) — related
 - [AI-assisted instruction produced significantly larger writing score gains than conventional instruction, with an effect size of d = 1.03](ai-writing-gains-pakistani-esl.md) — a narrower finding that bears on this claim
 - [Pakistani ESL teachers integrated AI writing aids such as Grammarly and QuillBot into structured classroom activities](teachers-structured-ai-integration-practices-esl.md) — related
+- [Automated scores that mainly reflect grammatical accuracy should not be read as a full measure of writing proficiency, a review argues](automated-grammar-scores-not-full-measure-of-writing-proficiency.md) — related

@@ -80,3 +80,4 @@ The report cites a recent cost-benefit study of Children's Aid community schools
 - [Comprehensive community school interventions show positive impacts on student outcomes including attendance, achievement, graduation, and reduced achievement gaps](community-schools-comprehensive-positive-impact.md) — a broader claim this one bears on
 - [Implementing dialogic leadership is associated with improved academic outcomes, reduced absenteeism and increased learning progress](dialogic-leadership-improves-academic-outcomes.md) — related
 - [Absenteeism is significantly negatively associated with academic performance](absenteeism-negative-academic-performance.md) — related
+- [Among New York community schools, offering a school-based health center was associated with lower high school chronic absenteeism](school-based-health-centers-lower-high-school-chronic-absenteeism.md) — a narrower finding that bears on this claim

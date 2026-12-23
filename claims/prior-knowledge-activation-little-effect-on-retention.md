@@ -9,7 +9,7 @@ generated:
   at: 2026-09-25
 evidence_strength: weak
 newest_evidence: 1992
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: woloshyn-1992
     resource: "https://eric.ed.gov/?id=ED356949"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i0` negligible
-> **Currency** · newest study 1992 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 1992 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 5 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
@@ -58,3 +58,4 @@ Experiment 2 activation analysis: students talked 1.5 minutes about topic-releva
 - [Analyzing a problem before reading facilitates overall free recall of a relevant expository text](exp2-problem-analysis-total-recall-gain.md) — related
 - [Available prior knowledge affects learning only when it is activated before the task](activation-required-prior-knowledge-effects.md) — reports the opposite
 - [Learning facts about unfamiliar individuals without prior knowledge produced negative learning across rounds, while mediated learning improved (Experiment 2)](negative-learning-unfamiliar-facts-exp2.md) — related
+- [Fifth graders’ retention of facts stated in a text about light shows no significant difference by text type, topic interest or beliefs about knowledge](refutational-vs-traditional-text-factual-retention-null-light.md) — related

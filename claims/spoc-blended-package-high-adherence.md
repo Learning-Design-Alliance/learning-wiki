@@ -74,3 +74,4 @@ Intervention adherence assessed using platform-generated learning records and in
 - [Participants who watched the intervention video completely and with concentration benefited more from it](treatment-fidelity-concentration-benefit.md) — related
 - [The Me and the Us of Emotions program was feasible in the school context, with high adherence, attendance, and participant responsiveness](me-us-program-feasible-high-adherence-attendance.md) — related
 - [All experimental-group participants completed the full 11-module microlearning series, viewing each module at least twice](full-completion-and-repeat-viewing-microlearning-modules.md) — related
+- [The authors report higher video completion, quiz participation and forum interaction in platform logs of an AI-supported 5E blended course, without printing the figures](ai-supported-5e-blended-course-higher-logged-platform-participation.md) — related

@@ -81,6 +81,7 @@ Emotions are not noise around learning but causal inputs to it: achievement emot
 - [Action-Oriented Feedback](action-oriented-feedback.md) — validation is the relational precondition for feedback to be acted on
 - [Wise Feedback](wise-feedback.md) — pairs validation of the relationship with explicit high expectations
 - [Explicitly normalize the discomfort of not understanding, and coach participants to ask questions early and often](nitarp-normalize-feeling-stupid-ask-questions.md)
+- [Validating a young child's emotion without endorsing the behaviour](validating-emotion-without-endorsing-behaviour.md)
 
 ## Examples
 - **Wise feedback interventions** (Yeager et al., 2014): teachers attached a brief note to critical essay feedback stating they held the student to high standards because they knew the student could meet them — trust in the validator made the criticism usable.

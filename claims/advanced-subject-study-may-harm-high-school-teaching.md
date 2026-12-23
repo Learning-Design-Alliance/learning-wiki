@@ -47,3 +47,4 @@ Editorial argument (theoretical opinion, no data) in the Journal of Educational 
 ## Related Claims
 - [The authors' data supports that Calculus 1 need not be a prerequisite for lower-level CS courses](calculus1-need-not-prerequisite-lower-level-cs.md) — related
 - The editorial argues that a school system cannot be successfully conducted without some sort of unification and standardization — related
+- [An opinion article argues that an engineering degree without pedagogical preparation does not equip instructors to teach foundational sciences well](engineering-degree-alone-does-not-qualify-to-teach-basic-sciences-argument.md) — related

@@ -57,3 +57,4 @@ Quasi-experimental posttest comparison of two intact classes (N = 35 each) after
 - The authors interpret the experimental group's score increase as larger than the control group's, suggesting a possible but unsatisfied effect of error correction — related
 - [Supplementary textbook use (Khate Sefid) improves reading comprehension of Iranian female high school EFL learners compared with the national textbook alone](khate-sefid-supplementary-textbook-improves-reading-comprehension.md) — related
 - [Learning-oriented assessment significantly improves Iranian EFL learners' reading comprehension compared with traditional assessment (d = 1.26)](loa-improves-efl-reading-comprehension-iran.md) — related
+- [High school EFL students using a Text CNN reading tool alongside usual teaching had a higher mean reading comprehension score afterwards than students taught by usual methods alone](text-cnn-reading-tool-higher-mean-reading-comprehension.md) — related

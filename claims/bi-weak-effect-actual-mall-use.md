@@ -54,3 +54,4 @@ Structural model assessment in the same PLS-SEM survey study (n = 396). The arti
 - [The modified UTAUT model accounts for 62% of variance in behavioral intention and 19% of variance in use behavior.](modified-utaut-variance-explained-mall.md) — related
 - [Performance expectancy significantly predicts both behavioral intention and actual use of MALL.](performance-expectancy-predicts-intention-and-use.md) — related
 - [MALL effect sizes show no visible correlation with grade level or sample size](mall-effect-independent-of-grade-and-sample-size.md) — related
+- [Students' stated willingness to use chatbots exceeds their sustained use, a review of higher education studies reports](chatbot-acceptance-intentions-exceed-sustained-use-review.md) — related

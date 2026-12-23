@@ -72,3 +72,4 @@ The Results section states there "was a large effect size for the intervention o
 - [In one nonrandomised quasi-experiment, a BOPPPS-based blended teaching class scored significantly higher on final examination and process assessment than a traditional lecture-based class](boppps-higher-final-exam-process-assessment.md) — a broader claim this one bears on
 - [The integrated group outperformed the conventional group on case-based problem-solving and transfer tasks but not on multiple-choice questions](integrated-better-transfer-not-mcq.md) — related
 - [The jigsaw post-test advantage held for fill-in-the-blank and short-answer items but not for multiple-choice items](jigsaw-advantage-constructed-response-not-mcqs.md) — related
+- [Teaching with a pop culture case was not associated with better in-class essay scores than teaching with a traditional case](pop-culture-case-no-difference-in-class-essay-scores.md) — related

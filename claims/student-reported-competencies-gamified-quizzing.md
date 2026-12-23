@@ -67,3 +67,5 @@ Thematic analysis of open-ended questionnaire responses, coded independently by 
 - [Teachers rated peer feedback's contribution to competence development highest for teamwork (M = 4.9), followed by critical reflective thinking and communication (M = 4.80)](peer-feedback-highest-agreement-teamwork-nursing-teachers.md) — related
 - [Qualitative analysis found students attributed increased motivation, interest and teaching self-confidence to the gamified course](qualitative-gamification-motivation-confidence.md) — related
 - Student interviews reported increased interest, participation, confidence, and perceived critical thinking gains across subjects — related
+- [Pharmacy students rate teamwork lower in an online discussion seminar with breakout rooms than in an in-person team quiz game](online-breakout-seminar-teamwork-rated-lower-than-in-person-game.md) — related
+- [Pharmacy students rate a team quiz-game seminar higher for engagement and teamwork than an open-ended discussion seminar](students-rate-team-quiz-game-seminar-more-engaging-than-discussion.md) — related

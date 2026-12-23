@@ -68,3 +68,4 @@ Subgroup analysis by gender within the main RCT model with interaction terms; th
 - [Post-test Y Balance Test reach distances did not differ significantly between boys and girls, although all descriptive averages favored girls](no-significant-gender-difference-ybt-girls-descriptively-higher.md) — related
 - [Within the reconstruction-based intervention boys show significantly higher intrinsic motivation than girls, with a very small effect; no gender differences appear in the other interventions](reconstruction-group-gender-gap-favoring-boys.md) — related
 - [Gender moderates quasi-experimental effects, with male-only samples showing larger effects than female-only and mixed samples](gender-moderates-video-game-effects.md) — related
+- [In the soccer-based unit, girls showed a larger normalized gain than boys, while gains in the comparison group were similar](soccer-stem-unit-larger-normalized-gain-girls-than-boys.md) — reports the opposite

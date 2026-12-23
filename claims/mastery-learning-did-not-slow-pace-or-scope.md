@@ -9,7 +9,7 @@ generated:
   at: 2026-10-02
 evidence_strength: moderate
 newest_evidence: 1985
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: fitzpatrick-1985
     resource: "https://eric.ed.gov/?id=ED255556"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 1985 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 1985 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Teachers reported covering the same amount of material after training as in prior years, and neither pace nor presentation time was adversely affected. [→ Fitzpatrick 1985](#fitzpatrick-1985)
@@ -65,3 +65,4 @@ Teacher self-reports at semester's end indicated the same amount of material was
 - [The authors interpret the null result as partly reflecting a tension between adaptive mastery learning and curricular coverage: students who master early topics slowly may not reach later topics tested by the state assessment](adaptive-mastery-versus-coverage-tension-null-result.md) — reports the opposite
 - [Trained teachers allocated about 20 percent of class time to the feedback-corrective/enrichment loop after staff development, having devoted virtually none before](training-increases-feedback-corrective-loop-time.md) — related
 - [Teachers viewed district pacing calendars and standardized assessments as impediments when they pressured rushing through material regardless of mastery](pacing-calendars-standardized-assessments-impediments.md) — related
+- [Seventh graders required to restudy missed quiz items reach higher chapter scores than classmates who are quizzed without feedback or restudy](mastery-learning-raises-chapter-achievement-sailing-seventh-grade.md) — related

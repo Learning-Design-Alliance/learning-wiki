@@ -69,3 +69,4 @@ Effect size row from Table 1 (attentional deployment family, trait EI). The prin
 ## Related Claims
 - [A meta-analysis of 90 studies coded 200 effect sizes from 23,174 adult participants linking EI to ER strategy families](ei-er-meta-90-studies-23174-adults.md) — a broader claim this one bears on
 - [Mindfulness correlates positively and significantly with trait emotional intelligence in Portuguese adolescents](mindfulness-positive-correlation-trait-ei-adolescents.md) — related
+- [Pre-service teachers who ruminated more during an internship reported more emotional exhaustion and more insecurity about their professional behavior](rumination-higher-exhaustion-insecurity-teaching-internship.md) — related

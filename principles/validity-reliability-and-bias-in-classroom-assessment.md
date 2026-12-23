@@ -36,7 +36,7 @@ sources:
 # Validity, Reliability, and Bias in Classroom Assessment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 575 claims (323 for, 222 mixed, 30 against) · 432 studies (134 associational, 104 design, 79 causal, 55 review, 37 theoretical, 17 quant-synthesis, 6 qualitative), `q1`–`q4` · 44 of 432 report an effect size · 563 claims rest on one study
+> **Evidence** · 577 claims (325 for, 222 mixed, 30 against) · 433 studies (134 associational, 104 design, 79 causal, 56 review, 37 theoretical, 17 quant-synthesis, 6 qualitative), `q1`–`q4` · 44 of 433 report an effect size · 565 claims rest on one study
 
 ## Conditional relationship
 
@@ -419,6 +419,8 @@ Claims linked to this page that do not bear on its relationship, a step or a sit
 - [VR simulator assessment scores significantly predict real-life training transfer performance in marine engineering (R2 adj = 0.436)](../claims/vr-assessment-predicts-real-life-transfer.md) [+W] — attached 2026-12-22 from Simen Hjellvik (2024), which proposed "Use VR simulator assessment as a concurrent-validity predictor of real-life competency before operating actual equipment"; tests this page's relationship.
 - [HMD VR and 3D desktop VR assessments show no significant difference in concurrent validity for predicting training transfer](../claims/hmd-vs-desktop-vr-transfer-validity-null.md) [~W] — attached 2026-12-22 from Simen Hjellvik (2024), which proposed "Use VR simulator assessment as a concurrent-validity predictor of real-life competency before operating actual equipment".
 - [Teacher ratings of student disruptions are strongly affected by the student group taught, whereas teacher self-ratings of their own instructional behaviors are less affected](../claims/student-group-effects-disruption-versus-self-ratings.md) [+W] — attached 2026-12-23 from Jung et al. (2026), which proposed "Match teaching-quality assessment scales to the intended conceptualization and combine multiple rating perspectives"; tests this page's relationship.
+- [Automated scores that mainly reflect grammatical accuracy should not be read as a full measure of writing proficiency, a review argues](../claims/automated-grammar-scores-not-full-measure-of-writing-proficiency.md) [+W] — attached 2026-12-23 from Shailendra Narayan Shevkar (2026), which proposed "Keep teacher judgement in charge of high-stakes decisions based on AI language assessment"; tests this page's relationship.
+- [AI speaking assessment trained mainly on certain varieties of English may disadvantage learners with other accents, a review argues](../claims/speech-scoring-may-disadvantage-underrepresented-english-accents.md) [+W] — attached 2026-12-23 from Shailendra Narayan Shevkar (2026), which proposed "Keep teacher judgement in charge of high-stakes decisions based on AI language assessment"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

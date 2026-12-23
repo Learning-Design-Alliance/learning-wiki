@@ -58,3 +58,4 @@ Mixed-effect regression with Bonferroni post hoc correction across 160 adolescen
 - [Reasoning-enabled LLM modes improved accuracy but required excessively long generation times, creating a speed-accuracy trade-off](llm-reasoning-speed-accuracy-tradeoff-dental-exam.md) — related
 - [Gamified driving interventions may reduce unsafe driving by reducing boredom, but visual cues can increase cognitive workload and slow reaction times](gamification-reduces-boredom-visual-cues-workload.md) — a narrower finding that bears on this claim
 - [Tasks can be designed to create a perceived trade-off between accuracy and realism that requires sensemaking to resolve](accuracy-realism-task-design.md) — related
+- [Extra sports classes, in VR or in person, are followed by faster n-back reaction times than regular physical education alone in adolescents with excess body weight](extra-sports-classes-vr-or-physical-faster-n-back-reaction.md) — related

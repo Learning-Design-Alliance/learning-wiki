@@ -58,3 +58,4 @@ The review's synthesis of the automated assessment literature identifies bias ag
 - [Explicit prompt-level anti-bias instructions fail to prevent style-based grading bias in LLMs](prompt-instructions-fail-to-debias-llm-grading.md) — a narrower finding that bears on this claim
 - [AI writing platforms frequently misflag locally appropriate Pakistani English expressions as errors](ai-flags-pakistani-english-as-errors.md) — a narrower finding that bears on this claim
 - [Generative AI models trained predominantly on Western corpora risk reproducing and amplifying cultural biases in LMIC educational settings](western-corpora-cultural-bias-risk-lmic-ai.md) — possibly the same claim (merge candidate)
+- [AI speaking assessment trained mainly on certain varieties of English may disadvantage learners with other accents, a review argues](speech-scoring-may-disadvantage-underrepresented-english-accents.md) — a narrower finding that bears on this claim

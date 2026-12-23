@@ -13,7 +13,7 @@ generated:
 # Creativity
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 244 claims (183 show a difference, 44 mixed, 17 no difference) · 139 studies (68 causal, 26 associational, 20 review, 11 quant-synthesis, 7 design, 4 theoretical, 3 qualitative), `q1`–`q3` · 35 of 139 report an effect size · 238 claims rest on one study
+> **Evidence** · 245 claims (184 show a difference, 44 mixed, 17 no difference) · 140 studies (69 causal, 26 associational, 20 review, 11 quant-synthesis, 7 design, 4 theoretical, 3 qualitative), `q1`–`q3` · 36 of 140 report an effect size · 239 claims rest on one study
 
 ## Description
 Creativity as a learner characteristic is the ability to produce ideas that are both new and fitting. It is most often measured with divergent-thinking tests (how many and how varied the uses someone can find for an object). It correlates with intelligence and with achievement, including in mathematics, where generating several solution paths may deepen understanding. Creativity can also be an outcome that instruction aims at; this page is about learners who differ in it.
@@ -283,6 +283,7 @@ Creativity as a learner characteristic is the ability to produce ideas that are 
 - [Students' eye-tracking experiment hypotheses were only partly verified, and the most creative phase was test preparation and discussion rather than data collection](../claims/student-hypotheses-partially-verified.md) [~M] — measured as an outcome of the instruction studied
 - [Dark mode is reported to weigh reduced blue light exposure against decreased visibility and possible adverse impacts on children's creativity and mood](../claims/dark-mode-blue-light-visibility-mood-tradeoff.md) [~W] — measured as an outcome of the instruction studied
 - [VR and PC groups showed no significant differences in analogy, logical thinking, or creative thinking tests](../claims/vr-no-difference-analogy-logic-creative.md) [-M] — measured as an outcome of the instruction studied
+- [Nursing students who report stronger creative thinking dispositions also report stronger self-regulated learning, before and after a cooperative learning course](../claims/creative-thinking-disposition-correlates-self-regulated-learning-nursing-students.md) [+M] — learners who differ on it differ in outcomes
 
 ## Related Learner Variables
 

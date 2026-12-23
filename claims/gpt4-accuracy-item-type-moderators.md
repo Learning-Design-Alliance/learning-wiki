@@ -66,3 +66,4 @@ Narrative synthesis of performance moderators across 19 examination studies in t
 - [Student responses to equivalent physics questions show strong context dependence](context-dependence-physics-responses.md) — related
 - [ChatGPT showed moderate accuracy in determining appropriate imaging steps in breast cancer screening and evaluation of breast pain, but could provide justification for incorrect decisions](chatgpt-radiology-moderate-accuracy.md) — a narrower finding that bears on this claim
 - [ChatGPT explanations contained at least one significant insight in 88.9% of responses, with a paradoxical insight decrease for Step 2CK under forced justification](chatgpt-explanations-significant-insight-prevalence.md) — related
+- [AI models made more errors on dentistry exam questions that students also found harder, in an exploratory analysis of the 2019 exam](ai-error-rates-rise-with-student-item-difficulty-enade-2019.md) — a narrower finding that bears on this claim

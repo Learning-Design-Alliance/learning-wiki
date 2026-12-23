@@ -47,3 +47,4 @@ Subjective mental workload measurement using the NASA Task Load Index after the 
 ## Related Claims
 - [Perceived mental workload does not differ between 3D VR and 2D video acclimatisation groups](nasa-tlx-no-difference-3d-vr.md) — related
 - Under NASA TLX, AR-group students felt more frustrated but believed they performed relatively better, with nearly equal overall workload scores — related
+- [Perceived task workload does not differ significantly between a VR protective-equipment game and an instructional video](no-significant-difference-perceived-workload-vr-ppe-game-vs-video.md) — possibly the same claim (merge candidate)

@@ -9,7 +9,7 @@ generated:
   at: 2026-09-28
 evidence_strength: weak
 newest_evidence: 2010
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: robert-dekeyser-2010
     resource: "https://www.um.es/ijes"
@@ -34,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 quant-synthesis `r?`, 1 review `r2` · `q2`–`q3` · `i2` medium · n=15 studies (N=827); recasts n=7 studies, k=13
-> **Currency** · newest study 2010 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2010 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The corrective-feedback literature is overall supportive of recasts because they provide positive evidence when the learner is maximally receptive, yet recast effectiveness varies by language area and learner variables. [→ Robert DeKeyser 2010](#robert-dekeyser-2010)
@@ -48,7 +48,7 @@ Robert DeKeyser. (2010). Practice for Second Language Learning: Don't Throw out 
 
 `q2 · i?` · `review · r2`
 
-Narrative review of corrective-feedback research, citing multiple studies and meta-analyses (e.g. Li 2010; Lyster & Saito 2010; Russell & Spada 2006). The review reports recasts are supported overall but their "effectiveness of recasts varies" with language part and learner characteristics.
+An argumentative article on practice in second language learning, with a short passage on corrective feedback that cites other studies and meta-analyses (e.g. Li 2010; Lyster & Saito 2010; Russell & Spada 2006); it is not itself a review of that research. The article reports that recasts are supported overall but their "effectiveness of recasts varies" with language part and learner characteristics.
 
 > "Overall, the literature is supportive of recasts, because they  provide positive evidence at a time when the learner is maximally receptive to them (Long, 2009; Pica,  2009). The effectiveness of recasts varies, however, depending on the part of language th at is at issue, and the previous knowledge, willingness to focus on form, and aptitudes of  the students"
 

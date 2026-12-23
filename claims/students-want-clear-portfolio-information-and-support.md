@@ -9,7 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2009
-source_checked: 2026-12-22
+source_checked: 2026-12-23
 sources:
   - id: ross-s-2009
     resource: "https://doi.org/10.1186/1472-6920-9-69"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2009 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2009 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Most students wanted the portfolio's purpose explained in a format allowing questions, supplemented by written guidance (several students asked for it to include worked examples), and wanted support and feedback on early reflective writing. [→ Ross S 2009](#ross-s-2009)

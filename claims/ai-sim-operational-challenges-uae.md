@@ -102,3 +102,4 @@ Authors' noted limitation of the voice-only system: prompt-described nonverbal c
 - [Participating teams face challenges including low astronomy interest, internet and electricity costs, lack of computers, and missing Windows operating systems](pacselab-participation-challenges.md) — related
 - [The voice recognition system in the VR module was highly accurate, with incorrect NLP interpretations affecting under 2% of scoring modifications](vr-voice-recognition-high-accuracy.md) — related
 - [Students identified chatbot limitations including lack of voice recognition, internet dependency, limited AI language capacity, and lack of dynamic content](student-identified-chatbot-limitations.md) — related
+- [Missing physical cues make collaboration harder in virtual environments, so designers add maps, visual clues and directional sound](missing-physical-cues-hinder-virtual-collaboration-navigation-aids.md) — related

@@ -50,3 +50,4 @@ Pre-experiment in which 19 Grade 1 students copied eleven consonant-vowel bigram
 - [Graphemic complexity of the final letters has only marginal effects, limited to letter size](graphemic-complexity-marginal-letter-size-effect.md) — related
 - [Handwriting duration of the first letter improves massively between Grade 1 and Grade 3, then plateaus](handwriting-duration-improves-grade1-to-grade3.md) — related
 - [ITS for psychomotor skills cluster in medicine, with sport second and other domains marginal](its-domain-distribution-medicine.md) — related
+- [Preschoolers learned vowels and cursive letters with fewer strokes more easily than letters with more strokes](preschoolers-learn-letters-with-fewer-strokes-more-easily.md) — related

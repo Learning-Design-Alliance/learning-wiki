@@ -82,3 +82,4 @@ Anonymous questionnaire completed by all 127 residents (100% response rate) afte
 - [More flipped-classroom students self-reported improved communication skills and clinical thinking, but not knowledge acquisition, presentations, or scientific thinking](flipped-classroom-communication-clinical-thinking-selfreport.md) — related
 - [BOPPPS-PBL students reported better course experience on problem-solving, analytic skills, teamwork and motivation](boppps-pbl-course-experience-gains.md) — related
 - Undergraduates in the intervention group self-reported prominent improvements in literature retrieval (88.1%) and problem-solving (85.7%), as single-group descriptive outcomes — related
+- [Self-rated critical thinking, self-confidence, problem solving and willingness to serve older adults rose within a flipped, case-based gerontology cohort but not significantly within a lecture cohort](self-rated-caregiving-competence-rose-within-flipped-case-group.md) — related

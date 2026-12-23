@@ -71,3 +71,5 @@ The same ANOVA family showed a significant key-idea wordiness effect, "where Pas
 - [Students rated the Selection tool least satisfying and overwhelmingly demanded paste functionality in online note-taking applications](selection-tool-lowest-student-satisfaction.md) — related
 - [Typing took significantly longer than pasting as a note-taking method](typing-slower-than-pasting-time-on-task.md) — related
 - [The click-select interface received higher user satisfaction ratings than the recommendation and unrestricted interfaces](click-select-highest-user-satisfaction.md) — related
+- [Allowing copy-paste in an online note-taking tool is associated with greater forgetting on free-response questions over one week](copy-paste-notes-greater-one-week-free-response-forgetting.md) — related
+- [Learners using a note-taking tool with copy-paste record more words and more verbatim text than learners on paper or in the same tool without paste](copy-paste-notes-longer-more-verbatim.md) — related

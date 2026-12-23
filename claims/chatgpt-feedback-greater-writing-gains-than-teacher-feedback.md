@@ -68,3 +68,4 @@ Paired-samples pre/post comparison within the same quasi-experiment; the results
 - [AI-mediated active learning produces significantly larger EFL writing gains than traditional teacher-centered instruction in a 15-week quasi-experiment](ai-mediated-active-learning-writing-gains.md) — related
 - [AI-mediated language instruction produces significantly greater English learning achievement gains than traditional instruction among EFL learners](ai-instruction-greater-efl-achievement-gains.md) — related
 - [More than 70% of ChatGPT-feedback students reported positive affective engagement in English academic writing](chatgpt-positive-affective-engagement-efl-writing.md) — related
+- [English writing scores of a Pakistani undergraduate class using generative AI within active learning rose more from pre-test to post-test than those of a class in another programme taught from textbooks](genai-active-learning-efl-writing-scores-rose-more-than-textbook-class.md) — related

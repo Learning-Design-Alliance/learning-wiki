@@ -58,3 +58,4 @@ Random-effects meta-analysis of test anxiety and math achievement correlations (
 - [Academic self-handicapping is moderately negatively correlated with academic achievement in field settings (mean r = -.23)](self-handicapping-achievement-mean-correlation.md) — related
 - [Reading anxiety is moderately negatively correlated with reading achievement (r = −.30)](reading-anxiety-negative-correlation-achievement.md) — related
 - [Math anxiety correlates negatively with math performance across studies published 2000-2018](meta-analytic-negative-math-anxiety-performance-link.md) — related
+- [Test anxiety correlates negatively with grade point average and, more strongly, with university entrance exam performance](test-anxiety-gpa-standardized-exams-negative-meta.md) — related

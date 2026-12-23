@@ -46,6 +46,6 @@ Authors' stated conclusion from the quasi-experimental study: "The research demo
 
 ## Related Claims
 - [Digitally nudging students toward a gamified online learning tool produced a significant 5% treatment effect on quiz test performance among first-year Japanese university students](digital-nudge-5-percent-quiz-treatment-effect.md) — a narrower finding that bears on this claim
-- [Few first-year students voluntarily participated in the gamified online learning activities despite being nudged toward them](low-voluntary-gamified-participation.md) — reports the opposite
+- [Few lower-scoring first-year students used optional gamified practice quizzes despite repeated email nudges](low-voluntary-gamified-participation.md) — reports the opposite
 - [Nudging students to write a plan increased extra-credit completion without any grade incentive attached to the survey](plan-writing-nudge-increases-early-completion.md) — related
 - [The authors conclude Masterclasses have a nudging effect on participants open to a scientific career and function as cultural transfer beyond particle physics](imc-nudging-effect-and-cultural-transfer.md) — related

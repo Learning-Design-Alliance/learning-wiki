@@ -14,7 +14,7 @@ grain_size: lesson
 # Embodied Concept Enactment
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 28 claims (24 for, 2 mixed, 2 against) · 20 studies (7 qualitative, 5 causal, 5 design, 1 review, 1 associational, 1 theoretical), `q1`–`q3` · 1 of 20 report an effect size · 27 claims rest on one study
+> **Evidence** · 30 claims (26 for, 2 mixed, 2 against) · 21 studies (7 qualitative, 6 causal, 5 design, 1 review, 1 associational, 1 theoretical), `q1`–`q3` · 2 of 21 report an effect size · 29 claims rest on one study
 
 ## Description and scope
 
@@ -96,6 +96,7 @@ This pattern is scoped to a lesson in which one concept is enacted and connected
 3. **Connect and reflect** (consolidating): [Reflection](../elements/reflection.md). Students link the bodily experience back to formal representations via discussion, journaling, or data analysis.
 
 ## Further evidence, not yet read against this model
+
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [ABM students engage more frequently in embodied reasoning strategies—first-to-third-person perspective shifts, causal inference making, and gestures—than video students, who rely more on third-person perspectives and information retrieval](../claims/abm-students-more-embodied-reasoning-strategies.md) [+M]
 - [In a 7-student narrative-to-graph study, conceptual actions 4–7 were not achieved and only two students moderately achieved the central action 5](../claims/narrative-graphic-actions-not-achieved.md) [~M]
@@ -103,6 +104,8 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Once students communicate concepts pictorially, they move beyond definitions and use everyday examples to convey terms to their group](../claims/pictorial-communication-prompts-everyday-examples.md) [+W]
 - [Rehearsal narrative collisions around the concept of force catalyzed the physicist-performer to rethink processes of teaching and learning](../claims/narrative-collisions-rethink-teaching-force-concept.md) [+W]
 - [Recall networks differed by condition: ENA showed stronger connections in the high-embodied group centering on the hand-turning gesture](../claims/ena-recall-networks-differ-embodiment.md) [+M]
+- [Preservice primary teachers who built embodied models of the solar system scored higher on delayed astronomy questions than a lecture group, most clearly on parallax](../claims/embodied-modeling-group-higher-astronomy-explanations.md) [+W] — attached 2026-12-23 from Jordi Solbes et al. (2025), which proposed "Inquiry-based modeling with embodiment (IBME)"; tests this page's relationship.
+- [Preservice primary teachers who acted out particle models scored higher on delayed states-of-matter questions than a lecture group](../claims/embodied-modeling-group-higher-states-of-matter-explanations.md) [+M] — attached 2026-12-23 from Jordi Solbes et al. (2025), which proposed "Inquiry-based modeling with embodiment (IBME)"; tests this page's relationship.
 
 ## Related Patterns
 - [Experiential Learning Cycle](experiential-learning-cycle.md): a more general cycle of experience and reflection; this pattern is specific to whole-body enactment and fixes an order of formal presentation, enactment and connection.

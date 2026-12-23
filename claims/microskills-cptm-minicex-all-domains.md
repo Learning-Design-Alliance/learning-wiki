@@ -75,3 +75,4 @@ Mini-CEX assessment after eight subspecialty rotations in the randomized trial. 
 - [I3E intervention improves comprehensive clinical assessment and theoretical examination scores](i3e-intervention-improves-clinical-performance-and-theoretical-scores.md) — related
 - [Flipped classroom with Mini-CEX formative assessment raises end-of-course theoretical examination scores above conventional lectures in undergraduate endocrinology](flipped-mini-cex-higher-theoretical-exam-endocrinology.md) — related
 - [Integrated flipped classroom and Mini-CEX model raises total OSCE scores and most individual OSCE station scores in undergraduate endocrinology](flipped-mini-cex-osce-station-outcomes.md) — related
+- [Interns taught with small-group problem-based learning and mini-CEX feedback score higher on a urology theory test after two weeks than interns taught with lectures and rounds](pbl-mini-cex-urology-interns-higher-theory-score.md) — related

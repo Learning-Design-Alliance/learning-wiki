@@ -13,7 +13,7 @@ generated:
 # Critical Thinking
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 285 claims (211 show a difference, 42 mixed, 32 no difference) · 201 studies (113 causal, 28 review, 21 associational, 12 design, 10 quant-synthesis, 9 theoretical, 8 qualitative), `q1`–`q3` · 43 of 201 report an effect size · 283 claims rest on one study
+> **Evidence** · 289 claims (215 show a difference, 42 mixed, 32 no difference) · 205 studies (116 causal, 28 review, 21 associational, 12 design, 10 quant-synthesis, 10 theoretical, 8 qualitative), `q1`–`q3` · 46 of 205 report an effect size · 287 claims rest on one study
 
 ## Description
 Critical thinking is purposeful, reasoned evaluation: asking who is presenting information, in what context and on what evidence, considering several perspectives and kinds of evidence before drawing an inference, and using that to make decisions and solve problems. It combines a set of reasoning skills with a disposition to use them. It is often measured by questionnaires about attitudes toward critical thinking, as well as by reasoning tasks.
@@ -343,6 +343,10 @@ It draws on [metacognition](metacognition.md) (monitoring one's own reasoning), 
 - [Integrated model improves overall critical thinking disposition but not the higher-order subscales open-mindedness, systematicity, truth-seeking, and cognitive maturity](../claims/flipped-mini-cex-ctdi-subscale-limits.md) [~M] — measured as an outcome of the instruction studied
 - [Scaffolded dialogic peer feedback shifted discourse from simple agreement toward evidence-based argumentation relative to the control](../claims/sdf-vs-df-epistemic-network-shift.md) [+M] — measured as an outcome of the instruction studied
 - [Structured AI feedback favored four of five critical thinking dimensions (Evaluation of Arguments, Interpretation, Recognition of Assumptions, Inference) while Deduction showed no significant difference](../claims/critical-thinking-dimension-differences-structured-ai-feedback.md) [~W] — measured as an outcome of the instruction studied
+- [Having students evaluate evidence-based and pseudoscientific sensory products reinforces course concepts and fosters critical thinking, the author argues](../claims/evaluating-sensory-product-claims-critical-thinking-argument.md) [+W] — measured as an outcome of the instruction studied
+- [Nursing interns taught with BOPPPS ward rounds and empathy mapping had higher self-rated critical-thinking disposition than interns in routine ward rounds](../claims/boppps-empathy-mapping-ward-rounds-critical-thinking-disposition.md) [+M] — measured as an outcome of the instruction studied
+- [Nursing students who checked AI-written simulation scripts, enacted them and debriefed with structured prompts self-reported higher critical thinking disposition than lecture classes](../claims/ai-script-appraisal-simulation-3c-debriefing-self-reported-critical-thinking-disposition.md) [+M] — measured as an outcome of the instruction studied
+- [Critical thinking disposition rises from weak to positive on its scale in one group taking an ARCS-designed nursing course, with no comparison group](../claims/arcs-nursing-course-critical-thinking-disposition-rises-pre-to-post.md) [+W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **California Critical Thinking Disposition Inventory** (Facione et al., 2001): learner questionnaire on attitudes and dispositions toward critical thinking.

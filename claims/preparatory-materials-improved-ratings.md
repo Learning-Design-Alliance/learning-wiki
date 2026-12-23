@@ -68,3 +68,4 @@ The authors' interpretation in the Discussion of the before-iteration comparison
 - [Resident qualitative feedback requested additional preparatory materials and raised simulation realism concerns related to mannequin fidelity and cadaver quality](resident-realism-concerns-qualitative.md) — related
 - [A proportion of residents reported being unaware of predefined session learning objectives despite their existence, most prominently in the NF/SPAL and ND sessions](residents-unaware-learning-objectives.md) — related
 - [Lasting pedagogical change is more likely when teachers try out strategies, receive feedback, and iteratively improve across multiple workshops](iterative-follow-up-supports-lasting-change.md) — a broader claim this one bears on
+- [Whether an interactive session raises medical students' rated preparedness to apply material depends on the topic taught](interactive-session-rated-preparedness-to-apply-varies-by-topic.md) — related

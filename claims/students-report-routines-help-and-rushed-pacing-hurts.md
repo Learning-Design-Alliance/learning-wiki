@@ -78,3 +78,4 @@ Same section: students greatly appreciate when teachers slow the pace for questi
 - [Students reported problems in the contemplative teaching setting, including teacher-centeredness and difficulty thinking deeply](problems-in-contemplative-classroom.md) — related
 - [Students in the virtual fishbowl format reported feeling time pressure and being overloaded with information because too much content was shared within the limited time frame.](fishbowl-time-pressure-overload.md) — related
 - [Novice and advanced beginner nurses report cognitive overload in nutritional care and demand systematic procedural scaffolding](novice-cognitive-overload-procedural-scaffolding-nutritional-care.md) — related
+- [Students find several modules of a digital health curriculum in one day too intense, and the unfamiliar group and hybrid format hard at first](immune-patrol-students-find-compressed-pacing-too-intense.md) — related

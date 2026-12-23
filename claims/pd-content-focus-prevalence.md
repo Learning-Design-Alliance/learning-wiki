@@ -9,6 +9,7 @@ generated:
   at: 2026-10-10
 evidence_strength: moderate
 newest_evidence: 2017
+source_checked: 2026-12-23
 sources:
   - id: darling-hammond-2017
     resource: "https://doi.org/10.54300/122.311"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Thirty-one of the 35 studies reviewed featured a specific content focus as part of the PD model, and content-focused PD was most often job embedded. [→ Darling-Hammond 2017](#darling-hammond-2017)
@@ -37,7 +38,7 @@ Darling-Hammond, L., Hyler, M. E., Gardner, M. (2017). Effective Teacher Profess
 
 `q2 · i?` · `review · r2`
 
-Coding result from the report's review of 35 methodologically rigorous studies meeting experimental or comparison-group criteria. The report states "Thirty-one of the 35 studies we reviewed featured a specific content focus as part of the PD model," with the remainder discipline-generic or insufficiently described.
+Coding result from the report's review of 35 methodologically rigorous studies, which used an experimental or comparison-group design or analysed student outcomes with statistical controls. The report states "Thirty-one of the 35 studies we reviewed featured a specific content focus as part of the PD model." Of the other four, two focused on pedagogies that were not discipline specific, one on inquiry-based learning and technology for standards-based instruction, and one described its PD too thinly to tell.
 
 > "Thirty-one of the 35 studies we reviewed featured a specific content focus as part of the PD model."
 

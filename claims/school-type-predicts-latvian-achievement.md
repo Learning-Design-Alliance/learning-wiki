@@ -51,3 +51,4 @@ Multiple linear regression analysis of 287 Latvian ninth-graders from gymnasiums
 - [Gymnasium students were more anxious than regular-school students at baseline, but this difference disappeared by follow-up](gymnasium-anxiety-baseline-disappears.md) — related
 - [Final-exam achievement was higher than semester achievement for Latvian and foreign language but lower for mathematics](semester-versus-exam-achievement-shift.md) — related
 - [Students in the lowest German ability track (Hauptschule) show more favorable mathematics interest trajectories than students in the Realschule and Gymnasium](low-track-more-favorable-interest-trajectories.md) — related
+- [Ninth graders in higher-track German schools write better-rated argumentative texts than those in lower-track schools](higher-track-ninth-graders-write-better-rated-arguments.md) — a narrower finding that bears on this claim

@@ -71,3 +71,4 @@ Within-group paired comparison for the control group, which received no interven
 - [No overall gender differences in belonging or sportspersonship development, with a small sportspersonship increase favoring male students](gender-no-overall-difference-tcg-outcomes.md) — related
 - [Sportspersonship behavior predicted 11% of the variance in students' sense of school belonging](sportspersonship-predicts-belonging-variance.md) — related
 - [Post-test school belonging and sportspersonship scores were significantly higher for traditional children's games participants than for non-participating controls](tcg-posttest-manova-favors-participants.md) — related
+- [A twelve-week programme joining school subjects with community and arts activities raises students' sense of belonging to school more than traditional teaching](formal-non-formal-program-larger-rise-in-school-belonging.md) — related

@@ -56,3 +56,4 @@ Overall post-intervention test (multiple-choice plus open-ended, max 18) in the 
 - [In Experiment 1, the three PEIM experimental groups exceeded the two control groups significantly in verbal problem-solving means at end-of-course evaluation](peim-experiment1-experimental-groups-exceed-control.md) — related
 - [Experimental post-test scores exceed regional normative data with large effect sizes](post-test-exceeds-regional-norms-large-effects.md) — related
 - [Posttest problem-solving scores were higher in the experimental group than the control group but the difference was not statistically significant](sbl-polya-go-posttest-control-difference-not-significant.md) — reports the opposite
+- [One short session of graduated computer prompts does not leave autistic children with significantly higher picture-analogy scores on a later unprompted test](graduated-prompts-analogical-reasoning-gain-not-kept-posttest-autistic-children.md) — reports the opposite

@@ -76,3 +76,4 @@ Self-perceived competence item in the same survey. No statistically significant 
 - [Only 6.4% of primary healthcare professionals reported awareness of a clinical protocol for managing dental trauma in their workplace](low-awareness-dental-trauma-protocols.md) — related
 - [Most primary healthcare professionals surveyed demonstrate low knowledge of dental trauma management](low-dental-trauma-knowledge-primary-care-valencian.md) — related
 - [Emergency physicians reported low self-perceived competence: 66.2% rated their theoretical knowledge inadequate and 46.2% reported no practical skills](ed-physicians-low-self-perceived-competence.md) — related
+- [Operating room staff may be trained to use fluoroscopy without specific training in radiation safety](operating-room-staff-trained-in-fluoroscopy-often-lack-radiation-safety-training.md) — related

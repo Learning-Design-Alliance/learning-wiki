@@ -211,3 +211,4 @@ Student interview excerpt in the theme simulation can support inquiry learning a
 - [Students reported an overall positive learning experience with high presence, enjoyment, idea generation confidence, and appreciation for IVR's flexible, reusable hands-on activities](ivr-elm-positive-learning-experience.md) — related
 - [Students and teachers perceived number talks as distinctive, engaging, instructive, stimulating, and enjoyable](students-view-number-talks-enjoyable.md) — related
 - [Students describe reflection, self-monitoring, and learning artifacts as supporting understanding, responsibility, and perceived agency](interviews-reflective-processes-agency.md) — related
+- [Teachers rate secondary students in lessons with VR, AR and virtual labs higher on engagement, cooperation and self-regulation than students in conventional lessons](teachers-rate-vr-ar-class-students-higher-engagement-cooperation-self-regulation.md) — related

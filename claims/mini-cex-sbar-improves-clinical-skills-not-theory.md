@@ -77,3 +77,5 @@ Course achievement comparison in the quasi-experimental study: clinical skills f
 - [Total modified SABS scores did not change significantly after the e-learning, despite significant changes on individual items](elearning-total-sabs-no-significant-change.md) — related
 - [Repeated mini-CEX formative assessment improved nurse anesthesia students' clinical skills more than conventional evaluation](mini-cex-improves-nurse-anesthesia-clinical-skills.md) — related
 - [Theoretical knowledge did not differ significantly between blended-learning and conventional ultrasound course groups](blended-ultrasound-knowledge-no-difference.md) — related
+- [Interns taught with small-group problem-based learning and mini-CEX feedback score higher on a urology theory test after two weeks than interns taught with lectures and rounds](pbl-mini-cex-urology-interns-higher-theory-score.md) — reports the opposite
+- [Interns taught with problem-based learning and mini-CEX feedback rate their own self-learning, literature searching and teamwork higher than interns taught with lectures and rounds](pbl-mini-cex-urology-interns-self-rated-learning-skills.md) — related

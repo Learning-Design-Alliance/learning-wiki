@@ -40,7 +40,7 @@ The article structures the six-week clinical module delivery as a phased instruc
 ## Claims
 
 - [Instructor practice rose from pre-test during unstructured work-based training to post-test during the structured WPMV module, with a statistically significant positive median difference between assessment phases in a single-group pre-post study (p < 0.05)](../claims/instructor-practice-positive-shift-structured-module.md) [+W]
-- [Theoretical knowledge scores among CICU nurses rose from 52.89% to 90.53% after the WPMV pedagogical module, in one uncontrolled pre-post study (Cohen's d = 3.28)](../claims/wpmv-module-large-within-group-knowledge-gain.md) [+W]
+- [Theoretical knowledge scores among CICU nurses rose from 52.89% to 90.53% after the WPMV pedagogical module, a within-group change not tested against a comparison group (Cohen's d = 3.28)](../claims/wpmv-module-large-within-group-knowledge-gain.md) [+W]
 - [Instructors and participating nurses strongly agreed the WPMV module (instructor and student versions) was useful and effective for teaching and learning](../claims/wpmv-module-perceived-usefulness-interviews.md) [+W]
 - [Wilcoxon Signed-Rank testing confirms a statistically significant positive median shift in theoretical scores after the WPMV module (p = 0.001)](../claims/wpmv-wilcoxon-median-shift-significant.md) [+W]
 

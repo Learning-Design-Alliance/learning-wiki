@@ -406,7 +406,7 @@ def source_evidence(claims):
         if not text.startswith("---"):
             continue
         try:
-            fm = yaml.safe_load(text.split("\n---", 1)[0][3:]) or {}
+            fm = yaml.load(text.split("\n---", 1)[0][3:], Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader)) or {}
         except Exception:
             continue
         for s in fm.get("sources") or []:
@@ -667,7 +667,7 @@ def join(args):
         if f.stem == "index":
             continue
         t = f.read_text(encoding="utf-8")
-        fm = yaml.safe_load(t.split("\n---", 1)[0][3:]) or {}
+        fm = yaml.load(t.split("\n---", 1)[0][3:], Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader)) or {}
         pats.append({"id": f.stem, "text": f"{fm.get('title')}. {fm.get('description') or ''}"})
     ctext = [cand_text(c) for c in cands]
     v, _ = ss.hosted(ss.API_MODEL, ctext + [p["text"] for p in pats], batch=32)

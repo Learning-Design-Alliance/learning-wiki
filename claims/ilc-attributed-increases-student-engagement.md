@@ -63,3 +63,4 @@ Cross-case findings from interviews and classroom observations at four sites. Du
 - [The working-with-real-problems stage with guidance, networking, and gradation principles supported multiple correct solution paths](working-problems-stage-flexibility-finding.md) — related
 - [Restorative conversations empower students to solve their own problems constructively and provide a safe place for communication](restorative-conversations-empower-problem-solving.md) — related
 - [Experimental-group teachers evaluated number talks as beneficial, engaging, and supportive of students' strategies and achievement](teachers-view-number-talks-beneficial.md) — related
+- [Interviewed graduate nursing students attribute gains in active learning and thinking to group tasks, discussion and evidence-based case work in an ARCS-designed course](nursing-students-credit-arcs-course-participation-and-case-tasks.md) — related

@@ -49,3 +49,4 @@ The review reports, citing Halliwell et al. (2018), a randomized study of 344 UK
 - [Non-cardio exercise (yoga, tai chi, walking) shows predominantly positive but questionable acute and chronic effects in children with ADHD](non-cardio-exercise-effects-questionable-adhd.md) — related
 - [A 7-month exercise intervention programme significantly increased adolescent psychosocial adjustment scores from pre-test to post-test in the experimental group](7-month-exercise-intervention-increased-psychosocial-adjustment.md) — related
 - [The yoga group showed significant increases in total, general and parental self-esteem over three months](yoga-improved-total-general-parental-self-esteem.md) — related
+- [Adolescents with excess body weight report higher self-efficacy, self-esteem and well-being after eight weeks of extra VR or in-person sports classes than after regular physical education alone](extra-sports-classes-self-reported-self-efficacy-adolescents.md) — related

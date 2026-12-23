@@ -9,7 +9,7 @@ generated:
   at: 2026-10-02
 evidence_strength: moderate
 newest_evidence: 2003
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: brewer-2003
     resource: "https://eric.ed.gov/?id=ED484997"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2003 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2003 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 <!-- deprecated title (2026-10-05, overstated its evidence): Reward interdependence raises agreement that group work was beneficial and generated better ideas among adult online learners -->
 
@@ -73,3 +73,4 @@ One experiment is recorded (Brewer & Klein 2003); the outcome is self-reported a
 - [Traditional group work without structured interdependence was followed by falling learning and achievement goals and rising social reinforcement goals](unstructured-group-work-shifts-goals-social-reinforcement.md) — related
 - [Four themes affect social interdependence in online collaborative learning: communication, task-sharing process, perception of other groups, and working facilities](four-themes-social-interdependence-ocl.md) — related
 - [Positive interdependence and individual accountability within Cooperative Learning structures support active participation and student self-management](cl-pe-team-participation-elements.md) — related
+- [Classes taught the same sensor content without defined roles or a mission story are observed to have scattered group work and to adapt code and prototypes less](classes-without-roles-or-mission-story-show-scattered-group-work.md) — related

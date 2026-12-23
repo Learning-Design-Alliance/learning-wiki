@@ -14,7 +14,7 @@ grain_size: course
 # Simulate-Then-Authenticate
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (17 for, 13 mixed) · 20 studies (11 causal, 6 design, 2 qualitative, 1 review), `q1`–`q3` · 3 of 20 report an effect size · 29 claims rest on one study
+> **Evidence** · 32 claims (18 for, 14 mixed) · 21 studies (12 causal, 6 design, 2 qualitative, 1 review), `q1`–`q3` · 4 of 21 report an effect size · 31 claims rest on one study
 
 ## Description and scope
 
@@ -103,12 +103,15 @@ This pattern fits experiments where a simulation of the same system exists and a
 4. **Reconcile** (consolidate): [Data Analysis](../elements/data-analysis.md). Students compare simulated and real data and explain any discrepancies between them.
 
 ## Further evidence, not yet read against this model
+
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [Undergraduate physics students unanimously rated online pre-lab simulations as beneficial and would recommend them as a regular pre-lab practice tool](../claims/openphys-unanimous-benefit-recommendation.md) [+M]
 - [Most experimental-group students judged the combined virtual-and-real teaching method effective for understanding microbiological testing and clinical thinking](../claims/combined-method-perceived-effective-clinical-thinking.md) [+M]
 - [Guided inquiry learning with virtual and video experiments during Covid-19 remote schooling significantly improves seventh-graders' conceptual understanding in physics](../claims/remote-inquiry-virtual-video-experiments-improve-conceptual-understanding.md) [+M]
 - [VR simulation better promoted lab-teaching knowledge development than live classroom simulation, while live simulation better fostered class-teaching knowledge development among university teaching assistants](../claims/vr-vs-live-simulation-domain-specific-teaching-knowledge.md) [~M]
 - [In an electric-potentials laboratory, students who used either a prebuilt simulation or an AI-generated simulation scored significantly higher on immediate conceptual questions than students using physical equipment (η² = 0.359).](../claims/ai-and-prebuilt-sims-outperform-physical-lab-on-conceptual-questions.md) [~M]
+- [Instructors and student pilots report that the absence of physical motion feedback limits VR flight practice, notably in critical moments](../claims/no-motion-feedback-limits-vr-flight-practice.md) [~W] — attached 2026-12-23 from Vallès-Català et al. (2026), which proposed "Instructor-led VR rehearsal of the first real flight".
+- [Student pilots who rehearse in a 45-minute instructor-led VR session receive higher marks on their first real flight than those given a classroom session](../claims/vr-rehearsal-higher-first-real-flight-marks-than-classroom.md) [+M] — attached 2026-12-23 from Vallès-Català et al. (2026), which proposed "Use VR to complement classroom teaching and real flight in early pilot training"; tests this page's relationship.
 
 ## Related Patterns
 - [Experiential Learning Cycle](../patterns/experiential-learning-cycle.md): the general experience-reflect-conceptualise-test loop; this pattern fixes a medium order (simulation then real) and ends with an explicit comparison of the two data sets.

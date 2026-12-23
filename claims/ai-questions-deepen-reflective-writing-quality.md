@@ -53,3 +53,4 @@ Interaction-log analysis in the same 14-day crossover study compared AI-assisted
 - [Type-token ratio showed a non-monotonic relationship with predicted difficulty, with both very low and very high lexical diversity increasing predicted text difficulty](ttr-nonmonotonic-difficulty-pattern.md) — related
 - [Using generative AI for summary writing increases writing quality and productivity relative to unassisted manual writing](ai-writing-quality-productivity-gains.md) — related
 - [GAI-assisted academic writing significantly improves the quality of student texts, especially coherence, discursive organization, lexical richness, and argumentation, and strengthens self-editing autonomy](gai-assisted-writing-improves-text-quality-synthesis.md) — related
+- [Prompting GPT-4 through four writing phases yields essays with greater lexical diversity than a single holistic prompt](phase-guided-prompting-gives-lexically-more-diverse-gpt-4-essays.md) — related

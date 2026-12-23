@@ -65,3 +65,4 @@ Theme 2 of the hybrid thematic analysis of five focus groups. Staff reported mar
 - [A literature survey indicates limited or no adoption of GenAI by universities, reflecting stakeholder uncertainty](genai-literature-limited-university-adoption.md) — related
 - [Teachers co-creating reading progress-monitoring tools share needs for perceived usefulness, flexibility, and limited workload](teachers-shared-needs-progress-monitoring-tools.md) — related
 - [Institutional AI adoption shows full integration (Stanford, Harvard) versus selective implementation in policy and monitoring (Georgia State, Khan Academy)](institutional-ai-adoption-alignment-apim.md) — related
+- [Adopting chatbots often increases rather than reduces educators' workload at first, a review reports](chatbots-can-increase-educator-workload-early-review.md) — related

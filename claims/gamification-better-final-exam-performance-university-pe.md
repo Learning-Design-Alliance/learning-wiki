@@ -57,3 +57,4 @@ Mann–Whitney U comparison of final exam scores (Rating = Hits × 0.25, identic
 - [The writing skill showed the only significant post-test skill-level difference, favouring the gamified group](amonglish-writing-skill-significant-gain.md) — related
 - [A CSLS-based gamified bingo activity improved university students' News English learning performance more than lecture-based instruction](csls-gamified-bingo-improves-news-english-performance.md) — related
 - [Nurses in the Kahoot! gamification group showed significantly better post-intervention medication performance than the lecture control group (p < 0.001)](kahoot-gamified-cme-higher-medication-performance.md) — related
+- [Students who chose a voluntary narrative gamified track scored higher on the common exam than traditional-track students in an introductory computer technology course](voluntary-gamified-track-higher-exam-scores-intro-computer-technology.md) — a narrower finding that bears on this claim

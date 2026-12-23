@@ -13,7 +13,7 @@ generated:
 # Emotional Intelligence
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 227 claims (157 show a difference, 42 mixed, 28 no difference) · 143 studies (70 causal, 29 associational, 18 quant-synthesis, 18 review, 4 design, 3 qualitative, 1 theoretical), `q1`–`q4` · 53 of 143 report an effect size · 218 claims rest on one study
+> **Evidence** · 230 claims (159 show a difference, 42 mixed, 29 no difference) · 145 studies (71 causal, 30 associational, 18 quant-synthesis, 18 review, 4 design, 3 qualitative, 1 theoretical), `q1`–`q4` · 55 of 145 report an effect size · 221 claims rest on one study
 
 ## Description
 Emotional intelligence is the ability to perceive emotions accurately, use them to support thinking, understand them and manage them. It is measured either as an ability (performance tests) or as a self-reported trait. It correlates with academic achievement, more strongly in the humanities than in STEM subjects, and overlaps with [affect regulation](affect-regulation.md) and with social-emotional skills that programmes aim to build.
@@ -271,6 +271,9 @@ Emotional intelligence is the ability to perceive emotions accurately, use them 
 - [A 12-week traditional culture picture book intervention improves preschool children's emotional regulation indicators versus routine teaching](../claims/picture-book-intervention-improves-emotion-regulation.md) [+S] — measured as an outcome of the instruction studied
 - [Children taught by preservice teachers receiving integrated training showed higher social-emotional competence, classroom emotional experience, and teacher–student relationship quality than children taught by control-group teachers after 16 weeks](../claims/integrated-teacher-training-children-positive-classroom-outcomes.md) [+M] — measured as an outcome of the instruction studied
 - [The gamified intervention improved emotion recognition more than the active comparison condition](../claims/gamified-emotion-recognition-dhh.md) [+M] — measured as an outcome of the instruction studied
+- [A ten-lesson social and emotional learning program slightly increased how often teachers observed children aged 5–9 expressing anger constructively, compared with control classes](../claims/sel-program-increases-teacher-observed-constructive-anger-expression-ages-5-9-poland.md) [+M] — measured as an outcome of the instruction studied
+- [A ten-lesson social and emotional learning program slightly increased how often teachers observed children aged 5–9 naming their own and others' feelings, compared with control classes](../claims/sel-program-increases-teacher-observed-emotion-recognition-ages-5-9-poland.md) [+M] — measured as an outcome of the instruction studied
+- [Occupational therapy students' self-reported emotional regulation and emotional intelligence were not significantly correlated with their knowledge after an online course](../claims/emotional-regulation-intelligence-unrelated-online-course-knowledge-ot.md) [-M] — learners who differ on it differ in outcomes
 
 ## Related Learner Variables
 

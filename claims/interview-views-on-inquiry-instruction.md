@@ -58,3 +58,4 @@ Semi-structured interviews with all 12 experimental-group participants in week 1
 - Students report that Parole makes vocabulary learning permanent but time-consuming — related
 - Scenario-based learning through assignments was viewed as making learning more permanent — related
 - [Students reported practical barriers including discomfort photographing in public, difficulty photographing children, unequal group participation, and time management difficulties](photovoice-tbl-practical-barriers.md) — a narrower finding that bears on this claim
+- [Using an anatomy VR application prompts some pre-service teachers to rethink how they want to teach](using-anatomy-vr-prompts-pre-service-teachers-to-rethink-their-teaching.md) — related

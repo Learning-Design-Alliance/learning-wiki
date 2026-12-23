@@ -73,3 +73,5 @@ Adapted SUS administered to clinician testers after each testing round of the te
 - [VRADA achieved usability scores above the acceptability threshold and high acceptability in both students and older people with MCI](vrada-high-usability-acceptability.md) — related
 - [The contextual VR condition was rated far more usable than the non-contextual condition on a modified SUS-style scale](contextual-vr-usability-4-62-noncontextual-2-96.md) — related
 - [Users rated the gesture-learning totem as highly usable, with a System Usability Scale median of 82.5, above the threshold of 68](sus-median-82-5-gesture-totem.md) — related
+- [A tablet AR lesson on the Arduino board gets a very low usability rating, and every tester reports trouble reading its text](ar-tablet-arduino-lesson-lowest-usability-rating-and-reading-problems.md) — related
+- [Students' usability ratings of a VR chemistry laboratory rose from before to after a redesign adding a tutorial, tool descriptions and undo, in one group with no comparison group](vr-chemistry-lab-usability-ratings-rise-after-tutorial-tool-labels-and-undo-are-added.md) — related

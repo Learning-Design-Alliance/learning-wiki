@@ -55,3 +55,4 @@ Authors' interpretation in the discussion of LEAP's design, contrasting it with 
 - [GPT-4 can produce non-hallucinated academic sources when appropriately prompted for literature reviews.](gpt4-non-hallucinated-sources-literature-review.md) — related
 - [Hallucinations and erroneous output are the most significant constraint on GenAI usage, keeping academic literature the primary knowledge source](hallucinations-most-significant-genai-constraint.md) — related
 - [AI-generated misinformation adds a fact-checking layer to science communication, with teachers acting as misinformation detectors who help students verify answers](ai-misinformation-detector-teachers.md) — related
+- [Most of 12 Bangladeshi university students struggle to formulate prompts when using LLM chatbots for an academic outlining task and must rephrase to get relevant output](bangladeshi-students-struggle-to-formulate-prompts-llm-chatbots-academic-outline-task.md) — related

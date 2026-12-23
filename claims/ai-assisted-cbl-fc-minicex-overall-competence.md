@@ -81,3 +81,4 @@ The article reports significant between-group differences on medical interviewin
 - [FC combined with SNAPPS produced significantly higher Mini-CEX scores in history taking, physical examination, condition assessment, and clinical judgment](fc-snapps-higher-minicex-core-competencies.md) — related
 - [Integrated flipped classroom and Mini-CEX model raises total OSCE scores and most individual OSCE station scores in undergraduate endocrinology](flipped-mini-cex-osce-station-outcomes.md) — related
 - [Students' self-ratings rose significantly on six of seven generic competency dimensions after a term using VR, with no comparison group (r = 0.35–0.45)](vr-gains-six-of-seven-generic-competencies.md) — related
+- [Medical students are rated higher on history taking and overall competence when interviewing a human standardized patient than a text-based AI one](rated-medical-interview-performance-higher-with-human-than-text-ai-standardized-patient.md) — related

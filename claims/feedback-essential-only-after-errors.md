@@ -71,3 +71,4 @@ Same Luganda-English vocabulary study. The article reports feedback after correc
 - [Direct feedback on each possible error in multiple-choice questions improves performance on similar problems](error-specific-feedback-improves-similar-problems.md) — related
 - [Errors of commission on the first test predicted better final-test recall than errors of omission](commission-errors-better-final-recall-than-omission.md) — related
 - [Correct-answer feedback enhances the benefits of testing, and delayed feedback produces better retention than immediate feedback](feedback-enhances-testing-effect-delayed-better.md) — a broader claim this one bears on
+- [Telling children the correct answer after an error leads to better recall on the next test than asking them to guess again or choose from options without feedback](corrective-feedback-beats-second-guess-children-errors.md) — a narrower finding that bears on this claim

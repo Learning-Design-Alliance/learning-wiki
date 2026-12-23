@@ -251,3 +251,4 @@ The key constraint is specificity: telling learners they are "smart" or "good at
 - [Interest predicts choosing more cognitively effortful task options across lab and field studies](interest-predicts-effortful-task-choice.md) — related
 - Students' learning scores correlate with the self-efficacy domains of initiating investor relationships (negatively), coping with unexpected challenges, and developing new products and market opportunities — a narrower finding that bears on this claim
 - [Attribution retraining and growth mind-set instruction improve perceived control, emotions, persistence, and academic performance](attribution-retraining-growth-mindset-benefits.md) — related
+- [Being in a high-achieving group lowers students' self-confidence and perceived control and worsens their achievement emotions](high-achieving-group-lowers-control-and-worsens-emotions.md) — related

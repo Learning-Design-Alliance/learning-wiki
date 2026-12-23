@@ -114,3 +114,4 @@ The same composition analysis found that once students could change groups, sing
 - [Self-selected (affinity-based) groups show more within-group friendship ties at the end of the semester than randomly assigned groups](self-selected-groups-more-friendship-ties.md) — related
 - [Group-formation method shows no effect on friendship, cooperation or prestige ties outside the work team](no-treatment-effect-outside-team-ties.md) — related
 - [Randomly assigned groups showed higher within-team cooperation than self-selected groups after a semester of group work](randomly-assigned-groups-higher-within-team-cooperation.md) — related
+- [In two voluntary gamified course pilots, all withdrawals came from randomly assigned groups and none from self-selected groups](self-selected-groups-no-withdrawals-gamified-course-pilots.md) — related

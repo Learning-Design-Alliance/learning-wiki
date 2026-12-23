@@ -70,3 +70,4 @@ Secondary outcome of the feasibility RCT, NASA TLX completed after the video and
 - [Claims of overall cognitive-load reduction from VR in higher education should be treated with caution despite workload and learning benefits](vr-cognitive-load-reduction-caution.md) — related
 - [VR-based instruction lowered NASA-TLX frustration relative to traditional lecture](vr-lower-frustration-nasa-tlx.md) — related
 - [Overall NASA-TLX workload index did not differ significantly between VR and lecture groups](vr-overall-nasa-tlx-workload-null.md) — related
+- [Perceived task workload does not differ significantly between a VR protective-equipment game and an instructional video](no-significant-difference-perceived-workload-vr-ppe-game-vs-video.md) — related

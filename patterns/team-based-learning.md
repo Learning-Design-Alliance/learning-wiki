@@ -15,7 +15,7 @@ grain_size: unit, course
 # Team Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 138 claims (92 for, 42 mixed, 4 against) · 74 studies (27 causal, 18 quant-synthesis, 10 review, 8 design, 7 associational, 3 theoretical, 1 qualitative), `q1`–`q4` · 22 of 74 report an effect size · 128 claims rest on one study
+> **Evidence** · 141 claims (95 for, 42 mixed, 4 against) · 75 studies (28 causal, 18 quant-synthesis, 10 review, 8 design, 7 associational, 3 theoretical, 1 qualitative), `q1`–`q4` · 22 of 75 report an effect size · 131 claims rest on one study
 
 ## Description and scope
 
@@ -164,6 +164,9 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Studies comparing TBL with traditional lectures consistently reported better learning outcomes and knowledge retention in Iranian medical universities, with three exceptions](../claims/tbl-iran-better-learning-outcomes-vs-lecture.md) [+W] — attached 2026-12-17 from Firouzabadi Maryam et al. (2026), which proposed "Adapt TBL implementation to learner characteristics, instructional duration, and assessment methods, using it as a complementary rather than replacement approach".
 - [TBL shows mixed results against other active learning methods: no difference versus standardized patients, better short-term gains than seminars, but task-based learning outperformed TBL on clinical evaluation](../claims/tbl-iran-mixed-vs-other-active-methods.md) [~W] — attached 2026-12-17 from Firouzabadi Maryam et al. (2026), which proposed "Adapt TBL implementation to learner characteristics, instructional duration, and assessment methods, using it as a complementary rather than replacement approach".
 - [WBVE-delivered TBL produced postclass anesthesia knowledge similar to F2F delivery in a cluster-randomized trial (mean difference 0.88, P=.12)](../claims/wbve-tbl-knowledge-equivalent-f2f.md) [~W] — attached 2026-12-23 from Brini Stefano et al. (2026), which proposed "Use WBVE delivery of TBL when physical space, learner volume, or scheduling constraints limit F2F instruction, since knowledge gains are comparable".
+- [Team-based learning students in a large class reported higher motivation than lecture students only when their initial motivation was below a threshold](../claims/team-based-learning-motivation-advantage-only-low-pretest-students-large-class.md) [+W] — attached 2026-12-23 from Huang et al. (2025), which proposed "Give students with low initial motivation or self-direction structured team accountability in large classes".
+- [Students taught a large general education course with team-based learning reported slightly higher self-monitoring than a lecture-taught cohort, after adjusting for pre-test scores](../claims/team-based-learning-large-class-higher-self-reported-self-monitoring-than-lecture.md) [+W] — attached 2026-12-23 from Huang et al. (2025), which proposed "Two-week team-based learning unit for a large general education class".
+- [Students in a team-based learning cohort of a large course reported more positive perceptions of team cohesiveness, norms and communication than a lecture cohort](../claims/team-based-learning-large-class-higher-perceived-team-dynamics-than-lecture.md) [+W] — attached 2026-12-23 from Huang et al. (2025), which proposed "Two-week team-based learning unit for a large general education class".
 
 ## Illustrative design instance and observation record
 

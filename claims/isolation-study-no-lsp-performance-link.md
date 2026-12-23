@@ -49,3 +49,4 @@ Controlled crossover study in which paid volunteers worked through buoyancy acti
 
 ## Related Claims
 - [Learning style preference for individual, group, or team environments shows little difference in final physics course grade in either SCALE-UP or traditional sections](lsp-social-preference-no-grade-correlation.md) — related
+- [Students' learning-style, perceptual-channel and metacognitive-skill questionnaire scores are not significantly correlated with their general chemistry grades](learning-styles-metacognition-scores-uncorrelated-general-chemistry-grades.md) — related

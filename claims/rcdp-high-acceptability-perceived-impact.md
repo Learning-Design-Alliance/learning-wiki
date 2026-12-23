@@ -69,3 +69,4 @@ Paper-based acceptability and impact survey completed by all 23 learners who fin
 - [After exposure, intervention residents rated stress-inoculation training as more relevant and important than control residents did](post-survey-relevance-importance-btsf.md) — related
 - Healthcare students rate high-fidelity simulation highly for achieving learning objectives and instructional effectiveness — related
 - [Participants reported high satisfaction and self-confidence after RCDP-based training](high-satisfaction-self-confidence-rcdp-undocking.md) — related
+- [In simulated scenarios, nurses may miss cues of patient deterioration or fail to respond appropriately after seeing them, a scoping review reports](nurses-miss-or-fail-to-act-on-deterioration-cues-simulation-review.md) — related

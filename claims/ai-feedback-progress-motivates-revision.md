@@ -56,3 +56,4 @@ Observational findings from the case study's thematic analysis. One student, des
 - [K-12 students across five schools valued CyberScholar's detailed, specific, rubric-aligned feedback as helpful for identifying areas to revise](students-value-detailed-rubric-aligned-genai-feedback.md) — related
 - [Rubric-based AI feedback allowed teachers to scaffold learning while reducing their workload, per the authors' interpretation](rubric-ai-feedback-scaffolds-and-reduces-workload.md) — related
 - [91% of treatment-group AI interactions were rated by students as fairly or very helpful](ai-peer-interactions-rated-helpful.md) — related
+- [Login frequency, but not time on platform, revision count or suggestion adoption, correlates with intrinsic motivation gains among students using AI writing feedback](logins-not-time-or-revisions-correlate-with-motivation-gains-ai-writing-feedback.md) — related

@@ -47,7 +47,7 @@ Observational case study of NC State AI literacy initiatives (Fall 2024–Spring
 
 ## Related Claims
 - [Existing AI literacy assessment instruments poorly cover Stages 0–1 and Stage 4 of the continuum](assessment-instruments-gap-stages-0-1-4.md) — related
-- [The two-week SCIS workshop shifted participants' concerns from lower-stage nonuser patterns toward higher-stage user patterns](workshop-shifts-concerns-toward-user-profile.md) — related
+- [After a two-week SCIS workshop, participants' concerns had moved from lower-stage nonuser patterns toward higher-stage user patterns; no group went without a workshop](workshop-shifts-concerns-toward-user-profile.md) — related
 - [Teachers' concerns follow a developmental trend from lower to higher stages during curriculum implementation](stages-of-concern-developmental-trend.md) — a broader claim this one bears on
 - [Professional learning experiences shift teachers' beliefs away from traditional views toward practice-based science and increase implementation confidence, with gains leveling off after initial workshops](openscied-pd-shifts-teacher-beliefs-confidence.md) — related
 - [Individual teachers' concern profiles vary widely and can diverge from group trends during implementation](individual-concern-profiles-vary-widely.md) — related

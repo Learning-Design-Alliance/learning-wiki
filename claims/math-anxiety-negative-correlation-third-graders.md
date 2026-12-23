@@ -61,3 +61,5 @@ Pearson product-moment correlation analysis of math anxiety scale and math achie
 - [Both SEMA subscales — numerical and situational anxiety — are equally negatively related to math achievement](math-anxiety-subscale-effects-on-achievement.md) — a narrower finding that bears on this claim
 - [Mathematics anxiety is negatively correlated with learning engagement and mathematics achievement among high school students.](math-anxiety-negative-correlation-engagement-achievement.md) — related
 - [The affective dimension of mathematics anxiety is more strongly negatively correlated with mathematics achievement than the cognitive dimension in school students](affective-dimension-more-negative-achievement-correlation.md) — related
+- [Math anxiety correlates negatively with math achievement at precollege and college levels, with an unclear relation in children under about 10](math-anxiety-achievement-correlations-suarez-review.md) — related
+- [Test anxiety correlates negatively with classroom test performance at every school level, most strongly in the middle grades](test-anxiety-classroom-test-performance-peaks-middle-grades-meta.md) — related

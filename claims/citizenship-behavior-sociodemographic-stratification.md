@@ -81,3 +81,4 @@ The review reports, citing Bukowski et al. (2017, 2020), that low-SES children "
 - [The intervention had no effect on prosocial behaviors for girls or boys](minipally-no-effect-prosocial.md) — related
 - Boys showed lower prosocial behaviors than girls at post-test after accounting for pre-test scores — a narrower finding that bears on this claim
 - [Need-thwarting parenting and punitive environments predict aggression, dishonesty, depressive symptoms, and eating problems](need-thwarting-parenting-predicts-maladjustment.md) — related
+- [Among young Spanish athletes, girls report more prosocial behaviour and boys report more aggressive behaviour](girls-report-more-prosocial-boys-more-aggressive-behaviour-youth-sport.md) — related

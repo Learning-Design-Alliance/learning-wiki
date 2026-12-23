@@ -52,3 +52,4 @@ Random-effects meta-analysis (Hunter & Schmidt method) of FFM-academic performan
 - [When secondary GPA is controlled, Conscientiousness adds as much to predicting tertiary GPA as intelligence does](conscientiousness-incremental-tertiary-gpa.md) — related
 - [Of the Big Five personality traits, only conscientiousness (r = .22) and openness (r = .13) correlate appreciably with mathematics achievement](big-five-traits-correlate-weakly-with-math-achievement.md) — related
 - [Most variation between samples in personality-academic performance correlations is systematic heterogeneity rather than random sampling error](personality-performance-correlations-heterogeneous.md) — related
+- [Extraversion, openness, conscientiousness and emotional stability relate weakly to teacher effectiveness, while agreeableness shows no significant relation](big-five-teacher-effectiveness-meta-analysis.md) — related

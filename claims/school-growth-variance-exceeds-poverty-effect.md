@@ -72,3 +72,4 @@ Comparison of the highest-growth high-poverty schools with the lowest-growth low
 - [Achievement of the lowest-growth schools varies dramatically, and fall achievement accounts for about 80% of spring achievement versus 14% for growth](low-growth-schools-achievement-varies-growth-achievement-correlation.md) — related
 - [Average academic growth of high achievers was nearly equivalent in wealthy and poor schools](equivalent-growth-high-achievers-school-poverty.md) — related
 - [Some schools flip between the highest and lowest VA effectiveness categories within two years](schools-flip-high-low-va-two-years.md) — related
+- [A standard reached by the highest 20% of elementary students on standardized tests is reached by about 50% a year later and about 80% two years later](top-20-percent-criterion-reached-by-80-percent-two-years-later.md) — related

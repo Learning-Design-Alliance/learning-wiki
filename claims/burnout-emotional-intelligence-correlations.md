@@ -55,3 +55,4 @@ Pearson bivariate correlation matrix (Table 3) relating the three MBI-SS burnout
 - [Higher self-regulation is associated with higher engagement and lower burnout in university students](self-regulation-engagement-burnout.md) — related
 - [The programme was not effective for the intrapersonal and stress management scales](intrapersonal-stress-scales-not-improved.md) — related
 - Changes in teacher burnout parameters correlate with negative affect and perceived stress — related
+- [Graduating high school students reported less of a reduced feeling of efficacy four weeks after a stress management course than before it, in one group with no comparison group](stress-course-reduced-efficacy-burnout-dimension-lower-at-follow-up.md) — related

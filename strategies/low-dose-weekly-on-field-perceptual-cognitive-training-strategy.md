@@ -44,7 +44,8 @@ A concrete implementation recipe drawn from the trial's practical applications: 
 - [The on-field perceptual-cognitive training shows no significant time-by-group effect for left-sided peripheral reaction time](../claims/no-left-sided-peripheral-reaction-training-effect.md) [-W]
 
 ## Related Strategies
-- 
+
+- [Staged 45-minute racket or ball skill class, in VR or in person](staged-45-minute-sport-skill-class-vr-or-in-person.md)
 
 ## Examples
 -

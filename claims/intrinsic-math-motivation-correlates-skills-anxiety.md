@@ -76,3 +76,4 @@ Pearson correlation analysis of children's measures (Table 2) in the same sample
 - [At semester end, intrinsic motivation was positively correlated and programming anxiety negatively correlated with programming performance](motivation-anxiety-correlate-with-programming-performance.md) — a narrower finding that bears on this claim
 - [Self-efficacy and gameplay interest are negatively associated with elementary students' competitive anxiety in one-on-one gameplay](self-efficacy-interest-negatively-associated-competitive-anxiety.md) — related
 - [Learning behavior engagement correlates positively with operational skill outcomes, with no significant correlation for flexibility](engagement-correlates-skill-outcomes.md) — related
+- [Math anxiety correlates negatively with math achievement at precollege and college levels, with an unclear relation in children under about 10](math-anxiety-achievement-correlations-suarez-review.md) — related

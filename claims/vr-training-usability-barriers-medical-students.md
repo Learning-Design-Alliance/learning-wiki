@@ -63,3 +63,5 @@ Deductive thematic analysis of interviews with 11 medical students after VR simu
 - [The most frequent potential challenges of IVR in physics education are discomfort, unreliable interaction, orchestration issues, high costs, and extraneous cognitive load](ivr-challenges-physics-learning-review.md) — related
 - [Qualitative feedback identified physical discomfort, logistical barriers and usability problems for immersive video, and content-quality and camera-angle concerns for non-immersive video](qualitative-modality-challenges-themes.md) — related
 - [VR intervention delivered through Sharecare YOU VR across four physiology practical sessions in dedicated ITEVR classrooms](sharecare-you-vr-physiology-session-setup.md) — related
+- [Coaches and lecturers see technical complexity as a barrier to adopting VR training and coach involvement as necessary for its use](coaches-see-simple-interface-and-coach-guidance-as-adoption-conditions.md) — related
+- [Medical students rate a VR protective-equipment game as more usable than an instructional video controlled inside a headset](vr-ppe-game-rated-more-usable-than-instructional-video-watched-in-headset.md) — related

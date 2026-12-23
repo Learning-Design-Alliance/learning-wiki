@@ -74,3 +74,4 @@ In the reciprocal relations model with 1,242 primary students, test performance 
 - [Modeling appraisals, emotions, and achievement simultaneously attenuates some bivariate reciprocal effects](four-variate-models-attenuate-bivariate-effects.md) — a broader claim this one bears on
 - [Enjoyment, anger, and boredom show fully reciprocal relations with math achievement across three waves](math-emotions-achievement-reciprocal.md) — related
 - [Prior perceived value of math positively predicts subsequent enjoyment and negatively predicts subsequent anger and boredom, with value effects on enjoyment and boredom significant only from Time 1 to 2](value-appraisals-predict-subsequent-math-emotions.md) — related
+- [Achievement emotions and academic achievement are reciprocally linked within individual students over time](emotion-achievement-links-reciprocal-within-person.md) — related

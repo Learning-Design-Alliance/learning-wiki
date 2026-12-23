@@ -60,3 +60,4 @@ A theoretical argument advanced in this discussion paper, not an empirical test:
 - Successful aging comprises six features and creative activity contributes to it — related
 - [Students' sense of belonging predicts their contributions to classroom knowledge building at both student and teacher levels](belonging-predicts-knowledge-building-contributions.md) — related
 - [The teacher-student relationship has the strongest link with students' sense of belonging at school and mediates the link between egalitarianism and SOBAS](teacher-student-relationship-strongest-sobas-link.md) — related
+- [The review reports that inclusive environments built on good student-teacher and student-student relationships can prevent early dropout and build belonging](student-teacher-relationships-prevent-early-leaving-review-reports.md) — related

@@ -66,6 +66,7 @@ Vocabulary knowledge is incremental and relational: learners acquire word meanin
 - [Teach vocabulary through contextual-clue inference strategies rather than mechanical grammar questions](contextual-clue-vocabulary-inference-strategy.md)
 - [Teach vocabulary through context clues in supplementary reading passages](vocabulary-through-context-clues-supplementary-texts.md)
 - [Use student-generated, unfixed semantic maps rather than teacher pre-planned maps when teaching L2 vocabulary](student-generated-semantic-maps-strategy.md)
+- [Five-phase context clue vocabulary lesson](five-phase-context-clue-vocabulary-lesson.md)
 
 ## Examples
 - **Bringing Words to Life (Beck, McKeown, & Kucan)** — Tier Two vocabulary routines including word relationships and "word wizards" activities that gradients extend; gradients appear widely in the companion *Robust Vocabulary Instruction* materials.

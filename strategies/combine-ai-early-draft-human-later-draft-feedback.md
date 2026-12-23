@@ -46,6 +46,7 @@ The authors recommend deploying generative AI feedback in writing instruction in
 - [Provide iterative sequential feedback on note writing starting in pre-clinical years](iterative-note-feedback-pre-clinical-years.md)
 - [Incorporate student feedback loops so AI assessment systems improve accuracy and guide learning](student-feedback-loops-ai-assessment.md)
 - [Train pre-service teachers' AI-related evaluative skills by comparing AI-generated and human feedback on the same artefact with sources disclosed only after initial evaluation](disclose-source-after-evaluation-strategy.md)
+- [Let AI comment on early drafts and instructors on later ones](ai-feedback-early-drafts-instructor-feedback-later-drafts-writing-course.md)
 
 ## Examples
 -

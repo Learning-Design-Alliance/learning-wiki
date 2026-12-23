@@ -49,6 +49,7 @@ The article's implementation guidance holds that "the literature is quite clear 
 - [Virtual Reality (VR) for Empathy Training](virtual-reality-vr-for-empathy-training.md)
 - [Virtual Reality Immersive Training](virtual-reality-immersive-training.md)
 - [Virtual Reality Simulations](virtual-reality-simulations.md)
+- [Give every immersive lesson a stated goal, a control tutorial, undo and hints](state-goal-tutorial-undo-hints-in-every-immersive-lesson.md)
 
 ## Examples
 -

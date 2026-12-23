@@ -18,7 +18,7 @@ sources:
 # Procedural Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 86 claims (58 for, 25 mixed, 3 against) · 94 studies (56 causal, 14 review, 9 quant-synthesis, 7 theoretical, 5 associational, 2 design, 1 qualitative), `q1`–`q4` · 13 of 94 report an effect size · 76 claims rest on one study
+> **Evidence** · 87 claims (59 for, 25 mixed, 3 against) · 95 studies (57 causal, 14 review, 9 quant-synthesis, 7 theoretical, 5 associational, 2 design, 1 qualitative), `q1`–`q4` · 13 of 95 report an effect size · 77 claims rest on one study
 
 ## Conditional relationship
 
@@ -172,6 +172,7 @@ Claims that bear on procedural learning but are not part of the model above, eac
 - [Both feedback groups retained suturing skill, with no significant score difference between retention and OSCE timepoints](../claims/feedback-groups-retain-suturing-skill-at-retention.md) [~W] — attached 2026-12-11 from Kasaya Tantiphlachiva et al. (2023), which proposed "Use asynchronous video-recorded feedback as an alternative to face-to-face feedback when simultaneous teacher-student meetings are limited".
 - [After three months without practice, the varied-model group showed significant skill decay on both retention procedures while the identical-model group showed no decay.](../claims/varied-models-skill-decay-three-month-retention.md) [+W] — attached 2026-12-17 from Omari Adam et al. (2026), which proposed "Stage mastoidectomy training: repeated practice on anatomically identical models until basic proficiency is established, then introduce anatomical variation."; tests this page's relationship.
 - [After ten training procedures, the varied-model group outperformed the identical-model group on final-product performance (20.6 vs 18.2 points, P = .02), especially on sigmoid sinus and tegmen tympani items.](../claims/varied-models-higher-end-of-training-mastoidectomy-scores.md) [-W] — attached 2026-12-17 from Omari Adam et al. (2026), which proposed "Stage mastoidectomy training: repeated practice on anatomically identical models until basic proficiency is established, then introduce anatomical variation."; tests this page's relationship.
+- [In one uncontrolled pre-post study, one preservice special education teacher's implementation fidelity on four classroom procedures rose from near-baseline levels to averages of 88% or higher](../claims/behavioral-skills-training-raises-preservice-teacher-fidelity-four-procedures.md) [+W] — attached 2026-12-23 from Sawyer (2025), which proposed "Follow written procedures with modeling, role-play and feedback when training teachers on a new practice"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

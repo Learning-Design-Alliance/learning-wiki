@@ -9,7 +9,7 @@ generated:
   at: 2026-10-28
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-05
+source_checked: 2026-12-23
 sources:
   - id: reuter-2025
     resource: "https://doi.org/10.1007/s11423-025-10572-0"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Dynamic slides with voiceover narration did not improve knowledge acquisition compared to static slides with voiceover narration. [→ Reuter 2025](#reuter-2025)
@@ -54,3 +54,4 @@ In the between-subjects experiment with 238 preservice teachers, hierarchical mu
 - [Static and dynamic graphics produce equivalent learning gains for children learning from a multimedia science lesson](static-dynamic-graphics-equivalent-gains.md) — related
 - [Students strongly prefer short, single-topic voiceovers with embedded formative quizzes and a provided script](voiceover-design-preferences.md) — related
 - [The dynamic-over-static advantage appears when both formats are presented on the same medium (computers), and reverses when media differ between formats](media-comparison-moderates-dynamic-static-effect.md) — related
+- [Spoken text helps more with dynamic pictures than with static ones](modality-effect-larger-dynamic-than-static-pictures.md) — reports the opposite

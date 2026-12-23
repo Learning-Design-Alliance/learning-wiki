@@ -120,3 +120,4 @@ Study 2 thematic analysis of twelve student interviews produced Global Theme 1 f
 - [Cooperative Learning in physical education develops interpersonal skills, empathy, and leadership, occurring alongside academic gains](cl-pe-social-learning-outcomes.md) — related
 - [Reverse mentoring promoted perspective transformation through experiential dialogue rather than simple knowledge transfer](reverse-mentoring-perspective-transformation.md) — related
 - [Role rotation and cooperative play restructured interpersonal relationships, reducing static subgroups and increasing relational permeability](baskin-reduces-static-subgroups.md) — related
+- [Parents described structured summer day camps as giving children social learning, physical activity and stimulation they lacked at home](parents-perceive-summer-day-camp-social-learning-benefits.md) — related

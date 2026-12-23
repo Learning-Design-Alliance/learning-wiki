@@ -53,3 +53,4 @@ The review reports, citing Kloo and Perner (2003), a training study of 3- and 4-
 - [Metacognitive reflection training improves young children's DCCS performance, with behavioral and neural changes](reflection-training-improves-dccs.md) — related
 - [Experimental studies report transfer of training across diverse operations, from sensory discrimination to memorizing](transfer-of-training-diverse-operations-review.md) — related
 - [Three-year-olds in the same Montessori preschool improved significantly on the DCCS cognitive flexibility task, with a robust effect size](montessori-3yo-dccs-improvement.md) — related
+- [The authors report that reducing the curse of knowledge bias has improved false belief reasoning in children and adults](reducing-curse-of-knowledge-improves-false-belief-reasoning-review.md) — related

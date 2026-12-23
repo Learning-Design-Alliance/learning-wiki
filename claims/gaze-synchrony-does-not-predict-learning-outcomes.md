@@ -47,3 +47,4 @@ Participant-level linear regressions of average KLD (Estimate = 0.14, CI -0.74 t
 - [Attentive self-reports predict significantly lower Kullback-Leibler divergence between gaze density maps, indicating greater gaze synchrony](attentive-self-reports-lower-kld-gaze-synchrony.md) — related
 - [Self-reported attention (share of on-task reports) significantly predicts post-test scores after adjusting for prior knowledge](self-reported-attention-predicts-post-test-scores.md) — related
 - [Gaze recurrence between learner pairs is an established index for estimating collaborative learning processes](gaze-recurrence-estimates-collaborative-process.md) — related
+- [Adults whose gaze stays more often within clusters of other viewers’ gazes score higher on a knowledge test after an instructional video, controlling for prior knowledge](gaze-near-other-viewers-predicts-knowledge-after-instructional-video.md) — related

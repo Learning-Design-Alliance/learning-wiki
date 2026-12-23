@@ -62,3 +62,4 @@ Anonymous paper questionnaire (modified course evaluation questionnaire, Kirkpat
 - [Clinical thinking improvement and learning pressure showed no significant difference between the SBS & CBL and LBL & CBL groups](clinical-thinking-no-group-difference.md) — related
 - [DPC group rated clinical thinking, satisfaction, and other questionnaire items higher than the traditional group](dpc-higher-self-evaluation-satisfaction.md) — related
 - [Students rated learning motivation, understanding, interaction, and clinical skills significantly higher in the PBL–CBL group than in the traditional group](pbl-cbl-higher-survey-ratings-than-lecture.md) — related
+- [University sections taught with a pop culture case reported higher learning satisfaction and engagement than sections taught with a traditional case](pop-culture-case-higher-self-reported-satisfaction-university.md) — related

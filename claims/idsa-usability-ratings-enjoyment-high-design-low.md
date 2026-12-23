@@ -76,3 +76,4 @@ Questionnaire evaluation within the field test, using six Likert-scale usability
 - [First-year students evaluated the DETerminator learning experience positively, with interest in learning mathematics averaging 3.64 and enjoyment of mathematics 3.26 on a 5-point scale](determinant-gbl-student-attitudes-questionnaire.md) — related
 - [Users rated the e-learning environment's usability at a good level on the Website Usability Scale (dimension means 3.98–4.34)](website-usability-scale-good-ratings.md) — related
 - Students rated RhythmPath highly across six usability dimensions, with Ease of Use highest (4.56 ± 0.48) and Visual Design lowest (4.17 ± 0.80), and an overall satisfaction score of 4.45 ± 0.67 — related
+- [Teachers rate the usability of a UDL-based design chatbot as moderate, highest for usefulness and lowest for reliability and security](udl-chatbot-usability-rated-moderate-highest-usefulness-lowest-reliability-security.md) — related

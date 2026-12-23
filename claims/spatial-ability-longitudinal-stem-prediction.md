@@ -81,3 +81,4 @@ The review attributes to Wai et al. (2009) the finding, based on Project TALENT 
 - [Spatial scaling uniquely predicts overall science achievement beyond age and verbal ability in primary-school children](spatial-scaling-predicts-primary-science-achievement.md) — a narrower finding that bears on this claim
 - [Spatial skills combined account for 8% of variance in primary science scores after controlling for verbal ability and age](spatial-skills-eight-percent-variance-science.md) — a narrower finding that bears on this claim
 - [Spatial, mathematical, fluid-reasoning, and verbal skills intercorrelate moderately, with pooled coefficients from r = .277 to r = .418](pooled-correlations-four-cognitive-variables.md) — related
+- [Evidence is insufficient to say that cognitive tests predict an athlete's future performance, so general cognitive tests are not supported for talent selection](cognitive-tests-insufficient-evidence-predict-future-sport-performance.md) — related

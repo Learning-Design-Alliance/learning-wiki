@@ -55,3 +55,4 @@ This is an illustrative hypothetical example constructed by the report authors, 
 - [The article argues spatial perspective-taking performance relates to academic problem solving and can indicate academic potential](perspective-taking-indicator-academic-success.md) — related
 - [Conventional higher-education assessment practices are argued to be flawed, compartmentalised, standardised and disadvantaging to many students](conventional-assessment-flawed-and-disadvantaging.md) — related
 - [The evidence base for transformative effects of AI-based teaching and learning remains thin, and assuming AI will work as intended is technochauvinism](thin-evidence-ai-education-transformative-effects.md) — a broader claim this one bears on
+- [Data collected by a tutor that uses a student model to declare mastery can hide that model’s own flaws](mastery-learning-data-can-hide-student-model-flaws.md) — related

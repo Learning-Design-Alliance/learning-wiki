@@ -70,3 +70,4 @@ Descriptive survey results on motivations. The article reports "Approximately 80
 - The dominant motivation for EPO engagement among DES researchers is a desire to educate the general public, followed by personal enjoyment — related
 - Financial and informational barriers dominate students' summers and can force them to reopen college decisions — reports the opposite
 - Socioeconomic vulnerability is the main obstacle reported along physics studies and careers in Brazil — related
+- [Self-reported cognitive, creative and informative motives for choosing a profession rose among students using MOODLE for one month, while other career motives did not](moodle-group-cognitive-creative-informative-career-motives-rise.md) — related

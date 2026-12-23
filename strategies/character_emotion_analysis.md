@@ -69,6 +69,7 @@ Reading narrative fiction requires tracking characters' goals, beliefs, and emot
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — connecting character emotions to students' own experiences is a form of prior-knowledge activation
 - [Model social imagination of fictional characters' perspectives using connection stems, character-focused questions, and letters to characters](model-social-imagination-connection-stems.md)
 - [Guided-question and emotional-appreciation routine for narrative text comprehension](guided-questions-emotional-appreciation-routine.md)
+- [Pair emotionally rich literature with guided emotional reflection](pair-emotionally-rich-literature-with-guided-emotional-reflection.md)
 
 ## Related Elements
 - [Think-Aloud](../elements/think-aloud.md) — makes the emotion-inference process visible for novices

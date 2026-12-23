@@ -58,3 +58,4 @@ Cross-sectional survey of 192 students (132 women, 60 men) disaggregated by gend
 - No significant gender differences in self-efficacy, optimism, resilience, perceived stress or GPA among medical undergraduates — related
 - [Women report higher trait test anxiety than men at the start of an introductory biology course](women-report-higher-trait-test-anxiety-than-men-intro-biology.md) — related
 - [Most students with high negative affectivity denied receiving psychological or psychiatric follow-up, and most who did receive it started during or after the pandemic](most-students-lack-mental-health-follow-up-post-covid.md) — related
+- [Women report higher test anxiety than men among undergraduates taking part in a serious-game study, a group difference not tied to the game](undergraduate-women-report-higher-test-anxiety-serious-game-study.md) — related

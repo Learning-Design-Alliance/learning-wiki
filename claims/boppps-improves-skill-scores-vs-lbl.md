@@ -9,7 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-12-22
+source_checked: 2026-12-23
 sources:
   - id: ma-x-2022
     resource: "https://doi.org/10.3389/fmed.2022.975229"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i3` large
-> **Currency** · newest study 2022 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Compared with LBL, BOPPPS teaching significantly improves skill scores (SMD 1.15, 95% CI 1.00–1.30). [→ Ma X 2022](#ma-x-2022)
@@ -47,7 +47,7 @@ Meta-analysis of 10 included studies (429 BOPPPS vs 424 LBL students) using a fi
 
 ## Related Claims
 - [BOPPPS teaching significantly improves final knowledge examination scores compared with LBL with a large effect (SMD 1.56)](boppps-improves-knowledge-examination-scores-vs-lbl.md) — related
-- [BOPPPS teaching significantly improves comprehensive ability scores compared with LBL (SMD 1.22)](boppps-improves-comprehensive-ability-scores-vs-lbl.md) — related
+- [In Chinese medical education, students taught with BOPPPS scored significantly higher on comprehensive ability than students taught with LBL (SMD 1.22)](boppps-improves-comprehensive-ability-scores-vs-lbl.md) — related
 - [Blended BOPPPS teaching is associated with higher practical skills scores than LBL](blended-boppps-higher-practice-scores.md) — related
 - [Blended BOPPPS teaching is associated with higher medical theory knowledge scores than LBL](blended-boppps-higher-knowledge-scores.md) — related
 - [Blended BOPPPS teaching is associated with higher total scores than lecture-based learning in Chinese medical undergraduates](blended-boppps-higher-total-scores.md) — related

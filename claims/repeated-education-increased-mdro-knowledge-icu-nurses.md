@@ -84,3 +84,4 @@ Bonferroni-adjusted pairwise comparison in the same repeated measures ANOVA show
 - [No significant difference between post and one-month follow-up cognitive achievement scores, both significantly higher than pretest](cognitive-gains-retained-one-month-online.md) — related
 - Repeated-measures ANOVA confirmed knowledge differed across the three time points of the microlearning intervention — related
 - [Self-rated self-achievement scores did not differ significantly between post-test and two-week follow-up in the experimental group](self-achievement-sustained-two-week-follow-up.md) — related
+- [Self-efficacy and cognitive flexibility ratings show no detected change two months after metamemory training, in a trained class with no comparison class at follow-up](no-detected-change-two-months-after-metamemory-training-without-comparison-class.md) — related

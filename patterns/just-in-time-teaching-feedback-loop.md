@@ -123,6 +123,8 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [P-I-T-D-S extended flipped classroom model](../designs/pitds-flipped-classroom-model.md)
 - [Three-phase flipped learning unit: pre-class online tasks, in-class problem-solving, post-class self-assessment](../designs/three-phase-flipped-efl-unit.md)
 - [SPOC (Chaoxing platform) online course for undergraduate ophthalmology](../designs/chaoxing-spoc-ophthalmology-course.md)
+- [Knowledge graph-guided blended learning cycle: diagnose, target, extend](../designs/knowledge-graph-guided-blended-course-cycle-medical.md)
+- [O-PIRTAS flipped classroom driven by a knowledge graph](../designs/o-pirtas-flipped-classroom-knowledge-graph.md)
 
 ## Key Sources
 - Rewadee Chantoem & Saowalak Rattanavich. (2016). Just-In-Time Teaching Techniques through Web Technologies for Vocational Students' Reading and Writing Abilities. English Language Teaching, 9(1). http://dx.doi.org/10.5539/elt.v9n1p65

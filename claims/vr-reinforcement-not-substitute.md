@@ -132,3 +132,4 @@ Discussion-level interpretation (attributed by the review to Hamilton et al., 20
 - [VR-based learning significantly enhances historical retention compared to traditional instruction in history education](vr-enhances-historical-retention.md) — related
 - [Students rated the immersive VR flight-simulation experience higher than the desktop experience on realism, immersion/usability, satisfaction/value, and overall training quality](vr-flight-sim-favorable-experience.md) — related
 - [VR-supported physics laboratory instruction produced significantly higher conceptual comprehension than conventional laboratory instruction in secondary physics](vr-sims-higher-conceptual-comprehension-secondary-physics.md) — a narrower finding that bears on this claim
+- [Pharmacy students who score higher on a virtual simulation test also score higher in the following hands-on laboratory assessments](virtual-simulation-test-score-predicts-hands-on-lab-performance.md) — related

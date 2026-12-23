@@ -32,7 +32,7 @@ Generative processing means learners actively construct connections between new 
 
 ## Subclaims
 
-`q4 i2` Prompting learners to self-explain — a canonical generative strategy that forces selecting, organizing, and integrating information — produces a moderate learning benefit over passive study or problem-solving without such prompts, across a wide range of instructional conditions. [→ Bisra et al. 2018](#bisra-et-al-2018)
+`q4 i2` Prompting learners to self-explain — a generative strategy in which learners produce inferences about causal connections or conceptual relationships — produces a moderate learning benefit over passive study or problem-solving without such prompts, across a wide range of instructional conditions. [→ Bisra et al. 2018](#bisra-et-al-2018)
 
 `q4 i2` Across 69 effect sizes from 64 research reports meeting inclusion criteria, participants who received self-explanation prompts while studying or solving problems showed better learning outcomes, with a random-effects weighted mean g = .55. [→ Bisra 2018](#bisra-et-al-2018)
 
@@ -46,7 +46,7 @@ Bisra, K., Liu, Q., Nesbit, J. C., Salimi, F., & Winne, P. H. (2018). Inducing S
 
 `q4 · meta-analysis (random-effects model)` · `i2 · medium effect, g=0.55` · `n=69 effect sizes (64 research reports)` · `quant-synthesis · r?`
 
-A meta-analysis of studies that induced self-explanation — a generative strategy in which learners produce inferences about causal connections or conceptual relationships in to-be-learned material — while studying text, worked examples, or solving problems, compared with matched conditions without self-explanation prompts. Pooling 69 effect sizes from 64 research reports with a random-effects model, the authors found an overall weighted mean effect of Hedges' *g* = 0.55 favoring self-explanation. The benefit held across 20 coded moderators (task type, subject area, level of education, type of inducement, treatment duration), leading the authors to describe self-explanation prompts as "a potentially powerful intervention across a range of instructional conditions."
+A meta-analysis of studies that induced self-explanation — a generative strategy in which learners produce inferences about causal connections or conceptual relationships in to-be-learned material — while studying text, worked examples, or solving problems, compared with matched conditions without self-explanation prompts. Pooling 69 effect sizes from 64 research reports with a random-effects model, the authors found an overall weighted mean effect of Hedges' *g* = 0.55 favoring self-explanation. The authors coded and analysed 20 moderators (among them task type, subject area, level of education, type of inducement and treatment duration), and describe self-explanation prompts as "a potentially powerful intervention across a range of instructional conditions."
 
 <!-- merged 2026-10-13 from self-explanation-prompts-meta-analysis-g-055: that page's entry for this study, which differed from the one above, kept verbatim.
 ### Bisra 2018

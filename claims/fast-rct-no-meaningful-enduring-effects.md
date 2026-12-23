@@ -62,3 +62,4 @@ Cluster RCT with 60 Philadelphia elementary schools randomized to FAST or contro
 - Intervention parents were more likely than control parents to ask their child about revising for upcoming tests — related
 - [Referee ratings predicted only one of seven outcomes, with a marginal and possibly spurious relationship](referee-ratings-poor-predictors-of-training-performance.md) — related
 - [Simply tracking or punishing non-attendance does not resolve poor engagement and low achievement](attendance-tracking-not-effective.md) — related
+- [Assigning schools to the multi-family programme FAST did not reduce how many students changed schools between first and third grade](fast-family-program-no-overall-effect-school-mobility.md) — a narrower finding that bears on this claim

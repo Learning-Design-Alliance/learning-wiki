@@ -56,3 +56,4 @@ Quasi-experimental teaching experiment with 42 seventh graders split evenly into
 - [Achievement with VR teaching media on the human body organ system was higher than conventional learning](vr-achievement-higher-than-conventional.md) — related
 - [Learner satisfaction with VR teaching media on the human body organ system is at a high level](vr-media-high-satisfaction-fifth-grade.md) — related
 - [Sixth-graders taught the Solar System through immersive VR attained significantly higher adjusted post-test achievement than students taught the same content traditionally, controlling for pre-test scores](vr-solar-system-higher-adjusted-achievement.md) — related
+- [Sixth graders taught with an immersive VR whale fall simulation score higher on declarative knowledge, environmental awareness and willingness to engage than those taught traditionally](immersive-vr-whale-fall-lesson-raises-sixth-grade-marine-knowledge-awareness-engagement-willingness.md) — related

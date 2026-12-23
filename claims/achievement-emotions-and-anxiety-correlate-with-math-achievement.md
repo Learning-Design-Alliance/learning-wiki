@@ -72,3 +72,5 @@ Correlations only, and the authors expect the relationship to run both ways: ach
 - [Post-intervention science motivation correlated positively with science knowledge scores](motivation-knowledge-positive-correlation.md) — a narrower finding that bears on this claim
 - [The affective dimension of mathematics anxiety is more strongly negatively correlated with mathematics achievement than the cognitive dimension in school students](affective-dimension-more-negative-achievement-correlation.md) — a narrower finding that bears on this claim
 - [Mathematics anxiety is more closely related to test anxiety than to academic performance, but is not reducible to test or general anxiety](math-anxiety-related-to-test-anxiety-not-reducible.md) — related
+- [Interventions for mathematics anxiety moderately reduced anxiety and improved performance in a 50-study meta-analysis reviewed in the paper](math-anxiety-interventions-moderate-anxiety-and-performance-effects-review.md) — related
+- [Test anxiety correlates negatively with grade point average and, more strongly, with university entrance exam performance](test-anxiety-gpa-standardized-exams-negative-meta.md) — related

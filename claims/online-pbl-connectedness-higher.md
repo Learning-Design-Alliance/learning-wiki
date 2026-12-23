@@ -54,3 +54,4 @@ Self-report Classroom Community Scale (20 items, 5-level Likert) administered 15
 - [Metaverse-based instruction raised connectedness, feeling of learning, and overall classroom community feeling relative to traditional instruction](mblt-community-feeling-connectedness-learning.md) — related
 - [Online PBL tutoring with academic supervision raised absorption among master's students relative to standard online courses (EC M = 24.83 vs CC M = 19.95)](pbl-tutoring-online-raised-absorption-masters.md) — related
 - [Online PBL tutoring with academic supervision raised vigor among master's students relative to standard online courses (EC M = 23.18 vs CC M = 19.76)](pbl-tutoring-online-raised-vigor-masters.md) — related
+- [A twelve-week programme joining school subjects with community and arts activities raises students' sense of belonging to school more than traditional teaching](formal-non-formal-program-larger-rise-in-school-belonging.md) — related

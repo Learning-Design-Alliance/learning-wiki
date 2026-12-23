@@ -1,0 +1,9 @@
+---
+type: revisions
+page: ../claims/case-based-ideological-education-otolaryngology-satisfaction.md
+---
+
+# Revision history: [claims/case-based-ideological-education-otolaryngology-satisfaction](../claims/case-based-ideological-education-otolaryngology-satisfaction.md)
+
+### 2026-12-23 · ingest · process:wiki-ingest
+Ingested from oa-w4407828668 (Integrating case-based learning with curriculum-based ideological and political education: enhancing undergraduate otolaryngology education) via eval_harness.py + ingest_extractions.py

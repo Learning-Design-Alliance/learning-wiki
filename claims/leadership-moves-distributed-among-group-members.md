@@ -76,3 +76,4 @@ Coding of 22 groups in a multi-touch classroom study. The article reports "1,377
 - Congress speakers advocate distributing lessons in early secondary years and concentrating them in higher lycee classes — related
 - [Distributing control of one computational agent across two sensors and two students fostered positive interdependence among elementary dyads](claim-distributed-control-positive-interdependence.md) — related
 - Emerged and distributed leadership appeared alongside assigned leadership, taking the forms of substitution and distribution — a narrower finding that bears on this claim
+- [Classes taught the same sensor content without defined roles or a mission story are observed to have scattered group work and to adapt code and prototypes less](classes-without-roles-or-mission-story-show-scattered-group-work.md) — related

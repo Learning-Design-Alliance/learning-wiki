@@ -55,3 +55,4 @@ Repeated measures ANOVA in a crossover study of 73 Swedish middle-school childre
 - [No significant difference between VR and PC viewing in content-based learning outcomes](no-device-difference-content-learning.md) — reports the opposite
 - [A significant time × group interaction on quantitative performance shows VR training's improvement exceeded the control group's](vr-table-tennis-time-group-interaction.md) — related
 - [VR learners without prior knowledge scored significantly lower than PC learners on the second-session memory test, with no significant difference after the first session](vr-novice-second-session-memory-worse.md) — related
+- [People who watch a recording of a virtual environment recognize more of its objects than people who explore it by PC, while VR explorers differ from neither](watching-recorded-virtual-tour-better-object-recognition-than-exploring-by-pc.md) — related

@@ -78,3 +78,4 @@ A national U.S. Department of Education survey found "1 in 4 public school teach
 - [Grow Your Own program graduates remain in teaching longer than typical beginning teachers and teach in high-need schools at high rates](grow-your-own-graduates-retain-in-high-need-schools.md) — a narrower finding that bears on this claim
 - [NIH spends millions of dollars annually on scholarships for disadvantaged undergraduate science students](nih-spends-millions-annually-ugsp-scholarships.md) — a narrower finding that bears on this claim
 - [Simulation-based learning may serve as a springboard for surgical speciality recruitment by encouraging students to consider surgical careers](sbl-career-recruitment-springboard.md) — related
+- [A hypothetical offer of financial aid raises belief that a graduate degree improves job prospects, but not expected salary, loan need or return on investment](hypothetical-aid-offer-raises-job-prospect-belief-not-salary-or-return.md) — related

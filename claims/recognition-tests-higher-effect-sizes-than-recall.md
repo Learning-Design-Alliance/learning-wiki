@@ -52,3 +52,5 @@ Meta-regression predictor for mode of testing (51 recognition vs. 54 recall effe
 - [Recognition tasks are retained at higher levels than recall tasks](recognition-retained-better-than-recall.md) — related
 - [Students retain much of the knowledge taught in school, with mean relative loss of about 16% for recognition, 28% for recall, and 13% for cognitive skills](school-knowledge-retention-substantial.md) — related
 - [Subjects consistently fail to recognize many target words they can recall with input cues (recognition failure of recallable words)](recognition-failure-of-recallable-words.md) — related
+- [Second-language learners find recalling a word's form hardest, then recalling its meaning, then recognising its form, and recognising its meaning easiest, at every word frequency level tested](form-recall-meaning-recall-recognition-difficulty-order-l2-words.md) — related
+- [As the word level that learners can recognise rises, their recognition of form, recall of meaning and recall of form lag progressively further behind](l2-vocabulary-growth-lags-from-recognition-to-form-recall.md) — related

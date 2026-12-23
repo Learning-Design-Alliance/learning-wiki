@@ -78,3 +78,4 @@ National Education Longitudinal Study of 1988 panel of 17,224 students in roughl
 - School staff substantially underestimate the at-school involvement of parents they label uninvolved — related
 - [The frequency of parental homework help is negatively associated with students' reading achievement and German grades after controlling for prior achievement and family background](homework-help-frequency-negatively-associated-achievement.md) — related
 - [Math homework effort declines with age across grade levels](math-effort-declines-with-age.md) — related
+- [First graders whose parents knew more of their friends' parents were less likely to change schools by third grade](parent-networks-associated-with-lower-school-mobility-fast-trial.md) — related

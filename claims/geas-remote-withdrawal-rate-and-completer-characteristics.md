@@ -68,3 +68,4 @@ Descriptive comparison of distance-course completers against withdrawn and on-ca
 - [Older distance students agree more that virtual and remote experiments make practical science enjoyable, while younger students prefer co-location with equipment](age-trend-remote-lab-enjoyment.md) — related
 - [The online courses have a larger withdrawal rate than residential courses, which may bias interpretation of the FCI gain.](iolab-online-withdrawal-rate-fci-caveat.md) — related
 - [Three experimental-group students withdrew from virtual classes and preferred traditional sessions, suggesting comfort with familiar formats affects uptake](student-withdrawal-from-virtual-classes-preference.md) — a narrower finding that bears on this claim
+- [Half of the parents assigned to a weekly face-to-face media-reduction programme withdrew, and those who stayed were more likely to be highly educated](half-of-parents-withdraw-from-weekly-face-to-face-programme.md) — related

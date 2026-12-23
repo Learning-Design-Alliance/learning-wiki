@@ -55,3 +55,4 @@ One-way ANCOVA on a 5-point Likert problem-solving tendency questionnaire adapte
 - [AI applications contributed to STEM students' higher-order thinking, including problem-solving, computational thinking, and self-regulated learning](ai-stem-higher-order-thinking-effects.md) — related
 - [Students using GCLA rated their higher-order thinking skills—critical thinking, problem-solving, and creativity—higher than students using traditional ChatGPT](gcla-improves-hots.md) — related
 - [Both robot-based groups showed stronger problem-solving tendency than the traditional instruction group](gaier-stronger-problem-solving-tendency.md) — related
+- [Nursing students using graphic organizers within VR case-based learning had higher learning achievement and problem-solving tendency than a class using the same VR model without them](graphic-organizers-vr-case-learning-nursing-achievement-problem-solving-tendency.md) — related

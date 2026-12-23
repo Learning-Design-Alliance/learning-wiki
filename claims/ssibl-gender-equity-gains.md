@@ -70,3 +70,4 @@ Mann–Whitney U test of gender differences in motivational gains in grade 10 cl
 - [SSIBL students' gains on a self-report scientific literacy questionnaire were larger than business-as-usual students' across all three chemistry groups](ssibl-outperformed-bau-scientific-literacy-gains.md) — related
 - [Redesigned SSIBL chemistry curricula produced statistically significant pre-to-post scientific literacy gains in all three learning modules](ssibl-curriculum-scientific-literacy-gains.md) — related
 - [Exploratory sub-group analyses suggested PAL worked better for girls than boys in literacy and numeracy, with small effects](pal-gender-subgroup-girls-benefit.md) — related
+- [In the soccer-based unit, girls showed a larger normalized gain than boys, while gains in the comparison group were similar](soccer-stem-unit-larger-normalized-gain-girls-than-boys.md) — related

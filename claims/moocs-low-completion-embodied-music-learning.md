@@ -79,3 +79,4 @@ A narrative discussion article with no systematic review method. In its discussi
 - [MOOCs suffer notoriously low completion rates, while regional MOOC providers attract more diverse underrepresented groups through native-language, culturally familiar instruction](mooc-low-completion-regional-providers-diversity.md) — possibly the same claim (merge candidate)
 - [Students sustained video watching across the six weeks but sharply reduced online exercise completion after the second week](mbfl-participation-videos-vs-exercises.md) — a narrower finding that bears on this claim
 - [Online course dropout rates are 30% to 50% higher than in traditional formats](online-dropout-30-to-50-percent-higher.md) — related
+- [Students in an optional online wellbeing programme report using videos and quizzes far more than experiential exercises or live sessions](wellbeing-programme-videos-quizzes-used-more-than-exercises-live-sessions.md) — a narrower finding that bears on this claim

@@ -47,3 +47,4 @@ Authors' observational account from the three-month experimental treatment, repo
 ## Related Claims
 - [Closed nonlinear problem patterns were very difficult for at-risk students, particularly second graders](closed-nonlinear-pps-very-difficult.md) — possibly the same claim (merge candidate)
 - [At-risk grade 2 students taught word problems with the Problem Patterns approach scored significantly higher on the posttest than control students taught traditionally](pp-approach-grade2-posttest-significant.md) — related
+- [A review reports that middle school students with learning disabilities improve at both solving and posing word problems when they pose problems from a model equation](comps-problem-posing-improves-solving-and-posing-learning-disabilities.md) — related

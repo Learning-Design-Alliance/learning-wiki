@@ -153,3 +153,4 @@ Uncontrolled before-after study (RT-SIM) with 32 psychiatry residents completing
 - [Structured education with hands-on practice outperformed no training and theory-only instruction](hands-on-pocus-practice-beats-theory-only.md) — related
 - [TBL shows mixed results against other active learning methods: no difference versus standardized patients, better short-term gains than seminars, but task-based learning outperformed TBL on clinical evaluation](tbl-iran-mixed-vs-other-active-methods.md) — related
 - [VR-assisted peritoneal dialysis exchange training improves PD exchange step performance and is preferred by patients over standard instruction](vr-pd-exchange-training-improves-performance.md) — related
+- [Adults without clinical training recognise symptom sequences more accurately one month after interviewing a live simulated patient than after studying a matched narrated text](standardized-patient-interview-beats-narrated-text-one-month-accuracy.md) — related

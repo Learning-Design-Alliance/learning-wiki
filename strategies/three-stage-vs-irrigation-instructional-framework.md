@@ -59,6 +59,7 @@ The authors propose a three-stage instructional framework incorporating the virt
 - [Implement simulation-based learning and AR/VR in LMIC postgraduate dental programs through stakeholder investment, equitable access, and comprehensive training](lmic-sbl-integration-steps-prosthodontics.md)
 - [Apply the jaw model prior to virtual reality in preclinical periodontal training](jaw-model-before-vr-periodontal-training-strategy.md)
 - [Hybrid teaching sequence: simulation to introduce concepts, real experiment to manipulate, then simulation to model and generalize](hybrid-simulation-real-experiment-sequence.md)
+- [Teach the VR controls first, then turn practice to memorizing the procedure](teach-vr-controls-first-then-practise-memorizing-procedure-sequence.md)
 
 ## Examples
 -

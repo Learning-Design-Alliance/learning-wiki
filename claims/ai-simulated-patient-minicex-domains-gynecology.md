@@ -86,3 +86,5 @@ Null Mini-CEX domains in the same RCT: the trial reports "No statistically signi
 - [The segmented and traditional teaching groups did not differ significantly in Mini-CEX clinical judgment scores](segmented-teaching-no-mini-cex-clinical-judgment-difference.md) — related
 - [Two further trials' skill outcomes, which could not be pooled, both favoured AI assistance](unpooled-skill-outcomes-favour-ai.md) — related
 - [Mini-CEX dimensional scores improve across most competencies from first to final encounter, except humanistic qualities and professionalism](mini-cex-dimension-gains-humanistic-null.md) — related
+- [Ratings of communication, diagnosis, professionalism and management do not differ significantly between interviews with a text-based AI and a human standardized patient](no-significant-difference-communication-diagnosis-ratings-ai-vs-human-standardized-patient.md) — related
+- [Medical students are rated higher on history taking and overall competence when interviewing a human standardized patient than a text-based AI one](rated-medical-interview-performance-higher-with-human-than-text-ai-standardized-patient.md) — reports the opposite

@@ -63,3 +63,4 @@ Same intention-to-treat regression; the GPT Tutor coefficient was 0.361 (P < 0.0
 - [GPT-4 homework sessions increased student engagement ratings of interestingness and perceived resource level](gpt4-tutor-engagement-ratings.md) — related
 - [In Experiment 1, compulsory GAI-powered personalized recommendation with heuristic hints significantly improved physics performance for low-achieving students (d = 0.673)](gai-hints-improve-low-achievers-compulsory-recommendation.md) — related
 - [Higher proportion of student-generated text in prompts is marginally associated with learning gains, and the structured interface increased self-written input only while in use](self-generated-prompt-input-marginal-learning-association.md) — related
+- [Chatting with an English chatbot as homework gives no detectable advantage on a standardized reading test](chatbot-homework-no-detectable-toeic-reading-advantage.md) — related

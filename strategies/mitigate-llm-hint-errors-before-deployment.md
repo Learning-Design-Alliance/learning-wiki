@@ -55,6 +55,7 @@ The article recommends that educators and system designers not integrate raw LLM
 - [Use LLM chatbots as interactive tutors for mechanics concepts while verifying reliability and addressing ethics and bias](llm-chatbot-tutors-mechanics-with-verification-caveats.md)
 - [Use LLMs as neutral mediators in peer learning through bias-mitigated feedback, structured-feedback scaffolding, and rubric-driven peer assessment](llm-peer-learning-mediator-strategy.md)
 - [Deploy AI-generated questions only for formative self-assessment with structured expert review before use](expert-review-before-ai-question-deployment.md)
+- [Teacher-framed algebra lesson with guided AI tutor work](teacher-framed-ai-tutor-algebra-lesson.md)
 
 ## Examples
 -

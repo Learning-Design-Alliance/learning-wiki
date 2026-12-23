@@ -48,3 +48,4 @@ Negative Opinions subtheme of the interview content analysis on the implementati
 - [Role rotation created opportunities for perspective-taking and collaborative accountability, but also produced difficulty adapting to unfamiliar roles and uneven participation](role-rotation-perspective-taking-and-challenges.md) — related
 - [Teachers trying a mock-up of a scrutable concept-map interface expected it to reduce their cognitive load and said it helped them generate content quickly when creating classroom materials with generative AI](concept-catalyst-reduces-cognitive-load-quick-generation.md) — related
 - [Students in the MLP-SRL program reported improved metacognitive monitoring and more realistic time planning](mlp-srl-metacognitive-monitoring-gains.md) — related
+- [Many medical students using a fixed set of guiding questions for reflection found them not specific to their situation](fixed-reflection-questions-felt-unspecific-by-medical-students.md) — related

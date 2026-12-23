@@ -14,7 +14,7 @@ grain_size: lesson
 # 5E Instructional Model
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 27 claims (14 for, 11 mixed, 2 against) · 17 studies (9 causal, 2 quant-synthesis, 2 review, 2 qualitative, 1 associational, 1 design), `q2`–`q3` · 3 of 17 report an effect size · 26 claims rest on one study
+> **Evidence** · 30 claims (17 for, 11 mixed, 2 against) · 19 studies (11 causal, 2 quant-synthesis, 2 review, 2 qualitative, 1 associational, 1 design), `q2`–`q3` · 4 of 19 report an effect size · 29 claims rest on one study
 
 ## Description and scope
 
@@ -98,11 +98,15 @@ This pattern is scoped to a lesson or short unit built around a phenomenon learn
 5. **Evaluate** (assess understanding): [Formative Assessment](../elements/formative-assessment.md). Teacher and students assess progress toward the objectives and decide what needs revision or reteaching.
 
 ## Further evidence, not yet read against this model
+
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [Expansive learning actions in the meeting followed by and large the theory-predicted order, forming a mini-cycle of two main parts with iterations](../claims/learning-actions-follow-predicted-order-two-parts.md) [~M]
 - [A single meeting of self-regulating pre-service teachers contained an almost complete expansive mini-cycle of learning actions, with all expansive actions except consolidating the new practice](../claims/single-meeting-almost-complete-expansive-mini-cycle.md) [~M]
 - [The Conceptualization phase divides into two alternative sub-phases, Questioning and Hypothesis Generation](../claims/conceptualization-questioning-hypothesis-subphases.md) [~M]
 - [Model analysis of the explore all paths concept showed instruction was ineffective in shifting students from the incorrect single path model towards the correct model](../claims/model-analysis-explore-all-paths-ineffective.md) [~M]
+- [Grade 7 students' scores on a one-dimensional-motion problem-solving test rose from pre-test to post-test around 5E lessons, in one group with no comparison group](../claims/grade-7-motion-problem-solving-scores-rose-pre-post-5e-one-group.md) [+W] — attached 2026-12-23 from Sagario et al. (2026), which proposed "5E lesson for one-dimensional motion problem solving".
+- [Final exam scores in a remote sensing course were higher in semesters taught with an AI-supported 5E blended model than in earlier traditional semesters](../claims/ai-supported-5e-blended-course-higher-exam-scores-than-earlier-semesters-remote-sensing.md) [+M] — attached 2026-12-23 from Zhan et al. (2025), which proposed "Blended 5E unit with online preview, in-class inquiry and analytics feedback".
+- [In a single-group pre-post study with no comparison group in a remote sensing course, the failure rate fell and the excellent rate rose from before to after an AI-supported 5E blended model](../claims/ai-supported-5e-blended-course-lower-failure-rate-than-earlier-semesters-remote-sensing.md) [+W] — attached 2026-12-23 from Zhan et al. (2025), which proposed "Blended 5E unit with online preview, in-class inquiry and analytics feedback".
 
 ## Related Patterns
 - [Direct Instruction](../patterns/direct-instruction.md): starts from explicit teaching of the concept instead of an exploration that comes first; the order studies above compare the two orders.

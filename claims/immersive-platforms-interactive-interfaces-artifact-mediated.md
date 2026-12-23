@@ -75,3 +75,5 @@ Findings on artifact-mediated interaction; learners expected interfaces encompas
 - [Students reported that D-VSim provided multi-sensory (visual and auditory) immersive opportunities for repeated activity, while the authors caution gamification can undermine motivation](dvsim-multisensory-immersion-gamification-caveat.md) — related
 - [The authors expect the immersive interactive learning setting to significantly improve learning outcomes, pending rigorous user studies](immersive-qc-learning-outcome-expectation.md) — related
 - AI-enhanced VR platforms offer immersive learning environments in three-dimensional space — related
+- [A review reports that adaptive, embodied AI in immersive learning often supports engagement and learning outcomes, while static AI tools mainly improve task efficiency](adaptive-embodied-ai-reported-to-support-learning-more-than-static-ai-in-immersive-environments.md) — related
+- [Open-ended dialogue with generative AI characters in game-based learning can deepen exploration but makes learning outcomes harder to predict and evaluate](open-ended-genai-characters-deepen-exploration-but-make-learning-hard-to-evaluate.md) — related

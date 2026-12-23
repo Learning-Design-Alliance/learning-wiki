@@ -51,4 +51,4 @@ Domain-level Pearson correlations (table 3) in the 30-participant cross-over sim
 - [External stressors lower the non-technical performance of CPR team leaders in simulated resuscitation](external-stressors-lower-non-technical-performance-cpr-leaders.md) — related
 - [GEE analysis confirms a significant interaction between non-technical performance and stress on technical CPR performance](gee-interaction-nontechnical-performance-stress.md) — a broader claim this one bears on
 - [Team-leader non-technical skills correlate with team technical CPR performance only when external stressors are present](leader-non-technical-skills-technical-performance-only-under-stress.md) — a broader claim this one bears on
-- [VR-based training produces better decision-making outcomes than traditional scenario training in high-stress occupations](vr-training-outperforms-scenario-training-decision-skills.md) — related
+- [People trained in VR for high-stress occupations did better on decision-making measures than those given traditional scenario training](vr-training-outperforms-scenario-training-decision-skills.md) — related

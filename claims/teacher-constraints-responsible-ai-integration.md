@@ -111,3 +111,5 @@ Negative-perceptions sub-theme from thematic analysis of interviews with 10 trai
 - [Metaverse adoption in education and finance faces challenges including cybersecurity, legislation needs, and digital divide issues](metaverse-challenges-cybersecurity-digital-divide.md) — related
 - Respondents treat chatbot malfunctions as a technological issue, defining the technology discourse negatively — a narrower finding that bears on this claim
 - [Some included studies caution against over-reliance on AI chatbots in EFL learning](studies-caution-against-chatbot-over-reliance-efl.md) — a broader claim this one bears on
+- [Cost, unequal access, scarce local-language content and limited teacher training hinder AI and assistive technology in special needs schools, a review reports](barriers-ai-assistive-technology-special-schools-review.md) — related
+- [Adopting chatbots often increases rather than reduces educators' workload at first, a review reports](chatbots-can-increase-educator-workload-early-review.md) — related

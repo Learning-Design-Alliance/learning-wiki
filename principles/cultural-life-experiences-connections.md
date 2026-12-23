@@ -71,7 +71,7 @@ sources:
 # Cultural & Life Experiences Connections
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 73 claims (61 for, 12 mixed) · 66 studies (23 causal, 15 qualitative, 11 design, 6 review, 5 theoretical, 4 quant-synthesis, 2 associational), `q1`–`q4` · 4 of 66 report an effect size · 67 claims rest on one study
+> **Evidence** · 74 claims (62 for, 12 mixed) · 67 studies (24 causal, 15 qualitative, 11 design, 6 review, 5 theoretical, 4 quant-synthesis, 2 associational), `q1`–`q4` · 4 of 67 report an effect size · 68 claims rest on one study
 
 ## Conditional relationship
 
@@ -216,6 +216,7 @@ Read 2026-10-19 and moved into the model above: the gateway-mathematics, story-p
 - [Students in the culturally familiar context reported higher engagement, clarity and confidence and lower cognitive load than unfamiliar-context peers](../claims/familiar-contexts-lower-cognitive-load-higher-clarity.md) [+W] — attached 2026-12-12 from Simon Ntumi et al. (2026), which proposed "Embed culturally responsive content in mathematics assessments to promote accuracy, emotional engagement and fairness"; tests this page's relationship.
 - [Project-based ethno-didactics of mathematics learning significantly improved pre-service elementary teachers' mathematical knowledge overall, but not on the geometry task](../claims/pbedm-significant-effect-mathematical-knowledge.md) [~W] — attached 2026-12-12 from Putra ZH et al. (2025), which proposed "Integrate content-specific ethno-didactics strategies into teacher education programs, with focus on exact mathematical domains"; tests this page's relationship.
 - [The culturally integrated TEE-model teaching materials had a statistically significant simultaneous (multivariate) effect on critical thinking and cultural literacy](../claims/tee-materials-simultaneous-manova-effect.md) [+M] — attached 2026-12-23 from Sumardi L et al. (2026), which proposed "Integrate local cultural content into structured teaching materials to foster critical thinking and cultural literacy together"; tests this page's relationship.
+- [Being taught a locally grounded social studies–literacy unit predicted higher recognition of community vocabulary among first graders than typical language arts instruction](../claims/contextually-relevant-social-studies-literacy-unit-predicts-vocabulary-recognition-first-grade.md) [+W] — attached 2026-12-23 from Hattan et al. (2025), which proposed "Six-week local-to-global communities unit for first grade literacy"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

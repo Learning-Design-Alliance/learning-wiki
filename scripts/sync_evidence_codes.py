@@ -52,7 +52,7 @@ def frontmatter_parses(text: str) -> bool:
         return False
     try:
         import yaml
-        return isinstance(yaml.safe_load(m.group(1)), dict)
+        return isinstance(yaml.load(m.group(1), Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader)), dict)
     except Exception:
         return False
 

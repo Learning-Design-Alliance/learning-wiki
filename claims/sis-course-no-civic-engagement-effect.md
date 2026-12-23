@@ -59,3 +59,4 @@ Pre-posttest with control group using SFS civic engagement (N participants = 18,
 - [Learning model and assessment type interacted significantly on civic education learning outcomes](model-assessment-interaction-civic-outcomes.md) — related
 - [ANCOVA controlling for pretest and age shows a modest, domain-specific advantage for service-learning on self-reported Civic Action and Interpersonal Skills](sl-ancova-modest-domain-specific-effect.md) — reports the opposite
 - [Service-learning students differ from controls in Civic Action, Political Awareness and Social Justice Attitudes, with small effect sizes](sl-control-differences-civic-action-political-awareness.md) — reports the opposite
+- [Self-rated internal political efficacy rose more among Maranao adults in barangays that had mobile civic education sessions than in matched comparison barangays](mobile-civic-sessions-higher-self-rated-political-efficacy.md) — related

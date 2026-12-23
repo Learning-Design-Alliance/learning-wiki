@@ -50,3 +50,4 @@ Comparison of two experimental groups of 30 pre-intermediate Iranian EFL learner
 - [The direct strategies group's pre-test to post-test difference in means was large (η2 = 0.11), measured within that group](direct-strategies-large-effect-size-eta-011.md) — related
 - [Low-proficiency Chinese EFL students use direct vocabulary learning strategies more frequently than indirect strategies (p<0.001).](efl-direct-strategies-more-frequent-than-indirect.md) — related
 - [The effect size for the indirect strategies group's pre-post improvement was moderate (η2 = 0.03)](indirect-strategies-moderate-effect-size-eta-003.md) — related
+- [Direct and indirect arts vocabulary teaching showed no significant post-test difference at any English proficiency level from elementary to upper-intermediate](direct-indirect-vocabulary-no-difference-by-cefr-level-arts-students.md) — reports the opposite

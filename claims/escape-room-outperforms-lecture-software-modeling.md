@@ -52,3 +52,4 @@ Cluster randomized controlled trial with 326 software engineering students; 164 
 - [Students who completed the escape room achieved higher academic performance than controls, with a small-medium effect](escape-room-academic-performance-advantage.md) — related
 - [The escape room intervention produced no significant difference in science academic achievement between groups, though both groups improved significantly](escape-room-no-achievement-difference.md) — reports the opposite
 - [A digital escape room on severe mental illness reduces nursing students' stigmatizing attitudes more than transmissive lecture, with large effect sizes](escape-room-reduces-stigma-nursing-students.md) — related
+- [A high school class that learned the history of Earth and life through an escape room gained more on a knowledge test than a class taught by lecture](escape-room-vs-lecture-high-school-earth-history-knowledge-gains.md) — a narrower finding that bears on this claim

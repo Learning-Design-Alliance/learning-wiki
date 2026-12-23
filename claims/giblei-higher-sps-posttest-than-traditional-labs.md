@@ -61,3 +61,5 @@ Quasi-experimental post-test comparison of two intact Grade 10 classes (EG N=46,
 - [Environmental approach-based learning produced significantly higher science process skills post-test scores than conventional teaching in a quasi-experimental comparison of children](environmental-approach-improves-science-process-skills.md) — related
 - [GIBLEI produced its largest effect on understanding biology as a process](giblei-biology-as-process-posttest-advantage.md) — related
 - [At post-test, Spaced Learning classes significantly outperformed traditionally taught control classes at both grade levels](sl-posttest-outperforms-control-both-grades.md) — related
+- [Secondary physics students taught with cognitively guided inquiry score higher on a post-test than students taught with minimally guided cubing, in a two-school comparison](guided-inquiry-class-higher-physics-posttest-than-cubing.md) — related
+- [Rubric scores for biology inquiry rise across four assessments during research-based teaching in grade 10, among both average and high performers, with no comparison group](research-based-biology-teaching-inquiry-rubric-scores-rise-grade-10.md) — related

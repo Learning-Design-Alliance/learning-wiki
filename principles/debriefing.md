@@ -217,6 +217,7 @@ A good debrief conversation, a correct stated change, the next performance, dela
 - [Written reflection homework discussed in the group at the next session](../strategies/written-reflection-homework-group-discussion.md)
 - [Give individualized verbal feedback on written reflections using the Ask-Tell-Ask model the day after each reflective activity](../strategies/ask-tell-ask-verbal-feedback-on-reflections.md)
 - [Use structured debriefing sessions that connect skill performance to Bjørk's model concepts](../strategies/structured-debriefing-bjork-model-reflection.md)
+- [What, so what, now what guiding questions for clinical reflection](../strategies/what-so-what-now-what-guiding-questions-clinical-reflection.md)
 
 ## Key Sources
 - Cheng, A., Grant, V., Dieckmann, P., Arora, S., Robinson, T., & Eppich, W. (2015). Faculty development for simulation programs. *Simulation in Healthcare, 10*(4), 217-222. [doi:10.1097/SIH.0000000000000090](https://doi.org/10.1097/SIH.0000000000000090)

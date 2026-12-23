@@ -54,3 +54,4 @@ Qualitative class feedback from the first test at Scuola Media Don Milani with a
 - [Middle-school students recognise colours through Edukoi sonification at near-ceiling accuracy with minimal training](edukoi-colour-recognition-effective.md) — related
 - [Using Edukoi in science classes did not significantly change students' mATSI science-attitude scores](edukoi-no-matsi-engagement-change.md) — related
 - Students reported high initial stress but agreed the project helped them learn programming — related
+- [Students rate an AI tutor as enjoyable and helpful in a course where the tutor produced no significant learning difference](favourable-ai-tutor-ratings-without-learning-gains.md) — related

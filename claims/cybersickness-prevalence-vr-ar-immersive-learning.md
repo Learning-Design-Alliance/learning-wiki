@@ -75,3 +75,4 @@ The review reports, citing Kirollos and Merchant (2023), evidence that cybersick
 - [Participants rated the VR learning experience positively with minimal cybersickness, yet most did not prefer VR over prosection as a drawing reference](vr-satisfaction-but-not-preferred-reference.md) — reports the opposite
 - [Student participation rose from low to high across five indicators after VR media use in the experimental class](vr-media-participation-low-to-high-five-indicators.md) — related
 - [Students reported a learning curve with VR headsets and motion sickness as drawbacks of virtual field trips](vft-learning-curve-motion-sickness.md) — related
+- [Self-reported simulator sickness does not differ between outdoor and indoor virtual wheelchair driving or between experienced and first-time users](wheelchair-simulator-sickness-no-difference-outdoor-indoor-or-experience.md) — related

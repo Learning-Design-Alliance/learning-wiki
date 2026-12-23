@@ -64,3 +64,4 @@ This is a second-hand citation narrated in the article's discussion of whether T
 - Infants and adults automatically take account of others' false beliefs, as shown by looking time and reaction time — related
 - [Explicit mentalizing (false-belief understanding) emerges robustly between ages 4 and 6](explicit-mentalizing-emerges-ages-4-6.md) — related
 - [DCCS training in preschoolers transfers to false-belief understanding](dccs-training-transfers-false-belief.md) — related
+- [The authors report that reducing the curse of knowledge bias has improved false belief reasoning in children and adults](reducing-curse-of-knowledge-improves-false-belief-reasoning-review.md) — related

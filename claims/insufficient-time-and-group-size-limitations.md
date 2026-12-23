@@ -52,3 +52,5 @@ Open-ended questionnaire comments and structured feedback from both Slovak- and 
 - [A minority of students (3.9%, n = 4) found the first-week simulation too challenging, and some found the pre-brief too short](minority-found-simulation-too-challenging-prebrief-short.md) — related
 - [Reviewed studies report that application times of gamified strategies were too short to notice significant changes, and researchers recommend larger groups and longer durations](short-application-times-limit-gamification-effects.md) — related
 - [No significant differences in emotional manifestation scores were found between intervention and control groups.](null-emotion-scores-combined-play-mindfulness.md) — related
+- [Students identified long sessions, after-school timing and too much theory relative to practice as the main barriers in sonification workshops](sonification-workshop-barriers-duration-theory-practice-balance.md) — related
+- [Students in an Earth history escape room reported that the time available was too short to complete the challenges well](students-report-too-little-time-in-earth-history-escape-room.md) — related
