@@ -5,6 +5,22 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-23 · One labelled simulator line is allowed on a page of design guidance
+
+- **The rule of 2026-11-27 changed** (maintainer: "Yes, allow the labeled simulator line on wiki pages"). It had let a
+  simulator discovery in as a flagged hypothesis page "and nothing else of the simulator does". An existing principle, pattern,
+  element or strategy page may now also carry one line saying what LearnerSim predicts, agreeing with the page or not, with the
+  tagged version and the share of its plausible settings that give the prediction. The reason: design guidance is
+  kept in one place, this wiki, and the simulator's site links here instead of giving its own.
+- `scripts/simulator_line_lib.py` holds the form; `lint.py --type simulator_lines` refuses anything else, including a mention of
+  the simulator elsewhere on those pages (there was none).
+- `scripts/test_simulator_line.py`, now in CI, plants 22 malformed lines and 13 wrong places, and runs twelve evidence
+  tools and the evidence graph on a small copy of the wiki with and without the line: every output is the same. A control line that
+  cites a claim with a support marker does change them, and lint refuses it.
+- `contract_view.py`, `draft_contracts.py` and `find_page_syntheses.py` drop the line before reading a page's evidence, so no
+  contract can quote it as a source.
+- **No line has been added.** Each needs a public release that prints the share.
+
 ## 2026-12-23 · First Tier B pruning; study-validity second reads by agents
 
 - **5,032 claims removed** (`prune_tier_b.py --apply`): one study at q2 or below, cited by no design-side page, and two
