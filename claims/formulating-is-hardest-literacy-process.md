@@ -50,3 +50,4 @@ Narrative synthesis of prior descriptive studies (Edo et al.; Ahyan and Prabawan
 - [Working with mathematical modeling can motivate students and teachers and make statistics content meaningful and concrete](modeling-motivates-and-concretizes-statistics-content.md) — related
 - [Latent representations cluster into interpretable behavior types at question level, with less distinguishable task-switching clusters at student level](process-bert-representations-cluster-behavior-types.md) — related
 - [Strategy-based instruction in Finding Relationships, Using Variables, Drawing Diagrams and Simplification significantly improves tenth-graders' formulating skills compared with normal instruction](strategy-training-improves-formulating-skills.md) — related
+- [The greatest posttest improvements under STEM–PBL were in formulating mathematical problems and mathematical reasoning](stem-pbl-greatest-gains-formulating-reasoning.md) — related

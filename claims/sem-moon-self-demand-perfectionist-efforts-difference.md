@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Luna 2021: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i1` Post-test ANCOVA showed a significant difference between the experimental and control groups in self-demand perfectionist efforts with a small effect size (d = 0.39), while the authors report that the hypothesized improvement in this variable was not confirmed. [→ Luna 2021](#luna-2021)
@@ -46,7 +47,7 @@ In the same cluster-randomized pre-post study (SEM-based MooN vs TM-DI active co
 
 ## Related Claims
 - [An SEM-based physical education program (MooN) improves intrapersonal competence in preadolescents more than a TM-DI active control (d = 0.44)](sem-moon-intrapersonal-competence-gain.md) — related
-- [An SEM-based physical education program (MooN) improves interpersonal competence in preadolescents more than a TM-DI active control (d = 0.63)](sem-moon-interpersonal-competence-gain.md) — related
+- [Preadolescents in an SEM-based physical education program (MooN) reported larger gains in interpersonal competence than those in a TM-DI active control (d = 0.63)](sem-moon-interpersonal-competence-gain.md) — related
 - [At pre-test the TM-DI control group scored significantly higher on interpersonal competence (d = 0.35), with no other baseline differences between groups](pretest-interpersonal-advantage-control-group.md) — related
 - [The omnibus pretest–posttest MANCOVA across all study variables did not reveal statistically significant differences between the SEM and TM-DI conditions](posttest-mancova-omnibus-non-significant.md) — related
 - [The SEM-based intervention produced no significant improvements over direct instruction in cognitive reappraisal or normative adjustment](sem-no-gains-cognitive-reappraisal-normative-adjustment.md) — related

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Sevillano-Monje 2022: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Knowledge acquisition before and after the flipped classroom methodology differed significantly, as corroborated by Wilcoxon's test at a 95% confidence interval. [→ Sevillano-Monje 2022](#sevillano-monje-2022)

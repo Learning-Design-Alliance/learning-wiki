@@ -52,3 +52,4 @@ Results-section comparison in the same quasi-experimental pre-post study of 1448
 - [Both video-based and simulation-based training significantly improve paediatric BLS knowledge immediately after training](video-and-simulation-improve-bls-knowledge-immediately.md) — related
 - [Brief BLS training increases future schoolteachers' willingness to use an AED from 70% to 98% and their knowledge of the device](aed-willingness-improves-after-brief-training.md) — related
 - [Among paramedical staff, theoretical knowledge scores rose from pretest to post-test after simulation-based BLS training and were stable at 12 months in a single-group pre-post study](cl-bls-theory-knowledge-gain-retained-12-months.md) — related
+- [Self-reported willingness to actively learn more about Chinese culture rises from 28% pre-test to 60% post-test](active-learning-willingness-rise-28-to-60.md) — related

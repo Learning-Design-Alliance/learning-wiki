@@ -65,3 +65,4 @@ Discussion-section comparison across the 17 included studies, of which 10 used c
 - [IVR implementation in health sciences education faces challenges of cybersickness, limited haptic feedback, high costs and inconsistent outcome measures](ivr-implementation-challenges-cybersickness-cost-outcome-measures.md) — related
 - [VR in nursing education presents inclusivity challenges for users who wear glasses, left-handed users, elderly users, and women](vr-inclusivity-challenges-glasses-handedness-age-sex.md) — related
 - [Qualitative feedback identified physical discomfort, logistical barriers and usability problems for immersive video, and content-quality and camera-angle concerns for non-immersive video](qualitative-modality-challenges-themes.md) — related
+- [VR intervention delivered through Sharecare YOU VR across four physiology practical sessions in dedicated ITEVR classrooms](sharecare-you-vr-physiology-session-setup.md) — related

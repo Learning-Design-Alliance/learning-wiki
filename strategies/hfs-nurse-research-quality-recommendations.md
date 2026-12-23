@@ -63,6 +63,8 @@ The review recommends strengthening the evidence base through "more rigorous RCT
 - [Evaluate teaching skills programs with valid, reliable, objective outcome measures and report results using the Kirkpatrick model](validated-outcome-measures-kirkpatrick-reporting.md)
 - [Strengthen empathy intervention research through multicentre trials, dimension-specific reporting, data triangulation and monitoring](empathy-research-design-recommendations.md)
 - [Priority research and implementation directions for VR in emergency nursing education](vr-emergency-nursing-research-priorities-strategy.md)
+- [Design recommendations for future school-based curriculum evaluations using cluster designs](future-cluster-design-recommendations-strategy.md)
+- [Future PPE training research should use randomized designs, validated instruments and objective educational outcomes](randomized-designs-objective-outcomes-for-ivr-research.md)
 
 ## Examples
 -

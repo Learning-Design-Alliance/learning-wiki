@@ -53,3 +53,4 @@ Mann-Whitney U tests comparing 172 female and 54 male BEES students; Table 4 rep
 - [Pre-service teachers' attitudes toward integrated STEM education do not differ significantly by grade level](stem-attitudes-no-grade-level-difference.md) — related
 - [Male and female students did not differ significantly in any of the questions about students' views towards early clinical exposure](ece-attitudes-no-gender-differences.md) — related
 - [Male participants were more familiar with mobile device use than female participants](boys-more-familiar-mobile-devices-than-girls.md) — related
+- [Group differences in perceived scientific inquiry competence did not vary by gender in this study](dmg-stem-pbl-no-gender-moderation.md) — related

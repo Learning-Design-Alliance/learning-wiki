@@ -57,3 +57,4 @@ In the RCT, Table 3 reports PPVT-4 receptive vocabulary adjusted mean difference
 - [World of Words produced a statistically significant medium effect on expressive vocabulary (Expressive One-Word Picture Vocabulary Test, 4th Edition; effect size 0.43) in a scaled-up 12-site study](world-of-words-expressive-vocabulary-significant.md) — related
 - [Story Friends produced no group differences on distal standardized language measures (PPVT-IV, CELF-P)](no-distal-language-effects-ppvt-celf.md) — reports the opposite
 - [No intervention-control difference in receptive vocabulary (PPVT) gains over the school year](no-group-difference-receptive-vocabulary-ppvt-gains.md) — reports the opposite
+- [All six oral-language dimensions improved significantly, with the largest gains in verbal fluency, phonological development, pragmatic skills, and receptive and expressive vocabulary](oral-language-dimension-gains-significant.md) — related

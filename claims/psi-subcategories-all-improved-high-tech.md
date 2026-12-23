@@ -51,3 +51,4 @@ Figure 4 reports per-subcategory pre-post difference scores for the two matched 
 - Gains in problem-solving self-confidence and self-control persist at retention test, but avoidance and total inventory scores regress — related
 - [The simulator-trained group reports a significantly higher subjective competency gain in pathology recognition than the human-trained group](fatesim-subjective-pathology-gain-higher-simulator-group.md) — related
 - [Among the three problem-solving components, only problem-solving confidence changed significantly after simulation-based training](problem-solving-confidence-only-component-changed.md) — related
+- [Self-rated PSI subdomains changed significantly across four assessment points in one group with no comparison group, with the largest change in problem-solving confidence](psi-subdomain-changes-confidence-control.md) — related

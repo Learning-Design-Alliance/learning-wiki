@@ -56,3 +56,4 @@ Same mixed-effects proportional odds analysis of finishers' 3-tiered assessments
 - [Most individual ABCDE skills are maintained at follow-up, while seven skills decline significantly from post-course but stay above pre-course levels](most-abcde-skills-maintained-seven-decline.md) — related
 - [Provider knowledge declines significantly in the months after SCL-aHIT training](knowledge-loss-after-scl-ahit.md) — related
 - [Knowledge and confidence gains persisted above pre-program levels at the fall 2018 subsequent assessment](mipep-gains-persist-subsequent-assessment.md) — related
+- [Knowledge scores were higher at one-month follow-up than pretest after microlearning, with no significant difference from immediate posttest in one single-group pre-post study](microlearning-knowledge-retained-one-month.md) — related

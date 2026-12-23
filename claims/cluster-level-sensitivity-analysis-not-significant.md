@@ -50,3 +50,4 @@ Sensitivity analysis using an exact two-sided randomization test over all six po
 - [Monthly on-site support yielded no additional improvement in clinical competence beyond the IMID training program in a cluster-randomized comparison](oss-no-additional-competence-impact.md) — related
 - [Telesimulation and videoconferencing didactics produced no significant difference in residents' composite clinical lactation practice pattern change scores at 3 months](telesimulation-no-practice-pattern-advantage-residents.md) — related
 - [The largest difference between teaching arms was in the laparoscopic procedural assessment, where the ChatGPT-supported arm scored 13.43 points higher](laparoscopic-procedural-assessment-largest-difference.md) — related
+- [Subgroup-level comparison of blended versus traditional teaching favored the blended arm but was highly imprecise and not statistically conclusive (p = 0.247)](blended-model-subgroup-comparison-inconclusive.md) — related

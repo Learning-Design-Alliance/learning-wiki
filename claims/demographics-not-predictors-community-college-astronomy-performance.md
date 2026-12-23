@@ -54,3 +54,4 @@ Spearman correlation analysis in the independent-variable-selection section of a
 - [After adjusting for sociodemographic covariates and medical school clustering, odds of passing MRCP Part 1 at first sitting are greater for men and graduate-entry candidates and lower with increasing age, for minority ethnic candidates and for gateway-year candidates](mrcp-part1-model1-adjusted-odds.md) — related
 - [Gender differences in STEM-related expectations of success are small and moderated by socioeconomic status, ethnic diversity, and national gender equality](gender-differences-stem-expectations-small-moderated.md) — related
 - [No measured demographic variable predicted change in evolution acceptance](no-demographic-predictors-of-acceptance-change.md) — related
+- [Gender, age, school location, and socioeconomic background showed no significant main effects on post-test achievement](demographics-no-main-effect-tiblep.md) — related

@@ -49,3 +49,4 @@ Cross-validation experiment (Table 3, row 4) training logistic regression on wLD
 - [Almost all neural network models benefit from adding handcrafted wLDA and online dialogue features](handcrafted-features-improve-neural-argument-classifiers.md) — related
 - [A pre-trained essay argument mining system (wLDA) performs poorly when applied off-the-shelf to classroom discussions, performing comparably to a majority baseline](pretrained-essay-argument-miner-poor-on-classroom-discussions.md) — related
 - [Multi-task learning with specificity prediction as a secondary task almost always improves argument component classification, and yields the only model with warrant f-score above 0.3](multi-task-specificity-improves-argument-classification.md) — related
+- [Students' retrained regression model with temperature adjustment reduced solar production forecast error (RMSE 14.3 → 9.8 kWh/kWp; R² = 0.984)](student-regression-model-forecast-improvement.md) — related

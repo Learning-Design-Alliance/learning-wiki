@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 1970 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Edward Uprichard 1970 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q3 i?` The one-way analysis of variance on posttest scores led to rejection of hypothesis 1 (no differences between experimental and control posttest means) at the .01 level of significance. [→ Edward Uprichard 1970](#edward-uprichard-1970)

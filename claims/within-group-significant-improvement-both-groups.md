@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Zainab Maqsood 2025: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` Within-group paired sample t-tests showed significantly higher post-test scores than pre-test scores in both the study group and the control group (P = 0.0001). [→ Zainab Maqsood 2025](#zainab-maqsood-2025)
@@ -47,3 +48,4 @@ Within-group paired sample t-test comparison of pre- and post-test scores in the
 ## Related Claims
 - [Feedback-integrated reflection produced significantly higher higher-order MCQ post-test scores than reflection alone in final-year medical students](feedback-integrated-reflection-higher-posttest-mcq.md) — related
 - [All three patient safety teaching methods (CBL, lecture, reflection) significantly improved nurses' knowledge, attitude, and practice scores from pre-test to post-test](three-methods-improve-nurse-patient-safety-kap.md) — related
+- [Both simulation modules significantly improved final-year medical students' MCQ scores from pre-test to post-test](both-modules-improved-mcq-pre-to-post-neck-stabilization.md) — related

@@ -51,3 +51,4 @@ Quasi-experimental before-and-after study with 50 nursing students; skills obser
 - [Clinical simulation improves physical examination skills and recognition of surgical wound infection signs](simulation-improves-infection-sign-recognition.md) — related
 - [Nursing students' documentation and recording of surgical wound assessment and care rose from pre-test to post-test after clinical simulation, in one uncontrolled pre-post study](simulation-improves-wound-care-documentation.md) — related
 - [Most students attribute their basic medical skills to the AaLplus program, except hand disinfection and blood pressure measurement](aalplus-skill-acquisition-attribution.md) — related
+- [Statistically significant rises in scores for critical safety-related procedural steps such as hand hygiene, patient identification, and allergy assessment, from pre-test to post-test in one single-group study](vr-safety-steps-significant-improvements.md) — related

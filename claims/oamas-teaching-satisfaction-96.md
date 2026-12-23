@@ -62,3 +62,4 @@ Post-course self-made eight-item satisfaction questionnaire (Cronbach's alpha 0.
 - [Blended-group students reported that the model stimulated their interest in learning biochemistry](wechat-tbl-flipped-stimulated-interest.md) — related
 - [Most students credited FantasyClass with greater involvement and interest: 89.2% agreed it made them more involved and 80.0% disagreed that interest would have been the same without gamification](fantasyclass-items-engagement-motivation.md) — related
 - [Residents reported high satisfaction with the virtual laboratory platform, with most agreeing the content was systematic, interest-stimulating, and supportive of autonomous learning](virtual-lab-high-satisfaction-survey.md) — related
+- [Class of 2018 students reported high satisfaction (94.51%) with the OBE-based hybrid teaching model, and 80.22% said it contributed to effective learning](high-satisfaction-hybrid-teaching-2018.md) — related

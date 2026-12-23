@@ -68,3 +68,4 @@ Psychometric analysis in Validation Study 1 (N = 99 teacher education and psycho
 - [ComOn check subscales B, C, and E and the overall sum score show Cronbach's alpha greater than 0.77](comon-check-subscale-internal-consistency.md) — related
 - [SEPCQ-27 internal consistencies are acceptable for both medical students and physicians](sepcq-27-acceptable-internal-consistencies.md) — related
 - [The German-language DTI shows good total-score reliability but meagre subscale reliability in this sample](german-dti-reliability-total-good-subscale-meagre.md) — related
+- [The belonging and self-efficacy scales and the four-domain composite dropout risk index showed acceptable reliability and coherence](dropout-risk-index-reliability-properties.md) — related

@@ -52,6 +52,7 @@ The article recommends that simulation training with handmade phantoms be follow
 ## Related Strategies
 
 - [Structured stepwise endodontic curriculum: preclinical training, clinical observation, then supervised clinical practice](stepwise-endodontic-curriculum-preclinical-observation-practice.md)
+- [Schedule cricothyroidotomy retraining at intervals shorter than six months, such as one to three months or flash in-situ sessions](retraining-intervals-shorter-than-six-months-cricothyroidotomy.md)
 
 ## Examples
 -

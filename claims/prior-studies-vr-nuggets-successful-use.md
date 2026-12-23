@@ -51,3 +51,4 @@ The article reports the authors' prior studies showing successful use of short V
 - [Related work indicates that context-related authoring addressing domain goals makes VR application authoring more accessible for domain experts and reduces development time and effort](context-related-authoring-accessibility-benefit.md) — related
 - [Domain experts rated the VR Forge authoring tool positively, with all aspect means above the neutral value and significant differences from neutral](vr-forge-study-positive-ratings.md) — related
 - [Existing VR nugget authoring toolkits produce incompatible implementations because each relies on a different internal data structure](vr-nugget-toolkit-incompatibility.md) — a narrower finding that bears on this claim
+- [The authors report the VR media design makes learners interested and learn faster](vr-media-interest-and-faster-learning.md) — related

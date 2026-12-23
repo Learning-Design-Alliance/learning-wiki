@@ -53,3 +53,5 @@ RCT of VR-based CPR training in nursing students (Kim et al., 2024) with real-ti
 - [Class immersion (Flow Short Scale) did not differ significantly between the VR CPR and BLS groups, with the control group scoring higher](vr-cpr-flow-immersion-no-difference.md) — related
 - [Compression depth differed only marginally between groups and compression rate, relaxation rate, and depth accuracy showed no significant differences](vr-cpr-compression-depth-rate-no-difference.md) — possibly the same claim (merge candidate)
 - [Feedback-based CPR training is associated with more accurate chest compression performance than standard instruction](feedback-based-cpr-training-improves-compression-performance.md) — a broader claim this one bears on
+- [Guideline-based educational VR yielded significantly larger knowledge gains than existing commercial CPR VR content (r = 0.704, large effect)](guideline-vr-larger-knowledge-gains-cpr.md) — related
+- [Guideline-based VR produced larger performance gains than commercial CPR VR content (r = 0.395, medium effect)](guideline-vr-larger-performance-gains-cpr.md) — related

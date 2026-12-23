@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Arsih 2021: groups were assigned but students were analysed as independent · Arsih 2021 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i?` LSD post hoc comparisons showed the RANDAI class differed significantly from the PBL and conventional classes. [→ Arsih 2021](#arsih-2021)

@@ -57,3 +57,4 @@ Cluster-assigned posttest-only experiment with 30 sixth-grade girls (15 per cond
 - [Posttest creativity scores differed between the experimental and control groups in favor of the experimental group, though the text and Table 6 print conflicting statistics](ayturk-posttest-group-difference.md) — related
 - [Integrated training improved the analysis dimension of critical thinking but not other sub-dimensions](integrated-training-analysis-dimension-gain.md) — related
 - [Fifteen of 19 studies showed statistically significant posttest differences favoring AI groups, with effect sizes ranging from g = –0.244 to g = 6.470](ai-effect-sizes-favor-experimental-groups-forest-plot.md) — a broader claim this one bears on
+- [The experimental group's post-test mathematical reasoning scores were significantly higher than the control group's](hbmr-experimental-beats-control-posttest.md) — related

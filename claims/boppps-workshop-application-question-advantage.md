@@ -74,3 +74,5 @@ In the same question-type comparison, multiple-answers questions and prescriptio
 - [BOPPPS teaching advantage concentrates in single-choice questions with no significant differences in true/false or case-based essay sections](boppps-advantage-single-choice-only.md) — reports the opposite
 - [Community pharmacist trainees reported a better learning experience in the BOPPPS-based workshop than in lecture-based training](boppps-workshop-better-trainee-experience.md) — related
 - [Unadjusted CBT question-type comparisons favored the video lectures group for Types A and M but not Type Q](cbt-question-type-unadjusted-comparisons.md) — related
+- [BOPPPS-PBL advantages concentrated in comprehension, application and engagement measures, not basic factual recall](boppps-pbl-higher-order-score-advantages.md) — related
+- [The collaborative learning group achieved significantly higher scores on comprehensive analytical exam questions, while basic knowledge question scores showed no significant difference](collaborative-model-higher-comprehensive-analytical-scores.md) — related

@@ -51,3 +51,5 @@ In the same randomized experiment (N = 60), Bayesian t-tests showed no significa
 - [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on
 - [IVR presentation promoted a stronger sense of self-location in the virtual environment than desktop VR](ivr-promotes-self-location.md) — related
 - [Students did not learn more or retain better when identical geography material was delivered via immersive virtual reality rather than a PowerPoint slideshow](ivr-no-advantage-over-ppt-matched-lesson.md) — related
+- [Ninth-grade students using the Neuro-Adapter generative AI environment significantly outperformed the control group in spatial imagination at post-test, with a very large effect size (η² = 0.86)](neuro-adapter-outperformed-control-posttest.md) — related
+- [Immersive and desktop VR produce no statistically significant difference in knowledge acquisition](no-modality-difference-knowledge-acquisition-vr.md) — related

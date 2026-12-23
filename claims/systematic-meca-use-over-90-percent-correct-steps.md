@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Timur Sellmann 2022: no comparison group (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` Only 10 of the teams worked through the MECA systematically from beginning to end, and this was associated with more than 90% execution of correct work steps. [→ Timur Sellmann 2022](#timur-sellmann-2022)

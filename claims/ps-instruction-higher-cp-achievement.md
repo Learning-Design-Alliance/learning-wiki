@@ -55,3 +55,4 @@ Quasi-experimental posttest-only study with control group; 18 sections cluster-r
 - [Online algorithm visualization treatment produced higher achievement-test scores than traditional instruction in an introduction to programming course](oav-higher-achievement-than-traditional.md) — related
 - Integrating the CPS strategy into a web-based cooperative learning environment produced significantly better problem-solving attitudes than web-based cooperative learning alone or traditional lecturing in an accounting course — related
 - [Problem solving performance of Grade 10 learners rose significantly from pre-test to post-test after CBPSI, in one uncontrolled pre-post study](cbpsi-improves-problem-solving-performance-grade-10.md) — related
+- [Posttest problem-solving scores were higher in the experimental group than the control group but the difference was not statistically significant](sbl-polya-go-posttest-control-difference-not-significant.md) — reports the opposite

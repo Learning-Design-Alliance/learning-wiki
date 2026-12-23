@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Santamaría-Villar MB 2021: the intervention came bundled with another change · Santamaría-Villar MB 2021 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q3 i?` The time × group interaction was significant (p = < 0.05) for all four school violence factors (witnessed, lived, involving, and what you see/what you say), favoring the experimental group. [→ Santamaría-Villar MB 2021](#santamaria-villar-mb-2021)
@@ -66,7 +67,7 @@ Univariate repeated-measures ANOVA results table for the witnessed violence fact
 ## Related Claims
 - [The emoTIC programme produced its largest effects on self-esteem and emotional symptoms (partial η² between .12 and .15) relative to other outcomes.](emotic-largest-effects-self-esteem-emotional-symptoms.md) — related
 - [The socio-emotional program significantly improved emotional intelligence (EQ-i total, partial η² = 0.57) in third-grade students](socio-emotional-program-improved-eq-i-emotional-intelligence.md) — related
-- [The socio-emotional program significantly improved social skills (MESSY total scale, partial η² = 0.59) in third-grade students](socio-emotional-program-improved-messy-social-skills.md) — related
+- [Third-grade students' self-reported social skills (MESSY total scale, partial η² = 0.59) improved significantly with the socio-emotional program](socio-emotional-program-improved-messy-social-skills.md) — related
 - [The Together at School intervention showed no significant main effects on children's socio-emotional skills or psychological problems at 6-month follow-up](together-at-school-no-main-effects-6-months.md) — related
 - [A 16-week TPSR-SEL program significantly raises students' emotional intelligence total scores relative to a control group](tpsr-sel-program-raises-emotional-intelligence.md) — related
 - [Among third-grade boys, the intervention significantly reduced psychological problems compared to first-grade boys](together-at-school-third-grade-boys-psychological-problems.md) — related

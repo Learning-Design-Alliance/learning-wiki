@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Elgammal N 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Correct identification of the nature of media coverage rose significantly after AI tool use (combined channels: 39 to 74 correct; McNemar 24.01, p < 0.05). [→ Elgammal N 2026](#elgammal-n-2026)

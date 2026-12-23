@@ -47,3 +47,4 @@ Wilcoxon matched-pairs test comparing pre- and post-simulation paper questionnai
 ## Related Claims
 - [A non-significant trend links self-rated microsurgical ability to Eyesi Navigation Level 1 total score](trend-self-rating-objective-score-correlation.md) — related
 - [92.4% of students found the Eyesi Surgical a useful component of the ophthalmology clerkship](eyesi-useful-clerkship-component.md) — related
+- [Both cohorts had significantly higher practical microsurgical skill scores at post-training than at baseline](both-cohorts-improved-practical-skills.md) — related

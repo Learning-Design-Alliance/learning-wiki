@@ -87,3 +87,4 @@ Effect-size analysis of the balance outcome (static balance test) in the same pr
 - [The Kin-Ball program produced no meaningful change in BMI (null effect, d = 0.034)](kin-ball-program-null-bmi-effect.md) — related
 - [Participants reported high levels of satisfaction and motivation towards the Kin-Ball program](kin-ball-high-satisfaction-motivation.md) — related
 - [In the control group receiving traditional PE, muscular endurance measured by the 30-s abdominal test showed no statistically significant pre-post change, while speed actually decreased significantly](cg-abdominals-null-speed-decline.md) — related
+- [The aerobic intervention produced no additional gains beyond natural maturation in speed, strength, coordination, flexibility, balance, or body composition](aerobic-morning-run-null-effects-other-fitness-dimensions.md) — related

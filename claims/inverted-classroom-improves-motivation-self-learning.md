@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Hui Lin 2021: no comparison group (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i?` In a survey of the inverted classroom group, 62 of 98 respondents agreed the model increased their motivation for learning and 76 of 98 said it improved self-active study. [→ Hui Lin 2021](#hui-lin-2021)

@@ -54,6 +54,7 @@ Given competence need satisfaction's highest centrality among correlates, the au
 - [Use Student Smartphones to Reduce Cost of AI Education at Schools](student-smartphones-reduce-ai-education-cost.md)
 - [Provide training and clear instructions on LinkedIn use to enhance student confidence and engagement](linkedin-training-clear-instructions-strategy.md)
 - [Structure educational environments to facilitate role model identification and embed role models in a broader social network](structure-environments-for-role-model-identification.md)
+- [Support novice users in VR heritage learning with clear structure, simple interaction patterns, and age-appropriate guidance](novice-vr-support-clear-structure-strategy.md)
 
 ## Examples
 -

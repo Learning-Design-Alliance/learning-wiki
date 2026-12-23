@@ -89,3 +89,4 @@ Fisher post hoc comparisons on far-transfer performance: conventional scores "we
 - [Self-explanation effects hold on far-transfer but not near-transfer questions in a geometry classroom study](self-explanation-far-transfer-geometry-classroom.md) — related
 - [Neither instructional sequence produced significant far-transfer effects in either experiment](no-significant-far-transfer-effect-either-sequence.md) — related
 - [Neither learning activity sequence was superior for post-intervention isomorphic, near transfer, or far transfer CK and CRS outcomes](no-sequence-superior-post-intervention.md) — related
+- [The integrated group outperformed the conventional group on case-based problem-solving and transfer tasks but not on multiple-choice questions](integrated-better-transfer-not-mcq.md) — related

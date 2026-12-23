@@ -48,3 +48,4 @@ Randomised comparison (students allocated by sorting their student numbers with 
 ## Related Claims
 - [The bronchoscopic lung segment recognition station showed the largest group gap, with the metaverse group scoring 75.00 ± 13.04 versus the control group's 52.33 ± 14.07 (t = 6.221, P < 0.001)](bronchoscopy-station-largest-metaverse-advantage.md) — a narrower finding that bears on this claim
 - [Pre-training first aid test scores showed no statistically significant difference between the metaverse and traditional teaching groups (P = 0.134)](pretraining-first-aid-scores-equivalent-groups.md) — related
+- [Metaverse-based training produced significantly higher OSCE clinical competency scores than traditional training across emergency skill stations](metaverse-training-higher-osce-scores-than-traditional.md) — possibly the same claim (merge candidate)

@@ -49,3 +49,4 @@ Descriptive analysis of lesson-plan (RPP) implementation across six meetings in 
 - [Students taught with structured inquiry report more favourable attitudes and perceptions than conventionally taught students](structured-inquiry-favourable-student-attitudes-perceptions.md) — related
 - [Students taught light and sound waves with guided inquiry teaching method scored significantly higher at post-test than students taught with the conventional method](gitm-beats-conventional-light-sound-waves.md) — related
 - [Structured inquiry instruction produces significantly higher geometry concept understanding than conventional instruction in a quasi-experiment](structured-inquiry-higher-geometry-concept-understanding.md) — related
+- [Nearly all intervention-group students reached good overall knowledge, attitude, and behavior levels, versus very few control students](intervention-group-mostly-good-sustainability-levels.md) — related

@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1` · `q1`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Weber C 2021: no comparison group · Weber C 2021 (2): no comparison group (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q1 i?` In Study 2, teachers rated the practical relevance of the RP training as predominantly high, while its novelty received more varied responses. [→ Weber C 2021](#weber-c-2021)

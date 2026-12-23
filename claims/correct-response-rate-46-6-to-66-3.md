@@ -70,3 +70,4 @@ Web-based quasi-experimental single-group pre–post study of 81 commercial dive
 - [All three learning groups' knowledge scores rose significantly from pre-test to post-test after watching the online video, with change measured within each group](significant-within-group-knowledge-gain-all-three-video-groups.md) — related
 - [Nursing professionals showed insufficient baseline CPR knowledge and skills before training despite frequent exposure to resuscitation situations](cpr-baseline-deficits-nursing-professionals.md) — related
 - [Short theoretical-practical CPR training significantly increased nursing professionals' knowledge and skills immediately after both trainings](cpr-training-immediate-knowledge-skill-gains.md) — related
+- [Interaction with the VR gesture-learning totem produced a statistically significant short-term learning gain in gesture-meaning recognition (r = 0.81)](significant-learning-gain-gesture-meaning-recognition.md) — related

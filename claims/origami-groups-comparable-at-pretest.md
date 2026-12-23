@@ -52,3 +52,4 @@ Pretest comparison in the quasi-experiment (experimental n = 52, control n = 42)
 - [Origami instruction shows no statistically significant posttest advantage over conventional instruction in spatial visualization, despite descriptive gains](origami-spatial-visualization-null-result.md) — related
 - [AR and non-AR groups had equivalent spatial visualization skills before the workshops (PVRT pre-test, p = 0.8)](pvrt-pretest-groups-equivalent-baseline.md) — a narrower finding that bears on this claim
 - [No significant pre-test difference in basic knowledge between the spaced and conventional groups](pretest-no-difference-spaced-conventional-anesthesia.md) — related
+- [Random assignment produced baseline equivalence between Treatment and Control groups across overall mathematics achievement, subdomains, and complexity levels](blended-math-pilot-baseline-equivalence.md) — related

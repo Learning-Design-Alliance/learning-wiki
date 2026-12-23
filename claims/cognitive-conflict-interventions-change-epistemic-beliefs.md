@@ -57,3 +57,4 @@ Narrative review of intervention studies: the article reports, citing Lunn Brown
 - [A prediction-test sequence with metal blocks induces cognitive conflict, and a paper-transparency activity suggests the electromagnetic interaction underlying friction](cognitive-conflict-metal-blocks-electromagnetic-friction.md) — related
 - [Cross-validation evidence questions the usefulness of the EBI for properly addressing epistemic beliefs](ebi-insufficient-for-properly-epistemic-beliefs.md) — related
 - [Teachers' subject-matter beliefs may constrain them from adopting instructional practices that conflict with those beliefs.](subject-matter-beliefs-constrain-reform-practices.md) — related
+- [The intervention showed no effects on measures assessing epistemic beliefs and a number of motivational outcomes](cs-intervention-no-motivational-effects.md) — related

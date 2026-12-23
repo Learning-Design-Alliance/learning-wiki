@@ -53,3 +53,4 @@ Descriptive statistics from the TAM-informed survey (Table 1) report means out o
 - [Flexibility in using fragmented time and platform ease of use received the highest student ratings (both 8.3), while perceived video quality received the lowest (7.1)](usability-items-highest-rated-video-quality-lowest.md) — related
 - [Among the four NMP-Q constructs, not being able to communicate scored highest and not being able to access information lowest](unable-to-communicate-highest-nmpq-construct.md) — related
 - [Among TAM3 acceptance constructs, only actual use of the QR codes was at a poor level while all other constructs were moderate](qr-code-actual-use-poor-construct.md) — related
+- [Experimental-group learners reported generally positive perceptions of the chatbot across usability, learning, and pedagogy, with speech recognition identified as the main weakness](arabibot-positive-perceptions-speech-recognition-weakness.md) — related

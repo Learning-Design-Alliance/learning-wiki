@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Naseer 2025: no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` CFA on the pre- and post-course survey data confirmed strong relationships between items and their five latent competency constructs, with all loadings from 0.72 to 0.88. [→ Naseer 2025](#naseer-2025)

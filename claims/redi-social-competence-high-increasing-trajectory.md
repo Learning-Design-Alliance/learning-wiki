@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Nix 2016: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q3 i1` Children who attended Head Start REDI had higher odds of following the most optimal high-increasing social competence trajectory than children from Head Start as usual (33% vs. 21%, OR = 1.80). [→ Nix 2016](#nix-2016)

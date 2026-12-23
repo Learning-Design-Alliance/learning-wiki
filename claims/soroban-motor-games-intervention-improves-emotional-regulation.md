@@ -1,0 +1,55 @@
+---
+type: claim
+title: The combined intervention improves teacher-rated emotional regulation in young primary school children
+description: The combined intervention improves teacher-rated emotional regulation in young primary school children
+id: soroban-motor-games-intervention-improves-emotional-regulation
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-23
+evidence_strength: moderate
+newest_evidence: 2026
+sources:
+  - id: carcelén-fraile-mdc-and-montánchez-torres-ml-2026
+    title: Carcelén-Fraile MdC and Montánchez-Torres ML 2026
+    q: 4
+    i: 3
+    kind: causal
+    rigour: 2
+---
+
+# The combined intervention improves teacher-rated emotional regulation in young primary school children
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r2` · `q4` · `i3` large
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q4 i3` Post-intervention emotional regulation (ERC) scores were significantly higher in the experimental group than in the control group (Hedges' g = 1.26), with a large within-group improvement (dz = 1.47). [→ Carcelén-Fraile MdC and Montánchez-Torres ML 2026](#carcelen-fraile-mdc-and-montanchez-torres-ml-2026)
+
+## Evidence
+
+### Carcelén-Fraile MdC and Montánchez-Torres ML 2026
+
+Carcelén-Fraile MdC and Montánchez-Torres ML (2026) Impact of a physical–cognitive intervention on emotional regulation and school adjustment in primary school children. Front. Psychol. 17:1790797. https://doi.org/10.3389/fpsyg.2026.1790797
+
+`q4 · i3` · `causal · r2`
+
+Primary outcome in the randomized controlled trial, rated by classroom teachers with the Emotion Regulation Checklist before and after the 12-week program; scores were "significantly higher in the experimental group" with Hedges' g = 1.26 and within-group dz = 1.47.
+
+> "post-intervention emotional regulation scores were significantly higher in the experimental group compared with the control group, t(80) = 5.752, p < 0.001, Hedges' g = 1.26, 95% CI [0.79, 1.72]"
+
+## Discussion
+
+
+## Learner Variables
+- [Affect Regulation](../learner-variables/affect-regulation.md) — outcome: measured as an outcome of the instruction studied
+
+## Related Claims
+- [Mixed ANOVA shows significant Group × Time interactions for the primary outcomes in the randomized controlled trial](soroban-intervention-group-time-interaction-primary-outcomes.md) — possibly the same claim (merge candidate)
+- [The intervention reduces emotional symptoms (SDQ) in an exploratory secondary analysis](soroban-intervention-reduces-emotional-symptoms-sdq.md) — related
+- [A 12-week motor-games plus soroban abacus intervention improves self-regulation in first-cycle primary school children](soroban-motor-games-intervention-improves-self-regulation.md) — related
+- [The intervention produces significant changes in lability/negativity with significant between-group differences at post-intervention](soroban-intervention-lability-negativity-changes.md) — related
+- [MBIs show mixed effects on young children's emotion regulation, with significant pre/post gains but small between-group effects in some studies](mbi-mixed-effects-emotion-regulation-young-children.md) — related
+- [The intervention reduces hyperactivity/inattention (SDQ) in an exploratory secondary analysis](soroban-intervention-reduces-hyperactivity-inattention-sdq.md) — related
+- [The intervention reduces peer relationship problems (SDQ) in an exploratory secondary analysis](soroban-intervention-reduces-peer-relationship-problems-sdq.md) — related

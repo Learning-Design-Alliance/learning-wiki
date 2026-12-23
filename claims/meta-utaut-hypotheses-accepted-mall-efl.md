@@ -58,3 +58,4 @@ Cross-sectional online survey of 396 MALL users in EFL contexts, analyzed with P
 - [In extended UTAUT models, attitude is a significant positive predictor of both behavioral intention and use behavior](attitude-significant-predictor-bi-ub-utaut.md) — related
 - Performance expectancy remains the best predictor of behavioral intention in the attitude-extended UTAUT model when attitude predicts use behavior — related
 - [The hypothesized intention-by-perceived-control interaction received little empirical support](tpb-intention-control-interaction-unsupported.md) — related
+- [Interview-based thematic analysis supports high user acceptance of WETA across all four core UTAUT constructs, led by performance expectancy](weta-utaut-user-acceptance-performance-expectancy-dominant.md) — related

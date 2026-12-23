@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Rahmaniar Rahmaniar 2025: no comparison group (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i3` In the experimental group, increased conceptual understanding and increased learning motivation showed a significant positive correlation (r = 0.72). [→ Rahmaniar Rahmaniar 2025](#rahmaniar-rahmaniar-2025)

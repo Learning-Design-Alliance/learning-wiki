@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2009 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Komesu Yuko 2009: the intervention came bundled with another change · Komesu Yuko 2009 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q3 i?` The imagery group's overall GSOP rating for the second cystoscopy did not differ significantly from controls (19.04 ± .89 vs 17.18 ± .85; P = .10). [→ Komesu Yuko 2009](#komesu-yuko-2009)

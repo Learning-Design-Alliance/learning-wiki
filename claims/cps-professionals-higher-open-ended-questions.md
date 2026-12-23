@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Hassan 2023: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` 64% of questions asked by CPS participants were open-ended versus 48% for non-CPS participants, and a chi-square test found no significant relationship between training environment and question type. [→ Hassan 2023](#hassan-2023)

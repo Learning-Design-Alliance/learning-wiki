@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Manon Jones 2026: the comparison group also received the intervention (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i1` Children who received the intervention earlier had significantly higher follow-up Welsh word reading scores than children who received it later. [→ Manon Jones 2026](#manon-jones-2026)

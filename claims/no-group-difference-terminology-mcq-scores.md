@@ -47,3 +47,4 @@ Same randomized comparison and end-of-semester examination (n = 26 per group): t
 ## Related Claims
 - [Spoc Tbl Higher Comprehensive Analysis Scores](spoc-tbl-higher-comprehensive-analysis-scores.md)
 - [A supplementary TBL class produced no significant difference in multiple-choice examination scores of factual and conceptual knowledge](supplementary-tbl-no-mcq-knowledge-difference.md) — related
+- [Medical students taught with SPOC+TBL blended teaching reported much higher independent learning ability than traditionally taught students (d = 3.50)](spoc-tbl-independent-learning-ability-gains.md) — related

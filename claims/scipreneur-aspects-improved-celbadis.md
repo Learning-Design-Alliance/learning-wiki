@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The SciPreneur skill aspects of critical thinking, problem-solving, communication, collaboration, observation, and creativity could be improved through CEL-BaDiS Up activities
-description: The SciPreneur skill aspects of critical thinking, problem-solving, communication, collaboration, observation, and creativity could be improved through CEL-BaDiS Up activities
+title: "The authors conclude from questionnaire self-reports that CEL-BaDiS Up activities can improve six SciPreneur skill aspects: critical thinking, problem-solving, communication, collaboration, observation, and creativity"
+description: "The authors conclude from questionnaire self-reports that CEL-BaDiS Up activities can improve six SciPreneur skill aspects: critical thinking, problem-solving, communication, collaboration, observation, and creativity"
 id: scipreneur-aspects-improved-celbadis
 status: review
 generated:
@@ -20,14 +20,15 @@ sources:
     rigour: 1
 ---
 
-# The SciPreneur skill aspects of critical thinking, problem-solving, communication, collaboration, observation, and creativity could be improved through CEL-BaDiS Up activities
+# The authors conclude from questionnaire self-reports that CEL-BaDiS Up activities can improve six SciPreneur skill aspects: critical thinking, problem-solving, communication, collaboration, observation, and creativity
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Atmojo 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
-`q2 i?` The article concludes that all six SciPreneur skill aspects were enhanced effectively through the CEL-BaDiS Up model's activities. [→ Atmojo 2022](#atmojo-2022)
+`q2 i?` The article concludes that all six SciPreneur skill aspects were enhanced effectively through the CEL-BaDiS Up model's activities (self-reported). [→ Atmojo 2022](#atmojo-2022)
 
 ## Evidence
 
@@ -49,6 +50,6 @@ The article's overall conclusion from the quasi-experimental SEM-PLS analysis; t
 - [Problem Solving](../learner-variables/problem-solving.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [The CEL-BaDiS Up learning model significantly and positively affects university students' SciPreneur skills on food biotechnology materials](celbadis-up-improves-scipreneur-skills.md) — a broader claim this one bears on
+- [University students taught with the CEL-BaDiS Up learning model reported higher SciPreneur skills on food biotechnology materials than a project-based learning class](celbadis-up-improves-scipreneur-skills.md) — a broader claim this one bears on
 - [Project-based learning showed no significant effect on empowering SciPreneur skills in the control class](pjbl-no-significant-scipreneur-effect.md) — related
 - [The authors conclude that students' critical thinking skills do not affect student learning outcomes](academic-ability-no-effect-learning-outcomes.md) — reports the opposite

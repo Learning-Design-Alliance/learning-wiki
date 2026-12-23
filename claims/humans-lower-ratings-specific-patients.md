@@ -49,3 +49,4 @@ Validation-phase ratings analyzed by patient: the oxygen saturation of patient 4
 ## Related Claims
 - [Experienced prehospital professionals rated the overall clinical parameters of all 9 simulated trauma patients as absolutely realistic (median 5, IQR 4-5)](humans-clinical-parameters-rated-realistic.md) — related
 - [Experienced prehospital professionals rated the overall physiological parameters of all 9 simulated trauma patients as absolutely realistic (median 5, IQR 3-5)](humans-physiological-parameters-rated-realistic.md) — a broader claim this one bears on
+- [Case-report exposure shows no consistent effects on ratings of local trauma consequences or accompanying injuries, though tracheal rupture and pneumothorax items reached significance](case-report-no-effect-injury-domains.md) — related

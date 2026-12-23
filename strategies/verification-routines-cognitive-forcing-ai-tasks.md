@@ -55,6 +55,7 @@ The authors recommend designing learning environments that make evaluation an ex
 - [Implement AI-assisted imaging training through orientation, AI-assisted case exploration, explicit verification of AI outputs, and periodic AI-free assessments](ai-imaging-training-implementation-sequence.md)
 - [Embed teacher-guided, verification-focused AI routines into blended PBL nursing courses](teacher-guided-verification-ai-pbl-nursing.md)
 - [Prompt LLM chatbots for explicit justification and source-linked verification so learners use them as metacognitive scaffolds rather than answer keys](llm-scaffold-justification-verification-prompting.md)
+- [Practical recommendations for integrating Gen-AI into primary science reading](gen-ai-science-reading-integration-recommendations.md)
 
 ## Examples
 -

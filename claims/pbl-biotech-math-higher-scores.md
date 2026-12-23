@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Jiménez-Gaona Y and Vivanco-Galván O 2024: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Jiménez-Gaona Y and Vivanco-Galván O 2024 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` Experimental groups A and B achieved mean final scores of 8.9/10 and 8.82/10 versus 6.66/10 for the control group in mathematical functions. [→ Jiménez-Gaona Y and Vivanco-Galván O 2024](#jimenez-gaona-y-and-vivanco-galvan-o-2024)

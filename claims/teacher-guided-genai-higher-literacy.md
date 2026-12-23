@@ -1,0 +1,52 @@
+---
+type: claim
+title: Teacher-guided GenAI use yields higher adjusted posttest GenAI literacy than both self-directed GenAI use and traditional instruction
+description: Teacher-guided GenAI use yields higher adjusted posttest GenAI literacy than both self-directed GenAI use and traditional instruction
+id: teacher-guided-genai-higher-literacy
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-23
+evidence_strength: moderate
+newest_evidence: 2026
+sources:
+  - id: wang-x-2026
+    title: Wang X 2026
+    q: 3
+    i: 3
+    kind: causal
+    rigour: 2
+---
+
+# Teacher-guided GenAI use yields higher adjusted posttest GenAI literacy than both self-directed GenAI use and traditional instruction
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q3 i3` After controlling for pretest scores, the teacher-guided GenAI use group achieved significantly higher adjusted posttest GenAI literacy than the traditional instruction group (p < .001) and the self-directed group (p = .004), with a significant overall effect of instructional condition (partial η2 = .17). [→ Wang X 2026](#wang-x-2026)
+
+## Evidence
+
+### Wang X 2026
+
+Wang X, Chen C and Li S (2026) Enhancing pre-service teachers' GenAI literacy and teaching self-efficacy through teacher-guided GenAI use: a quasi-experimental study. Front. Educ. 11:1955702. https://doi.org/10.3389/feduc.2026.1955702
+
+`q3 · i3` · `causal · r2`
+
+Quasi-experimental ANCOVA of 102 pre-service teachers in three intact classes (n = 38 teacher-guided, 33 self-directed, 31 traditional) with pretest literacy as covariate. Teacher-guided adjusted posttest mean was 15.9 (SE = 0.54) versus 13.6 (self-directed) and 12.3 (traditional); "partial η2 = .17".
+
+> "The ANCOVA results revealed a significant effect of instructional condition on posttest GenAI literacy total scores after controlling for pretest scores, F (2, 98) = 10.04, p < .001, partial η2 = .17."
+
+## Discussion
+
+
+## Related Claims
+- [After controlling for pretest achievement, Treatment students scored significantly higher on posttest mathematics achievement than Control students, with an adjusted mean difference of 5.15 points](cognitively-grounded-blended-math-higher-posttest.md) — related
+- [Self-directed GenAI use does not significantly differ from traditional instruction on posttest Teaching Self-efficacy](self-directed-genai-no-efficacy-gain.md) — related
+- [Self-directed GenAI use does not significantly differ from traditional instruction on posttest GenAI literacy](self-directed-genai-no-literacy-gain.md) — related
+- [Teacher-guided GenAI use yields higher adjusted posttest Teaching Self-efficacy than both comparison groups, with a modest effect](teacher-guided-genai-higher-self-efficacy.md) — related
+- [Unscaffolded GenAI access produced no significant advantage in pre-service teachers' AI readiness compared with traditional learning](unscaffolded-genai-no-ai-readiness-advantage.md) — related
+- [Unscaffolded GenAI access did not significantly change pre-service teachers' self-regulated learning relative to traditional learning](unscaffolded-genai-no-srl-change.md) — related
+- [In an unscaffolded GenAI-permitted instructional design course, the control group outperformed the experimental group on posttest instructional design performance](unscaffolded-genai-lower-instructional-design-performance.md) — related

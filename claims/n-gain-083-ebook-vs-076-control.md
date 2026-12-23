@@ -55,3 +55,4 @@ Descriptive N-gain comparison reported in Results (Table 2 and Figure 1) for the
 - [DSI alone improves critical thinking skills more than conventional instruction](dsi-beats-conventional-critical-thinking.md) — related
 - [Students learning chemistry with project-based e-learning show higher critical thinking skills than students learning with direct e-learning](pjbel-higher-critical-thinking-than-del.md) — related
 - [Normalized gain scores on the meta-subject skills assessment revealed a highly significant difference between the classes (p < 0.001)](ngain-highly-significant-difference.md) — related
+- [Control-group students following the standard textbook curriculum showed no significant pretest-to-posttest change in critical thinking skills](control-group-no-ctss-gain.md) — related

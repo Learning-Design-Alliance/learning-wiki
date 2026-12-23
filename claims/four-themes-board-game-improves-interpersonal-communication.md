@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Mei-Fang Chen and Chun-Chin Tsai 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` Older people who played the four themes of life board game improved interpersonal communication significantly more than controls from T0 to T1 and T0 to T2 (β = 4.055 and β = 4.479, p < 0.001). [→ Mei-Fang Chen and Chun-Chin Tsai 2022](#mei-fang-chen-and-chun-chin-tsai-2022)

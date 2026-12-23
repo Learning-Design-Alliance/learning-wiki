@@ -49,3 +49,4 @@ Two-factor repeated-measures ANOVA on three-stage test scores of the same quasi-
 - [Knowledge transferred from trained managerial employees to non-managerial employees was insufficient, and the managerial–non-managerial knowledge gap widened after training](trainer-transfer-knowledge-gap-widened.md) — related
 - [Blended instruction produced higher course achievement than face-to-face instruction in a university elective music course](blended-music-course-higher-achievement-than-ftf.md) — related
 - [An organized online teaching intervention significantly improved college students' foreign language learning performance (LPCFL)](did-online-teaching-intervention-improved-lpcfl.md) — related
+- [The peer-teaching group scored higher than the control group on chest passing pedagogy already at pre-test, though the gap widened at post-test](chest-pass-pedagogy-pretest-difference.md) — related

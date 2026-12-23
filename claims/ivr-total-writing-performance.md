@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q3` · `i1`–`i2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Feng B and Ng LL 2023: the intervention came bundled with another change (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q3 i1` On Writing Task 1, total writing performance differed significantly between groups with a small effect size (Partial η2 = 0.035). [→ Feng B and Ng LL 2023](#feng-b-and-ng-ll-2023)

@@ -50,3 +50,4 @@ Paired t-test on the experimental group (n=22) practicing via the Scholastics co
 - Prior studies reviewed in the article consistently report achievement advantages for computer-assisted mathematics teaching over traditional methods — related
 - [Among computer science students, knowledge scores rose from pre-test to post-test within both the face-to-face and online groups after teacher-authored educational video games, with statistically significant differences](teacher-authored-games-significant-gains-both-formats.md) — related
 - [Mathematics video games yield a small, marginally significant achievement advantage over traditional classroom instruction in PreK-12](gbl-math-small-positive-overall-effect.md) — related
+- [Both online and offline game-based instruction produced measurable math and geography gains in Grade 1 classes, with no statistically significant between-group difference](grade1-game-format-no-significant-difference.md) — related

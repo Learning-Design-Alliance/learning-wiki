@@ -51,3 +51,4 @@ Descriptive comparison of pre-test and post-test RSI boxplots (Figure 7) with qu
 - The distribution of artists named per student shifts upward under coaching-method instruction (highest 22 vs 15; lowest 9-10 vs 4-5) — related
 - [Figure 2 boxplots show VR-trained students with higher median preparedness, though the article reports both lower and similar variability](figure2-preparedness-distribution.md) — related
 - [Approximately 66% of participants had higher academic stress management RSI scores at post-test than at pre-test after the multicomponent program, in one uncontrolled pre-post study](sixty-six-percent-improved-stress-management.md) — related
+- [Score distributions narrowed and shifted upward after the VR intervention, with the posttest concentrated between 15 and 17 points versus 8 to 12 at pretest](vr-haptic-distribution-shift-narrowing.md) — related

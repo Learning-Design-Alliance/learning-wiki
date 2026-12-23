@@ -41,6 +41,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1` · `q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Amangul Sagatbek 2024: groups were assigned but students were analysed as independent · Amangul Sagatbek 2024 (2): groups were assigned but students were analysed as independent · Amangul Sagatbek 2024 (3): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` Students taught with PBL scored significantly higher on the post-FCI than traditionally taught students in Group Two and Overall. [→ Amangul Sagatbek 2024](#amangul-sagatbek-2024)

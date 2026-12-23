@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Open physical games improve children's social emotional skills more than closed physical games, except others' management"
-description: "Open physical games improve children's social emotional skills more than closed physical games, except others' management"
+title: "Children who played open physical games had higher self-reported social emotional skills than children who played closed physical games, except for others' management"
+description: "Children who played open physical games had higher self-reported social emotional skills than children who played closed physical games, except for others' management"
 id: open-games-improve-social-emotional-skills
 status: review
 generated:
@@ -24,15 +24,16 @@ sources:
     rigour: 2
 ---
 
-# Open physical games improve children's social emotional skills more than closed physical games, except others' management
+# Children who played open physical games had higher self-reported social emotional skills than children who played closed physical games, except for others' management
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q2` · `i0`–`i3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Lyu S and Zhang W 2025: groups were assigned but students were analysed as independent · Lyu S and Zhang W 2025 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
-`q2 i3` Open physical games produced significantly higher overall social emotional skills than closed games at posttest (η2 = 0.407). [→ Lyu S and Zhang W 2025](#lyu-s-and-zhang-w-2025)
-`q2 i0` No significant between-group difference emerged in others' management at either pretest or posttest (η2 = 0.003 at pretest). [→ Lyu S and Zhang W 2025 (2)](#lyu-s-and-zhang-w-2025-2)
+`q2 i3` Open physical games produced significantly higher overall social emotional skills than closed games at posttest (η2 = 0.407) (self-reported). [→ Lyu S and Zhang W 2025](#lyu-s-and-zhang-w-2025)
+`q2 i0` No significant between-group difference emerged in others' management at either pretest or posttest (η2 = 0.003 at pretest) (self-reported). [→ Lyu S and Zhang W 2025 (2)](#lyu-s-and-zhang-w-2025-2)
 
 ## Evidence
 

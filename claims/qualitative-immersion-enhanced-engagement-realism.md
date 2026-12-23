@@ -125,3 +125,11 @@ Semistructured interviews with all 54 experimental-group participants, analyzed 
 - [Recent systematic reviews suggest positive potential for learning, engagement, competence development, and skill training in AR/VR-based learning](arvr-systematic-reviews-positive-learning-potential.md) — a broader claim this one bears on
 - [Lack of immersion is the most frequently reported system-centric factor limiting VR quality in nursing education, reported in 12 studies](limited-immersion-system-centric-vr-quality.md) — related
 - [Affective outcomes are the most consistently reported benefit of VR-based learning, appearing in 48.6% of primary studies](vr-affective-outcomes-most-consistently-reported.md) — related
+- [Participants cited immersion, interactivity, and accessibility as engagement factors in post-test qualitative feedback](immersion-interactivity-accessibility-drivers.md) — related
+- [Participant feedback favors the VR format for engagement and realism while noting discomfort, and favors 2D video for familiarity](participant-feedback-immersive-video-themes.md) — related
+- [Qualitative interviews attribute VR knowledge retention to embodied participation](qualitative-embodied-participation-retention.md) — related
+- [Participants rated immersive VR training as more engaging and confidence-building than video training](vr-bess-higher-engagement-confidence.md) — related
+- [Interview evidence suggests VR instruction enhanced curiosity, collaborative inquiry, and perceived knowledge retention](vr-interview-curiosity-collaboration-retention.md) — related
+- [VR-group students qualitatively perceived greater understanding, motivation, immersion, and reduced anticipatory anxiety for LP OSCE preparation](vr-positive-perceived-educational-value-qualitative.md) — related
+- [Qualitative focus-group themes on immersion, interaction, and conceptual clarity converged with the quantitative gains](vr-qualitative-themes-triangulation-convergence.md) — related
+- [VR-group participants reported enhanced realism, professional confidence, reflective thinking, and decision-making in qualitative findings](vr-training-qualitative-realism-confidence.md) — related

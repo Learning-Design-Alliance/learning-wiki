@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Landa R. J. 2011: the intervention came bundled with another change (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q3 i?` Significant time effects were found for the full sample on all variables, indicating improving performance over time. [→ Landa R. J. 2011](#landa-r-j-2011)

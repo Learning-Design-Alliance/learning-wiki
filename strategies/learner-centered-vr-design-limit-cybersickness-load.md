@@ -57,6 +57,7 @@ The article recommends designing VR educational experiences around human- and le
 - [Use VR-based cognitive training to improve adherence and interest in elderly people with cognitive impairment, with more naturalistic target-selection interfaces](vr-training-adherence-cognitive-impairment.md)
 - [Use hand tracking as user input for VR medical training where natural free-hand gestures benefit self-learning](hand-tracking-input-vr-medical-training-strategy.md)
 - [Design VR learning with clear objectives, learner understanding, and emphasized relevant information to reduce cognitive load and improve acceptance](vr-learning-clear-objectives-usability-strategy.md)
+- [Pair VR interdisciplinary learning aids with a simulation-based teaching strategy featuring experiential, interactive, collaborative, learner-centered activity](simulation-based-strategy-with-vr-aids.md)
 
 ## Examples
 -

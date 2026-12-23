@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Huda S. Alazmi · Ghader M. Alemtairy 2024: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i?` The experimental group scored significantly lower on both Mental Load (t = 2.849, p = 0.029) and Mental Effort (t = 3.51, p = 0.036); the reporting text prints no effect sizes for these comparisons. [→ Huda S. Alazmi · Ghader M. Alemtairy 2024](#huda-s-alazmi-ghader-m-alemtairy-2024)
@@ -53,3 +54,4 @@ Subscale analysis of the cognitive-load questionnaire in the same quasi-experime
 - [VR game-based learning imposed lower perceived cognitive load than the Web platform on both mental effort and mental load](vr-dgbl-lower-cognitive-load-than-web.md) — related
 - [Students in IVR-based social studies lessons reported high multimodal presence across physical, social, and self-presence dimensions](ivr-high-multimodal-presence-social-studies.md) — related
 - [The teachable agent reduced mental effort but not mental load: the groups did not differ significantly on mental load](chat-melody-mental-effort-not-mental-load.md) — related
+- [The VR tool reduced self-reported mental load compared with the multimedia lecture (d = 1.78)](vr-mpcp-reduced-mental-load.md) — related

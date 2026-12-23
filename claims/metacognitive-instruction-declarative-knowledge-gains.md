@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Zepeda 2015: the intervention came bundled with another change (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q3 i3` The experimental condition earned more points than controls on open-ended packet-quiz questions across both rounds. [→ Zepeda 2015](#zepeda-2015)

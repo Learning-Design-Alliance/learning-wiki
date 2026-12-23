@@ -71,6 +71,7 @@ Difficult dialogues work because productive discomfort — not comfort — drive
 - [Use debates on controversial clinical issues as active-learning tools for higher-order thinking](debate-ethical-issues-active-learning.md)
 - [PD facilitation design that distances collaborative content discussion from assessment contexts](distancing-pd-task-from-assessment-framing.md)
 - [Adopt debate as a teaching method alongside other methods for controversial, consensus-lacking topics](debate-recommendation-alongside-other-methods.md)
+- [Select cases for ambiguity and competing perspectives, then pair them with reflective writing and dialogic engagement](select-ambiguous-socio-legal-cases.md)
 
 ## Examples
 - **University of Michigan Program on Intergroup Relations** ([igr.umich.edu](https://igr.umich.edu)) — semester-long intergroup dialogue courses pairing identity groups with trained facilitators; the most-studied implementation of the strategy

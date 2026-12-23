@@ -47,7 +47,7 @@ Freeman S., O'Connor E., Parks J. W., Cunningham M., Hurley D., Haak D., Dirks C
 
 `q3 · i?` · `causal · r2`
 
-Fall 2005 randomized section comparison of right/wrong versus participation clicker grading; graded students scored significantly higher on clicker questions (ANCOVA p < 0.001), with t tests of p = 0.021 (high-risk) and p = 0.003 (low-risk).
+Fall 2005 comparison of two sections, to which students were not randomly assigned, of right/wrong versus participation clicker grading; graded students scored significantly higher on clicker questions (ANCOVA p < 0.001), with t tests of p = 0.021 (high-risk) and p = 0.003 (low-risk).
 
 > "A one-way ANCOVA, with predicted grade serving as the covariate, showed that students in the graded section did significantly better on clicker questions than students in the participation section (p < 0.001)."
 

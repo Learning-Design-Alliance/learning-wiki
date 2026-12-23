@@ -43,6 +43,7 @@ Based on the findings, the article recommends that future systems go beyond text
 - [Deliver AI-generated visual explanations adaptively based on learner engagement profiles rather than uniformly](adaptive-delivery-gats-by-engagement-profile.md)
 - [Multisensory Phonics Instruction](multisensory-phonics-instruction.md)
 - [Integrate AI-driven scaffolding with teacher-led offloading and refine feedback granularity to prevent over-scaffolding](ai-scaffolding-teacher-offloading-strategy.md)
+- [Incorporate auditory cues into technical skill and perceptual anticipatory training](incorporate-auditory-cues-sport-training.md)
 
 ## Examples
 -

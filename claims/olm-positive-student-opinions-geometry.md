@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Pambudi 2022: no comparison group (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` After OLM geometry lessons, an average of 85.56% of the 27 experimental-group students chose agree or strongly agree across ten questionnaire items about the OLM method. [→ Pambudi 2022](#pambudi-2022)

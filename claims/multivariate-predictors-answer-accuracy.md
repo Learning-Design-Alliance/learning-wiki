@@ -56,3 +56,4 @@ Multivariable linear regression at the individual student level (n = 1,048) with
 - [Machine learning on pre-pandemic platform click data explains up to 77% of the variance in academic resilience](ml-platform-data-explains-resilience-variance.md) — related
 - [Machine learning models can predict physics students' academic performance from homework and click log data](ml-predicts-physics-student-performance.md) — related
 - [AI platform engagement was the strongest predictor of performance gain in a regression model accounting for 68% of variance](ai-engagement-strongest-predictor-opera-performance.md) — related
+- [Multisensory immersion and engagement measures predicted 62% of variance in post-test scores](immersion-engagement-predict-posttest-variance.md) — related

@@ -38,7 +38,7 @@ The authors recommend that online programs "recommend combining an asynchronous 
 
 ## Claims
 
-- [Two non-targeted competencies, creativity and leadership, increased significantly from pre-test to post-test in one group with no comparison group](../claims/unexpected-creativity-leadership-gains.md) [+W]
+- [Two non-targeted competencies, self-reported creativity and leadership, increased significantly from pre-test to post-test in one group with no comparison group](../claims/unexpected-creativity-leadership-gains.md) [+W]
 
 ## Related Strategies
 

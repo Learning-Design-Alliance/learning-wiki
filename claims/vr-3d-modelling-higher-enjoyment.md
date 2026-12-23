@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Shakti Banerjee 2023: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` Perceived enjoyment was significantly higher for the VR-based modelling system (mean 4.190) than for conventional 3D modelling software (mean 3.5). [→ Shakti Banerjee 2023](#shakti-banerjee-2023)

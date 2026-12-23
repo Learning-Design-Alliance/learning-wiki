@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Bermejo V 2021: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q3 i?` At the third evaluation, experimental group means (1.18, 0.92, 1.41) exceeded control group means (0.73, 0.39), with significant Group and Task effects. [→ Bermejo V 2021](#bermejo-v-2021)
@@ -52,3 +53,4 @@ Quasi-experiment in Madrid public 1st-grade classes (three experimental, two con
 - [In Experiment 2, verbal problem-solving gains were statistically significant for both first- and second-grade PEIM groups on the Mann-Whitney test](peim-experiment2-problem-solving-gains-significant.md) — related
 - [In Experiment 2, the PEIM and control groups differed significantly on the TEDI-MATH test for both measurement time and group](peim-experiment2-tedimath-main-effects.md) — related
 - [Learning evolution under PEIM was similar across IQ categories, though higher-ability students scored slightly higher](peim-learning-evolution-similar-across-iq.md) — related
+- [Posttest problem-solving scores were higher in the experimental group than the control group but the difference was not statistically significant](sbl-polya-go-posttest-control-difference-not-significant.md) — reports the opposite

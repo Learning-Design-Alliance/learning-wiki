@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Muslimin 2023: groups were assigned but students were analysed as independent · Muslimin 2023 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Posttest critical thinking scores differed significantly between the experimental class and the control class, with a two-way ANOVA significance value of 0.000 < 0.05. [→ Muslimin 2023](#muslimin-2023)
@@ -74,3 +75,4 @@ Descriptive one-way ANOVA results comparing posttest critical thinking scores of
 - [Group main effect: concept cartoon teaching explained 18% of variance in critical thinking scores between groups](group-main-effect-18-percent-variance.md) — related
 - [PBL and traditional teaching do not differ significantly in their effect on pre-service teachers’ critical thinking dispositions](pbl-no-difference-critical-thinking-disposition.md) — related
 - [Instructional sequence led to statistically significant posttest differences at the .01 level, accounting for an estimated .39 of posttest variance](instructional-sequence-significant-posttest-effect.md) — related
+- [The experimental group significantly outperformed the control group on the final critical thinking test (η² = 0.80)](experimental-outperformed-control-final-test.md) — related

@@ -52,3 +52,4 @@ Questionnaire survey of both groups: knowledge acquisition scores were nearly id
 - [TBL alone and TBL combined with other methods both outperform LBL, with no significant difference between the two TBL formats](tbl-alone-versus-blended-no-significant-difference.md) — related
 - [SPOC+EIL improves ability-analysis and total written scores but not basic knowledge scores relative to LBL](spoc-eil-ability-scores-not-basic-knowledge.md) — related
 - [PBL-CBL teaching raised knowledge sharing, storage, application and innovation ability and total questionnaire scores relative to LBL](pbl-cbl-higher-knowledge-processing-ability-scores.md) — related
+- [Medical students taught with SPOC+TBL blended teaching reported much higher independent learning ability than traditionally taught students (d = 3.50)](spoc-tbl-independent-learning-ability-gains.md) — related

@@ -46,4 +46,4 @@ Repeated-measures ANOVA on 45 nursing students measured with the Korean Revised 
 
 ## Related Claims
 - [PjBL video-clip production decreased practicum-related stress more than individual reflection tasks in a NICU practicum](pjbl-video-clip-decreases-practicum-stress.md) — related
-- [PjBL video-clip production increased nursing competency for high-risk newborns more than individual reflection tasks in a NICU practicum](pjbl-video-clip-increases-nursing-competency-high-risk-newborns.md) — related
+- [Nursing students' self-reported competency for high-risk newborns rose more after PjBL video-clip production than after individual reflection tasks in a NICU practicum](pjbl-video-clip-increases-nursing-competency-high-risk-newborns.md) — related

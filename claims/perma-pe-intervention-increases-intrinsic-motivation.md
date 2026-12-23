@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Zheng Jie 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i2` Chinese college students who received the positive education intervention reported significantly higher post-test intrinsic motivation than control students, with a moderate effect size. [→ Zheng Jie 2022](#zheng-jie-2022)
@@ -49,3 +50,4 @@ Same quasi-experimental study. The univariate test gave IM, F (1,171) = 16.63, p
 - [A 13-week PERMA-based positive education intervention significantly reduced class-related academic boredom among Chinese college students relative to a control group](perma-pe-intervention-reduces-class-related-boredom.md) — related
 - [A 13-week PERMA-based positive education intervention significantly reduced learning-related academic boredom among Chinese college students relative to a control group](perma-pe-intervention-reduces-learning-related-boredom.md) — related
 - [The ACTIVE VALUES program significantly increased intrinsic motivation and the self-determination index in the experimental group relative to the control group](active-values-increased-intrinsic-motivation-sdi.md) — related
+- [Post-test academic boredom scores are reported as lower in the experimental group than the control group across all dimensions](engagement-program-lower-posttest-academic-boredom.md) — related

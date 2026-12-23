@@ -51,3 +51,4 @@ Non-randomized two-group quasi-experiment with 72 complete cases (37 interventio
 - [All evaluated critical-thinking disposition domains and the total score were higher in the CBL-SS group and remained significant after FDR correction](cbl-ss-critical-thinking-disposition-higher.md) — related
 - [Scenario simulation combined with case teaching improved doctor-patient communication skills more than traditional lecture-based training](scenario-simulation-improves-doctor-patient-communication.md) — related
 - [Undergraduate medical students receiving integrated PBL combined with LBC scored significantly higher than LBC-only students in most clinical examinations (all P < .01)](integrated-pbl-lbc-higher-clinical-exam-scores.md) — related
+- [PBL-CBL-RISE integrated teaching raised post-internship practical assessment scores significantly higher than traditional instruction](pbl-cbl-rise-higher-practical-scores-pharmacy-interns.md) — related

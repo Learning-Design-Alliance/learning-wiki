@@ -50,3 +50,4 @@ One-way repeated-measures ANOVA of the three learning-experience questions found
 - [No significant difference in overall quality of experience ratings across VR, 2D, audio, and text environments](no-qoe-difference-across-environments.md) — related
 - [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
 - [Immersion in virtual reality adds extraneous load yet can boost transfer, enjoyment, and motivation, with no significant effect on retention](immersion-cost-benefit-transfer-motivation.md) — related
+- [Test accuracy of constellation recognition does not differ significantly across 2D, 3D planetarium, and VR learning environments](vr-no-accuracy-advantage-constellation-test.md) — related

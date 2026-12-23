@@ -58,3 +58,4 @@ Quasi-experimental pre-post study of 144 first-year psychology students taking A
 - [Post-test performance of the v.2 sample was significantly better than the v.1 sample on the whole scale and all subfactors except decision making](v2-posttest-outperforms-v1-sample.md) — related
 - [Critical thinking scores improved significantly over time across both conditions](critical-thinking-improved-over-time-both-conditions.md) — related
 - [The module's largest critical-thinking gains occur in the argument-assessment and deduction subtests](largest-gains-argument-deduction-subtests.md) — related
+- [All three measured critical thinking dimensions rose from pre-test to post-test, with the largest gain in evaluation of multiple perspectives, in one uncontrolled pre-post study](ctr-dimension-level-gains.md) — related

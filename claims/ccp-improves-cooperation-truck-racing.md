@@ -34,6 +34,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2024 · checked against its sources 2026-12-11 (automated, 2 of 2 entries) · not reviewed by a person
+> **Design limits** · Xinya Lin 2024 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i3` In a 2 (group) × 4 (time) repeated measures ANOVA on truck racing cooperation scores, the time × group interaction was significant, F(3, 174) = 16.33, p < 0.001, ηp2 = 0.22, alongside significant main effects of time and group. [→ Xinya Lin 2024](#xinya-lin-2024)
@@ -70,3 +71,4 @@ Simple effects tests on the same four-time-point truck racing data. The experime
 - [The CCP intervention transfers to role-playing games: adaptive and organized cooperation rise, spontaneous cooperation falls, and intentional cooperation shows no significant interaction](ccp-transfer-role-playing-cooperation-levels.md) — related
 - [Cooperative behaviour increased significantly from Time 1 to Time 2 across all students, while the main effect of group and the age effects were non-significant.](cooperation-increased-over-school-year-both-groups.md) — related
 - [Control-group students declined significantly from pre-test to post-test in Awareness, Advocacy, and CCPS Total, while the intervention group improved in Health and Climate, CCPS Total, and Willingness to Act](within-group-change-contrasting-cohorts.md) — related
+- [The 4-week game intervention did not significantly improve total social interaction development compared with the standard curriculum](game-intervention-no-social-interaction-gains.md) — related

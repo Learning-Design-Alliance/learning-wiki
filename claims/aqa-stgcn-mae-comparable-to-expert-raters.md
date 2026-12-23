@@ -49,3 +49,4 @@ Evaluation of the automatic AQA framework on the authors' CPR dataset (53 record
 - [Aqa Pose Items Outperform Depth Rate Items](aqa-pose-items-outperform-depth-rate-items.md)
 - [Fusing pose information from multiple camera views makes the model's pose-related ratings more robust than single-view human judgements, which are limited by participant angle and initial posture.](multiview-fusion-robust-pose-ratings.md) — a narrower finding that bears on this claim
 - [Two expert raters rating CPR cycles alone reached moderate agreement for Cycles 2-4 but poor agreement for Cycle 1, which the authors attribute to inconsistencies in an initial 'practice' cycle.](expert-rater-agreement-cpr-performance-cycles.md) — related
+- [The intervention class achieved higher CPR performance scores than the control class, but the absolute difference was about 2 points on a 100-point scale](cdio-gamified-higher-cpr-performance-nursing.md) — related

@@ -53,3 +53,4 @@ Randomized controlled trial of 101 third-year medical students randomized to a V
 - [Novices trained with VR anatomy materials request less assistance during their first mastoidectomy than novices trained with traditional materials](vr-anatomy-training-less-assistance-first-mastoidectomy.md) — related
 - [IVR application shows face validity for realism of anatomy and equipment, but tissue-interaction realism is rated low due to suboptimal haptic feedback](ivr-face-validity-haptic-limitation.md) — related
 - [VR group shows greater improvement in ultrasound image identification but lower post-test anatomical image scores](vr-image-identification-gains-mixed-anatomy-results.md) — related
+- [Junior high students using VR interdisciplinary learning aids with a simulation-based strategy scored significantly higher on the posttest than students using traditional teaching aids](vr-interdisciplinary-aids-higher-posttest.md) — related

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Frentzel-Beyme 2023: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i1` Presence self-location was significantly higher in the VR glasses condition than the media player condition (η² = .019), and narrative presence was also higher (η² = .014); possible actions did not differ. [→ Frentzel-Beyme 2023](#frentzel-beyme-2023)

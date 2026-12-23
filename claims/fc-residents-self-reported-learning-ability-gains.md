@@ -80,3 +80,5 @@ Anonymous questionnaire completed by all 127 residents (100% response rate) afte
 - [Three sessions of TBL did not significantly improve nursing students' communication ability relative to lectures](tbl-no-communication-effect-three-sessions.md) — related
 - [Most TFC students found pre-class preparation efficient and reported improved teamwork, communication, presentation, clinical problem-solving and accountability](tfc-student-experience-reported-competency-gains.md) — related
 - [More flipped-classroom students self-reported improved communication skills and clinical thinking, but not knowledge acquisition, presentations, or scientific thinking](flipped-classroom-communication-clinical-thinking-selfreport.md) — related
+- [BOPPPS-PBL students reported better course experience on problem-solving, analytic skills, teamwork and motivation](boppps-pbl-course-experience-gains.md) — related
+- [Undergraduates in the intervention group self-reported prominent improvements in literature retrieval (88.1%) and problem-solving (85.7%), as single-group descriptive outcomes](undergraduates-self-reported-competency-gains-collaborative.md) — related

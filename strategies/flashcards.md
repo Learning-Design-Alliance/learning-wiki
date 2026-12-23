@@ -69,6 +69,7 @@ Flashcards work because retrieval is a learning event, not merely an assessment:
 - [Integrate validated study techniques such as spaced repetition and wellness strategies (sleep, physical activity) into university support programs for entrance examinations](integrate-spaced-repetition-wellness-into-entrance-support-programs.md)
 - [Implement the Leitner system to skew flashcard exposure toward unknown diagnoses](leitner-system-spaced-repetition-strategy.md)
 - [Semi-automatic workflow for generating contextual flashcards with AI and scheduling them in Anki](semi-automatic-ai-flashcard-generation-workflow.md)
+- [Integrate jigsaw learning for introducing conceptually difficult topics with student-generated flashcards for later revision and self-directed retrieval practice](jigsaw-introduction-flashcard-revision-integration-strategy.md)
 
 ## Related Elements
 - [Practice](../elements/practice.md) — each card review is a micro practice trial with retrieval as the task

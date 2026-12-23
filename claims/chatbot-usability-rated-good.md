@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Chaiprasurt 2022: no comparison group (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i?` 45 of 47 remaining students completed the usability questionnaire and rated overall chatbot capability at 4.20 (S.D. = 0.32) on a five-point scale, with ease of use rated highest at 4.27. [→ Chaiprasurt 2022](#chaiprasurt-2022)

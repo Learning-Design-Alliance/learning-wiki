@@ -75,3 +75,4 @@ The review reports research on classroom practices and test design indicating "t
 - [Female EFL students report more positive and fewer negative achievement emotions than males, and age and home resources show distinct associations](gender-age-home-resources-emotion-associations.md) — related
 - [Teacher-student relationship quality is positively associated with enjoyment and negatively associated with anxiety and boredom among Chinese college EFL learners](tsrq-associated-with-efl-achievement-emotions.md) — related
 - [Within persons, state mastery goals positively predict enjoyment and negatively predict boredom and anger in the classroom](state-mastery-goals-predict-enjoyment-boredom-anger-within-persons.md) — related
+- [The present data do not show that the training reduced anxiety by raising perceived control; the two effects should be regarded as separate outcomes](no-evidence-shared-control-mechanism.md) — related

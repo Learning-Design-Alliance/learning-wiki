@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Tahani B 2026: groups were assigned but students were analysed as independent · Tahani B 2026 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q3 i?` Knowledge scores increased significantly in the intervention group overall (p = 0.008) and among both boys and girls. [→ Tahani B 2026](#tahani-b-2026)

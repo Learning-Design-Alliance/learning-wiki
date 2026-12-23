@@ -55,6 +55,7 @@ The review's authors recommend how future simulator-training research in VRS sho
 - [Prioritise rigorous intervention research with standardised behavioural outcome measures to build causal evidence for communication skills training](prioritise-rigorous-intervention-research-standardised-behavioural-measures-strategy.md)
 - [Prioritize adequately powered studies of clinical transfer, standardized validation frameworks, and curricular integration for VR orthopedic training](future-vr-orthopedic-research-priorities-strategy.md)
 - [Prioritise prospective simulator-score validation studies and controlled training studies to establish predictive and translational validity](prospective-validation-and-controlled-training-studies-strategy.md)
+- [Future PPE training research should use randomized designs, validated instruments and objective educational outcomes](randomized-designs-objective-outcomes-for-ivr-research.md)
 
 ## Examples
 -

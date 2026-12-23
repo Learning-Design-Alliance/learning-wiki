@@ -54,6 +54,7 @@ The article describes a structured simulation-based BLS training module "aligned
 - [Use facilitated interactive video as a scalable BLS training adjunct when simulation capacity is limited](facilitated-video-adjunct-when-simulation-capacity-limited.md)
 - [Deliver pre-foundation simulation with hands-on scenarios, structured debriefing and facilitator continuity to optimise the learning environment](pfa-simulation-design-features-strategy.md)
 - [Combined lecture plus simulated video-scenario sessions for teaching non-technical skills](lecture-plus-video-scenario-nts-training-strategy.md)
+- [Integrate structured 90-minute PBLS simulation sessions with pre-briefing, hands-on scenario practice, and GAS-model debriefing into undergraduate nursing curricula](structured-pbls-simulation-session-structure.md)
 
 ## Examples
 -

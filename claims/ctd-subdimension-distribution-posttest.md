@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Mona Ahmed Mohamed Gabr 2025: the intervention came bundled with another change (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i?` At the immediate post-test, the majority of students (52.1%) exhibited truth-seeking behaviors while only 10.5% demonstrated open-mindedness; the article states all subdimensions showed a 100% improvement two months post-intervention. [→ Mona Ahmed Mohamed Gabr 2025](#mona-ahmed-mohamed-gabr-2025)

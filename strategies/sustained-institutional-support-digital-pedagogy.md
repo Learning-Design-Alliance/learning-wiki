@@ -77,6 +77,7 @@ The article's concluding recommendation is that one-time training is insufficien
 - [Prepare students for changing working life through technology-oriented teaching and learning combined with practical experience](technology-oriented-teaching-plus-practical-experience.md)
 - [Combine teacher training, accessible and flexible content, and collaborative inclusion-oriented pedagogical strategies to address online learning barriers](teacher-training-flexible-content-collaboration-strategy.md)
 - [Adopt BOPPPS-based blended teaching in foundational nursing courses with institutional technology and faculty-development support](adopt-boppps-blended-nursing-with-institutional-support.md)
+- [Formally integrate and sustain digital-age teaching modules in pre-service teacher education with monitoring, capacity building, and tool provision](formal-integration-digital-age-teacher-education-strategy.md)
 
 ## Examples
 -

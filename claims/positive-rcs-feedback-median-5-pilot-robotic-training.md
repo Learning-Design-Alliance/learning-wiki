@@ -51,3 +51,4 @@ Descriptive evaluation using the RCS-developed Participant Feedback Questionnair
 - [A pilot robotic simulation course adapted from Intuitive Surgical training was successfully implemented with senior medical students](pilot-robotic-course-implemented-senior-students.md) — related
 - [Trainees reported 100% overall satisfaction with the redesigned competency-based CPD programme](military-nurse-cpd-100-percent-satisfaction.md) — related
 - [MTB-based oncology seminars received high student satisfaction, with average survey scores of 75 to 92 out of 100 and no validated learning-outcome measure](high-student-satisfaction-mtb-oncology-seminars.md) — related
+- [Students rated the MassCas session highly on methodology, knowledge acquisition, and skills acquisition self-efficacy (medians 10, 10, 9)](masscas-high-self-efficacy-dimensions.md) — related

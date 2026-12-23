@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Wiyarsi A 2021: no comparison group (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q2 i?` Students' argumentation toward acid rain as an SSI had the highest score (mean 1.687 from a maximum of 2), while glass cleaner obtained the lowest mean score (1.218). [→ Wiyarsi A 2021](#wiyarsi-a-2021)

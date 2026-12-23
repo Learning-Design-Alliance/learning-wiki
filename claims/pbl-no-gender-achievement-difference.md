@@ -55,3 +55,4 @@ Pre-posttest quasi-experimental study of 261 male and 167 female SS1 students in
 - [Male students scored significantly higher than female students in spatial and intrapersonal intelligence](gender-differences-spatial-intrapersonal.md) — reports the opposite
 - [Female and male students' histology post-test scores did not differ significantly](no-gender-difference-histology-posttest.md) — related
 - [Female students leave more problems blank than male students, a small but significant difference](females-leave-more-blanks-than-males.md) — related
+- [No significant gender difference in Algebra performance among students taught with Gagné's instructional strategy after adjusting for pretest scores](gagne-strategy-gender-neutral-algebra-performance.md) — related

@@ -94,3 +94,5 @@ Reliability analysis in Study One (N = 293) using Cronbach's alpha on the finali
 - [The C-SCCS shows high internal consistency (Cronbach's alpha .93, .92, .89) and split-half reliability of .84](c-sccs-internal-consistency-alphas-split-half.md) — related
 - [The German collective orientation questionnaire is reliable and applicable to fourth-year medical students](co-questionnaire-applicable-fourth-year-medical-students.md) — related
 - [The CASQ shows acceptable overall reliability and sampling adequacy in this sample, but the Diversity dimension is psychometrically weak and factors overlap](casq-reliability-diversity-dimension-weak.md) — related
+- [The belonging and self-efficacy scales and the four-domain composite dropout risk index showed acceptable reliability and coherence](dropout-risk-index-reliability-properties.md) — related
+- [The five-dimension VR teaching questionnaire shows good overall reliability and construct validity](vr-questionnaire-reliability-validity.md) — related

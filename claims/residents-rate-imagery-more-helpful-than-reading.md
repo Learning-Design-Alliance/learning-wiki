@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2009 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Komesu Yuko 2009: the intervention came bundled with another change (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q3 i?` On a 0–10 visual analog scale, imagery residents' helpfulness ratings for first-cystoscopy preparation (LSM 7.46) far exceeded controls' (LSM 4.04; P < .0001). [→ Komesu Yuko 2009](#komesu-yuko-2009)

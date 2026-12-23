@@ -47,3 +47,4 @@ Descriptive reporting of SUS means by haptic status in the crossover study, inte
 ## Related Claims
 - [Usability ratings showed a significant haptic status by order interaction: the nonhaptic-first group rated the haptic-enabled scenario significantly more usable than their haptic-disabled scenario](usability-order-interaction-haptics.md) — related
 - [Procedural self-confidence showed a significant haptic status by order interaction, with the nonhaptic-first group reporting higher self-confidence after the haptic-enabled condition](self-confidence-order-interaction-haptics.md) — related
+- [Haptic feedback raised only the haptics dimension of the presence questionnaire, with no effect on other presence dimensions or perceived usability (SUS)](haptics-presence-haptics-dimension-only.md) — related

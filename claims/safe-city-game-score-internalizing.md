@@ -48,5 +48,5 @@ In the same generalized additive model analysis of game use, 'The linear associa
 - [Higher cumulative Safe City game scores predict greater improvements in safe behavior at 3 months postintervention](safe-city-game-score-safe-behavior.md) — related
 - [No relationship between Safe City game use parameters and changes in externalizing problems at 1 or 3 months](safe-city-no-externalizing-effect.md) — related
 - [No significant differences between the Safe City game arm and the booklet control arm in mean changes in safety or psychosocial outcomes](safe-city-rct-null-group-differences.md) — related
-- [MCQ mini-game performance shows curvilinear associations with safety knowledge gains and predicts internalizing improvements](safe-city-mcq-curvilinear-outcomes.md) — related
-- [Spot the Danger and Matching mini-game performance predicts improvements in safety knowledge at 1 and 3 months postintervention](safe-city-minigame-performance-safety-knowledge.md) — related
+- [Among players, MCQ mini-game performance shows curvilinear associations with gains in self-reported safety knowledge and predicts internalizing improvements](safe-city-mcq-curvilinear-outcomes.md) — related
+- [Among players, Spot the Danger and Matching mini-game performance predicts improvements in self-reported safety knowledge at 1 and 3 months postintervention](safe-city-minigame-performance-safety-knowledge.md) — related

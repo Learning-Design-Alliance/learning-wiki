@@ -52,3 +52,4 @@ Structural path test via Bootstrap resampling (5000 samples) in SmartPLS on the 
 - [Flow negatively affects extraneous cognitive load in VR learning](flow-reduces-extraneous-cognitive-load.md) — related
 - [In VR learning, immersion, curiosity, and control each significantly predict presence, together explaining 78.6% of its variance](immersion-curiosity-control-predict-presence-vr.md) — related
 - [Immersion level moderates the model: IVR showed a stronger control–presence effect and stronger flow effects on motivation, interest, and self-efficacy, while Desktop VR reduced extraneous cognitive load more effectively](ivr-desktop-vr-moderating-effects.md) — related
+- [SEM paths: interaction positively predicts physical presence and agency, which drive intrinsic motivation and engagement, and engagement predicts learning outcomes](sem-paths-presence-motivation-engagement.md) — related

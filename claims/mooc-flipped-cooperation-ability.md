@@ -30,6 +30,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1`–`r2` · `q2` · `i3` large
 > **Currency** · newest study 2023 · checked against its sources 2026-12-11 (automated, 2 of 2 entries) · not reviewed by a person
+> **Design limits** · Hu T 2023: groups were assigned but students were analysed as independent · Hu T 2023 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i3` The time * group interaction for cooperation ability was significant (partial η2 = 0.227), indicating the experimental and control groups differed in the magnitude of change. [→ Hu T 2023](#hu-t-2023)

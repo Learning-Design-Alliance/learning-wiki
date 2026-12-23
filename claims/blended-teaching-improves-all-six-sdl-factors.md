@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Si Ying Lu 2023: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` Medical students taught with blended teaching differed significantly from traditionally taught controls in all six SDL ability factors at semester end (p < 0.05). [→ Si Ying Lu 2023](#si-ying-lu-2023)

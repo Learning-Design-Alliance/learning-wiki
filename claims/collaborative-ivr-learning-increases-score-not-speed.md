@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
 > **Currency** · newest study 2022 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Sedlák M 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q3 i1` Collaborative learning in CIVE produced a statistically significant increase in geo-score (p < 0.001, ES = 0.333) but not in geo-speed (p = 1.000, ES = 0.000). [→ Sedlák M 2022](#sedlak-m-2022)

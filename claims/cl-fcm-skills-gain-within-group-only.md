@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Zhu Q 2025: groups were assigned but students were analysed as independent · Zhu Q 2025 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i?` The FCM group showed a statistically significant within-group improvement in musical element skills from pre-test to post-test (t (29) = –6.31, p < .001). [→ Zhu Q 2025](#zhu-q-2025)

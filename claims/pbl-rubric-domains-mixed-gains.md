@@ -71,3 +71,4 @@ Rubric item 4 (motivation) showed no significant change (Table 2: P=.11, r=0.151
 - [Both PBL formats improve knowledge versus conventional teaching](pbl-improves-knowledge-versus-conventional-teaching.md) — related
 - [Video-assisted PBL yields higher pediatric nursing knowledge than traditional PBL and conventional teaching](video-assisted-pbl-higher-pediatric-knowledge.md) — related
 - [Students described knowledge gained through PBL group work in terms of generation, application, and dissemination of knowledge, plus pedagogical knowledge for future teaching](pbl-knowledge-generation-application-dissemination.md) — related
+- [Students in the DMG-STEM PBL group report higher overall learning motivation than students in conventional STEM PBL](dmg-stem-pbl-higher-learning-motivation.md) — related

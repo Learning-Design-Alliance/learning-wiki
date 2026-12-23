@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Ortiz-Rojas 2025: no comparison group · Ortiz-Rojas 2025 (2): no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` None of the interviewed students mentioned a sense of autonomy in the gamified condition. [→ Ortiz-Rojas 2025](#ortiz-rojas-2025)

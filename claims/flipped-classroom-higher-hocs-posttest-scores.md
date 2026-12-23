@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Paralikar S 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q2 i?` Post-test scores for the flipped classroom group (5.36 ± 1.69) were statistically significantly higher than the traditional lecture group (4.94 ± 1.34), p<0.05. [→ Paralikar S 2022](#paralikar-s-2022)

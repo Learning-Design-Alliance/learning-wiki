@@ -57,3 +57,4 @@ In the same quasi-experimental study of 131 first-year medical students, ANOVA c
 - [Learning model significantly affects junior high students' critical thinking skills, with DSI combined with mind map producing the highest scores](dsi-mind-map-highest-critical-thinking.md) — reports the opposite
 - [One-way ANOVA confirmed the post-test difference in overall critical thinking in favor of the interventional group](anova-confirms-posttest-difference.md) — related
 - [The training program improved four of five critical thinking subtests (identifying assumptions, interpretation, discussion, deduction) but not the conclusion subtest](subtest-gains-except-conclusion.md) — related
+- [Structured AI feedback favored four of five critical thinking dimensions (Evaluation of Arguments, Interpretation, Recognition of Assumptions, Inference) while Deduction showed no significant difference](critical-thinking-dimension-differences-structured-ai-feedback.md) — related

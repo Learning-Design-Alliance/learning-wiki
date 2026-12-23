@@ -57,3 +57,4 @@ Longitudinal GEE analysis of 103 CHWs observed with a 20-step checklist at train
 - [Health workers trained on-the-job by trained peers performed RDTs comparably to centrally trained workers](peer-trained-workers-comparable-rdt-performance.md) — related
 - [Practical training with observation of practice and problem solving enables CHWs to perform and correctly read rapid diagnostic tests](practical-training-improves-chw-rdt-performance.md) — related
 - [Short, competency-based training with on-site mentoring supports CHW performance in malaria case management](short-competency-based-chw-training-malaria.md) — related
+- [Glove-wearing and needle-withdrawal steps showed no statistically significant change, reflecting near-ceiling baseline safety competencies sustained through the 2-month interval](vr-gloves-needle-withdrawal-ceiling-sustained.md) — related

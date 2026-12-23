@@ -24,6 +24,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2023 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Senden M 2023: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Perceptions of psychological safety did not increase more in the trained group than in the control group from pre-test to post-test. [→ Senden M 2023](#senden-m-2023)

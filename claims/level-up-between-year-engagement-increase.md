@@ -51,3 +51,4 @@ Between-year comparison of Moodle log data for different student cohorts on the 
 - [Before gamification, engagement with pre-lecture quizzes in the flipped statistics course was extremely low and declined across the semester](low-baseline-pre-lecture-quiz-engagement.md) — related
 - [Quiz grades stayed similar after gamification, suggesting students engaged meaningfully rather than gaming the leaderboard](meaningful-engagement-quiz-grades-similar.md) — related
 - [Social gamification was associated with more students completing the course and engaging with advanced topics than in previous editions](social-gamification-completion-engagement.md) — related
+- [Gamification did not change self-reported online engagement (OSE) in asynchronous faculty development](gamification-no-ose-engagement-difference.md) — reports the opposite

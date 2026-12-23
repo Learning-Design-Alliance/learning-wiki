@@ -47,3 +47,4 @@ In the 40-participant between-subjects experiment, intrinsic motivation was meas
 
 ## Related Claims
 - [VR learning produced higher reported situational interest than textbook learning](vr-higher-situational-interest-firefighter-training.md) — related
+- [VR group reported higher intrinsic motivation than the lecture group](vr-higher-intrinsic-motivation.md) — possibly the same claim (merge candidate)

@@ -52,3 +52,4 @@ Wilcoxon test on treatment-group fluency ratings approached but did not reach si
 - [The control group showed no significant change in speaking fluency from pre-test to post-test](control-group-no-fluency-change.md) — related
 - [The only clearly negative result found no significant differences on oral skills between gamified treatment and control groups](gamification-french-oral-skills-no-significant-difference.md) — related
 - [The percentage of unanswered questions (%N/A) increased towards the end of the FCI pre-test](fci-na-responses-increase-toward-test-end.md) — related
+- [The digital skills (ICT) competency dimension rose from pre-test to post-test after VR use in one group with no comparison group; the change was marginal and non-significant (p = 0.0885)](vr-ict-competency-marginal-non-significant.md) — related

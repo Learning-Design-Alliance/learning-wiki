@@ -51,3 +51,4 @@ The cross-sectional study's two regression approaches gave divergent gender find
 - [Female students with positive mental health symptoms show higher odds of poor academic performance, while male students show no significant association](female-mental-health-poorer-gpa-males-null.md) — related
 - [Year of study and minority ethnicity predict poor academic performance in both genders, with other demographic predictors differing by gender](demographic-predictors-gpa-gender-specific.md) — related
 - [Bereavement and burial under a collapsed building predicted poor school adaptation, while being female, senior, or participating in reconstruction predicted better adaptation](yushu-school-maladaptation-predictors.md) — related
+- [Male sex was associated with lower odds of successful knowledge gain, while training in a non–primary care–oriented specialty was associated with higher odds](learner-characteristics-predict-knowledge-gain-success.md) — related

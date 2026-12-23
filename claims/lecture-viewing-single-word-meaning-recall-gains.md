@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Thi Ngoc Yen Dang 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q3 i?` EAP learners who viewed an academic lecture significantly outscored a no-treatment control group on single-word meaning recall at immediate and delayed posttests. [→ Thi Ngoc Yen Dang 2022](#thi-ngoc-yen-dang-2022)

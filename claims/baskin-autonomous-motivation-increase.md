@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Gianluca Gravino 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` School motivation improved for the experimental group, with the most marked increase in autonomous motivation (self-determination and sense of belonging). [→ Gianluca Gravino 2026](#gianluca-gravino-2026)

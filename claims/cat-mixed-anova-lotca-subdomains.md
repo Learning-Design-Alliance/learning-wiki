@@ -57,3 +57,4 @@ Mixed-design ANOVA in the RCT (study n=17, control n=17). Simple effects with Bo
 - [Cognitive activity training significantly improved quality of life (PedsQL total and subdomains) in refugee children](cat-improves-pedsql-quality-of-life.md) — related
 - [Cognitive activity training significantly improved reading speed in refugee children while controls showed no change](cat-improves-reading-speed.md) — related
 - [Refugee children with post-traumatic stress reactions scored significantly lower on LOTCA cognitive subdomains than those without](ptsr-lower-lotca-refugee-children.md) — related
+- [Motor imagery training showed no clear evidence of meaningful neurocognitive improvement: most CNSVS domains had no significant interactions, and the processing-speed and simple-attention interactions were not supported by post-hoc contrasts](mi-no-neurocognitive-effects.md) — related

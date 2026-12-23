@@ -45,7 +45,7 @@ Post-study reflection questionnaire with ten Likert-type and two open-ended ques
 
 
 ## Related Claims
-- [Text-to-speech website self-study improved oral achievement scores in fluency, pronunciation and total grades among EFL teacher trainees](tts-self-study-improved-pronunciation-scores.md) — related
+- [EFL teacher trainees' oral achievement scores in fluency, pronunciation and total grades rose after self-study with text-to-speech websites, in one uncontrolled pre-post study](tts-self-study-improved-pronunciation-scores.md) — related
 - [Interviews reveal ESL learners valued ASR for bypassing orthography and grammar concerns, pronunciation practice, self-efficacy, and user-friendly voice commands](interviews-asr-ease-and-speaking-benefits.md) — related
 - [Questionnaire ranking with 248 participants using a five-level Likert item and a mean-points formula identifies ease of use and user-friendly interface as top MCL requirements](likert-questionnaire-ranks-mcl-basic-requirements.md) — related
 - [Interview participants experienced the e-portfolio as simple, accessible and user-friendly, improving on the paper portfolio.](eportfolio-experienced-simple-and-accessible.md) — related

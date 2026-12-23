@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Callahan 2022: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Callahan 2022 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i?` Course benefit composite ratings were significantly higher in the ec-CURE condition (mean = 3.76) than CURE (mean = 3.54) and no-CURE (mean = 3.56). [→ Callahan 2022](#callahan-2022)

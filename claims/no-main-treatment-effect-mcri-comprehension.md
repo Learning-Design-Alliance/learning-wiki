@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i0` negligible
 > **Currency** · newest study 2022 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Daniel Johny 2022: the intervention came bundled with another change (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i0` Treatment and control students did not differ significantly on the posttest latent reading comprehension variable. [→ Daniel Johny 2022](#daniel-johny-2022)

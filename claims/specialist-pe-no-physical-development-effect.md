@@ -49,3 +49,4 @@ Linear Mixed Model analysis of BMI z-score, triceps skinfold, body weight and he
 - [Four months of school-based exercise practices significantly reduced body weight and BMI in 9-11 year old girls compared with a control group](sbep-reduced-weight-bmi-girls.md) — related
 - [Children taught PE by specialist PE teachers show significantly greater improvement in overall physical fitness (PFI) than children taught by generalist teachers](specialist-pe-teachers-greater-pfi-improvement.md) — related
 - [Specialist PE teachers were more effective in improving anaerobic abilities than generalist teachers, while no difference in aerobic abilities was observed](specialist-pe-anaerobic-not-aerobic-advantage.md) — related
+- [The aerobic intervention produced no additional gains beyond natural maturation in speed, strength, coordination, flexibility, balance, or body composition](aerobic-morning-run-null-effects-other-fitness-dimensions.md) — related

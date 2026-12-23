@@ -45,5 +45,5 @@ Quasi-experimental study with a nonequivalent control group: 34 control students
 
 
 ## Related Claims
-- [Collaboration skills can be applied and cultivated among students through project-based learning](pbl-cultivates-collaboration.md) — a broader claim this one bears on
+- [The authors conclude from students' questionnaire self-reports that collaboration can be cultivated through project-based learning](pbl-cultivates-collaboration.md) — a broader claim this one bears on
 - [Before the intervention, the treatment and control groups did not differ significantly in collaboration level](pbl-collaboration-pretest-no-difference.md) — related

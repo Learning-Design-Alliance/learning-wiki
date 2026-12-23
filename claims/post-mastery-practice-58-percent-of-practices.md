@@ -34,6 +34,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2007 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2010**: tool and model accuracy changes quickly
+> **Design limits** · Cen et al. 2007: no comparison group · Cen et al. 2007 (2): no comparison group (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i?` With per-KC fitted parameters, 58% of 4102 practices and 31% of 636 exercise questions were done after students had reached mastery. [→ Cen et al. 2007](#cen-et-al-2007)

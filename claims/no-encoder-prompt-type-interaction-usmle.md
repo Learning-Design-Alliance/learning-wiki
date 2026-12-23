@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 causal `r2`, 1 design `r2` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Kung TH 2023: no comparison group (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q2 i?` Ordinary 2-way ANOVA found no statistically significant interactions between encoders and question prompt type, whether encoders were analyzed as individuals (n = 8) or expertise groups (n = 4). [→ Kung TH 2023](#kung-th-2023)

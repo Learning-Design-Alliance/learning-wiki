@@ -78,3 +78,4 @@ Same quasi-experiment, non-significant follow-up ANOVAs on gain scores for intri
 - [Dashboard use raises self-efficacy and cognitive strategy use but not intrinsic motivation](srl-lad-raises-self-efficacy-strategies.md) — related
 - [Both feedback types increased self-efficacy, test anxiety and cognitive/metacognitive strategy scores; extrinsic motivation rose only in the VDO-feedback group](feedback-improves-motivation-and-learning-strategies.md) — related
 - [Lecture-based instruction significantly decreased medical students' subjective task values on every subscale](lecture-decreased-subjective-task-values.md) — related
+- [Training in Wolters' motivational regulation strategies modestly raises control of learning beliefs, with borderline support due to low subscale reliability and weak robustness checks](motivational-regulation-training-raises-control-learning-beliefs.md) — related

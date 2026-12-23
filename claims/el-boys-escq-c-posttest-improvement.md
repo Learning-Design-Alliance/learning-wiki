@@ -41,6 +41,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1` · `q2` · `i0` negligible
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Mohorić 2021: groups were assigned but students were analysed as independent · Mohorić 2021 (2): groups were assigned but students were analysed as independent · Mohorić 2021 (3): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` A statistically significant three-way group × gender × time interaction was obtained for the ESCQ-C. [→ Mohorić 2021](#mohoric-2021)

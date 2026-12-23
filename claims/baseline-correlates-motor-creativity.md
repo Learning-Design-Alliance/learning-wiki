@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Tocci N 2022: no comparison group · Tocci N 2022 (2): no comparison group; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i3` At baseline, all three motor creativity dimensions correlated significantly with most motor coordination and creative thinking dimensions and with inhibition, but not working memory. [→ Tocci N 2022](#tocci-n-2022)

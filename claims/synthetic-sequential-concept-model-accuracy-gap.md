@@ -49,6 +49,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (4 entries) · causal `r1`–`r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Mahinpei 2021: no comparison group · Mahinpei 2021 (4): no comparison group (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` A model trained on the true concept labels achieves 74.5% accuracy, significantly better than the 60% expected from random guessing, so the concepts are not independent of the task. [→ Mahinpei 2021](#mahinpei-2021)

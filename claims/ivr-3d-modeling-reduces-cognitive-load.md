@@ -54,3 +54,5 @@ Independent samples t tests on the cognitive load questionnaire (post-test only)
 - [Students perceived IVR-based 3D modeling as more intuitive, natural, and immersive, and as improving spatial ability, more than CVR-based 3D modeling](ivr-3d-modeling-student-perceptions.md) — related
 - [IVR-based social studies lessons lowered both Mental Load and Mental Effort dimensions of cognitive load relative to conventional teaching](ivr-lower-mental-load-and-effort.md) — related
 - [Students in a VR lab with a 3D yellow arrow attentional guidance mechanism report lower cognitive load than students in an otherwise identical VR lab without it](vr-attentional-guidance-lower-cognitive-load.md) — related
+- [The VR tool reduced self-reported mental effort compared with the multimedia lecture (d = 2.45)](vr-mpcp-reduced-mental-effort.md) — related
+- [The VR tool reduced self-reported mental load compared with the multimedia lecture (d = 1.78)](vr-mpcp-reduced-mental-load.md) — related

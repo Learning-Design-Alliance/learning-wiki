@@ -87,3 +87,4 @@ Same questionnaire: no significant group difference on self-active study (P = .2
 - [Most TFC students found pre-class preparation efficient and reported improved teamwork, communication, presentation, clinical problem-solving and accountability](tfc-student-experience-reported-competency-gains.md) — related
 - [Students rated learning motivation, understanding, interaction, and clinical skills significantly higher in the PBL–CBL group than in the traditional group](pbl-cbl-higher-survey-ratings-than-lecture.md) — related
 - [Teachers express support for improved PBL, with over 83.3% reporting improved clinical teaching quality and student autonomous learning](faculty-support-improved-pbl.md) — related
+- [PBL-CBL-RISE interns outperformed controls across all five comprehensive competency dimensions, with teamwork improvement the most modest](pbl-cbl-rise-five-competency-dimensions.md) — related

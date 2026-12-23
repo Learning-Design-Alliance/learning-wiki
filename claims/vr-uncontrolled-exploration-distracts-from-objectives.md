@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Watsaporn Arayaphan 2022: no comparison group (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q1 i?` Interviewed VR-group students reported being distracted while walking around the virtual museum and forgetting the intended learning objective. [→ Watsaporn Arayaphan 2022](#watsaporn-arayaphan-2022)

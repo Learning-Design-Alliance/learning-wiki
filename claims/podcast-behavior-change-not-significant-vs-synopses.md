@@ -46,3 +46,4 @@ The review reports the only behavior-outcome study (citing Quitadamo et al.): a 
 
 ## Related Claims
 - [In a Danish RCT, trained physicians identified more cases of complicated grief and prescribed fewer psychotropic drugs than untrained control physicians](danish-rct-grief-training-more-identification-fewer-psychotropics.md) — related
+- [Prescriber identification scores did not change significantly over the three assessment periods](prescriber-identification-no-significant-change.md) — related

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Lane 2022: no comparison group (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` Parent-reported barriers to at-home implementation included busy schedules/lack of time, limited indoor space, younger siblings, sustainability difficulties, unfavorable weather and children's short attention spans; facilitators included simplicity, minimal/inexpensive equipment, inclusivity and not needing to attend programs. [→ Lane 2022](#lane-2022)

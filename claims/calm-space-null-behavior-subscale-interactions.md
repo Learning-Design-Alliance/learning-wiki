@@ -35,6 +35,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 3 causal `r2` · `q3`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Janz P 2019: groups were assigned but students were analysed as independent · Janz P 2019 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` The emotional symptoms subscale showed no significant interaction effect. [→ Janz P 2019](#janz-p-2019)
@@ -86,3 +87,6 @@ For peer relationship problems, a significant main Group effect emerged, "F(1,83
 - [SDQ total difficulties and external symptoms showed the largest between-group improvements after Quiet Time, while prosocial behavior and internal symptoms did not differ significantly](sdq-subscales-qt-between-group-pattern.md) — related
 - [The course produced no significant change in child well-being as measured by the SDQ, with small non-significant declines in hyperactivity and total problems](koppouders-no-significant-child-wellbeing-change.md) — related
 - [Teacher-rated prosocial behavior improved for CalmSpace children relative to waitlist controls](calm-space-prosocial-behavior-improvement.md) — related
+- [The intervention reduces behavioral problems (SDQ) in an exploratory secondary analysis](soroban-intervention-reduces-behavioral-problems-sdq.md) — related
+- [The intervention reduces emotional symptoms (SDQ) in an exploratory secondary analysis](soroban-intervention-reduces-emotional-symptoms-sdq.md) — reports the opposite
+- [The intervention reduces peer relationship problems (SDQ) in an exploratory secondary analysis](soroban-intervention-reduces-peer-relationship-problems-sdq.md) — reports the opposite

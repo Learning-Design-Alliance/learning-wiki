@@ -62,3 +62,5 @@ Path analysis (LISREL, maximum likelihood) on 102 children; model fit satisfacto
 - [Story length correlates with National Curriculum attainment level in children's Key Stage 2 narrative writing, with roughly 300 words needed for Level 4 and 400 or more for Level 5](story-length-correlates-with-ks2-attainment.md) — related
 - [Narrative length depends on a grade-by-modality interaction: 7th graders type more words than they handwrite](narrative-length-grade-modality-interaction.md) — related
 - [Adding transcription training to SRSD improved grade 3 students' alphabet handwriting fluency relative to adding attention training, with no condition difference on the copy task](srsd-transcription-alphabet-fluency-advantage.md) — related
+- [Content, story length, and theme were the writing measures least responsive to the integrated program relative to the active comparison condition](content-length-theme-least-responsive.md) — related
+- [The Sentences curriculum showed no effects on handwriting fluency or discourse-level composing outcomes](sentences-no-effects-handwriting-composing.md) — related

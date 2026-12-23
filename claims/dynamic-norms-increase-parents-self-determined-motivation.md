@@ -47,3 +47,4 @@ Between-participants ANOVAs on parents' post-manipulation questionnaire response
 - [Parents' self-determined motivation mediated the effect of the dynamic-norms manipulation on their well-being (lower anxiety, higher vitality)](self-determined-motivation-mediates-norms-wellbeing.md) — related
 - [The dynamic-norms manipulation did not directly affect parents' state anxiety, vitality, or non-self-determined motivation](dynamic-norms-no-direct-wellbeing-effect.md) — related
 - [Children of experimental-condition parents showed a non-significant tendency toward lower penalty duration](dynamic-norms-penalty-duration-null.md) — related
+- [The dynamic-versus-static normative message manipulation failed: message condition did not change perceived past-to-present norm change or expected future norm growth](norm-message-manipulation-check-failed.md) — related

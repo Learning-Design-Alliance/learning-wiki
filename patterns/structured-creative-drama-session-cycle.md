@@ -124,6 +124,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Drama sessions structured in three stages: warm-up, impersonation, and assessment](../designs/drama-three-stage-session-structure.md)
 - [Three-component experiential session structure: check-in, core activity, reflection](../designs/three-component-sel-session-structure.md)
 - [Training in Teaching Skills: Educational Psychodrama (TTS-EP) teacher training course](../designs/tts-ep-teacher-training-course.md)
+- [Integrated model of multidimensional empathy education: inclusive literature as cognitive stimulus, creative drama as pedagogical mechanism](../designs/literature-drama-empathy-operationalization-model.md)
 
 ## Key Sources
 - Batdi, V. & Elaldi, S. (2020). Effects of drama method on social communication skills: A comparative analysis. International Journal of Research in Education and Science (IJRES), 6(3), 435-457. https://eric.ed.gov/?id=EJ1258528 [doi:10.46328/ijres.v6i3.962](https://doi.org/10.46328/ijres.v6i3.962)

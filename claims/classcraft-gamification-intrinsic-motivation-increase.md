@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Victor Javier Sotos-Martinez 2024: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i2` In the gamified group, intrinsic motivation increased significantly from pre- to post-test (Z = −2.793; p < 0.01; ES = 0.431), supporting hypothesis 1. [→ Victor Javier Sotos-Martinez 2024](#victor-javier-sotos-martinez-2024)

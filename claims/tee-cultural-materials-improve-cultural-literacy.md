@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Culturally integrated TEE-model Pancasila and Civic Education teaching materials significantly improve secondary students’ cultural literacy competence compared with conventional materials
-description: Culturally integrated TEE-model Pancasila and Civic Education teaching materials significantly improve secondary students’ cultural literacy competence compared with conventional materials
+title: "Secondary students taught with culturally integrated TEE-model Pancasila and Civic Education materials reported higher cultural literacy than students taught with conventional materials"
+description: "Secondary students taught with culturally integrated TEE-model Pancasila and Civic Education materials reported higher cultural literacy than students taught with conventional materials"
 id: tee-cultural-materials-improve-cultural-literacy
 status: review
 generated:
@@ -18,14 +18,14 @@ sources:
     rigour: 2
 ---
 
-# Culturally integrated TEE-model Pancasila and Civic Education teaching materials significantly improve secondary students’ cultural literacy competence compared with conventional materials
+# Secondary students taught with culturally integrated TEE-model Pancasila and Civic Education materials reported higher cultural literacy than students taught with conventional materials
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The teaching materials had a statistically significant effect on students’ cultural literacy skills (p = 0.000). [→ Sumardi L 2026](#sumardi-l-2026)
+`q3 i?` The teaching materials had a statistically significant effect on students’ cultural literacy skills (p = 0.000) (self-reported). [→ Sumardi L 2026](#sumardi-l-2026)
 
 ## Evidence
 

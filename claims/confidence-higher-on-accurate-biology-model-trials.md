@@ -49,3 +49,4 @@ Behavioral results from the fMRI model evaluation task in 50 undergraduates; stu
 - [Adults report greater curiosity about answers on incorrect-answer trials than on correct-answer trials](curiosity-higher-incorrect-than-correct-trials.md) — related
 - [Undergraduate life sciences students with higher metacognitive calibration show greater right dorsolateral prefrontal activity when evaluating error-containing biology models, controlling for accuracy](metacognitive-calibration-lateral-pfc-activity-biology-error-detection.md) — related
 - [Premature closure occurred significantly more often in group W than group S, and confidence differed across groups](premature-closure-more-likely-group-w.md) — related
+- [Under misleading recommendations, the independent-first group showed smaller absolute confidence–accuracy error than the recommendation-first group](smaller-confidence-accuracy-error-independent-first.md) — related

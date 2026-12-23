@@ -50,6 +50,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (4 entries) · causal `r1`–`r2` · `q2` · `i0`–`i3`
 > **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 4 of 4 entries) · not reviewed by a person
+> **Design limits** · Silva 2023: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Silva 2023 (2): groups were assigned but students were analysed as independent · Silva 2023 (3): the intervention came bundled with another change; groups were assigned but students were analysed as independent · Silva 2023 (4): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` Jigsaw students' CTDS posttest scores were significantly higher than their pretest scores, with a large printed effect size (d = 0.81). [→ Silva 2023](#silva-2023)
@@ -117,3 +118,4 @@ For the Group Investigation group, the article reports that Psychology students 
 - [The critical thinking course improved the Metacognition, Flexibility, Systematicity, and Perseverance and Patience CTDS subscales between groups, but not Open-mindedness](ct-course-ctds-subscale-gains-between-groups.md) — related
 - [Combined holography-CBL training improved critical thinking dispositions significantly in analyticity, self-confidence, inquisitiveness, and cognitive maturity, but not in open-mindedness, truth-seeking, or systematicity](holography-cbl-critical-thinking-mixed.md) — related
 - [Immediately after the program, 52.1% of students exhibited truth-seeking behaviors while only 10.5% demonstrated open-mindedness among the critical thinking disposition subdimensions](ctd-subdimension-distribution-posttest.md) — related
+- [Blended learning is associated with a slight increase in total critical thinking tendency, with open-mindedness the only subscale remaining significant after Holm correction](blended-learning-critical-thinking-tendency-open-mindedness.md) — related

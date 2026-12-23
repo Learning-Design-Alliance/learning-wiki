@@ -55,3 +55,5 @@ Post-exam Simulation Sickness Questionnaire administered after the mock bellring
 - [Cybersickness screening showed no concern for any student before or after MHW exposure](mhw-cybersickness-no-concern.md) — related
 - [Post-exposure simulation sickness scores were in an acceptable range and not significantly different from participants' prior simulation sickness scores](vr-ssq-acceptable-range.md) — related
 - [Cybersickness in the simulator is low and acceptable across all three circuits](cybersickness-low-acceptable-simulator.md) — related
+- [Higher perceived cognitive load is negatively associated with attitudes toward VR, while performance is unrelated to both](cognitive-load-attitudes-negative-correlation-vr.md) — related
+- [Cognitive Load and Cybersickness are negatively associated, and Learning Engagement positively associated, with Diagnostic Performance](load-sickness-engagement-diagnostic-performance-paths.md) — reports the opposite

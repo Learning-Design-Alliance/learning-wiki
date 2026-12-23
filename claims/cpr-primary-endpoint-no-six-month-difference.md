@@ -53,3 +53,4 @@ Unannounced six-month follow-up scenario with investigators blinded to prior gro
 - [The authors attribute the simulation group's CPR performance advantage to real-time feedback and immersion fidelity (authors' interpretation, not a tested result)](realtime-feedback-attribution-interpretation.md) — related
 - [No instructional-group differences persisted at six-month follow-up, and HLM found no significant Level-3 predictors](no-followup-group-differences-hlm-null.md) — related
 - [CPR correct percentage improved in both groups; the between-group difference in change descriptively favoured the intervention group but was not statistically significant, with significant within-group gains only in the intervention group](cpr-correct-percentage-between-group-change-not-significant.md) — related
+- [Guideline-based VR produced larger performance gains than commercial CPR VR content (r = 0.395, medium effect)](guideline-vr-larger-performance-gains-cpr.md) — related

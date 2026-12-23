@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Mansour O and Wardat Y 2025: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i?` Descriptive post-test means were 4.26 (SD = 0.18) for the experimental group and 3.12 (SD = 0.34) for the control group. [→ Mansour O and Wardat Y 2025](#mansour-o-and-wardat-y-2025)

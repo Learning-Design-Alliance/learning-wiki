@@ -71,3 +71,4 @@ Descriptive qualitative content analysis of reported barriers. The review report
 - [The written format of the AI simulation is perceived as facilitating reflection while simultaneously reducing realism](written-format-reflection-realism-tradeoff.md) — related
 - [Twenty-three studies (2021–2026, 12 countries, 1,429 students) map immersive technology use for anxiety in undergraduate nursing students, with mixed findings](scoping-map-immersive-technology-nursing-anxiety.md) — related
 - [Qualitative feedback identified physical discomfort, logistical barriers and usability problems for immersive video, and content-quality and camera-angle concerns for non-immersive video](qualitative-modality-challenges-themes.md) — a narrower finding that bears on this claim
+- [Participant feedback favors the VR format for engagement and realism while noting discomfort, and favors 2D video for familiarity](participant-feedback-immersive-video-themes.md) — related

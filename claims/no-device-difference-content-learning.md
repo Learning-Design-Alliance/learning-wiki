@@ -69,3 +69,4 @@ A mixed-design ANOVA over Experiments 1 and 2 (lesson device within-subjects, te
 - [Participants report VR lessons significantly more enjoyable than PC lessons](vr-more-enjoyable-than-pc.md) — related
 - [VR lessons rated easier to use than PC, but only in the larger-sample experiments](vr-ease-of-use-mixed-across-experiments.md) — related
 - [PC-based passive viewing yielded higher word recall than embodied VR assembly training in school-aged children](pc-beats-vr-word-recall-children.md) — reports the opposite
+- [No statistically significant difference between the VR-Meta Quest and VR-PC groups, suggesting the learning gains derive from the immersive VR environment rather than the hardware platform](vr-mq-vs-vr-pc-no-significant-difference.md) — related

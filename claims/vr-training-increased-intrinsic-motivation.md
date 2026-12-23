@@ -75,3 +75,5 @@ Bivariate correlation and linear regression in the same 18-physician study, rela
 - [A virtual tour of a manufacturing plant increased students' intrinsic motivation compared to a slide-based control condition](vt-increases-intrinsic-motivation-business-production.md) — related
 - [Perceived interaction control, VR visual reality, immersive learning, and motivation show substantial positive correlations, the highest between interaction control and VR visual reality](substantial-correlations-immersion-motivation-factors.md) — related
 - [Objective performance correlates with subjective ratings of enjoyment, presence and self-efficacy items in the movement and feedback tasks](performance-subjective-rating-correlations-abi.md) — related
+- [Immersive presence and perceived cultural authenticity correlate with knowledge and attitude gains in VR participants](presence-authenticity-correlate-outcomes.md) — related
+- [VR group reported higher intrinsic motivation than the lecture group](vr-higher-intrinsic-motivation.md) — related

@@ -22,7 +22,7 @@ A six-syntax creative entrepreneurship learning framework developed by Atmojo et
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [The CEL-BaDiS Up learning model significantly and positively affects university students' SciPreneur skills on food biotechnology materials](../claims/celbadis-up-improves-scipreneur-skills.md) [+M]
+- [University students taught with the CEL-BaDiS Up learning model reported higher SciPreneur skills on food biotechnology materials than a project-based learning class](../claims/celbadis-up-improves-scipreneur-skills.md) [+M]
 
 ## Related Products and Programmes
 -

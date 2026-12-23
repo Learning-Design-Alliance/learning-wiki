@@ -87,3 +87,4 @@ Single-factor repeated-measures ANOVA for the control group; printed means pre-t
 - [Asynchronous-group retention scores fell significantly below their pre-test scores](asynchronous-retention-below-pretest.md) — related
 - [Environmental knowledge scores did not change significantly from post-test to the four-month retention measurement in either group](outdoor-pe-knowledge-retention-four-months.md) — related
 - [Memorization improved from pretest to posttest but declined significantly by the 7-day retention test](poem-recall-gain-then-decline.md) — reports the opposite
+- [Gains from the AI-literacy intervention were 86% retained at a three-month delayed post-test, with the between-group difference remaining significant (t = 6.82, p < 0.01)](delayed-post-test-86-percent-retention.md) — related

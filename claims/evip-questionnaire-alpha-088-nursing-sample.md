@@ -47,3 +47,4 @@ Reliability analysis of the adapted eViP questionnaire administered to nursing s
 ## Related Claims
 - [The adapted MIQ shows excellent internal consistency in this sample (Cronbach's alpha 0.90 at baseline and 0.88 post-workshop)](adapted-miq-internal-consistency-pvc.md) — related
 - [The post-interaction reflection instrument showed satisfactory internal consistency (Cronbach's α = .863)](ai-reflection-instrument-alpha-863.md) — related
+- [The administered instruments showed high internal consistency within the sample](nln-instrument-internal-consistency-sample.md) — related

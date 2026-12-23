@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Ní Gabhann-Dromgoole J 2023: the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` On the Good Teaching scale, OFC students were significantly less satisfied that staff motivated students to do their best work (Q4, P = 0.01). [→ Ní Gabhann-Dromgoole J 2023](#ni-gabhann-dromgoole-j-2023)

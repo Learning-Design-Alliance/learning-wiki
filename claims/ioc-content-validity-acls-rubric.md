@@ -54,3 +54,4 @@ Content-validation procedure conducted before the SBL class. "three professors p
 - [Content validity evaluation of the preliminary 30-item CRCDCS indicated CVR values from 0.40 to 1.00 with nine items below the 0.62 threshold removed, and I-CVI values from 0.80 to 1.00 for retained items.](crcdc-content-validity-cvr-icvi.md) — related
 - [Expert review establishes excellent content validity for TAILS (S-CVI/Ave = 0.98; I-CVI 0.86–1.00)](tails-content-validity-cvi.md) — related
 - [Content validity of the HLC-N exceeds recommended thresholds (I-CVI 0.813–1.00; S-CVI/Ave 0.952)](hlc-n-content-validity-cvi.md) — related
+- [Content, media, and language experts rated the project-based e-book highly valid, with all percentages above the 81% threshold and minor-revision recommendations](expert-validation-project-based-ebok-high.md) — related

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Graben 2022: the intervention came bundled with another change (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q1 i?` The authors interpret their findings as showing push messages inviting game play during a lecture may impede attention and reproduction of lecture content, with likely larger effects in standard 90-minute lectures due to mental fatigue. [→ Graben 2022](#graben-2022)

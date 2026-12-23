@@ -75,3 +75,4 @@ Within the same mixed models analysis, all three groups increased in Perceived C
 - [The formative assessment intervention raised students' self-efficacy regarding a forthcoming test](fa-intervention-raises-self-efficacy.md) — related
 - [Structured AI training raised perceived usefulness and reduced perceived pressure toward AI integration, while self-directed exploration changed neither](ai-training-usefulness-pressure-effects.md) — related
 - [Autonomy-scale scores show no significant correlation with self-efficacy across or within the two serious games](autonomy-self-efficacy-no-correlation-serious-games.md) — related
+- [The present data do not show that the training reduced anxiety by raising perceived control; the two effects should be regarded as separate outcomes](no-evidence-shared-control-mechanism.md) — related

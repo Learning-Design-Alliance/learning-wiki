@@ -53,6 +53,7 @@ The intervention embedded brief cooperative games at the start of regular 90-min
 - [Community Building](community-building.md)
 - [Emotion Check Ins](emotion-check-ins.md)
 - [Classroom Physical Activity Integration](classroom-physical-activity-integration.md)
+- [Deliver gamified hydration education as low-cost weekly board-game sessions embedded in existing PE schedules with brief teacher orientation](weekly-pre-pe-board-game-hydration-sessions-strategy.md)
 
 ## Examples
 -

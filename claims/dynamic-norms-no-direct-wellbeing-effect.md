@@ -46,3 +46,4 @@ Between-participants ANOVAs comparing the conditions on state anxiety and vitali
 - [Children of parents in the dynamic-norms condition recorded significantly more assists in the games following the manipulation](dynamic-norms-children-more-assists.md) — related
 - [Presenting dynamic social norms increased hockey parents' self-determined motivation to encourage their child to learn and have fun in hockey](dynamic-norms-increase-parents-self-determined-motivation.md) — related
 - [Parents' self-determined motivation mediated the effect of the dynamic-norms manipulation on their well-being (lower anxiety, higher vitality)](self-determined-motivation-mediates-norms-wellbeing.md) — related
+- [The dynamic-versus-static normative message manipulation failed: message condition did not change perceived past-to-present norm change or expected future norm growth](norm-message-manipulation-check-failed.md) — related

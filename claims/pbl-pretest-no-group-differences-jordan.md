@@ -53,3 +53,4 @@ Pre-treatment comparison of the 42 control and 37 experimental student teachers 
 - [Before instruction, the PBL and control groups did not differ significantly in mixtures achievement](pretest-equivalence-mixtures-groups.md) — related
 - [The experimental and control groups were equivalent on intensifier knowledge before treatment](intensifier-pretest-group-equivalence.md) — related
 - [Before the intervention, the control and experimental groups were statistically equivalent in geometric thinking](vhpi-groups-equivalent-at-pretest.md) — related
+- [Experimental and control groups were statistically equivalent on critical thinking skills at pretest](ctss-pretest-equivalence-groups.md) — related

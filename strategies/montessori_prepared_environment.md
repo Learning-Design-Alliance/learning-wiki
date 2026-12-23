@@ -61,6 +61,7 @@ The strategy externalizes instructional control into the physical setting, reduc
 - [Choice Boards](../elements/choice-boards.md) — a bounded-choice structure that adapts the prepared environment's "freedom within limits" to conventional classrooms
 - [Learning Stations / Centers](../strategies/learning-stations.md) — spatially organized self-directed activity, a partial implementation of the same principle
 - [Introduce practical life materials into non-Montessori classrooms to support fine motor skills and attention](introduce-practical-life-materials-non-montessori.md)
+- [Adopt a Guided Autonomy framework: phased freedom with recommended routes plus cognitive scaffolding for dynamic difficulty](guided-autonomy-vr-narrative-design-strategy.md)
 
 ## Examples
 - **AMI/AMS Montessori classrooms** ([https://amiusa.org](https://amiusa.org), [https://amshq.org](https://amshq.org)) — authentic implementations with sequenced didactic materials (e.g., golden beads, sandpaper letters) and three-hour work cycles.

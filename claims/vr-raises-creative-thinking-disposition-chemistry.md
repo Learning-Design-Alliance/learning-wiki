@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Irwanto Irwanto 2025: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i3` Posttest creative thinking disposition was significantly higher in the VR group (M = 3.787, SD = 0.569) than the control group (M = 2.975, SD = 0.527), t(84) = 6.858, p < 0.001, d = 1.48. [→ Irwanto Irwanto 2025](#irwanto-irwanto-2025)
@@ -53,3 +54,4 @@ Quasi-experimental pretest–posttest non-equivalent control group study of 86 1
 - [Brainstorming instruction raised 10th-grade students' total creative-thinking posttest scores in English relative to conventional teaching](brainstorming-improves-creative-thinking-posttest-english.md) — related
 - [Nursing students' critical thinking disposition scores rose from pretest to posttest and two-month follow-up in one uncontrolled pre-post study of a VR-based educational program](vr-program-improves-critical-thinking-disposition-nursing.md) — related
 - [Short-term work in highly immersive VR (vive helmets) produced significant pre-post creativity gains on Johnson, Torrance and Rorschach measures](immersive-vr-creativity-gains.md) — related
+- [VR and PC groups showed no significant differences in analogy, logical thinking, or creative thinking tests](vr-no-difference-analogy-logic-creative.md) — related

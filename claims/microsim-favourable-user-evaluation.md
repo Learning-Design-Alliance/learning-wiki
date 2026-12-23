@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q2`
 > **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Perkins 2010: no comparison group (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q2 i?` Most questionnaire respondents would recommend Microsim and perceived it improved understanding of the ALS course's key learning domains, but only 9% thought it could replace the entire course. [→ Perkins 2010](#perkins-2010)

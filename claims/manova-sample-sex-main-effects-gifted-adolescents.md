@@ -56,3 +56,4 @@ A 2 × 2 MANOVA with age as a control variable compared selected (n = 973) and u
 - [The selected sample shows higher examination performance (ES = .23) than Year grade difference (ES = .06), indicating standardized examinations discriminate achievement better than teacher grades](examination-versus-year-grade-discrimination.md) — a narrower finding that bears on this claim
 - [MANOVA shows a significant school-type difference: humanities students rated the monologue and poems higher, scientific students rated STEM engagement higher](manova-school-type-difference-monologue-poems.md) — related
 - [Sex had a significant main effect on all three assessment scores, with no sex-by-modality interaction](emt-sex-advantage-no-modality-interaction.md) — related
+- [School context explained the largest share of variance in intervention outcomes in both educational stages, while sex showed no significant effect](school-context-dominant-manova-effect.md) — related

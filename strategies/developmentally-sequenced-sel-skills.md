@@ -51,6 +51,7 @@ The article recommends that SEL interventions target and measure skills in a man
 - [Sequence ASD intervention design so that behavioral and emotional pattern understanding precedes skill development](sequential-behavioral-understanding-before-skill-development-asd.md)
 - [Sequence number books and activities along known learning trajectories after children learn the cardinal principle](sequence-number-books-along-learning-trajectories.md)
 - [Design specialized, individualized AVG training matched to participant age and specific training goals](individualized-avg-training-design-strategy.md)
+- [Use age-appropriate emotion-understanding measures (EMT for early childhood, TEC for primary) to assess SEL-related change across educational stages](emt-tec-stage-appropriate-assessment-strategy.md)
 
 ## Examples
 -

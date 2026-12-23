@@ -60,6 +60,7 @@ Based on the error analysis, the authors recommend a risk-stratified oversight f
 - [Design AI tutoring copilots with human oversight, hallucination mitigation, and privacy safeguards](cotutor-human-oversight-hallucination-mitigation-strategy.md)
 - [Use AI in healthcare training through educational applications, personalized learning activities, automated assessment, and decision-support tools](ai-recommendations-healthcare-training.md)
 - [Deployment-anchored continuing professional development for physician AI skills](deployment-anchored-ai-cpd-strategy.md)
+- [Two-indicator threshold protocol with stricter-signal conflict rule for boundary adjustment](two-indicator-threshold-boundary-protocol.md)
 
 ## Examples
 -

@@ -107,7 +107,7 @@ The article reports a randomized-controlled experiment comparing problem solving
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Should learners attempt a problem before the idea is taught, and what must the teaching afterwards do?* This table gathers the studies behind this claim and the 14 narrower claims that bear on it: **8 distinct studies** (4 causal, 2 theoretical, 1 quant-synthesis, 1 review), `q2`–`q4`, 3 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Should learners attempt a problem before the idea is taught, and what must the teaching afterwards do?* This table gathers the studies behind this claim and the 14 narrower claims that bear on it: **9 distinct studies** (5 causal, 2 theoretical, 1 quant-synthesis, 1 review), `q2`–`q4`, 3 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -118,6 +118,7 @@ The article reports a randomized-controlled experiment comparing problem solving
 | [Schwartz & Martin 2004](https://doi.org/10.1207/s1532690xci2202_1) | q3 · causal · r2 | i? | [Invention Tasks Prepare Future Learning](invention-tasks-prepare-future-learning.md) (supports) |
 | [Loibl 2017](https://doi.org/10.1007/s10648-016-9379-x) | q3 · review · r? | i? | [PS-I fosters learning only if specific design features (contrasting cases or building inst](ps-i-fosters-learning-only-with-contrasting-cases-or-student-solutions.md) (qualifies) |
 | [van Gog et al. 2011](https://doi.org/10.1016/j.cedpsych.2010.10.004) | q3 · causal · r? | i? | [Example-first conditions outperformed problem-first conditions on an immediate circuit tes](worked-example-problem-sequences.md) (qualifies); [Identical example–problem pairs showed an early order advantage but no detected final-test](identical-example-problem-order-advantage-not-detected-at-final-test.md) (qualifies) |
+| [Reisslein et al. 2006](https://doi.org/10.1016/j.learninstruc.2006.02.008) | q3 · causal · r2 | i? | [Example-first conditions outperformed problem-first conditions on an immediate circuit tes](worked-example-problem-sequences.md) (qualifies) |
 | [Kapur 2011](https://doi.org/10.1007/s11251-010-9144-3) | q3 · causal · r? | i? | [Productive failure students significantly outperformed lecture-practice and facilitated co](pf-outperformed-lp-fcps-post-test-problems.md) (supports); [Differences between the facilitated complex problem solving and lecture-practice condition](fcps-lp-difference-not-significant.md) (qualifies); [Productive failure students demonstrated greater representation flexibility in working wit](pf-greater-representation-flexibility-graphical.md) (supports) |
 <!-- synthesis:end -->
 
@@ -276,3 +277,4 @@ The article reports a randomized-controlled experiment comparing problem solving
 - [Order of instruction (before vs. after the activity) did not significantly affect summative post-activity comprehension scores in this experiential activity](no-summative-difference-instructional-order-experiential.md) — related
 - [Improving procedural knowledge through practice can improve conceptual knowledge, but not all types of procedural practice do](practice-sequencing-supports-both-knowledge-types.md) — related
 - [In a second experiment with identical declarative instruction in both groups, intelligent novice feedback again produced significantly better problem solving, conceptual understanding, transfer, and retention, with larger effect sizes.](intelligent-novice-feedback-study2-outcomes.md) — related
+- [The integrated group outperformed the conventional group on case-based problem-solving and transfer tasks but not on multiple-choice questions](integrated-better-transfer-not-mcq.md) — a narrower finding that bears on this claim

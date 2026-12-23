@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Larmuseau 2025 (2): no comparison group (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i?` Higher perceived presence and realism are significantly related to lower extraneous cognitive load (β = -0.260 and β = -0.288). [→ Larmuseau 2025](#larmuseau-2025)
@@ -72,3 +73,4 @@ SEM linking extraneous cognitive load to VR log-data behavioral indicators (aid 
 - [Immersion in VR increases learner presence and minimizes distractions but can create extraneous cognitive load that detracts from learning objectives](vr-immersion-balance-extraneous-load.md) — related
 - [SEM shows perceived presence and realism are positively and significantly related to motivation (perceived value and enjoyment), supporting CAMIL](sem-presence-realism-motivation.md) — related
 - [Refinements of CAMIL indicate immersion and interactivity independently shape VR learning outcomes, and poorly designed interactivity can increase cognitive load without improving learning](vr-immersion-interactivity-independent-poor-interactivity-load.md) — reports the opposite
+- [Exploratory SEM: VR immersion relates to learning indirectly via lower extraneous-load-related workload (β = −.54) and enhanced presence (β = .71)](sem-immersion-indirect-pathworkload-presence.md) — related

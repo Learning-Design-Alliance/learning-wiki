@@ -99,3 +99,5 @@ Qualitative inductive content analysis of participants' open-ended responses in 
 - [Instructor interviews identified seven objectives themes and five implementation-experience themes for AI use](instructor-interview-objectives-implementation-themes.md) — related
 - [Forum and interview analysis identified cognitive, emotional, social, and behavioral engagement themes with six subthemes, with cognitive engagement the most frequent theme (85%).](ai-microlearning-engagement-themes.md) — related
 - [Student reflections indicated high motivation (80%), engagement (92%), and grammar difficulty (48%) after the interactive video session](student-reflections-motivation-engagement-grammar-challenge.md) — related
+- [Participants cited immersion, interactivity, and accessibility as engagement factors in post-test qualitative feedback](immersion-interactivity-accessibility-drivers.md) — related
+- [Qualitative responses attribute unchanged or decreased perceived safety to structural learning barriers (time constraints, material navigation, lack of feedback) and individual factors (prior knowledge, cognitive load)](qualitative-barriers-perceived-safety.md) — related

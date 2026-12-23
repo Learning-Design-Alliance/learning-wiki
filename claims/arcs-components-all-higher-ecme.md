@@ -81,3 +81,4 @@ satisfaction 40.86±2.71 50.17±7.34 6.51 0.001"
 - [New nurses report statistically higher satisfaction after giving VR-based preoperative education than after traditional verbal education](vr-preoperative-education-higher-nurse-satisfaction.md) — related
 - [Student motivation to learn kinesiology, measured by the IMMS, improved across semesters of increasing XR-immersive lab content, with significant gains in confidence, relevance, and satisfaction](xr-labs-imms-motivation-improved-across-semesters.md) — related
 - [Worked examples raise learning satisfaction while question prompts do not; both scaffolds raise relevance comparably](satisfaction-gain-only-for-worked-examples.md) — related
+- [Kahoot-based formative assessment was associated with nominally significant post-intervention differences in motivation, satisfaction, and self-reported perceived knowledge retention](kahoot-motivation-satisfaction-perceived-retention.md) — related

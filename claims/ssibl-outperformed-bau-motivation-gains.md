@@ -47,4 +47,4 @@ Mann–Whitney U comparison of motivational gains between the SSIBL and BAU cond
 ## Related Claims
 - [Redesigned SSIBL chemistry curricula produced statistically significant pre-to-post scientific literacy gains in all three learning modules](ssibl-curriculum-scientific-literacy-gains.md) — related
 - [SSIBL implementations significantly increased students' motivation for learning science in specific dimensions](ssibl-motivation-gains.md) — related
-- [SSIBL students outperformed business-as-usual students in scientific literacy gains across all three chemistry groups](ssibl-outperformed-bau-scientific-literacy-gains.md) — related
+- [SSIBL students' gains on a self-report scientific literacy questionnaire were larger than business-as-usual students' across all three chemistry groups](ssibl-outperformed-bau-scientific-literacy-gains.md) — related

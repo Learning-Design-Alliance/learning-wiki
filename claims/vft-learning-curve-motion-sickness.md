@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Amna Salman 2023: no comparison group (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i?` Students new to the Oculus Quest headset took longer to understand the subject matter (Q5 weighted average = 3.93), and some reported motion sickness during the VR experience (Q6 weighted average = 4.02). [→ Amna Salman 2023](#amna-salman-2023)

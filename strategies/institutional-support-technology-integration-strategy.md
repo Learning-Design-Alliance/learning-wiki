@@ -57,6 +57,8 @@ Based on its findings, the article recommends a set of institutional actions to 
 - [Incorporate guided AI-based learning activities, structured training on responsible AI use, and institutional guidelines for AI integration](guided-ai-learning-activities-training-guidelines.md)
 - [Faculty development combining technology-adaptation support, contextualized TPACK capacity building, and growth mindset interventions](faculty-development-technostress-tpack-gm-support.md)
 - [Design subject-specific TPACK professional development for mathematics teachers, supported by institutional backing and equitable technology access](subject-specific-tpack-professional-development-math.md)
+- [Health professionals training institutions should adopt IGALM and VSP for gerontological assessment training](adopt-igalm-and-vsp-nursing-training.md)
+- [Expand faculty development to include humble leadership training modules for supervisors in AI-era reform](humble-leadership-training-modules-supervisors.md)
 
 ## Examples
 -

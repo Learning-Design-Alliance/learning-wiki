@@ -48,3 +48,4 @@ Interaction analysis of Table 4 readability means: challenging feedback scored 8
 - [AI-generated feedback length and readability increase with question difficulty](feedback-length-readability-increase-with-difficulty.md) — a broader claim this one bears on
 - [Revising texts to improve readability-formula scores often produces nonexistent or insignificant comprehension gains](readability-revision-gains-nonexistent-insignificant.md) — related
 - [Feedback tone and question difficulty interact significantly on all examined linguistic metrics](tone-difficulty-interaction-linguistic-metrics.md) — a broader claim this one bears on
+- [Easy-to-Read text format yields higher reading comprehension than hard-to-read format in university students without cognitive disabilities](e2r-format-higher-comprehension-than-hard-to-read.md) — related

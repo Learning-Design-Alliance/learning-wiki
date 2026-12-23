@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Chadaporn Yowaboot & Apisak Sukying 2022: the intervention came bundled with another change (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` Experimental group students scored significantly higher than control students on the productive word form (spelling) post-test. [→ Chadaporn Yowaboot & Apisak Sukying 2022](#chadaporn-yowaboot-apisak-sukying-2022)

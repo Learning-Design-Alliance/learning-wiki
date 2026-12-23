@@ -42,6 +42,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2023 · checked against its sources 2026-12-11 (automated, 3 of 3 entries) · not reviewed by a person
+> **Design limits** · Jiménez-Pérez EDP 2023: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Jiménez-Pérez EDP 2023 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` The mixed ANOVA showed a significant effect and a positive intragroup impact for the evaluation factor in the intervention program. [→ Jiménez-Pérez EDP 2023](#jimenez-perez-edp-2023)

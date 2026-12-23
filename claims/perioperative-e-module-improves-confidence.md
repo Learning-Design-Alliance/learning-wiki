@@ -53,3 +53,4 @@ Pre-post survey of confidence in making perioperative care decisions on a 10-poi
 - [Post-course self-reported competency and confidence in managing emergency situations increased after HASU simulation training](hasu-simulation-confidence-increase.md) — related
 - [Pre/post survey assessment of the MS CIS IT Project Management program was followed by curriculum changes including a new Agile Software Development course](pm-pre-post-survey-curriculum-changes.md) — related
 - [Perceived stress reduction from cognitive aids is higher among medical than perioperative residents](meca-stress-reduction-medical-vs-perioperative.md) — related
+- [VR training increased reflective thinking and decision-making more than traditional training in ECE trainees](vr-training-reflective-thinking-gain.md) — related

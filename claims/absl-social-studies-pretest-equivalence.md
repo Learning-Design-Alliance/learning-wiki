@@ -67,3 +67,4 @@ Pre-test equivalence check on the same 94-student quasi-experiment. Pre-test mea
 - [Before treatment, the three groups did not differ significantly in receptive knowledge of the 361 target academic words](pretest-equivalence-three-vocabulary-groups.md) — related
 - [At pre-test the control group scored higher than the experimental group on object control, with no other baseline differences between groups](pretest-object-control-favored-control.md) — related
 - [Baseline differences between Montessori and control groups are not statistically significant (gpre = 0.11, p = .077)](no-significant-baseline-differences-montessori.md) — related
+- [Randomization succeeded: no significant baseline differences among the three groups on anxiety, motivation, or achievement](ai-gilp-baseline-equivalence-confirmed.md) — related

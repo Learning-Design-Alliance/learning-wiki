@@ -53,3 +53,4 @@ Robustness checks on the same DiD models: IPW weights aligning the sample with t
 - [The main associations are not driven by children with high problem scores, by IQ adjustment, or by attrition selection bias](sensitivity-analyses-robust-associations.md) — related
 - [Propensity score matching on respondent characteristics shows significantly different mean outcomes between trained and untrained groups, mitigating selection bias](psm-mitigates-selection-bias.md) — related
 - [Previous theories of the fadeout effect inadequately explain the data](alternative-fadeout-explanations-inadequate.md) — related
+- [The intervention association was robust to excluding the COVID-disrupted 2024 cohort and to restriction to the propensity-score-matched balanced sample](robustness-covid-exclusion-psm-matched-sample.md) — related

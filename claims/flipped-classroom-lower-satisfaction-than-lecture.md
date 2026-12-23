@@ -51,3 +51,5 @@ T-test comparison of 18-item Talimkhani satisfaction questionnaire (Cronbach's a
 - [EIL raises students' active-learning ratings without increasing their perceived academic burden](eil-active-learning-no-added-burden.md) — reports the opposite
 - [Student satisfaction with the subject and teaching methodology did not differ significantly between flipped classroom and lecture-based groups](flipped-classroom-no-satisfaction-difference-social-work.md) — reports the opposite
 - [OMP/FC residents report significantly higher satisfaction with course content, classroom interaction and teaching method, but not with course resources or learning burden](omp-fc-satisfaction-higher-three-areas.md) — related
+- [Intervention students report higher teaching satisfaction but perceive a heavier workload, with about 16 versus 7 hours of out-of-class learning](flipped-mini-cex-satisfaction-workload-paradox.md) — related
+- [Integrated-group students showed higher post-training learning motivation and course satisfaction, with no between-group difference in perceived workload](integrated-higher-motivation-satisfaction-workload-null.md) — related

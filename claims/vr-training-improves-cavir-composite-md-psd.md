@@ -50,3 +50,4 @@ Randomized controlled proof-of-concept study with 40 patients with MD or PSD ran
 - [The composite improvement is driven primarily by a large effect on the CAVIR psychomotor (processing) speed subtest](vr-training-effect-driven-by-processing-speed.md) — a narrower finding that bears on this claim
 - [VR training produced no significant effects on the remaining CAVIR subdomains or on traditional neuropsychological test domains](vr-training-no-effect-other-subtests-neuropsych.md) — related
 - [Patients with mood or psychosis-spectrum disorders show baseline cognitive impairment on the VR-based CAVIR test relative to healthy controls](cavir-baseline-impairment-versus-healthy-controls.md) — related
+- [Peruvian schoolchildren receiving the immersive VR game program showed a greater increase in Interference scores than the usual-activity control group](vr-game-program-improved-interference-scores.md) — related

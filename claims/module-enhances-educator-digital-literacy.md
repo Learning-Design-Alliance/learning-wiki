@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The competency-development module produces a substantial improvement in educators' digital literacy skills"
-description: "The competency-development module produces a substantial improvement in educators' digital literacy skills"
+title: "Educators who took a competency-development module reported higher digital literacy than those who did not"
+description: "Educators who took a competency-development module reported higher digital literacy than those who did not"
 id: module-enhances-educator-digital-literacy
 status: review
 generated:
@@ -24,15 +24,15 @@ sources:
     rigour: 1
 ---
 
-# The competency-development module produces a substantial improvement in educators' digital literacy skills
+# Educators who took a competency-development module reported higher digital literacy than those who did not
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1` · `q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Post-program digital literacy differences between groups were significantly higher, with the F value deviating more than 20 times from the critical value. [→ Kapasheva Z 2024](#kapasheva-z-2024)
-`q3 i?` One-way ANOVA on digital literacy yields F = 69.69672, p = 1.42E-12, against a critical F of 3.957388. [→ Kapasheva Z 2024 (2)](#kapasheva-z-2024-2)
+`q3 i?` Post-program digital literacy differences between groups were significantly higher, with the F value deviating more than 20 times from the critical value (self-reported). [→ Kapasheva Z 2024](#kapasheva-z-2024)
+`q3 i?` One-way ANOVA on digital literacy yields F = 69.69672, p = 1.42E-12, against a critical F of 3.957388 (self-reported). [→ Kapasheva Z 2024 (2)](#kapasheva-z-2024-2)
 
 ## Evidence
 
@@ -65,3 +65,4 @@ One-way ANOVA (digital literacy) after the program: the between-groups row print
 ## Related Claims
 - [A 25-week competency-development module enhances educators' critical thinking scores relative to a control group](module-enhances-educator-critical-thinking.md) — related
 - [Students taught with a structured AI-supported writing workflow rated their own digital critical thinking and AI literacy much higher at posttest than traditionally taught students](structured-ai-workflow-dcts-gains-efl.md) — related
+- [Across all four assessed competency domains, the experimental group showed substantial pre-to-post gains relative to the control condition](digital-age-module-gains-across-four-domains.md) — related

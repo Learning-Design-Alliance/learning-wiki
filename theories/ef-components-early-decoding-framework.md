@@ -46,7 +46,8 @@ The article frames early decoding as drawing on executive function, defined as "
 - [Automaticity theory: automatizing component subskills frees controlled processing for higher-order functions such as comprehension](automaticity-theory-phonological-component-processing.md)
 
 ## Examples
--
+
+- [Integrate explicit executive function stimulation into early phonological-awareness and literacy instruction](../strategies/integrate-executive-functions-into-early-literacy-instruction.md)
 
 ## Key Sources
 - Vadasy, P. F., & Sanders, E. A. (2023). Cognitive flexibility + phonics intervention effects on reading gains. Reading Psychology. https://doi.org/10.1080/02702711.2023.2166636

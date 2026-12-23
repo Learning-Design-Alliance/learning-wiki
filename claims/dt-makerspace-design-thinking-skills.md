@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Using a design thinking approach in a makerspace significantly improved pre-service teachers' design thinking skills relative to a traditional design approach"
-description: "Using a design thinking approach in a makerspace significantly improved pre-service teachers' design thinking skills relative to a traditional design approach"
+title: "Pre-service teachers who used a design thinking approach in a makerspace rated their design thinking higher than those who used a traditional design approach"
+description: "Pre-service teachers who used a design thinking approach in a makerspace rated their design thinking higher than those who used a traditional design approach"
 id: dt-makerspace-design-thinking-skills
 status: review
 generated:
@@ -28,15 +28,15 @@ sources:
     rigour: 2
 ---
 
-# Using a design thinking approach in a makerspace significantly improved pre-service teachers' design thinking skills relative to a traditional design approach
+# Pre-service teachers who used a design thinking approach in a makerspace rated their design thinking higher than those who used a traditional design approach
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Post-intervention design thinking scale scores favored the experimental group over the control group (t = 34.55, p ≤ 0.05). [→ Yara Ahmed Mohebeldin Zaky & Ensaf Nasser Al Mulhim 2024](#yara-ahmed-mohebeldin-zaky-ensaf-nasser-al-mulhim-2024)
-`q2 i?` The two groups did not differ significantly in design thinking skills before the intervention, so they were considered homogeneous. [→ Yara Ahmed Mohebeldin Zaky & Ensaf Nasser Al Mulhim 2024 (2)](#yara-ahmed-mohebeldin-zaky-ensaf-nasser-al-mulhim-2024-2)
+`q2 i?` Post-intervention design thinking scale scores favored the experimental group over the control group (t = 34.55, p ≤ 0.05) (self-reported). [→ Yara Ahmed Mohebeldin Zaky & Ensaf Nasser Al Mulhim 2024](#yara-ahmed-mohebeldin-zaky-ensaf-nasser-al-mulhim-2024)
+`q2 i?` The two groups did not differ significantly in design thinking skills before the intervention, so they were considered homogeneous (self-reported). [→ Yara Ahmed Mohebeldin Zaky & Ensaf Nasser Al Mulhim 2024 (2)](#yara-ahmed-mohebeldin-zaky-ensaf-nasser-al-mulhim-2024-2)
 
 ## Evidence
 

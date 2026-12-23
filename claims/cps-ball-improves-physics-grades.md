@@ -34,6 +34,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2024 · checked against its sources 2026-12-11 (automated, 2 of 2 entries) · not reviewed by a person
+> **Design limits** · Guentulle 2024 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` At baseline, the experimental and control groups did not differ significantly in physics grades. [→ Guentulle 2024](#guentulle-2024)

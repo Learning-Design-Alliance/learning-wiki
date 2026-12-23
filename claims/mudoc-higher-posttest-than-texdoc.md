@@ -52,3 +52,4 @@ Randomized controlled online experiment on Prolific (N=124) learning meiosis cel
 - [All participants found document-grounded images in AI responses useful, rating them more effective for explaining concepts than text alone](mudoc-images-useful.md) — related
 - [Solving the easier problem (INC) with the multimodal system produced more favorable engagement, memorability and confidence ratings than solving the harder problem (ANA) with it](problem-order-effect-mudoc-ratings.md) — related
 - [Only MuDoC maintained a significant advantage over DocSearch on the 'makes me think' measure, suggesting visuals help learners integrate two modalities](mudoc-only-significant-makes-me-think.md) — related
+- [Video and Visual-text formats yielded significantly higher post-intervention knowledge scores than text-only instruction](multimedia-formats-higher-post-test-than-text-only.md) — related

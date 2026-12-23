@@ -13,7 +13,7 @@ generated:
 # Gamification
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 110 claims (69 for, 38 mixed, 3 against) · 93 studies (52 causal, 17 review, 15 quant-synthesis, 4 associational, 3 design, 2 theoretical), `q1`–`q4` · 25 of 93 report an effect size · 101 claims rest on one study
+> **Evidence** · 113 claims (70 for, 39 mixed, 4 against) · 95 studies (54 causal, 17 review, 15 quant-synthesis, 4 associational, 3 design, 2 theoretical), `q1`–`q4` · 26 of 95 report an effect size · 104 claims rest on one study
 
 ## Conditional relationship
 
@@ -171,6 +171,9 @@ Claims read against this model that do not change it. Each says what it is and w
 - [The adaptive gamified group reported higher post-study intrinsic motivation and self-efficacy than the control group](../claims/adaptive-gamification-intrinsic-motivation-self-efficacy-gains.md) [+W] — attached 2026-12-12 from Naseer et al. (2025), which proposed "Personalize game rewards and challenges dynamically to learner engagement and performance rather than using one-size-fits-all gamification".
 - [Active gamification improved social-skill subdomains in primary students, including appropriate social skills, impulsiveness, and overconfidence](../claims/gamification-improves-social-skill-subdomains.md) [+W] — attached 2026-12-12 from Carcelén-Fraile (2025), which proposed "Integrate active gamification into primary Physical Education to support self-esteem, self-concept, and social skills".
 - [The gamified entrepreneurship and business program significantly increased pharmacy students' total entrepreneurial self-efficacy](../claims/gamified-program-raised-pharmacy-self-efficacy-total.md) [+W] — attached 2026-12-12 from Keshmiri F (2025), which proposed "Use gamification with cooperative, active learning methods as effective tools in entrepreneurship and business education for pharmacy students".
+- [In Endocrinology, the traditional GRAT format showed a small but significant IRAT-to-AE decline while the gamified format's decline was non-significant; both formats showed significant gains in CNS](../claims/endo-irat-ae-decline-buffered-gamified.md) [~M] — attached 2026-12-23 from D. Punja et al. (2026), which proposed "Treat gamification as a context-sensitive design choice requiring careful calibration of motivational benefits against cognitive costs"; tests this page's relationship.
+- [The gamification reward structure was highly unequal and punitive, with 95% of CNS teams finishing with negative net scores and the steal mechanism allowing up to 22-coin losses](../claims/punitive-steal-mechanism-negative-net.md) [-M] — attached 2026-12-23 from D. Punja et al. (2026), which proposed "Treat gamification as a context-sensitive design choice requiring careful calibration of motivational benefits against cognitive costs".
+- [Wooclap-supported gamified active learning was associated with statistically significant short-term performance gains in three of four comparisons, with medium-to-large effect sizes](../claims/gamified-srs-short-term-performance-gains.md) [+W] — attached 2026-12-23 from Patricia Marín-Membrive et al. (2026), which proposed "Embed gamification within structured microlearning sequences of progressively interconnected challenges rather than using it as an isolated motivational resource".
 
 ## Objective and learner-valued goal
 

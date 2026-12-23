@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Xodabande I 2022: the intervention came bundled with another change (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i?` Descriptive analysis of VKT pre- and post-test performance showed the digital flashcard group achieved around 68% mastery of the target items, a 35% improvement. [→ Xodabande I 2022](#xodabande-i-2022)

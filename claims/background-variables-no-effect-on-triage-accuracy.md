@@ -54,3 +54,4 @@ Exploratory Mann–Whitney U subgroup analyses of demographic variables against 
 - [Trauma card-based group training produces no significant difference in triage improvement compared with direct instruction](trauma-cards-no-difference-versus-direct-instruction.md) — related
 - [Students' previous experience with CL shows no significant association with reported positive outcomes in PE interventions](prior-cl-experience-no-association-outcomes.md) — related
 - [SEGUE score improvement did not differ significantly by PGY level, specialty, or educational background in exploratory subgroup analyses](no-subgroup-differences-segue-improvement.md) — related
+- [Exploratory subgroup analyses show no evidence of differential learning effects across age, gender, or professional background](foamed-subgroups-no-differential-effects.md) — related

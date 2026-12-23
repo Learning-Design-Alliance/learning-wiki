@@ -50,3 +50,4 @@ Within-group sign-test comparisons of BMV pass rates against the immediate postc
 - [Bag-and-mask, pre-birth preparation, and OSCE skill scores rose from baseline to immediately after HBB training and were retained at 6 months in one single-group pre-post study with no comparison group](hbb-qic-skill-scores-retained-6-months.md) — reports the opposite
 - [OSCE B pass rates in the VR group were numerically higher than the immediate postcourse baseline at 3 and 6 months, while video and control declined](ehbb-osce-b-vr-numerically-higher-over-time.md) — related
 - [The video group performed significantly better than both VR groups in skill demonstration on a manikin OSCE](video-outperforms-vr-osce-skill.md) — related
+- [VR-supported physiology students significantly outperformed dissection-lab controls in post-practice assessment and 15-day retention (p < 0.001)](vr-physiology-outperformed-dissection-post-and-retention.md) — related

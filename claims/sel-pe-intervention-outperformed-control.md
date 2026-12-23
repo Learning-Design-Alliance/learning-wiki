@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Sindiani M 2025: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Sindiani M 2025 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Mann–Whitney U tests found significant differences favoring the experimental group over the control group in all three skills at the final session. [→ Sindiani M 2025](#sindiani-m-2025)

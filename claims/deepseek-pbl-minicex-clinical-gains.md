@@ -88,3 +88,4 @@ Mini-CEX rated independently by three faculty raters (mean Cohen's κ = 0.74) fo
 - [Teaching satisfaction was significantly higher in the DeepSeek-enhanced scenario-based MDT group across all seven measured dimensions](deepseek-scenario-mdt-higher-satisfaction.md) — related
 - [AI-assisted platform training was followed by a substantial pre-to-post diagnostic score gain in the experimental resident group (P = 0.002, Cohen’s d=-1.44)](ai-platform-breast-ultrasound-experimental-gain.md) — related
 - [Two further trials' skill outcomes, which could not be pooled, both favoured AI assistance](unpooled-skill-outcomes-favour-ai.md) — related
+- [VR use was followed by significant pre-to-post gains in six of seven generic competency dimensions (r = 0.35–0.45)](vr-gains-six-of-seven-generic-competencies.md) — related

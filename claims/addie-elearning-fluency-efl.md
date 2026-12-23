@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Almelhi 2021: the intervention came bundled with another change (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q2 i3` The experimental group scored significantly higher than the control group on the fluency skill at posttest (η² = 0.604, p < 0.01). [→ Almelhi 2021](#almelhi-2021)

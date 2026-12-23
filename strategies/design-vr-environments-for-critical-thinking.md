@@ -50,6 +50,7 @@ Because VR showed no significant critical-thinking advantage, the authors recomm
 - [Integrate virtual and augmented reality as supplementary tools rather than full replacements for traditional learning methods](integrate-vr-ar-as-supplementary-tools.md)
 - [Fit VR learning applications to a specific target audience and support learners with little prior knowledge](fit-vr-apps-to-target-audience-and-prior-knowledge.md)
 - [Embed word learning meaningfully into situated VR tasks with social guidance and repeated exposure](embed-words-in-situated-vr-tasks.md)
+- [Incorporate VR strategically in history instruction to maximize emotional engagement and academic achievement](strategic-vr-integration-history-instruction.md)
 
 ## Examples
 -

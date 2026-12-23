@@ -90,3 +90,4 @@ Crossover RCT (n=60 laparoscopic novices) using iSurgeon AR telestration versus 
 - [AR telestration reduces total laparoscopic training time by about 30% compared with verbal guidance only in novices](ar-telestration-faster-laparoscopic-training.md) — related
 - [AR telestration reduces subjective workload and stress during laparoscopic training (NASA-TLX)](ar-telestration-reduces-subjective-workload.md) — possibly the same claim (merge candidate)
 - [Specialized physiotherapists reported lower mental demand and higher perceived skill than the other groups under ultrasound guidance](specialists-lower-mental-demand-ultrasound-needling.md) — related
+- [VR-based instruction lowered NASA-TLX mental demand relative to traditional lecture among senior technical university students](vr-lower-mental-demand-nasa-tlx.md) — related

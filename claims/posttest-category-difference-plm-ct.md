@@ -48,3 +48,4 @@ Chi-squared comparison of post-test categories (Table 3: X2 = 15.6592, df = 3, p
 - [Both conventional tutorials and the jigsaw peer learning module significantly improved first-year medical students' pre-to-post test scores](plm-and-ct-both-improve-pre-post-scores.md) — related
 - [Pretest score-category distributions did not differ significantly between the PLM and CT groups](pretest-equivalence-plm-ct.md) — related
 - [The jigsaw peer learning module produced a larger score improvement than conventional tutorials, about 10% higher and statistically significant](plm-gain-exceeds-ct-gain.md) — related
+- [A far larger share of simulation-cohort students reached the good knowledge category after training compared with the control cohort](knowledge-category-shift-simulation-vs-control.md) — related

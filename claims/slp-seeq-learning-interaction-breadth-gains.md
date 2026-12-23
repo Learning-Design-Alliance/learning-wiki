@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i1` small
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Xie 2026 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i1` The post-reform SLP cohort scored significantly higher than the pre-reform cohort in the Learning (r = 0.185), Group interaction (r = 0.183) and Breadth (r = 0.172) SEEQ domains. [→ Xie 2026](#xie-2026)

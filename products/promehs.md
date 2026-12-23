@@ -22,7 +22,7 @@ PROMEHS is a universal school-based mental health promotion programme developed 
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [PROMEHS participation produced a significantly larger pre-to-post increase in social and emotional learning than control in a six-country quasi-experimental study](../claims/promehs-increases-sel-competence.md) [+M]
+- [Teachers' ratings of students' social and emotional learning rose significantly more in PROMEHS classes than in control classes in a six-country quasi-experimental study](../claims/promehs-increases-sel-competence.md) [+M]
 - [PROMEHS significantly reduced teacher-rated internalising and externalising difficulties and increased prosocial behaviour relative to control](../claims/promehs-reduces-difficulties-increases-prosocial.md) [+M]
 - [PROMEHS showed no significant impact on teacher-rated academic outcomes](../claims/promehs-no-impact-academic-outcomes.md) [~M]
 

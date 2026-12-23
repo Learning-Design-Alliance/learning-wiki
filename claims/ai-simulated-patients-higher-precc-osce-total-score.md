@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Lesselroth Blake 2024: the intervention came bundled with another change (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q2 i2` The AI group scored significantly higher than the control group on the pre-CC OSCE medical interview total score evaluation (28.1, SD 1.6 vs 27.1, SD 2.2; P=.01), with a printed Cohen d effect size of 0.48. [→ Lesselroth Blake 2024](#lesselroth-blake-2024)

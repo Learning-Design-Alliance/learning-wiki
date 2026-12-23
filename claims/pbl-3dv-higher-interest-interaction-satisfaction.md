@@ -54,3 +54,4 @@ Teaching-satisfaction questionnaire administered to all 106 students after class
 - [Spinal surgery trainees taught with PBL plus 3D visualization self-rated their professional knowledge higher than traditionally taught trainees](pbl-3dv-higher-self-rated-professional-knowledge.md) — related
 - [Students taught with AIGC digital scenarios reported higher learning interest and satisfaction than traditionally taught peers](aigc-scenario-teaching-raises-interest-and-satisfaction.md) — related
 - [PBL classrooms showed higher student interaction frequency than lecture-based classrooms, averaging 15.8 versus 5.3 interactions per 30-min session](pbl-physics-higher-classroom-interaction-frequency.md) — related
+- [Reform-group interns reported significantly higher teaching satisfaction for teaching content, learning resources, classroom atmosphere, and teaching methods](fc-snapps-higher-satisfaction-four-dimensions.md) — related

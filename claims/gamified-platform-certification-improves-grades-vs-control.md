@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Francisco Cal Y. Mayor-Peña 2024: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Students using the gamified approach with the digital platform and certification option (Experimental 2) earned significantly higher final average grades than students taught with conventional methods (Control), p = 0.033. [→ Francisco Cal Y. Mayor-Peña 2024](#francisco-cal-y-mayor-pena-2024)

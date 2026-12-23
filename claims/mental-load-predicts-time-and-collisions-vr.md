@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Fraudet B 2024: no comparison group · Fraudet B 2024 (2): no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` In per-circuit linear regressions, the NASA-TLX variable had a statistically significant positive effect on time of completion (C1/C2: β = 1.43, p = 0.037; C3: β = 1.71, p = 0.028) while overall models were not significant. [→ Fraudet B 2024](#fraudet-b-2024)

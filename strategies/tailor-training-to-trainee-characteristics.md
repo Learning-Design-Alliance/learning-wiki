@@ -56,6 +56,7 @@ The article recommends designing personalized training pathways that account for
 - [Tailor lecture content to the background of the local student cohort](tailor-lectures-to-local-background.md)
 - [Differentiate module pathways by programme so future clinicians practise critical consumption rather than implementation](programme-differentiated-module-pathways.md)
 - [Define profession-independent overarching goals and individual educational maps for multi-professional simulation groups](individual-educational-maps-multiprofessional-sbt.md)
+- [Assess baseline cognitive profiles and personalize training through differentiated content and tiered complexity modules](baseline-cognitive-profile-personalized-training-strategy.md)
 
 ## Examples
 -

@@ -13,7 +13,7 @@ generated:
 # Belonging
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 235 claims (163 show a difference, 49 mixed, 23 no difference) · 166 studies (42 causal, 35 associational, 32 review, 25 qualitative, 14 design, 9 quant-synthesis, 9 theoretical), `q1`–`q4` · 20 of 166 report an effect size · 229 claims rest on one study
+> **Evidence** · 238 claims (164 show a difference, 51 mixed, 23 no difference) · 169 studies (45 causal, 35 associational, 32 review, 25 qualitative, 14 design, 9 quant-synthesis, 9 theoretical), `q1`–`q4` · 21 of 169 report an effect size · 232 claims rest on one study
 
 ## Description
 Whether a learner expects to be treated as a full participant here — and how much attention the question itself consumes. It is measured by self-report scales of social belonging, by stereotype-threat manipulations, and by behavioural proxies such as help-seeking and persistence after failure. Belonging is not a proxy for motivation: a learner can want the outcome badly and still spend working memory monitoring whether they are welcome, which is why brief interventions that change the *interpretation* of difficulty can move outcomes without changing the instruction at all [+M].
@@ -276,6 +276,9 @@ Whether a learner expects to be treated as a full participant here — and how m
 - [Social-belonging intervention gains in first-year full-time completion were greatest for groups whose college context afforded more opportunities to belong](../claims/belonging-gains-greatest-where-context-affords-belonging.md) [+M] — an instructional effect differs with it
 - [Making JOLs produces an increased relatedness effect under experimenter-paced study, driven more by positive than negative reactivity](../claims/jol-increased-relatedness-effect-experimenter-paced.md) [~M] — measured as an outcome of the instruction studied
 - [With self-paced study, the increased relatedness effect did not reach significance in Experiment 1](../claims/jol-reactivity-self-paced-nonsignificant.md) [-M] — measured as an outcome of the instruction studied
+- [At one-month follow-up, nominally significant unadjusted within-group increases in relatedness and overall basic psychological need satisfaction in the intervention group](../claims/psychoeducational-program-followup-needs-increases.md) [~W] — measured as an outcome of the instruction studied
+- [Relatedness need satisfaction shows a four-week latency and late-stage eruption under developmental feedback](../claims/developmental-feedback-relatedness-latency-late-eruption.md) [~M] — measured as an outcome of the instruction studied
+- [The intervention is associated with higher school belonging and higher academic self-efficacy than usual support](../claims/synergistic-intervention-belonging-self-efficacy.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Do brief interventions that address belonging uncertainty improve achievement and persistence, and for whom?* [Belonging Interventions Improve Outcomes](../claims/belonging-interventions-improve-outcomes.md) [+S]

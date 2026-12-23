@@ -41,6 +41,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Birova L 2023: groups were assigned but students were analysed as independent · Birova L 2023 (2): groups were assigned but students were analysed as independent · Birova L 2023 (3): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Pre-service teachers in the flipped classroom group improved significantly on B2 First listening scores (2.8 ± 0.6, p < 0.0001). [→ Birova L 2023](#birova-l-2023)

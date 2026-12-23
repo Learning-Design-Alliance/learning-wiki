@@ -41,7 +41,7 @@ The program is not delivered by an isolated teacher: the entire educational team
 ## Claims
 
 - [The socio-emotional program significantly improved emotional intelligence (EQ-i total, partial η² = 0.57) in third-grade students](../claims/socio-emotional-program-improved-eq-i-emotional-intelligence.md) [+M]
-- [The socio-emotional program significantly improved social skills (MESSY total scale, partial η² = 0.59) in third-grade students](../claims/socio-emotional-program-improved-messy-social-skills.md) [+M]
+- [Third-grade students' self-reported social skills (MESSY total scale, partial η² = 0.59) improved significantly with the socio-emotional program](../claims/socio-emotional-program-improved-messy-social-skills.md) [+M]
 - [A 15-session socio-emotional competencies program significantly reduced school violence among third-grade primary students relative to a regular-curriculum control group](../claims/socio-emotional-program-reduced-school-violence-third-grade.md) [+M]
 
 ## Related Strategies

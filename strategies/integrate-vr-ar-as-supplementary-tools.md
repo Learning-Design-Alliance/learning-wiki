@@ -93,6 +93,8 @@ The review recommends that immersive technologies like VR and AR be used as supp
 - [Use immersive VR training sessions to develop sport-specific motor skills in novices](immersive-vr-sessions-for-novice-sport-skills.md)
 - [Use VR simulation alongside, not instead of, traditional video in teacher education](use-vr-alongside-video-teacher-education.md)
 - [Incorporate digital games as a supplement in clinical education and workplace-based training](supplement-clinical-education-with-digital-games.md)
+- [Teach vocational engineering drawing through learning management plans that combine design thinking with VR technology](design-thinking-vr-learning-management-strategy.md)
+- [Integrate VR and video-based materials into hybrid, self-directed medical procedural training rather than as stand-alone replacements](hybrid-vr-video-procedural-training-strategy.md)
 
 ## Examples
 -

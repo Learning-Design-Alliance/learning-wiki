@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Rana Y. Khalil 2023: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` There was no statistically significant difference between the STEM-based and non-STEM-based groups on the elaboration metric. [→ Rana Y. Khalil 2023](#rana-y-khalil-2023)

@@ -50,7 +50,8 @@ The article recommends video training as an alternative to face-to-face instruct
 - [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out See (show expert performance): Demonstration
 
 ## Related Strategies
-- 
+
+- [Use well-designed visual-text materials as a practical alternative to video when equivalent instructional content is needed](visual-text-alternative-to-video-strategy.md)
 
 ## Examples
 -

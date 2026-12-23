@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Hwang 2025: the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` The PL group’s mean responses on both target constructs increased significantly from pre- to post-intervention. [→ Hwang 2025](#hwang-2025)
@@ -69,5 +70,5 @@ Paired t-tests within the DL group (47 students creating content without GenAI) 
 
 ## Related Claims
 - [No significant effect of condition on university students’ creative curiosity in the GenAI versus conventional-tools comparison](no-condition-effect-creative-curiosity-genai.md) — related
-- [Collaborating with generative AI in a digital content contest enhanced university students’ creative problem-solving more than creating content with conventional digital tools](genai-collaboration-enhances-creative-problem-solving.md) — related
+- [University students who collaborated with generative AI in a digital content contest reported stronger creative problem-solving than those who created content with conventional digital tools](genai-collaboration-enhances-creative-problem-solving.md) — related
 - [Both instructional groups improved significantly from pre-test to post-test, with larger gains in the generative AI-supported group](genai-geometry-within-group-gains.md) — related

@@ -50,3 +50,4 @@ Numerical evaluation of three clustering methods (K-Means, HDBSCAN, hybrid) on t
 - [In a restrictive mastery-based online learning system, a purely theory-based distance metric produced better module-level trace clusters than data-driven and hybrid metrics](theory-based-distance-metric-outperforms-data-driven-clustering.md) — related
 - [K-Means++ clustering of self-reported behavioral proxies yields six distinct, stable learner profiles (k = 6, Silhouette = 0.62)](six-behavioral-learner-profiles-kmeans-plus.md) — related
 - [k-means and k-medoids clustering merged conceptually distinct mechanistic reasoning types, making them less effective than HDBSCAN for this data](kmeans-kmedoids-merged-distinct-reasoning-types.md) — related
+- [Exploratory HDBSCAN clustering suggests integrated cross-domain familiarity, including conceptual PBF knowledge, characterizes the highest pre-learning performers](hdbscan-familiarity-profiles-prelearning.md) — related

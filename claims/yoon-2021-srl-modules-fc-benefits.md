@@ -74,3 +74,5 @@ Review's account of Yoon et al.'s (2021) study facilitating SRL in a three-week 
 - [An SRL-enhanced LMS raised college students' overall self-reported SRL compared with a conventional LMS in a blended mathematics course](srl-lms-raises-self-reported-srl.md) — related
 - [A little-and-often assessment approach enhances learner engagement and achievement in flipped classrooms](little-and-often-assessment-enhances-engagement-achievement.md) — related
 - [Feedback-enhanced reflective journaling produced higher post-test self-regulation than reflective journaling alone among Taekwondo athletes](feedback-enhanced-journaling-self-regulation-taekwondo.md) — a narrower finding that bears on this claim
+- [Students in the CCM-FC group report significantly higher overall self-regulated learning strategy use than the conventional flipped classroom group](ccm-fc-higher-overall-srls.md) — related
+- [The integrated intervention raised preservice teachers' professional identity and teaching reflection ability compared with conventional training](integrated-training-professional-identity-reflection.md) — related

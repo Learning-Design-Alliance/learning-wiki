@@ -66,3 +66,4 @@ Mann-Whitney U comparison of quiz-score gains between participants without versu
 - [Level of education and prior knowledge significantly influence anatomy post-test results, with training-completed participants outperforming those still in training](prior-knowledge-and-training-level-influence-post-test.md) — related
 - [The largest hands-on self-efficacy gain was performing hip ultrasound on a neonate, while making a final diagnosis showed the least](largest-se-gain-hip-ultrasound-neonate.md) — related
 - [Networking-skills workshop quiz gains were significantly higher for pre-clinical than clinical students and for students with prior research experience](rw5-networking-quiz-gains-moderators.md) — related
+- [Participants without prior neurology rotations showed exploratory, greater OSCE improvements than those with rotations, despite lower baseline scores](novice-learners-greater-osce-gains-exploratory.md) — a narrower finding that bears on this claim

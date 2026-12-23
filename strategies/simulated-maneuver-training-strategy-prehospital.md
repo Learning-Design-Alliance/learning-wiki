@@ -51,6 +51,7 @@ The article's own recommendation for practice: crisis management training for em
 
 - Theory Plus Simulation Maneuver Pattern
 - [Simulation-based training curriculum for high-risk, low-frequency prehospital emergencies](simulation-training-high-risk-low-frequency-events.md)
+- [Use participatory standardized-patient simulation rather than lecture-only or table-top formats for infection control and epidemiological investigation training](participatory-simulation-over-lecture-for-bei-training.md)
 
 ## Examples
 -

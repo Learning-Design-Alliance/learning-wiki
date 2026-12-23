@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Dike IC 2021: the intervention came bundled with another change (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i3` The treatment group showed a significant mean increase on the Perceived Risk of HIV Scale at Time 2 relative to controls, with ηp2 = 0.951. [→ Dike IC 2021](#dike-ic-2021)

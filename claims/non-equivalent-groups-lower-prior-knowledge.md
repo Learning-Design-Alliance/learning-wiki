@@ -67,3 +67,4 @@ Mann-Whitney comparisons of self-reported hard-working level and class attendanc
 ## Related Claims
 - [For biochemistry students with relatively higher topic-specific prior knowledge, instruction-first (I-PS) outperformed problem-solving-first (PS-I) on a near-transfer test](i-ps-beats-ps-i-near-transfer-higher-prior-knowledge.md) — related
 - [For introductory biology students with low topic-specific prior knowledge, problem-solving-first (PS-I) outperformed instruction-first (I-PS) on a near-transfer test](ps-i-beats-i-ps-near-transfer-low-prior-knowledge.md) — related
+- [Classes 11B and 11V were selected as experimental and control groups because their pretest means differed by only 0.4 percentage points](pretest-baseline-equivalence-0-4-percentage-points.md) — related

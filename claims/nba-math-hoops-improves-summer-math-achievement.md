@@ -73,3 +73,4 @@ Exploratory subscore analyses from the same RCT found the largest contributors w
 - [ASSISTments use in seventh grade produces a statistically significant long-term math achievement effect of 0.10 SD one year after implementation ends](assistments-long-term-eog-effect-0-10.md) — related
 - Education Corps high-dosage literacy tutoring raises end-of-year DIBELS Composite scores more than business-as-usual supports for below-benchmark K-3 students — related
 - [A teacher-coaching CAL program produces significant intent-to-treat gains in elementary and middle school math performance of 0.12-0.22 standard deviations](cal-teacher-coaching-itt-math-gains-012-022-sd.md) — related
+- [In a classic randomized controlled trial in District A, assignment to the RAMPUP summer mathematics program was not a statistically significant predictor of math achievement, with an adjusted Hedges' g of 0.19 favoring the intervention](rampup-district-a-nonsignificant-g019.md) — related

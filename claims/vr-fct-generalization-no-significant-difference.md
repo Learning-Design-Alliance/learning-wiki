@@ -47,3 +47,5 @@ Mixed-design ANOVA follow-up on generalization OMPs (untaught refusal/complaint 
 ## Related Claims
 - [Teacher candidates trained with lecture, modeling, and VR practice complete more correct FCT steps at post-test and maintenance than lecture-and-modeling controls](vr-fct-training-outperforms-lecture-modeling.md) — related
 - [Control group teacher candidates show a large within-subjects improvement in FCT steps after delayed access to the VR simulation](delayed-vr-access-large-within-subject-gain.md) — related
+- [Chatbot- and VR-trained groups did not differ significantly on the VR-based observed mastery probe at posttest](no-group-difference-on-omp.md) — related
+- [Self-perceived knowledge, confidence, and usefulness of FCT improved over time in both training groups, with no group differences](skil-self-report-time-effect-no-group-difference.md) — related

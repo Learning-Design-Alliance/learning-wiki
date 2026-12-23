@@ -49,6 +49,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (4 entries) · causal `r1` · `q2` · `i0`–`i3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Corrégé J-B and Michinov N 2021: groups were assigned but students were analysed as independent · Corrégé J-B and Michinov N 2021 (2): groups were assigned but students were analysed as independent · Corrégé J-B and Michinov N 2021 (3): groups were assigned but students were analysed as independent · Corrégé J-B and Michinov N 2021 (4): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i3` A significant group size × gender interaction qualified the effects on learning gain. [→ Corrégé J-B and Michinov N 2021](#correge-j-b-and-michinov-n-2021)

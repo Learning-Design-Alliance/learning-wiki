@@ -55,3 +55,4 @@ Wilcoxon signed-rank tests on paired, non-normally distributed SE scores from 94
 - [After simulation-based training, students report high satisfaction and self-confidence with no difference between genders](high-satisfaction-self-confidence-after-sbt.md) — related
 - [Research staff self-rated recruitment communication skills improve significantly after the GOSCE](gosce-significant-self-rated-skill-improvement.md) — related
 - [Self-efficacy increased significantly from pre-test to post-test within the CoP plus LS group](cop-ls-se-increase-pre-post.md) — related
+- [Self-confidence questionnaire totals were higher after high-fidelity simulation than before it among 177 complete pairs](post-simulation-confidence-endorsement-increase-nursing-simulation.md) — related

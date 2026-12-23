@@ -49,3 +49,4 @@ Median-split Grit moderation analysis (14 low-Grit intervention, 12 high-Grit in
 - [The growth mindset intervention reduced academic amotivation at 3 weeks post-test, but the reduction disappeared by the end of the semester](mindset-intervention-reduced-amotivation-short-term.md) — related
 - [An expanded 50-minute intervention raised fourth-quarter GPA for sixth graders, driven by lower-achievers](expanded-intervention-raises-fourth-quarter-gpa-study4.md) — related
 - [The growth mindset intervention increased personality mindset beliefs at 3 weeks post-test, an effect that disappeared by the second follow-up](mindset-intervention-increased-personality-mindset-short-term.md) — related
+- [Amotivation decreased over time in both groups with no significant Time × Group interaction, so the reduction was not attributable to the intervention](amotivation-decrease-not-intervention-specific.md) — related

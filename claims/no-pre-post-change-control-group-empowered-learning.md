@@ -45,5 +45,5 @@ Pre-post t-test within the 50-student control group, taught the same English les
 
 
 ## Related Claims
-- [Differentiated instruction significantly increased overall empowered learning scores from pre-test to post-test in the experimental group](di-boosts-empowered-learning-experimental-group.md) — related
+- [Students' self-reported empowered learning scores rose significantly from pre-test to post-test in the group given differentiated instruction](di-boosts-empowered-learning-experimental-group.md) — related
 - [Post-test empowered learning scores were significantly higher in the differentiated instruction group than in the control group](di-post-test-empowered-learning-exceeds-control.md) — related

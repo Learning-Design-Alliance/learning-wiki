@@ -52,3 +52,4 @@ Focus group thematic analysis; participants valued evaluating their own and peer
 - [Undergraduate dental students perceive that PBL strengthens communication and presentation skills needed for clinical practice](pbl-strengthens-communication-presentation-skills.md) — related
 - [Students perceive that grading peers and reading peer feedback improved their own PBL performance](peera-perceived-performance-benefit.md) — related
 - [PBL is reported to foster self-regulated learning and metacognitive capability, including ownership and monitoring of learning](pbl-fosters-self-regulated-learning-metacognition-pharmacy.md) — related
+- [Students describe reflection, self-monitoring, and learning artifacts as supporting understanding, responsibility, and perceived agency](interviews-reflective-processes-agency.md) — related

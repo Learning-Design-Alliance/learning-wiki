@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · A Kaps and F Stallmach 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` For the analysis of rotational motion topic there was no evidence for a significant increase of higher learning achievement for the intervention group compared to the control group; the effect size was small (d = 0.20, p = 0.37). [→ A Kaps and F Stallmach 2022](#a-kaps-and-f-stallmach-2022)

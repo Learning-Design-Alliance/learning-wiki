@@ -75,3 +75,4 @@ Confirmatory RQ2 subgroup analyses of the MCIS RCT: students divided into four G
 - [The negative Cognitive Tutor effect did not vary significantly by school discipline environment, school mathematics proficiency, students' prior achievement, or teachers' accumulating experience with the curriculum](cognitive-tutor-effect-no-significant-moderators.md) — related
 - [PARLO's achievement benefit did not statistically differ by course enrollment, pretest score, baseline expectancy, race, or gender.](parlo-no-achievement-covariate-interactions.md) — related
 - [There seems to be no need to differentiate between female and male students in TSR research and interventions](tsr-outcome-links-similar-female-male-students.md) — related
+- [The two GenAI conditions did not differ significantly in interaction volume, with all usage-metric effect sizes small](genai-usage-metrics-no-significant-difference.md) — related

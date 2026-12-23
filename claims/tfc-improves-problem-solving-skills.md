@@ -1,7 +1,7 @@
 ---
 type: claim
-title: TFC improved problem-solving skills on the PSI, with the improvement not extending to the Negative Problem Orientation subscale
-description: TFC improved problem-solving skills on the PSI, with the improvement not extending to the Negative Problem Orientation subscale
+title: "Students in the TFC group reported better problem-solving on the PSI than controls, except on the Negative Problem Orientation subscale"
+description: "Students in the TFC group reported better problem-solving on the PSI than controls, except on the Negative Problem Orientation subscale"
 id: tfc-improves-problem-solving-skills
 status: review
 generated:
@@ -20,14 +20,15 @@ sources:
     rigour: 2
 ---
 
-# TFC improved problem-solving skills on the PSI, with the improvement not extending to the Negative Problem Orientation subscale
+# Students in the TFC group reported better problem-solving on the PSI than controls, except on the Negative Problem Orientation subscale
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Ke et al. 2023: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-13)
 
 ## Subclaims
-`q3 i?` Post-test PSI scores differed significantly between groups in total and most domains (p < 0.05), excluding NPO of PSI. [→ Ke et al. 2023](#ke-et-al-2023)
+`q3 i?` Post-test PSI scores differed significantly between groups in total and most domains (p < 0.05), excluding NPO of PSI (self-reported). [→ Ke et al. 2023](#ke-et-al-2023)
 
 ## Evidence
 
@@ -53,3 +54,4 @@ PSI (25 items, five dimensions) administered pre and post in the same quasi-expe
 - [Within the GEMS group, problem solving scores improved significantly from pre-test to post-test on both subscales and the total](gems-within-group-problem-solving-gains.md) — related
 - [Productive failure plus debriefing training shifts problem-solving style toward rational-positive and away from negative-avoidant approaches](productive-failure-debriefing-problem-solving-styles.md) — related
 - [Repeated-measures ANOVA showed statistically significant change over time in the SDLRS and PSI subscales across the study periods (p < 0.001)](repeated-measures-anova-sdlrs-psi-significant.md) — related
+- [Self-rated PSI subdomains changed significantly across four assessment points in one group with no comparison group, with the largest change in problem-solving confidence](psi-subdomain-changes-confidence-control.md) — related

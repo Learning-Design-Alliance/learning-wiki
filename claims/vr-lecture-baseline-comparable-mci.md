@@ -50,3 +50,4 @@ Null result from the OSCE results section of the RCT: pre-training scores were s
 - [Flipped classroom residents achieve higher post-training theoretical test scores, with equivalent pre-training baseline scores](fc-higher-post-training-theoretical-scores.md) — related
 - [Learning gain from pre- to post-test is significantly greater for VR-trained trainees than for lecture-trained trainees in mass casualty management](vr-training-greater-learning-gain-mci.md) — related
 - [Medical trainees receiving two-hour VR-based mass casualty training score higher on a post-training written knowledge test than lecture-trained peers](vr-training-higher-post-test-knowledge-mci.md) — related
+- [Metaverse-based training produced significantly higher OSCE clinical competency scores than traditional training across emergency skill stations](metaverse-training-higher-osce-scores-than-traditional.md) — related

@@ -52,3 +52,4 @@ Expert quality-rating study (§5.1): two blind college-level English instructors
 - [LLMs and instructors agree broadly on where feedback belongs but diverge on exact sentence spans, with span overlap strongly goal-dependent and LLMs highlighting more of each essay](llm-instructor-span-overlap-goal-dependent.md) — related
 - [Children's plan quality improves substantially after receiving LLM-generated adaptive feedback](plan-quality-improves-after-llm-adaptive-feedback.md) — related
 - [Expert raters rate TeachingCoach higher than a GPT-4o baseline on clarity, tone, reflection, and acknowledgment of user input](teachingcoach-outperforms-gpt4o-expert-ratings.md) — related
+- [Students rated LLM-generated explanations more favorably than instructors across all evaluation dimensions](students-rate-llm-explanations-favorably-instructors-cautious.md) — related

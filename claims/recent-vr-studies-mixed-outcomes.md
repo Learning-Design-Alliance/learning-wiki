@@ -67,3 +67,4 @@ The representative empathy-learning topic document compared 360-video VR with 2D
 - [Skill retention after simulation is rarely measured; at 2-month follow-up only the VR group maintained significant ISVS improvement](simulation-skill-retention-two-month-follow-up.md) — related
 - [VR training improved mental health knowledge in two non-randomized studies but showed no statistically significant effect on diagnostic recognition in a cohort study](vr-training-knowledge-nonrandomized-mixed.md) — related
 - [VR instruction improves nursing students' theoretical knowledge more than traditional teaching methods (SMD = 0.97)](vr-improves-nursing-theoretical-knowledge.md) — related
+- [VR-360 education did not produce greater RT knowledge gains than conventional nurse-led education when guideline-based structured education was already provided](vr360-education-no-knowledge-advantage-radiation-therapy.md) — a narrower finding that bears on this claim

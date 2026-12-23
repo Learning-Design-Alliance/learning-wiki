@@ -71,3 +71,4 @@ Same correlational analysis for the 13 instructors: Table 3 reports r = 0.461 [C
 - [Instructors' post-session self-reported joy correlated positively with class-average instructor–student joy mimicry, but students' self-reported joy did not](instructor-joy-correlated-with-mimicry-quantity.md) — related
 - [Instructor-led facial joy mimicry predominated: 58% of dyads were instructor-led and the critical lag window's midpoint was around +500 msec after the instructor's expression](instructor-led-joy-mimicry-predominance.md) — related
 - [Instructor–student joy mimicry was predominantly dyad-specific: only 16.4% of variance in the mimicry index was attributable to instructors](joy-mimicry-predominantly-dyad-specific.md)
+- [Joy was the most dominant facially expressed emotion during VR-based learning, exceeding all six other measured emotions](joy-dominant-emotion-vr-learning.md) — related

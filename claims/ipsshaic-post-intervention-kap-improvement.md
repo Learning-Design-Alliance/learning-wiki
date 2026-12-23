@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i0` negligible
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · T. Saraswathy 2021: the intervention came bundled with another change (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` Before the intervention, the experimental and control groups did not differ significantly in mean KAP scores (p > 0.05); equivalence was not tested. [→ T. Saraswathy 2021](#t-saraswathy-2021)

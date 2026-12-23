@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Altindağ Kumaş Ö 2024: the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` At the three-week follow-up, the experimental group scored higher than the control group on all criteria in both the post-test and follow-up tests. [→ Altindağ Kumaş Ö 2024](#altindag-kumas-o-2024)
@@ -79,3 +80,6 @@ Same follow-up analysis of checklist and TEMA-3 effect sizes. The author notes t
 - [The intervention produced a statistically significant but small increase in overall disability awareness (r = .19)](awareness-intervention-small-overall-gain.md) — related
 - [In the experimental group, control-skill scores kept rising slightly after the intervention ended, while in the control group they slightly declined, with neither change statistically significant](constraints-gains-maintained-control-declined-dcd.md) — related
 - [The experimental group's spelling scores showed no statistically significant change from post-test to the two-month follow-up](spelling-gains-maintained-followup.md) — related
+- [Declarative knowledge of pre- and post-earthquake actions rose from 0–10% at pretest to 100% at posttest and was maintained at 100% at all follow-ups, reported descriptively](declarative-knowledge-gain-earthquake-actions-descriptive.md) — a narrower finding that bears on this claim
+- [The intervention produced a large increase in digital literacy itself, confirming successful manipulation](digital-literacy-training-manipulation-check.md) — related
+- [Self-rated self-achievement scores did not differ significantly between post-test and two-week follow-up in the experimental group](self-achievement-sustained-two-week-follow-up.md) — related

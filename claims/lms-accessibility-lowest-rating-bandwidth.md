@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Moattari M 2014: no comparison group (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q1 i?` Nurses found the diabetes LMS difficult to access, which the authors attribute to large video files and low-speed internet service. [→ Moattari M 2014](#moattari-m-2014)

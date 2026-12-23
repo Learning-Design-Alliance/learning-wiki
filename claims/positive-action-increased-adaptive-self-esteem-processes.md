@@ -49,3 +49,4 @@ Growth-curve analysis of the cluster-randomized trial found a significant Time �
 - [The Positive Action program produced more favorable change over time in school self-esteem among low-income urban youth](positive-action-improved-school-self-esteem-trajectories.md) — related
 - [Effects of the Positive Action program on maladaptive self-esteem processes showed a complex pattern with only a small endpoint difference](positive-action-maladaptive-self-esteem-complex-pattern.md) — related
 - [The Positive Action program showed no significant effects on global, family, appearance, or sports self-esteem](positive-action-no-effect-global-family-appearance-sports-self-esteem.md) — related
+- [Clever Kids attendance improves academic and social self-esteem in children with dyslexia, maintained at follow-up; global and behavioural self-esteem interactions were non-significant](clever-kids-improves-academic-social-self-esteem.md) — related

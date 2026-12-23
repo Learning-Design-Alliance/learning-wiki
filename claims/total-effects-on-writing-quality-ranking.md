@@ -58,3 +58,4 @@ Table 3 of the SEM study with 193 Grade 1 children displays direct, indirect, an
 - [Writing fluency completely mediates the relations of Grade 1 spelling and handwriting fluency to Grade 2 writing quality](fluency-completely-mediattranscription-writing-quality.md) — related
 - [Grade 1 vocabulary is directly related to Grade 2 writing quality over and above writing fluency](vocabulary-direct-writing-quality-over-fluency.md) — related
 - [Kindergarten working memory is indirectly related to Grade 2 writing fluency and quality via Grade 1 spelling, while attentional control shows no direct or indirect relation](working-memory-indirect-via-spelling-attentional-control-null.md) — related
+- [The Sentences curriculum showed no effects on handwriting fluency or discourse-level composing outcomes](sentences-no-effects-handwriting-composing.md) — related

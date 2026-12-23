@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Jaramillo A 2022: no comparison group (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i3` Frequency of app use showed a positive, medium correlation with academic performance (r = 0.38, p < 0.01, n = 50). [→ Jaramillo A 2022](#jaramillo-a-2022)

@@ -34,6 +34,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
 > **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Design limits** · Silva 2023: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Silva 2023 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Group Investigation increased significantly in evaluation, synthesis and creativity (fluency, flexibility and originality), and Jigsaw increased significantly in explanation and creativity (flexibility). [→ Silva 2023](#silva-2023)

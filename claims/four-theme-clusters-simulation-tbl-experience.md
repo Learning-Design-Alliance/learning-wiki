@@ -57,3 +57,4 @@ Qualitative arm: semi-structured interviews with 11 participants (mean duration 
 - [Attendance in clinical simulations is associated with improved self-confidence in communicating with patients and team members](simulation-confidence-communication.md) — related
 - [Majority of SPOC&TBL students reported the model improved motivation, self-directed learning, teamwork, communication and clinical thinking](spoc-tbl-students-report-eight-ability-gains.md) — related
 - [Qualitative analysis of student interviews revealed 12 subcategories across specialized skill, scientific research ability, and comprehensive qualities](qualitative-student-outcomes-three-domains.md) — related
+- [SPOC+TBL students perceive larger gains in teamwork, communication, creativity, critical thinking and clinical practice skills](spoc-tbl-perceived-skill-improvements.md) — related

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2000 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Mayer and Chandler 2000: the intervention came bundled with another change (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q3 i?` College students who controlled pacing across two part presentations (PP) produced significantly more transfer solutions than those who received two whole presentations (WW). [→ Mayer and Chandler 2000](#mayer-and-chandler-2000)

@@ -52,6 +52,7 @@ The article recommends creating economical collaborative learning spaces by mimi
 - [Collaborative Learning Space Design](collaborative_learning_space_design.md)
 - [Pair Active Learning Classroom implementation with organisational and pedagogical strategies for using flexible space, and structured active breaks](alc-pair-with-pedagogical-strategies.md)
 - [Multipurpose Spaces](multipurpose_spaces.md)
+- [Reorganise existing curricular spaces such as physical education as relational learning environments structured around paired interaction](reorganise-curricular-spaces-as-relational-environments.md)
 
 ## Examples
 -

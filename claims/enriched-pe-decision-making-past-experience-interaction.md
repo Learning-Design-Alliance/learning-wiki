@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Condello Giancarlo 2021: the intervention came bundled with another change (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q3 i?` A three-way Past Experience × Actual Group × Time interaction on decision making showed children without past enrichment gained only if they participated in the actual enriched PE program. [→ Condello Giancarlo 2021](#condello-giancarlo-2021)

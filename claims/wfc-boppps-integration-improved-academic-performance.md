@@ -42,6 +42,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1`–`r2` · `q2` · `i1` small
 > **Currency** · newest study 2024 · checked against its sources 2026-12-11 (automated, 3 of 3 entries) · not reviewed by a person
+> **Design limits** · Li Siqiang 2024: groups were assigned but students were analysed as independent · Li Siqiang 2024 (2): groups were assigned but students were analysed as independent · Li Siqiang 2024 (3): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` The experimental cohort scored significantly higher than the control cohort on regular assessments, course experiments, and the final examination (P < 0.001). [→ Li Siqiang 2024](#li-siqiang-2024)

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Valenzuela-Pascual F 2022: no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` About 65% of students reported that the methodology increased their motivation, and 95% considered the subject useful for their future profession. [→ Valenzuela-Pascual F 2022](#valenzuela-pascual-f-2022)

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A-5E-STEM teaching produced greater higher-order thinking skills than 5E-STEM and conventional didactic methods across collaboration tendency, critical thinking awareness, and problem-solving tendency
-description: A-5E-STEM teaching produced greater higher-order thinking skills than 5E-STEM and conventional didactic methods across collaboration tendency, critical thinking awareness, and problem-solving tendency
+title: "Students taught with A-5E-STEM rated their higher-order thinking (collaboration tendency, critical thinking awareness, problem-solving tendency) higher than students taught with 5E-STEM or conventional didactic methods"
+description: "Students taught with A-5E-STEM rated their higher-order thinking (collaboration tendency, critical thinking awareness, problem-solving tendency) higher than students taught with 5E-STEM or conventional didactic methods"
 id: a5e-stem-greater-higher-order-thinking-skills
 status: review
 generated:
@@ -28,15 +28,16 @@ sources:
     rigour: 1
 ---
 
-# A-5E-STEM teaching produced greater higher-order thinking skills than 5E-STEM and conventional didactic methods across collaboration tendency, critical thinking awareness, and problem-solving tendency
+# Students taught with A-5E-STEM rated their higher-order thinking (collaboration tendency, critical thinking awareness, problem-solving tendency) higher than students taught with 5E-STEM or conventional didactic methods
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Vu Thi Ha 2023: groups were assigned but students were analysed as independent · Vu Thi Ha 2023 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
-`q2 i?` All three higher-order thinking sub-scale means differed across the three groups, ordered A-5E-STEM > 5E-STEM > conventional didactic. [→ Vu Thi Ha 2023](#vu-thi-ha-2023)
-`q2 i?` A-5E-STEM exceeded 5E-STEM on all three sub-scales with mean differences of 3.350, 3.250, and 3.425. [→ Vu Thi Ha 2023 (2)](#vu-thi-ha-2023-2)
+`q2 i?` All three higher-order thinking sub-scale means differed across the three groups, ordered A-5E-STEM > 5E-STEM > conventional didactic (self-reported). [→ Vu Thi Ha 2023](#vu-thi-ha-2023)
+`q2 i?` A-5E-STEM exceeded 5E-STEM on all three sub-scales with mean differences of 3.350, 3.250, and 3.425 (self-reported). [→ Vu Thi Ha 2023 (2)](#vu-thi-ha-2023-2)
 
 ## Evidence
 

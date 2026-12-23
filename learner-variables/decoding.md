@@ -13,7 +13,7 @@ generated:
 # Decoding
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 216 claims (138 show a difference, 39 mixed, 39 no difference) · 146 studies (67 causal, 32 associational, 26 quant-synthesis, 15 review, 4 design, 2 theoretical), `q1`–`q4` · 56 of 146 report an effect size · 207 claims rest on one study
+> **Evidence** · 222 claims (143 show a difference, 40 mixed, 39 no difference) · 148 studies (69 causal, 32 associational, 26 quant-synthesis, 15 review, 4 design, 2 theoretical), `q1`–`q4` · 57 of 148 report an effect size · 213 claims rest on one study
 
 ## Description
 Decoding is using knowledge of letters and their sounds to work out how an unfamiliar written word is pronounced, and so what it is. This page also covers the related word-level skills the LVN describes separately: sight recognition (knowing a word immediately, without sounding it out, which is necessary for common words that do not follow regular spelling patterns, such as *said* or *could*), orthographic processing (recognising, storing and retrieving the written form of words from memory), and, for adults, the foundational reading skills of phonics and decoding as a whole. Typical measures are reading pseudowords scored by phonics rules, timed word recognition, spelling tasks and lists of high-frequency words.
@@ -270,6 +270,12 @@ It builds on [phonological awareness](phonological-awareness.md) and [alphabet k
 - [Treatment-versus-control effect sizes at posttest were .77 for phonemic decoding, .53 for word identification, and .40 for passage comprehension, declining by follow-up](../claims/effect-sizes-treatment-control.md) [+M] — measured as an outcome of the instruction studied
 - [Fluency outcomes showed no significant treatment effects, and apparent effect sizes for sight word efficiency and passage fluency were confounded by pretest group differences](../claims/fluency-outcomes-no-treatment-effects.md) [-W] — measured as an outcome of the instruction studied
 - [Treatment effects on decoding, spelling, and fluency measures were positive but not statistically significant relative to comparison](../claims/tier3-decoding-fluency-effects-not-significant.md) [-M] — measured as an outcome of the instruction studied
+- [Amount of attendance at teacher-led phonics instruction predicted intervention groups' paper-based letter sound knowledge gains](../claims/attendance-predicts-letter-sound-gains.md) [+M] — measured as an outcome of the instruction studied
+- [Combined phonological-awareness and executive-function instruction improves word and pseudoword reading and decoding automatization in beginning readers](../claims/combined-ef-phonological-training-raises-word-pseudoword-reading.md) [+M] — measured as an outcome of the instruction studied
+- [In the Phonics+GL group, in-game progress predicted out-of-game gains in phonological awareness and word reading, but in-game duration did not](../claims/in-game-progress-predicts-transfer.md) [~M] — measured as an outcome of the instruction studied
+- [In-game progress mediated the effects of attendance at teacher-led phonics instruction and pre-test emergent literacy and word reading skills on post-intervention outcomes](../claims/in-game-progress-mediation-learning-transfer.md) [+M] — learners who differ on it differ in outcomes
+- [Phonics only and Phonics+GL groups improved more than a business-as-usual control group on phonological awareness and reading measures over five months](../claims/phonics-intervention-groups-outgain-control-grade1-esl.md) [+M] — measured as an outcome of the instruction studied
+- [The Phonics+GL group improved more than the Phonics only group on paper-based letter sound knowledge and on all in-game measures](../claims/gl-rime-added-value-letter-sound-knowledge.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Woodcock Reading Mastery Test, Revised: Word Attack subtest** (Woodcock, 1998): reading pseudowords, scored by regular phonics rules.

@@ -41,6 +41,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Yustina 2022: groups were assigned but students were analysed as independent · Yustina 2022 (2): groups were assigned but students were analysed as independent · Yustina 2022 (3): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` The experimental class elaboration n-gain (0,42, effective) exceeded the control class elaboration n-gain (0,25, less effective). [→ Yustina 2022](#yustina-2022)

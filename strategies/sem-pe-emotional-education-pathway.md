@@ -42,7 +42,7 @@ The article recommends SEM-based physical education programs as "viable and adeq
 
 ## Claims
 
-- [An SEM-based physical education program (MooN) improves interpersonal competence in preadolescents more than a TM-DI active control (d = 0.63)](../claims/sem-moon-interpersonal-competence-gain.md) [+W]
+- [Preadolescents in an SEM-based physical education program (MooN) reported larger gains in interpersonal competence than those in a TM-DI active control (d = 0.63)](../claims/sem-moon-interpersonal-competence-gain.md) [+W]
 - [An SEM-based physical education program (MooN) improves intrapersonal competence in preadolescents more than a TM-DI active control (d = 0.44)](../claims/sem-moon-intrapersonal-competence-gain.md) [+W]
 - [Post-test self-demand perfectionist efforts differed significantly between SEM-based MooN and TM-DI groups (d = 0.39), though the authors state Hypothesis 3 was not confirmed](../claims/sem-moon-self-demand-perfectionist-efforts-difference.md) [~W]
 

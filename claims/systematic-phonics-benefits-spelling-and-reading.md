@@ -57,3 +57,4 @@ The review attributes this finding to the National Reading Panel meta-analysis b
 - [There is little or no support for the claim that systematic phonics is effective by itself or within a richer literacy curriculum](little-no-evidence-systematic-phonics-effective.md) — reports the opposite
 - [The National Reading Panel provided no evidence that phonics helps the majority of struggling readers above grade 1](nrp-no-evidence-struggling-readers-above-grade-1.md) — related
 - [Reading interventions improve word spelling (g = 0.93) more than word reading (g = 0.63)](spelling-gains-exceed-reading-gains.md) — a narrower finding that bears on this claim
+- [The Sentences curriculum produced a small positive effect on first-grade irregular word spelling](sentences-irregular-word-spelling-effect.md) — a narrower finding that bears on this claim

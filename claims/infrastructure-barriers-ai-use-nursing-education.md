@@ -88,3 +88,4 @@ Interview finding from the concerns subcategory; participants noted that "connec
 - [Hardware and software problems including small screens and system crashes hinder mLearning](hardware-software-problems-hinder-mlearning.md) — related
 - [Students report lack of community, technical problems, and difficulty understanding instructional goals as major barriers to online learning](student-perceived-barriers-online-learning.md) — related
 - [Students and teachers using online platforms encounter challenges including unstable internet connections and the need to self-organise the learning process](online-learning-challenges-connectivity-self-organisation.md) — related
+- [Students' challenges with dynamic visualization (limited ICT skills, device access, technical problems) were largely transitional and diminished with practice](dynamic-visualization-challenges-transitional-with-practice.md) — related

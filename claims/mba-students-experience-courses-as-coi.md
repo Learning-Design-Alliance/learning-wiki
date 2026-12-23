@@ -55,3 +55,4 @@ Descriptive analysis of the validated 34-item CoI Survey completed by 21 MBA stu
 - [Peer monitoring among MBA learners goes beyond CoI social presence by involving professionally relevant evaluation of peers' contributions](peer-monitoring-exceeds-social-presence.md) — related
 - International online MBA students perceived cultural differences in collaboration but reported they did not negatively affect their learning — related
 - [Across all eight cases, the Integration dimension achieved the highest grand mean (4.61) while the Interest dimension received the lowest rating (4.15) with the smallest standard deviation.](pbl-bridge-integration-highest-interest-lowest-case-dimension.md) — related
+- [Students report high perceptions of the online program's instructional design, with teaching presence highest (mean 4.31) and social presence lowest (mean 3.68) on the community of inquiry survey](coi-presence-perceptions-online-ethics-program.md) — reports the opposite

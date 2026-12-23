@@ -44,7 +44,8 @@ The authors recommend matching delivery-mode strengths to access barriers. They 
 - [Virtual delivery modes recognized in 2015 immediately increased National DPP enrollment, with online enrollment peaking in 2018](../claims/national-dpp-virtual-2015-increased-enrollment.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Adapt Clever Kids to increase parent involvement, offer time-efficient delivery modes, and extend to other priority age groups](clever-kids-parent-involvement-and-delivery-adaptations.md)
 
 ## Examples
 -

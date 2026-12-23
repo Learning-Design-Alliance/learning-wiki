@@ -51,3 +51,4 @@ Reliability analysis of blinded dual scoring using a two-way mixed model with ab
 - [Assessment of simulated endoscopy performance shows high inter-rater reliability for success classifications and time measures](high-inter-rater-reliability-endoscopy-assessment.md) — related
 - [Simulation-based assessment scoring shows strong inter-rater reliability (ICC 0.77–0.84) and internal consistency (Cronbach's alpha 0.83) across raters and scenarios](hfscoring-reliability-icc-alpha.md) — related
 - [Inter-assessor agreement on OSCE scores is substantial, with a pooled intraclass correlation coefficient of 0.77](pt-osce-icc-assessors-substantial.md) — related
+- [Inter-rater reliability of physical exam checklist scores was excellent (ICC = 0.965)](pe-checklist-icc-0-965-excellent.md) — related

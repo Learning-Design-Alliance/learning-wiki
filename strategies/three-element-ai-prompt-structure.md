@@ -48,6 +48,7 @@ The intervention standardized the type of information exchanged with the AI with
 
 - [SEL Questioning](sel_questioning.md)
 - [Help Seeking](help-seeking.md)
+- [Include question sequencing in AI literacy instruction, alongside prompt formulation](ai-literacy-question-sequencing-strategy.md)
 
 ## Examples
 -

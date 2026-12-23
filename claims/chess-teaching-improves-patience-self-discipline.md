@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Yuhan Ye 2025: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i3` Children receiving chess instruction scored significantly higher than controls on patience, with a printed effect size of d = 0.80. [→ Yuhan Ye 2025](#yuhan-ye-2025)

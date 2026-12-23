@@ -67,3 +67,4 @@ Bivariate non-parametric comparisons (Mann–Whitney U, Kruskal–Wallis) across
 - [Nurses’ late-life depression knowledge did not differ significantly by demographic or characteristic variables](no-demographic-differences-lld-knowledge.md) — related
 - [The three study groups showed no significant baseline differences in clinical competence or socio-demographic and job characteristics](baseline-equivalence-three-groups.md) — related
 - [No significant differences in media-requirement subscale medians across gender, practice type, internet access or internet usage](no-sociodemographic-differences-media-subscale-medians.md) — related
+- [Knowledge improvement from microlearning showed no significant association with demographic variables in this sample](no-demographic-association-knowledge-gain.md) — related

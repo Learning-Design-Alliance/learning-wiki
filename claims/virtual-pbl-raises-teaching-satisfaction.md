@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Seyedeh Nayereh Falahan 2024: the intervention came bundled with another change · Seyedeh Nayereh Falahan 2024 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Teaching satisfaction differed significantly between the virtual PBL and control groups immediately and one month after the intervention (p < 0.001). [→ Seyedeh Nayereh Falahan 2024](#seyedeh-nayereh-falahan-2024)

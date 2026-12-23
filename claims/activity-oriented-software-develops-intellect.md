@@ -48,3 +48,4 @@ This is the article's authorial argument about microworlds, not a tested result:
 - [Despite restrictions and differences from traditional simulators, Second Life shows itself as a viable and flexible platform for microworlds and simulations](sl-viable-flexible-platform-microworlds.md) — related
 - [The educational value of GAI is contingent on pedagogical integration, not on the technology itself](gai-value-contingent-on-pedagogical-integration.md) — related
 - [The authors interpret the drama method's effects through active, constructivist learning in which learners reconstruct and give new meanings to knowledge](creative-drama-active-reconstruction-interpretation.md) — related
+- [The nine-module TICII-informed methodical system comprises eight types of methodical tasks, project-based activities, pedagogical simulations, and the EduAI platform, targeting seven functional competence criteria](ticii-methodical-system-components.md) — related

@@ -1,0 +1,49 @@
+---
+type: claim
+title: Self-directed GenAI use does not significantly differ from traditional instruction on posttest GenAI literacy
+description: Self-directed GenAI use does not significantly differ from traditional instruction on posttest GenAI literacy
+id: self-directed-genai-no-literacy-gain
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-23
+evidence_strength: moderate
+newest_evidence: 2026
+sources:
+  - id: wang-x-2026
+    title: Wang X 2026
+    q: 3
+    i: "?"
+    kind: causal
+    rigour: 2
+---
+
+# Self-directed GenAI use does not significantly differ from traditional instruction on posttest GenAI literacy
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r2` · `q3`
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q3 i?` The pairwise difference between the self-directed GenAI use group and the traditional instruction group on posttest GenAI literacy was not statistically significant (p = .142); equivalence was not tested. [→ Wang X 2026](#wang-x-2026)
+
+## Evidence
+
+### Wang X 2026
+
+Wang X, Chen C and Li S (2026) Enhancing pre-service teachers' GenAI literacy and teaching self-efficacy through teacher-guided GenAI use: a quasi-experimental study. Front. Educ. 11:1955702. https://doi.org/10.3389/feduc.2026.1955702
+
+`q3 · i?` · `causal · r2`
+
+Post hoc pairwise comparison from the same ANCOVA on 102 pre-service teachers: the literacy mean difference between the "traditional instruction group and the self-directed GenAI use group" was not significant, p = .142.
+
+> "No significant difference was observed between the traditional instruction group and the self-directed GenAI use group, p = .142."
+
+## Discussion
+
+
+## Related Claims
+- [Self-directed GenAI use does not significantly differ from traditional instruction on posttest Teaching Self-efficacy](self-directed-genai-no-efficacy-gain.md) — related
+- [Teacher-guided GenAI use yields higher adjusted posttest GenAI literacy than both self-directed GenAI use and traditional instruction](teacher-guided-genai-higher-literacy.md) — related
+- [Teacher-guided GenAI use yields higher adjusted posttest Teaching Self-efficacy than both comparison groups, with a modest effect](teacher-guided-genai-higher-self-efficacy.md) — related
+- [Unscaffolded GenAI access did not significantly change pre-service teachers' self-regulated learning relative to traditional learning](unscaffolded-genai-no-srl-change.md) — related

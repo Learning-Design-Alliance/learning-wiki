@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Hochberg et al. 2020: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q3 i?` Control-variable ANCOVAs showed no significant effects for self-concept (F(1,48) = 0.03, p = 0.865) or personal assessment of tutor (F(1,49) = 3.27, p = 0.077). [→ Hochberg et al. 2020](#hochberg-et-al-2020)

@@ -54,3 +54,4 @@ Paired comparisons in the quasi-experiment (n = 30, all completed the inventory)
 - [VR-based preoperative education lowers state anxiety in hemodialysis patients before invasive surgical procedures compared with routine training](vr-preoperative-education-lowers-state-anxiety-hemodialysis.md) — related
 - [VR-based preoperative education lowers trait anxiety in hemodialysis patients before invasive surgical procedures compared with routine training](vr-preoperative-education-lowers-trait-anxiety-hemodialysis.md) — related
 - [STAI trait anxiety scores differed between groups at baseline and follow-up, but were stable within both groups](trait-anxiety-stable-within-groups.md) — reports the opposite
+- [The experimental group showed significantly lower post-intervention trait anxiety than controls, the largest observed effect (partial η2 = 0.215)](pst-trait-anxiety-largest-effect.md) — related

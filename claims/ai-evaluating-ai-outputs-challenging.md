@@ -60,3 +60,4 @@ Technical findings across the cohort on using AI to evaluate AI outputs, reporte
 - [Humans are more certain when judging that facilitation is not needed than when judging it is](humans-certain-when-not-facilitating.md) — related
 - Global-judgment criteria of counselor effectiveness lack clarity, making replication fruitless and the research unproductive — related
 - [The automatic bug-description evaluation metric agrees strongly with human evaluators](automatic-bug-description-metric-human-agreement.md) — related
+- [Interviews indicate teacher-guided students developed output-evaluation procedures while self-directed students noticed output problems but lacked revision criteria](guided-evaluative-genai-practices-interviews.md) — related

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Motefakker S 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` After the intervention, the intervention group evaluated with Mini-CEX had significantly higher mean clinical competency scores than the control group evaluated with portfolio (ANCOVA P < 0.001). [→ Motefakker S 2022](#motefakker-s-2022)
@@ -45,7 +46,7 @@ Quasi-experimental single-blind study with control group; students in the interv
 
 
 ## Related Claims
-- [Clinical competency scores increased significantly within both the Mini-CEX and portfolio groups over the course](within-group-competency-increase-both-groups.md) — related
+- [Self-reported clinical competency scores increased significantly within both the Mini-CEX and portfolio groups over the course](within-group-competency-increase-both-groups.md) — related
 - [Clinical competency improved with a greater slope under Mini-CEX evaluation than under portfolio evaluation](mini-cex-steeper-competency-slope-than-portfolio.md) — related
 - [SBAR combined with mini-CEX improves mini-CEX-rated comprehensive clinical ability across all seven core competencies](sbar-minicex-comprehensive-ability-minicex.md) — related
 - [The serious game intervention produced statistically significant post-intervention improvements in all seven Mini-CEX skill domains with large effect sizes (partial η² 0.71–0.90)](serious-game-all-seven-mini-cex-domains.md) — related

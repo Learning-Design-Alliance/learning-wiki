@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Lihong Wang 2025: groups were assigned but students were analysed as independent · Lihong Wang 2025 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i3` The interaction between emotion-regulation ability dimensions and grouping was significant (η2p = 0.186). [→ Lihong Wang 2025](#lihong-wang-2025)

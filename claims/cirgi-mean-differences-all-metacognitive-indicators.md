@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Miarsyah 2021: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` Independent-sample t-tests found mean differences between the CirGI and conventional classes on each metacognitive indicator, with significance smaller than 0.05. [→ Miarsyah 2021](#miarsyah-2021)

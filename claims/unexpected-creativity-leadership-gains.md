@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Two non-targeted competencies, creativity and leadership, increased significantly from pre-test to post-test in one group with no comparison group
-description: Two non-targeted competencies, creativity and leadership, increased significantly from pre-test to post-test in one group with no comparison group
+title: "Two non-targeted competencies, self-reported creativity and leadership, increased significantly from pre-test to post-test in one group with no comparison group"
+description: "Two non-targeted competencies, self-reported creativity and leadership, increased significantly from pre-test to post-test in one group with no comparison group"
 id: unexpected-creativity-leadership-gains
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# Two non-targeted competencies, creativity and leadership, increased significantly from pre-test to post-test in one group with no comparison group
+# Two non-targeted competencies, self-reported creativity and leadership, increased significantly from pre-test to post-test in one group with no comparison group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i2` medium

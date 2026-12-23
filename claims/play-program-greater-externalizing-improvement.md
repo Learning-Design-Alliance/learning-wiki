@@ -49,3 +49,4 @@ Post-test between-group comparison (Mann-Whitney U) of both 20-child classes aft
 - [FSS-PSV significantly decreased externalized problem behaviors of experimental-group children, its basic aim](fss-psv-decreases-externalized-problem-behaviors.md) — related
 - [FSS-PSV reduced total problem behaviors of preschoolers at risk of antisocial behaviors, with a significant group × measurement-time interaction](fss-psv-reduces-problem-behaviors-interaction.md) — related
 - [AC1 reduced externalizing problems in the experimental group, with a small between-group effect (d = 0.24)](ac1-externalizing-problems-reduction.md) — related
+- [Internalizing and externalizing behavioral problems decreased more in children taught by intervention-group preservice teachers than in the control group](integrated-teacher-training-reduced-behavioral-problems.md) — related

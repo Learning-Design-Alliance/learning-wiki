@@ -51,3 +51,4 @@ The review reports a pre–post-test control group design in Jordan with 102 nur
 - [A VR ECMO simulation raised nursing students' learning immersion and satisfaction without improving knowledge, confidence, or clinical reasoning](vr-ecmo-immersion-without-knowledge-gain.md) — reports the opposite
 - [Digital clinical skills teaching produces higher student satisfaction and engagement across multiple modalities, despite mixed efficacy for skills](digital-clinical-skills-teaching-satisfaction-engagement.md) — related
 - [Clinical virtual simulation raises nursing students' satisfaction with the learning experience compared with low-fidelity simulation](cvs-raises-learning-satisfaction.md) — related
+- [Students reported high post-intervention learning satisfaction and self-confidence after the digital escape room](toddmed-high-satisfaction-self-confidence.md) — related

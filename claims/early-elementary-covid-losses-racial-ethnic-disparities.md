@@ -78,3 +78,4 @@ Figure 2 disaggregates MAP Growth percentile rank changes from 2019 to 2022 by r
 - [After controlling for pretest scores, White and Hispanic female students had significantly lower gains than male peers, while Asian, Black, and Pacific Islander female students had gains similar to male peers](intersectional-gain-differences-college-physics.md) — related
 - [Large racial disparities in grade 3 academic outcomes exist within this CPS-involved infant cohort](racial-disparities-cps-cohort-outcomes.md) — related
 - [White-black and white-Hispanic gaps are roughly 1.5 grade levels in third grade, and subgroup growth-rate differences are modest](reardon-2019-racial-gaps-early-large-growth-modest.md) — related
+- [Demographic predictors of post-learning performance differed by modality: race was marginally related in the VR group only, and prior VR experience was unequally distributed by race](demographics-race-vr-experience-equity.md) — related

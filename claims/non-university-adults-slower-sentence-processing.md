@@ -50,3 +50,4 @@ Group main effects in mixed ANOVAs across 60 adults: Text total fixation η²p =
 - [Visual support reduces global sentence reading times and regressions in adult readers](visual-support-reduces-global-sentence-reading-times.md) — related
 - [Lexical simplification benefits non-university adults more than university adults, though it helps both groups](lexical-simplification-benefit-larger-for-non-university-adults.md) — related
 - LLM support reduces mean fixation duration in simulated SAR, consistent with partial offloading of information acquisition — a narrower finding that bears on this claim
+- [High-proficiency Tibetan readers showed larger saccade amplitudes, fewer fixations, and shorter total reading time than low-proficiency readers](tibetan-proficiency-main-effect-eye-movements.md) — related

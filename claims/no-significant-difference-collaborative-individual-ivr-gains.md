@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i0` negligible
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Sedlák M 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q3 i0` Mann–Whitney U tests found no statistically significant difference between groups in learning gain (p = 0.303, ES = 0.115) or speed gain (p = 0.098, ES = 0.185); the hypothesis that collaborative learning is more effective was not confirmed. [→ Sedlák M 2022](#sedlak-m-2022)

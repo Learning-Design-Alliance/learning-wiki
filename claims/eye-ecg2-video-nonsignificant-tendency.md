@@ -53,3 +53,4 @@ In the RCT comparing INT (n=47) against TAU (n=47), Welch t-tests on pre-post di
 - Medical students' ECG interpretation scores rose from pre-test to post-test across all three outcome scores within the participating group after completing the online ECG training session — related
 - The 9-minute EYE-ECG eye-tracking video with CRR commentary produced a small, statistically non-significant additional skill gain compared to training as usual — related
 - [SAFMEDS plus usual teaching produces significantly greater ECG interpretation accuracy than usual teaching alone in final-year medical students](safmeds-improves-ecg-interpretation-accuracy.md) — related
+- [A 30-minute self-learning session with curated FOAMed videos and podcast produces greater short-term gains in high-risk ACS ECG interpretation accuracy than print-based materials among emergency care providers](foamed-greater-gains-acs-ecg-interpretation.md) — related

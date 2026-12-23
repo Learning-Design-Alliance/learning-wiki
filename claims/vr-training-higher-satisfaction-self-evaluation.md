@@ -66,3 +66,5 @@ Primary outcome domains F and G in the within-participants comparison of 20 stud
 - [Medical students who trained with the MPathic-VR virtual human simulation scored significantly higher on an OSCE than control students](mpathic-vr-improves-osce-communication-scores.md) — related
 - [Immersive VR-based teaching significantly improved immediate cognitive learning outcomes for identifying computer hardware components in a single-group study of 12 students](vr-immersive-teaching-improved-hardware-cognition-immediate.md) — related
 - [The VR sample group's scores were significantly higher at post-test than pre-test (mean 5.88 to 9.25), based on a within-group pre-test/post-test comparison](vr-sample-significant-prepost-gain.md) — related
+- [Students rated the immersive VR flight-simulation experience higher than the desktop experience on realism, immersion/usability, satisfaction/value, and overall training quality](vr-flight-sim-favorable-experience.md) — related
+- [Learner satisfaction with VR teaching media on the human body organ system is at a high level](vr-media-high-satisfaction-fifth-grade.md) — related

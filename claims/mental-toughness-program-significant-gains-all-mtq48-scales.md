@@ -41,6 +41,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3` · `i2`–`i3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Eimantas Pocius and Romualdas Malinauskas 2024: groups were assigned but students were analysed as independent · Eimantas Pocius and Romualdas Malinauskas 2024 (2): groups were assigned but students were analysed as independent · Eimantas Pocius and Romualdas Malinauskas 2024 (3): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` A statistically significant effect of the training program was found on students' commitment, challenge, life and emotional control, overall control, both self-confidence scales, overall self-confidence, and total MTQ48 skills. [→ Eimantas Pocius and Romualdas Malinauskas 2024](#eimantas-pocius-and-romualdas-malinauskas-2024)

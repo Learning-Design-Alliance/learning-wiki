@@ -34,6 +34,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2022 · checked against its sources 2026-12-11 (automated, 2 of 2 entries) · not reviewed by a person
+> **Design limits** · Badau 2022: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Badau 2022 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Experimental-group preschoolers showed statistically significant pre-to-post progress on all social skills subscales, with medium effect sizes reported (values falling between 0.395–0.498), while control-group progress was statistically insignificant (small effects below 0.200). [→ Badau 2022](#badau-2022)

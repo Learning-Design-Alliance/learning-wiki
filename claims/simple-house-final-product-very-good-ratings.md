@@ -34,6 +34,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Design limits** · Hariyanto 2023: no comparison group · Hariyanto 2023 (2): no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Industry assessment of the final simple house sketch designs averages 85.71, in the very good category. [→ Hariyanto 2023](#hariyanto-2023)

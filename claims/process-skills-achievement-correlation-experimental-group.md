@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Rommel Mahmoud AlAli and Ali Ahmad Al-Barakat 2024: no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i3` Pearson's correlation between the experimental group's science process skills scores and achievement scores was r = 0.915, significant at the p = 0.01 level. [→ Rommel Mahmoud AlAli and Ali Ahmad Al-Barakat 2024](#rommel-mahmoud-alali-and-ali-ahmad-al-barakat-2024)

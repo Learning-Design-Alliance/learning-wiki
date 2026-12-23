@@ -47,6 +47,7 @@ The article recommends computer-based speechreading training as a complement wit
 ## Related Strategies
 
 - [Design auditory-cognitive trainings with natural, relatable speech material and multisensory presentation to target far transfer to real-world listening](naturalistic-multisensory-act-design-strategy.md)
+- [Incorporate auditory cues into technical skill and perceptual anticipatory training](incorporate-auditory-cues-sport-training.md)
 
 ## Examples
 -

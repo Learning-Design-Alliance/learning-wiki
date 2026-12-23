@@ -47,3 +47,4 @@ Teachers rated the impact of 12 individuals and organizations on local school im
 ## Related Claims
 - [LSC members' self-assessments show little variation among principals, teachers, parents, and community representatives, and fewer than 10 percent view their councils negatively](lsc-self-assessments-little-variation.md) — related
 - [Leaders at city, central office, and school levels are perceived to play a key role in promoting cross-sector collaboration](leaders-key-to-cross-sector-collaboration.md) — related
+- [A pilot with 83 students identified university scientific association representatives as the most representative student-community actor for the identity-proximal source](pilot-source-representativeness-ratings.md) — related

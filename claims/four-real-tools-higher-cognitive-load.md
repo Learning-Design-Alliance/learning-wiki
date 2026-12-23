@@ -50,3 +50,4 @@ Same 30-participant between-subjects user study; cognitive load measured with a 
 - [A pilot study found that using multiple real tools in VR induces high cognitive load because users must learn, transport, and replace the tools](pilot-multiple-tools-cognitive-load.md) — related
 - [In VR firefighting training, a hybrid condition (one real tool plus one standard VR controller) yields higher overall perceived presence than two standard VR controllers, comparable to four real tools](hybrid-vr-controller-higher-presence.md) — related
 - [Controller-VR training produces lower perceived workload than Free-Hand-VR training](controller-vr-lower-workload.md) — related
+- [Claims of overall cognitive-load reduction from VR in higher education should be treated with caution despite workload and learning benefits](vr-cognitive-load-reduction-caution.md) — related

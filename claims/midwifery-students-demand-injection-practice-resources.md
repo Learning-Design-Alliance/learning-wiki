@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Galya Georgieva-Tsaneva 2025: no comparison group · Galya Georgieva-Tsaneva 2025 (2): no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` 63% of surveyed midwifery students firmly supported the need for additional opportunities to practice the various injection manipulations. [→ Galya Georgieva-Tsaneva 2025](#galya-georgieva-tsaneva-2025)

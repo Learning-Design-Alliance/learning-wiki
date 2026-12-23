@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Yawei Shan 2023: groups were assigned but students were analysed as independent · Yawei Shan 2023 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Compared with face-to-face teaching, blended teaching with flipped classroom using roleplay was associated with a significantly lower level of perceived workload (B=-10.698, P < 0.001). [→ Yawei Shan 2023](#yawei-shan-2023)

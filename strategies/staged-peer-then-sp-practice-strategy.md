@@ -57,6 +57,7 @@ The article recommends sequencing clinical skills practice so students first wor
 - [Sequence animations across graded source/observer motion situations](graded-motion-situations-animation-sequence.md)
 - [Use role-playing and simulation practice as teaching strategies for musculoskeletal disorders in physiotherapy training](combine-lbp-reasoning-training-with-simulation-scenarios.md)
 - [Use virtual patients as the first rung in escalating simulations from computer-based to live SP to actual clinical encounters](escalating-simulations-vp-to-sp-to-clinical.md)
+- [Use culturally adapted, blinded standardised-patient assessment to evaluate communication competence in sensitive clinical topics](culturally-adapted-sp-assessment-sensitive-topics.md)
 
 ## Examples
 -

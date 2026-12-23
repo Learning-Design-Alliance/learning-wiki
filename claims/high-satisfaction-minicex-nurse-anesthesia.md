@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Ali Khalafi 2023: no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Intervention-group students' overall mean satisfaction score with the mini-CEX program was 76.3 out of a maximum of 95, indicating high satisfaction. [→ Ali Khalafi 2023](#ali-khalafi-2023)

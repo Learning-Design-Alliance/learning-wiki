@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Lashari 2022: the intervention came bundled with another change (flipped-classroom instruction and TPACK-based lesson design) (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Descriptive statistics showed the experimental group's post-test mean (M=6.41) was higher than its pre-test mean (M=2.28), whereas the control group's means were 2.22 and 3.47. [→ Lashari 2022](#lashari-2022)

@@ -61,9 +61,11 @@ Graphic organizers reduce extraneous load by externalizing structure that learne
 6. Fade the template over successive texts as learners internalize the structure.
 
 ## Related Strategies
+
 - [Advance Organizers](../elements/advance-organizers.md) — pre-reading maps function as advance organizers for text structure
 - [Annotating](../principles/annotating.md) — marking the text is the precursor skill to selecting what goes on the map
 - [Summarizing](summarizing.md) — the map is often the intermediate representation from which a summary is written
+- [Use collaborative concept mapping within flipped classrooms in content-intensive courses requiring structured knowledge organization and self-regulation support](ccm-fc-for-content-intensive-courses-strategy.md)
 
 ## Examples
 - **Story maps for narrative comprehension**: Reutzel's story map procedure has students identify setting, characters, problem, goal, and resolution on a template before retelling, improving main-idea comprehension in elementary readers.

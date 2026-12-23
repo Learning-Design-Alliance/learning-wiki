@@ -74,3 +74,4 @@ On the hedonic quality dimension of the UEQ-S, the iVR methodology scored higher
 - [VR learning produced higher hedonic-quality and overall user-experience ratings than slideshow learning](vr-higher-hedonic-user-experience.md) — related
 - [Physically trained participants rated the training task significantly easier and the training environment significantly easier to use than virtually trained participants, with no difference in perceived realism or helpfulness](exit-ratings-difficulty-ease-use.md) — related
 - [An experimental user study was carried out to measure user experience (UX) in immersive virtual learning environments in higher education](ux-user-study-immersive-vle.md) — related
+- [IVR usability was rated around 9 out of 10, with slightly higher scores in primary care than the hospital](ivr-usability-around-nine-higher-primary-care.md) — related

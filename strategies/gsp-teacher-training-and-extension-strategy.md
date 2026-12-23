@@ -49,6 +49,7 @@ The article's recommendations for mathematics teachers, teacher-training institu
 - [Integrate mathematics content with the context of teaching in methods courses, sequencing content before pedagogy](content-before-pedagogy-methods-course-strategy.md)
 - [Equip classrooms with visualization software such as CAS and DGS so students construct their own knowledge of hard concepts](cas-visualization-classrooms-for-hard-concepts.md)
 - [Use van Hiele-based modules, with dynamic geometry software where available, to help elementary students progress through van Hiele levels](vanhiele-modules-with-geometry-software-strategy.md)
+- [Integrate GeoGebra®-based dynamic visualization into secondary geometry instruction strategically, alongside teacher preparation and as a complement to traditional teaching](integrate-geogebra-strategically-with-teacher-preparation.md)
 
 ## Examples
 -

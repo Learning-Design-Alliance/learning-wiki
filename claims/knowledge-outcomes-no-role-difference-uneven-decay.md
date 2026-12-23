@@ -69,3 +69,4 @@ Review synthesis of delayed follow-up in 4 studies (one uninterpretable owing to
 - [At Kirkpatrick Level 1, satisfaction, perceptions, anxiety, and learning flow did not differ significantly between roles, but emotional arousal favored active participants](level-1-reactions-emotional-arousal-advantage.md) — related
 - Only 16 of 36 studies assessed BLS knowledge retention over time, with follow-ups generally between 1 and 6 months and only two exceeding 1 year — related
 - [Skills decay occurred across most participant categories but was not significant for providers with less than one year of work experience, and more-experienced providers decayed more](experience-pattern-skills-decay-one-year.md) — related
+- [No statistically significant differences in 6-month knowledge scores by role assignment or sex; exploratory role effects on methodology and skills perceptions were nominal only](masscas-role-sex-subgroups-knowledge-null.md) — related

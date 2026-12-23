@@ -103,7 +103,7 @@ This pattern is scoped to a course that ends in a research artifact. It is not a
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [After the experimental system of specialized courses, engineering students' research competency levels were high versus their levels at the initial stage](../claims/research-competency-higher-after-single-problem-course-system.md) [+M]
-- [Applying the four-component systematization model produced significantly higher post-test research skills in a quasi-experiment](../claims/systematization-model-improves-research-skills.md) [+M]
+- [Education students' self-reported research skills were significantly higher at post-test after applying the four-component systematization model](../claims/systematization-model-improves-research-skills.md) [+M]
 - [After a summer program's curriculum and authentic research experience, the percent of 13 students' flowcharts with key input, output, and society connections rose markedly, in an uncontrolled pre/post comparison](../claims/spfa-connection-increases-pre-post.md) [+M]
 - [In a pilot with randomly assigned sections, Phage Discovery students reported learning how scientists think and work more frequently than traditional-lab counterparts and more often recommended the lab](../claims/phage-discovery-pilot-survey-advantage.md) [+M]
 - [Over 80% of RFPETM students gave positive evaluations of the model's teaching methods, learning experiences, and cultivation of innovative abilities](../claims/rfpetm-positive-student-evaluations-over-80-percent.md) [+M]

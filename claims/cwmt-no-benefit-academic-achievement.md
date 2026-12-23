@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Chacko A 2013: the intervention came bundled with another change (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q3 i?` Both treatment groups improved over time on academic achievement, with no significant between-group differences on any WRAT4-PMV subtest. [→ Chacko A 2013](#chacko-a-2013)

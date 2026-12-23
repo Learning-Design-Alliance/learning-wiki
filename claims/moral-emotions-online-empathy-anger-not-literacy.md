@@ -41,6 +41,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · associational `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Antonio L. González-Gómez 2021 (3): no comparison group (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` Moral emotions and anger management correlated significantly and positively with social and emotional competencies, including all of its factors, and with empathy. [→ Antonio L. González-Gómez 2021](#antonio-l-gonzalez-gomez-2021)

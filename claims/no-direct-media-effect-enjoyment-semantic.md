@@ -51,3 +51,4 @@ In the moderated mediation model, the direct effect of condition on enjoyment wa
 - [Immediate factual knowledge gains are media-equivalent across immersive VR, desktop VR, and control conditions](immediate-factual-learning-media-equivalent.md) — related
 - [The effect of media presentation on self-location is moderated by visuospatial imagery, with IVR advantages diminishing as imagery increases](imagery-moderates-condition-self-location.md) — related
 - [Spatial presence promotes semantic knowledge acquisition through increased enjoyment, supporting a serial mediation pathway](presence-enjoyment-semantic-mediation.md) — related
+- [Immersive and desktop VR produce no statistically significant difference in knowledge acquisition](no-modality-difference-knowledge-acquisition-vr.md) — related

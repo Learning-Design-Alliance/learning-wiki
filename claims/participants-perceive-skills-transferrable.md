@@ -50,3 +50,4 @@ Qualitative feedback collected via unstructured interviews and a questionnaire f
 - [Participants perceive skills as transferable between the Hugo RAS and dV-trainer, with higher workload reported on the SP platform](participant-perceptions-transferability-workload.md) — related
 - [Skill transferability is demonstrated in cross-platform simulated training amongst experts and novices](cross-platform-skill-transfer-novices-experts.md) — related
 - [Intermediate-level trainees exhibit reduced performance when transferring between robotic platforms (GEARS −2.9)](intermediates-reduced-scores-platform-transfer.md) — reports the opposite
+- [The transfer process violates the ergodicity assumption, so group-mean analyses conceal person-specific transferrer types](ergodicity-violation-conceals-transferrer-types.md) — related

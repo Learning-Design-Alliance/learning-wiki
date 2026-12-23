@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Heliawati 2021: groups were assigned but students were analysed as independent · Heliawati 2021 (2): the intervention came bundled with another change (online learning); groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` The experimental class reached an N-Gain of 71% (high) in understanding while the control class reached 48% (medium). [→ Heliawati 2021](#heliawati-2021)

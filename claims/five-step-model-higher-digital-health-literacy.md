@@ -73,3 +73,4 @@ Exploratory Mann-Whitney U comparisons of the eight DHLI component outcomes with
 - [Five-Step Model instruction is associated with higher academic performance in postgraduate nursing students (Hedges' g = 0.63)](five-step-model-higher-academic-performance.md) — related
 - [Five-Step Model instruction is associated with higher overall professional competency (Hedges' g = 1.20), with adjusted differences only in nursing care and medical/technical care domains](five-step-model-higher-professional-competency.md) — related
 - [Five-Step Model instruction is associated with higher OSCE clinical competency across all three stations (Hedges' g = 0.75–1.46)](five-step-model-higher-osce-clinical-competency.md) — related
+- [The intervention class rated teaching more favorably than the control class, with seven of ten individual items significant after adjustment](cdio-gamified-higher-teaching-evaluation.md) — related

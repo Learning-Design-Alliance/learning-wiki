@@ -52,6 +52,7 @@ Based on participant feedback and the authors' discussion of this course evaluat
 - [Supplement large active-learning modules with breakout/tutorial sessions, interactive online activities and peer assessment](supplement-active-learning-breakouts-peer-assessment.md)
 - [Add a website forum to a virtual course so students can interact with peers and the mentor](website-forum-compensate-group-discussion.md)
 - [Embed retained home-lab activities in face-to-face tutor group sessions with tutor and mentor contact points](embed-home-labs-tutor-group-sessions.md)
+- [Add synchronous sessions or discussion forums to microlearning implementations to compensate for limited interaction](add-synchronous-sessions-or-forums-to-microlearning.md)
 
 ## Examples
 -

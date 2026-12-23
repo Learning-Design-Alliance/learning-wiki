@@ -92,3 +92,5 @@ Test-retest reliability was assessed with 46 nurses across two administrations s
 - [The TA self-efficacy questionnaire showed high internal consistency and validity (Cronbach's alpha 0.906; KMO 0.903; two-factor solution explaining 65.57% of variance)](ta-self-efficacy-questionnaire-reliability-validity.md) — related
 - [The COA-CBIC demonstrated internal consistency (α = 0.852) and test–retest reliability (r = 0.814)](coa-cbic-reliability-alpha-and-retest.md) — related
 - [The chatbot usability questionnaire and course tests showed high reliability in this study](chatbot-study-instruments-reliability.md) — related
+- [The belonging and self-efficacy scales and the four-domain composite dropout risk index showed acceptable reliability and coherence](dropout-risk-index-reliability-properties.md) — related
+- [The five-dimension VR teaching questionnaire shows good overall reliability and construct validity](vr-questionnaire-reliability-validity.md) — related

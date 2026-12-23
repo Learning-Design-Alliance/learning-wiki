@@ -79,3 +79,4 @@ SUS questionnaire completed by the eight HL-group students after tutorials. The 
 - [The VR scenarios achieved above-average system usability, with a total SUS score of 74.25](vr-scenarios-sus-74-25.md) — related
 - [The VR education system scores statistically significantly higher on the System Usability Scale than traditional paper-based education, though the total is only average](vr-system-usability-scale-superior-but-average.md) — related
 - [The contextual VR condition was rated far more usable than the non-contextual condition on a modified SUS-style scale](contextual-vr-usability-4-62-noncontextual-2-96.md) — related
+- [Users rated the gesture-learning totem as highly usable, with a System Usability Scale median of 82.5, above the threshold of 68](sus-median-82-5-gesture-totem.md) — related

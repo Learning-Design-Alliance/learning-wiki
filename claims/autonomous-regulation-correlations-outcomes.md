@@ -82,3 +82,4 @@ Correlational analysis of all measured variables (Table 1) among 188 adult learn
 - [The educational model positively influenced learning motivation, self-efficacy, student engagement, and academic performance, with durable effects at follow-up](model-improved-motivation-efficacy-engagement-performance.md) — related
 - [Autonomous motivation is positively associated with academic performance, engagement, and deep study strategies](autonomous-motivation-behavioural-outcomes.md) — possibly the same claim (merge candidate)
 - [Interest, motivation and self-regulation correlate with knowledge acquisition in IVR-integrated teaching](camil-factors-knowledge-acquisition.md) — related
+- [Autonomous motivation toward PE is positively associated with student teachers' socioeducational commitment after the intervention](autonomous-motivation-associated-socioeducational-commitment.md) — related

@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Pavlova IV 2021: no comparison group · Pavlova IV 2021 (2): no comparison group (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i?` In the combined two semesters, 91.5% of CURE students scored 72% or higher on the 16-criterion lab report and 57% scored 91% or higher. [→ Pavlova IV 2021](#pavlova-iv-2021)

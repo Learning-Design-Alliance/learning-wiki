@@ -58,6 +58,7 @@ The article recommends that teacher education programs deliberately build in str
 - [Integrate Generative AI literacy into curricula, including query formulation workshops and critical evaluation exercises](generative-ai-literacy-curriculum-integration.md)
 - [Train pre-service teachers' AI-related evaluative skills by comparing AI-generated and human feedback on the same artefact with sources disclosed only after initial evaluation](disclose-source-after-evaluation-strategy.md)
 - [Train pre-service teachers in epistemic verification protocols for AI-generated content](epistemic-verification-protocols-strategy.md)
+- [Formally integrate and sustain digital-age teaching modules in pre-service teacher education with monitoring, capacity building, and tool provision](formal-integration-digital-age-teacher-education-strategy.md)
 
 ## Examples
 -

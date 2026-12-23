@@ -61,4 +61,4 @@ One-way ANOVA (critical thinking) comparing groups after the program: between-gr
 
 ## Related Claims
 - [Cooperative learning with Think-Pair-Share and RoundTable was followed by larger critical thinking gains than traditional teaching in 4th graders, in a two-class quasi-experiment](tps-roundtable-cooperative-learning-critical-thinking-gains.md) — related
-- [The competency-development module produces a substantial improvement in educators' digital literacy skills](module-enhances-educator-digital-literacy.md) — related
+- [Educators who took a competency-development module reported higher digital literacy than those who did not](module-enhances-educator-digital-literacy.md) — related

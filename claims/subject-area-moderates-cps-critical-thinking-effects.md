@@ -82,3 +82,4 @@ Subgroup analysis by subject area (Table 4): mathematics (4 effect quantities, E
 - [Educational discipline significantly moderates gamification effects, with science showing the strongest effect and business the weakest](gamification-discipline-moderator.md) — related
 - [Most reviewed immersive learning experiences used VR (57.1%), with AR next (33.3%) and MR rare (4.8%), concentrated in STEM fields](ile-review-vr-dominant-stem.md) — related
 - [Practical-skills VR effects vary significantly by discipline: medical students g = 0.790 while engineering, science, and agronomy estimates are near zero](discipline-moderates-vr-practical-skills.md) — related
+- [A 2024 meta-analysis reported by this article found a significant moderate positive effect of VR on practical skills in science and engineering education (g = 0.477)](ivr-practical-skills-g0477-high-heterogeneity.md) — related

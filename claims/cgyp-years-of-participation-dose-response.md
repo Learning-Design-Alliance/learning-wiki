@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Sheehan K 2022: no comparison group (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` Among alumni, each year of program enrollment was associated with a 10% increase in odds of completing college (OR 1.10, 95% CI 1.02-1.17) and a 14% increase in odds of having extra money at month's end (OR 1.14, 95% CI 1.06-1.22), after controlling for age and sex. [→ Sheehan K 2022](#sheehan-k-2022)

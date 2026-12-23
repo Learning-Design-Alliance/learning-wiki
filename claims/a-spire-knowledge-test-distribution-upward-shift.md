@@ -51,3 +51,4 @@ Six multiple-choice knowledge test (60 points total) administered pre and post i
 - [Post-test RSI distribution shifted upward relative to pre-test (median 0.28 vs 0.22), with nearly all post-test upper-quartile points above the pre-test upper whisker](rsi-post-test-distribution-shift-upward.md) — related
 - [Post-training knowledge improvement was larger in the video-enhanced group (median 1.0 vs 0.5 points) but not statistically significant](video-training-knowledge-gain-not-significant.md) — related
 - [Perceived interaction with educational content increased in the EducaPlay condition while remaining unchanged in the traditional condition](educaplay-interaction-content-increase.md) — related
+- [Score distributions narrowed and shifted upward after the VR intervention, with the posttest concentrated between 15 and 17 points versus 8 to 12 at pretest](vr-haptic-distribution-shift-narrowing.md) — related

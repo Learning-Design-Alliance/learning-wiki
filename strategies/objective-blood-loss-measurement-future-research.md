@@ -44,6 +44,7 @@ The authors recommend that future research in low-resource settings measure bloo
 
 - [Use direct observation, OSCEs, or chart reviews instead of self-report to assess students' clinical fluid-management competence](direct-observation-osce-chart-review-assessment.md)
 - [Evaluate simulation training with pre- and post-simulation objective tests and delayed retention assessment](pre-post-osats-retention-evaluation-strategy.md)
+- [Evaluate teaching-method effectiveness with objective outcome measures (pre/post knowledge tests and OSCE assessments), not perception questionnaires alone](objective-outcome-measures-teaching-evaluation-strategy.md)
 
 ## Examples
 -

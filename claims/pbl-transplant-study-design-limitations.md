@@ -55,3 +55,4 @@ Authors' own stated limitations in the Discussion: single institution, quasi-exp
 - [The curriculum's generalizability is limited by a single-institution convenience sample and reliance on self-efficacy measures](otolaryngology-simulation-self-efficacy-study-limitations.md) — related
 - [A non-study-related internal medicine assessment showed no between-group differences, arguing against a Hawthorne effect explanation](internal-medicine-control-hawthorne-effect.md) — related
 - [Research results on PBL's target outcomes have been unclear](pbl-outcome-research-results-unclear.md) — related
+- [Intervention students reported higher scores than controls across all four questionnaire domains, though unblinded self-report limits interpretation](boppps-peer-instruction-more-positive-learning-experience.md) — related

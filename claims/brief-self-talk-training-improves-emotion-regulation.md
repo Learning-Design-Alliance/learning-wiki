@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Moreah Zisquit 2025: the comparison group also received the intervention; the intervention came bundled with another change (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q3 i?` A brief, one-hour training incorporating self-talk significantly improved intrapersonal emotion regulation with a long-lasting effect. [→ Moreah Zisquit 2025](#moreah-zisquit-2025)

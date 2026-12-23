@@ -54,3 +54,4 @@ Descriptive post-test comparison in the quasi-experiment: experimental mean 78.5
 - Control and experimental groups were equivalent at pre-test but differed significantly at post-test in mathematics achievement — related
 - Treatment-group students scored a mean of 70.12 versus 48.03 for conventionally taught students on the Literature-in-English Achievement Test — related
 - [Experimental-group students achieve significantly higher academic performance than controls, with a large effect size](ei-integration-does-not-harm-academic-performance.md) — related
+- [The personalized-learning class scored significantly higher on the post-test mathematics achievement test than the control class (d = 0.76)](posttest-advantage-conflict-personalized.md) — related

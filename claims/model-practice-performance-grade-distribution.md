@@ -51,3 +51,4 @@ Fisher's exact test on performance levels graded by total score (Poor <85, Good 
 - [AI-supported PBL offerings showed higher A-rates and fewer low grades than pre-integration control offerings when including the COVID-19 year](genai-pbl-higher-a-rates-fewer-low-grades.md) — related
 - [PBL-curriculum students had significantly more grade-B and fewer grade-C scores than old-curriculum students in the psychiatry rotation](pbl-students-higher-grade-distribution-psychiatry.md) — related
 - [The final exam score distribution shifted upward under flipped classroom, with more excellent and fewer fair or failing students than traditional teaching](flipped-classroom-better-qualitative-grade-distribution-social-work.md) — related
+- [The post-test achievement distribution shifted upward in the VR group, with fewer students in weak/average bands and more reaching good or excellent performance levels](bio-vr-posttest-distribution-shift.md) — related

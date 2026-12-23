@@ -53,3 +53,4 @@ Qualitative interview and interaction-record analysis of the 13 teachers' AI-ass
 - [Teachers rated ChatGPT as improving lesson-planning efficiency, especially reducing planning time (average 4.2 on a 5-point scale)](chatgpt-improves-lesson-planning-efficiency-ratings.md) — related
 - [Teachers viewed ChatGPT as a source of inspiration rather than a generator of genuinely innovative lesson content](chatgpt-inspiration-not-innovation-lesson-planning.md) — related
 - [About 20% of students chose not to use AI on the problem, most commonly citing confidence in their own understanding or unfamiliarity with the tool](students-opt-out-of-ai-use.md) — related
+- [Teacher guidance strengthened confidence mainly for structured GenAI-supported design tasks but did not remove uncertainty in unpredictable teaching situations](guided-confidence-task-specific.md) — related

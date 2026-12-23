@@ -83,3 +83,4 @@ Baseline comparison of the two intact classes before treatment: control M=5.730 
 - [No significant pre-intervention difference in creative thinking scores between the experimental and control groups](pjbl-tps-pretest-no-significant-difference.md) — related
 - [The two universities' participants showed no statistically significant difference in reading ability before the flipped-class treatment](pretest-reading-equivalence-two-universities.md) — related
 - [Before the intervention, the control and experimental groups showed no significant difference in overall writing performance.](pretest-equivalence-whatsapp-writing-groups.md) — possibly the same claim (merge candidate)
+- [Experimental and control groups were statistically equivalent on critical thinking skills at pretest](ctss-pretest-equivalence-groups.md) — related

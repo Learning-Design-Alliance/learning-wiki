@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Patil et al. 2017: the comparison group also received the intervention (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i?` At an immediate recognition test, recognition memory did not differ between high- and low-reward stimuli from the reward phase. [→ Patil et al. 2017](#patil-et-al-2017)

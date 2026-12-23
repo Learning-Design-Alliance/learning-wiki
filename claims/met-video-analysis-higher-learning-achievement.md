@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Hochberg et al. 2020: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q3 i2` In a quasi-experimental treatment-control comparison, the tablet video-analysis group scored significantly higher on the post-test of learning achievement than the control group using ruler and stopwatch (d = 0.66). [→ Hochberg et al. 2020](#hochberg-et-al-2020)

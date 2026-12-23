@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A Tanner-CJM-based UGIB simulation scenario produced a statistically significant increase in nursing students' clinical performance skills"
-description: "A Tanner-CJM-based UGIB simulation scenario produced a statistically significant increase in nursing students' clinical performance skills"
+title: "Nursing students' self-rated clinical performance skills were significantly higher after a Tanner-CJM-based UGIB simulation scenario"
+description: "Nursing students' self-rated clinical performance skills were significantly higher after a Tanner-CJM-based UGIB simulation scenario"
 id: cjm-ugib-simulation-performance-increase
 status: review
 generated:
@@ -18,14 +18,14 @@ sources:
     rigour: 1
 ---
 
-# A Tanner-CJM-based UGIB simulation scenario produced a statistically significant increase in nursing students' clinical performance skills
+# Nursing students' self-rated clinical performance skills were significantly higher after a Tanner-CJM-based UGIB simulation scenario
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Third-year nursing students who completed the Tanner-CJM-based UGIB simulation scenario showed a statistically significant increase in clinical performance skills (p < 0.001) compared with the simulated control group's pretest. [→ Jang A 2021](#jang-a-2021)
+`q2 i?` Third-year nursing students who completed the Tanner-CJM-based UGIB simulation scenario showed a statistically significant increase in clinical performance skills (p < 0.001) compared with the simulated control group's pretest (self-reported). [→ Jang A 2021](#jang-a-2021)
 
 ## Evidence
 

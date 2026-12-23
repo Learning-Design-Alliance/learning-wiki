@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2023 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Hurwitz Lisa B. 2023: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i?` Differences between treatment and control groups' correct words per minute on the easyCBM at posttest were not significant (B = −3.92, p = .274). [→ Hurwitz Lisa B. 2023](#hurwitz-lisa-b-2023)

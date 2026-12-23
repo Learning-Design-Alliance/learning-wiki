@@ -53,3 +53,4 @@ Spearman correlation analysis of KAP scores from the 524-nurse cross-sectional s
 - [Knowledge, attitude, and practice scores for ANE management are positively intercorrelated, with attitude most strongly linked to practice](kap-domain-correlations-ane.md) — related
 - [Geriatric nurse specialist certification is independently associated with higher frailty knowledge but not with overall KAP, attitude, or practice](geriatric-certification-knowledge-only.md) — related
 - [Knowledge influences frailty-management practice both directly and indirectly through attitude, which mediates 20.03% of the total effect](attitude-partially-mediates-knowledge-to-practice-frailty.md) — related
+- [Knowledge, attitude, and behavior scores were strongly positively intercorrelated, with the strongest link between knowledge and behavior](sustainability-knowledge-attitude-behavior-positive-correlations.md) — related

@@ -100,3 +100,4 @@ A systematic review of nine studies; this entry gives its account of one include
 - [Real-time online clinical practice improves images of the elderly with dementia (IED) in both VR and 2D groups, with no between-group difference](realtime-online-practice-improves-dementia-images.md) — related
 - [VR-based 3D visualisation significantly enhanced CRC patients' comprehension of surgical procedures in preoperative education](vr-3d-visualisation-improves-surgical-comprehension.md) — related
 - [Secondary learner-experience outcomes (visual comfort, perceived professionalism, willingness to recommend, perceived superiority over textbook learning) consistently favored AI-enhanced videos](ai-enhanced-videos-secondary-outcomes-favored.md) — related
+- [Participants rated immersive VR training as more engaging and confidence-building than video training](vr-bess-higher-engagement-confidence.md) — related

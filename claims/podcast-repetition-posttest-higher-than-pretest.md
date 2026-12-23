@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Pawarisa Abu Rmelah & Pornchai Pornwiriyakit 2023: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` After the 11-week podcast repetition intervention, post-test English listening comprehension achievement was significantly higher than pre-intervention achievement at the .05 statistical significance level in one group with no comparison group. [→ Pawarisa Abu Rmelah & Pornchai Pornwiriyakit 2023](#pawarisa-abu-rmelah-pornchai-pornwiriyakit-2023)

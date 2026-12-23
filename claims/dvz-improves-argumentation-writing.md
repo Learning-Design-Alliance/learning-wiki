@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Aarar 2025: groups were assigned but students were analysed as independent · Aarar 2025 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i?` Evidence-based argumentation writing total scores improved significantly from pre-test to post-test (test statistic 6.65, p < 0.05). [→ Aarar 2025](#aarar-2025)

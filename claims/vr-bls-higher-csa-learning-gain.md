@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Issleib M 2021: the intervention came bundled with another change (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q3 i?` The VR intervention group showed a significantly greater learning gain in 6 of 11 CSA items measured from pre- to post-course. [→ Issleib M 2021](#issleib-m-2021)

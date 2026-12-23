@@ -67,3 +67,4 @@ Subgroup analysis of NSSE change per academic-community relation (Table 2). The 
 ## Related Claims
 - [Higher-performing students engaged more with Twitter and were more favourable to extending it to other subjects](higher-performers-more-twitter-engagement.md) — related
 - [Students' Twitter commenting activity correlates positively with final exam grades in a structured four-week course intervention](twitter-activity-correlates-final-exam-grade.md) — related
+- [Across the full sample, students showed significant pre- to post-test growth only in ECI-A directed communication, with no growth in active engagement](asap-limited-prepost-skill-growth.md) — related

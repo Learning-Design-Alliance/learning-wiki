@@ -73,3 +73,5 @@ In the experimental group, the Simulator Sickness Questionnaire was completed be
 - [Simulator motion cues at the tested levels induced minimal motion sickness, with 95% of participants scoring low on the MISC scale](minimal-motion-sickness-motion-cues.md) — related
 - [The VRTS receives acceptable usability (SUS above 70 in both groups), tolerable cybersickness (SSQ 43.5) and high presence (PQ 180.3)](vrts-acceptable-usability-cybersickness-presence.md) — related
 - [Immersive VR is highly feasible for young adults with Down syndrome, with mild and short-lived cybersickness](vr-feasibility-down-syndrome-mild-cybersickness.md) — related
+- [Feasibility results motivate three practical safeguards for community VR deployment: motion-sensitivity prescreening, gradual exposure, and on-site support](three-safeguards-community-vr-deployment-older-adults.md) — related
+- [Cybersickness was low among VR completers, but motion-sickness and technical exclusions were non-trivial and qualify the safety profile](vrsq-low-completers-attrition-limits-feasibility.md) — related

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Zetriuslita 2021: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q3 i?` Experimental-class students' self-efficacy gain (mean 0.32) was significantly better than control-class gain (mean 0.17). [→ Zetriuslita 2021](#zetriuslita-2021)
@@ -52,3 +53,4 @@ Because Lilliefors normality sig. was smaller than α = 0.05 for both classes, t
 - [GeoGebra instruction with guided discovery worksheets produced significantly higher quadratic functions achievement than textbook-based instruction in a randomized pretest-posttest experiment](geogebra-guided-discovery-quadratic-achievement-gain.md) — related
 - [Grade 8 students taught with a GeoGebra-aided REACT strategy show higher understanding of geometry concepts than students taught with conventional expository teaching](geogebra-react-higher-geometry-concept-understanding.md) — related
 - [Students taught with GeoGebra-integrated instruction reported high motivation and positive perceptions toward learning quadratic functions](geogebra-instruction-raises-quadratic-motivation.md) — related
+- [GeoGebra-supported instruction produced significantly higher geometry achievement scores than conventional instruction, with a small effect](geogebra-instruction-higher-geometry-achievement.md) — related

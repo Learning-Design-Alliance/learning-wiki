@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q3` · `i2` medium
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Zhongling Pi 2023: the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` Participants in the paired-learning with a familiar peer condition reported significantly higher motivation than those in the paired-learning with an unfamiliar peer and the individual-learning conditions. [→ Zhongling Pi 2023](#zhongling-pi-2023)

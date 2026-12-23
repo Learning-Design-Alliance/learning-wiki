@@ -23,7 +23,7 @@ A Stanford d.school design-thinking framework organized around empathize, define
 - **Five-stage iterative design thinking process: Empathize, Define, Ideate, Prototype, Test**: The article details a five-stage design process — Empathize, Define, Ideate, Prototype, Test — each with proposed mindsets and design tools, noting 'participants may move iteratively between these stages to satisfy a particular need, rather than follow a linear one directional approach'. It aligns the process with models from Lawson, Cross, the Design Council, Kumar, the HPI d.school, and Liedtka & Ogilvie. (Lataifeh (2015))
 
 ### Claims
-- [Using a design thinking approach in a makerspace significantly improved pre-service teachers' design thinking skills relative to a traditional design approach](../claims/dt-makerspace-design-thinking-skills.md) [+M]
+- [Pre-service teachers who used a design thinking approach in a makerspace rated their design thinking higher than those who used a traditional design approach](../claims/dt-makerspace-design-thinking-skills.md) [+M]
 - [Pre-service teachers using a design thinking approach in a makerspace produced educational video games with visual identity of significantly higher product quality than peers using a traditional linear design approach](../claims/dt-makerspace-product-quality-games.md) [+M]
 - [Low fidelity prototypes support design learning while high fidelity prototypes can hinder fluency](../claims/low-fidelity-prototyping-supports-design-learning.md) [+W]
 

@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r3` · `q3` · `i0` negligible
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Angrist et al. 2022: the intervention came bundled with another change (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q3 i0` Targeted instruction improved place value by 0.098 standard deviations (95% CI 0.012, 0.185; P = 0.026) and fractions by 0.093 standard deviations (95% CI 0.004, 0.182; P = 0.041) against control. [→ Angrist et al. 2022](#angrist-et-al-2022)

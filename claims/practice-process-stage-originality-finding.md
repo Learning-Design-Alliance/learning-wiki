@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Ndiung 2021: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q2 i?` During the practice-with-process stage, most students gave answers with uncommon ideas and correct operational processes, which the authors interpret as developing originality. [→ Ndiung 2021](#ndiung-2021)

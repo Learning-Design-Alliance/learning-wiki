@@ -52,3 +52,4 @@ Paired-samples t-tests comparing pre- and post-measures in both groups across th
 - [Within the experimental group, attitudes rose significantly from pretest to posttest and monitoring test, and the gain held between posttest and monitoring test](experimental-group-within-group-attitude-increase.md) — related
 - [Self-efficacy in social interaction differed between modalities, with small descriptive advantages for the face-to-face group](self-efficacy-social-interaction-modality-differences.md) — related
 - [Within-group paired comparisons showed statistically significant knowledge and attitude gains in the online education group but no statistically significant improvement in the traditional learning group.](online-group-significant-gains-traditional-no-gains-standard-precautions.md) — related
+- [The metacognitively guided unit improves climate-change attitudes more than traditional instruction](metacognitive-unit-climate-attitudes-gains.md) — related

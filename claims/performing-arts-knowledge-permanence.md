@@ -91,3 +91,5 @@ Between-group comparison of permanence-test means (experimental 74.74, control 6
 - [Practical examination performance declines significantly from posttest to two-week follow-up while written performance is retained](practical-skill-declines-two-week-follow-up.md) — related
 - [Chatbot-assisted instruction produced significantly higher corrected permanency test scores than constructivist teaching in two control groups, with a large effect size (η² = .196)](chatbot-higher-permanency-social-studies.md) — related
 - [Students who used the iLearnTech AI chatbot retained Basic Technology content better four weeks after the intervention](chatbot-improves-retention-jss.md) — related
+- [Gains from the AI-literacy intervention were 86% retained at a three-month delayed post-test, with the between-group difference remaining significant (t = 6.82, p < 0.01)](delayed-post-test-86-percent-retention.md) — related
+- [Video-prepared students showed no statistically significant performance decline one week later](instructional-video-skills-retained-one-week.md) — related

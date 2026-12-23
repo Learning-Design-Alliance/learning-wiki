@@ -14,7 +14,7 @@ grain_size: lesson
 # Structured AI Prompting Cycle
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (17 for, 10 mixed, 3 against) · 22 studies (7 causal, 6 design, 3 theoretical, 2 review, 2 associational, 2 qualitative), `q1`–`q3` · 3 of 22 report an effect size · 28 claims rest on one study
+> **Evidence** · 31 claims (17 for, 11 mixed, 3 against) · 23 studies (8 causal, 6 design, 3 theoretical, 2 review, 2 associational, 2 qualitative), `q1`–`q3` · 3 of 23 report an effect size · 29 claims rest on one study
 
 ## Description and scope
 
@@ -100,6 +100,7 @@ This pattern is scoped to learner work with a generative AI inside a lesson or a
 5. **Consolidate** (generalize): [Reflection Activities](../elements/reflection-activities.md). Learner distills what the exchange taught about the content and about prompting into reusable knowledge for the next cycle.
 
 ## Further evidence, not yet read against this model
+
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [Iterative prompt refinement shifted a generative-AI tutor from tutorial-style explanation delivery toward dialogic Socratic support for K-12 beginners](../claims/prompt-refinement-shifts-genai-toward-socratic-support.md) [+M]
 - [Coded prompt logs show different prompting strategies foreground different pedagogical themes, with technical prompts the largest strategy total (398 instances)](../claims/prompt-strategies-foreground-different-pedagogical-themes.md) [~M]
@@ -108,6 +109,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Within this LMS-integrated design, personalised GPT use fell into four recurring cognitive partnership roles: conceptual tutor, co-designer, reflective mirror, and cognitive challenger](../claims/gpt-cognitive-partner-typology-four-roles.md) [~M]
 - [Perceived conceptual clarity was strongly associated with perceived helpfulness of AI-replicated practice problems](../claims/pair-clarity-replication-helpfulness-correlation.md) [+M]
 - [Nearly all surveyed students reported some degree of perceived conceptual improvement after engaging with the P-A.I.R. framework](../claims/pair-perceived-conceptual-improvement.md) [+M]
+- [Reflection data tentatively indicate chain groups described more deliberate human-AI collaboration strategies, but reflection prompts differed by condition](../claims/question-chain-reflection-collaboration-themes.md) [~W] — attached 2026-12-23 from Xiuyu Lin et al. (2026), which proposed "Implement question chains as an instructional package of specific, sequenced, and required questions to guide learners' GenAI interaction"; tests this page's relationship.
 
 ## Related Patterns
 - [AI Tutoring](../patterns/ai-tutoring.md): the AI leads the exchange and adapts to the learner. Here the learner writes the prompts and judges the AI's output against criteria.

@@ -55,3 +55,4 @@ Mann–Whitney U comparison of all flow dimensions between the game-based group 
 - [AR-based application users reported higher flow than web-based users on concentration, sense of control, distorted sense of time, clear feedback, and autotelic experience](ar-higher-flow-five-fss-factors.md) — reports the opposite
 - [VR simulation did not significantly increase overall learning flow, but did increase the action-awareness merging subdomain](vr-simulation-learning-flow-null-action-awareness-significant.md) — related
 - [Flow experience increased significantly with VRAM, but the flow dimension altered sense of time did not](vram-flow-increased-altered-time-did-not.md) — related
+- [The GBL module did not significantly affect learner autonomy among vocational college students.](gbl-module-no-effect-learner-autonomy.md) — related

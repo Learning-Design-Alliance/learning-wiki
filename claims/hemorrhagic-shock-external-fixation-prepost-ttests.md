@@ -66,3 +66,4 @@ Discussion of the same pilot's paired analyses: Table 4 prints external fixation
 ## Related Claims
 - [Medical students' theoretical scores across all five severe pelvic trauma clinical skill domains rose from pre- to postsimulation in a 1-group pretest-posttest pilot of case-based VR simulation training](case-based-vr-pelvic-trauma-prepost-gains.md) — a broader claim this one bears on
 - [Within the peer-assisted scenario simulation group, all five trauma first aid procedure scores improved significantly from pre- to post-training](pal-scenario-within-group-procedure-gains.md) — related
+- [Anaphylactic shock management knowledge scores rose significantly from pre- to post-training in both the PBL-only and simulation-integrated PBL groups](both-groups-significant-pre-post-knowledge-gains.md) — related

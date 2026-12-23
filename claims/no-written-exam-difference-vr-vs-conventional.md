@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Hui-Ting Lin 2022: the intervention came bundled with another change (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q3 i?` Written examination scores did not differ significantly between the experimental and traditional groups. [→ Hui-Ting Lin 2022](#hui-ting-lin-2022)

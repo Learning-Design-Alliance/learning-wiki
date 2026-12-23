@@ -69,3 +69,5 @@ Qualitative interview theme from inductive two-cycle coding of five purposively 
 - [Studying with chatbots was associated with more effective learning strategies, greater goal-setting awareness, engagement, self-efficacy and some SRL skill transfer](chatbots-positive-srl-process-outcomes.md) — related
 - [The intervention fostered reflective skills in students and prompted self-reflection by their teachers](sel-pe-reflection-students-teachers.md) — related
 - [PBL is reported to foster self-regulated learning and metacognitive capability, including ownership and monitoring of learning](pbl-fosters-self-regulated-learning-metacognition-pharmacy.md) — related
+- [Students describe reflection, self-monitoring, and learning artifacts as supporting understanding, responsibility, and perceived agency](interviews-reflective-processes-agency.md) — related
+- [Students in the MLP-SRL program reported improved metacognitive monitoring and more realistic time planning](mlp-srl-metacognitive-monitoring-gains.md) — related

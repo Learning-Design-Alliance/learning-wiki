@@ -50,3 +50,4 @@ Quasi-experiment with two MPH cohorts at one university (experimental n=22, cont
 - [PUC-FC students outperformed FC and LBL students on case analysis questions and total theoretical scores, with no difference on basic knowledge questions](puc-fc-case-analysis-advantage.md) — related
 - [FC+CBL advantage over LBC in pathology lies in clinical case-analysis questions, not basic theoretical knowledge](fc-cbl-advantage-case-analysis-not-basic-knowledge.md) — related
 - [The MF + CBL group outperformed the LBL group on both final-examination components, fundamental knowledge and case study](mf-cbl-exam-subcomponent-scores.md) — related
+- [The collaborative learning group achieved significantly higher scores on comprehensive analytical exam questions, while basic knowledge question scores showed no significant difference](collaborative-model-higher-comprehensive-analytical-scores.md) — related

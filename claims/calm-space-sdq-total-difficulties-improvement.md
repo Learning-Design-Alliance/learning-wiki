@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q3`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Janz P 2019 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q3 i?` CalmSpace children showed significantly greater improvement in teacher-rated SDQ total difficulties than waitlist controls across the trial. [→ Janz P 2019](#janz-p-2019)
@@ -65,3 +66,4 @@ Planned contrasts in the same trial showed significantly improved teacher rating
 - [Teacher-rated prosocial behavior improved for CalmSpace children relative to waitlist controls](calm-space-prosocial-behavior-improvement.md) — related
 - [The Quiet Time Transcendental Meditation program reduced teacher-rated emotional and behavioral difficulties in primary school children compared to a waiting list condition](qt-meditation-reduces-sdq-difficulties.md) — related
 - [SDQ total difficulties and external symptoms showed the largest between-group improvements after Quiet Time, while prosocial behavior and internal symptoms did not differ significantly](sdq-subscales-qt-between-group-pattern.md) — related
+- [The intervention reduces emotional symptoms (SDQ) in an exploratory secondary analysis](soroban-intervention-reduces-emotional-symptoms-sdq.md) — related

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Mónica Hernández-Campos 2023: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i?` Students using the virtual tour scored significantly higher on the intrinsic motivation subscale of the Situational Motivation Scale than students using traditional slide material. [→ Mónica Hernández-Campos 2023](#monica-hernandez-campos-2023)
@@ -52,3 +53,4 @@ Quasi-experiment with pre- and post-tests in the course Business Production (N =
 - [Focus group participants reported the virtual tour felt game-like and immersive and helped them understand the manufacturing process](vt-focus-group-motivation-immersion-comprehension.md) — related
 - [Self-rated intrinsic motivation scores rose from pretest to posttest after VR training in one uncontrolled pre-post study (d=0.61), and presence correlated strongly with posttraining intrinsic motivation (r=.62)](vr-training-increased-intrinsic-motivation.md) — related
 - [VR-based learning significantly raises intrinsic motivation of librarian students on all three IMI subscales compared to text-based learning](vr-raises-intrinsic-motivation-librarian-students.md) — related
+- [VR group reported higher intrinsic motivation than the lecture group](vr-higher-intrinsic-motivation.md) — related

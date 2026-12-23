@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Mavragani Amaryllis 2025: the intervention came bundled with another change · Mavragani Amaryllis 2025 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i?` In a pilot randomized controlled trial, the intervention group's UTR improved significantly more than the control group's over the training period (ANCOVA F1,20=8.82, P=.008). [→ Mavragani Amaryllis 2025](#mavragani-amaryllis-2025)

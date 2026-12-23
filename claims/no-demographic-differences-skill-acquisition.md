@@ -101,3 +101,5 @@ ANOVA across majors (English, Journalism, Education, Arabic, Others) in the expe
 - [Inferential analysis found no significant differences in knowledge across the demographic variables examined](no-significant-differences-demographic-variables.md) — related
 - [Knowledge, attitude, and practice improvements were independent of physician background factors in each study group.](cme-gains-independent-of-background.md) — related
 - [Male and female students did not differ significantly in any of the questions about students' views towards early clinical exposure](ece-attitudes-no-gender-differences.md) — related
+- [Group differences in perceived scientific inquiry competence did not vary by gender in this study](dmg-stem-pbl-no-gender-moderation.md) — related
+- [Perceptions of the VR environment do not differ significantly between educational-technology majors and non-technical majors](no-major-differences-vr-perceptions.md) — related

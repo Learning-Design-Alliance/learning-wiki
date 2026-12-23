@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Ghorbel A 2026: groups were assigned but students were analysed as independent · Ghorbel A 2026 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i2` The DYKV group's knowledge test score increased more than the TA group's (ΔDYKV = 4.44 ± 3.26 points, 49.89% vs. ΔTA = 2.31 ± 3.35 points, 26.53%), a significant difference with a medium effect size (ηp² = 0.096). [→ Ghorbel A 2026](#ghorbel-a-2026)

@@ -87,3 +87,4 @@ Meta-analysis of 30 comparative studies involving 4119 participants reporting ex
 - [Online feedback practice yielded higher average final exam scores than face-to-face practice in engineering laboratory courses](online-feedback-practice-higher-final-scores.md) — related
 - [PBL produces significantly higher examination scores than lecture-based learning in Iranian undergraduate medical courses (pooled SMD=0.80)](pbl-outperforms-lbl-iranian-undergraduate-smd-080.md) — related
 - [I3E intervention improves comprehensive clinical assessment and theoretical examination scores](i3e-intervention-improves-clinical-performance-and-theoretical-scores.md) — related
+- [The gamified intervention yielded a 23.7% increase in pharmacology exam scores (Cohen's d = 1.2, 95% CI (1.0–1.5))](pharmaquest-237-percent-exam-increase.md) — related

@@ -62,8 +62,10 @@ Dale's own guidance was for **balance**, not maximization of concreteness: "Too 
 - [User-Centered Design for Learning](../principles/user-centered-design-for-learning.md) — both concern deliberate choice of instructional medium, though this principle addresses concreteness/abstraction rather than interface usability
 
 ## Examples
+
 - Combining a hands-on lab (direct experience) with a follow-up abstract discussion of the underlying principle, rather than relying on either alone
 - Using video or simulation (iconic/mediated experience) to bring inaccessible phenomena (historical events, microscopic processes) into a classroom as vicarious experience
+- [Engineering design task combining digital modelling with physical validation of calculations](../strategies/haystack-roof-design-task-digital-physical-validation.md)
 
 ## Key Sources
 - Lee, S. J., & Reeves, T. C. (2018). Edgar Dale and the cone of experience. In R. West (Ed.), *Foundations of Learning and Instructional Design Technology*. EdTech Books. [https://edtechbooks.org/lidtfoundations/edgar_dale](https://edtechbooks.org/lidtfoundations/edgar_dale)

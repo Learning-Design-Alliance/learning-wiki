@@ -65,3 +65,5 @@ Prospective randomized controlled trial; 121 fourth-year medical students random
 - [Training on standardized patients yields a small but statistically significant improvement in OSCE scores compared with traditional seminars](standardized-patients-small-osce-improvement.md) — related
 - [Post-workshop knowledge scores did not differ significantly between simulation-based and traditional case-based CME workshops](simulation-vs-traditional-cme-no-knowledge-difference.md) — related
 - [Instructor-evaluated BLS–AED skills after training were statistically better in the traditional group, mainly influenced by the Safe Discharge item](bls-instructor-scored-skills-better-traditional-post-course.md) — related
+- [Both teaching groups showed substantial pre-post OSCE improvement in tendon reflex examination, with no statistically significant between-group difference in improvement (Cohen d=−0.26; P=.21)](osce-improvement-comparable-across-modalities.md) — related
+- [No significant difference between formative OSCE and lecture-based training on post-training MCQ scores or pre-to-post MCQ change](osce-training-no-mcq-difference.md) — related

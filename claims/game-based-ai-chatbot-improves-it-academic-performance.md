@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Yeqing Xu 2024: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q3 i?` After the experiment, the experimental group's learning performance score (71.71) was significantly higher than the control group's (63.21), p = 0.005. [→ Yeqing Xu 2024](#yeqing-xu-2024)

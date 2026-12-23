@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Behforouz 2024: the intervention came bundled with another change (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i?` Over four weeks, the experimental group submitted more writing, vocabulary, and reading activities than the control group, with engagement entirely voluntary. [→ Behforouz 2024](#behforouz-2024)
@@ -51,3 +52,4 @@ Task-completion counts reported for the four-week treatment with 25 students per
 - [WhatsApp-delivered vocabulary instruction produced significantly higher post-test vocabulary scores than traditional classroom instruction among Iranian junior high school EFL learners](whatsapp-vocabulary-instruction-outperformed-traditional-classroom-instruction.md) — related
 - [Teaching vocabulary through TMM software produced significantly higher post-test vocabulary scores than conventional instruction in Iranian intermediate EFL learners](tmm-call-outperforms-conventional-vocabulary-instruction.md) — related
 - [Chatbot-supported blended learning increased students' assignment submissions (engagement) relative to a pre-treatment blended-learning baseline](chatbot-increased-assignment-submission-engagement.md) — related
+- [WETA was associated with markedly higher engagement activity counts than the control group, including among low-digital-literacy learners](weta-higher-engagement-equal-outcomes-across-digital-literacy.md) — related

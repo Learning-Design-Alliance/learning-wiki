@@ -54,5 +54,5 @@ Repeated measures ANOVA of the 45-item Korean Educational Development Institute 
 - [Blended BOPPPS teaching is associated with favorable subjective outcomes including autonomous learning, teamwork, and problem-solving ability](blended-boppps-favorable-subjective-outcomes.md) — related
 - [Blended learning students reported significantly greater development of problem-solving skills and ability to work as a team member than online flipped classroom students, both surviving Bonferroni correction](generic-skills-problem-solving-teamwork-higher-blended.md) — related
 - [TBL improves nursing knowledge of high-risk pregnancy, especially analysis-focused and problem-solving items rather than short-answer items](tbl-improves-nursing-knowledge-analysis-items.md) — related
-- [TBL improves nursing students' problem-solving ability in high-risk pregnancy nursing compared with instructor-centered lectures](tbl-improves-problem-solving-high-risk-pregnancy.md) — related
+- [Nursing students' self-reported problem-solving ability in high-risk pregnancy nursing rose more with TBL than with instructor-centered lectures](tbl-improves-problem-solving-high-risk-pregnancy.md) — related
 - [Three sessions of TBL did not significantly improve nursing students' communication ability relative to lectures](tbl-no-communication-effect-three-sessions.md) — related

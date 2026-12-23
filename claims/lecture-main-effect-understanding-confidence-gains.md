@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The communication lecture significantly improved understanding of patient communication and confidence in both online and face-to-face groups
-description: The communication lecture significantly improved understanding of patient communication and confidence in both online and face-to-face groups
+title: "Self-assessed understanding of patient communication and confidence rose significantly after the communication lecture in both online and face-to-face groups"
+description: "Self-assessed understanding of patient communication and confidence rose significantly after the communication lecture in both online and face-to-face groups"
 id: lecture-main-effect-understanding-confidence-gains
 status: review
 generated:
@@ -20,16 +20,17 @@ sources:
     rigour: 1
 ---
 
-# The communication lecture significantly improved understanding of patient communication and confidence in both online and face-to-face groups
+# Self-assessed understanding of patient communication and confidence rose significantly after the communication lecture in both online and face-to-face groups
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Kanako Ichikura 2024: the intervention came bundled with another change (e-learning pre-training homework and a counseling video-based communication exercise); groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
-`q2 i2` Understanding of communication with patients increased significantly from Time 1 to Time 3 in the online and face-to-face education groups (Hedges'g = 0.51, 95%CI 0.27–0.75). [→ Kanako Ichikura 2024](#kanako-ichikura-2024)
-`q2 i2` Confidence in communication with patients increased significantly from Time 1 to Time 3 in both groups (g = 0.40, 95%CI 0.16–0.64). [→ Kanako Ichikura 2024](#kanako-ichikura-2024)
-`q2 i2` Confidence in clinical practice increased significantly from Time 1 to Time 3 in both groups (g = 0.49, 95%CI 0.25, 0.73). [→ Kanako Ichikura 2024](#kanako-ichikura-2024)
+`q2 i2` Understanding of communication with patients increased significantly from Time 1 to Time 3 in the online and face-to-face education groups (Hedges'g = 0.51, 95%CI 0.27–0.75) (self-reported). [→ Kanako Ichikura 2024](#kanako-ichikura-2024)
+`q2 i2` Confidence in communication with patients increased significantly from Time 1 to Time 3 in both groups (g = 0.40, 95%CI 0.16–0.64) (self-reported). [→ Kanako Ichikura 2024](#kanako-ichikura-2024)
+`q2 i2` Confidence in clinical practice increased significantly from Time 1 to Time 3 in both groups (g = 0.49, 95%CI 0.25, 0.73) (self-reported). [→ Kanako Ichikura 2024](#kanako-ichikura-2024)
 
 ## Evidence
 

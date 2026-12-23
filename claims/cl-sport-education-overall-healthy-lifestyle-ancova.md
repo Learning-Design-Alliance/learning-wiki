@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2023 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Liao 2023: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i2` After eliminating the effect of pretest scores, the sport education group's adjusted overall healthy lifestyle mean (M = 3.60) exceeded the direct instruction group's (M = 3.36), F = 6.43, p < 0.05, η2 = 0.07. [→ Liao 2023](#liao-2023)

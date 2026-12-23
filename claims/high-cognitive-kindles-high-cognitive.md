@@ -57,3 +57,4 @@ Stochastic process mining with a first-order Markov model (RQ1) estimated transi
 - [Participation in the share phase of group reflection was similar between cohorts, reaching at most 40–47%](gr-share-participation-similar-groups.md) — related
 - [Cognitive engagement rises during group findings-sharing rather than during the initial self-study phase](engagement-rises-at-findings-sharing.md) — related
 - [Humor and epistemic or affective distancing facilitate rather than derail group discussion](distancing-moves-facilitate-discussion.md) — related
+- [Argumentation scaffold showed no significant main effect on social metacognitive skills](no-scaffold-effect-social-metacognitive-skills.md) — related

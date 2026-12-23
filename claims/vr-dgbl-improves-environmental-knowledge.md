@@ -48,3 +48,4 @@ Quasi-experiment in a Taiwanese public elementary school; one-way ANCOVA on the 
 - [The VR intervention did not significantly improve environmental sensitivity relative to the Web platform, despite a greater descriptive gain](no-significant-vr-effect-environmental-sensitivity.md) — related
 - [VR game-based learning significantly improved environmental attitudes, with the VR group outperforming the Web group after pre-test adjustment](vr-dgbl-improves-environmental-attitudes.md) — related
 - [VR game-based learning imposed lower perceived cognitive load than the Web platform on both mental effort and mental load](vr-dgbl-lower-cognitive-load-than-web.md) — related
+- [Both Indigenous and non-Indigenous elementary students showed learning gains after VR360 instruction, with the non-Indigenous group showing greater improvement](vr360-learning-gains-both-groups-non-indigenous-greater.md) — a narrower finding that bears on this claim

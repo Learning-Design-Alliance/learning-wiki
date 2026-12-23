@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Suryanti 2021: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q2 i?` The Mann-Whitney test found no statistically significant difference between PBL with an assessment rubric and PBL without a rubric for improving student learning outcomes in intermediate financial accounting II (Sig. 0.114 > 0.05). [→ Suryanti 2021](#suryanti-2021)

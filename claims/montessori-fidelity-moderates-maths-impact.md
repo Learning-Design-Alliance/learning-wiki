@@ -53,3 +53,4 @@ A secondhand finding the article attributes to cited evaluation research: maths 
 - [Removing supplementary materials from Montessori classrooms improved letter-word identification and executive function but not vocabulary, theory of mind, maths or social problem-solving](montessori-material-removal-experiment.md) — related
 - [In Montessori classrooms, initial executive function does not predict academic achievement growth, unlike in conventional schools](montessori-executive-function-achievement-decoupling.md) — related
 - [The Montessori approach in this study was implemented through a specially furnished Montessori Hall with six activity corners, whose materials students selected themselves without teacher interference.](montessori-hall-six-corners-implementation.md) — related
+- [Within the Treatment group, implementation fidelity was positively associated with mathematics achievement gains](implementation-fidelity-associated-with-math-gains.md) — related

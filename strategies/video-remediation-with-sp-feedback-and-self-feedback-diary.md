@@ -56,6 +56,7 @@ The article recommends, in its conclusion, a remediation package in which "Immed
 - [Use SP feedback, video review, and facilitated group debriefing after each simulated encounter to build HCW skills](sp-encounter-feedback-debriefing-cycle.md)
 - [Deliver video-based feedback as a composite teaching tool: record the oral presentation, then hold an immediate group debriefing led by a senior physician](vbf-composite-teaching-tool-strategy.md)
 - [Explore targeted MASK-ED™ simulation practice as remediation for students with poorer performance before or after work-integrated learning](masked-ed-remediation-strategy.md)
+- [Use a hybrid feedback model combining individual performance-specific feedback with group-based reflective discussion after OSCEs](hybrid-individual-group-osce-feedback-strategy.md)
 
 ## Examples
 -

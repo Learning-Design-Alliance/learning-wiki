@@ -53,6 +53,7 @@ The article proposes haptic technologies as an alternative or complement to audi
 - [Build multimodal haptic, visual and audio VR simulators, prioritising a new high-fidelity hip replacement training simulator to fill the identified market gap](multimodal-high-fidelity-hip-replacement-simulator-strategy.md)
 - [Hybrid training pathways that pair GPT questioning practice with human or avatar-delivered non-verbal cues](hybrid-gpt-nonverbal-cue-training-pathways.md)
 - [Use commercial off-the-shelf VR as a complementary practice device for safety-critical control training, prioritizing interaction design for complex controls over adding vibrotactile feedback](vr-complementary-practice-safety-critical-controls.md)
+- [Use haptic tactile simulation of traditional craftsmanship in virtual heritage exhibitions for education and preservation](haptic-tactile-simulation-heritage-education-strategy.md)
 
 ## Examples
 -

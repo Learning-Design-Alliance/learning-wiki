@@ -50,3 +50,4 @@ Second-stage analysis interpreting retention meta-regression predictions against
 - [Knowledge and skills decline significantly at 3 months after both training modalities](knowledge-and-skills-decline-significantly-at-3-months.md) — related
 - [Without repetition, students lost about 30% of anatomical knowledge over six months, versus about 20% with any repetition activity](knowledge-loss-30-percent-without-repetition.md) — related
 - [Students retained over 80% of learned E&M content after ~10 months without instruction, losing 9.7±2.4% (17.3±4.2% relative) between CUE midtests](cue-midtest-knowledge-decay-ten-months.md) — related
+- [Skill decay by 6 months occurred in the cluster without package access, with score losses on ANC, ECEB and BAB OSCEs](skill-decay-without-package-access-6-months.md) — a narrower finding that bears on this claim

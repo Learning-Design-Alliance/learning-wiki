@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Bai J 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i3` For all three EF components (inhibitory control, working memory, shifting), the intervention and control groups were equal at pretest but significantly differed at mid and posttests, with the intervention group growing more rapidly. [→ Bai J 2022](#bai-j-2022)

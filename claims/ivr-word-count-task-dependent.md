@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Feng B and Ng LL 2023: the intervention came bundled with another change (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q3 i?` IVR learners used significantly more vocabulary words in Writing Task 1, but the difference in word counts was not significant in Writing Task 2. [→ Feng B and Ng LL 2023](#feng-b-and-ng-ll-2023)

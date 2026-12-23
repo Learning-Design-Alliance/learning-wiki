@@ -63,7 +63,7 @@ The grade-separated ANCOVAs on Classroom Peer Context Questionnaire dimensions f
 - [The Calmamente SEL program improved family-reported assertiveness in the overall elementary sample](calmamente-family-reported-assertiveness-gain.md) — related
 - [Fourth-grade students gained in child-reported self-regulation and teacher-reported emotional control, but teacher-reported sociability favored the comparison group](fourth-grade-self-regulation-emotional-control-gains.md) — reports the opposite
 - [For first graders with weak initial self-regulation, ISI is associated with greater self-regulation gains, increasing with teachers' A2i use](isi-greater-gains-weak-initial-self-regulation.md) — related
-- [Formative self- and peer-assessment interventions improved sixth graders' self-regulation at posttest, and the gains persisted after the transition to secondary education](formative-assessment-self-regulation-gains-persist-transition.md) — related
+- [Sixth graders given formative self- or peer-assessment reported better self-regulation at posttest, and the gains persisted after the transition to secondary education](formative-assessment-self-regulation-gains-persist-transition.md) — related
 - [The ISI intervention shows no main effect on first graders' self-regulation gains from fall to spring](isi-no-main-effect-self-regulation-gains.md) — related
 - [Third-grade students in the program gained in child-reported assertiveness and teacher-reported sociability](third-grade-assertiveness-sociability-gains.md) — reports the opposite
 - [Six of nine social–emotional competence sub-dimensions improved significantly in the LARP group, with Assertiveness showing a large interaction effect](larp-improved-six-sec-subdimensions.md) — related

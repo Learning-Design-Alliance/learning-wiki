@@ -1,0 +1,52 @@
+---
+type: claim
+title: After controlling for pretest performance, students receiving AI-supported iterative feedback earned higher design quality scores than students in teacher-led critique
+description: After controlling for pretest performance, students receiving AI-supported iterative feedback earned higher design quality scores than students in teacher-led critique
+id: aiff-higher-design-quality-than-teacher-led-critique
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-23
+evidence_strength: moderate
+sources:
+  - id: dai-2027
+    resource: "https://doi.org/10.29333/iji.2027.20116a"
+    title: "Dai, W., White, A. R., & Zhou, X. (2027). AI-Generated Feedback and Design Performance: The Role of Self-Efficacy in a Quasi-Experimental Study. International Journal of Instruction, 20(1), 317-332. https://doi.org/10.29333/iji.2027.20116a"
+    author: "Dai, W., White, A. R., & Zhou, X."
+    q: 2
+    i: 2
+    kind: causal
+    rigour: 2
+---
+
+# After controlling for pretest performance, students receiving AI-supported iterative feedback earned higher design quality scores than students in teacher-led critique
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
+> **Currency** · no dated study recorded · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i2` The AIFF group's adjusted posttest design quality mean was 0.33 points higher than the TLC group's on the 1-5 rubric scale (d = 0.77). [→ Dai 2027](#dai-2027)
+
+## Evidence
+
+### Dai 2027
+
+Dai, W., White, A. R., & Zhou, X. (2027). AI-Generated Feedback and Design Performance: The Role of Self-Efficacy in a Quasi-Experimental Study. International Journal of Instruction, 20(1), 317-332. https://doi.org/10.29333/iji.2027.20116a
+
+`q2 · i2` · `causal · r2`
+
+ANCOVA of posttest rubric scores for two intact third-year advertising design classes (38 TLC, 39 AIFF) with pretest as covariate. The group effect showed η² = .118 (partial eta squared = .118 as printed); descriptive Cohen's d = 0.77 with observed posttest means of 3.76 (AIFF) vs 3.41 (TLC).
+
+> "Group assignment remained significant after this adjustment, F(1, 74) = 9.87, p = 0.002, partial eta squared = .118. The AIFF group's adjusted posttest mean was 0.33 points higher than the TLC group's on the 1-5 scale."
+
+## Discussion
+
+
+## Related Claims
+- [After controlling for pretest performance, AIFF students scored higher than TLC students on creative performance judged by independent raters](aiff-higher-creative-performance-cat.md) — related
+- [AIFF students reported higher design self-efficacy at posttest than TLC students after controlling for pretest self-efficacy](aiff-higher-design-self-efficacy-posttest.md) — related
+- [Within the AIFF group, iteration frequency was positively correlated with design quality gain over the semester](iteration-frequency-correlates-design-quality-gain.md) — related
+- [STEM students using real-time AI feedback achieved nearly double the mean gain score of students receiving conventional human-led instruction](ai-feedback-nearly-doubles-technical-skill-gain-kwara.md) — related
+- [Critique scores did not differ significantly between the blended AI-integrated curriculum group and the traditional lecture group](critique-score-no-significant-difference-blended-ai-curriculum.md) — related
+- [AI-peer integrated feedback produces significantly higher posttest behavioral engagement than conventional peer feedback in EFL writing](ai-peer-feedback-higher-behavioral-engagement.md) — related

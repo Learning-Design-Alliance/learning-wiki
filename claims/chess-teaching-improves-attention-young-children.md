@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Yuhan Ye 2025: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i3` In a quasi-experimental study across two kindergartens, children receiving chess instruction scored significantly higher than control children on attention, with a printed effect size of d = 0.85. [→ Yuhan Ye 2025](#yuhan-ye-2025)

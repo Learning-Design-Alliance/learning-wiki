@@ -49,3 +49,4 @@ In the native speakers' global measures, pinyin text drew the longest processing
 - [Nonword-spaced Chinese text was the most disruptive presentation condition for intermediate CSL learners, producing the longest total passage reading times](nonword-spaced-text-most-disruptive-csl.md) — related
 - [Word-spaced Chinese text was the easiest for intermediate CSL learners to process, showing the fewest fixations and regressions and the shortest regression path durations](word-spaced-text-easiest-csl-eye-movements.md) — related
 - [Interword spacing did not affect native Chinese speakers' reading behaviors except that they skipped word-spaced text less often](native-speakers-unaffected-by-spacing-except-skip-rate.md) — related
+- [Tibetan reading shows a cross-linguistic difference from Chinese: full-width spaces facilitated Tibetan reading, whereas full-character spaces disrupt Chinese reading](tibetan-versus-chinese-spacing-size-divergence.md) — related

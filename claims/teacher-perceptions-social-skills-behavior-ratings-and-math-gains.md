@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Gatlin-Nash Brandy; Hwang Jin Kyoung; Tani Novell E.; Zargar Elham; Wood Taffeta Star; Yang Dandan; Powell Khamia B.; Connor Carol McDonald 2021 (2): no comparison group (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i?` Teachers rated students with stronger social skills as more academically competent, and ratings decreased as perceived behavior problems increased. [→ Gatlin-Nash Brandy; Hwang Jin Kyoung; Tani Novell E.; Zargar Elham; Wood Taffeta Star; Yang Dandan; Powell Khamia B.; Connor Carol McDonald 2021](#gatlin-nash-brandy-hwang-jin-kyoung-tani-novell-e-zargar-elham-wood-taffeta-star-yang-dandan-powell-khamia-b-connor-carol-mcdonald-2021)

@@ -52,3 +52,4 @@ Paired samples t-test in a non-equivalent control group quasi-experiment (R&D st
 - [Student participation rose from low to high across five indicators after VR media use in the experimental class](vr-media-participation-low-to-high-five-indicators.md) — related
 - [The VR sample group's scores were significantly higher at post-test than pre-test (mean 5.88 to 9.25), based on a within-group pre-test/post-test comparison](vr-sample-significant-prepost-gain.md) — related
 - [In Phase 3 of the FireGuard program, contextual VR training achieved larger post-test learning gains than non-contextual VR training on the same hardware and facts](contextual-vr-larger-gains-noncontextual-fireguard.md) — a narrower finding that bears on this claim
+- [Students had little prior VR experience in educational settings: no student had used VR in class or to learn history](limited-prior-vr-familiarity-primary-students.md) — related

@@ -50,3 +50,4 @@ Descriptive results from the cross-over intervention: program-logged time in the
 - [In DHH signing children learning to read, reading skills improved over time and word reading development was predicted by imitation of unfamiliar signs, with only weak evidence that the sign-based intervention supported improvement](dhh-signing-reading-growth-predicted-unfamiliar-sign-imitation.md) — related
 - [Treatment children sustained high engagement with the app across the 16-week study, averaging 101 minutes and 61 unique activities per week.](abcmouse-english-16-week-engagement.md) — related
 - [Participants used the prescription application an average of 4.24 hours over the three-week period](usage-time-prescription-app-4-24-hours.md) — related
+- [Students showed substantial behavioral engagement with PharmaQuest, averaging over 8 hours of app use and 92% level completion](pharmaquest-behavioral-engagement-analytics.md) — related

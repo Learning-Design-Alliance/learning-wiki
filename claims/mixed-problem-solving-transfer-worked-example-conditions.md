@@ -34,6 +34,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q3` · `i3` large
 > **Currency** · newest study 2003 · checked against its sources 2026-12-12 (automated, 2 of 2 entries) · not reviewed by a person
+> **Design limits** · Nokes and VanLehn 2003: the intervention came bundled with another change (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q3 i?` On Problem Solving 1 (a different set of steps in a new context), the reading and explanation groups showed an advantage over the analogy group; no effect size was printed for this contrast. [→ Nokes and VanLehn 2003](#nokes-and-vanlehn-2003)

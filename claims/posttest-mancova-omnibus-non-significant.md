@@ -55,7 +55,7 @@ Omnibus MANCOVA on the nine study variables in the randomized trial "did not rev
 - [The SEM-based intervention produced no significant differences in the kind, stalker, and leader peer-nomination indicators of social acceptance](sem-no-gains-kind-stalker-leader-acceptance.md) — related
 - [The intervention produces a significant multivariate group x time interaction effect on classroom engagement overall](srl-intervention-multivariate-engagement-interaction.md) — related
 - [At pre-test the TM-DI control group scored significantly higher on interpersonal competence (d = 0.35), with no other baseline differences between groups](pretest-interpersonal-advantage-control-group.md) — related
-- [An SEM-based physical education program (MooN) improves interpersonal competence in preadolescents more than a TM-DI active control (d = 0.63)](sem-moon-interpersonal-competence-gain.md) — related
+- [Preadolescents in an SEM-based physical education program (MooN) reported larger gains in interpersonal competence than those in a TM-DI active control (d = 0.63)](sem-moon-interpersonal-competence-gain.md) — related
 - [An SEM-based physical education program (MooN) improves intrapersonal competence in preadolescents more than a TM-DI active control (d = 0.44)](sem-moon-intrapersonal-competence-gain.md) — related
 - [Post-test self-demand perfectionist efforts differed significantly between SEM-based MooN and TM-DI groups (d = 0.39), though the authors state Hypothesis 3 was not confirmed](sem-moon-self-demand-perfectionist-efforts-difference.md) — related
 - [Math performance improved from pretest to posttest in all conditions, with no condition differences in progression](math-gains-all-conditions-no-condition-differences.md) — related
@@ -65,3 +65,4 @@ Omnibus MANCOVA on the nine study variables in the randomized trial "did not rev
 - [emoWELL produced a statistically significant multivariate improvement in emotion regulation and well-being outcomes relative to control](cl-emowell-mancova-significant-multivariate-effect.md) — related
 - [No significant between-group difference in amotivation after the Sport Education Model intervention](sem-amotivation-no-between-group-difference.md) — related
 - [Five studies analyzing SEM versus DI reported a weighted effect size of d = 0.591](sem-vs-di-pooled-effect-size.md) — related
+- [The combined-training advantage is statistically significant on the omnibus multivariate comparison and grows rather than fades over one year](combined-training-omnibus-effect-persists-one-year.md) — reports the opposite

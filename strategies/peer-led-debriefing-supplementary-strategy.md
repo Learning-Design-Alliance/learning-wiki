@@ -52,6 +52,7 @@ Based on their findings, the authors recommend peer-led debriefing, "with the pr
 
 - [Include an immediate, structured debriefing session with descriptive, analysis and application phases in every high-fidelity simulation training](immediate-structured-debriefing-hf-simulation.md)
 - [Use peer-assisted learning by PGY-II residents to staff simulation-based learning where expert tutors are scarce](pgy2-peer-tutors-for-simulation-tutor-shortage.md)
+- [Prepare peer tutors and form balanced groups when implementing peer-led skill instruction](peer-tutor-preparation-balanced-groups-strategy.md)
 
 ## Examples
 -

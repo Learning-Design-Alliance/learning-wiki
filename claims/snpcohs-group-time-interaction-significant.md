@@ -61,3 +61,4 @@ Two-way repeated measures ANOVA across 3 time points for 60 NPs. Table 2 reports
 - [A significant Time × Group interaction exists for written examination scores but not for practical examination scores](time-group-interaction-written-exam-only.md) — related
 - [Two-way repeated measures ANOVA showed a significant method-by-time interaction for learning motivation favouring the VR group](anova-interaction-learning-motivation.md) — related
 - [Repeated-measures ANOVA shows significant time, group, and time × group interaction effects on emotional regulation and cognitive outcomes](time-group-interaction-picture-book-outcomes.md) — related
+- [EGCUS generic-competency scores increase over time, but because lower scores indicate higher perceived competence, the increases are not interpreted as improvements](egcus-score-increases-not-improvements.md) — related

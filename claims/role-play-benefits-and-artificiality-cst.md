@@ -91,3 +91,5 @@ The review's narrative synthesis of role play studies with medical and nursing s
 - [Experiential empathy training interventions show improvement across studies, with further evidence of effectiveness against humanistic educational strategies](experiential-empathy-training-improvement-health-students.md) — related
 - [SP scenarios with video reflection improve empathy and caring behaviors, but gaps persist between students' intended and observed behaviors](sp-empathy-caring-intent-observation-gap.md) — related
 - [The written format of the AI simulation is perceived as facilitating reflection while simultaneously reducing realism](written-format-reflection-realism-tradeoff.md) — related
+- [The role-play simulation module was judged more flexible and low-cost than mannequin simulation, with lower realism ratings from the mannequin group](role-play-flexibility-low-cost-mannequin-realism.md) — related
+- [Role-play training fostered empathy toward patients, with more favourable feedback on patient-perspective items than mannequin training](role-play-fostered-empathy-patient-perspective.md) — related

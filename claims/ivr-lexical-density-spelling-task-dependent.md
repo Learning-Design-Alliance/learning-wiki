@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Feng B and Ng LL 2023: the intervention came bundled with another change · Feng B and Ng LL 2023 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q3 i?` On Writing Task 1, no significant between-group differences were found in lexical density or spelling mistakes. [→ Feng B and Ng LL 2023](#feng-b-and-ng-ll-2023)

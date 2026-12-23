@@ -61,3 +61,4 @@ Satisfaction questionnaire administered to all 48 students before scores were re
 - [Students rated the metaverse course's enhancement of team collaboration skills above 80% across all eight dimensions](metaverse-teamwork-satisfaction-above-80.md) — related
 - [The SPOC + flipped classroom group reported significantly higher satisfaction with overall satisfaction, teaching methodologies, and fulfillment of targeted clinical skills](spoc-flipped-higher-satisfaction-three-areas.md) — related
 - [The experimental group reported higher learning-effectiveness satisfaction than the control group across seven dimensions, each statistically significant](virtual-real-combination-higher-learning-satisfaction.md) — related
+- [Students in the SPOC+TBL group report higher satisfaction with teaching than lecture-based students](spoc-tbl-higher-student-satisfaction.md) — related

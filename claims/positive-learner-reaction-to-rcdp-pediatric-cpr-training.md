@@ -9,6 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-23
 sources:
   - id: pereira-ri-2024
     resource: "https://doi.org/10.1590/1516-3180.2023.0271.16022024"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Of 302 participants, 289 (95.7%) completed the reaction survey; 97% agreed the theme was important for daily practice and 78% agreed repetition in this methodology was more effective than traditional simulation. [→ Pereira RI 2024](#pereira-ri-2024)

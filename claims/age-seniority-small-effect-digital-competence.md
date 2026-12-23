@@ -47,4 +47,4 @@ Secondary analysis reported in the Results on the same 810-teacher sample; the a
 - [Teachers' SRL competence profiles do not differ by gender, age, or teaching experience](srl-profiles-no-demographic-differences.md) — reports the opposite
 - [Gender, prior digital experience, training and related factors influence digital competence](digital-competence-influencing-factors.md) — related
 - [Teaching experience is a minor negative predictor of digital data use, while age and gender show no significant effect](experience-negative-age-gender-null-data-use.md) — related
-- [A MOOC based on flipped classroom methodology significantly improved primary teachers' information and information literacy competence (pretest 2.68 to posttest 3.59)](mooc-flipped-classroom-improved-teacher-information-literacy.md) — related
+- [Primary teachers' self-reported information literacy competence rose from pretest (2.68) to posttest (3.59) after a MOOC based on flipped classroom methodology, in one group with no comparison group](mooc-flipped-classroom-improved-teacher-information-literacy.md) — related

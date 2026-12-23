@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Qing Zhou 2025: the comparison group also received the intervention (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i?` Higher-achievers cited interface limits, voice quality, and over-reliance risks; lower-achievers cited speech speed, content misalignment, and weak self-regulation; digital literacy gaps affected both. [→ Qing Zhou 2025](#qing-zhou-2025)

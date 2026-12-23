@@ -1,0 +1,50 @@
+---
+type: claim
+title: Effects of the AI–VR enhanced flipped classroom on learning motivation and metacognitive self-regulation are preliminary, not surviving multiple-comparison adjustment
+description: Effects of the AI–VR enhanced flipped classroom on learning motivation and metacognitive self-regulation are preliminary, not surviving multiple-comparison adjustment
+id: ai-vr-flipped-preliminary-motivation-msr-effects
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-23
+evidence_strength: weak
+newest_evidence: 2026
+sources:
+  - id: jiawei-shao-2026
+    resource: "https://doi.org/10.1038/s41598-026-58444-8"
+    title: "Jiawei Shao, Shupeng Tang & Jinming Ju. (2026). Effects of an AI–VR enhanced flipped classroom on English achievement, metacognitive self-regulation, and learning motivation among EFL learners: the moderating role of technological literacy. Scientific Reports. https://doi.org/10.1038/s41598-026-58444-8"
+    author: "Jiawei Shao, Shupeng Tang & Jinming Ju"
+    q: 3
+    i: "?"
+    kind: causal
+    rigour: 2
+---
+
+# Effects of the AI–VR enhanced flipped classroom on learning motivation and metacognitive self-regulation are preliminary, not surviving multiple-comparison adjustment
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r2` · `q3`
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q3 i?` The ANCOVA main effects on motivation (p = 0.040) and metacognitive self-regulation (p = 0.028) reached conventional significance but did not survive Holm–Bonferroni adjustment. [→ Jiawei Shao 2026](#jiawei-shao-2026)
+
+## Evidence
+
+### Jiawei Shao 2026
+
+Jiawei Shao, Shupeng Tang & Jinming Ju. (2026). Effects of an AI–VR enhanced flipped classroom on English achievement, metacognitive self-regulation, and learning motivation among EFL learners: the moderating role of technological literacy. Scientific Reports. https://doi.org/10.1038/s41598-026-58444-8
+
+`q3 · i?` · `causal · r2`
+
+ANCOVA main-effect tests in the same quasi-experiment with 60 fifth-grade Chinese EFL learners, using SRQ-A-based motivation and MSLQ-based MSR posttests covaried on pretest scores. The article reports both effects "as preliminary evidence pending replication" with no effect sizes printed in this section.
+
+> "The ANCOVA main effects on motivation (p = 0.040) and metacognitive self-regulation (p = 0.028), while reaching conventional α = 0.05, did not survive Holm–Bonferroni adjustment and are reported below as preliminary evidence pending replication"
+
+## Discussion
+
+
+## Related Claims
+- [An AI–VR enhanced flipped classroom improves English achievement in primary EFL learners more than a traditional video-based flipped classroom](ai-vr-flipped-classroom-achievement-gains.md) — related
+- [AI–VR technological literacy moderates the effects of the AI–VR enhanced flipped classroom on achievement, motivation, and metacognitive self-regulation](technological-literacy-moderates-ai-vr-flipped-outcomes.md) — related
+- [Subjective learning gains were descriptively higher in the intervention group for 13 of 14 comparative self-assessment items, with four nominally significant item-level differences that did not survive Holm correction](subjective-learning-gains-higher-ig-13-of-14-items-null-after-holm.md) — related

@@ -56,3 +56,4 @@ Null result from the prespecified ordinal regression models (n=79); the article 
 - [The pre-test to mid-test relationship did not differ across conditions: the pre-test by condition interaction was not statistically significant (p=.241)](pretest-midtest-interaction-not-significant.md) — related
 - [Exploratory analysis found no significant moderation of learning by prior knowledge, with a possible low-prior-knowledge advantage of proactive tutoring reported only as a hypothesis](exploratory-prior-knowledge-moderation-not-significant.md) — related
 - [In Study 1, prior knowledge and critical thinking disposition did not moderate the effect of learning condition on critical reading comprehension](no-moderation-prior-knowledge-critical-thinking-study1.md) — related
+- [AI literacy did not significantly moderate the effect of feedback on writing performance (exploratory pattern only)](ai-literacy-moderation-non-significant-exploratory.md) — related

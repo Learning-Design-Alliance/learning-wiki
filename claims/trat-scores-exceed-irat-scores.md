@@ -83,3 +83,4 @@ Single-group pre-post quasi-experiment with 186 fourth-year nursing students; pa
 - [Team readiness assurance test (TRAT) scores are significantly higher than individual readiness assurance test (IRAT) scores in an interprofessional TBL session](tbl-trat-scores-significantly-higher-than-irat.md) — a broader claim this one bears on
 - [Within the TBL group, both terminal test scores were significantly higher than the individual baseline readiness test score](tbl-terminal-tests-exceed-irat-baseline.md) — related
 - [Team readiness assurance test scores significantly exceed individual readiness assurance test scores within TBL sessions](trat-significantly-higher-than-irat.md) — possibly the same claim (merge candidate)
+- [Individual Readiness Assurance Test and Application Exercise scores did not differ significantly between gamified and traditional GRAT formats in either physiology module](no-irat-ae-difference-grat-format.md) — related

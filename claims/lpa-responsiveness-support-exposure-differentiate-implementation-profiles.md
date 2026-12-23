@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Gómez JA 2023: no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Latent profile analysis indicated that measures of teacher responsiveness and amount of exposure to implementation supports contributed to differentiating profiles of high and low quality of implementation. [→ Gómez JA 2023](#gomez-ja-2023)

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Wernhuar Tarng 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i?` Both VR and computerized APT groups significantly improved overall attention (p < 0.001 each), and ANCOVA showed the VR group's progress (25.235) exceeded the APT group's (9.906). [→ Wernhuar Tarng 2022](#wernhuar-tarng-2022)

@@ -53,3 +53,4 @@ ANCOVA on post-test FAAT scores in the 4-week pre-test-post-test-control group e
 - [Pretest scores strongly predict posttest essay performance in the planning experiment](pretest-covariate-strong-effect-essay-posttest.md) — related
 - [SS1 students taught refractive indices with the culturo-techno-contextual approach significantly outperformed students taught with the lecture method](ctca-outperformed-lecture-refractive-indices.md) — related
 - [Brainstorming-taught students significantly outperformed conventionally taught controls on geometry posttest scores](brainstorming-outperforms-conventional-geometry-posttest.md) — related
+- [After controlling for pretest achievement, Treatment students scored significantly higher on posttest mathematics achievement than Control students, with an adjusted mean difference of 5.15 points](cognitively-grounded-blended-math-higher-posttest.md) — related

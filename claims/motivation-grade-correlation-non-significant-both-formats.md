@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Rodríguez-Bailón 2021: no comparison group; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i1` Partial correlations between total IMMS mean and exercise grades, controlling for academic stage, were non-significant in both the video (r = 0.10) and paper (r = −0.28) groups. [→ Rodríguez-Bailón 2021](#rodriguez-bailon-2021)

@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Jacob US 2021: groups were assigned but students were analysed as independent · Jacob US 2021 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` Estimated marginal means showed the pictorial illustration group had the highest post-attention span score (34.076), followed by music therapy (24.160), with the conventional group lowest (14.373). [→ Jacob US 2021](#jacob-us-2021)

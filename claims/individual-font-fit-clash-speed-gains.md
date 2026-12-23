@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Day 2024: the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` Students showed significant gains in WPM between their fastest and slowest font passages, averaging 101 words per minute between best fitting font and font clash. [→ Day 2024](#day-2024)

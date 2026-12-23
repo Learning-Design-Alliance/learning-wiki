@@ -72,3 +72,4 @@ Compound-effects analysis of Stroop accuracy across both groups showed pre-to-po
 - [Skill gains from the Pavlik harness simulation module are retained at one month with no evidence of competency decay](pavlik-harness-simulation-skill-retention-one-month.md) — related
 - [In one uncontrolled pre-post study, intervention-group accuracy rose significantly from baseline to final training and was similar at follow-up and under distraction](lp-accuracy-retention-stability.md) — related
 - [Pronunciation scores rose from pre-test to delayed post-test four weeks after Audio Articulation Method instruction, in one single-group pre-post study](aam-gains-persist-delayed-posttest.md) — related
+- [One-month delayed assessments showed statistically significant retention of performance gains, with large effect sizes (d = 1.42 and d = 1.20)](gamified-srs-medium-term-retention.md) — related

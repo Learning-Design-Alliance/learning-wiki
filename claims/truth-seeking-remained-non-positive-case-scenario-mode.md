@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Yuji Wang 2024: groups were assigned but students were analysed as independent · Yuji Wang 2024 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Truth-seeking remained non-positive after the intervention, which the authors attribute to the traditional knowledge-infusion teaching mode. [→ Yuji Wang 2024](#yuji-wang-2024)
@@ -76,3 +77,4 @@ Independent-sample t tests in Table 2 comparing the intervention (n = 52) and co
 - [AI-enabled personalized teaching improved several CTDI-CV subdimensions but not critical thinking self-confidence or cognitive maturity](ctdi-cv-subdimension-effects-mixed.md) — related
 - [The DeepSeek-enhanced scenario-based MDT intervention group achieved significantly higher total CCTDI critical-thinking disposition scores than the CBL control group](deepseek-scenario-mdt-higher-cctdi-total.md) — related
 - [Immediately after the program, 52.1% of students exhibited truth-seeking behaviors while only 10.5% demonstrated open-mindedness among the critical thinking disposition subdimensions](ctd-subdimension-distribution-posttest.md) — related
+- [Integrated model improves overall critical thinking disposition but not the higher-order subscales open-mindedness, systematicity, truth-seeking, and cognitive maturity](flipped-mini-cex-ctdi-subscale-limits.md) — related

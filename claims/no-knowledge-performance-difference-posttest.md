@@ -46,7 +46,7 @@ A secondary within-group comparison at posttest in the same study found "no stat
 
 ## Related Claims
 - [Case-based small-group emergency education increased care workers' self-efficacy in coping with emergencies more than lecture-based education](cbl-program-increased-coping-self-efficacy.md) — related
-- [Case-based small-group emergency education increased care workers' emergency knowledge more than lecture-based education](cbl-program-increased-emergency-knowledge.md) — related
+- [Care workers given case-based small-group emergency education with simulator practice rated their emergency knowledge higher than those given lecture-based education](cbl-program-increased-emergency-knowledge.md) — related
 - [Personalized quiz generation produced significant pretest-to-posttest gains within the experimental group, while the two groups did not differ significantly on the posttest](personalized-quiz-pre-post-gains-not-posttest-group-difference.md) — related
 - [No statistically significant treatment–contrast differences emerged when students were compared within similar initial CEFR ability sub-groups](no-subgroup-differences-cefr-levels.md) — related
 - [No statistically significant between-group difference in posttest total self-confidence or perceived stress after high-fidelity simulation versus theoretical instruction](hfs-no-posttest-between-group-difference-confidence-stress.md) — related

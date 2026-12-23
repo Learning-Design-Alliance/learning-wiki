@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Bin Xie 2025: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i2` Primary school students in the TPSR-based basketball program showed a significantly greater pretest-to-posttest increase in CAPL-2 total physical literacy than control students (ηp² = 0.074). [→ Bin Xie 2025](#bin-xie-2025)

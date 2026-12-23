@@ -90,3 +90,4 @@ Qualitative arm: written responses to open questions after training were coded a
 - [Real or simulated clinical contexts enabled safe experiential learning of pharmacotherapy skills](simulated-clinical-contexts-experiential-pharmacology.md) — related
 - [AR/VR hand hygiene training triggers the learning mechanisms of repeated practice, task realism, feedback and reminding, and interactivity](ar-vr-learning-mechanisms-hand-hygiene.md) — related
 - [Most participants prefer VR for investigative interview training, with 76% rating it the most realistic environment](participants-prefer-vr-most-realistic.md) — related
+- [Qualitative interviews attribute VR knowledge retention to embodied participation](qualitative-embodied-participation-retention.md) — related

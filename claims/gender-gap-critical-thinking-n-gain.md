@@ -47,4 +47,4 @@ Descriptive N-gain analysis by gender from the same field test (Table 3, Figure 
 - [Jigsaw's advantage over conventional instruction held for both male and female students, with no significant main effect of treatment on gender](jigsaw-gender-neutral-attitude-effect.md) — reports the opposite
 - [CDA-based reading instruction does not differ significantly between male and female EFL students](cda-instruction-no-gender-difference.md) — reports the opposite
 - [Reading comprehension gains differed across course-gender groups, with flipped-course females outperforming all other groups](cl-rc-gender-course-interaction.md) — related
-- [Culturally integrated TEE-model Pancasila and Civic Education teaching materials significantly improve secondary students’ cultural literacy competence compared with conventional materials](tee-cultural-materials-improve-cultural-literacy.md) — related
+- [Secondary students taught with culturally integrated TEE-model Pancasila and Civic Education materials reported higher cultural literacy than students taught with conventional materials](tee-cultural-materials-improve-cultural-literacy.md) — related

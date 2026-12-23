@@ -30,6 +30,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q3` · `i0` negligible
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person · recheck by 2026: baselines and conditions change
+> **Design limits** · Gonzalez AM 2021: no comparison group (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q3 i?` Children's math-own gender beliefs exceeded the no-preference midpoint, indicating association of math with their own gender. [→ Gonzalez AM 2021](#gonzalez-am-2021)

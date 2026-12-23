@@ -47,3 +47,4 @@ Descriptive visit-timing analysis among intervention-group mothers, with counts 
 ## Related Claims
 - [CHWs took about nine months to reach the expected home visiting frequency, with visits collapsing during COVID-19 lockdowns](chw-nine-months-to-reach-visit-frequency.md) — related
 - [Control-group CHWs conducted almost no home visits despite home visiting being part of their job description](control-chws-conducted-almost-no-visits.md) — related
+- [The intervention was delivered with high coverage and documented dosage across its components](intervention-coverage-dosage-indicators.md) — related

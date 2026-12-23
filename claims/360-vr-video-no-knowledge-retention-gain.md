@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Arents V 2021: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q2 i?` Medical students who watched a 360° VR video of a gentle caesarean section before their internship showed no significant difference in specific gCS knowledge, general obstetric knowledge, or internship grade compared with conventional education. [→ Arents V 2021](#arents-v-2021)

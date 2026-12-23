@@ -63,3 +63,4 @@ Mixed repeated-measures ANOVA on the Attractions to the Group - Social cohesion 
 - [A four-week stressful-constraints soccer program maintained resilience characteristics at follow-up, whereas the control group showed a significant decline](stressful-constraints-maintain-resilience-characteristics.md) — related
 - [Team-building strategies embedded in technical-tactical training tasks improved role clarity and team identification in young elite footballers](tactical-team-building-improves-role-clarity-and-identification.md) — related
 - [The intervention improved positive intra-team communication dimensions and reduced negative conflict, with distinctiveness as an exception](tactical-team-building-improves-intra-team-communication.md) — related
+- [Cooperative tactical volleyball training reduces both fear of negative evaluation and social avoidance and distress more than standard physical education](cvc-training-reduces-fne-and-sad.md) — related

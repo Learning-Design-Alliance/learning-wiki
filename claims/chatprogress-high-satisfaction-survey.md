@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Al Kahf S 2023: no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Most surveyed Users found Chatprogress useful for learning or reviewing medical concepts and all wanted long-term access with more games. [→ Al Kahf S 2023](#al-kahf-s-2023)

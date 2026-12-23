@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Zhao 2025: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` Both the GAI cognitive-tool group (M = 4.329) and the GAI thinking-tool group (M = 3.510) scored significantly higher than the control group (M = 1.959) on the transfer test. [→ Zhao 2025](#zhao-2025)

@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Abdulghani HM 2021 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` Students' average mean score on the two-course SAQ assessment rose from 12.51 to 13.67 after the workshop. [→ Abdulghani HM 2021](#abdulghani-hm-2021)

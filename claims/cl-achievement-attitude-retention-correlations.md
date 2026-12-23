@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q3` · `i3` large
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Olugbade 2024: no comparison group (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q3 i3` Cognitive load showed strong negative correlations with achievement (r = -0.62), attitudes (r = -0.57) and retention (r = -0.58), all p < 0.01. [→ Olugbade 2024](#olugbade-2024)

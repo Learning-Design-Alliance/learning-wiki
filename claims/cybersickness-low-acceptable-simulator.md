@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Fraudet B 2024: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` Mean SSQ scores were low (4.25, 3.43, 4.72 for C1–C3) and the maximum Graybiel score of 2.07 stayed below the level-1 slight-discomfort threshold of 3. [→ Fraudet B 2024](#fraudet-b-2024)

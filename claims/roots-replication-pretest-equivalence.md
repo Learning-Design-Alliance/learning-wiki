@@ -55,3 +55,4 @@ Pretest condition-effect tests from the Time × Condition models in the 319-stud
 - Year 1 of the ROOTS efficacy trial used a classroom-blocked RCT assigning at-risk kindergartners to ROOTS-large, ROOTS-small, or no-treatment control conditions — related
 - [Transition out of the high-risk category (below the 10th TEMA percentile) did not differ significantly between ROOTS and control students](roots-risk-category-transitions-null.md) — related
 - [Student outcomes did not differ significantly between two-student and five-student ROOTS groups on any measure](no-group-size-effect-on-student-outcomes.md) — related
+- [The Project AIM Fraction Module produced a statistically significant adjusted posttest advantage on the Fraction Module Check, with a Hedges' g difference-in-differences effect size of 0.62](project-aim-fraction-module-check-significant-advantage.md) — related

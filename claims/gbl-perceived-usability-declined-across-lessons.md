@@ -70,3 +70,4 @@ Repeated measures ANOVAs on the other User Engagement Scale subscales found no s
 - [Student satisfaction was significantly higher in the serious game group than in the control group (MD 2.02, η² = 0.391)](serious-game-burn-student-satisfaction.md) — related
 - [Attentive-group participants reported higher overall engagement than non-attentive participants, with significant group differences on the focused attention and reward factor subscales but not on perceived usability or aesthetic elements](attentive-group-higher-engagement.md) — related
 - [Students rated the usability of the VRBSG instruction as high, with a mean of 126.78 ± 10.34 out of 150](vrbsg-usability-high-rating.md) — related
+- [EGCUS generic-competency scores increase over time, but because lower scores indicate higher perceived competence, the increases are not interpreted as improvements](egcus-score-increases-not-improvements.md) — related

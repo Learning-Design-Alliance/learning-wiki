@@ -48,3 +48,4 @@ Descriptive step-level scores from the post-test, scored with maximum 3 for unde
 - [Students taught with online problem posing achieved better problem-solving ability than students taught with problem posing alone](online-problem-posing-better-than-problem-posing.md) — related
 - [Problem-solving ability differs among students taught with online problem posing, problem posing, and conventional learning](anova-difference-three-problem-posing-conditions.md) — a broader claim this one bears on
 - [Visuals improved fourth graders' scores on the devising-a-plan step](visuals-improve-devising-a-plan-step.md) — related
+- [Undergraduate students taught with the scenario-based, Polya-integrated Go instructional approach showed higher problem-solving competency after the intervention than before](sbl-polya-go-improved-problem-solving-within-group.md) — related

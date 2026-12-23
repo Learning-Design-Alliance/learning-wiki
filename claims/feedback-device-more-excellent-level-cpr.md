@@ -51,3 +51,5 @@ First-attempt comparison in the randomized controlled trial of 43 medical studen
 - [The RFPETM group had a far larger proportion of students rated excellent (69.77%) on final scores than the TPETM group (4.62%)](rfpetm-excellent-final-score-proportion-69-77-percent.md) — related
 - [Far more simulation-trained students reached good or excellent skill levels than controls](simulation-group-good-excellent-skill-levels.md) — related
 - [A higher proportion of online feedback practice students reached the top grade level (Level 1) than face-to-face students](online-feedback-practice-more-top-level-scores.md) — related
+- [A far larger share of simulation-cohort students reached the satisfactory skill category after training compared with the control cohort](skill-category-shift-simulation-vs-control.md) — related
+- [A larger share of the SPOC+TBL group reached excellent or good overall grades](spoc-tbl-excellent-good-rate-ophthalmology.md) — related

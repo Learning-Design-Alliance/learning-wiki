@@ -54,3 +54,5 @@ Mann-Whitney U test comparing TADI language subtest scores of CG (n = 5) and EG 
 - [A 6-week shared book-reading intervention produces a significant effect on infants' TADI language scores compared to controls](shared-reading-intervention-tadi-language-effect.md) — related
 - [The control and experimental groups were equivalent in academic achievement at pretest](sags-groups-equivalent-pretest.md) — related
 - [Bush School participation showed no significant between-group difference in Year One reading scores](bush-school-reading-no-significant-difference.md) — related
+- [Pretest differences between the two schools favored the Venezuelan school, limiting direct cross-context comparison](pretest-differences-favor-school-b.md) — related
+- [No significant difference existed between VR and control groups at diagnostic baseline](vr-baseline-diagnostic-equivalence-not-established.md) — related

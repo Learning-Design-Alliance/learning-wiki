@@ -45,6 +45,7 @@ The authors recommend that future programs actively determine each child's abili
 - [Use an observational checklist to scaffold support levels: open-ended questioning for children needing less support, explicit instruction for children needing more](checklist-based-scaffolding-differentiated-support.md)
 - [Screen children's initial skills and adapt home math interventions to the child's starting point, and consider longer intervention timelines](adapt-home-math-interventions-to-initial-skills.md)
 - [Design specialized, individualized AVG training matched to participant age and specific training goals](individualized-avg-training-design-strategy.md)
+- [Organize future VR cognitive-training programs into separate executive-function modules matched to child profiles](modular-ef-training-program-design-strategy.md)
 
 ## Examples
 -

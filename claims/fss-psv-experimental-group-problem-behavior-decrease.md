@@ -53,3 +53,4 @@ Paired-samples t-tests on the 11 experimental-group children's PKBS problem beha
 - [Tertiary First Step improves positive peer interactions and reduces negative peer interactions within the intervention group](tertiary-first-step-improves-peer-social-behavior.md) — related
 - [The intervention group showed significantly greater improvement than the control group on externalizing problems at posttest](play-program-greater-externalizing-improvement.md) — related
 - [Following the intervention, experimental-group students scored higher than controls on all four social skills and total social skills, with effects from small to medium](sel-training-pe-social-skills-outcomes.md) — related
+- [Internalizing and externalizing behavioral problems decreased more in children taught by intervention-group preservice teachers than in the control group](integrated-teacher-training-reduced-behavioral-problems.md) — related

@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Hu 2024: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Hu 2024 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` At post-test, the experimental group scored significantly higher than the control group on sense of ability, effort, environment, control, interest, and belief. [→ Hu 2024](#hu-2024)

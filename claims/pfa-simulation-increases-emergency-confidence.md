@@ -53,3 +53,4 @@ Pre-post questionnaire analysis of 252 paired responses (98.4% response rate) us
 - [Participation in the simulation-based CVC training session significantly increased learner confidence in CVC placement](sim-cvc-training-increased-confidence.md) — a narrower finding that bears on this claim
 - [Final-year medical students' feeling of preparedness rose significantly from baseline to five days after a simulated ER night shift in one uncontrolled pre-post study (d = 1.86)](simulated-night-shift-increases-feeling-of-preparedness.md) — related
 - [Post-course self-reported competency and confidence in managing emergency situations increased after HASU simulation training](hasu-simulation-confidence-increase.md) — related
+- [Self-confidence questionnaire totals were higher after high-fidelity simulation than before it among 177 complete pairs](post-simulation-confidence-endorsement-increase-nursing-simulation.md) — related

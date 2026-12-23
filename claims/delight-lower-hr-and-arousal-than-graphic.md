@@ -52,3 +52,4 @@ Repeated measures ANOVA in the twenty-participant study showed HR differed betwe
 - [Warm-toned light was more strongly associated with stress while cool-toned light felt more relaxing, per post-task ratings](warm-cool-color-perception-stress-relaxation.md) — related
 - [Heart rate did not differ between VR and 2D video groups, but skin conductance responses were significantly more frequent in the 2D video group](scr-higher-in-2d-video-group-hr-no-difference.md) — related
 - [A five-minute nature relaxation video reliably returns participants to baseline arousal after VR exposure](relaxation-video-restores-baseline-arousal.md) — related
+- [During the personalized-learning phase, skin conductance response frequency was significantly higher in the experimental class than the control class (d = 2.76)](scrf-higher-personalized-phase.md) — related

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Apriani 2024: no comparison group (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q1 i?` Semi-structured interviews with the experimental group reported increased confidence, motivation, and engagement, but also concerns about over-reliance on ChatBots and plagiarism risk. [→ Apriani 2024](#apriani-2024)

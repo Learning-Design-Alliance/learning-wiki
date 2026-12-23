@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Magaji 2022: no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Leadership and communication skills emerged as the second dominant questionnaire theme, with students describing skill interdependence. [→ Magaji 2022](#magaji-2022)

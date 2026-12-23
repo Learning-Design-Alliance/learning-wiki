@@ -53,3 +53,4 @@ Analysis of the eight rubric sub-tasks (Table 1): organization Z = −1.89, p =.
 - [ChatGPT-generated text shows inaccuracy, weak logical flow, lack of critical elaboration and non-originality in an author's first-hand test](chatgpt-output-inaccuracy-nonoriginality.md) — related
 - [ChatGPT-assisted revision significantly improved abstract clarity and conciseness ratings](chatgpt-revision-improves-clarity-conciseness.md) — related
 - [GAI-assisted academic writing significantly improves the quality of student texts, especially coherence, discursive organization, lexical richness, and argumentation, and strengthens self-editing autonomy](gai-assisted-writing-improves-text-quality-synthesis.md) — reports the opposite
+- [Differential improvements favoured the experimental group across all four communicative dimensions, most pronounced for communicative effectiveness and fluency](ai-lms-model-all-four-dimensions-improved.md) — related

@@ -1,0 +1,52 @@
+---
+type: claim
+title: Therapeutic relationship skills improved primarily during Phase One, with no additional statistically significant gain after the simulation phase
+description: Therapeutic relationship skills improved primarily during Phase One, with no additional statistically significant gain after the simulation phase
+id: relational-skills-gain-phase-one-only
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-23
+evidence_strength: moderate
+newest_evidence: 2026
+sources:
+  - id: liao-f-2026
+    resource: "https://doi.org/10.1186/s12909-026-09800-9"
+    title: "Liao F, Li HY, Kuo PL, Fang HF, Chiou JF, Chang CC, Chou KR, Chen SR. (2026). Transforming oncology nursing navigation: impact of online training on holistic care and therapeutic relationship skills. BMC Medical Education 26:1493. https://doi.org/10.1186/s12909-026-09800-9"
+    author: Liao F, Li HY, Kuo PL, Fang HF, Chiou JF, Chang CC, Chou KR, Chen SR
+    q: 2
+    i: 2
+    kind: causal
+    rigour: 1
+---
+
+# Therapeutic relationship skills improved primarily during Phase One, with no additional statistically significant gain after the simulation phase
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i2` B-LRI:mini scores showed a medium T1-to-T3 effect (d = 0.64), with the majority of improvement occurring between T1 and T2 (d = 0.59) and no statistically significant T2-to-T3 change. [→ Liao F 2026](#liao-f-2026)
+
+## Evidence
+
+### Liao F 2026
+
+Liao F, Li HY, Kuo PL, Fang HF, Chiou JF, Chang CC, Chou KR, Chen SR. (2026). Transforming oncology nursing navigation: impact of online training on holistic care and therapeutic relationship skills. BMC Medical Education 26:1493. https://doi.org/10.1186/s12909-026-09800-9
+
+`q2 · i2` · `causal · r1`
+
+Phase Two repeated-measures analysis of B-LRI:mini scores at T1, T2, T3. "the majority of improvement occurring between T1 and T2 (d = 0.59, p = 0.002); the T2-to-T3 change was not statistically significant (d = 0.07, p = 0.405)".
+
+> "Therapeutic relationship skills showed a medium effect from T1 to T3 (d = 0.64, 95% CI [0.27, 1.01]), with the majority of improvement occurring between T1 and T2 (d = 0.59, p = 0.002); the T2-to-T3 change was not statistically significant (d = 0.07, p = 0.405)."
+
+## Discussion
+
+
+## Learner Variables
+- [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — outcome: measured as an outcome of the instruction studied
+
+## Related Claims
+- [Holistic care competence scores rose from pre-test to post-test across all four dimensions in one uncontrolled pre-post study](baseline-relational-skills-predict-learning-gains.md) — related
+- [Phase One online dialogic seminars significantly improved holistic care competence and therapeutic relationship skills from T1 to T2 (N=337)](dialogic-seminars-improved-hcci-and-blri-t1-t2.md) — a broader claim this one bears on

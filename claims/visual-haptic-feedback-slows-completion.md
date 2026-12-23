@@ -68,3 +68,5 @@ Flavien Lebrun, Cassandre Simon, Assia Boukezzi, Samir Otmane, Amine Chellali. (
 - [Expert-provided augmented feedback (visual or visual-haptic) during VR training improves tool trajectory quality from pre-test to post-test significantly more than no feedback](expert-augmented-feedback-improves-vr-trajectory-learning.md) — related
 - [Expert corrections decrease over training trials, indicating augmented feedback promotes independent performance](expert-corrections-decrease-over-training.md) — related
 - [Visual-haptic feedback lowers perceived workload on the physical demand, own performance, and effort dimensions of the NASA-TLX](visual-haptic-feedback-lowers-workload-dimensions.md) — related
+- [The haptic-feedback group showed a steeper learning slope in completion time across VR training sessions, despite remaining slower overall](haptic-group-steeper-learning-slope-completion-time.md) — related
+- [Both VR-trained groups significantly outperformed the no-training control group on physical-task completion time from pre-test to post-test and retention](vr-training-transfers-to-physical-task.md) — related

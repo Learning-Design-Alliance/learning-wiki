@@ -56,3 +56,4 @@ Pearson correlation analysis on final MCE and virtual SBA scores among the 81 co
 - [SCT performance was not correlated with multiple-choice factual knowledge performance (r = 0.11)](sct-uncorrelated-with-mcq-performance.md) — related
 - [Online formative test scores correlated positively and significantly with summative scores in the online group (r2 = +0.328, p = 0.008)](online-formative-summative-correlation.md) — a narrower finding that bears on this claim
 - [Formative Comprehensive Integrative Puzzle performance correlated moderately with final examination scores, with no significant gender difference in CIP performance](cip-formative-correlation-final-exam.md) — related
+- [Post-intervention knowledge scores correlate weakly-to-moderately with psychomotor skill scores, suggesting theoretical understanding and procedural performance are related but distinct](knowledge-skill-correlation-infection-control.md) — related

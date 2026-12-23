@@ -54,6 +54,7 @@ The article recommends that teacher-education programs use generative AI to auto
 - [Train teachers in prompt engineering, evaluating AI-generated responses, ethical and privacy considerations, and integrating AI outputs into pedagogical decision-making](teacher-training-ai-tools-prompt-evaluation-ethics.md)
 - [Use structured reflection tables, learning journals, prompt variation, adversarial queries, and peer debate to cultivate AI intuition](reflection-tables-journals-debates-cultivate-ai-intuition.md)
 - [Implement GenAI literacy in teacher education through a scaffolded four-step approach](scaffolded-genai-literacy-implementation-strategy.md)
+- [A teacher-enactment protocol of generating, checking and revoicing AI material before and during lessons, keeping mathematical work with learners](teacher-mediated-ai-enactment-protocol.md)
 
 ## Examples
 -

@@ -72,3 +72,4 @@ ANOVA (F-test) on post-test problem-solving scores of the three classes (N = 102
 - [Students interviewed after jumping task based on CPS lessons reported enthusiasm and found the problems challenging](interview-positive-response-jumping-task-cps.md) — related
 - [During jumping task based on CPS lessons, 44% of experimental-class students were rated strongly active and 29% active by observers](observation-student-activity-jumping-task-cps.md) — related
 - [Experiential learning produces higher problem-solving ability than direct instruction in accounting vocational college students](experiential-learning-beats-direct-instruction-problem-solving.md) — related
+- [The integrated group outperformed the conventional group on case-based problem-solving and transfer tasks but not on multiple-choice questions](integrated-better-transfer-not-mcq.md) — related

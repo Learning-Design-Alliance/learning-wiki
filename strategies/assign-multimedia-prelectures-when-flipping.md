@@ -64,6 +64,7 @@ The article recommends that instructors moving lectures outside the classroom as
 - [Recommendations for flipped classroom implementation: preparation responsibility, out-of-class materials, and further testing](flipped-classroom-implementation-recommendations-ceylaner.md)
 - [Use video demonstrations to teach basic concepts and theory, reserving bedside tutorials for applied learning and practical skills](video-for-basics-bedside-for-application-strategy.md)
 - [Combine flipped instruction with video screencasting, collaborative writing, and in-class teacher-learner interaction and negotiation](flipped-writing-active-engagement-techniques.md)
+- [Implement blended active learning with short aligned pre-class materials, recall-to-application in-class questions, and microteaching reserved for difficult concepts](blended-active-learning-implementation-strategy.md)
 
 ## Examples
 -

@@ -51,3 +51,4 @@ Pilot RCT acceptability analysis: caregiver-proxy SUS (VR 76.54, control 80.63, 
 - [Usability testing with five child-caregiver dyads showed high usability, immersion, and willingness to eat healthier](vr-usability-study-high-immersion-children.md) — related
 - [The VR scenarios achieved above-average system usability, with a total SUS score of 74.25](vr-scenarios-sus-74-25.md) — related
 - [The VR system received a mean System Usability Scale score of 76.68, indicating good usability](vr-als-system-sus-76-good-usability.md) — related
+- [System Usability Scale ratings did not differ meaningfully between the 360° video and 2D conditions (p = 0.25), and both exceeded the SUS = 68 benchmark](sus-usability-comparable-360-vs-2d.md) — related

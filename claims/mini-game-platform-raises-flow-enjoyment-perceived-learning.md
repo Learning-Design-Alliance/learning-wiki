@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q3`
 > **Currency** · newest study 2019 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · De Jans 2019: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` Compared to reading an informational booklet, playing the advertising literacy serious mini-game platform increased flow, which positively affected enjoyment and perceived learning. [→ De Jans 2019](#de-jans-2019)

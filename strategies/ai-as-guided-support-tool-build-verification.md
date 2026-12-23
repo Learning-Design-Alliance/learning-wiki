@@ -56,6 +56,7 @@ The article recommends that educators position AI as an augmentation rather than
 - [Restructure AI-assisted programming courses to teach prompting skills before programming and scaffold with simplified examples and formative checks](prompting-first-scaffolding-strategy.md)
 - [Embed teacher-guided, verification-focused AI routines into blended PBL nursing courses](teacher-guided-verification-ai-pbl-nursing.md)
 - [Prompt LLM chatbots for explicit justification and source-linked verification so learners use them as metacognitive scaffolds rather than answer keys](llm-scaffold-justification-verification-prompting.md)
+- [Practical recommendations for integrating Gen-AI into primary science reading](gen-ai-science-reading-integration-recommendations.md)
 
 ## Examples
 -

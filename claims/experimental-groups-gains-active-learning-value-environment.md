@@ -54,3 +54,4 @@ Wilcoxon signed-rank comparisons of pretest-posttest SMTML scores within each gr
 - [Item-level gains differed by group: the experimental group improved significantly on items E and F while the control group did not, and vice versa for items A and C](clil-item-level-gain-differences-by-group.md) — related
 - [Ranks of ethical and individualistic values rose in the experimental group but changed little in the control group](value-ranks-rose-eg-not-cg.md) — related
 - [The inherent value of the end product, rather than the grade, stimulated student achievement in these group assignments](end-product-value-over-grades-motivates.md) — related
+- [Generative learning students scored higher on five of six motivation dimensions (self-efficacy, active learning strategies, value of learning, performance goals, stimulating learning environment), but not on science achievement goals](generative-learning-motivation-dimensions-mixed.md) — related

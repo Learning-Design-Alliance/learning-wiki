@@ -73,3 +73,4 @@ Post hoc results in the immediate-effects section, corroborated by retrospective
 - [Vocabulary knowledge declined significantly over one week for all tasks except meaning, and the blank-filling task's advantage proved subject to diminution](time-effect-vocabulary-decline-task-b-diminution.md) — related
 - [All output vocabulary tasks are more effective than a no-focus control task for EFL learners' receptive and productive vocabulary knowledge](output-tasks-beat-control-vocabulary-efl.md) — related
 - [The writing task, with the highest involvement load, yields the best immediate and delayed productive vocabulary learning among the compared tasks](writing-task-highest-involvement-best-productive.md) — related
+- [The jigsaw post-test advantage held for fill-in-the-blank and short-answer items but not for multiple-choice items](jigsaw-advantage-constructed-response-not-mcqs.md) — related

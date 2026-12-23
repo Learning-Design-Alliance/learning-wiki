@@ -73,3 +73,5 @@ Mini-CEX assessment after eight subspecialty rotations in the randomized trial. 
 - [The experimental group earned significantly higher grades in all four clinical skills tested in the OSCE than the control group](formative-assessment-osce-score-advantage.md) — related
 - [AI-enabled mentor-supervised case-based teaching is associated with a higher composite end-of-rotation assessment score than lecture-based learning in neurosurgery residency training](ai-collaborative-teaching-adjusted-composite-association.md) — related
 - [I3E intervention improves comprehensive clinical assessment and theoretical examination scores](i3e-intervention-improves-clinical-performance-and-theoretical-scores.md) — related
+- [Flipped classroom with Mini-CEX formative assessment raises end-of-course theoretical examination scores above conventional lectures in undergraduate endocrinology](flipped-mini-cex-higher-theoretical-exam-endocrinology.md) — related
+- [Integrated flipped classroom and Mini-CEX model raises total OSCE scores and most individual OSCE station scores in undergraduate endocrinology](flipped-mini-cex-osce-station-outcomes.md) — related

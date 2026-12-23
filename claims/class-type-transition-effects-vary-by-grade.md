@@ -49,3 +49,4 @@ Interpretation of the estimated cluster intercepts affecting transition probabil
 - [Father's education raises student math ability but contributes less than class type](father-education-effect-inferior-to-class-type.md) — related
 - [Empirical score transitions show strong persistence in the same knowledge state rather than upward movement](empirical-transitions-show-state-persistence.md) — related
 - [Classes of paritarie schools are concentrated in the most favourable (A) and a distinct (D) cluster typology](paritarie-classes-cluster-a-and-d-concentration.md) — related
+- [The class-adjusted intervention difference did not vary across the five grade cohorts (Grades 2–6)](no-grade-cohort-moderation-effect.md) — related

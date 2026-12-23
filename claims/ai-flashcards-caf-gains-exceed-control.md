@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Karrar RKF 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i3` On each of the three measured dimensions of sentence-level fluency, the experimental group's mean gain scores exceeded the control group's, with between-group Cohen's d of 0.93 (fluency), 0.94 (accuracy), and 0.96 (complexity). [→ Karrar RKF 2026](#karrar-rkf-2026)
@@ -52,3 +53,4 @@ Gain-score analysis in Table 2 shows experimental mean gains of 16.60 (fluency),
 - [Variation in non-traditional writing tasks produced a large difference in critical-thinking-skill gains favoring the experimental class](writing-task-variation-critical-thinking-gains.md) — related
 - [Thematization showed the largest narrative intelligence gain (Cohen’s d = 0.93) under generative AI platforms](genai-thematization-largest-narrative-gain.md) — related
 - [Strategic pre-task planning has a clear positive influence on the complexity of learners' task performance](strategic-planning-enhances-complexity.md) — related
+- [Experimental post-test scores exceed regional normative data with large effect sizes](post-test-exceeds-regional-norms-large-effects.md) — related

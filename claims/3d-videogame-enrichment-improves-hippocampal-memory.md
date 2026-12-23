@@ -49,3 +49,4 @@ The review reports Clemenson and Stark (2015): two weeks of training on 2D versu
 - [On a novel laparoscopic task, participants tested in 3D complete it significantly faster than those tested in 2D, regardless of training mode](novel-task-3d-testing-faster-regardless-of-training.md) — related
 - [Test performance in laparoscopic tasks is dictated by the viewing mode used during testing, not the mode used during training](test-performance-dictated-by-test-viewing-mode.md) — related
 - [Classifying gamers by whether they primarily play 3D versus 2D games made no difference to the results](game-type-3d-classification-no-effect.md) — related
+- [Completion time of the spatial memory test differs significantly across environments, with VR and 2D groups faster than the 3D group](vr-faster-completion-than-3d-environment.md) — reports the opposite

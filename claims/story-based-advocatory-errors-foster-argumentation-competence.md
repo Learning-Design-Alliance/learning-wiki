@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q1`–`q3` · `i1`–`i2`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Klopp 2020: the intervention came bundled with another change (The story-based learning intervention was bundled with elaboration prompts and feedback) · Klopp 2020 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q3 i1` In Study 1, the experimental condition showed a significant, medium increase in argumentation competence from pretest to posttest (d = 0.31), while the control condition showed an almost significant, small decrease. [→ Klopp 2020](#klopp-2020)

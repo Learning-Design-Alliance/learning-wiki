@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`–`q3`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Neumann Franziska 2020: the intervention came bundled with another change (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i?` The second ANOVA (Class 1, factors GROUP and CONDITION LS vs LST) revealed no significant interaction, so an effect of odor cueing on memory retrieval during test was not demonstrated. [→ Neumann Franziska 2020](#neumann-franziska-2020)

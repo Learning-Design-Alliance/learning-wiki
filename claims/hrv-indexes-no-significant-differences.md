@@ -53,3 +53,4 @@ HRV analysis (time-domain SDNN, RMSSD, and frequency-domain LF/HF ratio from 5-m
 - [Physiotherapy students show significant differences in time-domain HRV across OSCE scenarios, indicating a large anticipatory stress response maintained during the entire evaluation](osce-anticipatory-stress-response-physiotherapy-hrv.md) — related
 - [Frequency-domain HRV features differ by course: Assembly shows high VLF and HF activation while PE has the lowest HF value](frequency-domain-hrv-course-differences.md) — related
 - [An elevated LF/HF ratio between the 5th and 10th minute seemed to be inversely associated with a high hedonic stimulation score after adjusting for video module](lfhf-ratio-inverse-hedonic-stimulation.md) — related
+- [Heart rate variability showed greater descriptive variation across simulation phases in the experimental group, treated as exploratory](hrv-phase-variation-exploratory.md) — related

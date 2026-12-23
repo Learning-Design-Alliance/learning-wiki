@@ -78,3 +78,4 @@ Thematic analysis of open-ended responses from 97 students (response rate 89.8%)
 - [Real or simulated clinical contexts enabled safe experiential learning of pharmacotherapy skills](simulated-clinical-contexts-experiential-pharmacology.md) — related
 - [Simulated participants contribute to healthcare education as valued collaborators whose work spans scenario development, role portrayal, patient-centered feedback, and learner assessment ratings](sps-as-educational-change-agents.md) — related
 - [Collaboration among team members and faculty support were the primary enabling factors reported by students](collaboration-faculty-support-enabling-factors.md) — related
+- [Participants cited immersion, interactivity, and accessibility as engagement factors in post-test qualitative feedback](immersion-interactivity-accessibility-drivers.md) — related

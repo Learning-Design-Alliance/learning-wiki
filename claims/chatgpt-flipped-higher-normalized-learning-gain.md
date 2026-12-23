@@ -41,6 +41,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r?` · `q2`–`q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Huesca 2024: groups were assigned but students were analysed as independent · Huesca 2024 (2): groups were assigned but students were analysed as independent · Huesca 2024 (3): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` Students that used ChatGPT along with the flipped learning strategy had a significantly greater mean normalized learning gain than students that used videos, per the Wilcoxon–Mann–Whitney test (z = −3.42, p = 0.000584). [→ Huesca 2024](#huesca-2024)

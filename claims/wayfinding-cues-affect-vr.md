@@ -52,3 +52,4 @@ GEQ affect ratings from the same 39-participant between-group VR experiment. The
 - [Dynamic tailoring produced no differences on subjective game engagement, competence, or narrative involvement measures](no-geq-engagement-differences-tailoring.md) — related
 - [Intervention-group participants rated the game positively on experience and usability (SUS total 71.5, SD=5.92; high positive affect, flow and immersion; PAESIS α=0.74)](reverie-user-experience-sus-geq-paesis.md) — related
 - [MetaRoundWorm produced more positive emotional and game-experience outcomes, including higher positive affect and lower negative mood states](vr-condition-better-emotional-and-game-experience.md) — related
+- [Among VR completers, game experience favored VR: higher competence, higher flow, and lower tension versus the Video Group](vr-game-experience-competence-flow-tension-older-adults.md) — related

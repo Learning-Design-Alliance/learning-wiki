@@ -70,3 +70,4 @@ Same G1 regression analyses with confidence-scored pretest. The discussion state
 - [Case analysis of individual game events reveals anomalies — high-pretest players quitting and low-pretest players succeeding — that may add noise to regression models](game-event-case-anomalies-noise-in-models.md) — related
 - [Designing pretests for cybersecurity games poses three challenges: calibrating questions to game-relevant skills, keeping the test short while informative, and embedding it in the game](three-challenges-prerequisite-testing-cybersecurity-games.md) — related
 - [Pre-session interest in puzzle games predicts completion of puzzle 17, while the gender difference in completion is not statistically significant](puzzle-game-interest-predicts-quantum-puzzle-success.md) — a narrower finding that bears on this claim
+- [Self-rated technical familiarity did not reliably predict pre-learning performance](self-rated-familiarity-null-predictor.md) — related

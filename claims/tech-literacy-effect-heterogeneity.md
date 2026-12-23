@@ -59,3 +59,4 @@ Heterogeneity analysis within the same meta-analysis of 53 studies. The article 
 - [High heterogeneity (I-squared = 100.0%) across reconfigured teaching strategy effect sizes indicates substantial variation](high-heterogeneity-teaching-strategies.md) — related
 - [Effect sizes show substantial residual heterogeneity across and within studies of dialogue-based CALL](dialogue-based-call-heterogeneity-substantial.md) — related
 - [Variability in the nature connectedness–happiness effect across samples is significant and moderate (I² = 54.89%)](nature-connectedness-happiness-heterogeneity-moderate.md) — related
+- [Study effects of STEM–PjBL in solar energy education are heterogeneous, with moderate overall I² but high residual heterogeneity](stem-pjbl-solar-studies-heterogeneity.md) — a narrower finding that bears on this claim

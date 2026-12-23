@@ -47,3 +47,4 @@ Group-randomized pilot RCT of 27 conference attendees assigned to a simulation-b
 ## Related Claims
 - [Implementing a simulation-based workshop within an existing CME conference was feasible and well-received](simulation-cme-feasibility.md) — related
 - [Facilitated interactive video and simulation-based training produce no statistically significant difference in 3-week BLS OSCE performance when both follow the same standardized lecture](bls-video-vs-simulation-osce-no-difference.md) — related
+- [No significant difference between formative OSCE and lecture-based training on post-training MCQ scores or pre-to-post MCQ change](osce-training-no-mcq-difference.md) — related

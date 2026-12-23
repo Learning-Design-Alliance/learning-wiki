@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q3` · `i2` medium
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Tingting Liu and Vahid Aryadoust 2024: groups were assigned but students were analysed as independent · Tingting Liu and Vahid Aryadoust 2024 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i2` Public speaking competence gain scores differed significantly across the four groups (partial η2 = 0.110). [→ Tingting Liu and Vahid Aryadoust 2024](#tingting-liu-and-vahid-aryadoust-2024)

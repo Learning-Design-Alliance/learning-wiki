@@ -72,3 +72,4 @@ Adapted SUS administered to clinician testers after each testing round of the te
 - [The VR education system scores statistically significantly higher on the System Usability Scale than traditional paper-based education, though the total is only average](vr-system-usability-scale-superior-but-average.md) — related
 - [VRADA achieved usability scores above the acceptability threshold and high acceptability in both students and older people with MCI](vrada-high-usability-acceptability.md) — related
 - [The contextual VR condition was rated far more usable than the non-contextual condition on a modified SUS-style scale](contextual-vr-usability-4-62-noncontextual-2-96.md) — related
+- [Users rated the gesture-learning totem as highly usable, with a System Usability Scale median of 82.5, above the threshold of 68](sus-median-82-5-gesture-totem.md) — related

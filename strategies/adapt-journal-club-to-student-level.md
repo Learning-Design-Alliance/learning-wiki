@@ -52,6 +52,7 @@ The article recommends tailoring journal club design to students' academic level
 - [Differentiate transition curricula by prior experience level, offering abbreviated foundational modules and extended advanced sessions for experienced practitioners](experience-differentiated-transition-pathways.md)
 - [Form journal clubs specifically designed for undergraduates and early graduate students, using Bites summaries as entry points](bites-based-undergraduate-journal-clubs.md)
 - [Differentiate module pathways by programme so future clinicians practise critical consumption rather than implementation](programme-differentiated-module-pathways.md)
+- [Adapt case report formats to the learner's clinical experience level](experience-adapted-case-report-formats.md)
 
 ## Examples
 -

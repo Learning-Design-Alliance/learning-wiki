@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Angraini 2021: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` The two-ways Anova of normalized gain scores rejected the null hypothesis, supporting a better increase in mathematical critical thinking ability under the concept attainment model than under conventional learning. [→ Angraini 2021](#angraini-2021)

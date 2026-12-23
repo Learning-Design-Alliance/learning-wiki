@@ -55,3 +55,4 @@ Independent-sample t-test on pre-test Vocabulary Knowledge Scale scores before t
 - [No significant pre-test difference between the flipped and traditional instruction groups at the start of the study](no-baseline-difference-flipped-traditional-grade6-science.md) — related
 - [Before the intervention, the treatment and control groups did not differ significantly in collaboration level](pbl-collaboration-pretest-no-difference.md) — related
 - [The IVR and control groups showed equivalent social studies prior knowledge before the intervention, with no significant pre-test difference](ivr-pretest-equivalent-prior-knowledge.md) — related
+- [Baseline pretest scores did not differ significantly between the experimental and control groups](proteus-study-baseline-pretest-equivalence.md) — related

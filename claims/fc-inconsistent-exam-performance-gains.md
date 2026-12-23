@@ -72,3 +72,4 @@ The review reports, citing the EBM studies it included, that Berlin tool scores 
 - [After a flipped classroom and simulation-based internship, post-intervention self-perceived clinical skill scores were consistently higher across all domains (p < 0.001)](fc-simulation-internship-improved-self-perceived-clinical-skills.md) — related
 - [Open-ended feedback attributed perceived gains to eBook self-study and in-class case discussion, though some students found self-study difficult](fc-ebm-open-ended-feedback-ebook-case-discussion.md) — related
 - [Most flipped-classroom students perceived improved knowledge acquisition and learning abilities after the physiology course](fc-student-perceived-gains-physiology.md) — related
+- [Most students perceive CCM-FC as helpful for understanding, organizing, and reviewing course content, though some report practical and collaborative challenges](ccm-fc-student-perceptions-qualitative.md) — related

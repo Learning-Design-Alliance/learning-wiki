@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3` · `i2` medium
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Dunivan DW 2024: no comparison group (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q3 i2` In The Displaced sample, education level correlated negatively with personal interest change (r(30) = −0.383) and positively with maintaining norms change (r(30) = 0.525). [→ Dunivan DW 2024](#dunivan-dw-2024)

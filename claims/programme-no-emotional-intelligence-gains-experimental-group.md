@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Susana Sánchez-Herrera 2022: groups were assigned but students were analysed as independent · Susana Sánchez-Herrera 2022 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` Emotion perception showed no significant pretest-posttest difference in the experimental group but a significant difference in the control group. [→ Susana Sánchez-Herrera 2022](#susana-sanchez-herrera-2022)

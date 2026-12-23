@@ -51,3 +51,4 @@ Waitlisted randomized controlled trial of 49 teacher candidates assigned via str
 - [Mixed-design ANOVA on FCT acquisition shows large main effects of time and treatment and a large time-by-group interaction favoring differential change](vr-fct-anova-interaction-effect.md) — related
 - [Surveys of FCT knowledge and confidence did not favor the VR-trained group over controls](vr-fct-knowledge-confidence-no-group-advantage.md) — related
 - [Participants report positive perceptions of the AI-integrated VR FCT training experience](vr-fct-training-positive-social-validity.md) — related
+- [Self-perceived knowledge, confidence, and usefulness of FCT improved over time in both training groups, with no group differences](skil-self-report-time-effect-no-group-difference.md) — related

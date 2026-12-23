@@ -55,3 +55,4 @@ Multilevel modeling of teacher-rated SDQ total difficulties in the quasi-experim
 - [After the waiting-list classes received Quiet Time, their emotional and behavioral difficulties stabilized or improved despite end-of-year exam stress](qt-waiting-list-crossover-stabilization.md) — related
 - [Teachers reported high satisfaction with the Roundies program and its components](roundies-teacher-satisfaction-97-percent.md) — related
 - [No significant group-by-time interactions on the SDQ emotional symptoms, conduct problems, or peer problems subscales](calm-space-null-behavior-subscale-interactions.md) — related
+- [The intervention reduces emotional symptoms (SDQ) in an exploratory secondary analysis](soroban-intervention-reduces-emotional-symptoms-sdq.md) — related

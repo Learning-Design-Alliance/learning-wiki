@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Manuel B. Garcia 2023: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q3 i?` Friedman tests showed statistically significant changes over time for G1 in attitude (χ2(2) = 17.684, p = 0.001), involvement (χ2(2) = 24.149, p = 0.000), and video engagement (χ2(2) = 29.110, p = 0.000), with the remaining constructs not significant. [→ Manuel B. Garcia 2023](#manuel-b-garcia-2023)

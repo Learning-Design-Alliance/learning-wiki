@@ -61,3 +61,4 @@ Benchmark evaluation of six LLMs answering 198 bilingual licensing-exam question
 - [ChatGPT 4.0 had the most uniquely correct and fewest uniquely incorrect responses among the three LLMs across both languages](chatgpt-4-most-unique-correct-responses-venn.md) — related
 - [DeepSeek performance does not differ significantly across the four NMLE units for either model](deepseek-nmle-no-unit-differences.md) — related
 - [DeepSeek-R1-0528 and DeepSeek-V3-0324 show no significant difference in annual average accuracy on the Chinese NMLE (91.2% vs 91.1%)](deepseek-r1-v3-nmle-no-accuracy-difference.md) — related
+- [DeepSeek-V3 achieved the highest and most stable AHTQS accuracy among the three benchmarked LLMs](deepseek-v3-highest-stable-ahtqs-accuracy.md) — related

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Osvaldo Aquines Gutiérrez 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i2` Experimental groups' average normalized learning change (0.469 and 0.435) was significantly higher than control groups' (0.08 and 0.077), with moderate effect sizes. [→ Osvaldo Aquines Gutiérrez 2022](#osvaldo-aquines-gutierrez-2022)

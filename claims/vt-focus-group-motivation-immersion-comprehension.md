@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Mónica Hernández-Campos 2023: no comparison group (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q1 i?` Qualitative analysis of a focus group with 10 experimental-condition students identified four themes: overall experience (motivation, immersion), opinions on the application, learning experience (comprehension, similarity to reality), and experiment application issues. [→ Mónica Hernández-Campos 2023](#monica-hernandez-campos-2023)

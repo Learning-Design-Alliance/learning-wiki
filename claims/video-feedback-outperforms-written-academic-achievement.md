@@ -41,6 +41,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Máñez 2025: groups were assigned but students were analysed as independent · Máñez 2025 (2): groups were assigned but students were analysed as independent · Máñez 2025 (3): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i3` Academic performance differed significantly as a function of feedback format, with a large printed effect size (ηp2 = 0.228). [→ Máñez 2025](#manez-2025)

@@ -42,6 +42,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2021 · checked against its sources 2026-12-10 (automated, 3 of 3 entries) · not reviewed by a person
+> **Design limits** · Ahmed Yusra 2021 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i?` The path from pretest word reading to posttest comprehension was significant in the BAU group only. [→ Ahmed Yusra 2021](#ahmed-yusra-2021)

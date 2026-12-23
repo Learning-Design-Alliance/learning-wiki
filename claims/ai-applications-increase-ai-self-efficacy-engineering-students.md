@@ -43,7 +43,7 @@ Paired-sample t-test of pre- and post-test AISES scores in the same single-group
 
 
 ## Related Claims
-- [Engineering candidates' techno-mathematical literacy scores rose significantly from pre-test to post-test after a six-week AI applications intervention, in one uncontrolled pre-post study](ai-applications-increase-tml-engineering-students.md) — related
+- [Engineering candidates' self-reported techno-mathematical literacy rose significantly from pre-test to post-test after a six-week AI applications intervention, in one uncontrolled pre-post study](ai-applications-increase-tml-engineering-students.md) — related
 - [Students’ prompt self-efficacy increased significantly after the scaffolded GenAI course (t = 3.729, p < .001)](prompt-self-efficacy-significant-increase.md) — related
 - [AI self-efficacy levels of engineering candidates did not differ significantly by gender before or after the intervention](no-gender-difference-ai-self-efficacy-engineering-candidates.md) — related
 - [Engineering candidates' AI self-efficacy differed significantly by department at pre-test and post-test, with computer engineering students significantly higher than mechanical and civil](department-differences-ai-self-efficacy-engineering-candidates.md) — related

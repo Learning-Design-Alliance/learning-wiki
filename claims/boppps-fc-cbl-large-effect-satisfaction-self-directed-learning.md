@@ -86,3 +86,4 @@ Randomised trial of 38 general-practice residents (19 per group) in one hospital
 - [Undergraduate otolaryngology students taught with the BOPPPS model reported higher competency self-ratings and learning motivation than traditionally taught peers](boppps-higher-competency-self-ratings-otolaryngology.md) — related
 - [Community pharmacist trainees reported a better learning experience in the BOPPPS-based workshop than in lecture-based training](boppps-workshop-better-trainee-experience.md) — related
 - [BOPPPS-CBL interns reported significantly higher total teaching satisfaction and higher scores in all five satisfaction subdomains after Bonferroni correction](boppps-cbl-higher-teaching-satisfaction-all-subdomains.md) — related
+- [Intervention students reported higher scores than controls across all four questionnaire domains, though unblinded self-report limits interpretation](boppps-peer-instruction-more-positive-learning-experience.md) — related

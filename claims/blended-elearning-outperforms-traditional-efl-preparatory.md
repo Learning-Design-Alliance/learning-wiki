@@ -79,3 +79,4 @@ Quasi-experiment at KAU Community College: two parallel classes taught by routin
 - [Blended learning produced significantly higher EFL reading comprehension post-test scores than traditional face-to-face teaching among Libyan grade-nine students](blended-learning-improves-efl-reading-comprehension-posttest-libya.md) — related
 - [Blended learning produced significantly greater effect sizes than traditional learning on seven exercise-attitude dimensions over 16 weeks](blended-learning-greater-exercise-attitude-gains.md) — related
 - [The online pre-reading flipped format (Format B) produced significantly higher reading comprehension outcomes than the in-class pre-reading format (Format A)](format-b-online-prereading-outperformed-format-a.md) — related
+- [Google Translate-supported instruction improves Thai EFL Grade 10 students' English reading fluency more than traditional instruction](google-translate-improves-efl-reading-fluency.md) — related

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Shana 2021: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` After the intervention, the flipped instruction group's post-test scores in science were significantly higher than the traditional instruction group's (t = 2.646, p = 0.012). [→ Shana 2021](#shana-2021)

@@ -47,6 +47,7 @@ This strategy recommends that GenAI academic search systems "embed metacognitive
 - [Embed verification cycles and faded prompt scaffolding into GenAI-supported STEAM tasks](verification-cycles-and-faded-prompt-scaffolding-genai.md)
 - [Adaptive systems should deliver prior-knowledge-tailored discrepancy prompts and regular self-assessment calibration prompts](pk-tailored-discrepancy-prompts.md)
 - [Add instructor-designed prompt scaffolds, verification steps, and instructor oversight to structured AI-use implementations](instructor-scaffolds-verification-structured-ai-use.md)
+- [Combine real-time AI visualizations with instructor-led analytical scaffolding in geography lessons](hybrid-ai-visuals-plus-analytical-scaffolding.md)
 
 ## Examples
 -

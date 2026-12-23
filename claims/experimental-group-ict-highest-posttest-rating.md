@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · López-García A 2023: no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` In the experimental group's post-test, agreement exceeded 90% on five items, with the ICT item highest at 97%. [→ López-García A 2023](#lopez-garcia-a-2023)

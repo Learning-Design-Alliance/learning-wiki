@@ -47,3 +47,4 @@ In the same RCT of 250 first-grade students, the article reports that "Intervent
 ## Related Claims
 - [The NS1 gaming intervention produced significant effects favoring the treatment group on proximal measures of whole-number concepts and skills in first-grade students at risk for mathematics difficulties](nsl1-significant-proximal-whole-number-effects.md) — related
 - [No relationship was found between treatment dosage variables and students' response to the NS1 intervention](nsl1-no-dose-response-relationship.md) — related
+- [No statistically significant between-condition difference was found on the distal easyCBM Numbers and Operations assessment, with a difference-in-differences Hedges' g of −0.08](distal-easycbm-no-significant-difference.md) — related

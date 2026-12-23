@@ -54,3 +54,4 @@ Descriptive statistics from Table 1 (N=20 each group): experimental SA total mea
 - [More experimental-class students reached the very good category for scientific work (72%) than control-class students (53%)](scientific-work-very-good-72-versus-53.md) — related
 - [Educational digital storytelling significantly improved HIV/AIDS knowledge among English language speaking children in rural Nigeria at post-treatment compared with a no-intervention control group](edsi-improves-hiv-knowledge-rural-children.md) — related
 - [Students agreed they could do well on the English test using the game (item mean 4.17)](gbl-english-test-self-efficacy-item-mean.md) — related
+- [Nearly all intervention-group students reached good overall knowledge, attitude, and behavior levels, versus very few control students](intervention-group-mostly-good-sustainability-levels.md) — related

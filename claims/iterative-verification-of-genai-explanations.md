@@ -71,3 +71,5 @@ Interview and think-aloud accounts in the ten-participant study. The article rep
 - [Comparative evaluation of AI output taught students that AI is not infallible and reinforced critical reading](ai-comparative-evaluation-critical-reading.md) — related
 - [Productive genAI use was associated with limiting it to small, well-understood steps and double-checking its output](productive-genai-use-small-steps-verification.md) — related
 - [Qualitative findings showed experimental students shifting toward selective, strategic AI use during reading](qualitative-shift-selective-strategic-ai-use.md) — a broader claim this one bears on
+- [Interviews indicate teacher-guided students developed output-evaluation procedures while self-directed students noticed output problems but lacked revision criteria](guided-evaluative-genai-practices-interviews.md) — related
+- [Restricted-zone value-judgment tasks showed a 31.4% GenAI output error rate versus 7.2% for similar cautious-zone tasks, consistent with but not proving the need for boundary setting](reverse-boundary-check-error-rate-contrast.md) — related

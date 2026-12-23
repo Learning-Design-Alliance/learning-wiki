@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Succar et al. 2013: the comparison group also received the intervention; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q3 i?` At 12-month follow-up, the original VOC intervention group scored a mean of 15.1 (76%) versus 13.5 (68%) for controls, a significant difference of 1.6 questions out of 20 (95% CI 0.4–2.7, P=0.007). [→ Succar et al. 2013](#succar-et-al-2013)

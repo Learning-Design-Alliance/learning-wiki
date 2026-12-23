@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 1986 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Effects of Topic Order in Introductory Psychology on Student Achievement 1986: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i?` Students in two sections studying the same topics in radically different orders did not differ significantly on the same 150-item cumulative multiple-choice examination (t(77) = .034, p > .05). [→ Effects of Topic Order in Introductory Psychology on Student Achievement 1986](#effects-of-topic-order-in-introductory-psychology-on-student-achievement-1986)

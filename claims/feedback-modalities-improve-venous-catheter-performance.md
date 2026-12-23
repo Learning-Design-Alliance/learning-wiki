@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Lukas B. Seifert 2020: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Lukas B. Seifert 2020 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q3 i?` All groups improved periphery venous catheter performance significantly from T0 to T1 (p < 0.001) with no significant between-group differences at T1 (p = 0.79). [→ Lukas B. Seifert 2020](#lukas-b-seifert-2020)

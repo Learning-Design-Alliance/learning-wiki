@@ -72,6 +72,7 @@ For the pre-class preparation topic, the article recommends that teachers produc
 - [Remove superficially covered prerequisite content to free class time for active learning activities](remove-superficial-content-free-time-active-learning.md)
 - [Keep pre-recorded flipped-course video lessons as short as possible](limit-flipped-preview-videos-short.md)
 - [Incorporate flipped classroom pedagogy into clinical skills teaching for medical students using short interactive instructional videos](flipped-classroom-clinical-skills-teaching-strategy.md)
+- [Use Camtasia Studio to produce pre-class interactive videos that free class time for active learning](camtasia-pre-class-videos-strategy.md)
 
 ## Examples
 -

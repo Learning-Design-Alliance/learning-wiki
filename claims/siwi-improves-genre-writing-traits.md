@@ -52,3 +52,4 @@ Second nationwide RCT of SIWI: 50 teachers and 294 deaf students in grades 3–6
 - [SIWI improved discourse-level writing traits in both personal narrative and persuasive genres among grade 3-5 d/hh students](siwi-writing-trait-gains-elementary-dhh.md) — related
 - [No statistically significant SIWI effect on the Woodcock–Johnson IV broad written language composite (d = 0.27), unlike the first RCT](siwi-no-effect-broad-written-language.md) — related
 - [SIWI raises deaf students' genre-specific writing motivation for both recounts and information reports](siwi-raises-writing-motivation.md) — related
+- [The Sentences curriculum improved first-grade sentence-writing outcomes compared to business-as-usual instruction, with moderate effect sizes](sentences-rct-sentence-level-effects.md) — related

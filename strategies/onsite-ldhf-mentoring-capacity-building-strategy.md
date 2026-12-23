@@ -58,6 +58,7 @@ The authors' recommendation is that, in their words, "capacity building among he
 - [Deliver low-cost ongoing lay health worker training via onsite educational outreach with peer trainers plus a point-of-care reference tool, during regular work hours and without stipends](onsite-educational-outreach-point-of-care-tool-strategy.md)
 - [Cascade (peer) training model for affordable scale-up of RDT skills](cascade-peer-training-model-rdt-scale-up.md)
 - [Use existing facility-level meetings to train in-charges, who then cascade written materials and peer discussions to peers at their workplace, as a complement to formal large-group in-service education](peer-discussion-cascade-in-service-education.md)
+- [Facility-based peer-to-peer practice with peer cards plus mentorship visits every 3 months after initial training](peer-card-practice-plus-3-month-mentorship-strategy.md)
 
 ## Examples
 -

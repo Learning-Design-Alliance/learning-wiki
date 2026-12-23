@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Sason H 2020: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q3 i2` At the 4-month follow-up, the Within-Text group continued to significantly outperform the control group on total scientific literacy but did not significantly outperform the Extra-Text group. [→ Sason H 2020](#sason-h-2020)

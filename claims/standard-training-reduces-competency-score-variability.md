@@ -49,3 +49,4 @@ Difference-in-differences comparison of standard deviations of total competency 
 - [In multivariate analysis, participation in standard clinical training was not significantly associated with mean increase in total competency score](training-participation-not-significant-multivariate.md) — related
 - [Provincial-hospital training venue was positively associated, and higher baseline competency negatively associated, with mean increase in total competency score](provincial-hospital-and-low-baseline-predict-greater-gains.md) — related
 - [Game-based preparation reduces variability in residents' clinical competency levels before classroom training](game-preparation-reduced-competency-variability.md) — related
+- [Score dispersion decreased from pre-test to post-test among children in one uncontrolled pre-post study, with more homogeneous oral-language performance observed at post-test](oral-language-dispersion-reduction-homogeneity.md) — related

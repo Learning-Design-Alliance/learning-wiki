@@ -42,6 +42,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1`–`r2` · `q2`
 > **Currency** · newest study 2023 · checked against its sources 2026-12-11 (automated, 3 of 3 entries) · not reviewed by a person
+> **Design limits** · Eckert M 2023: groups were assigned but students were analysed as independent · Eckert M 2023 (2): groups were assigned but students were analysed as independent · Eckert M 2023 (3): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Intervention-group students completed significantly more math exercises at post-measure than at pre-measure after 2 weeks of the token-based game. [→ Eckert M 2023](#eckert-m-2023)

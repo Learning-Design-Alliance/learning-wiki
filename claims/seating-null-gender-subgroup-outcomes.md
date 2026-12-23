@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Bluteau J 2022: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Bluteau J 2022 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` Boys' wellbeing did not differ significantly between fixed and flexible groups (p = 0.492), though fixed-group boys scored descriptively higher. [→ Bluteau J 2022](#bluteau-j-2022)

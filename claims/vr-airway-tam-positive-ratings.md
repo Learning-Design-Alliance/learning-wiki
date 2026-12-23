@@ -55,3 +55,4 @@ Pre- and post-simulation TAM surveys with 7 attending physicians (emergency medi
 - [Expert clinicians evaluate the VR interprofessional team training prototype as feasible and useful for medical training](expert-endorsement-vr-interprofessional-training-feasible.md) — related
 - [The VR group performed better on the critical OSCE A step of positioning the head and clearing the airway](vr-group-better-airway-positioning-step.md) — related
 - [Technology acceptance was high for both VR variants, with the simpler controller-based VRlow rated significantly easier and more enjoyable than the hand-tracking VRhigh](vrlow-higher-technology-acceptance-than-vrhigh.md) — related
+- [Intervention-group students rated the 3D body anatomy software favorably on both technology acceptance model dimensions of perceived usefulness and perceived ease of use](3d-body-software-tam-perceived-usefulness-ease-of-use.md) — related

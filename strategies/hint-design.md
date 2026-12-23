@@ -85,6 +85,7 @@ Well-designed hints keep learners in productive struggle rather than either flou
 - [Provide real-time hints and automated feedback on qualitative analysis within an unconstrained online problem-solving environment](pslp-real-time-hints-and-text-feedback-strategy.md)
 - [Deliver interventionist dynamic assessment mediation as written hint forms graduated from the most implicit to the most explicit hint](interventionist-da-graduated-written-hint-forms.md)
 - [Author hint messages that tell the same information the scaffolding questions ask](tell-hints-matched-to-scaffold-questions.md)
+- [When learners reach Frustration, pair explicit step-by-step guidance with encouraging feedback to keep attention on the task](frustration-encouraging-feedback-strategy.md)
 
 ## Examples
 - **[ASSISTments](https://www.assistments.org)** — online math homework system with structured hint ladders; research using its logged hint data showed that bottom-out hint usage predicts lower learning gains [+M]

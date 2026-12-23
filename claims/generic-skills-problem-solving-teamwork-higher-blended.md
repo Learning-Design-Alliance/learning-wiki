@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Doyle AJ 2024 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` On the Generic Skills scale, blended learning students reported significantly greater development of problem-solving skills and teamwork ability than online flipped classroom students. [→ Doyle AJ 2024](#doyle-aj-2024)

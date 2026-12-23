@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Lundgren T 2021: no comparison group · Lundgren T 2021 (2): no comparison group (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i?` 100% of ACT-trained players stated they would recommend the training program to other ice hockey players. [→ Lundgren T 2021](#lundgren-t-2021)

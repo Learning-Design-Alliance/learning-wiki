@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Bubchaiya 2022: no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Experimental participants rated their attitudes toward word part strategy instruction highly on a 15-item five-point Likert questionnaire, with 14 statements scoring high and one very high. [→ Bubchaiya 2022](#bubchaiya-2022)

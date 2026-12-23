@@ -102,6 +102,11 @@ The review's design recommendation is that educators should not seek to replace 
 - [Use gamified mobile-based learning as a complementary adjunct to, not a replacement for, routine laboratory internship training](gamified-mobile-learning-as-complementary-adjunct-strategy.md)
 - [Use VR simulation alongside, not instead of, traditional video in teacher education](use-vr-alongside-video-teacher-education.md)
 - [Incorporate digital games as a supplement in clinical education and workplace-based training](supplement-clinical-education-with-digital-games.md)
+- [Integrate VR and video-based materials into hybrid, self-directed medical procedural training rather than as stand-alone replacements](hybrid-vr-video-procedural-training-strategy.md)
+- [Integrate low-cost gamified smartphone indirect vision training as an adjunct in undergraduate preclinical dental curricula](low-cost-gamified-indirect-vision-curriculum-integration.md)
+- [Consider microlearning as a complementary instructional approach for updating specialized clinical knowledge](microlearning-as-complementary-clinical-update-strategy.md)
+- [Combine targeted formative OSCE simulation with complementary didactic and active-learning activities in a staged blended design](staged-simulation-plus-didactic-blend-strategy.md)
+- [Integrate virtual laboratories into biology lessons as a supplementary resource with teacher training and technical support](virtual-lab-supplementary-integration-strategy.md)
 
 ## Examples
 -

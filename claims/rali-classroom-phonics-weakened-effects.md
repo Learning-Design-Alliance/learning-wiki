@@ -49,3 +49,4 @@ Post hoc analysis of teacher questionnaire data in the same RCT, reported in the
 - [Tier 2 small-group teaching after 10 weeks of Tier 1 produced additional gains in phonological awareness, non-word reading and spelling](bsla-tier2-additional-benefit.md) — related
 - [Explicit and systematic instruction in phonological awareness, letter knowledge, and phonics improves children's word-decoding skills](explicit-systematic-phonics-improves-decoding.md) — a broader claim this one bears on
 - [Attendance at classroom phonics lessons uniquely predicted gains in letter-sound knowledge and phoneme blending](attendance-predicts-letter-sound-phoneme-blending.md) — related
+- [The Phonics+GL group improved more than the Phonics only group on paper-based letter sound knowledge and on all in-game measures](gl-rime-added-value-letter-sound-knowledge.md) — related

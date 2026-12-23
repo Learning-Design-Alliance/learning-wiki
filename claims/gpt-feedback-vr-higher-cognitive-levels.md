@@ -58,3 +58,5 @@ Randomized controlled trial in which 81 undergraduate students were randomly ass
 - [VR temporal demands during short testing quizzes are significantly lower than traditional paper-based testing](vr-short-testing-quizzes-lower-temporal-demands.md) — related
 - [Feedback-based pedagogy significantly improves knowledge mastery in nanomedicine education compared to traditional didactic instruction](feedback-pedagogy-improves-nanomedicine-knowledge-mastery.md) — related
 - [ChatGPT and Google groups significantly outperformed the control group on the immediate knowing-and-understanding (Task 1) assessment](chatgpt-google-outperform-control-task1-assessment.md) — related
+- [Among second-year vocational students learning through design thinking and VR technology, engineering drawing ability was significantly higher at post-test than at pre-test within that group](design-thinking-vr-raises-vocational-engineering-drawing-ability.md) — related
+- [VR-based learning significantly enhances historical retention compared to traditional instruction in history education](vr-enhances-historical-retention.md) — related

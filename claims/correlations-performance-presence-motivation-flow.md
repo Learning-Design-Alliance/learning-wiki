@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Christopher Keller 2025: no comparison group (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q3 i2` Pearson correlations showed a significant negative small correlation between outcome and presence (r = −0.26), a significant positive moderate correlation with motivation (r = 0.32), and no correlation with flow (r = 0.18, p = .112). [→ Christopher Keller 2025](#christopher-keller-2025)

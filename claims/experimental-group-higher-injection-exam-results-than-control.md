@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Galya Georgieva-Tsaneva 2025: the intervention came bundled with another change · Galya Georgieva-Tsaneva 2025 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` After the one-year experiment, the experimental group trained with innovative interactive technologies showed statistically significant higher results in mastering the four injection techniques than the control group. [→ Galya Georgieva-Tsaneva 2025](#galya-georgieva-tsaneva-2025)

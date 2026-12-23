@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Sheng Qian Yew and Mohd Firdaus Ismail 2025: the intervention came bundled with another change · Sheng Qian Yew and Mohd Firdaus Ismail 2025 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q3 i?` Female intervention participants improved significantly on both OH-EOM (p < 0.001) and SCEQ (p = 0.025), while SIQ remained unchanged. [→ Sheng Qian Yew and Mohd Firdaus Ismail 2025](#sheng-qian-yew-and-mohd-firdaus-ismail-2025)

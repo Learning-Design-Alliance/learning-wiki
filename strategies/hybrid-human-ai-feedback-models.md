@@ -51,6 +51,7 @@ The authors propose hybrid feedback models enabling human–AI collaboration in 
 - [Train AI feedback models on context-specific educational data including student, course and instructor data](train-ai-on-context-specific-educational-data.md)
 - [Integrate ChatGPT as a feedback resource alongside peer feedback for essay writing in higher education](integrate-chatgpt-with-peer-feedback-essays.md)
 - [Pair AI-generated mentoring with human judgment when scaling teacher education](pair-ai-mentoring-with-human-judgment-teacher-training.md)
+- [Use a hybrid feedback model combining individual performance-specific feedback with group-based reflective discussion after OSCEs](hybrid-individual-group-osce-feedback-strategy.md)
 
 ## Examples
 -

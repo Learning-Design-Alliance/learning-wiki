@@ -53,6 +53,7 @@ The article recommends a hybrid arrangement in which ChatGPT and human teachers 
 - [Implement AI in assessment as a hybrid support tool for low-stakes, formative stages while humans retain final grading authority](hybrid-ai-human-assessment-implementation.md)
 - [Use automatic reflection classification for preliminary feedback and workload support, with final assessment retained by educators](automated-reflection-preliminary-feedback-educator-final.md)
 - [Deploy the chatbot as a support tool alongside human teaching, with teachers using conversation logs to diagnose student weaknesses](chatbot-as-support-tool-teacher-logs.md)
+- [Use a hybrid feedback model combining individual performance-specific feedback with group-based reflective discussion after OSCEs](hybrid-individual-group-osce-feedback-strategy.md)
 
 ## Examples
 -

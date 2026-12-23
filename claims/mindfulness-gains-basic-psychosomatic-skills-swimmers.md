@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A three-week pre-swim mindfulness program produced larger pre-to-post gains in basic and psychosomatic mental skills than standard training in youth swimmers
-description: A three-week pre-swim mindfulness program produced larger pre-to-post gains in basic and psychosomatic mental skills than standard training in youth swimmers
+title: "A three-week pre-swim mindfulness program was followed by larger gains in self-reported basic and psychosomatic mental skills than standard training in youth swimmers"
+description: "A three-week pre-swim mindfulness program was followed by larger gains in self-reported basic and psychosomatic mental skills than standard training in youth swimmers"
 id: mindfulness-gains-basic-psychosomatic-skills-swimmers
 status: review
 generated:
@@ -20,15 +20,15 @@ sources:
     rigour: 2
 ---
 
-# A three-week pre-swim mindfulness program produced larger pre-to-post gains in basic and psychosomatic mental skills than standard training in youth swimmers
+# A three-week pre-swim mindfulness program was followed by larger gains in self-reported basic and psychosomatic mental skills than standard training in youth swimmers
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Post-hoc comparisons showed the experimental group achieved greater gains than the control group in basic (d = 2.02) and psychosomatic (d = 2.83) mental skills after a three-week mindfulness intervention. [→ Sifi 2026](#sifi-2026)
-`q3 i?` Significant time × group interactions were detected for basic skills (F = 9.33, p = 0.005, η²p = 0.25) and psychosomatic skills (F = 26.34, p < 0.001, η²p = 0.49, large). [→ Sifi 2026](#sifi-2026)
+`q3 i?` Post-hoc comparisons showed the experimental group achieved greater gains than the control group in basic (d = 2.02) and psychosomatic (d = 2.83) mental skills after a three-week mindfulness intervention (self-reported). [→ Sifi 2026](#sifi-2026)
+`q3 i?` Significant time × group interactions were detected for basic skills (F = 9.33, p = 0.005, η²p = 0.25) and psychosomatic skills (F = 26.34, p < 0.001, η²p = 0.49, large) (self-reported). [→ Sifi 2026](#sifi-2026)
 
 ## Evidence
 

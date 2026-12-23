@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Ballarini F 2013: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i?` The percentage of correct answers to hard-difficulty questions about the story was increased in groups that had a novel science lesson 1 hour before or after the reading, but not at 4 hours; easy questions showed no significant changes. [→ Ballarini F 2013](#ballarini-f-2013)

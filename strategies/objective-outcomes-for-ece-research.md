@@ -51,6 +51,7 @@ The authors recommend that "Future studies should prioritize using objective out
 - [Study empathy in clinical encounters using observational and qualitative methods rather than self-report alone](observational-qualitative-empathy-research-strategy.md)
 - [Use multiple actors, accent types, scripts and OSCE scenarios in future examiner-bias experiments to improve blinding and validity](multi-video-variations-examiner-bias-studies.md)
 - [Use an OSCE with blinded standardized patients and trained observers to assess clinical pharmacy competence](osce-blinded-standardized-patients-pharmacy-assessment-strategy.md)
+- [Evaluate teaching-method effectiveness with objective outcome measures (pre/post knowledge tests and OSCE assessments), not perception questionnaires alone](objective-outcome-measures-teaching-evaluation-strategy.md)
 
 ## Examples
 -

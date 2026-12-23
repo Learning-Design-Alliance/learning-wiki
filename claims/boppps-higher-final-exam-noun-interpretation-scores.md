@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Dachuan Fan 2024: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Students taught with the BOPPPS model achieved a statistically significantly higher comprehensive final examination total score than traditionally taught students. [→ Dachuan Fan 2024](#dachuan-fan-2024)

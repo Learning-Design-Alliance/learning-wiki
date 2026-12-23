@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Zhang X 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i2` After controlling for pre-test levels, the main effect of intervention group on motor ability was significant, with the sports skill group showing the most pronounced improvement. [→ Zhang X 2026](#zhang-x-2026)
@@ -47,3 +48,4 @@ ANCOVA of the 12-week cluster RCT (n = 62 junior high students in fitness, sport
 - [Sports skill instruction produced greater physical fitness gains, with a significant gender difference in physical fitness](sports-skill-pe-greater-physical-fitness-gains.md) — related
 - [Multisport enriched PE produces no differential improvement in sport-specific basketball and soccer skills beyond a time effect in both groups](multisport-enriched-pe-no-sport-specific-skill-effects.md) — reports the opposite
 - [A multisport enriched PE intervention improves fundamental motor skill competence in fifth graders while traditional PE shows deterioration](multisport-enriched-pe-improves-motor-competence-grade5.md) — related
+- [SGTM raises posttest physical self-esteem in junior high PE after baseline adjustment](sgtm-raises-physical-self-esteem-pe.md) — related

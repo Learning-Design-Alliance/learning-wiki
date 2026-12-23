@@ -57,3 +57,4 @@ Meta-analysis (RevMan 5.4) of four RCTs using objective examinations, with 110 A
 - [Analogies taught in small groups did not produce a statistically significant difference in clinical-case exam performance compared with traditional instruction in a wound-healing unit.](analogies-small-groups-no-significant-difference-surgery.md) — related
 - [Both PBL formats improve knowledge versus conventional teaching](pbl-improves-knowledge-versus-conventional-teaching.md) — related
 - [AI-assisted PBL-CBL combined teaching raises medical interns' clinical skill examination scores in post-herpetic neuralgia compared with lecture-based teaching](ai-pbl-cbl-improves-clinical-skill-examination-scores.md) — a narrower finding that bears on this claim
+- [AI-CAS-PBL students scored higher than conventional PBL and LBL students on all four post-intervention clinical reasoning rubric outcomes](ai-cas-pbl-higher-clinical-reasoning-rubric.md) — related

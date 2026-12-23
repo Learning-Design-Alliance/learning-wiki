@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Christian Elsenbast 2024: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` After a virtual case simulation, both groups showed high intrinsic motivation (mean 5.32/7), acceptable sense of spatial presence (mean 4.24/6), and usability near the acceptability cut-off (mean 68.54/100). [→ Christian Elsenbast 2024](#christian-elsenbast-2024)

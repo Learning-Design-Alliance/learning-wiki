@@ -56,6 +56,7 @@ The authors recommend that educational programs treat Generative AI literacy —
 - [Incorporate structured AI-literacy, including prompt formulation and critical evaluation of AI output, into STEM education](structured-ai-literacy-stem-strategy.md)
 - [Use one-off AI literacy workshops as entry points supported by sustained, systemic curriculum integration](workshops-as-entry-points-with-sustained-integration.md)
 - [Treat AI-generated solutions as worked-example-like objects for analysis that students reconstruct, question, and test](ai-solutions-as-objects-for-analysis.md)
+- [Include question sequencing in AI literacy instruction, alongside prompt formulation](ai-literacy-question-sequencing-strategy.md)
 
 ## Examples
 -

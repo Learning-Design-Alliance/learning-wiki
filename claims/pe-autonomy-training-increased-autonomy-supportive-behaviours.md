@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Tessier 2008: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q2 i3` Teachers who attended the informational session and individualised guidance programme used more autonomy-supportive behaviours than control teachers. [→ Tessier 2008](#tessier-2008)

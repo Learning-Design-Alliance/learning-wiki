@@ -13,7 +13,7 @@ generated:
 # Measurement
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 35 claims (26 show a difference, 5 mixed, 4 no difference) · 25 studies (9 causal, 7 qualitative, 4 design, 3 associational, 1 review, 1 theoretical), `q1`–`q3` · 3 of 25 report an effect size · 34 claims rest on one study
+> **Evidence** · 36 claims (27 show a difference, 5 mixed, 4 no difference) · 26 studies (10 causal, 7 qualitative, 4 design, 3 associational, 1 review, 1 theoretical), `q1`–`q3` · 4 of 26 report an effect size · 35 claims rest on one study
 
 ## Description
 Measurement, as a mathematical skill, is identifying an attribute of something (its length, area, volume or duration) and comparing it with a unit that has the same attribute (an inch, a square centimetre, a minute), so that the attribute gets a number that can be reasoned with and calculated with. The Learner Variability Navigator describes it as the basis of scientific inquiry and a way into other mathematics, including estimation, fractions and [statistical reasoning](statistical-reasoning.md). It is assessed with instruments that separate spatial or conceptual reasoning about length, distance, perimeter, area and volume from the use of formulas.
@@ -72,6 +72,7 @@ LVN follows it from grade 3 to grade 10. It draws on [spatial ability](spatial-a
 - [Concept-only instruction produced the greatest procedural transfer in a laboratory equivalence study](../claims/concept-only-instruction-greatest-procedural-transfer.md) [+M] — measured as an outcome of the instruction studied
 - [Only-conceptual instruction showed slightly, non-significantly better performance than procedural-then-conceptual instruction (48 % vs 42 % correct at posttest)](../claims/only-conceptual-vs-procedural-then-conceptual-area-perimeter.md) [-M] — measured as an outcome of the instruction studied
 - [Two iterations of conceptual instruction produced better retention of procedural knowledge than combined instruction](../claims/conceptual-instruction-better-retention-procedural-knowledge.md) [+W] — measured as an outcome of the instruction studied
+- [The HBMR program improved preschool children's measurement, data analysis, and overall mathematical reasoning scores from pre-test to post-test](../claims/hbmr-improves-preschool-mathematical-reasoning.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Measurement Skills Assessment (MeSA)** (Vasilyeva et al., 2009): Assesses students' reasoning about Measurement concepts (including length, distance, perimeter, area, and volume) and captures spatial/conceptual vs. formula-based Measurement skills.

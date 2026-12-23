@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Triebner 2024: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i2` Fourth-year medical students taught with the SDT-based concept reported significantly greater intrinsic motivation (IMI interest/enjoyment) after the course than control students. [→ Triebner 2024](#triebner-2024)

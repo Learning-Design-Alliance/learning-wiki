@@ -53,6 +53,7 @@ The article describes Google Cardboard-style headsets, which resemble goggles an
 - [Use accessible SV-IVR (360-degree video with cardboard goggles) as a low-cost VR alternative when field visits are impossible](../strategies/sv-ivr-accessible-alternative-strategy.md)
 - [Provide hands-on support for first-time low-cost VR use, or default to 360° videos without headsets](../strategies/hands-on-support-or-headset-free-360-video.md)
 - [Deploy brief school-based VR nutrition education using inexpensive headsets to supplement health concepts](../strategies/school-based-vr-nutrition-supplementation-strategy.md)
+- [Use smartphones with low-cost Cardboard VR headsets to bring culturally grounded immersive learning to under-resourced Indigenous communities](../strategies/smartphone-cardboard-vr360-digital-inclusion-strategy.md)
 
 ## Key Sources
 - Pilgrim, J. M., & Pilgrim, J. (2016). The use of virtual reality tools in the reading-language arts classroom. Texas Journal of Literacy Education, 4(2). https://portal.issn.org/resource/ISSN/2374-7404

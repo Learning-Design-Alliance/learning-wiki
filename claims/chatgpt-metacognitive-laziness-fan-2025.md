@@ -93,3 +93,4 @@ A conceptual framework paper (a five-stage AI-literacy continuum, with a design-
 - [ChatGPT-based writing instruction improved learners' writing skills and motivation, and in one program teacher self-efficacy, relative to controls](chatgpt-instruction-improves-writing-skills-motivation.md) — reports the opposite
 - [Pedagogical agent communication enhances learning through intrapersonal processes of motivation, self-regulation, self-efficacy, and metacognition](pa-communication-intrapersonal-processes.md) — related
 - [Chatbot usage improves tenth-grade students' knowledge quality in physics self-study](chatbot-usage-improves-physics-knowledge-quality.md) — related
+- [The SRL training did not improve essay performance, domain-knowledge gains, or learning transfer relative to the control training](srl-training-no-outcome-benefits-adolescents.md) — related

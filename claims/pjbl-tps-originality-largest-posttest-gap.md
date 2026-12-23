@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Meng-Meng Li and Chia-Ching Tu 2024: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` On the post-test originality subtest, the experimental group outperformed the control group, and the authors identify originality as the aspect with the most significant increase. [→ Meng-Meng Li and Chia-Ching Tu 2024](#meng-meng-li-and-chia-ching-tu-2024)

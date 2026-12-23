@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Mujiono 2021: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` EFL university students who learned sociolinguistics through e-learning-based instruction scored significantly higher on the post-test than students taught face-to-face (mean 73.425 vs 67.222, significance .002 < .05). [→ Mujiono 2021](#mujiono-2021)

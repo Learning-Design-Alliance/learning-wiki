@@ -60,3 +60,4 @@ In the simultaneous and sequential relationship matrices from the multimodal cod
 - [Working with concrete materials such as styrofoam spheres and light sources pushed students away from lived-experience answers toward spatially relating the three bodies](concrete-materials-shift-student-responses.md) — related
 - [VR enables collaborative learning through shared virtual spaces regardless of physical location](vr-shared-virtual-space-collaboration.md) — related
 - [A collaborative VR feature lets faculty mark corrections directly on student 3D models and view them at 1:1 scale](vr-collab-faculty-feedback-overlay.md) — related
+- [Qualitative interviews attribute VR knowledge retention to embodied participation](qualitative-embodied-participation-retention.md) — related

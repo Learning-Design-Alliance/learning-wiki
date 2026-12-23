@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Jeon Jaehee 2021: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q2 i?` Both groups increased SDLA pre-to-post, but the PBL group's gain was significantly larger (t = 1.506, p = 0.048). [→ Jeon Jaehee 2021](#jeon-jaehee-2021)

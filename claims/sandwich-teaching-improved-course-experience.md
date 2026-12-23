@@ -66,3 +66,4 @@ Same CEQ comparison: the good teaching domain (38.86 vs 36.06) did not differ si
 ## Related Claims
 - [MOOC-HFS blended model improves course experience across all CEQ subscales with large effect sizes](mooc-hfs-improves-course-experience-ceq.md) — related
 - [E-learning participants reported significantly higher course experience on the Good Teaching, Clear Goals and Standards, and Appropriate Workload scales, with no difference on Appropriate Assessment or Generic Skills](e-learning-higher-ceq-good-teaching-goals-workload.md) — related
+- [Integrated-group students showed higher post-training learning motivation and course satisfaction, with no between-group difference in perceived workload](integrated-higher-motivation-satisfaction-workload-null.md) — related

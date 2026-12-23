@@ -76,3 +76,4 @@ Table 1 entry for Jacob et al. (2019a), a preschooler SRL training study (n = 23
 - [Young children’s EF skills show a robust positive relationship with academic outcomes in preschool through third grade](ef-correlates-academic-outcomes-preschool-third-grade.md) — related
 - [Cognitive training in preschoolers shows significant far-transfer effects to untrained executive processes, with no significant difference between near and far transfer](far-transfer-among-executive-processes-preschoolers.md) — reports the opposite
 - [At posttest, executive functioning outcomes were significantly correlated with intervention condition (r = −0.54)](posttest-ef-condition-correlation.md) — related
+- [Functional activation of metacognitive strategy functions declines as transfer distance increases, with a smaller training-control gap at far distance](functional-activation-declines-with-transfer-distance.md) — related

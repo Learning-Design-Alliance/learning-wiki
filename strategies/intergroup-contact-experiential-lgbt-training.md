@@ -51,6 +51,7 @@ The article recommends that trainings and continuing education programs move bey
 - [Combine push-based mobile learning with simulation practice and tiered content in a push-practice-feedback loop](push-plus-simulation-hybrid-nursing-education-strategy.md)
 - [Use simulation-based training, case-based learning and repeated visual calibration exercises to strengthen pressure injury staging competence](simulation-case-based-visual-calibration-pi-staging.md)
 - [Complement traditional teaching with experiential dHealth formats such as hackathons and capstone projects, covering fundamental technologies broadly before AI](experiential-dhealth-curriculum-strategy.md)
+- [Use active, interactive learning strategies including case-based learning, simulation, scenarios, and AI-assisted activities in sustainability education](active-learning-strategies-sustainability-education.md)
 
 ## Examples
 -

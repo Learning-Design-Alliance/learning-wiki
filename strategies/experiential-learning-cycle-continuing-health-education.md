@@ -49,6 +49,7 @@ The article recommends structuring continuing health education around Kolb's fou
 ## Related Strategies
 
 - [Design medication safety continuing education around career-stage needs, self-reflection, communication training, and RCA practice](career-stage-medication-safety-education-strategy.md)
+- [Supplement digital physician education with in-person role-playing–based experiential training to narrow guideline-implementation gaps in chronic disease care](offline-roleplay-supplement-to-digital-physician-education.md)
 
 ## Examples
 -

@@ -73,3 +73,5 @@ Exploratory moderation analysis; the camera × neuroticism interaction was non-s
 - [High-neuroticism, high-conscientiousness, low-extraversion 'brooders' show higher perceived stress than low-neuroticism, low-conscientiousness, high-extraversion 'hedonists'.](brooders-hedonists-stress-typologies.md) — related
 - [Neuroticism, Conscientiousness, Agreeableness, and Extraversion did not significantly moderate the stress–achievement relationship](other-big-five-traits-no-moderation-stress-achievement.md) — related
 - [Camera-on teaching receives higher expert-rated performance than camera-off teaching (d = 1.32), but raters could not be blinded to condition](camera-on-higher-expert-rated-performance.md) — related
+- [Family size was not significantly associated with post-intervention perceived stress after adjustment in the regression model](family-size-null-predictor-post-stress.md) — related
+- [The intervention effect on self-leadership remains significant after controlling for baseline self-efficacy, trait anxiety, neuroticism, and conscientiousness, with no covariate moderation](intervention-effect-robust-to-covariates.md) — related

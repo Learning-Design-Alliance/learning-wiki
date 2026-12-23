@@ -63,6 +63,8 @@ The article's implementable recipe runs: instructors prepare PowerPoint, cases a
 - [Run the MF + CBL course as a two-period sequence: teacher-led CBL discussion first, student micro-film presentations with expert comments second](two-period-cbl-then-micro-film-presentation.md)
 - [Run participatory learning as group case discussion with representative answers and teacher commentary](boppps-participatory-group-case-discussion.md)
 - [PBL-CBL session structure: pre-class preparation, in-class group case analysis, post-class independent learning](pbl-cbl-icd-encoding-classroom-process.md)
+- [Implement BOPPPS-PBL with authentic clinical case problem chains, pre-class materials and quizzes, group problem-solving, and structured summary](boppps-pbl-implementation-strategy.md)
+- [Derive PBL problems and simulation scenarios from learners' pre-test performance and self-identified concerns, then deliver a low-resource simulation model without high-fidelity equipment](needs-driven-low-resource-pbl-simulation-strategy.md)
 
 ## Examples
 -

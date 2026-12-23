@@ -38,7 +38,7 @@ The authors recommend that designers of flipped classroom courses build in metac
 
 ## Claims
 
-- [Metacognitive support delivered via a pedagogical agent in a flipped classroom produces statistically significantly higher self-regulation skills than no such support](../claims/pedagogical-agent-metacognitive-support-raises-self-regulation.md) [+W]
+- [Students given metacognitive support by a pedagogical agent in a flipped classroom reported significantly higher self-regulation than students without it](../claims/pedagogical-agent-metacognitive-support-raises-self-regulation.md) [+W]
 - [Self-regulation skills are important for students to successfully complete the online learning process of the flipped classroom model](../claims/self-regulation-needed-for-flipped-classroom-online-success.md) [~W]
 - [Pedagogical agent communication enhances learning through intrapersonal processes of motivation, self-regulation, self-efficacy, and metacognition](../claims/pa-communication-intrapersonal-processes.md) [+M]
 

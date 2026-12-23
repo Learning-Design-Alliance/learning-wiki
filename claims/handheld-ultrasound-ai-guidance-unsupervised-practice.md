@@ -69,3 +69,4 @@ Review narration of a randomized trial providing a handheld ultrasound device fo
 - [Real-time AI guidance did not significantly improve the overall Cardiac US Score in novices after a short cardiac ultrasound course](ai-guidance-no-overall-cardiac-us-score-gain.md) — related
 - [Novices trained with real-time AI guidance completed the cardiac ultrasound proficiency exam more slowly than non-AI peers](ai-guidance-slower-exam-completion.md) — related
 - [No statistically significant differences between AI-enhanced and non-AI groups on the other individual echocardiography views](ai-guidance-no-gain-other-echocardiography-views.md) — related
+- [Digital-textbook practice produced higher A4C image-interpretation mini-OSCE scores than printed practice in introductory echocardiography](digital-textbook-higher-a4c-mini-osce.md) — related

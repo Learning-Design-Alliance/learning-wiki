@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Khorkova M 2025: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q3 i2` At post-test, TCAM imagination differed significantly between EG1 and EG2, favoring EG2, while imagination improved significantly within all three groups. [→ Khorkova M 2025](#khorkova-m-2025)

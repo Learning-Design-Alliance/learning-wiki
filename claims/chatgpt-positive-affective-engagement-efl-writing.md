@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Hongxia 2025: no comparison group; the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` In the post-intervention questionnaire, more than 70% of experimental-class students held positive attitudes toward ChatGPT's effect on interest, engagement, enjoyment, motivation and learning atmosphere. [→ Hongxia 2025](#hongxia-2025)

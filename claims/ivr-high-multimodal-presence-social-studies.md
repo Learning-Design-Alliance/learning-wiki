@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Huda S. Alazmi · Ghader M. Alemtairy 2024: no comparison group (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i?` The experimental group's overall multimodal presence averaged M = 4.36 (SD = 0.51) on a 5-point scale, with self-presence highest (M = 4.75) and social presence lowest (M = 3.87). [→ Huda S. Alazmi · Ghader M. Alemtairy 2024](#huda-s-alazmi-ghader-m-alemtairy-2024)

@@ -65,3 +65,5 @@ One-way ANOVA on delayed layout-sketch recall scores of 26 participants (7 real-
 - [IVR presentation did not outperform desktop VR on spatial knowledge acquisition despite more accurate spatial representation](ivr-no-advantage-spatial-knowledge.md) — related
 - [Narrow overlay field of view does not significantly impair two-day transfer of spatial memory to an equivalent real-world scenario](small-ofov-no-transfer-effect-two-days.md) — related
 - [Construction students learning via a virtual field trip scored higher on a one-week-delayed knowledge quiz than students learning via an actual field trip](vft-quiz-scores-higher-than-aft.md) — related
+- [Media students' recalling of cultural content was significantly higher at post-test than pre-test after a metaverse-based learning experience, in a pre-test/post-test comparison](metaverse-recall-pre-post-improvement.md) — related
+- [Immersive VR training produced higher spatial understanding of BESS equipment layout than video-based training in engineering students](vr-bess-spatial-understanding-advantage.md) — a narrower finding that bears on this claim

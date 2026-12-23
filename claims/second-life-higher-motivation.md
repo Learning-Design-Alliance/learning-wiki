@@ -54,3 +54,4 @@ Descriptive comparison of motivation items between the 75-student traditional an
 - [University students were significantly more satisfied with Second Life-based teaching activities than with traditional activities](second-life-higher-satisfaction.md) — related
 - [University students perceived improved academic progress in Second Life-based teaching, with a statistically significant difference favouring VR](second-life-perceived-progress.md) — related
 - [No significant difference in perceived ubiquity between Second Life-based and traditional teaching](second-life-ubiquity-no-difference.md) — related
+- [Second-year vocational students learning engineering drawing through design thinking and VR technology achieved significantly higher drawing ability than students learning through the traditional approach](design-thinking-vr-outperforms-traditional-drawing-ability.md) — related

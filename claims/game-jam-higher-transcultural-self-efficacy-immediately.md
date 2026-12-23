@@ -41,6 +41,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3` · `i1` small
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Juan Pimentel 2021 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i1` Game jam learning was associated with higher transcultural self-efficacy immediately after the intervention (cluster-adjusted wt OR 2.03, 95% CI 1.25–3.30). [→ Juan Pimentel 2021 (2)](#juan-pimentel-2021-2)

@@ -49,3 +49,5 @@ Meta-regression over near-transfer effect sizes in the Results near-transfer sec
 - [Working-memory and executive-function training do not differ reliably in their effects, and gains do not vary with training time, adaptivity, or control type](no-moderator-effects-training-type-time-adaptivity.md) — related
 - [Participant and training characteristics show virtually no moderator effects on far transfer](no-moderators-of-far-transfer.md) — related
 - [Working memory training produces a robust near-transfer effect on other memory tasks regardless of control-group type](wm-training-near-transfer-memory-tasks.md) — related
+- [Functional activation of metacognitive strategy functions declines as transfer distance increases, with a smaller training-control gap at far distance](functional-activation-declines-with-transfer-distance.md) — a narrower finding that bears on this claim
+- [The plan-execution gap widens with transfer distance, and most students showing no transfer at far distance still articulate a workable rewriting plan](plan-execution-gap-widens-with-distance.md) — related

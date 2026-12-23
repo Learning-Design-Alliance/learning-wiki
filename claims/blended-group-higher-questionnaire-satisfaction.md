@@ -63,3 +63,5 @@ Anonymous 20-item validated questionnaire (100 points) completed by all 58 stude
 - [A blended professional holistic reflective learning program produced significant time-by-group interaction effects on overall professional competency and all six of its dimensions in geriatric nursing internship students](gee-time-group-interaction-pc-geriatric-nursing.md) — related
 - [Course satisfaction was significantly higher in the DDBOO group than in the LBL group](ddboo-higher-course-satisfaction.md) — related
 - [MTB-based oncology seminars received high student satisfaction, with average survey scores of 75 to 92 out of 100 and no validated learning-outcome measure](high-student-satisfaction-mtb-oncology-seminars.md) — related
+- [PBL-CBL-RISE interns outperformed controls across all five comprehensive competency dimensions, with teamwork improvement the most modest](pbl-cbl-rise-five-competency-dimensions.md) — related
+- [SBL interns reported significantly higher satisfaction with teaching method, professional skills, and overall evaluation](sbl-higher-satisfaction-three-dimensions.md) — related

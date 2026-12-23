@@ -34,6 +34,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2022 · checked against its sources 2026-12-11 (automated, 2 of 2 entries) · not reviewed by a person
+> **Design limits** · Badau 2022 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Experimental-group children showed statistically significant reductions across all behaviour-problem subscales, with a large effect reported for Self-Centred/Explosive problems and medium effects elsewhere, while control-group effects were small (below 0.200). [→ Badau 2022](#badau-2022)

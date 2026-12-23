@@ -61,3 +61,4 @@ Quasi-experimental pre-post comparison of 409 physiotherapy students using Mann�
 - [Role-playing empathy training significantly raises all three Jefferson Scale dimensions — perspective-taking, compassionate care, and standing in patient's shoes — versus control](empathy-training-raises-all-jse-dimensions.md) — related
 - [Students showed a modest increase from retrospective pre-training to post-training in perspective taking, compassionate care, and willingness to show empathic behaviour](modest-pre-post-increase-empathy-factors.md) — related
 - [The intervention significantly increased both engagement dimensions (vigor and dedication) only in the intervened group](cbt-intervention-increases-engagement-vigor-dedication.md) — related
+- [Multimodal AI-supported simulation produced higher baseline-adjusted postintervention self-reported empathy than conventional role-play in undergraduate nursing students](ai-simulation-higher-empathy-nursing-students.md) — related

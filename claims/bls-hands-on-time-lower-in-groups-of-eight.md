@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Mahling et al. 2014: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q3 i?` Effective individual hands-on time was comparable in groups of three and five but significantly lower in groups of eight students per tutor. [→ Mahling et al. 2014](#mahling-et-al-2014)

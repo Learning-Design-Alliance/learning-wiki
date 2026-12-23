@@ -47,3 +47,4 @@ Cross-lagged panel analysis (academic achievement model) in the four-wave sample
 ## Related Claims
 - [Positive risk-taking behaviors exert sustained positive effects on subsequent academic achievement across one academic year in Chinese adolescents](positive-risk-taking-sustained-positive-effect-academic-achievement.md) — related
 - [Positive risk-taking behaviors show a transient negative effect on subsequent academic engagement (T2→T3) with no other significant cross-lagged paths](positive-risk-taking-transient-negative-effect-academic-engagement.md) — related
+- [AAC growth predicted CDMSE growth and CDMSE growth predicted later AAC, forming spiral feedback](aac-cdmse-spiral-feedback.md) — related

@@ -58,3 +58,5 @@ Results section of the multispecialty RCT; Table 1 lists clinical medicine with 
 - [The largest difference between teaching arms was in the laparoscopic procedural assessment, where the ChatGPT-supported arm scored 13.43 points higher](laparoscopic-procedural-assessment-largest-difference.md) — related
 - [The VR group scored significantly higher (+2.17 points) than the 2D video group on residential environment evaluation skills](vr-group-higher-rea-evaluation-skills.md) — related
 - [AI-based learning produced higher assessment scores than traditional-resource-based learning among undergraduate medical students](ai-based-learning-higher-scores-than-traditional-resources.md) — related
+- [A larger share of blended-arm students scored 4 or higher and achieved full marks (88.7% vs. 61.9%; exploratory chi-square 18.71, p < 0.001)](high-mcq-score-proportions-blended-arm.md) — related
+- [VR-based instruction produced significantly higher procedural skill scores than lecture-based instruction in powder bed fusion learning among undergraduates](vr-procedural-skills-pbf-quasi-experiment.md) — related

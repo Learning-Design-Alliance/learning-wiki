@@ -73,6 +73,7 @@ To address scalability, the authors recommend that "future implementations in re
 - [Nursing educators should build their own online micro-video resources matched to their teaching content and learners](educator-built-online-microvideo-resources.md)
 - [Adopt microlearning-based training to support digital skill acquisition and learner autonomy in higher education](adopt-microlearning-training-digital-skills-higher-education.md)
 - [Extend PE learning beyond the classroom with short instructional videos on a collaborative social platform](extend-pe-learning-with-short-videos-social-platform.md)
+- [Balance learning depth against workload in flipped-plus-Mini-CEX implementations](optimize-workload-in-flipped-mini-cex.md)
 
 ## Examples
 -

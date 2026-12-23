@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Jeon Jaehee 2021: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q2 i?` The PBL group's pre-post satisfaction gain was significantly larger than the SDL group's (t = 1.580, p = 0.037); the SDL group's paired change was not significant. [→ Jeon Jaehee 2021](#jeon-jaehee-2021)

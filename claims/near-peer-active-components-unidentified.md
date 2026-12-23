@@ -47,3 +47,4 @@ Authors' interpretation in the Discussion of their own randomised trial; the cou
 ## Related Claims
 - [Intervention-group students scored significantly better than controls at each of the five OSCE stations (ophthalmology, ENT, abdomen, thorax, neurology)](near-peer-better-each-osce-station.md) — possibly the same claim (merge candidate)
 - [Near-peer course participants received substantially higher OSCE grades, with 18 of 25 earning 'very good' versus none in the control group](near-peer-higher-osce-grades.md) — possibly the same claim (merge candidate)
+- [E2R effects reflect the combined format and cannot be attributed to any single visual or typographic adaptation](e2r-combined-format-attribution-limit.md) — related

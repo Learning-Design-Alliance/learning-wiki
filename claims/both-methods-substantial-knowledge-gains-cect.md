@@ -47,3 +47,4 @@ Linear mixed model on 20-item multiple-choice pretest/posttest scores from the R
 ## Related Claims
 - [A VR module and conventional document-based instruction produced no statistically significant difference in declarative knowledge gain for CECT brain imaging (test × group interaction not significant)](vr-vs-document-no-knowledge-gain-difference-cect.md) — related
 - [Year-2 students with less prior clinical exposure showed larger pretest-to-posttest knowledge gains than year-3 students, regardless of instructional method](year-2-students-larger-knowledge-gains.md) — related
+- [Both prompt and control groups showed significant pretest-to-posttest gains in declarative and procedural knowledge, with no between-group posttest differences](no-posttest-difference-proximity-prompts-vr.md) — related

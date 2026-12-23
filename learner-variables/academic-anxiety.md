@@ -13,7 +13,7 @@ generated:
 # Academic Anxiety
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 391 claims (259 show a difference, 70 mixed, 62 no difference) · 252 studies (89 causal, 87 associational, 33 review, 16 quant-synthesis, 10 design, 9 qualitative, 8 theoretical), `q1`–`q4` · 62 of 252 report an effect size · 378 claims rest on one study
+> **Evidence** · 399 claims (261 show a difference, 72 mixed, 66 no difference) · 259 studies (96 causal, 87 associational, 33 review, 16 quant-synthesis, 10 design, 9 qualitative, 8 theoretical), `q1`–`q4` · 63 of 259 report an effect size · 386 claims rest on one study
 
 ## Description
 Academic anxiety is fear or tension aroused by a subject or by being evaluated in it. The research mostly studies three forms: mathematics anxiety, test anxiety and foreign-language anxiety, each measured with self-report scales. Anxiety predicts lower performance, partly because worry takes up [working memory](working-memory.md); it moderates instructional effects (timed or high-stakes formats hurt anxious learners more); and it is an outcome that some designs reduce, such as low-stakes practice testing and expressive writing before an exam. It is a narrower case of [affect regulation](affect-regulation.md).
@@ -445,7 +445,15 @@ Academic anxiety is fear or tension aroused by a subject or by being evaluated i
 - [Test anxiety remained static across time points and did not differ between VR and control groups](../claims/test-anxiety-static-no-vr-effect.md) [-W] — measured as an outcome of the instruction studied
 - [Within the VR group, state and trait anxiety decreased significantly from pre-test to post-test, while the control group showed no significant change](../claims/vr-group-within-group-anxiety-decrease-control-null.md) [+W] — measured as an outcome of the instruction studied
 - [AI chatbot use in EFL is associated with increased learner confidence and reduced language anxiety](../claims/ai-chatbots-reduce-language-anxiety-raise-confidence-efl.md) [+M] — measured as an outcome of the instruction studied
-- [DCI fostered metalinguistic lexical sensitivity and reduced foreign-language anxiety by letting students validate choices with corpus data](../claims/dci-lexical-sensitivity-and-confidence.md) [+M] — measured as an outcome of the instruction studied
+- [Students taught with DCI reported attending more to sentence patterns in the corpus and feeling less anxious because they could validate choices with corpus data](../claims/dci-lexical-sensitivity-and-confidence.md) [+M] — measured as an outcome of the instruction studied
+- [Effects were larger for cognitive and state anxiety than for somatic anxiety, and state-anxiety effects (η2p = 0.108) were smaller than trait-anxiety effects (η2p = 0.215) in this program](../claims/pst-cognitive-versus-somatic-state-versus-trait-anxiety-pattern.md) [~M] — measured as an outcome of the instruction studied
+- [No statistically significant correlation was found between STAI-State anxiety and OSCE2 performance in either group](../claims/stai-osce-no-correlation.md) [-M] — learners who differ on it differ in outcomes
+- [No statistically significant difference in anxiety change (STAI-Y1) between the three teaching modalities before an LP OSCE](../claims/no-stai-anxiety-change-difference-three-modalities.md) [-M] — measured as an outcome of the instruction studied
+- [Students in the MLP-SRL program reported reduced mathematics anxiety and more positive feelings toward mathematics](../claims/mlp-srl-reduced-math-anxiety-reports.md) [+W] — measured as an outcome of the instruction studied
+- [The overall multivariate group-by-wave interaction did not reach significance, and interactions for depression, anxiety, stress, and teamwork perceptions were not statistically significant](../claims/null-interactions-distress-teamwork.md) [-M] — measured as an outcome of the instruction studied
+- [The workshop did not significantly reduce OSCE2 exam-related state anxiety, with numerically higher anxiety in the intervention group](../claims/osce-tutoring-anxiety-not-reduced.md) [-M] — measured as an outcome of the instruction studied
+- [Training in Wolters' motivational regulation strategies significantly reduces posttest test anxiety among undergraduate students after adjustment for pretest scores](../claims/motivational-regulation-training-reduces-test-anxiety.md) [+M] — measured as an outcome of the instruction studied
+- [Within-group changes differed between groups: the Kahoot group reduced test anxiety, state anxiety, trait anxiety, and total CSI scores, while the paper-based group reduced only test anxiety](../claims/kahoot-within-group-changes-versus-paper.md) [~M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Do learners with higher anxiety about a subject or a test achieve less in it?* [Math anxiety has a small-to-moderate negative correlation with math achievement (r = −.28) in a meta-analysis of correlations from 223 studies](../claims/math-anxiety-degrades-performance.md) [+M]

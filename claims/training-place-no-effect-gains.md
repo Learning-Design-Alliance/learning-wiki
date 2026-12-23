@@ -50,3 +50,4 @@ Kruskal–Wallis tests comparing training-period gain scores of children trainin
 - [Exploratory subgroup and correlation analyses show mostly no significant differences in benefit or experience scores by child and family characteristics](aac-perceptions-null-subgroup-associations.md) — related
 - [The three groups did not differ in prior achievement before the Force and Motion intervention](pretest-homogeneity-writing-groups.md) — related
 - [Brain injury type and location do not affect task performance or appreciation ratings of the serious game](no-brain-injury-type-location-effects-usability.md) — related
+- [Exploratory patterns show all learning-preference subgroups achieved high N-Gain, with the active–reflective subgroup scoring highest (H(2) = 8.74; p = 0.013)](exploratory-preference-profile-ngain-patterns.md) — related

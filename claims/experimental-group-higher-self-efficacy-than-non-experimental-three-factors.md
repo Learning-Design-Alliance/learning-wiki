@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Semilarski 2021: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` Compared with a similar non-experimental student group, the experimental group showed significantly higher perceived self-efficacy in three 21st century skills factors after the intervention, while the difference was not statistically significant in the changeability of scientific knowledge and responsible citizenship. [→ Semilarski 2021](#semilarski-2021)

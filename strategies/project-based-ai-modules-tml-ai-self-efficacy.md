@@ -41,7 +41,7 @@ The article recommends that engineering programmes explicitly include learning a
 ## Claims
 
 - [Engineering candidates' self-reported AI self-efficacy perceptions rose significantly from pre-test to post-test after a six-week AI applications intervention, in one uncontrolled pre-post study](../claims/ai-applications-increase-ai-self-efficacy-engineering-students.md) [+M]
-- [Engineering candidates' techno-mathematical literacy scores rose significantly from pre-test to post-test after a six-week AI applications intervention, in one uncontrolled pre-post study](../claims/ai-applications-increase-tml-engineering-students.md) [+M]
+- [Engineering candidates' self-reported techno-mathematical literacy rose significantly from pre-test to post-test after a six-week AI applications intervention, in one uncontrolled pre-post study](../claims/ai-applications-increase-tml-engineering-students.md) [+M]
 
 ## Related Strategies
 

@@ -50,3 +50,4 @@ Between-group Mann–Whitney U comparisons of 194 students (experimental n = 108
 - [The impact of service-learning on civic competencies differs across institutional contexts: significant institution × group interactions](sl-effects-context-dependent-institution-interaction.md) — related
 - [The course produced no measurable increase in civic engagement or political action, and scores on both were low](sis-course-no-civic-engagement-effect.md) — reports the opposite
 - [Item-level analysis shows Civic Action gains reflect intentions for future civic activity rather than current participation, and Social Justice shifts concern structural inequality](sl-gains-driven-by-future-civic-intentions.md) — a narrower finding that bears on this claim
+- [Service-Learning significantly increases student teachers' socioeducational commitment, including awareness of social justice and socioeducational action](service-learning-increases-socioeducational-commitment.md) — related

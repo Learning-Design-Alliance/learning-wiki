@@ -54,3 +54,4 @@ Survey measures administered in September and May to all sixth graders, using 5-
 - [Dominican children report higher school belonging than all other ethnic groups, and all ethnic-minority groups report higher centrality than European Americans](ethnic-differences-school-belonging-centrality.md) — related
 - [Mastery orientation, value, belonging, self-efficacy, and SRL show small demographic differences by gender, ethnicity, and grade](demographic-correlates-identity-motivation.md) — related
 - [Emotion regulation interventions increase lower-income students' reappraisal of test anxiety as enhancing rather than debilitating](emotion-regulation-increases-lower-income-anxiety-reappraisal.md) — related
+- [The intervention is associated with higher school belonging and higher academic self-efficacy than usual support](synergistic-intervention-belonging-self-efficacy.md) — related

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i1` small
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Kaps et al. 2021: the intervention came bundled with another change (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q2 i1` In a pre-post test with 71 students, five multiple-choice questions before and after 'The tilting smartphone' exercise yielded an averaged learning achievement of g = 0.31, interpreted as a mid size effect on understanding of the physical concepts. [→ Kaps et al. 2021](#kaps-et-al-2021)

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Festiyed 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i?` There was a significant difference in 21st-century skills level between the experimental group using Networked-based Inquiry and the control group using Inquiry-based learning (p=0.000). [→ Festiyed 2022](#festiyed-2022)

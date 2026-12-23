@@ -52,3 +52,4 @@ Randomized controlled experiment with 60 undergraduates in China randomly assign
 - [High-immersion VR produced significantly higher enjoyment than video instruction, with a medium effect size](vr-higher-enjoyment-than-video.md) — related
 - [Stereoscopic 3D lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related
 - [The two modified IEQ immersion measures were positively and significantly correlated, supporting the modified IEQ's reliability](modified-ieq-measures-significantly-correlated.md) — related
+- [Immersive 180° VR video instruction shows no significant advantage over 2D video on quiz-based learning achievement in a single-day trial](vr-180-video-quiz-achievement-no-difference.md) — related

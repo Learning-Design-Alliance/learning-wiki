@@ -50,3 +50,4 @@ Cluster randomized trial; 2×3 mixed ANOVA on the Academic Motivation Scale amot
 - [An expanded 50-minute intervention raised fourth-quarter GPA for sixth graders, driven by lower-achievers](expanded-intervention-raises-fourth-quarter-gpa-study4.md) — related
 - [The growth mindset intervention reduced fixed-mindset beliefs among lower-achieving adolescents, with no significant variation in this effect detected across schools](growth-mindset-reduces-fixed-mindset-beliefs.md) — related
 - [A short online growth mindset intervention improved ninth-grade core-course GPAs among lower-achieving students in a nationally representative US sample](growth-mindset-raises-lower-achiever-gpas-national-experiment.md) — related
+- [Amotivation decreased over time in both groups with no significant Time × Group interaction, so the reduction was not attributable to the intervention](amotivation-decrease-not-intervention-specific.md) — related

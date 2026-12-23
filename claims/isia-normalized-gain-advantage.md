@@ -50,3 +50,4 @@ Descriptive comparison of normalized gain scores <g> (ratio of actual to maximum
 - [The ChatGPT cohort showed negative Hake factors on all three course evaluations, interpreted as a decline in conceptual understanding relative to the control cohort](negative-hake-factor-chatgpt-physics2.md) — related
 - [Hake's Gain was higher in the experimental group than the control group overall and in every thematic unit, with Electric Field and Magnetic Field gains near 0.3](hakes-gain-higher-eg-all-units.md) — related
 - [The IE gain advantage holds across high schools, colleges, and universities, with IE courses about equally effective at each level](ie-gains-across-school-levels.md) — related
+- [The experimental group's mean normalized gain (0.415, moderate) exceeded the control group's (0.093, low), with an unusually large d = 3.02 interpreted descriptively](normalized-gain-proposal-writing-ebook.md) — related

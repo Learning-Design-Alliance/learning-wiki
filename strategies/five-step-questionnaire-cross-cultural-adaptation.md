@@ -52,6 +52,7 @@ A replicable procedure for adapting a validated assessment instrument to a new l
 - [Follow a staged cross-cultural adaptation process with translation, synthesis, back-translation, and pilot testing when adapting a scale to a new language](beaton-cross-cultural-adaptation-process.md)
 - [Release the game free and editable so educators adapt categories, language and cultural context, with a mime mode extending inclusion to sign language](adapt-drawing-science-game-free-editable.md)
 - [Cross-cultural adaptation procedure combining two-round Delphi expert judgment, semantic pilot testing, and preliminary psychometric evaluation](delphi-semantic-pilot-cross-cultural-adaptation-strategy.md)
+- [Culturally localize gamified learning tools beyond language translation, aligning with local pedagogical values](culturally-localize-gamification-strategy.md)
 
 ## Examples
 -

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "In one uncontrolled one-group pre-test/post-test study, pre-service teachers' social entrepreneurship competence overall and in all three feature categories was significantly higher at post-test than at pre-test after a physical education service-learning programme"
-description: "In one uncontrolled one-group pre-test/post-test study, pre-service teachers' social entrepreneurship competence overall and in all three feature categories was significantly higher at post-test than at pre-test after a physical education service-learning programme"
+title: "In one uncontrolled one-group pre-test/post-test study, pre-service teachers' self-reported social entrepreneurship competence, overall and in all three feature categories, was significantly higher after a physical education service-learning programme"
+description: "In one uncontrolled one-group pre-test/post-test study, pre-service teachers' self-reported social entrepreneurship competence, overall and in all three feature categories, was significantly higher after a physical education service-learning programme"
 id: sl-programme-improves-sec-pst
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-10
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-12-22
 sources:
   - id: maría-maravé-vivas-2021
     resource: "https://doi.org/10.3390/ijerph182111318"
@@ -21,11 +20,11 @@ sources:
     rigour: 1
 ---
 
-# In one uncontrolled one-group pre-test/post-test study, pre-service teachers' social entrepreneurship competence overall and in all three feature categories was significantly higher at post-test than at pre-test after a physical education service-learning programme
+# In one uncontrolled one-group pre-test/post-test study, pre-service teachers' self-reported social entrepreneurship competence, overall and in all three feature categories, was significantly higher after a physical education service-learning programme
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2021 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Pre-service teachers' overall social entrepreneurship competence improved significantly from pre-test to post-test after the service-learning programme. [→ María Maravé-Vivas 2021](#maria-marave-vivas-2021)

@@ -48,3 +48,4 @@ Standardized direct effects on life satisfaction from the final structural model
 - [Life satisfaction directly influences perceived academic performance](life-satisfaction-direct-influence-pap.md) — related
 - [Perceived emotional intelligence influences perceived academic performance only indirectly, via resilience and life satisfaction](pei-indirect-influence-pap.md) — related
 - [Life satisfaction fully mediates the influence of resilience on perceived academic performance](life-satisfaction-full-mediation-resilience-pap.md) — related
+- [VR use intensity, psychological resilience, and emotional self-regulation are the strongest predictors of VR training effectiveness](vr-training-effectiveness-regression-predictors.md) — related

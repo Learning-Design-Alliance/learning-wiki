@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Case-based small-group emergency education increased care workers' emergency knowledge more than lecture-based education"
-description: "Case-based small-group emergency education increased care workers' emergency knowledge more than lecture-based education"
+title: "Care workers given case-based small-group emergency education with simulator practice rated their emergency knowledge higher than those given lecture-based education"
+description: "Care workers given case-based small-group emergency education with simulator practice rated their emergency knowledge higher than those given lecture-based education"
 id: cbl-program-increased-emergency-knowledge
 status: review
 generated:
@@ -20,14 +20,15 @@ sources:
     rigour: 2
 ---
 
-# Case-based small-group emergency education increased care workers' emergency knowledge more than lecture-based education
+# Care workers given case-based small-group emergency education with simulator practice rated their emergency knowledge higher than those given lecture-based education
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Soon-Ok Kim 2021: the intervention came bundled with another change (practical training using a simulator, including demonstrations and hands-on practice) (read from the study by two models, 2026-12-10)
 
 ## Subclaims
-`q2 i?` At posttest, the experimental group's emergency knowledge level was significantly higher than the control group's. [→ Soon-Ok Kim 2021](#soon-ok-kim-2021)
+`q2 i?` At posttest, the experimental group's emergency knowledge level was significantly higher than the control group's (self-reported). [→ Soon-Ok Kim 2021](#soon-ok-kim-2021)
 
 ## Evidence
 
@@ -47,7 +48,7 @@ In a nonequivalent control group pretest–posttest study analyzed with independ
 ## Related Claims
 - [Case-based small-group emergency education increased care workers' confidence in communication more than lecture-based education](cbl-program-increased-communication-confidence.md) — related
 - [Case-based small-group emergency education increased care workers' self-efficacy in coping with emergencies more than lecture-based education](cbl-program-increased-coping-self-efficacy.md) — related
-- [Case-based small-group emergency education increased care workers' emergency coping ability, including its basic life support and general first aid subscales](cbl-program-increased-emergency-coping-ability.md) — related
+- [Care workers given case-based small-group emergency education with simulator practice rated their emergency coping ability higher than controls, including its basic life support and general first aid subscales](cbl-program-increased-emergency-coping-ability.md) — related
 - [Case-based small-group emergency education with practical training increased care workers' emergency performance more than lecture-based education](cbl-program-increased-emergency-performance.md) — related
 - [No statistically significant difference emerged between emergency knowledge and performance levels at posttest in either group](no-knowledge-performance-difference-posttest.md) — related
 - [KSS-based emergency training significantly raises total emergency knowledge scores of pediatric medical workers from a median of 75.00 to 100.00](kss-training-raises-total-emergency-knowledge-scores.md) — related

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Jiaxuan Lu 2022: no comparison group (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` All students in the experimental group found the platform very helpful, and over 90% liked the teaching method and had more enthusiasm for learning. [→ Jiaxuan Lu 2022](#jiaxuan-lu-2022)

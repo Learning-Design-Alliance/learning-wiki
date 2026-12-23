@@ -34,6 +34,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i2`–`i3`
 > **Currency** · newest study 2023 · checked against its sources 2026-12-11 (automated, 2 of 2 entries) · not reviewed by a person
+> **Design limits** · AlManafi 2023: the intervention came bundled with another change; groups were assigned but students were analysed as independent · AlManafi 2023 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i2` The blended learning group outperformed the traditional face-to-face control group on the reading comprehension post-test, with t (118) =3.622, p=0.001, effect size=.661. [→ AlManafi 2023](#almanafi-2023)
@@ -70,3 +71,4 @@ Omnibus factorial two-way between-group ANCOVA on post-test scores with the pre-
 - [Elementary EFL learners taught through web-based instruction significantly outperform traditionally taught learners in reading comprehension](web-based-instruction-outperforms-traditional-reading.md) — related
 - [Explicit instruction of metacognitive reading strategies produced significantly higher post-test reading comprehension scores than traditional instruction among low-proficiency Jordanian EFL university students](metacognitive-strategy-instruction-raises-efl-reading-posttest.md) — related
 - [Brainstorming-taught students significantly outperformed conventionally taught controls on geometry posttest scores](brainstorming-outperforms-conventional-geometry-posttest.md) — related
+- [TIBLEP students achieved significantly higher adjusted post-test achievement than traditionally taught students, F(1, 180) = 133.83, p < .001, partial η2 = .426](tiblep-higher-achievement-ancova.md) — related

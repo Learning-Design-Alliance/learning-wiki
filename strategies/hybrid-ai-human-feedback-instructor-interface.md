@@ -47,6 +47,7 @@ The article recommends hybrid feedback integration in which driving instructors 
 - [Instructors should review and edit all AI-generated feedback before sending it to students](human-in-the-loop-review-of-ai-feedback.md)
 - [Integrate ChatGPT as a feedback resource alongside peer feedback for essay writing in higher education](integrate-chatgpt-with-peer-feedback-essays.md)
 - [Calibrate GenAI feedback through calibrated prompts and pedagogical (re-)framing](calibrated-prompts-and-pedagogical-reframing.md)
+- [Use a hybrid feedback model combining individual performance-specific feedback with group-based reflective discussion after OSCEs](hybrid-individual-group-osce-feedback-strategy.md)
 
 ## Examples
 -

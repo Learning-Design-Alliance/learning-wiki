@@ -66,3 +66,4 @@ This is a qualitative, non-experimental design study without a comparison condit
 - [Prior epistemic thinking frameworks were insufficient for addressing educational problems because they described epistemic thinking as broad beliefs or perspectives rather than situated practices](prior-epistemic-frameworks-insufficient-situated-practices.md) — related
 - [Developing comfort with failure emerged inductively and extends Campbell et al.'s growth mindset practice framework](comfort-with-failure-extends-campbell-framework.md) — related
 - [Epistemic beliefs may be tacit commitments inferred from actions rather than explicitly verbalizable beliefs](tacit-epistemic-beliefs-inferred-from-actions.md) — related
+- [Multistakeholder CBPR representation (caregivers, clinicians, lived experience) identified design considerations that single-partner approaches overlook](multistakeholder-design-requirements-tbi.md) — related

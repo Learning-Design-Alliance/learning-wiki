@@ -49,3 +49,4 @@ Body-composition outcome of the same pre-post study; the article reports a "null
 - [Coordination showed the largest improvement from the Kin-Ball program, with a moderate effect size (d = 0.779)](kin-ball-coordination-moderate-effect.md) — related
 - [Participants reported high levels of satisfaction and motivation towards the Kin-Ball program](kin-ball-high-satisfaction-motivation.md) — related
 - [A 12-week classroom-based physical activity break program with nutritional education reduces BMI in adolescents, with the percentage of overweight children falling from 46% to 28% in the experimental group](active-breaks-reduce-bmi-adolescents.md) — related
+- [The aerobic intervention produced no additional gains beyond natural maturation in speed, strength, coordination, flexibility, balance, or body composition](aerobic-morning-run-null-effects-other-fitness-dimensions.md) — related

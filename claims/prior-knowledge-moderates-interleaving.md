@@ -48,3 +48,4 @@ Exploratory partial-correlation analysis of the randomized experiment, controlli
 - [Marginal time × condition and time × condition × pretest interactions indicate schedule effects vary by test timing and prior knowledge](time-condition-pretest-interactions.md) — related
 - [Instructional approach interacts with prior knowledge for lasting learning, with benefits concentrated among stronger students](aptitude-treatment-interaction-prior-knowledge-lasting-learning.md) — reports the opposite
 - [Interleaving multiple graphical representations of fractions gave a qualified advantage over blocked practice, mainly on delayed conceptual transfer and for low-prior-knowledge students](interleaved-representations-better-learning.md) — related
+- [Exploratory analysis found a moderate negative correlation between baseline score and knowledge gain in BPH students](baseline-gain-negative-correlation-exploratory.md) — related

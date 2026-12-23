@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Hsu-Chan Kuo 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i3` The experimental group significantly outperformed the control group in overall verbal creative thinking, fluency, and flexibility, but not originality, with high effect sizes for overall creative thinking (η2 = 0.41), fluency (η2 = 0.49), and flexibility (η2 = 0.56). [→ Hsu-Chan Kuo 2022](#hsu-chan-kuo-2022)

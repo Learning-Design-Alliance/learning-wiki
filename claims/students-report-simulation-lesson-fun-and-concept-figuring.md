@@ -210,3 +210,4 @@ Student interview excerpt in the theme simulation can support inquiry learning a
 - [Students and teachers reported improved autonomous learning, participation, and peer interaction in interviews after the integrated course](wfc-boppps-interviews-autonomous-learning.md) — related
 - [Students reported an overall positive learning experience with high presence, enjoyment, idea generation confidence, and appreciation for IVR's flexible, reusable hands-on activities](ivr-elm-positive-learning-experience.md) — related
 - [Students and teachers perceived number talks as distinctive, engaging, instructive, stimulating, and enjoyable](students-view-number-talks-enjoyable.md) — related
+- [Students describe reflection, self-monitoring, and learning artifacts as supporting understanding, responsibility, and perceived agency](interviews-reflective-processes-agency.md) — related

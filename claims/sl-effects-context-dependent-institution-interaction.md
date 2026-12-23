@@ -43,6 +43,6 @@ Two-way ANOVA with institution (Ecuador, Chile), group (experimental, control), 
 
 
 ## Related Claims
-- [ANCOVA controlling for pretest and age shows service-learning has a modest, domain-specific effect on Civic Action and Interpersonal Skills](sl-ancova-modest-domain-specific-effect.md) — related
+- [ANCOVA controlling for pretest and age shows a modest, domain-specific advantage for service-learning on self-reported Civic Action and Interpersonal Skills](sl-ancova-modest-domain-specific-effect.md) — related
 - [Service-learning students differ from controls in Civic Action, Political Awareness and Social Justice Attitudes, with small effect sizes](sl-control-differences-civic-action-political-awareness.md) — related
 - [Descriptive outcomes of service-learning diverge by country: Chilean experimental group higher than controls on all six dimensions, Ecuadorian results mixed](sl-descriptive-outcomes-diverge-by-country.md) — related

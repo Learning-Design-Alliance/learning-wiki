@@ -45,4 +45,4 @@ Descriptive analysis (Table 3) of pretest and posttest means and SDs for experim
 ## Related Claims
 - [Service-learning students differ from controls in Civic Action, Political Awareness and Social Justice Attitudes, with small effect sizes](sl-control-differences-civic-action-political-awareness.md) — related
 - [The impact of service-learning on civic competencies differs across institutional contexts: significant institution × group interactions](sl-effects-context-dependent-institution-interaction.md) — related
-- [Service-learning is associated with teamwork gains in the experimental group only, while leadership improves in both groups and civic-social competences show no between-group differences at posttest](sl-teamwork-gain-eg-only-leadership-both-groups.md) — related
+- [Self-reported teamwork rose only among service-learning students, while self-reported leadership rose in both groups and civic-social competences show no between-group differences at posttest](sl-teamwork-gain-eg-only-leadership-both-groups.md) — related

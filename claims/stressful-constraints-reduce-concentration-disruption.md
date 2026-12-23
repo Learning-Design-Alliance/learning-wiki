@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Tassi 2023: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` The Condition × Time interaction for Concentration Disruption was significant (p < 0.001): the experimental group decreased from PRE to POST (p < 0.001) and PRE to SEG (p = 0.03), while the control group increased (p < 0.001). [→ Tassi 2023](#tassi-2023)

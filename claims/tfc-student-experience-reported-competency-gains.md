@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Ke et al. 2023: no comparison group (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q2 i?` In free-response feedback, 71.4% of students found the pre-class flipped activity efficient while 14.3% had a poor experience. [→ Ke et al. 2023](#ke-et-al-2023)

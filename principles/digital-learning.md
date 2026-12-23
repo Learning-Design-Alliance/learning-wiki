@@ -31,7 +31,7 @@ sources:
 # Digital Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 109 claims (48 for, 54 mixed, 7 against) · 119 studies (34 causal, 25 review, 19 theoretical, 16 quant-synthesis, 10 associational, 8 qualitative, 7 design), `q1`–`q4` · 14 of 119 report an effect size · 98 claims rest on one study
+> **Evidence** · 110 claims (48 for, 55 mixed, 7 against) · 120 studies (35 causal, 25 review, 19 theoretical, 16 quant-synthesis, 10 associational, 8 qualitative, 7 design), `q1`–`q4` · 14 of 120 report an effect size · 99 claims rest on one study
 
 ## Conditional relationship
 
@@ -177,6 +177,7 @@ Claims read against this model that bear on it only at the edges, or not at all.
 - [LINE ChatBot contextual conversation exercises were followed by slightly higher speaking and listening post-test scores in both the competition and no-competition groups](../claims/line-chatbot-speaking-listening-gains.md) [~W] — attached 2026-12-10 from Chien Y-C et al. (2022), which proposed "Use mobile chatbot environments to extend English conversation practice beyond the classroom, at any time and place".
 - [Peer feedback interactions on Facebook and Brightspace produced no statistically significant difference in learners' peer feedback self-efficacy](../claims/facebook-brightspace-no-difference-peer-feedback-self-efficacy.md) [~W] — attached 2026-12-12 from Lucia Urena-Rodriguez et al. (2025), which proposed "Design the learning experience—repetition, modeling, social interaction, and feedback—rather than relying on platform choice to determine peer feedback outcomes"; tests this page's relationship.
 - [Focused attention on interface design and user experience of eLearning systems is crucial for effective learning in higher education](../claims/ux-ui-attention-crucial-effective-elearning.md) [+W] — attached 2026-12-22 from Miya et al. (2022), which proposed "Integrate Learning Management Systems and asynchronous eLearning tools into revised curriculum development for tertiary students"; tests this page's relationship.
+- [Confidence-Satisfaction motivation improved within all groups but did not differ significantly between delivery modes](../claims/confidence-satisfaction-no-group-by-time-difference.md) [~W] — attached 2026-12-23 from Ergan M et al. (2026), which proposed "When delivering theoretical content online, use intentionally interactive virtual environments rather than standard videoconferencing, supported by orientation and real-time technical support"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

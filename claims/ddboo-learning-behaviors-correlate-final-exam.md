@@ -41,6 +41,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Yong-ming Zhao 2024: no comparison group · Yong-ming Zhao 2024 (2): no comparison group · Yong-ming Zhao 2024 (3): no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i3` Online chapter test scores correlated positively with final exam scores (r = 0.52). [→ Yong-ming Zhao 2024](#yong-ming-zhao-2024)

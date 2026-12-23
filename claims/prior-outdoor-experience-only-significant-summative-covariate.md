@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Higley C 2020: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i?` In a general linear model of summative assessment scores, stepwise deletion of non-significant covariates left only previous outdoor survival experience as significant. [→ Higley C 2020](#higley-c-2020)

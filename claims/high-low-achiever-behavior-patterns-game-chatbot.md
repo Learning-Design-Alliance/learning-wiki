@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Yeqing Xu 2024: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i?` Chi-square analysis of behavior frequencies showed significant differences in behavior distribution between the high- and low-achievement groups (X2(10) = 25.712, p = 0.004). [→ Yeqing Xu 2024](#yeqing-xu-2024)

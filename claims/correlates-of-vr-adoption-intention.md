@@ -41,6 +41,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1`–`r2` · `q3` · `i2`–`i3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Ewais 2024 (3): no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i3` Content relevance correlated with visual quality (r = 0.31), comprehension (r = 0.46), overall impression (r = 0.56), immersive experience (r = 0.50) and future use (r = 0.30). [→ Ewais 2024](#ewais-2024)

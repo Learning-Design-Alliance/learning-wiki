@@ -50,3 +50,4 @@ Experiment 1 training-time ANOVA with 60 participants; the same null-interaction
 - [Adaptive (performance-contingent) training shortens total VR assembly training time by about 5 minutes without increasing workload or impairing retention accuracy](adaptive-training-shortens-training-time-preserves-retention.md) — related
 - [A gaze-interactive assembly instruction was immediately usable by most children in a real-world store setting](gaze-instruction-immediately-usable-children.md) — related
 - [VR art appreciation literature shows trends in application forms across knowledge types, art-specific interaction design, and cognitive load solutions](vr-art-appreciation-trends-knowledge-types-interaction-cognitive-load.md) — related
+- [Claims of overall cognitive-load reduction from VR in higher education should be treated with caution despite workload and learning benefits](vr-cognitive-load-reduction-caution.md) — related

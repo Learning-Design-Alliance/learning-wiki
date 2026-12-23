@@ -49,6 +49,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (4 entries) · causal `r1`–`r2` · `q2` · `i2`–`i3`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Quiñonero-Martínez AL 2023: groups were assigned but students were analysed as independent · Quiñonero-Martínez AL 2023 (2): groups were assigned but students were analysed as independent · Quiñonero-Martínez AL 2023 (3): groups were assigned but students were analysed as independent · Quiñonero-Martínez AL 2023 (4): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Differences between pretest and post-test were significant for the control group in the standing long jump test (p = 0.01) and the speed-agility test (p = 0.04). [→ Quiñonero-Martínez AL 2023](#quinonero-martinez-al-2023)

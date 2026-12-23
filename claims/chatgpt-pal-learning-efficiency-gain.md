@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Chen 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i?` Students using the ChatGPT-based PAL strategy completed course tasks more quickly than control-group students while maintaining comprehension. [→ Chen 2026](#chen-2026)
@@ -51,3 +52,4 @@ Difference-in-differences analysis of propensity-score-matched cohorts in a 16-w
 - [Teachers rated ChatGPT as improving lesson-planning efficiency, especially reducing planning time (average 4.2 on a 5-point scale)](chatgpt-improves-lesson-planning-efficiency-ratings.md) — related
 - [No significant differences in quiz completion time among resource groups in either week, indicating no measurable efficiency advantage for ChatGPT](no-quiz-completion-time-differences.md) — reports the opposite
 - [Mobile AI-powered ChatGPT post-lesson review reduces students' cognitive load](chatgpt-mobile-review-cognitive-load-reduction.md) — related
+- [Compared with controls, the experimental group showed roughly 50% higher task-completion efficiency and a more than 50% higher diversity index for comprehensive-planning schemes](efficiency-and-diversity-gains-versus-control.md) — related

@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q3` · `i2` medium
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Zhongling Pi 2023: the intervention came bundled with another change · Zhongling Pi 2023 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` Participants in both paired-learning conditions gained significantly better transfer than those in the individual-learning condition. [→ Zhongling Pi 2023](#zhongling-pi-2023)

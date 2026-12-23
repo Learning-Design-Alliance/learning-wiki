@@ -51,3 +51,4 @@ Pairwise comparisons following repeated measures ANOVA (overall F = 27.351; P = 
 - [Simulation-based MI training significantly improves CHW trainees' confidence in applying MI skills to promote health behavior change](simulation-mi-training-increases-chw-confidence-applying-mi-skills.md) — related
 - [The simulation increased teacher candidates' confidence and self-efficacy for addressing sensitive topics, but did not alleviate concerns about parent and administrator backlash](simulation-confidence-gain-persistent-backlash-concerns.md) — related
 - [Management competency improved by 13.5% immediately after the lecture but declined by 6% at the two-month follow-up](management-competency-gain-declines-at-follow-up.md) — related
+- [Both VR groups reach comparable confidence levels after training, with Group A's gains maintained over follow-up](vr-confidence-gains-maintained-followup.md) — related

@@ -56,3 +56,4 @@ Randomised trial comparing Intrinsic Motivation Inventory scores one week after 
 - [Expert video-assessed team performance does not differ between in situ and off-site simulation groups, but teams perform better on their second simulation](iss-oss-team-performance-no-difference.md) — related
 - [No significant group differences emerged on IMI effort/importance or pressure/tension after a single 20-minute play session](tpr-mmf-no-difference-effort-tension.md) — related
 - [Interest/enjoyment was the most common intrinsic-motivation subscale associated with learning in the corpus's experimental studies](interest-enjoyment-most-common-subscale-learning.md) — related
+- [Intrinsic motivation did not differ between VR and video instruction across interest/enjoyment, perceived competence, and pressure/tension](imi-null-vr-video-older-adults.md) — related

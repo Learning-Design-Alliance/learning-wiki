@@ -53,3 +53,4 @@ Pilot study and correlational procedures checked the post-test: KR-21 reliabilit
 - [The Basic Technology Achievement Test (BTAT) showed reliability coefficients of 0.84 (KR-21) and 0.88 (KR-20)](btat-reliability-coefficients.md) — related
 - [The final exam multiple-choice set showed acceptable internal consistency (KR-20 = 0.63) and item-total correlations from 0.15 to 0.51](final-exam-kr20-reliability-063.md) — related
 - [The chatbot usability questionnaire and course tests showed high reliability in this study](chatbot-study-instruments-reliability.md) — related
+- [The researcher-developed English achievement test shows strong criterion-related validity against prior semester examination scores](achievement-test-criterion-validity-r598.md) — related

@@ -47,6 +47,7 @@ A set of implementable recommendations the authors derive from the operational c
 ## Related Strategies
 
 - [Implementation strategy for adopting 3D-printed simulator-integrated PBL: cost evaluation, faculty training, case-embedded curriculum, phased training, and ethical compliance](3d-printed-pbl-implementation-strategy.md)
+- [Resource and implementation recommendations for adopting digital project-driven teaching: extend digital practice time, increase equipment access, and phase in demonstrations](digital-dentistry-resource-allocation-strategy.md)
 
 ## Examples
 -

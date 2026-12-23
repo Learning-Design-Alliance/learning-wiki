@@ -47,6 +47,7 @@ The authors' forward-looking recommendation for future educational research on q
 ## Related Strategies
 
 - [Use the proposed decision tree in teacher education to systematize YouTube video selection](decision-tree-teacher-education-strategy.md)
+- [Select YouTube videos against predetermined pedagogical and contextual criteria before classroom use](ytvp-predetermined-video-selection-criteria-strategy.md)
 
 ## Examples
 -

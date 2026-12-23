@@ -55,3 +55,4 @@ A separate cognitive-workload experiment with the same setup measured NASA-TLX d
 - [No significant difference in cognitive workload between novices and experienced participants across NASA-TLX domains](no-nasa-tlx-difference-novice-experienced.md) — related
 - [Industrial design students enjoyed VR-based 3D modelling significantly more than conventional 3D modelling software](vr-3d-modelling-higher-enjoyment.md) — related
 - [Task completion time was significantly shorter with VR-based 3D modelling than with conventional 3D software](vr-modelling-faster-task-completion.md) — related
+- [Overall NASA-TLX workload index did not differ significantly between VR and lecture groups](vr-overall-nasa-tlx-workload-null.md) — related

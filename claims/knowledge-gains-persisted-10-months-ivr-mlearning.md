@@ -55,3 +55,4 @@ Follow-up measurement during a supervision visit 10 months after course completi
 - [Participants found the IVR mLearning course acceptable, with 90% reporting they learned the same or more than in a conventional course](participant-acceptance-ivr-mlearning.md) — related
 - [Knowledge gains from the online oncogenetics module persisted and further increased at 6-month retention testing](online-genetics-cpd-sustained-knowledge-retention.md) — related
 - [Effects of computer-tailored interventions peak at 4-12 months post baseline and decline significantly after intervention completion](tailored-effects-peak-4-12-months-then-decline.md) — related
+- [Knowledge scores were higher at one-month follow-up than pretest after microlearning, with no significant difference from immediate posttest in one single-group pre-post study](microlearning-knowledge-retained-one-month.md) — related

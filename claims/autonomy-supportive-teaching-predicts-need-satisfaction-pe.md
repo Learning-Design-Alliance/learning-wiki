@@ -50,3 +50,4 @@ Cross-sectional survey of 390 Hong Kong secondary students (Mage = 15) in PE cla
 - [Perceived teacher autonomy support positively predicts students' basic psychological needs satisfaction in college classes](autonomy-support-predicts-bpn-satisfaction-college.md) — related
 - [In bilingual Tai Chi instruction, teacher support has significant positive direct effects on basic psychological needs, learning motivation, and psychological well-being](teacher-support-direct-effects-embodied-bilingual.md) — related
 - [Trait mindfulness positively predicts need satisfaction and negatively predicts need frustration among PE students](mindfulness-predicts-need-satisfaction-frustration.md) — related
+- [Perceived teacher feedback correlates positively with basic psychological need satisfaction (r = 0.618)](feedback-bpn-positive-correlation.md) — related

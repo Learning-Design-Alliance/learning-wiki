@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Shandelene Khadine Kedisha Binns-Thompson 2021: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Shandelene Khadine Kedisha Binns-Thompson 2021 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` 10% more of the intervention group reported liking mathematics more after the MEP, with no change in the comparison group. [→ Shandelene Khadine Kedisha Binns-Thompson 2021](#shandelene-khadine-kedisha-binns-thompson-2021)

@@ -70,3 +70,4 @@ The article reports, immediately after a student's account of iterative re-testi
 - [Case analysis assistance and Socratic dialogue simulation dominated GenAI usage, and dialogue-based interaction patterns were associated with better outcomes than passive use](genai-usage-patterns-dialogue-effective.md) — related
 - [Immediate feedback and self-reflection-driven engagement shifted novice nurses from passive to active participation in learning](mini-cex-dops-self-reflection-active-engagement.md) — related
 - [Collaborative and iterative GenAI use correlates with better learning outcomes than supplementary or passive use](collaborative-genai-use-better-outcomes.md) — related
+- [Qualitative analysis found students shifted from rule-based reasoning toward recognition of legal ambiguity, structured evidence-based argumentation, and deeper perspective-taking](qualitative-thematic-shifts.md) — related

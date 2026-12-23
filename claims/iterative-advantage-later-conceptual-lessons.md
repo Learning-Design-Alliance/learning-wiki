@@ -41,6 +41,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2002 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Rittle-Johnson 2002: groups were assigned but students were analysed as independent · Rittle-Johnson 2002 (2): groups were assigned but students were analysed as independent · Rittle-Johnson 2002 (3): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i?` The conceptual task of representing a number in many different ways was novel to the students and very challenging. [→ Rittle-Johnson 2002](#rittle-johnson-2002)

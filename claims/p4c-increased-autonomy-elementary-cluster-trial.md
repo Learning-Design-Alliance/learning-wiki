@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2021 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Malboeuf-Hurtubise 2021: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i2` Elementary school students who received the P4C intervention showed significantly higher post-intervention autonomy than wait-list control students, partial η2 = 0.10. [→ Malboeuf-Hurtubise 2021](#malboeuf-hurtubise-2021)

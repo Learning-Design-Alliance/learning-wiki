@@ -50,3 +50,4 @@ True experimental pre-test post-test control group study with 31 experimental an
 - Year 9 students learning circles with GeoGebra significantly outperformed the control group on the post test — related
 - [GeoGebra instruction with guided discovery worksheets produced significantly higher quadratic functions achievement than textbook-based instruction in a randomized pretest-posttest experiment](geogebra-guided-discovery-quadratic-achievement-gain.md) — related
 - [Students learning place value with the application achieved higher post-lesson scores than students taught by the traditional method](place-value-app-beats-traditional-posttest.md) — related
+- [Post-intervention conceptual-structure level distributions differed significantly between groups, favoring the GeoGebra group](geogebra-posttest-level-distributions-differ.md) — related

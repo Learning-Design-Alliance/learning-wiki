@@ -34,6 +34,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i1`–`i3`
 > **Currency** · newest study 2020 · checked against its sources 2026-12-13 (automated, 2 of 2 entries) · not reviewed by a person
+> **Design limits** · Bogomolova 2020: the intervention came bundled with another change · Bogomolova 2020 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q3 i3` MRT-low students achieved higher posttest scores in the stereoscopic 3D AR group (49.2%) than in the monoscopic 3D desktop group (33.4%; P = 0.015, Cohen's d = 1.54). [→ Bogomolova 2020](#bogomolova-2020)

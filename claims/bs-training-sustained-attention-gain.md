@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Vally et al. 2015: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q3 i3` Children whose carers received training showed a substantial increase in sustained attention on the ECVT while controls showed no change, a highly significant difference with a large effect size of partial σ2 = .26. [→ Vally et al. 2015](#vally-et-al-2015)

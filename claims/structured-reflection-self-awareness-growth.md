@@ -55,3 +55,4 @@ Theme 3 of the reflexive thematic analysis; narratives depict a sequence from ex
 - [Students reported that individual exercise assignments helped them plan and monitor their learning but did not necessarily increase learning motivation](assignments-support-self-regulation-not-motivation.md) — related
 - [The intervention fostered reflective skills in students and prompted self-reflection by their teachers](sel-pe-reflection-students-teachers.md) — related
 - [In the Reflective Observation stage, digital simulation should stimulate reflection in and on actions, both individually and collaboratively with peers](ds-reflective-observation-reflection-in-on-action.md) — related
+- [Students describe reflection, self-monitoring, and learning artifacts as supporting understanding, responsibility, and perceived agency](interviews-reflective-processes-agency.md) — related

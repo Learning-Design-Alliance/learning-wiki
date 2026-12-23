@@ -46,6 +46,7 @@ To bridge the digital divide, the article proposes two deployment paths for the 
 - [Deploy quantized adapted small models offline with a teacher in the loop rather than as autonomous graders](teacher-in-the-loop-offline-small-model-deployment.md)
 - [Deploy smartphone-based labs as flexible, low-cost complements to traditional labs across classroom, home, and remote settings](smartipl-flexible-low-cost-deployment-strategy.md)
 - [Adapt teacher digital-literacy training to low-connectivity contexts using offline or hybrid modalities and expand to new regions and levels](offline-hybrid-adaptation-rural-teacher-training.md)
+- [Deploy offline, self-paced technology-enhanced inquiry packages in low-connectivity school contexts](offline-self-paced-inquiry-package-strategy.md)
 
 ## Examples
 -

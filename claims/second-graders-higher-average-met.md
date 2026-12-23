@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Kliziene Irina 2021: groups were assigned but students were analysed as independent · Kliziene Irina 2021 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q3 i?` At pre-test, average MET was statistically significantly higher for Second Grade (1211.55 MET, min/week) than First Grade (931.60 MET, min/week) in the experimental group. [→ Kliziene Irina 2021](#kliziene-irina-2021)

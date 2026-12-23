@@ -61,7 +61,7 @@ Follow-up multilevel analysis after the transition to secondary education (580 s
 
 ## Related Claims
 - [Extrinsic motivation increased at the entrance of secondary education among all students, unaffected by the formative assessment intervention](extrinsic-motivation-increase-after-secondary-transition.md) — related
-- [Formative self- and peer-assessment interventions improved sixth graders' self-regulation at posttest, and the gains persisted after the transition to secondary education](formative-assessment-self-regulation-gains-persist-transition.md) — related
+- [Sixth graders given formative self- or peer-assessment reported better self-regulation at posttest, and the gains persisted after the transition to secondary education](formative-assessment-self-regulation-gains-persist-transition.md) — related
 - [In one uncontrolled pre-post study, student motivation rose from pre-test to post-test after self-assessment implementation, while cognitive strategies, resource management and total MSLQ scores did not change significantly](self-assessment-increases-motivation-not-total-mslq.md) — related
 - [The formative assessment intervention did not affect students' external regulation after the transition to secondary education](formative-assessment-no-effect-external-regulation.md) — related
 - [Self-efficacy did not differ between formative assessment conditions across time after the transition to secondary education](formative-assessment-no-self-efficacy-condition-time-effect.md) — related

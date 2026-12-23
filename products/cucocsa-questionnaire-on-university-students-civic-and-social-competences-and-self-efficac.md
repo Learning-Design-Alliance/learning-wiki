@@ -23,7 +23,7 @@ CUCOCSA is a validated questionnaire developed by Santos Rego and colleagues for
 
 ### Claims
 - [Service-learning students report significantly higher satisfaction with their university training at posttest than conventional-methodology peers, whose uncertainty about the future grows while SL students' does not change significantly](../claims/sl-eg-higher-satisfaction-training-posttest.md) [+M]
-- [Service-learning is associated with teamwork gains in the experimental group only, while leadership improves in both groups and civic-social competences show no between-group differences at posttest](../claims/sl-teamwork-gain-eg-only-leadership-both-groups.md) [+M]
+- [Self-reported teamwork rose only among service-learning students, while self-reported leadership rose in both groups and civic-social competences show no between-group differences at posttest](../claims/sl-teamwork-gain-eg-only-leadership-both-groups.md) [+M]
 
 ## Related Products and Programmes
 -

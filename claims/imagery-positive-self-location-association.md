@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Hartmann 2023: no comparison group (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q3 i?` Students reporting higher visuospatial imagery felt more spatially present in the virtual environment. [→ Hartmann 2023](#hartmann-2023)

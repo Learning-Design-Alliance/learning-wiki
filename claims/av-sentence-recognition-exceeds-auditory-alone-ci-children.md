@@ -53,3 +53,4 @@ Live-voice Common Phrases Test administered under auditory-alone, visual-alone, 
 - [Children with cochlear implants had difficulty following spoken conversation in groups, with teachers reporting far more difficulty than parents](ci-group-conversation-difficulty.md)
 - [Audiovisual attention decomposition via forward encoding and variance partitioning yields VAC, AAC, and SAC as surrogate indicators, not direct measures of attention](audiovisual-attention-decomposition-surrogate-indicators.md) — related
 - Children in Oral Communication programs show higher speech intelligibility than children in Total Communication programs — related
+- [Auditory deprivation significantly increases badminton players' failure rates when returning smashes](auditory-deprivation-raises-failure-rate.md) — related

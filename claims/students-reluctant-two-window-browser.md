@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q1`
 > **Currency** · newest study 2001 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Wiley 2001: no comparison group · Wiley 2001 (2): no comparison group (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q1 i?` In a failed pilot, all students used both windows only when given specific instructions and forced to do so. [→ Wiley 2001](#wiley-2001)

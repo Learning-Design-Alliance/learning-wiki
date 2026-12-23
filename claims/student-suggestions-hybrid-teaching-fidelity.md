@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Yuanyuan Zhu 2022 (2): no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Because students had full-time jobs and limited spare time, a common suggestion was to try hybrid teaching. [→ Yuanyuan Zhu 2022](#yuanyuan-zhu-2022)

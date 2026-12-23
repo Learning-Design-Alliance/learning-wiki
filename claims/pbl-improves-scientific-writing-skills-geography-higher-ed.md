@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2021 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Sari 2021: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q2 i?` The PBL class scored significantly higher on scientific writing (posttest-only design; Mann-Whitney p = .026) than the control class. [→ Sari 2021](#sari-2021)

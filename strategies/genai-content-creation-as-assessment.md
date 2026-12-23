@@ -38,7 +38,7 @@ The article’s second pedagogical implication is that “content creation can b
 
 ## Claims
 
-- [Collaborating with generative AI in a digital content contest enhanced university students’ creative problem-solving more than creating content with conventional digital tools](../claims/genai-collaboration-enhances-creative-problem-solving.md) [+M]
+- [University students who collaborated with generative AI in a digital content contest reported stronger creative problem-solving than those who created content with conventional digital tools](../claims/genai-collaboration-enhances-creative-problem-solving.md) [+M]
 
 ## Related Strategies
 

@@ -76,3 +76,4 @@ Paired t-tests within each group showed significant pre-to-post gains. In the in
 - [Knowledge scores increased significantly from pre- to post-test within each of the three study groups](within-group-knowledge-gains-all-three-groups.md) — related
 - [Completing the gamified virtual dental clinic produces statistically significant knowledge score increases in both undergraduate and postgraduate dental learners (P < 0.001).](gvdc-knowledge-gains-both-groups.md) — related
 - [Both training formats significantly improved TCCC knowledge test scores from pre- to post-intervention](tccc-knowledge-gains-both-formats.md) — related
+- [Post-session student perceptions rose from baseline in both formats, with the gamified group reporting notably higher scores across all four comparative domains in the CNS session](likert-post-session-gamified-higher-cns.md) — related

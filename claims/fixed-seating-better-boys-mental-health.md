@@ -30,6 +30,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1` · `q2`
 > **Currency** · newest study 2022 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
+> **Design limits** · Bluteau J 2022: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Bluteau J 2022 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` Boys in the fixed group had significantly lower internalizing problems scores than boys in the flexible group (p = 0.016). [→ Bluteau J 2022](#bluteau-j-2022)

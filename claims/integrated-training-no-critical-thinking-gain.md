@@ -61,3 +61,4 @@ Paired t-tests on CCTST scores before and after intervention in both groups show
 - [Mind mapping produced no significant changes in critical thinking as measured by HSRT total scores and subscores](mind-mapping-no-hsrt-critical-thinking-change.md) — related
 - [S-PBL significantly improved nursing students' critical thinking, while the control group's critical thinking did not change](s-pbl-improves-critical-thinking-nursing.md) — reports the opposite
 - [S-PBL did not produce a significant improvement in metacognition after a one-week intervention](s-pbl-no-metacognition-effect-short-term.md) — related
+- [The control group showed no significant gain from pre-test to post-test on either biology measure](control-group-no-significant-gain-biology.md) — related

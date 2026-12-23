@@ -66,6 +66,7 @@ The article recommends sustaining clinical skills through frequent self-regulate
 - [Use low-tech hybrid simulators made from locally available materials for in-situ obstetric emergency simulation](low-tech-hybrid-simulator-strategy.md)
 - [Incorporate structured reinforcement combining refresher education with clinical application into ultrasound training programs](structured-reinforcement-refresher-plus-clinical-use.md)
 - [Transition regional simulation programmes from episodic visiting-faculty courses to low-dose, high-frequency, locally led training](low-dose-high-frequency-locally-led-simulation.md)
+- [Facility-based peer-to-peer practice with peer cards plus mentorship visits every 3 months after initial training](peer-card-practice-plus-3-month-mentorship-strategy.md)
 
 ## Examples
 -

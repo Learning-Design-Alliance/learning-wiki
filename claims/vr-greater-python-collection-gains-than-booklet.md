@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Omer Emin Cinar 2024 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q3 i?` The sample group's pre-to-post improvement was significantly larger than the control group's, and its Cohen's d of 3.4806 exceeded the control group's 1.6552. [→ Omer Emin Cinar 2024](#omer-emin-cinar-2024)

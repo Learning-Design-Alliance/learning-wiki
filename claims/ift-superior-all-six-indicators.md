@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Zheng C 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i3` ANCOVA-adjusted between-group differences favored IFT on all six indicators (partial η2 ranging 0.176–0.391, adjusted p < 0.001). [→ Zheng C 2026](#zheng-c-2026)

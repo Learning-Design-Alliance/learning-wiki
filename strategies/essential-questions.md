@@ -58,9 +58,11 @@ Essential questions function as advance organizers: they give learners a schema 
 5. Close with a culminating task — essay, [case study](../elements/case-studies.md), or debate — in which learners answer the question with evidence, then reflect on how their answer changed.
 
 ## Related Strategies
+
 - [Activating prior knowledge](activating-prior-knowledge.md) — the tentative first answer to an essential question is an activation move that gives new content something to attach to
 - [Case-based discussion](case-based-learning.md) — cases supply the concrete material learners use to argue an answer to the question
 - [Debate](debate.md) — a format for making the arguable nature of an essential question explicit
+- [Organize heritage pedagogy around inquiry tasks that create application and synthesis opportunities, with assessment aligned to differentiated cognitive outcomes](heritage-inquiry-mobilization-strategy.md)
 
 ## Examples
 - **Understanding by Design (Wiggins & McTighe)** — units are backward-designed from essential questions and understandings before activities are planned; see [ASCD](https://www.ascd.org/books/understanding-by-design-2nd-edition).

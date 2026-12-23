@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Alabdulaziz 2024: the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` The third participant sustained perfect accuracy solving problems at an abstract level without manipulatives, using fraction tiles only in the first session. [→ Alabdulaziz 2024](#alabdulaziz-2024)

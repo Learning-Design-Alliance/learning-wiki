@@ -47,3 +47,4 @@ Within-group pre/post sub-score comparison in the quasi-experimental flipped ski
 ## Related Claims
 - [After a flipped newborn resuscitation skills lab, the gain in procedural knowledge reached statistical significance only in the group that prepared with demonstration videos, not in the text-and-image group](pk-gain-significant-only-video-group.md) — related
 - [In flipped newborn resuscitation training, medical students who prepared with demonstration videos for procedural knowledge performed better in a simulated integrated scenario than students who prepared with text-and-image slides](video-prep-better-nr-skill-performance.md) — related
+- [Knowledge scores rose significantly from pre-test to post-test within all three instructional groups](all-groups-significant-within-group-knowledge-gains-caf.md) — related

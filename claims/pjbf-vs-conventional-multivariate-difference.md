@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Sudarmika 2024 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` The summative test used a quasi-experimental pretest-posttest control group design with 50 nurses, 25 in the experimental group and 25 in the control group. [→ Sudarmika 2024](#sudarmika-2024)

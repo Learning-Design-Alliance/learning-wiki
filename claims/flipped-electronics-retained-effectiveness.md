@@ -41,6 +41,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1`–`r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Chih-Cheng Lo 2021: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Chih-Cheng Lo 2021 (2): groups were assigned but students were analysed as independent · Chih-Cheng Lo 2021 (3): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` On the first analyzed national model exam the flipped group significantly outperformed the control group in retained learning effectiveness. [→ Chih-Cheng Lo 2021](#chih-cheng-lo-2021)

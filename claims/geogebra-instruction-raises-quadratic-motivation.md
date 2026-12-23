@@ -41,6 +41,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1`–`r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Sebsibe AS and Abdella NM 2025: groups were assigned but students were analysed as independent · Sebsibe AS and Abdella NM 2025 (2): groups were assigned but students were analysed as independent · Sebsibe AS and Abdella NM 2025 (3): no comparison group; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i?` 40 of the 42 experimental-group students (95.24%) reported being motivated to learn about quadratic functions and their graphs. [→ Sebsibe AS and Abdella NM 2025](#sebsibe-as-and-abdella-nm-2025)

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Tassi 2023: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` In a quasi-experimental repeated-measures study, the Condition × Time interaction for Resilience (Characteristics) was significant (p < 0.001), with no significant change in the experimental group and a significant decrease in the control group from PRE and POST to follow-up. [→ Tassi 2023](#tassi-2023)

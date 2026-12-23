@@ -41,6 +41,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1`–`r2` · `q2` · `i2` medium
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Koçak GN 2025: no comparison group · Koçak GN 2025 (2): no comparison group · Koçak GN 2025 (3): no comparison group (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i?` The overall multiple regression model significantly predicted subjective wellbeing, explaining 18.6% of its variance (Adjusted R2 = 0.143). [→ Koçak GN 2025](#kocak-gn-2025)

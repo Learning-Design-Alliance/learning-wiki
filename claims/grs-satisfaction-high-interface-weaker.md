@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Shuang Li 2020: no comparison group · Shuang Li 2020 (2): no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` 85% (17/20) of e-learning group participants were satisfied with the GRS and 95% (19/20) considered it successful; interface and personalization modules drew more oppositional responses than content and testing. [→ Shuang Li 2020](#shuang-li-2020)

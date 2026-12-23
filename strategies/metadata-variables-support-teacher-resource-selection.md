@@ -43,6 +43,7 @@ The article recommends structuring learning-theory principles as observable peda
 
 - [Allocate human and AI effort by dimension type: automate explicit-criteria dimensions, retain human review for pedagogical judgment](human-ai-division-of-labor-mcq-generation.md)
 - [Use the framework in four ways: develop new tasks, characterize existing tasks, gain an overview of design principles, and support school-level teaching](framework-four-use-cases.md)
+- [Select preschool educational mobile games using four explicit criteria: age suitability, educational category, task content conducive to the targeted mental processes, and positive teacher and parent views](four-criteria-selecting-preschool-educational-mobile-games.md)
 
 ## Examples
 - [Secant-to-tangent transition applet](../designs/secant-tangent-transition-applet-example.md) — a derivative applet characterised by concept, prior knowledge, representation and level of conceptual construction

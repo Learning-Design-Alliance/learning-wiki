@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Lauren H. Naples and Elizabeth D. Tuckwiller 2021: groups were assigned but students were analysed as independent · Lauren H. Naples and Elizabeth D. Tuckwiller 2021 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i3` A repeated-measures mixed factorial ANOVA revealed a statistically significant time × condition interaction for teacher-rated executive functioning (ηp2 = 0.261). [→ Lauren H. Naples and Elizabeth D. Tuckwiller 2021](#lauren-h-naples-and-elizabeth-d-tuckwiller-2021)

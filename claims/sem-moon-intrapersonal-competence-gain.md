@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2021 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Luna 2021: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i2` Preadolescents in the SEM-based MooN program showed significantly greater post-test improvement in intrapersonal competence than peers in a TM-DI active control group, with a small effect size (d = 0.44). [→ Luna 2021](#luna-2021)
@@ -46,7 +47,7 @@ Same cluster-randomized pre-post study with active control (SEM-based MooN n = 8
 
 
 ## Related Claims
-- [An SEM-based physical education program (MooN) improves interpersonal competence in preadolescents more than a TM-DI active control (d = 0.63)](sem-moon-interpersonal-competence-gain.md) — related
+- [Preadolescents in an SEM-based physical education program (MooN) reported larger gains in interpersonal competence than those in a TM-DI active control (d = 0.63)](sem-moon-interpersonal-competence-gain.md) — related
 - [The omnibus pretest–posttest MANCOVA across all study variables did not reveal statistically significant differences between the SEM and TM-DI conditions](posttest-mancova-omnibus-non-significant.md) — related
 - [Post-test self-demand perfectionist efforts differed significantly between SEM-based MooN and TM-DI groups (d = 0.39), though the authors state Hypothesis 3 was not confirmed](sem-moon-self-demand-perfectionist-efforts-difference.md) — related
 - [Five studies analyzing SEM versus DI reported a weighted effect size of d = 0.591](sem-vs-di-pooled-effect-size.md) — a broader claim this one bears on

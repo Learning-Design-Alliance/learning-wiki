@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Teng C 2022: no comparison group (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` Experimental-group learners reported positive attitudes toward applying social media for learning, with large majorities agreeing it supports learning and develops skills. [→ Teng C 2022](#teng-c-2022)

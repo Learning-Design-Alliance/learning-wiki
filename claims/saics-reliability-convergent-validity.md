@@ -64,3 +64,4 @@ Internal consistency and variability analysis of the eight SAICS dimensions in t
 - [NEO-PI-R conscientiousness scales show robust reliability and convergent/discriminant validity in a dental student sample](neo-pi-r-conscientiousness-psychometrics-dental-sample.md) — related
 - [Internal consistency of the OCTQ five-factor solution exceeded 0.70, though Factors 4 and 5 were moderate](octq-internal-consistency-above-070.md) — related
 - [The custom cognitive-skill questionnaire showed strong reliability and validity](pbl-cognitive-skill-measurement-model-reliability.md) — related
+- [The administered instruments showed high internal consistency within the sample](nln-instrument-internal-consistency-sample.md) — related

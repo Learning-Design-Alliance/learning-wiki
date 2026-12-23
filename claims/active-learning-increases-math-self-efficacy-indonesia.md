@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q1`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Muhtadi 2022: no comparison group (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q1 i?` The review reports, citing Yuliarti, Khanafiyah and Putra (2016), that students' self-efficacy can be increased through active learning. [→ Muhtadi 2022](#muhtadi-2022)

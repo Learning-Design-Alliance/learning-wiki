@@ -52,3 +52,4 @@ Post hoc LSD tests on Time in the randomized controlled trial showed practical s
 - [Small post-test to follow-up declines in knowledge, skills, and overall competence are not statistically significant in either group](post-to-retention-declines-not-significant.md) — related
 - [Most individual ABCDE skills are maintained at follow-up, while seven skills decline significantly from post-course but stay above pre-course levels](most-abcde-skills-maintained-seven-decline.md) — related
 - [VR-assisted pelvic movement training added to conventional classes produces superior practical examination performance compared with conventional classes alone](vr-assisted-pelvic-training-superior-practical-performance.md) — related
+- [The indicator 'instructions for medication use' showed reduced performance at delayed follow-up despite overall gains](instructions-for-medication-use-declined-at-followup.md) — related

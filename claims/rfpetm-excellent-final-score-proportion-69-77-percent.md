@@ -54,3 +54,7 @@ Distribution analysis of final scores across five evaluation levels for both gro
 - [Far more simulation-trained students reached good or excellent skill levels than controls](simulation-group-good-excellent-skill-levels.md) — related
 - [Dictionary-integrated PBL produced a far higher excellence rate than traditional PBL (22.9% vs 2.9%)](mcd-pbl-higher-excellence-rate.md) — related
 - [A higher proportion of online feedback practice students reached the top grade level (Level 1) than face-to-face students](online-feedback-practice-more-top-level-scores.md) — related
+- [The post-test achievement distribution shifted upward in the VR group, with fewer students in weak/average bands and more reaching good or excellent performance levels](bio-vr-posttest-distribution-shift.md) — related
+- [A far larger share of simulation-cohort students reached the satisfactory skill category after training compared with the control cohort](skill-category-shift-simulation-vs-control.md) — related
+- [A larger share of the SPOC+TBL group reached excellent or good overall grades](spoc-tbl-excellent-good-rate-ophthalmology.md) — related
+- [The three-step teaching cohort achieved higher clinical performance ratings across all five core pediatric dentistry procedures, with lower fail rates](three-step-clinical-skills-improved.md) — related

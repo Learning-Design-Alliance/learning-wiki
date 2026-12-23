@@ -51,3 +51,4 @@ Independent-samples t-test on post-test overall writing scores (Jacobs et al. ru
 - [Using ChatGPT during technology learning produces significantly higher post-test learning outcomes than conventional learning in a quasi-experiment of two classes of 31 students](chatgpt-technology-learning-higher-outcomes.md) — related
 - [AI-assisted ChatGPT learning outperformed traditional instruction on CSL academic writing post-test scores](ai-assisted-learning-posttest-writing-advantage-csl.md) — related
 - [AI-assisted instruction produced significantly larger writing score gains than conventional instruction, with an effect size of d = 1.03](ai-writing-gains-pakistani-esl.md) — related
+- [The AI-integrated LMS pedagogical model produced greater pre-post improvement in overall independently assessed communicative performance than conventional LMS-supported instruction](ai-lms-model-greater-overall-communicative-gains.md) — related

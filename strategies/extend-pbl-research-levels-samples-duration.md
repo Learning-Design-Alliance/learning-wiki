@@ -49,6 +49,7 @@ The authors' forward-looking recommendation is to broaden PBL implementation and
 - [Improve fully online PBL by clarifying instructions, strengthening the group process and adding synchronous tutor contact](online-pbl-support-strategy.md)
 - [Nursing educators implementing STEM-concept education should use concept mapping, case-based multidisciplinary sessions, dynamic group sessions and reflective writing, and examine effects over a longer period](nursing-stem-educators-concept-mapping-strategy.md)
 - [Adjust problem-based learning implementation with a more efficient curriculum design and a lower level of problem-based learning so slow learners benefit optimally](pbl-adjustments-slow-learners-strategy.md)
+- [Extend the SPOC+TBL blended model to clinical skills training with OSCE assessment and toward other disciplines](spoc-tbl-extension-osce-other-disciplines-strategy.md)
 
 ## Examples
 -

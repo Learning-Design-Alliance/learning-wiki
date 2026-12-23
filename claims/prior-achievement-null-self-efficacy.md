@@ -60,3 +60,4 @@ Two-way ANOVA on self-efficacy (PTFC n=36, CFC n=34): prior achievement level "w
 - [Prior achievement level affects calculus conceptual understanding, and PTFC outperforms CFC across achievement levels, with no interaction](prior-achievement-affects-conceptual-understanding.md) — related
 - [Radical changes from the flipped model, new software, and a research-and-production lesson sequence constitute a major challenge for students accustomed to traditional methods](flipped-radical-change-challenges-traditional-learners.md) — related
 - [Effect sizes for the flipped classroom are higher in humanities studies than in STEM, but the difference should not be given too much weight](discipline-moderates-flipped-classroom-effect.md) — related
+- [No significant Method × Sequence interaction or main effects in a 2×2 mixed ANOVA of TMJ teaching evaluation scores](mixed-anova-method-sequence-interaction-null-tmj.md) — related

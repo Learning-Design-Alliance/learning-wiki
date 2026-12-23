@@ -53,3 +53,4 @@ Three-group between-subjects experiment with 120 university students comparing t
 - [Learning in immersive VR produces higher self-reported presence, agency, location, body ownership, and embodied learning than learning via a PC screen](vr-higher-presence-agency-embodied-learning-than-pc.md) — related
 - [High-immersion VR produced significantly higher enjoyment than video instruction, with a medium effect size](vr-higher-enjoyment-than-video.md) — related
 - [Immersive lessons show a small effect size advantage over less immersive technology, but increased presence does not necessarily lead to more learning](immersive-lessons-small-advantage-presence-not-sufficient.md) — related
+- [Empathy is identified as a mediating factor strengthening the connection between immersion and knowledge retention](empathy-mediation-immersion-retention.md) — related

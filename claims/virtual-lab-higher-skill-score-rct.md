@@ -50,3 +50,4 @@ Same randomized controlled trial (n = 34 per group); practical skills in sample 
 - [Medical students using a virtual simulation experiment system achieved higher operational skill scores than students taught by traditional laboratory methods](vse-higher-operational-skill-scores.md) — related
 - [In a randomized controlled trial, residents trained on the virtual laboratory platform achieved higher total composite scores than residents receiving traditional instruction](virtual-lab-higher-total-score-rct.md) — related
 - [Students in a VR lab with an attentional guidance mechanism achieve higher academic performance than students in a VR lab without it](vr-attentional-guidance-higher-academic-performance.md) — related
+- [Virtual-laboratory-supported Grade 7 biology instruction produced higher post-test achievement than instruction without the platform in all six schools (Cohen's d = 0.80–1.80)](virtual-lab-grade7-biology-higher-posttest.md) — related

@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2025**: local conditions change quickly
+> **Design limits** · Pillemer 2022: no comparison group (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i?` Nearly all BCLT youth participants rated the program as enjoyable, useful, and worth recommending. [→ Pillemer 2022](#pillemer-2022)

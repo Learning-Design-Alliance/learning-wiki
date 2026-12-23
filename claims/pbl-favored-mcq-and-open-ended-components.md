@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Mishra I and Orosz G 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` On multiple-choice items, Welch's t(42.35) = 2.37, p = 0.022, favoring PBL. [→ Mishra I and Orosz G 2026](#mishra-i-and-orosz-g-2026)

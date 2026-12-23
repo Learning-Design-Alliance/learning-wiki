@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Text-to-speech website self-study improved oral achievement scores in fluency, pronunciation and total grades among EFL teacher trainees
-description: Text-to-speech website self-study improved oral achievement scores in fluency, pronunciation and total grades among EFL teacher trainees
+title: "EFL teacher trainees' oral achievement scores in fluency, pronunciation and total grades rose after self-study with text-to-speech websites, in one uncontrolled pre-post study"
+description: "EFL teacher trainees' oral achievement scores in fluency, pronunciation and total grades rose after self-study with text-to-speech websites, in one uncontrolled pre-post study"
 id: tts-self-study-improved-pronunciation-scores
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2016
+source_checked: 2026-12-23
 sources:
   - id: ekşi-and-yeşilçınar-2016
     resource: "https://doi.org/10.5539/elt.v9n2p205"
@@ -20,11 +21,11 @@ sources:
     rigour: 1
 ---
 
-# Text-to-speech website self-study improved oral achievement scores in fluency, pronunciation and total grades among EFL teacher trainees
+# EFL teacher trainees' oral achievement scores in fluency, pronunciation and total grades rose after self-study with text-to-speech websites, in one uncontrolled pre-post study
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Post-test fluency, pronunciation and total scores were significantly higher than pre-test scores after trainees used text-to-speech websites for preparation. [→ Ekşi and Yeşilçınar 2016](#eksi-and-yesilcnar-2016)

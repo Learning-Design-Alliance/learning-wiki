@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Zheng 2023: groups were assigned but students were analysed as independent · Zheng 2023 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Posttest and group artefact scores differed significantly between experimental and control groups, favouring the experimental group (posttest F = 7.45, p = 0.010; artefacts F = 12.87, p = 0.001). [→ Zheng 2023](#zheng-2023)

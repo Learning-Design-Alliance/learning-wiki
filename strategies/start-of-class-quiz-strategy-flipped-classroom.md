@@ -67,6 +67,8 @@ The article recommends that instructors use short quizzes at the beginning of fa
 - [Use accountability strategies such as mandatory video commenting or quizzes to ensure students do the out-of-class flipped work](accountability-strategies-for-flipped-video-watching.md)
 - [Recommendations for flipped classroom implementation: preparation responsibility, out-of-class materials, and further testing](flipped-classroom-implementation-recommendations-ceylaner.md)
 - [Combine brief strategy instructions on retrieval practice with an opportunity to practice retrieval in the course itself](strategy-instructions-with-practice-opportunity.md)
+- [Use Camtasia Studio to produce pre-class interactive videos that free class time for active learning](camtasia-pre-class-videos-strategy.md)
+- [Use synchronous flipped-classroom delivery for teaching sensitive, value-laden counseling topics such as sexual health during pregnancy](flipped-classroom-sensitive-counseling-strategy.md)
 
 ## Examples
 -

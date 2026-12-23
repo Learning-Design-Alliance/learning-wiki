@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Altindağ Kumaş Ö 2024: the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i3` After the 8-week intervention, the experimental group's TEMA-3 post-test mean (90.46) was significantly higher than the control group's (80.66), with a large effect size of 0.82. [→ Altindağ Kumaş Ö 2024](#altindag-kumas-o-2024)

@@ -69,3 +69,4 @@ In the patient-movement course group, the correlation of knowledge with educatio
 - [Third-year dental students' implementation of ergonomic knowledge into practice is poor despite good theoretical learning outcomes](poor-implementation-ergonomics-practice.md) — related
 - [Healthcare work experience shows a significant inverse relationship with clinical competence scores, contrary to prior findings](work-experience-inverse-relationship-clinical-competence.md) — related
 - [Anastomosis success was not significantly associated with participants' experience level, healthcare facility reference level, or specialization](anastomosis-success-independent-of-experience-and-specialty.md) — related
+- [Prior knowledge was strongly inversely correlated with knowledge gain, with a more predictable prior-knowledge-to-gain relationship in the VR group than the lecture group](prior-knowledge-inverse-learning-gain.md) — related

@@ -66,6 +66,7 @@ The authors recommend that "screen-based 360° contextual simulation videos may 
 - [Use a 360° VR video of a surgical procedure as a low-cost alternative or preparation when in-person attendance opportunities are limited or unpredictable](360-vr-video-alternative-limited-procedure-attendance.md)
 - [Use metaverse-based simulation as a partial supplement replacing limited clinical psychiatric practice](metaverse-simulation-partial-clinical-practice-replacement.md)
 - [Use accessible SV-IVR (360-degree video with cardboard goggles) as a low-cost VR alternative when field visits are impossible](sv-ivr-accessible-alternative-strategy.md)
+- [Adapt the 360-degree VR procedural video as a scalable in-service refresher tool for registered nurses' competency maintenance](vr-in-service-refresher-registered-nurses-strategy.md)
 
 ## Examples
 -

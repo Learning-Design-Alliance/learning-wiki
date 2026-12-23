@@ -45,7 +45,7 @@ Quasi-experimental pre/post study of 47 nurses (experimental n = 23, control n =
 
 
 ## Related Claims
-- [Mobile video online learning improved nursing staff's critical thinking more than lecture-based teaching (d = 0.38)](mvola-improves-critical-thinking.md) — related
+- [Nursing staff taught with mobile video online learning reported higher critical thinking than those taught by lecture (d = 0.38)](mvola-improves-critical-thinking.md) — related
 - [Mobile video online learning improved nursing staff's learning self-efficacy more than lecture-based teaching (d = 0.57)](mvola-improves-learning-self-efficacy.md) — related
 - [Mobile video online learning reduced nursing staff's PPE-related learning anxiety more than lecture-based teaching (d = 0.60)](mvola-reduces-ppe-learning-anxiety.md) — related
 - [Integrating YouTube videos into EFL instruction produced significantly higher post-test content learning than lecture-based instruction](youtube-integration-higher-efl-posttest-scores.md) — related

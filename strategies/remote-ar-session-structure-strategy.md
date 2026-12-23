@@ -64,6 +64,8 @@ The article's implementable session recipe: an orientation introducing the study
 - [Three-phase simulation session: expectation-setting, observing an inappropriate-model video, then an appropriate-model video with discussion and communication practice](three-phase-sdm-video-simulation-strategy.md)
 - [Enabling practices for remote facilitation: pre-briefing technical checks, technology orientation, rehearsal, and on-site support](remote-facilitation-enabling-practices.md)
 - [Implement XR case simulations with a simulation checklist, fiction contract, structured debriefing, and a competence-oriented approach delivered by a competent simulation faculty](xr-simulation-checklist-fiction-contract-debriefing-strategy.md)
+- [Add an active sandbox familiarisation phase before formal VR scenarios](sandbox-familiarisation-before-formal-vr-scenarios.md)
+- [Wrap the VR video observation in a structured 10-minute pre-briefing and 15-minute reflective debriefing following simulation standards](vr-prebriefing-debriefing-structure-strategy.md)
 
 ## Examples
 -

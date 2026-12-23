@@ -68,3 +68,4 @@ Mixed-design ANOVA (2 group × 3 time) on Peg Tapping Task scores in the randomi
 - [Music intervention produces smaller and less robust gains in preschool cognitive flexibility than in inhibitory control or working memory](music-intervention-modest-cognitive-flexibility-gains.md) — related
 - [Music training is associated with improved inhibitory control in children, though the largest studies found no executive function differences](music-training-improves-inhibitory-control-children.md) — a broader claim this one bears on
 - [Music interventions show moderately strong evidence for EF change including inhibitory control, possibly stronger with greater intensity and longevity](music-interventions-preschool-ef-efficacy.md) — a broader claim this one bears on
+- [Joint phonological-awareness and executive-function training improves the executive functions themselves, with persistent one-year effects](combined-training-improves-executive-functions.md) — related

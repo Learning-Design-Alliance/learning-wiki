@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Cefai C 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` The programme was effective for both non-disadvantaged and disadvantaged students; disadvantaged students may have benefitted more, but the difference was only marginal and post-test gaps remained. [→ Cefai C 2022](#cefai-c-2022)
@@ -52,5 +53,5 @@ Authors' interpretation in the discussion of their own quasi-experimental result
 - [The study found almost no support for the compensatory hypothesis that growth mindsets benefit disadvantaged students more](no-support-compensatory-hypothesis-correlational.md) — related
 - [Effects were larger in intervention schools with a higher percentage of economically disadvantaged students or a lower percentage of White students](assistments-school-composition-moderators.md) — related
 - [Mind-set interventions show weak overall effects on achievement, with some support that low-SES or academically at-risk students might benefit](mindset-intervention-effects-weak-subgroup-benefit.md) — related
-- [PROMEHS participation produced a significantly larger pre-to-post increase in social and emotional learning than control in a six-country quasi-experimental study](promehs-increases-sel-competence.md) — related
+- [Teachers' ratings of students' social and emotional learning rose significantly more in PROMEHS classes than in control classes in a six-country quasi-experimental study](promehs-increases-sel-competence.md) — related
 - [PROMEHS showed no significant impact on teacher-rated academic outcomes](promehs-no-impact-academic-outcomes.md) — related

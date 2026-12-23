@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Issleib M 2021: no comparison group (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q3 i?` The majority (96%, n = 51) of intervention-group participants would like to use the VR tool more frequently and felt very confident using the software. [→ Issleib M 2021](#issleib-m-2021)

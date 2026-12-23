@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Kratochvil T 2023: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` BA students with gamification initially gained more total practice-test points, but this short-term advantage diminished to an insubstantial difference over the semester. [→ Kratochvil T 2023](#kratochvil-t-2023)

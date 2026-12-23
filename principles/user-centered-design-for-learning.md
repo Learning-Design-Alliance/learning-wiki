@@ -19,7 +19,7 @@ sources:
 # User-Centered Design for Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 75 claims (60 for, 14 mixed, 1 against) · 62 studies (33 design, 11 causal, 8 qualitative, 5 associational, 3 review, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 4 of 62 report an effect size · 72 claims rest on one study
+> **Evidence** · 76 claims (61 for, 14 mixed, 1 against) · 63 studies (33 design, 11 causal, 8 qualitative, 5 associational, 4 review, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 4 of 63 report an effect size · 73 claims rest on one study
 
 ## Conditional relationship
 
@@ -171,6 +171,7 @@ Read against the model on 2026-10-19; these three are relevant but do not change
 - [For on-site collaborators, the Head-Mounted Display was perceived best for maintenance and learning tasks, closely followed by HHD & Articulated Support](../claims/hmd-best-onsite-maintenance-learning.md) [+W] — attached 2026-12-23 from Bernardo Marques et al. (2024), which proposed "Match XR content creation and display methods to task characteristics and collaborator role rather than fixing one setup"; tests this page's relationship.
 - [VR Forge and IN Tiles showed no significant difference in ease of use but differed significantly in workflow, with VR Forge rated lower](../claims/vr-forge-vs-in-tiles-comparison.md) [~W] — attached 2026-12-23 from Horst R et al. (2022), which proposed "Design VR-nugget-based authoring environments with both immersive and desktop UI technologies, requiring frequent alternation"; tests this page's relationship.
 - [Spatial authoring tasks via desktop UI in VR Forge were perceived as counter-intuitive, with Q7 rated lowest](../claims/vr-forge-spatial-tasks-counter-intuitive.md) [+W] — attached 2026-12-23 from Horst R et al. (2022), which proposed "Design VR-nugget-based authoring environments with both immersive and desktop UI technologies, requiring frequent alternation"; tests this page's relationship.
+- [Design quality relates to user perception of products](../claims/design-quality-relates-user-perception.md) [+W] — attached 2026-12-23 from Pushparani MK et al. (2025), which proposed "Effective UI/UX embodies simplicity, consistency, responsiveness, and user-centric functionality".
 
 ## Objective and learner-valued goal
 

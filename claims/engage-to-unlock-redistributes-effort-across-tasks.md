@@ -66,3 +66,4 @@ In the controlled four-condition Prolific experiment (N=398), planned interactio
 - [Both moderate and high adaptivity significantly increase total VR session time compared with a non-adaptive baseline in Neapolitan Pizza VR](adaptive-gen-ai-increases-session-duration-vr.md) — related
 - [Intervention students spent longer completing the Phase 2 tutorial and quiz than control students](3d-ear-model-group-spent-more-time-on-tutorial.md) — related
 - [AI-chatbot users completed DOM-COR tasks significantly faster than matched non-users](llm-users-faster-dom-cor-tasks.md) — related
+- [Experimental students reported substantially more exploratory AI use and longer interactions than control students](genai-protocol-exploratory-use-increase.md) — related

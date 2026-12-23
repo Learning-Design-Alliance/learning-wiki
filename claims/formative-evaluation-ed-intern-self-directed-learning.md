@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Zhang Y-r 2022 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` After the internship, SRSSDL scores in learning awareness, learning strategies, learning activities, and learning evaluation were significantly higher in the formative evaluation group, as was the total score. [→ Zhang Y-r 2022](#zhang-y-r-2022)

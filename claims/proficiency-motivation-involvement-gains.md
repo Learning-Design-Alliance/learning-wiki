@@ -85,3 +85,4 @@ The review reports a meta-analysis of twelve studies (six published, six unpubli
 - [Reading plus composition, the task with the highest involvement load, promoted the best vocabulary acquisition in both immediate and delayed tests](reading-composition-task-highest-vocabulary-retention.md) — related
 - [Learners' prior vocabulary knowledge significantly predicts incidental collocation learning gains](prior-vocabulary-knowledge-predicts-collocation-gains.md) — related
 - [The resulting models explain substantially more variance in learning gains than the original ILH, especially at the within-study level](resulting-models-explain-more-variance-than-original-ilh.md) — related
+- [Prior vocabulary knowledge appears to moderate CD effects: greater vocabulary knowledge tends to benefit from contextually varied input, which may adversely affect lower-proficiency learners](prior-vocab-knowledge-moderates-cd-benefit.md) — related

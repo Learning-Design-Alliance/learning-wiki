@@ -54,3 +54,4 @@ Authors' interpretation in the discussion of the pilot trial's assessment data; 
 - [Both PLAN A and control trainees improve significantly on case-based airway assessment from pre- to post-training](plan-a-within-group-pre-post-gains-both-groups.md) — related
 - [Control-group trainees show the largest checklist and confidence gains after hands-on training, consistent with a ceiling effect](control-group-largest-post-training-gains-cvc.md) — related
 - [The study was affected by a ceiling effect despite control measures aimed at avoiding it](msf-ceiling-effect-despite-controls.md) — related
+- [The intervention showed no effects on measures assessing epistemic beliefs and a number of motivational outcomes](cs-intervention-no-motivational-effects.md) — related

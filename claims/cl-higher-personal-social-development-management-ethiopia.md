@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Tadesse 2024: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i2` Undergraduate Management students taught with cooperative learning reported higher personal and social development outcomes than control students in regular lecture-based instruction, with a medium effect size. [→ Tadesse 2024](#tadesse-2024)

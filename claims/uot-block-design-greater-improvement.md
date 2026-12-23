@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Kenworthy Lauren 2014: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q3 i2` UOT participants showed significantly greater pre-to-post improvement than SS participants on WASI Block Design (d = 0.65). [→ Kenworthy Lauren 2014](#kenworthy-lauren-2014)

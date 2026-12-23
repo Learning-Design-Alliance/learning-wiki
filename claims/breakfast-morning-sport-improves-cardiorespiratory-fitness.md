@@ -59,3 +59,4 @@ Repeated-measures ANOVA (Group × Time) in the 16-week quasi-experimental study.
 - [Eduball and traditional PE produced comparable gains in cardiorespiratory endurance and agility, with no post-test between-group differences](no-between-group-difference-shuttle-run-eduball.md) — related
 - [Change in resting heart rate predicts cognitive control gains but not working memory gains in the HIT group, and baseline fitness does not predict gains](heart-rate-change-predicts-cognitive-control-gains-only.md) — related
 - [Sports skill instruction produced greater physical fitness gains, with a significant gender difference in physical fitness](sports-skill-pe-greater-physical-fitness-gains.md) — related
+- [A 12-month structured aerobic morning-run program significantly improves cardiorespiratory endurance in preschoolers beyond natural maturation (large effect)](aerobic-morning-run-improves-cardiorespiratory-endurance-preschoolers.md) — related

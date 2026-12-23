@@ -52,3 +52,5 @@ End-of-semester examination in a randomized two-group curriculum comparison (n =
 - [Students taught with a progressive blended case-based model scored significantly higher on the post-test than lecture-taught students in an integrated urology module](blended-cbl-higher-posttest-urology.md) — related
 - [Integrated online-PBL-CBL teaching yields higher total theoretical examination scores than traditional lecture-based teaching in breast surgery education](online-pbl-cbl-higher-theoretical-exam-scores-breast-surgery.md) — related
 - [Blended BOPPPS–SPOC training yielded higher post-training theoretical scores than traditional teaching for attending anesthesiologists](blended-boppps-spoc-higher-theoretical-scores.md) — related
+- [SPOC+TBL blended teaching raises IRAT, final exam and total scores versus lecture-based teaching in undergraduate ophthalmology](spoc-tbl-blended-higher-ophthalmology-test-scores.md) — related
+- [Medical students taught with SPOC+TBL blended teaching reported much higher independent learning ability than traditionally taught students (d = 3.50)](spoc-tbl-independent-learning-ability-gains.md) — related

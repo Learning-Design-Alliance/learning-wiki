@@ -48,3 +48,4 @@ Secondary analysis evaluated Isolation Forest and One-Class SVM anomaly detectio
 ## Related Claims
 - [An Extremely Randomized Tree classifier trained on consumer smartwatch and smartphone summary features distinguishes optimal from suboptimal canoe paddle strokes with high accuracy (~95%) under five-fold cross-validation.](extratree-classifier-high-accuracy-canoe-strokes.md) — related
 - [Wrist-mounted smartwatch sensors produce better-performing stroke classification models than bicep-mounted phone sensors, with the left wrist-mounted device performing best.](wrist-sensors-better-than-bicep-canoe-strokes.md) — related
+- [Adding an Isolation Forest anomaly-detection module did not significantly improve classification accuracy but improved sensitivity to the Others (out-of-distribution) class, so RF+IF was selected for deployment](isolation-forest-improves-others-recall.md) — related

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Graben 2022: no comparison group (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q3 i2` Self-rated distraction by the gaming app showed no significant correlation with quiz scores (r = -0.22, p = .870). [→ Graben 2022](#graben-2022)

@@ -46,7 +46,8 @@ The article's developers' recommendation is that tools "should not only aim at i
 - [Users rate chatbots easy to use with clear, relevant, largely accurate responses, but the intrusive pop-up design is the largest annoyance](../claims/chatbot-ux-clear-relevant-popup-annoyance.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Use brief metaphor-recall prompts and metaphor-supported reflective narration during project work to reactivate the inquiry framework](metaphor-recall-prompts-and-reflective-narration.md)
 
 ## Examples
 -

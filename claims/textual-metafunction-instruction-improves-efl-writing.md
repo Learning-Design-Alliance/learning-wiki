@@ -52,3 +52,4 @@ True-experimental pre-post study: 60 intermediate Iranian EFL learners randomly 
 - [Explicit discourse-markers instruction improved EFL learners' scores on discourse cloze tests requiring them to choose discourse markers](dm-instruction-improves-cohesive-writing.md) — related
 - [Paper-and-pencil concept mapping at the pre-writing stage significantly improved EFL students' argumentative essay performance across five writing aspects](concept-mapping-prewriting-improves-efl-argumentative-essays.md) — related
 - [EFL learners taught writing with explicit CT instruction significantly outperformed writing-only learners on CT skills in argumentative essays](ct-infusion-writing-outperforms-writing-only.md) — related
+- [Corpus-based high-frequency word instruction produced gains across multiple writing subskills, largest in discourse coherence, cohesive device density, and collocational accuracy](corpus-intervention-multidimensional-subskill-gains.md) — related

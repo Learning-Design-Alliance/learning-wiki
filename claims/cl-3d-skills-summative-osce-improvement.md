@@ -68,3 +68,5 @@ Grade-correlation analysis in the results section maps summative grades to stati
 - [Summative OSCE scores were numerically higher in the peer-led mock OSCE group but did not reach statistical significance](mock-osce-osce-performance-non-significant-trend.md) — related
 - [The summative OSCE difference between the 3-D skills cohort and the unguided practice cohort did not reach statistical significance.](cl-3d-vs-unguided-summative-difference-not-significant.md) — related
 - [About three quarters of students pass the formative four-station OSCE, with higher station-level pass rates](aalplus-osce-pass-rates.md) — related
+- [Formative OSCE-based training yields higher overall summative OSCE performance on the RA diagnostic strategy than lecture-based training in sixth-year medical students](formative-osce-higher-summative-osce-ra.md) — a narrower finding that bears on this claim
+- [Formative OSCE-trained students achieve higher behavioral skills scores than lecture-trained students on the summative OSCE](osce-training-higher-behavioral-skills.md) — a narrower finding that bears on this claim

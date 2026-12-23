@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Hee Jin Bang 2024: the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i3` Experimental group children improved significantly more than control group children on the 25-item app-aligned listening and speaking assessment after 16 weeks, with a printed effect size of d = 1.11. [→ Hee Jin Bang 2024](#hee-jin-bang-2024)

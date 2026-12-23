@@ -14,7 +14,7 @@ grain_size: unit
 # Practice with Simulated People
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 320 claims (180 for, 120 mixed, 20 against) · 182 studies (68 causal, 37 review, 26 design, 22 qualitative, 17 quant-synthesis, 8 associational, 4 theoretical), `q1`–`q4` · 35 of 182 report an effect size · 311 claims rest on one study
+> **Evidence** · 323 claims (183 for, 120 mixed, 20 against) · 183 studies (69 causal, 37 review, 26 design, 22 qualitative, 17 quant-synthesis, 8 associational, 4 theoretical), `q1`–`q4` · 35 of 183 report an effect size · 314 claims rest on one study
 
 ## Description and scope
 
@@ -257,6 +257,9 @@ Read against the model on 2026-10-19; these bear on the page but do not change a
 - [Participants who experienced both modalities rated live standardized patients (3.55) and virtual patients (3.50) equally effective, with no significant difference between the two](../claims/vp-sp-equal-rated-effectiveness-cme.md) [~W] — attached 2026-12-13 from Triola M et al. (2006), which proposed "Include well-designed virtual patients as an efficient component of clinical skills training for practicing health care workers".
 - [Simulated encounters with older adults of different ages raise students' awareness of individualized needs, including the digital divide](../claims/sp-awareness-real-world-geriatric-challenges.md) [+W] — attached 2026-12-17 from Ma Jing et al. (2026), which proposed "Six community-based geriatric SP scenarios spanning clinic, lodge, and home settings"; tests this page's relationship.
 - [Age-simulation standardized patients are perceived as authentic and evoke familial associations that heighten empathetic engagement](../claims/sp-age-simulation-authenticity-familial-associations.md) [+W] — attached 2026-12-17 from Ma Jing et al. (2026), which proposed "Six community-based geriatric SP scenarios spanning clinic, lodge, and home settings"; tests this page's relationship.
+- [The role-play group scored higher than the mannequin group on the post-test MCQ](../claims/role-play-higher-post-test-mcq.md) [+W] — attached 2026-12-23 from Jeevan Pereira · Adam Zaneen · S B Kaushik · Rashmi Jain (2026), which proposed "Use role-play simulation rather than mannequin-only simulation to teach neck stabilization skills to final-year medical students"; tests this page's relationship.
+- [The role-play group scored higher than the mannequin group on the OSCE at post-test and at one-month follow-up](../claims/role-play-higher-osce-post-and-one-month.md) [+W] — attached 2026-12-23 from Jeevan Pereira · Adam Zaneen · S B Kaushik · Rashmi Jain (2026), which proposed "Use role-play simulation rather than mannequin-only simulation to teach neck stabilization skills to final-year medical students"; tests this page's relationship.
+- [Role-play training fostered empathy toward patients, with more favourable feedback on patient-perspective items than mannequin training](../claims/role-play-fostered-empathy-patient-perspective.md) [+W] — attached 2026-12-23 from Jeevan Pereira · Adam Zaneen · S B Kaushik · Rashmi Jain (2026), which proposed "Use role-play simulation rather than mannequin-only simulation to teach neck stabilization skills to final-year medical students".
 
 ## Illustrative design instance and observation record
 

@@ -51,3 +51,4 @@ Comparison of actual individual and collaborative exam scores across both midter
 - [The asynchronous online cohort reported higher perceived understanding after the collaborative exam than the asynchronous in-person cohort](online-cohort-higher-understanding.md) — related
 - [Over 90% of surveyed students prefer the two-stage final exam format, and self-perceived understanding rises sharply from after the individual exam to after the group exam](over-90-percent-prefer-two-stage-final-perceived-understanding-gains.md) — related
 - [Students report high mental engagement during the final group exam even though they know they will not be re-tested on the material](final-group-exam-engagement-high-without-retesting.md) — related
+- [Post-session student perceptions rose from baseline in both formats, with the gamified group reporting notably higher scores across all four comparative domains in the CNS session](likert-post-session-gamified-higher-cns.md) — related

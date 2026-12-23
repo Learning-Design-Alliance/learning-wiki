@@ -47,5 +47,5 @@ Quasi-experimental pretest–posttest control group study of 64 junior secondary
 - [Critical Thinking](../learner-variables/critical-thinking.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Culturally integrated TEE-model Pancasila and Civic Education teaching materials significantly improve secondary students’ cultural literacy competence compared with conventional materials](tee-cultural-materials-improve-cultural-literacy.md) — related
+- [Secondary students taught with culturally integrated TEE-model Pancasila and Civic Education materials reported higher cultural literacy than students taught with conventional materials](tee-cultural-materials-improve-cultural-literacy.md) — related
 - [The culturally integrated TEE-model teaching materials had a statistically significant simultaneous (multivariate) effect on critical thinking and cultural literacy](tee-materials-simultaneous-manova-effect.md) — a broader claim this one bears on

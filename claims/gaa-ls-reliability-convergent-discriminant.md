@@ -88,3 +88,4 @@ Study 2 reliability and validity analysis. "AVE values ranged from .60 to .66, s
 - [The ECAQ total score correlates highly with related socioemotional measures and negatively with emotional lability, supporting convergent and discriminant validity](ecaq-convergent-discriminant-validity.md) — related
 - [The study's 50-item learning self-efficacy scale showed high reliability (Cronbach's α > 0.8) and acceptable validity](self-efficacy-scale-reliability-validity.md) — related
 - [Pre- and post-test scores correlated strongly (r = 0.791), and the instruments showed adequate internal consistency and content validity](pre-post-instrument-reliability-validity-stem-pbl-study.md) — related
+- [The belonging and self-efficacy scales and the four-domain composite dropout risk index showed acceptable reliability and coherence](dropout-risk-index-reliability-properties.md) — related

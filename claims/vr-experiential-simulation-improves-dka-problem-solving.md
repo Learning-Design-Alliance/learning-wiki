@@ -54,3 +54,4 @@ Single-blind RCT with 44 third- and fourth-year nursing students randomly assign
 - [The web-based PFA simulation program improves nurses' problem-solving ability more than e-book self-learning (medium effect)](web-pfa-sim-improves-problem-solving.md) — related
 - [The web-based PFA simulation program improves nurses' self-leadership capacity more than e-book self-learning (medium effect)](web-pfa-sim-improves-self-leadership.md) — related
 - [VR simulation practice produced significantly higher nursing skills performance than control practice](vr-simulation-nursing-skills-performance-increase.md) — related
+- [Standardized-patient simulation education produces greater increases in self-reported basic epidemiological investigation clinical performance ability than table-top case analysis among aircraft quarantine officials](sp-simulation-greater-bei-clinical-performance-gains.md) — related

@@ -88,3 +88,4 @@ Synthesis of acceptance evidence from 8 studies using standardized instruments (
 - [AIvaluate achieved an overall SUS score in the acceptable usability range, surpassing the face-to-face assessment format](aivaluate-sus-acceptable-usability.md) — related
 - [Redesigning an online learning platform significantly increased overall System Usability Scale scores from 42 to 78](redesign-sus-42-to-78.md) — related
 - [Students rated the EMBAT-VR tool positively on task action, browsing exploration, and satisfaction in a single-group usability evaluation](embat-vr-positive-usability-single-group.md) — a narrower finding that bears on this claim
+- [Guideline-based VR was rated more usable than commercial CPR VR content (SUS, r = 0.385, medium effect)](guideline-vr-higher-sus-usability.md) — a narrower finding that bears on this claim

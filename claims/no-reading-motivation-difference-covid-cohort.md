@@ -50,3 +50,4 @@ Welch's t-tests at the end of grade two on the intrinsic motivation and identifi
 - [Schooling during the COVID-19 pandemic produced no significant negative effects on first-grade students' reading or math achievement compared with regular schooling](covid-grade1-no-achievement-decline.md) — related
 - [Reading competencies at the end of grade two did not differ between the pandemic cohort and the pre-pandemic cohort](no-t2-reading-competency-difference-covid-cohort.md) — related
 - [Interindividual differences in reading comprehension did not increase during the pandemic](reading-comprehension-variance-not-increased-pandemic.md) — related
+- [Groups did not differ in intrinsic reading motivation at pre-test but differed significantly at post-test](gen-ai-reading-pre-post-group-difference.md) — related

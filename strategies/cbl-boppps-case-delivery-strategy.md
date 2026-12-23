@@ -57,6 +57,7 @@ This strategy implements CBL within the BOPPPS phases for clinical postgraduate 
 - [Phased implementation, rigorous case development, faculty development, and balanced assessment when adopting BOPPPS-CBL](boppps-cbl-implementation-strategies.md)
 - [Progress from small-group domain-specific mind maps to class-wide integration to fade scaffolding](small-group-to-class-wide-mind-map-fading.md)
 - [Run online PBL by uploading micro clinical cases 3 days before class, having students present via video conferencing, and quizzing after each class](wechat-pbl-case-upload-and-quiz-strategy.md)
+- [Implement BOPPPS-PBL with authentic clinical case problem chains, pre-class materials and quizzes, group problem-solving, and structured summary](boppps-pbl-implementation-strategy.md)
 
 ## Examples
 -

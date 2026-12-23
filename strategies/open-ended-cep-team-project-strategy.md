@@ -55,6 +55,8 @@ This strategy implements the open-ended phase: student groups of 4-5 propose and
 - [Complex engineering problem mapping questions (P1-P7) in the project report to evidence Washington Accord attributes](cep-mapping-questions-project-report-strategy.md)
 - [Design Challenges](design-challenges.md)
 - [Run one-week summer STEM career academies combining a project-based learning unit, an industry tour, and a family showcase](one-week-stem-career-academies.md)
+- [Implement an authentic engineering project within the regular instructional time allocated to a prescribed physics unit, with achievement assessed on context-free curriculum content](curriculum-time-embedded-engineering-project-strategy.md)
+- [Anchor STEM–PjBL projects in real industrial data and engineering analysis of renewable energy systems](real-industrial-data-solar-pjbl-strategy.md)
 
 ## Examples
 -

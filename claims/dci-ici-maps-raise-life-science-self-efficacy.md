@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Semilarski H 2022: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i?` Grade 11 students' perceived self-efficacy towards Life Science core ideas was significantly higher after the intervention (pre M 2.64, post M 3.32, t = 8.35, df = 416, p < 0.05). [→ Semilarski H 2022](#semilarski-h-2022)

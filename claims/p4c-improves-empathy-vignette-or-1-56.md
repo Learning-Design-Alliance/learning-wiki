@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i1` small
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Nadia Siddiqui 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i1` After 18 months of P4C, intervention pupils were more likely than comparator pupils to select the empathy/generosity response, with an odds ratio of 1.56. [→ Nadia Siddiqui 2022](#nadia-siddiqui-2022)

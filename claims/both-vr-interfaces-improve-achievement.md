@@ -48,3 +48,4 @@ Paired-sample t-test on pre- and post-test scores (23 multiple-choice achievemen
 - [HMD VR improves learning achievement more effectively than desktop VR in a virtual ecological environment for the Taipei tree frog](hmd-vr-more-effective-than-desktop-vr-tree-frog.md) — related
 - [Learners using both VR-based and computer-based pedagogical agents achieve statistically significant learning gains](pa-vr-significant-learning-gains-both-modalities.md) — related
 - [No significant difference in anxiety between HMD VR and desktop VR groups, and both report low anxiety](no-anxiety-difference-between-vr-interfaces.md) — related
+- [Clinicians in both desktop and HMD groups showed significant within-group changes in exposure knowledge, self-efficacy, and negative beliefs about exposure from baseline to post-didactic training](didactic-workshop-improves-exposure-knowledge-self-efficacy-beliefs.md) — related

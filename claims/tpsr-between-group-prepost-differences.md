@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Manzano-S├Īnchez D. 2021: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i?` Pre-test-to-post-test differences between groups reached p < 0.001 for autonomy, PMI, teacher climate, school climate, prosocial behaviours, and general climate, and p < 0.05 for responsibility, resilience, and competence variables. [→ Manzano-S├Īnchez D. 2021](#manzano-sinchez-d-2021)
@@ -74,3 +75,4 @@ Eta-squared effect sizes (eTa) for the same between-group analysis of 257 studen
 - [After the waiting-list classes received Quiet Time, their emotional and behavioral difficulties stabilized or improved despite end-of-year exam stress](qt-waiting-list-crossover-stabilization.md) — related
 - [Girls improved intrinsic motivation to experience, autonomy, and all climate-related variables under TPSR, with additional gains in the whole-context group](tpsr-female-students-broader-improvements.md) — related
 - [The program improved autonomy, relatedness and the psychological mediators index, but not competence](active-values-improved-bpn-except-competence.md) — related
+- [Developmental feedback activates autonomy need satisfaction immediately and sustains it over 16 weeks](developmental-feedback-immediate-autonomy-activation.md) — related

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Vina Iasha 2023: no comparison group (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i?` Experimental students rated ability to get information through FVR as High (M = 3.91), learning ability as Very High (M = 4.17), and attitudes as Very High (M = 4.14). [→ Vina Iasha 2023](#vina-iasha-2023)

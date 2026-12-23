@@ -51,3 +51,4 @@ Pearson correlation analysis of 501 nurses' scores; RH correlated most strongly 
 - [Resilience and work stress are significantly associated with competency, with interpersonal and communication skills showing the strongest associations](stress-resilience-competency-correlations-ics-strongest.md) — related
 - [Resilience is positively correlated with clinical skill performance among undergraduate nursing students (r = 0.429)](resilience-positively-correlated-clinical-skill-nursing.md) — related
 - [Professional development access is the institutional factor most strongly correlated with competency integration](professional-development-strongest-integration-correlate.md) — related
+- [VR use intensity, psychological resilience, and emotional self-regulation are the strongest predictors of VR training effectiveness](vr-training-effectiveness-regression-predictors.md) — related

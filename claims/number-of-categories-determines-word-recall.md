@@ -41,6 +41,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1`–`r2` · `q3` · `i3` large
 > **Currency** · newest study 1969 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Mandler 1969: no comparison group · Mandler 1969 (2): no comparison group (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q3 i?` In immediate recall, the least-squares slope relating number of categories to words recalled ranges from 4.1 to 6.2, confirming that each additional category adds about five words. [→ Mandler 1969](#mandler-1969)

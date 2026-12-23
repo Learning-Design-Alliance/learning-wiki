@@ -51,3 +51,6 @@ Four-week follow-up in the quasi-experimental study: participants retook the kno
 - [The VR group retained the intercultural sensitivity enhancement three weeks after exposure, better than the video group](vr-retains-intercultural-sensitivity-enhancement.md) — related
 - [Children learning water-safety content via 360° VR videos, traditional video, or posters show similar learning gains, with 95% improving knowledge and retaining it at one and eight weeks](360-vr-water-safety-learning-gains-retention.md) — related
 - [In Physics Playground's classroom deployment, IVR and control retained more factual knowledge at two weeks than DVR](ivr-retention-advantage-physics-playground.md) — related
+- [The VR group's four-week retention advantage over traditional instruction was smaller but statistically significant after baseline adjustment](vr-four-week-retention-advantage-fidic.md) — related
+- [VR group showed higher one-week knowledge retention than lecture group (d = 1.53)](vr-higher-one-week-retention.md) — related
+- [Knowledge retention remains at 85.2% four weeks after VR-based weaving training, versus 69.4% for controls](vr-weaving-knowledge-retention-four-weeks.md) — related

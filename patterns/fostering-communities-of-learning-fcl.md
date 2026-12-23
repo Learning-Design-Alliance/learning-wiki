@@ -21,7 +21,7 @@ sources:
 # Fostering Communities of Learning (FCL)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 52 claims (34 for, 17 mixed, 1 against) · 58 studies (22 causal, 13 quant-synthesis, 12 review, 6 qualitative, 3 theoretical, 2 associational), `q1`–`q4` · 14 of 58 report an effect size · 40 claims rest on one study
+> **Evidence** · 54 claims (36 for, 17 mixed, 1 against) · 59 studies (23 causal, 13 quant-synthesis, 12 review, 6 qualitative, 3 theoretical, 2 associational), `q1`–`q4` · 15 of 59 report an effect size · 42 claims rest on one study
 
 ## Description and scope
 
@@ -141,6 +141,8 @@ Read against the model on 2026-10-19. Of the eleven claims listed here then, ten
 - [A jigsaw and digitally supported task program produced significant pre-to-post increases in all measured psychological and motivational variables](../claims/jigsaw-digital-program-prepost-psychological-gains.md) [~W] — attached 2026-12-10 from Vaquero-Cristóbal et al. (2021), which proposed "Jigsaw technique with digitally supported tasks: a phased cooperative procedure for university subjects".
 - [Skill-specific CCT gains differ by method: Jigsaw raised explanation and flexibility, Group Investigation raised evaluation, synthesis and creativity, while lecture lowered creativity](../claims/skill-specific-cct-gains-jigsaw-group-investigation.md) [+W] — attached 2026-12-11 from Silva et al. (2023), which proposed "Jigsaw base-group / expert-group cycle for teaching problem-question content".
 - [Only the Jigsaw method improved critical thinking dispositions, overall and across truth-seeking, open-mindedness, systematicity, self-confidence, inquisitiveness and maturity of judgment; Group Investigation improved only inquisitiveness](../claims/jigsaw-improves-ct-dispositions-group-investigation-not.md) [+W] — attached 2026-12-11 from Silva et al. (2023), which proposed "Jigsaw base-group / expert-group cycle for teaching problem-question content".
+- [Jigsaw learning produced significantly higher immediate total post-test scores than student-generated flip flashcard learning among Phase I MBBS students](../claims/jigsaw-beats-student-flashcards-immediate-posttest-mbbs.md) [+M] — attached 2026-12-23 from Sinha S et al. (2026), which proposed "Use structured cooperative jigsaw learning when the goal is immediate conceptual learning of difficult content in competency-based medical education"; tests this page's relationship.
+- [Students rated jigsaw learning more favourably than flip flashcard learning and preferred it for participation, peer teaching and conceptual understanding](../claims/jigsaw-preferred-perceptions-likert.md) [+W] — attached 2026-12-23 from Sinha S et al. (2026), which proposed "Use structured cooperative jigsaw learning when the goal is immediate conceptual learning of difficult content in competency-based medical education".
 
 ## Illustrative design instance and observation record
 

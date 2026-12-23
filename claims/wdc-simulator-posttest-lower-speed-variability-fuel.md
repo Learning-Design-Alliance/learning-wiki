@@ -49,3 +49,4 @@ Pretest/posttest comparison of 11 participants' WDC simulator evaluations (Table
 - [In one single-group pretest, drivers in both field and simulator conditions drove according to the Driving to Keep Distance (DD) strategy](dd-default-car-following-strategy-pretest.md) — related
 - [After the DI course, real-circuit safety metrics improved: time gap increased, minimum TTC rose from 3.0 to 3.5 seconds, and PFS approached zero](di-course-improved-safety-metrics-circuit.md) — related
 - [Platoon-length results after the DI course ran opposite to expectations: spacing expanded on the circuit but platoon-length dispersion fell in the simulator](platoon-length-opposite-simulator-circuit.md) — related
+- [Transportation and fuel consumption subscales showed no significant group, time, or Group × Time effects across the study groups](pk-transportation-fuel-null.md) — related

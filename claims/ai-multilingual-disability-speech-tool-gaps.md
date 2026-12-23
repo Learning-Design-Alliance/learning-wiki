@@ -73,3 +73,4 @@ A teacher's observation reported in the interviews about speech tool limitations
 - [AI-based speech recognition correction of oral tests is feasible, showing a small score gap versus teacher grading](ai-sr-oral-correction-feasible.md) — related
 - [Automated speech-recognition captions still contain interfering errors and lag human-transcribed captions](auto-generated-captions-contain-interfering-errors.md) — related
 - [Multilingual learners with disabilities achieve strong outcomes under systematic, scaffolded, accessible instruction](multilingual-learners-disabilities-strong-outcomes.md) — related
+- [Experimental-group learners reported generally positive perceptions of the chatbot across usability, learning, and pedagogy, with speech recognition identified as the main weakness](arabibot-positive-perceptions-speech-recognition-weakness.md) — related

@@ -50,3 +50,4 @@ Quasi-experimental study of 20 students in the control class at SMA HKBP 1 Tarut
 - [Clustering pre-writing technique improves descriptive writing scores more than conventional teaching](clustering-improves-descriptive-writing-scores.md) — related
 - The control group showed no significant pre-test to post-test difference under conventional teaching — related
 - [The control group also improved from pre-test to post-test under conventional teaching, but less than the experimental group](control-group-also-improved-conventional-teaching.md) — related
+- [The control group showed no significant gain from pre-test to post-test on either biology measure](control-group-no-significant-gain-biology.md) — related

@@ -34,6 +34,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
 > **Currency** · newest study 2024 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Design limits** · Vivanco-Galván O 2024: groups were assigned but students were analysed as independent · Vivanco-Galván O 2024 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Scores on the questionnaire, test-project and workshop variables showed statistical differences related to the type of strategy analyzed (DT or TL). [→ Vivanco-Galván O 2024](#vivanco-galvan-o-2024)
@@ -67,4 +68,4 @@ The article's reading of its Kruskal-Wallis analysis: "for the variable test-pro
 ## Related Claims
 - [Post-test and final scores showed no statistically significant difference between the design thinking and traditional learning groups](dt-tl-posttest-final-no-significant-difference.md) — related
 - [A large-class flipped classroom with design thinking produced no statistically significant difference in classroom quiz scores versus traditional large-class teaching](dt-flipped-classroom-no-quiz-score-difference.md) — related
-- [Using a design thinking approach in a makerspace significantly improved pre-service teachers' design thinking skills relative to a traditional design approach](dt-makerspace-design-thinking-skills.md) — related
+- [Pre-service teachers who used a design thinking approach in a makerspace rated their design thinking higher than those who used a traditional design approach](dt-makerspace-design-thinking-skills.md) — related

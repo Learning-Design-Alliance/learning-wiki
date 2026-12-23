@@ -1,0 +1,51 @@
+---
+type: claim
+title: "Prior domain knowledge moderated training effects on cognitive processes: rereading and writing frequencies decreased with increasing PK in the experimental group but increased slightly in the control group"
+description: "Prior domain knowledge moderated training effects on cognitive processes: rereading and writing frequencies decreased with increasing PK in the experimental group but increased slightly in the control group"
+id: pk-moderates-srl-training-cognitive-processes
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-23
+evidence_strength: moderate
+newest_evidence: 2026
+sources:
+  - id: shruti-athavale-2026
+    resource: "https://doi.org/10.1007/s11409-026-09500-1"
+    title: "Shruti Athavale, Lyn Lim, Maria Bannert. (2026). Effects of a self-regulated learning training on adolescents’ metacognitive awareness, learning processes and outcomes: a multi-method perspective. Metacognition and Learning. https://doi.org/10.1007/s11409-026-09500-1"
+    author: Shruti Athavale, Lyn Lim, Maria Bannert
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 2
+---
+
+# Prior domain knowledge moderated training effects on cognitive processes: rereading and writing frequencies decreased with increasing PK in the experimental group but increased slightly in the control group
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r2` · `q2`
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i?` Prior domain knowledge moderated the training's effects on cognitive processes during the essay task (H4a). [→ Shruti Athavale 2026](#shruti-athavale-2026)
+`q2 i?` In the experimental group, rereading and writing frequencies decreased with increasing PK, whereas they showed slight increases in the control group. [→ Shruti Athavale 2026](#shruti-athavale-2026)
+
+## Evidence
+
+### Shruti Athavale 2026
+
+Shruti Athavale, Lyn Lim, Maria Bannert. (2026). Effects of a self-regulated learning training on adolescents’ metacognitive awareness, learning processes and outcomes: a multi-method perspective. Metacognition and Learning. https://doi.org/10.1007/s11409-026-09500-1
+
+`q2 · i?` · `causal · r2`
+
+The study's process analyses (ANCOVA models with Group as fixed factor and PK as covariate, including Group × PK interaction terms) showed 'prior domain knowledge (PK) moderated training effects on cognitive processes', with opposite trends for rereading and writing frequencies across the two groups; no effect size is printed in the supplied text.
+
+> "Process analyses revealed that the EG spent more time on task orientation, and prior domain knowledge (PK) moderated training effects on cognitive processes; in the EG, rereading and writing frequencies decreased with increasing PK, whereas they showed slight increases in the CG."
+
+## Discussion
+
+
+## Related Claims
+- [Process analyses indicated the experimental group spent more time on task orientation during the essay task](srl-training-more-task-orientation-time.md) — related
+- [Within-group associations between prior domain knowledge and learning outcomes were more consistently positive in the experimental group](pk-outcome-associations-stronger-in-srl-training-group.md) — related
+- [The SRL training produced no significant between-group differences in frequencies of metacognitive processes during the essay task](srl-training-no-frequency-differences-metacognitive-processes.md) — related

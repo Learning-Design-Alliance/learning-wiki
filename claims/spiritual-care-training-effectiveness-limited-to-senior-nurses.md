@@ -48,3 +48,4 @@ Authors' stated limitation in the research limitations section: participants cam
 - [Intervention effectiveness is moderated by demographics: younger, less experienced, female, and Bachelor's-degree nurses improved more](demographics-moderate-nontechnical-skill-intervention-effect.md) — related
 - [Less experienced nurses showed lower awareness of medication safety and repeated errors, while experienced groups showed heightened awareness](experience-gap-medication-safety-awareness.md) — related
 - [Completion time detects training gains only in less experienced trainees, per the review's account of Kim et al.](completion-time-significant-only-less-experienced-trainees.md) — related
+- [Experienced professionals showed significantly lower spiritual-dimension learning gains than less experienced colleagues (d = −0.23), with the weakest experience gradient for the social dimension](spiritual-gains-experience-gradient.md) — related

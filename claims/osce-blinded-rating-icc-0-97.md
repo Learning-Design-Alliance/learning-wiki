@@ -56,3 +56,4 @@ Reliability analysis of the study's OSCE rating procedure: two experienced facul
 - [Novel didacticism measure is highly reproducible (intraclass coefficient 0.97)](didacticism-measure-high-reproducibility.md) — related
 - [Blinded expert observers rated the modified Peyton's small-group sessions highly on trainee comprehension, focus of attention, tutor self-assuredness and flow of training](modified-peyton-expert-ratings-high.md) — related
 - [Analytical scoring of compositions showed very high inter-rater and intra-rater reliability](writing-scoring-inter-intra-rater-reliability-high.md) — related
+- [Digital-textbook practice produced higher A4C image-interpretation mini-OSCE scores than printed practice in introductory echocardiography](digital-textbook-higher-a4c-mini-osce.md) — related

@@ -46,7 +46,7 @@ Structural equation modeling (SmartPLS 4.x) of interrelationships among the five
 - [Problem Solving](../learner-variables/problem-solving.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [PBL did not significantly improve critical thinking, logical reasoning, or decision-making skills](pbl-no-significant-gain-critical-thinking-logical-reasoning-decision-making.md) — related
+- [Students' self-rated gains in critical thinking, logical reasoning and decision-making did not differ significantly between PBL and traditional instruction](pbl-no-significant-gain-critical-thinking-logical-reasoning-decision-making.md) — related
 - [GenAI-assisted education produces significantly higher higher-order thinking abilities than non-GenAI approaches (g = 0.72)](genai-higher-order-thinking-g072.md) — related
 - [AI task scaffolding is positively associated with critical thinking and technical problem-solving among AI-using university students](ai-task-scaffolding-positive-higher-order-outcomes.md) — related
 - [In the SEM, GenAI dependence is positively associated with critical thinking (β = 0.492), human–AI collaboration quality (β = 0.538), and research creativity (β = 0.064), with satisfactory model fit](sem-genai-dependence-positive-paths-creativity.md) — related

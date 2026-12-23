@@ -43,6 +43,7 @@ Building on this study's limitations, the authors recommend that further evaluat
 ## Related Strategies
 
 - [Report detailed intervention dosage, implementation, and student-identification information to enable stronger moderator analyses of Tier 2 interventions](report-dosage-implementation-detail-tier2-research.md)
+- [Design recommendations for future school-based curriculum evaluations using cluster designs](future-cluster-design-recommendations-strategy.md)
 
 ## Examples
 -

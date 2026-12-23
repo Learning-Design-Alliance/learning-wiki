@@ -51,3 +51,4 @@ Narrative review assertion: the authors state they discuss why "cognitive proces
 - [Integrating virtual reality and gamification increased students' learning outcomes, motivation, engagement, and self-efficacy](gamified-vr-increased-learning-outcomes-motivation-engagement-self-efficacy.md) — related
 - [Immersive technologies such as virtual reality should reinforce, not substitute, the original educational action](vr-reinforcement-not-substitute.md) — related
 - [The authors conclude VR technology holds significant potential for improving cognitive outcomes and motivation in STEM education](vr-potential-stem-cognitive-outcomes-motivation.md) — a broader claim this one bears on
+- [Immersive environments can support experiential learning processes when pedagogically structured and aligned with curricular goals](immersive-environments-support-experiential-learning-when-structured.md) — related

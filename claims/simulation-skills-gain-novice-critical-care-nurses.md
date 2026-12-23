@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Rescue skills rose slightly from pre-test to post-test among novice critical care nurses after OSCE-based simulation training (d = .34), a gain the printed t does not show to be significant"
-description: Rescue skills rose significantly from pre-test to post-test among novice critical care nurses in the experimental group after OSCE-based simulation training (d = .34)
+title: "Self-rated rescue skills rose slightly from pre-test to post-test among novice critical care nurses after OSCE-based simulation training (d = .34), a gain the printed t does not show to be significant"
+description: "Self-rated rescue skills rose slightly from pre-test to post-test among novice critical care nurses after OSCE-based simulation training (d = .34), a gain the printed t does not show to be significant"
 id: simulation-skills-gain-novice-critical-care-nurses
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-12
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-22
 sources:
   - id: yi-chen-huang-2025
     resource: "https://doi.org/10.5116/ijme.68a2.dc6f"
@@ -21,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Rescue skills rose slightly from pre-test to post-test among novice critical care nurses after OSCE-based simulation training (d = .34), a gain the printed t does not show to be significant
+# Self-rated rescue skills rose slightly from pre-test to post-test among novice critical care nurses after OSCE-based simulation training (d = .34), a gain the printed t does not show to be significant
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i1` small
-> **Currency** · newest study 2025 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i1` Novice critical care nurses who completed the OSCE-based simulation intervention improved in rescue skills from pre-test to post-test, a small effect; the authors call it significant, but the t they print gives p = .064. [→ Yi-Chen Huang 2025](#yi-chen-huang-2025)
+`q2 i1` Novice critical care nurses who completed the OSCE-based simulation intervention improved in rescue skills from pre-test to post-test, a small effect; the authors call it significant, but the t they print gives p = .064 (self-reported). [→ Yi-Chen Huang 2025](#yi-chen-huang-2025)
 
 ## Evidence
 

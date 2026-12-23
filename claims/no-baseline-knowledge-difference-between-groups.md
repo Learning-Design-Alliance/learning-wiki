@@ -49,3 +49,4 @@ Two-sample t-test of pre-simulation quiz scores in the cluster randomized crosso
 - [In the same RCT, no significant between-group differences were observed in baseline theoretical knowledge or clinical skills scores before teaching](pbl-virtual-simulation-no-baseline-differences-trauma-orthopedics.md) — related
 - [Both groups improved theoretical knowledge significantly from baseline, with no statistically significant difference between the online-only and VR groups](online-module-knowledge-gains-no-vr-difference.md) — related
 - [No statistically significant difference in pre-course theoretical test scores between the virtual simulation and MOOC groups](no-pretest-difference-virtual-simulation-mooc-groups.md) — a narrower finding that bears on this claim
+- [The two training groups did not differ significantly in pre-test MCQ scores](no-pre-test-mcq-group-difference.md) — related

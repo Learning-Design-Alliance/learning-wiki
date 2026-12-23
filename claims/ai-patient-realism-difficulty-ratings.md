@@ -34,6 +34,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person · recheck by 2027: tool and model accuracy changes quickly
+> **Design limits** · Lesselroth Blake 2024: no comparison group · Lesselroth Blake 2024 (2): no comparison group (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q2 i?` Median ratings remained stable throughout training, ranging from 7 to 9 for reproducibility and 7 to 8 for emotional interaction on 10-point scales. [→ Lesselroth Blake 2024](#lesselroth-blake-2024)

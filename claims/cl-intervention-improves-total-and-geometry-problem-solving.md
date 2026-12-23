@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Klang N 2021 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q3 i?` The CL intervention had a significant effect on students' total problem-solving scores (b1 = 1.30, 95% CI .57–2.03) and geometry scores (b1 = 1.07, 95% CI .66–1.48). [→ Klang N 2021 (2)](#klang-n-2021-2)

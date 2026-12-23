@@ -18,6 +18,15 @@ the first pass screened and did not read, 1,916 were queued, ordered syntheses f
 - `j-ref202612-4`: 102 ingested, 9 rejected for invalid extractions; 498 claims, 53 designs, 43 products, 69 strategies.
   Five claims corrected against their sources. A source read in batch 3 was taken back out with its eight pages: a company's own web
   summary of a 2013 book, deposited on Zenodo, which repeats other people's studies second-hand (E3).
+- `j-r2612-a` (labels 5 to 7 ingested together, so the wiki-wide steps ran once): 297 ingested, 27 rejected for invalid
+  extractions; 1,474 claims, 144 designs, 80 products, 184 strategies. Eight claims corrected against their sources. One
+  study (Gutiérrez Fresneda et al. 2026) prints multivariate tests that do not give its own p values; its six claims say so.
+- **Study-validity backlog cleared** (maintainer approved the budget; $40.54): 2,754 entries the first judge had flagged were
+  read by the second. A Design limits line was written on 1,347 claims. 66 claims that stated a self-report result as if a
+  skill or knowledge had been tested were retitled to say what was measured.
+- **Ingest is faster**: the citation gate rebuilt the whole wiki's citation table for each page written, and the ledger was
+  re-read for each source (75 minutes for 324 sources). `check_citations.citations_by_doi` reads only the page's DOIs;
+  checked identical on 4,300 DOIs and 77 live findings.
 - **Batch budgets raised** (`run_scrape_batch.py`): the study-validity judge stopped at its $1 budget before the second
   judge ran, so entries the first judge flagged stayed unread. Budgets on the per-batch judges are now ceilings
   against a runaway, and those steps ask 16 at a time.

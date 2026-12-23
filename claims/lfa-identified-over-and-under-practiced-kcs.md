@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2007 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Cen et al. 2007 (2): no comparison group (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i?` The easy KC rectangle-area had an initial error rate around 12% that fell only to 8% after 18 practices, indicating that many practices were a poor use of student time. [→ Cen et al. 2007](#cen-et-al-2007)

@@ -70,3 +70,4 @@ Supplementary moderation analysis treating digital readiness as continuous, cond
 - [A sequential indirect association runs from usability through extraneous load and flow to engagement](sequential-indirect-association-usability-load-flow-engagement.md) — related
 - [Subjective cognitive load is negatively correlated with achievement scores in nursing digital learning](negative-correlation-cognitive-load-achievement.md) — related
 - [Frame rate moderates the interaction-to-flow path: high frame rate (≥60FPS) yields a significantly higher path coefficient than low frame rate](frame-rate-moderates-interaction-flow-path.md) — related
+- [The load-to-performance mediation pathway was stronger among lower-skill players than high-skill players](skill-level-moderation-mediation.md) — related

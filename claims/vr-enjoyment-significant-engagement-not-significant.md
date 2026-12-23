@@ -51,3 +51,4 @@ Post-session five-point Likert-style questionnaires from 191 feedback datasets, 
 - [Conventional training received significantly higher ratings for perceived realism and immersion than VR-based training (r=0.774)](conventional-training-higher-realism-immersion.md) — related
 - [Students' mean heart rates are significantly higher during VR simulation than during desktop simulation](vr-simulation-higher-mean-heart-rate-than-desktop.md) — related
 - [Students' maximum heart rates are significantly higher during VR simulation than during desktop simulation of emergency scenarios](vr-simulation-higher-maximum-heart-rate-than-desktop.md) — related
+- [Students rated the immersive VR flight-simulation experience higher than the desktop experience on realism, immersion/usability, satisfaction/value, and overall training quality](vr-flight-sim-favorable-experience.md) — related

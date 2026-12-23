@@ -52,6 +52,7 @@ The experimental treatment combined ChatGPT interaction with four named SRL stra
 - [Embed explicit metacognitive scaffolds (Reflective Prompting, Explain-Back training, SRL portfolios) around AI-mediated learning](reflective-prompting-explain-back-srl-portfolios.md)
 - [Teach Self Regulation Strategies](teach-self-regulation-strategies.md)
 - [Self Regulated Learning Instruction](self-regulated-learning-instruction.md)
+- [Use brief digital SRL trainings combining explicit instruction with reflection, and design adaptive, temporally sensitive SRL support for adolescent learners](adaptive-temporally-sensitive-srl-support-adolescents.md)
 
 ## Examples
 -

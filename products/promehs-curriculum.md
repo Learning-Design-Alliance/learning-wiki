@@ -23,7 +23,7 @@ A universal school-based curriculum developed by the PROMEHS project for student
 - **PROMEHS three-domain framework: promoting SEL, promoting resilience, and preventing social, emotional and behavioural difficulties**: The PROMEHS curriculum is organised by a three-domain framework of mental health promotion: 'the promotion of social and emotional learning (SEL) and resilience, and the prevention of social, emotional and behaviour diﬃculties'. Each theme is divided into specific topics (Table 1): five SEL topics (self-awareness, self-management, social awareness, relationship skills, responsible decision making), two resilience topics (psychosocial challenges, traumatic experiences), and three prevention topics (internalising problems, externalising problems, risk behaviours), sequenced as a spiral curriculum from early years to high school. (Cefai C et al. (2022))
 
 ### Claims
-- [PROMEHS participation produced a significantly larger pre-to-post increase in social and emotional learning than control in a six-country quasi-experimental study](../claims/promehs-increases-sel-competence.md) [+M]
+- [Teachers' ratings of students' social and emotional learning rose significantly more in PROMEHS classes than in control classes in a six-country quasi-experimental study](../claims/promehs-increases-sel-competence.md) [+M]
 
 ## Related Products and Programmes
 -

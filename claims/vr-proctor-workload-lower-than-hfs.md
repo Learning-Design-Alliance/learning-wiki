@@ -46,3 +46,4 @@ NASA-TLX forms completed by proctors at the end of each day (HFS proctors n=20, 
 
 ## Related Claims
 - [VR-trained students reported mixed workload profiles: less temporal demand but more mental demand, physical demand, and effort than controls, none statistically significant](vr-mixed-nasa-tlx-workload-profile.md) — related
+- [VR-based instruction lowered NASA-TLX frustration relative to traditional lecture](vr-lower-frustration-nasa-tlx.md) — related

@@ -43,6 +43,7 @@ The review recommends that AI tools including chatbots be "strategically employe
 - [Introduce prompt-engineering training before students use Gen AI for structured self-study techniques](prompt-engineering-training-before-gen-ai-self-study.md)
 - [Introduce and promote PBL pedagogy in undergraduate pharmacology education](promote-pbl-undergraduate-pharmacology.md)
 - [Strengthen flipped pharmacy classrooms with interactive retrieval activities and patient-based case scenarios](flipped-pharmacy-interactive-retrieval-strategy.md)
+- [Use active, interactive learning strategies including case-based learning, simulation, scenarios, and AI-assisted activities in sustainability education](active-learning-strategies-sustainability-education.md)
 
 ## Examples
 -

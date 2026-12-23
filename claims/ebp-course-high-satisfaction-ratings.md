@@ -102,3 +102,5 @@ Course evaluation survey using a researcher-designed five-point Likert scale adm
 - [Both curriculum groups rated knowledge and skills gain highly, with nearly identical perceived practical skills gain and comparable course organization ratings](blended-ultrasound-high-acceptance.md) — related
 - [Teachers rated the DilDav program highly on a 13-item satisfaction survey, with an overall mean of 4.33 on a five-point scale](dildav-pilot-satisfaction-survey-4-33.md) — related
 - [Participants reported high satisfaction with and perceived effectiveness of the outcome-based training curriculum](high-learner-satisfaction-outcome-based-curriculum.md) — related
+- [Participants in Study 1 reported high satisfaction with the training and high intentions to apply the acquired knowledge in daily work.](high-satisfaction-intentions-training.md) — related
+- [Satisfaction with peer and instructor interaction was lowest among microlearning course satisfaction dimensions](interaction-dimension-lowest-satisfaction-microlearning.md) — related

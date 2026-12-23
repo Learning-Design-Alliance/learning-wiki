@@ -34,6 +34,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i2`–`i3`
 > **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Design limits** · Rana Y. Khalil 2023: groups were assigned but students were analysed as independent · Rana Y. Khalil 2023 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i2` Students in the STEM-based group scored significantly higher on TTCT fluency than students in the non-STEM-based group (partial η2 = 0.041). [→ Rana Y. Khalil 2023](#rana-y-khalil-2023)

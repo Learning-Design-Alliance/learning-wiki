@@ -61,3 +61,4 @@ Baseline comparison in the retrospective controlled study found "no significant 
 - [General self-efficacy (GSES) does not differ between teaching arms after the intervention](gses-null-between-teaching-arms.md) — related
 - [VR-based preoperative education lowers trait anxiety in hemodialysis patients before invasive surgical procedures compared with routine training](vr-preoperative-education-lowers-trait-anxiety-hemodialysis.md) — related
 - [VR-based preoperative education lowers state anxiety in hemodialysis patients before invasive surgical procedures compared with routine training](vr-preoperative-education-lowers-state-anxiety-hemodialysis.md) — related
+- [The experimental group showed significantly lower post-intervention trait anxiety than controls, the largest observed effect (partial η2 = 0.215)](pst-trait-anxiety-largest-effect.md) — related

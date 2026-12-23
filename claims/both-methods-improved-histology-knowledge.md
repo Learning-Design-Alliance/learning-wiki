@@ -60,3 +60,4 @@ Paired t-tests within each of the two groups (50 students each) in the quasi-exp
 - [Blended learning produced higher knowledge gain than traditional lecture in an evidence-based medicine course for medical postgraduates](blended-learning-higher-knowledge-gain-ebm-course.md) — related
 - [Within each training group, US and FAST knowledge scores improved significantly from pre- to post-course (p<0.001 in each group), with no significant difference in gains between groups](fast-knowledge-gains-within-groups-no-between-group-difference.md) — a narrower finding that bears on this claim
 - [Knowledge scores increased significantly from pre- to post-test within each of the three study groups](within-group-knowledge-gains-all-three-groups.md) — related
+- [Knowledge scores rose significantly from pre-test to post-test within all three instructional groups](all-groups-significant-within-group-knowledge-gains-caf.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Growth in sensorimotor response to observed pointing mediates the link between gesture exposure and infant receptive vocabulary growth
-description: Growth in sensorimotor response to observed pointing mediates the link between gesture exposure and infant receptive vocabulary growth
+title: "Growth in sensorimotor response to observed pointing mediates the link between gesture exposure and growth in infants' parent-reported receptive vocabulary"
+description: "Growth in sensorimotor response to observed pointing mediates the link between gesture exposure and growth in infants' parent-reported receptive vocabulary"
 id: mu-erd-growth-mediates-gesture-exposure-vocabulary-link
 status: review
 generated:
@@ -28,15 +28,15 @@ sources:
     rigour: 2
 ---
 
-# Growth in sensorimotor response to observed pointing mediates the link between gesture exposure and infant receptive vocabulary growth
+# Growth in sensorimotor response to observed pointing mediates the link between gesture exposure and growth in infants' parent-reported receptive vocabulary
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` A decrease in relative mu power from Session 1 to Session 2 was significantly associated with an increase in receptive vocabulary, only over the right hemisphere. [→ Salo 2023](#salo-2023)
-`q3 i?` The indirect effect of training group on vocabulary change through parent point types and infant mu rhythm was significantly positive. [→ Salo 2023 (2)](#salo-2023-2)
+`q3 i?` A decrease in relative mu power from Session 1 to Session 2 was significantly associated with an increase in receptive vocabulary, only over the right hemisphere (parent report). [→ Salo 2023](#salo-2023)
+`q3 i?` The indirect effect of training group on vocabulary change through parent point types and infant mu rhythm was significantly positive (parent report). [→ Salo 2023 (2)](#salo-2023-2)
 
 ## Evidence
 

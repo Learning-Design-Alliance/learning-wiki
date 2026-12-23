@@ -26,7 +26,7 @@ MOON is a JupyterLab plugin developed by Christophe Casseau and colleagues that 
 - [MOON visual assistance increases students' compliance with an educational notebook's intended execution scenario](../claims/moon-increases-notebook-scenario-compliance.md) [+M]
 - [MOON does not hinder students' progression through the notebook (no significant completeness difference)](../claims/moon-no-completeness-hindrance.md) [+M]
 - [Most surveyed students perceived MOON as useful and reported it helped them follow the execution order](../claims/moon-user-study-perceived-usefulness.md) [+M]
-- [An SEM-based physical education program (MooN) improves interpersonal competence in preadolescents more than a TM-DI active control (d = 0.63)](../claims/sem-moon-interpersonal-competence-gain.md) [+M]
+- [Preadolescents in an SEM-based physical education program (MooN) reported larger gains in interpersonal competence than those in a TM-DI active control (d = 0.63)](../claims/sem-moon-interpersonal-competence-gain.md) [+M]
 - [An SEM-based physical education program (MooN) improves intrapersonal competence in preadolescents more than a TM-DI active control (d = 0.44)](../claims/sem-moon-intrapersonal-competence-gain.md) [+M]
 
 ## Related Products and Programmes

@@ -109,3 +109,4 @@ Spearman correlation analysis of continuous factors in the survey. Training dura
 - [Intervention efficacy did not differ by child sex or age, while camp residence showed mixed subgroup patterns](wlr-subgroup-sex-age-null-camp-mixed.md) — related
 - [Planned subgroup analyses found no significant difference in intervention effect by attention-control use or chronic disease status for generalized programs](subgroups-attention-control-chronic-disease-null.md) — related
 - [SEGUE score improvement did not differ significantly by PGY level, specialty, or educational background in exploratory subgroup analyses](no-subgroup-differences-segue-improvement.md) — related
+- [Exploratory subgroup analyses show no evidence of differential learning effects across age, gender, or professional background](foamed-subgroups-no-differential-effects.md) — related

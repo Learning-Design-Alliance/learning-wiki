@@ -52,3 +52,4 @@ Null results from the one-way ANOVA on seven GEQ metrics with 39 participants in
 - [Intervention-group participants rated the game positively on experience and usability (SUS total 71.5, SD=5.92; high positive affect, flow and immersion; PAESIS α=0.74)](reverie-user-experience-sus-geq-paesis.md) — related
 - [In an immersive VR dual-task search-and-learning environment, both a pedagogical agent cue and a light cue produced faster search times than no cueing](vr-agent-light-cues-reduce-search-time.md) — related
 - [Dynamic tailoring produced no differences on subjective game engagement, competence, or narrative involvement measures](no-geq-engagement-differences-tailoring.md) — related
+- [Among VR completers, game experience favored VR: higher competence, higher flow, and lower tension versus the Video Group](vr-game-experience-competence-flow-tension-older-adults.md) — related

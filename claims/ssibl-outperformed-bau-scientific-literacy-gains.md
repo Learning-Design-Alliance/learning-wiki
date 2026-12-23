@@ -1,7 +1,7 @@
 ---
 type: claim
-title: SSIBL students outperformed business-as-usual students in scientific literacy gains across all three chemistry groups
-description: SSIBL students outperformed business-as-usual students in scientific literacy gains across all three chemistry groups
+title: "SSIBL students' gains on a self-report scientific literacy questionnaire were larger than business-as-usual students' across all three chemistry groups"
+description: "SSIBL students' gains on a self-report scientific literacy questionnaire were larger than business-as-usual students' across all three chemistry groups"
 id: ssibl-outperformed-bau-scientific-literacy-gains
 status: review
 generated:
@@ -20,14 +20,15 @@ sources:
     rigour: 1
 ---
 
-# SSIBL students outperformed business-as-usual students in scientific literacy gains across all three chemistry groups
+# SSIBL students' gains on a self-report scientific literacy questionnaire were larger than business-as-usual students' across all three chemistry groups
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Eleni A. Kyza and Yiannis Georgiou 2025: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
-`q2 i?` Mann–Whitney U tests showed that SSIBL students outperformed BAU students in scientific literacy gains in all three chemistry groups. [→ Eleni A. Kyza and Yiannis Georgiou 2025](#eleni-a-kyza-and-yiannis-georgiou-2025)
+`q2 i?` Mann–Whitney U tests showed that SSIBL students outperformed BAU students in scientific literacy gains in all three chemistry groups (self-reported). [→ Eleni A. Kyza and Yiannis Georgiou 2025](#eleni-a-kyza-and-yiannis-georgiou-2025)
 
 ## Evidence
 

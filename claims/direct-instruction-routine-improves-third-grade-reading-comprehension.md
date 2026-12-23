@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Yaghmour 2022: the intervention came bundled with another change (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i3` Third-grade students taught with the direct instruction routine scored significantly higher on a reading comprehension post-test than students taught conventionally, with the teaching method accounting for 27.9 percent of variation in scores. [→ Yaghmour 2022](#yaghmour-2022)

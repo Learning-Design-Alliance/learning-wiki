@@ -75,3 +75,5 @@ Bonferroni-adjusted follow-up simple-effect analyses on the mixed-design ANCOVA.
 - [Professional accuracy showed the smallest improvement among the five dimensions, with some students scoring lower due to uncritical adoption of AI-generated content.](professional-accuracy-gains-smallest-among-dimensions.md) — related
 - [No differential effect of feedback condition on writing performance: no significant time*group interaction](no-differential-feedback-type-effects-on-writing-performance.md) — related
 - [Integrating structured formative assessment into peer-assisted learning produced significant group × time interactions favoring the intervention group on all primary outcomes](pal-fa-group-time-interactions-all-outcomes.md) — related
+- [Differential improvements favoured the experimental group across all four communicative dimensions, most pronounced for communicative effectiveness and fluency](ai-lms-model-all-four-dimensions-improved.md) — related
+- [WETA gains extend to all four IELTS scoring sub-criteria, with the largest gain in Lexical Resources](weta-gains-all-four-ielts-subcriteria-lexical-resources-largest.md) — related

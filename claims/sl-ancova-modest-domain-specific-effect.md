@@ -1,7 +1,7 @@
 ---
 type: claim
-title: ANCOVA controlling for pretest and age shows service-learning has a modest, domain-specific effect on Civic Action and Interpersonal Skills
-description: ANCOVA controlling for pretest and age shows service-learning has a modest, domain-specific effect on Civic Action and Interpersonal Skills
+title: "ANCOVA controlling for pretest and age shows a modest, domain-specific advantage for service-learning on self-reported Civic Action and Interpersonal Skills"
+description: "ANCOVA controlling for pretest and age shows a modest, domain-specific advantage for service-learning on self-reported Civic Action and Interpersonal Skills"
 id: sl-ancova-modest-domain-specific-effect
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-23
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-23
 sources:
   - id: díaz-k-2026
     title: Díaz K 2026
@@ -19,11 +18,11 @@ sources:
     rigour: 1
 ---
 
-# ANCOVA controlling for pretest and age shows service-learning has a modest, domain-specific effect on Civic Action and Interpersonal Skills
+# ANCOVA controlling for pretest and age shows a modest, domain-specific advantage for service-learning on self-reported Civic Action and Interpersonal Skills
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3` · `i1` small
-> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i1` Controlling for pretest scores and age, ANCOVA identified significant group differences in Civic Action (F = 5.14, p = .014, η2 = .023) and Interpersonal Skills (F = 2.93, p = .045, η2 = .003), with no significant differences for other factors. [→ Díaz K 2026](#diaz-k-2026)
@@ -50,7 +49,7 @@ Covariate-adjusted analyses on 194 students, with posttest scores as dependent v
 
 ## Related Claims
 - [The impact of service-learning on civic competencies differs across institutional contexts: significant institution × group interactions](sl-effects-context-dependent-institution-interaction.md) — related
-- [Higher education students' interpersonal and problem-solving skills scores rose significantly from pretest to posttest in the experimental group after service-learning, in a within-group pretest–posttest comparison (r = .343)](sl-improves-interpersonal-problem-solving-skills.md) — a narrower finding that bears on this claim
+- [Higher education students' self-reported interpersonal and problem-solving skills rose significantly from pretest to posttest in the experimental group after service-learning, in a within-group pretest–posttest comparison (r = .343)](sl-improves-interpersonal-problem-solving-skills.md) — a narrower finding that bears on this claim
 - [Service-learning students with a SLAM peer mentor scored higher on posttest civic action than non-mentored students, in a non-randomised comparison](peer-mentoring-increases-civic-action-service-learning.md) — related
 - [Extracurricular activities provide only modest support for civic commitment, and sports participation is unrelated to it](extracurriculars-modest-sports-unrelated-civic-commitment.md) — related
 - [The course produced no measurable increase in civic engagement or political action, and scores on both were low](sis-course-no-civic-engagement-effect.md) — reports the opposite

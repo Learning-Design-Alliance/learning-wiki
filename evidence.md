@@ -6,11 +6,11 @@ What the wiki's evidence adds up to. Every number counts **distinct studies**, k
 
 ## In short
 
-The wiki holds **24,085 distinct studies** behind 105,809 claims. What they add up to (the sections below have the detail):
+The wiki holds **24,414 distinct studies** behind 107,283 claims. What they add up to (the sections below have the detail):
 
 - **Few studies can show a cause.** 33% are experiments or systematic reviews (`q3` or `q4`); only 1% are pre-registered trials or well-powered meta-analyses (`q4`). 58% are quasi-experiments, observational studies or narrative reviews, and 9% are case studies, opinion or theory.
-- **Few print an effect size.** 6,314 of 24,085 studies (26%) report one for the finding the wiki cites; the rest report a significance test, a description, or nothing that says how large an effect was.
-- **Strong work is not only trials.** 2,667 studies are rated `r3`, done well for their kind; 1,762 of them are qualitative, design, theoretical or review work, which the design tier alone would rank low.
+- **Few print an effect size.** 6,525 of 24,414 studies (27%) report one for the finding the wiki cites; the rest report a significance test, a description, or nothing that says how large an effect was.
+- **Strong work is not only trials.** 2,674 studies are rated `r3`, done well for their kind; 1,764 of them are qualitative, design, theoretical or review work, which the design tier alone would rank low.
 - **Most findings stand alone.** 99% of claims rest on one study; a finding reported once, in one setting, has not been shown to hold elsewhere.
 - **Not all research reaches design.** 77% of studies, and 51% of claims, are cited by a principle, pattern, element, strategy or design; the rest are recorded but not connected to a design decision, either because none has been written or because the finding does not bear on one.
 - **Principles and patterns.** Of 306 pages written in the conditional format, 188 have research testing their central relationship, at least in part, and 118 carry a labelled default design because nothing in the wiki tests it. Their citations of claims are 2% strong, 35% moderate and 62% weak, and 55% supporting, 39% conditional and 5% against.
@@ -21,23 +21,23 @@ These figures describe two things at once: what education research has produced,
 
 | | |
 |---|---|
-| Claims | 105,809 |
-| Evidence entries | 127,821 |
-| Distinct studies | 24,085 |
-| Claims resting on one study | 104,267 (99%) |
+| Claims | 107,283 |
+| Evidence entries | 129,596 |
+| Distinct studies | 24,414 |
+| Claims resting on one study | 105,683 (99%) |
 | Claims with no coded evidence | 0 |
-| Studies reporting an effect size | 6,314 of 24,085 (26%) |
+| Studies reporting an effect size | 6,525 of 24,414 (27%) |
 
 **Studies by kind and rigour** (rigour is judged against the standard of the study's own kind, so an `r3` interview study and an `r3` trial are each strong for what they are; `r?` means the text available could not show it):
 
 | kind | r3 | r2 | r1 | r? | all |
 |---|---|---|---|---|---|
-| causal | 234 | 4,868 | 3,341 | 510 | 8,953 |
+| causal | 239 | 5,061 | 3,461 | 517 | 9,278 |
 | quant-synthesis | 343 | 623 | 109 | 158 | 1,233 |
 | review | 505 | 1,452 | 206 | 177 | 2,340 |
-| associational | 328 | 2,918 | 1,589 | 330 | 5,165 |
-| qualitative | 617 | 733 | 123 | 128 | 1,601 |
-| design | 288 | 2,538 | 597 | 89 | 3,512 |
+| associational | 328 | 2,917 | 1,591 | 330 | 5,166 |
+| qualitative | 618 | 733 | 123 | 128 | 1,602 |
+| design | 289 | 2,539 | 597 | 89 | 3,514 |
 | theoretical | 352 | 720 | 111 | 97 | 1,280 |
 | not yet coded | | | | | 1 |
 
@@ -45,9 +45,9 @@ These figures describe two things at once: what education research has produced,
 
 | q1 case / opinion / theory | q2 quasi-experiment, observational, narrative review | q3 experiment or systematic review | q4 pre-registered RCT or well-powered meta-analysis |
 |---|---|---|---|
-| 2,223 (9%) | 13,987 (58%) | 7,580 (31%) | 295 (1%) |
+| 2,228 (9%) | 14,156 (58%) | 7,729 (32%) | 301 (1%) |
 
-**Studies per claim:** 0: 0, 1: 104,267, 2: 1,352, 3: 161, 4 or more: 29.
+**Studies per claim:** 0: 0, 1: 105,683, 2: 1,407, 3: 163, 4 or more: 30.
 
 Most claims rest on one study because of how the wiki grows: an extraction turns one article into claims, so every new claim starts with exactly one source, and gains a second only when a later article is merged into it. The single-study share measures how much merging remains, as much as it measures the literature.
 
@@ -61,6 +61,7 @@ The studies the most claims rest on. A study that many claims *rest on alone* is
 | [Kyriakoulis Konstantinos, Patelarou Athina, Laliotis Aggelos, Wan Andrew C, Matalliotakis Michail, Tsiou …](claims/allied-health-course-knowledge-gains.md) | q3 | 30 | 30 |
 | [Delbene Lara, Mezini Sara, Cacciabue Camilla, Watson Roger, Aleo Giuseppe, Di Nitto Marco, Zanini Milko, …](claims/active-shooter-simulation-improved-preparedness-triage.md) | q2 | 30 | 29 |
 | [ClassWide Peer Tutoring: WWC Intervention Report. (2007). What Works Clearinghouse, U.S. Department of …](claims/cwpt-ctbs-effect-significance-discrepancy.md) | q3 | 25 | 25 |
+| [Wang X 2026](claims/auditory-deprivation-lowers-stroke-score-predictable.md) | q3 | 24 | 24 |
 | [John Q. Easton, Stephen Ponisciak, Stuart Luppescu. (2008). From High School to the Future: The Pathway to …](claims/academic-culture-raises-act-scores.md) | q2 | 20 | 20 |
 | [Financial Incentives for Teen Parents to Stay in School. (2006). What Works Clearinghouse Intervention …](claims/cal-learn-evidence-standards-reservations-attrition.md) | q3 | 18 | 17 |
 | [Bobos Pavlos, Pouliopoulou Dimitra V., Harriss Alexandra, Sadi Jackie, Rushton Alison, MacDermid Joy C. …](claims/canada-only-country-clinical-competency-exam-pt-licensure.md) | q3 | 18 | 18 |
@@ -76,7 +77,6 @@ The studies the most claims rest on. A study that many claims *rest on alone* is
 | [Arthur I. Gates. (1923). The correlations of achievement in school subjects with intelligence tests and other …](claims/arithmetic-correlation-peaks-somewhat-verbal.md) | q2 | 14 | 14 |
 | [WWC Intervention Report: ALAS. (2006). What Works Clearinghouse, U.S. Department of Education. …](claims/alas-progressing-completing-null-follow-up.md) | q3 | 14 | 14 |
 | [Kok Maryse C, Dieleman Marjolein, Taegtmeyer Miriam, Broerse Jacqueline EW, Kane Sumit S, Ormel Hermen, Tijm …](claims/chw-characteristics-performance-associations.md) | q2 | 14 | 14 |
-| [Singh, C. (2016). Student Difficulties with Quantum Mechanics Formalism. …](claims/confounding-physical-space-hilbert-space-qm.md) | q2 | 14 | 13 |
 
 ## Citation load against evidence base
 
@@ -116,7 +116,7 @@ Of the 42 claims cited from 50 or more pages, **5 rest on one study or none**: [
 
 Claims cited as support on some pages and as counter-evidence on others (`[+]` and `[-]` markers on the same claim). The disagreement is in how pages use the claim, which is often the point: a boundary condition cited against a strategy it limits. It is still where a reader should look twice.
 
-1164 claims are cited both ways.
+1173 claims are cited both ways.
 
 | Claim | For | Mixed | Against | Studies |
 |---|---|---|---|---|
@@ -139,7 +139,7 @@ Claims cited as support on some pages and as counter-evidence on others (`[+]` a
 | [English academic self-concept did not significantly moderate the association of social …](claims/boredom-path-not-moderated-by-self-concept.md) | 1 | 0 | 4 | 1 |
 | [Executive functions do not directly predict syntactic complexity or story content once …](claims/ef-no-direct-effect-syntactic-complexity-story-content.md) | 2 | 0 | 4 | 1 |
 | [Even with an explicit instruction to make an analogy with a solved tension problem, only …](claims/explicit-analogy-instruction-insufficient-friction.md) | 1 | 0 | 4 | 1 |
-| [Immersion principle: people do not necessarily learn better in 3D immersive virtual …](claims/immersion-principle-no-vr-benefit.md) | 2 | 5 | 4 | 1 |
+| [Immersion principle: people do not necessarily learn better in 3D immersive virtual …](claims/immersion-principle-no-vr-benefit.md) | 3 | 5 | 4 | 1 |
 
 ## Evidence by kind of page
 
@@ -148,20 +148,20 @@ Each page that cites claims carries its own profile under its title. Summarised 
 | Kind | Pages | Citing a claim | Median studies behind a citing page | Citing pages whose claims have no studies |
 |---|---|---|---|---|
 | [principles](principles/index.md) | 175 | 175 | 37 | 0 |
-| [elements](elements/index.md) | 1,086 | 827 | 2 | 0 |
+| [elements](elements/index.md) | 1,086 | 828 | 2 | 0 |
 | [patterns](patterns/index.md) | 131 | 131 | 25 | 0 |
-| [strategies](strategies/index.md) | 20,159 | 14,766 | 1 | 0 |
+| [strategies](strategies/index.md) | 20,343 | 14,934 | 1 | 0 |
 | [processes](processes/index.md) | 18 | 17 | 14 | 0 |
 | [methods](methods/index.md) | 37 | 22 | 1.5 | 0 |
 | [theories](theories/index.md) | 1,368 | 932 | 1 | 0 |
-| [learner-variables](learner-variables/index.md) | 75 | 75 | 126 | 0 |
-| [designs](designs/index.md) | 7,131 | 4,551 | 1 | 0 |
-| [products](products/index.md) | 6,976 | 4,571 | 1 | 0 |
-| [research-methods](research-methods/index.md) | 1,884 | 1,364 | 1 | 0 |
+| [learner-variables](learner-variables/index.md) | 75 | 75 | 127 | 0 |
+| [designs](designs/index.md) | 7,275 | 4,665 | 1 | 0 |
+| [products](products/index.md) | 7,056 | 4,635 | 1 | 0 |
+| [research-methods](research-methods/index.md) | 1,889 | 1,368 | 1 | 0 |
 
 ## Published pooled estimates
 
-[Published Pooled Estimates](pooled-estimates.md) sets **966 pooled effects from 446 meta-analyses** side by side, by teaching approach, as each review prints them. 551 carry a confidence interval.
+[Published Pooled Estimates](pooled-estimates.md) sets **967 pooled effects from 447 meta-analyses** side by side, by teaching approach, as each review prints them. 552 carry a confidence interval.
 
 The wiki does not pool effects itself. A pool needs studies chosen by a systematic search, and the wiki holds the ones it happens to have read; published reviews also overlap, so averaging them would count the same studies twice. The `i` codes are not a substitute either: they are bins, and averaging them would state a precision nobody measured.
 

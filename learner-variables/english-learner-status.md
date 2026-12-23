@@ -13,7 +13,7 @@ generated:
 # English-Learner Status
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 128 claims (71 show a difference, 31 mixed, 26 no difference) · 91 studies (33 associational, 26 causal, 13 review, 8 quant-synthesis, 4 qualitative, 4 design, 3 theoretical), `q1`–`q4` · 15 of 91 report an effect size · 127 claims rest on one study
+> **Evidence** · 130 claims (72 show a difference, 31 mixed, 27 no difference) · 93 studies (33 associational, 28 causal, 13 review, 8 quant-synthesis, 4 qualitative, 4 design, 3 theoretical), `q1`–`q4` · 15 of 93 report an effect size · 129 claims rest on one study
 
 ## Description
 English-learner (EL) status marks a learner who is acquiring the language of instruction while learning content in it. Schools classify learners on a proficiency test and reclassify them once they reach a threshold, so the EL group changes composition over time: the learners who succeed leave it. In the research the status appears as a predictor of outcomes, as a moderator of instructional effects (language supports that help ELs more), and as the target of programmes such as bilingual and dual-language models. It is narrower than [reading and language](reading-and-language.md), which covers reading and language skill in every learner.
@@ -167,6 +167,8 @@ English-learner (EL) status marks a learner who is acquiring the language of ins
 - [Low SES Latino dual language learners at ages 4-5 score one to two standard deviations below monolingual norms in receptive and expressive vocabulary and auditory comprehension](../claims/latino-dual-learners-school-readiness-gap.md) [+M] — learners who differ on it differ in outcomes
 - [ChatGPT can support academic performance in higher education, especially for second-language learners and students needing writing support, while sometimes increasing technostress](../claims/chatgpt-supports-performance-second-language-learners.md) [~M] — an instructional effect differs with it
 - [Multilingual learners with disabilities achieve strong outcomes under systematic, scaffolded, accessible instruction](../claims/multilingual-learners-disabilities-strong-outcomes.md) [+W] — learners who differ on it differ in outcomes
+- [Academic and engagement gains were broadly similar across SES, IEP, and ELL subgroups in game-based Grade 1 instruction](../claims/game-based-gains-similar-across-demographics.md) [-M] — an instructional effect differs with it
+- [English Learner status and special education status moderated effects of Sentences on spelling and sentence building](../claims/sentences-demographic-moderation.md) [+M] — an instructional effect differs with it
 
 ## The evidence by question
 - *Do learners classified as English learners reach lower achievement and attainment than their peers, and does the gap hold for those who reach proficiency?* [ELs lag behind peers in achievement and attainment partly due to limited exposure to academic content](../claims/el-lag-limited-academic-content-exposure.md) [+M]

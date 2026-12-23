@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Zheng Jie 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i3` Chinese college students who received the positive education intervention reported significantly lower post-test learning-related academic boredom than control students, with a large effect size. [→ Zheng Jie 2022](#zheng-jie-2022)
@@ -50,3 +51,4 @@ Quasi-experimental pre-test/post-test study with 86 experimental and 87 control 
 - [A 13-week PERMA-based positive education intervention significantly reduced class-related academic boredom among Chinese college students relative to a control group](perma-pe-intervention-reduces-class-related-boredom.md) — related
 - [Teacher-student relationship quality is positively associated with enjoyment and negatively associated with anxiety and boredom among Chinese college EFL learners](tsrq-associated-with-efl-achievement-emotions.md) — related
 - [Control and value appraisals are proximal predictors of EFL achievement emotions](appraisals-predict-efl-achievement-emotions.md) — related
+- [Post-test academic boredom scores are reported as lower in the experimental group than the control group across all dimensions](engagement-program-lower-posttest-academic-boredom.md) — a broader claim this one bears on

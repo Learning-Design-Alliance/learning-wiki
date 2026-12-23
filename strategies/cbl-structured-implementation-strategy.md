@@ -60,6 +60,7 @@ The authors recommend that medical schools implement faculty development program
 - [Develop integrated domestic violence educational programs combining communication skills and ethico-legal content](integrated-dv-education-program-strategy.md)
 - [Introduce CBL after foundational lecture-based instruction, with adequate preparation of both students and faculty](cbl-introduction-after-foundational-instruction.md)
 - [Incorporate CBL into medical curricula with standardized assessment, faculty development, and attention to implementation features](cbl-curriculum-implementation-strategy.md)
+- [Support faculty development and student scaffolding when implementing the PBL-CBL-RISE model, especially in resource-limited settings](pbl-cbl-rise-implementation-support-strategy.md)
 
 ## Examples
 -

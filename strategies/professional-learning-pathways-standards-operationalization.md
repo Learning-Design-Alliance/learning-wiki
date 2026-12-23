@@ -74,6 +74,7 @@ The article recommends embedding the standards into structured professional lear
 - [Implement structured professional development that pairs technical skills with pedagogical strategies, hands-on workshops, peer collaboration, and ongoing mentorship](strategy-pedagogy-focused-digital-pd-programs.md)
 - [Organize flat-optics workforce development as three recurring pathways grouped by handoffs and deliverables rather than device label](three-workforce-development-pathways.md)
 - [Structure reverse mentoring programmes with participant matching, orientation, mentor preparation, defined objectives and organisational support](reverse-mentoring-implementation-supports-strategy.md)
+- [Formally integrate and sustain digital-age teaching modules in pre-service teacher education with monitoring, capacity building, and tool provision](formal-integration-digital-age-teacher-education-strategy.md)
 
 ## Examples
 -

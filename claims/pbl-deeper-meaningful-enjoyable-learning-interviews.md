@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Interview themes indicated PBL produced deeper and more meaningful learning, increased specialty knowledge, and provided more enjoyable and active learning
-description: Interview themes indicated PBL produced deeper and more meaningful learning, increased specialty knowledge, and provided more enjoyable and active learning
+title: "In interviews, students said PBL gave them deeper and more meaningful learning, more specialty knowledge, and more enjoyable and active learning"
+description: "In interviews, students said PBL gave them deeper and more meaningful learning, more specialty knowledge, and more enjoyable and active learning"
 id: pbl-deeper-meaningful-enjoyable-learning-interviews
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-12-11
 sources:
   - id: kaeedi-2023
     resource: "https://doi.org/10.53761/1.20.5.07"
@@ -21,11 +20,11 @@ sources:
     rigour: "?"
 ---
 
-# Interview themes indicated PBL produced deeper and more meaningful learning, increased specialty knowledge, and provided more enjoyable and active learning
+# In interviews, students said PBL gave them deeper and more meaningful learning, more specialty knowledge, and more enjoyable and active learning
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
-> **Currency** · newest study 2023 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Thematic analysis of the interviews showed that PBL led to deeper and more meaningful learning. [→ Kaeedi 2023](#kaeedi-2023)

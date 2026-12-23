@@ -93,3 +93,4 @@ tactical understanding to other domains.
 - Model-based training produced positive dynamics of technical and tactical actions in competition compared with the control group — related
 - [TGfU-SE improved game performance only in decision-making, while skill execution and support showed no significant difference from TGfU](tgfu-se-game-performance-decision-making-only.md) — related
 - [Cooperative Learning in physical education enhances game play intensity, motor skill replication, and tactical understanding, attributed to promotive face-to-face interaction](cl-pe-academic-learning-physical-cognitive.md) — related
+- [TGfU students outperform control students in intrinsic motivation, perceived equal treatment, decision-making, support, and game performance at post-test](tgfu-posttest-outperforms-control-psychosocial-game-performance.md) — related

@@ -97,3 +97,6 @@ Within-group before-to-after score gains in the same assessor-blinded RCT of 50 
 - [Interns in the ChatGPT-supported arm reported higher self-reported mastery and teaching satisfaction than control-arm interns](chatgpt-arm-higher-mastery-and-satisfaction.md) — related
 - [The ChatGPT-supported arm showed a larger improvement in theoretical examination score from baseline (13.60 vs 4.83 points)](chatgpt-arm-larger-theoretical-score-gain.md) — related
 - [Virtual laboratory training produced higher practical skill scores than traditional instruction, with a smaller effect size than for theoretical knowledge](virtual-lab-higher-skill-score-rct.md) — related
+- [Simulation-integrated PBL produced greater improvement in appropriate oxygen use than PBL alone, while venous access gains were comparable](simulation-integrated-pbl-oxygen-use-improvement.md) — related
+- [The experimental group started with a lower pre-test mean but achieved a higher post-test mean than the control group](smrpg-pre-post-descriptives-law-groups.md) — related
+- [Unadjusted comparisons likewise favored digital-textbook practice on all three outcomes, with post-test Cohen's d = 0.873](unadjusted-outcomes-favor-digital-textbook.md) — related

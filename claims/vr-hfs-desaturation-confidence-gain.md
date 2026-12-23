@@ -70,3 +70,4 @@ In the randomized controlled trial of 164 analyzed interns, the pre- to posttrai
 - [Among students in the intervention group, confidence in performing visual acuity measurement rose from pre-test to post-test after viewing the EME visual acuity video.](eme-video-confidence-increase.md) — a narrower finding that bears on this claim
 - [The workshop significantly improves theatre safety confidence among house officers (d = 0.78)](ipc-workshop-improves-theatre-safety-confidence.md) — related
 - [No significant difference in self-efficacy change between VR and textbook conditions, though both groups improved](no-self-efficacy-difference-vr-textbook.md) — related
+- [Novices' self-efficacy scores rose from baseline to after VR feedback education in one group with no comparison group, though one task-specific item showed no change](vr-feedback-self-efficacy-increase.md) — related

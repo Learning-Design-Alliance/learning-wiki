@@ -75,3 +75,4 @@ Uncontrolled before-and-after study of 114 trauma team members (28 surgery resid
 - [Leadership is the only TEAM subdimension significantly associated with cumulative no-flow time during MCPR deployment](leadership-only-team-subdimension-associated-no-flow.md) — related
 - [Strong leadership and teamwork improve processes of care in trauma resuscitation, including completion of primary and secondary surveys](leadership-improves-trauma-resuscitation-processes.md) — related
 - [Subdimensions deep look, personal development and effective communication improve, but the teamwork subdimension shows no significant change](teamwork-subdimension-no-significant-change.md) — related
+- [All five self-rated T-TPQ domain scores rose from pre-test to post-test after the workshop in a single-group pre-post study, with the largest gains in mutual support, communication and situation monitoring and the smallest in team structure](t-tpq-domain-pattern-after-workshop.md) — related

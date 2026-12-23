@@ -53,3 +53,4 @@ Paired t-tests compared pretest and posttest TGMD-3 scores in this pre/post with
 - [The HSDS intervention increases preschoolers' locomotor skill scores more than usual practice in childcare centres](hsds-increases-locomotor-skills-preschoolers.md) — related
 - [A 16-week physical education program significantly raises preschoolers' locomotor skills compared with a control group](pep-improves-preschool-locomotor-skills.md) — related
 - [No intervention effect on preschoolers' fundamental movement skills assessed with the TGMD-3, with all skills increasing over time in both groups](olpp-no-fms-effect.md) — related
+- [A 10-week motion recognition-based exercise intervention improved overall fundamental motor skills (TGMD-3 Total) in children with intellectual disability with a large effect](motion-recognition-intervention-tgmd3-total-large-effect.md) — related

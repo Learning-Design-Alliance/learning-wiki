@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Jinhua Yang and Tianyue Niu 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i2` After adjusting for pre-test scores, the experimental group's post-test critical thinking scores were significantly higher than the control group's (B = 2.57, p = 0.003). [→ Jinhua Yang and Tianyue Niu 2026](#jinhua-yang-and-tianyue-niu-2026)

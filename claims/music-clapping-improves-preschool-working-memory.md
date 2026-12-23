@@ -48,3 +48,4 @@ Mixed-design ANOVA on Rotating Can Task scores in the longitudinal randomized co
 - [Executive-function gains from the music intervention were concentrated in the Latin music group, with no stable hierarchical gradient across the six styles](latin-music-style-advantage-concentrated.md) — related
 - [Music intervention produces smaller and less robust gains in preschool cognitive flexibility than in inhibitory control or working memory](music-intervention-modest-cognitive-flexibility-gains.md) — related
 - [Memory of digits improved over time for both trained groups with no group difference or interaction](mt-memory-of-digits-time-effect.md) — related
+- [Joint phonological-awareness and executive-function training improves the executive functions themselves, with persistent one-year effects](combined-training-improves-executive-functions.md) — related

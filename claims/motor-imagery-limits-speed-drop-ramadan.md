@@ -51,3 +51,4 @@ Repeated-measures ANOVA in the randomized controlled study showed a significant 
 - [Ball stroke velocity shows a significant period × imagery interaction, but no between-group difference in speed](ball-velocity-interaction-no-group-difference.md) — related
 - [Motor imagery training preserves tennis service accuracy during Ramadan fasting, while control-group accuracy declines](motor-imagery-preserves-service-accuracy-ramadan.md) — related
 - [Ramadan fasting without imagery training reduces tennis service accuracy and speed by mid- and end-Ramadan](ramadan-fasting-declines-control-group-service.md) — related
+- [Motor imagery training showed no clear evidence of meaningful neurocognitive improvement: most CNSVS domains had no significant interactions, and the processing-speed and simple-attention interactions were not supported by post-hoc contrasts](mi-no-neurocognitive-effects.md) — related

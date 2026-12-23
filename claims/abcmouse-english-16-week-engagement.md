@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Hee Jin Bang 2024: no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` In-app tracking showed treatment children averaged 101 minutes of weekly use (SD = 48) and 61 unique activities per week (SD = 27), with weekly usage above 80 minutes for all 16 weeks. [→ Hee Jin Bang 2024](#hee-jin-bang-2024)
@@ -56,3 +57,4 @@ In-app tracking data analysis of the 74 treatment children's usage over the 16-w
 - [Over 16 weeks, Japanese seven- and eight-year-olds who used the ABCmouse English app improved significantly more than control children on an app-aligned listening and speaking test (d = 1.11).](abcmouse-english-app-test-gains-d-1-11.md) — related
 - [Participants engaged actively with RhythmPath, logging in an average of 32 times with a mean total usage of 7.2 ± 1.8 hours, with the practice module most accessed](rhythmpath-usage-32-logins-7-2-hours-practice-module-most-accessed.md) — related
 - [Participants used the prescription application an average of 4.24 hours over the three-week period](usage-time-prescription-app-4-24-hours.md) — related
+- [Students showed substantial behavioral engagement with PharmaQuest, averaging over 8 hours of app use and 92% level completion](pharmaquest-behavioral-engagement-analytics.md) — related

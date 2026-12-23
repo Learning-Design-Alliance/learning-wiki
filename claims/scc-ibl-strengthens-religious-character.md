@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2022 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Irwandi 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` Students taught with inquiry-based learning through school-community collaboration scored significantly higher on religious character (faith and piety) than control students after adjusting for pretest, F = 25.388, Sig. .000. [→ Irwandi 2022](#irwandi-2022)

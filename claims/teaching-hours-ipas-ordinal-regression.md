@@ -50,3 +50,4 @@ Ordinal logistic regression on survey data from the four-center cross-sectional 
 - [Prerequisites for sonographers teaching fellows were inconsistent across respondents and did not correlate with attitudes or teaching confidence](sonographer-teaching-prerequisites-inconsistent.md) — related
 - [Higher weekly teaching time was associated with higher sonographer self-assessed teaching ratings, with wide confidence intervals](teaching-hours-mctq-ordinal-regression.md) — related
 - [Higher learner-centered (CCSF) ATI-R scores are associated with more lectures taught and a greater percentage of time devoted to teaching](ccsf-scores-correlate-lectures-and-teaching-time.md) — related
+- [Self-reported anxiety was associated with lower odds of successful overall attitude change](self-reported-anxiety-lower-odds-attitude-change.md) — related

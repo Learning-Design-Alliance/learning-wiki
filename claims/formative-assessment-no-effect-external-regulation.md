@@ -46,7 +46,7 @@ Multilevel analysis of external regulation scores across pretest, posttest, and 
 - [Affect Regulation](../learner-variables/affect-regulation.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Formative self- and peer-assessment interventions improved sixth graders' self-regulation at posttest, and the gains persisted after the transition to secondary education](formative-assessment-self-regulation-gains-persist-transition.md) — reports the opposite
+- [Sixth graders given formative self- or peer-assessment reported better self-regulation at posttest, and the gains persisted after the transition to secondary education](formative-assessment-self-regulation-gains-persist-transition.md) — reports the opposite
 - [Self-efficacy did not differ between formative assessment conditions across time after the transition to secondary education](formative-assessment-no-self-efficacy-condition-time-effect.md) — related
 - [Formative assessment intervention effects on intrinsic motivation emerged by posttest and showed no decrease after the transition to secondary education](formative-assessment-intrinsic-motivation-gains-persist-transition.md) — related
 - [Extrinsic motivation increased at the entrance of secondary education among all students, unaffected by the formative assessment intervention](extrinsic-motivation-increase-after-secondary-transition.md) — related

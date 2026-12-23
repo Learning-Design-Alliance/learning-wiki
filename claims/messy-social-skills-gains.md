@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Vila Sara 2021: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q3 i?` The experimental group improved significantly compared to controls on MESSY aggressiveness/antisocial behaviour, social skills/assertiveness, and the full scale. [→ Vila Sara 2021](#vila-sara-2021)
@@ -54,4 +55,4 @@ Repeated-measures GLM results section; the significant time-by-condition interac
 - [Control-group students showed a significant increase in antisocial behaviours over the intervention while TPSR students did not](control-group-antisocial-behaviour-increase.md) — related
 - [The cooperative traditional dance program significantly reduced inappropriately assertive/overconfident social skills in the experimental group while the control group was unchanged](traditional-dance-cooperative-reduces-inappropriate-assertive.md) — related
 - [EI training improved emotional intelligence on the EQi:YV interpersonal, adaptability, and total scales](eqi-yv-ei-gains-interpersonal-adaptability-total.md) — related
-- [The socio-emotional program significantly improved social skills (MESSY total scale, partial η² = 0.59) in third-grade students](socio-emotional-program-improved-messy-social-skills.md) — possibly the same claim (merge candidate)
+- [Third-grade students' self-reported social skills (MESSY total scale, partial η² = 0.59) improved significantly with the socio-emotional program](socio-emotional-program-improved-messy-social-skills.md) — possibly the same claim (merge candidate)

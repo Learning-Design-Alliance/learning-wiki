@@ -59,3 +59,4 @@ Meta-analysis of 4,561 effect sizes from 881 independent samples (N = 443,556) e
 - [Interpersonal need supports are strongly positively related to subjective well-being and show small to moderate positive associations with performance](need-supports-wellbeing-and-performance.md) — related
 - [BPNT's universality claim is 'universality without uniformity': need effects hold across demographics and cultures while pathways to fulfillment vary](bpnt-universality-without-uniformity.md) — related
 - [Pursuit of extrinsic goals relates to diminished need satisfaction and increased need frustration, explaining their detrimental well-being effects](extrinsic-goal-pursuit-increases-need-frustration.md) — related
+- [External-load increases were dose–response associated with improved shooting/decision outcomes and with heightened psychological readiness (self-efficacy, cohesion)](external-load-dose-response-correlations.md) — related

@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2022 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Rasha Mohammed Elbashir and Sabah Mohammad Abbas Hamza 2022: the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` The experimental group's grammar test grades were higher than the control group's grades on the same test. [→ Rasha Mohammed Elbashir and Sabah Mohammad Abbas Hamza 2022](#rasha-mohammed-elbashir-and-sabah-mohammad-abbas-hamza-2022)

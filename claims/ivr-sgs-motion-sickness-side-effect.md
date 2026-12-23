@@ -65,3 +65,5 @@ The review reports that only one eligible study (Smith & Ericson, 2009) used a q
 - [Motion sickness symptoms experienced during IVR lessons show no significant link to domain-specific posttest performance](motion-sickness-no-link-posttest.md) — related
 - [Students reported a learning curve with VR headsets and motion sickness as drawbacks of virtual field trips](vft-learning-curve-motion-sickness.md) — related
 - [VR tour participants described positive experiences of autonomy and immersiveness, desired a wider range of actions, and at times reported motion sickness and discomfort](vr-tour-perceptions-autonomy-immersion.md) — related
+- [Serious adverse events were comparable between the intensive and regular training groups](roleplay-training-serious-adverse-events-comparable.md) — related
+- [TPV did not reduce motion sickness and was less preferred than FPV despite higher global usefulness ratings for FPV](tpv-no-sickness-reduction-lower-preference.md) — related

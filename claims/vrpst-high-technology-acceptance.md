@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Bachmann M 2023: no comparison group (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q3 i?` Experimental participants rated perceived usefulness, perceived ease of use, and behavioral intention high on 7-point scales, indicating they would use VRPST if available. [→ Bachmann M 2023](#bachmann-m-2023)

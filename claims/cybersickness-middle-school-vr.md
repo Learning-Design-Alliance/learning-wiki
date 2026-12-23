@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Reynaert V 2024: no comparison group (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i?` Eleven of 18 VR-group students reported cybersickness symptoms during the session; symptoms did not prevent completing the learning process. [→ Reynaert V 2024](#reynaert-v-2024)

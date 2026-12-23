@@ -54,3 +54,4 @@ Secondary comparison of male (n = 31) and female (n = 36) medical students' GAP-
 - [Female participants significantly outperformed male participants in total scores, specimen preparation, and microscopic examination](sex-differences-competency-hainan.md) — reports the opposite
 - [Young female candidates outperform young male candidates at MMI simulation and interview stations but not at group stations, with the gender gap smaller or non-significant among candidates aged 21 or older](young-female-mmi-advantage-simulation-interview-not-group.md) — reports the opposite
 - [Females used more misconceptions than males in DIRECT interviews, and males outperformed females on the test](direct-gender-misconception-differences.md) — related
+- [Group differences in perceived scientific inquiry competence did not vary by gender in this study](dmg-stem-pbl-no-gender-moderation.md) — related

@@ -50,3 +50,4 @@ Exploratory RCT parent ratings (Conner's Parent Rating Scale short form) with on
 - [In the DOLAB trial, parent-rated ADHD-type behavior problems were significantly reduced by DHA supplementation across the whole sample, while teacher-rated behavior showed no significant treatment effects](dolab-dha-parent-rated-behavior-reduction.md) — related
 - [NAT significantly reduced parent-rated inattention in children with ADHD relative to control (η²p = 0.46)](nat-parent-rated-inattention-improvement.md) — related
 - [ADHD symptoms decreased significantly over time in all treatment conditions, with no Treatment condition x Time interaction](bgb-adhd-symptom-decrease-nonspecific.md) — related
+- [The intervention reduces hyperactivity/inattention (SDQ) in an exploratory secondary analysis](soroban-intervention-reduces-hyperactivity-inattention-sdq.md) — related

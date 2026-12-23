@@ -54,6 +54,7 @@ The authors recommend using stand-alone, empirically tested online learning modu
 - [Micro Flipped Classroom](micro_flipped_classroom.md)
 - [Group-Based Flipped Classroom](group-based_flipped_classroom.md)
 - [Devote the majority of class time to active learning via clicker questions and small-group worksheets](clickers-and-worksheets-majority-of-class-time.md)
+- [Use Camtasia Studio to produce pre-class interactive videos that free class time for active learning](camtasia-pre-class-videos-strategy.md)
 
 ## Examples
 -

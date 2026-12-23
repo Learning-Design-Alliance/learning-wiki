@@ -54,3 +54,4 @@ Review synthesis of confounding factors across three domains (socio-demographic,
 - [Mood and anxiety disorders are significant but weaker predictors of school dropout than externalizing disorders and substance use](internalizing-disorders-weaker-predictors-of-dropout.md) — related
 - [Effect sizes for the SES–performance relationship are heterogeneous across studies (Q = 460.30)](ses-performance-heterogeneous-effect-sizes.md) — related
 - [The depression–attainment association may be partly mediated by peer victimization, school connectedness, social competence, and social support](social-school-factors-mediate-depression-attainment.md) — related
+- [School belonging and academic self-efficacy partly account for the intervention-associated difference in dropout risk](belonging-efficacy-mediate-dropout-risk.md) — related

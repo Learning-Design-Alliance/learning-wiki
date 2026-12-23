@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Herrero 2019: groups were assigned but students were analysed as independent · Herrero 2019 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q2 i?` Twenty-year-old students improved their respiratory pathophysiology results significantly after the flipped classroom; older students did not. [→ Herrero 2019](#herrero-2019)

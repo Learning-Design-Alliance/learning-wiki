@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Misnawati M 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i3` Experimental group post-test scores significantly exceeded control group scores (t(28) = -5.295, p < 0.001, Cohen's d = -1.933). [→ Misnawati M 2026](#misnawati-m-2026)

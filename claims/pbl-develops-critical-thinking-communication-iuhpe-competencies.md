@@ -61,3 +61,4 @@ Inductive qualitative analysis of five academic staff interviews (20–30 minute
 - [Student self-ratings exceeded instructor expectations in four competency domains but fell short in professional knowledge-skills and teamwork](self-ratings-versus-instructor-expectations-gap.md) — related
 - [Students and tutors positively welcomed the blended PBL course and used PBL strategies to resolve implementation issues](positive-reception-pbl-strategies-resolve-issues.md) — related
 - [Anonymous peer review supports perceived competence: students perceived improved work quality, critical thinking and workplace skills, with noted difficulties](anonymous-peer-review-perceived-competence.md) — related
+- [Teachers in the BOPPPS-PBL group reported higher self-efficacy for questioning, assessment, alternative strategies and fostering critical thinking](boppps-pbl-teacher-self-efficacy.md) — related

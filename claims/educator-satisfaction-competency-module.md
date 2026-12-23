@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Kapasheva Z 2024: no comparison group · Kapasheva Z 2024 (2): no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Most experimental-group educators judged the module effective for improving the skills under study. [→ Kapasheva Z 2024](#kapasheva-z-2024)

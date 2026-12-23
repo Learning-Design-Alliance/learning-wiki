@@ -41,6 +41,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Ladan Zarshenas 2022 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` The control group's self-efficacy scores did not change significantly from before to after routine training (p = 0.425). [→ Ladan Zarshenas 2022](#ladan-zarshenas-2022)

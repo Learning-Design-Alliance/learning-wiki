@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Bozzi 2021: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Bozzi 2021 (2): the intervention came bundled with another change (technology, traditional lectures and drills as part of an integrated teaching methodology); groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q2 i?` A Kruskal–Wallis test in 2017–2018 revealed a significant effect of the number of peer learning sessions on outcomes, with pairwise comparisons significant only between four and zero sessions. [→ Bozzi 2021](#bozzi-2021)

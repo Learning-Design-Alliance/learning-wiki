@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Yue Zhai & Behzad Nezakatgoo 2025: no comparison group · Yue Zhai & Behzad Nezakatgoo 2025 (2): no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Thematic analysis of 834 biweekly journals found roughly 68% of entries reflected medium-to-high AI tool use across the semester, indicating habitual engagement. [→ Yue Zhai & Behzad Nezakatgoo 2025](#yue-zhai-behzad-nezakatgoo-2025)
@@ -68,3 +69,4 @@ Metacognitive-scaffold theme from the same journal analysis: “Students depict 
 - [Repeated reflective prompts may habituate, so scaffolding can replace rather than strengthen the user's own metacognitive habits](reflective-scaffolding-habituation-deskilling.md) — related
 - [Experimental-group students framed AI as a flexible writing scaffold supporting their own composing rather than a substitute for authorship](ai-scaffold-authorship-retained-theme1.md) — related
 - [Interviews revealed six themes: enhanced efficiency, improved quality, facilitated reflection, increased interaction, improved collaboration, and concerns about over-reliance](gai-dst-interview-six-themes.md) — related
+- [Reflection data tentatively indicate chain groups described more deliberate human-AI collaboration strategies, but reflection prompts differed by condition](question-chain-reflection-collaboration-themes.md) — related

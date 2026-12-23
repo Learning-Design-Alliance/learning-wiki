@@ -57,3 +57,4 @@ Randomized Control Group Pretest-Posttest experiment with two randomly drawn cla
 - [Saudi female secondary EFL students who used Edmodo alongside traditional teaching showed more positive EFL learning attitudes than a control group after six weeks](edmodo-blended-instruction-more-positive-efl-attitudes.md) — a narrower finding that bears on this claim
 - [The project-based learning group’s post-test attitudes towards English were significantly higher than the control group’s](pbl-post-test-attitude-exceeds-control.md) — related
 - [AI-supported PBL students reported significantly higher intrinsic motivation than traditional PBL students](ai-supported-pbl-motivation-effect.md) — related
+- [Gen-AI integrated science reading activity significantly improves primary school students’ intrinsic reading motivation more than traditional reading activity (ANCOVA η2 = 0.080)](gen-ai-reading-significant-motivation-ancova.md) — related

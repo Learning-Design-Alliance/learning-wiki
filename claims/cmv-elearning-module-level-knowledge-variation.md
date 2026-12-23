@@ -69,3 +69,4 @@ Module 5, on the midwife's role in counselling about CMV, showed high scores at 
 - [Score improvement varied by training level: second-year residents improved most while third-year residents scored highest and improved least](training-level-differences-module-gains.md) — related
 - [Knowledge scores rose from pre-test to post-test after the emergency module, with the largest rise among Year 4 students and smallest among Year 6 students, in one study with no comparison group](year4-highest-emergency-knowledge-gain.md) — related
 - [Oral Hygiene Education showed a smaller but significant OSCE gain (p = .041, r = −0.386), attributed by the authors to a ceiling effect from high baseline scores](oral-hygiene-station-ceiling-effect.md) — related
+- [All participants showed significant knowledge and skill improvements immediately after the 5-day BEmONC-based workshop](bemonc-workshop-significant-knowledge-skill-gains.md) — related

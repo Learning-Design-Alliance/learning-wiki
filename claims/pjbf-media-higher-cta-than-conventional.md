@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Sudarmika 2024: groups were assigned but students were analysed as independent · Sudarmika 2024 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` The PjBFL media treatment had a significant effect on post-experiment CTA, F = 4,885, p = 0.032, with descriptively higher CTA in the PjBFL class than the conventional online class. [→ Sudarmika 2024](#sudarmika-2024)

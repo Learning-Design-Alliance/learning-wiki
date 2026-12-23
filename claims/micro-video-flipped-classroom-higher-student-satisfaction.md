@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Wu Y-Y 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` Wilcoxon tests showed higher questionnaire scores on all five course-evaluation questions in the experimental group than the control group (P < 0.01). [→ Wu Y-Y 2022](#wu-y-y-2022)

@@ -63,3 +63,4 @@ In Spencer (2022), "iRAT scores improving from 72% to 89% in group readiness ass
 - [Within the TBL group, both terminal test scores were significantly higher than the individual baseline readiness test score](tbl-terminal-tests-exceed-irat-baseline.md) — related
 - [Undersized two-student teams scored significantly lower on readiness assurance tests than regular-sized five-to-seven-student teams](undersized-tbl-teams-lower-rat-scores.md) — related
 - [Team readiness assurance test scores significantly exceed individual readiness assurance test scores within TBL sessions](trat-significantly-higher-than-irat.md) — a narrower finding that bears on this claim
+- [Individual Readiness Assurance Test and Application Exercise scores did not differ significantly between gamified and traditional GRAT formats in either physiology module](no-irat-ae-difference-grat-format.md) — related

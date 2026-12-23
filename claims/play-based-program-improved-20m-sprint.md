@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Kurnaz 2024: the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` In a randomized trial of fifty 12-year-olds, the play-based after-school program group improved 20-m sprint performance over 10 weeks relative to the regular-PE control group, per a significant group×time interaction. [→ Kurnaz 2024](#kurnaz-2024)

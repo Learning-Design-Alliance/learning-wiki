@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2` · `i0` negligible
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Sánchez‐Gutiérrez 2025: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i?` In the full narrative sample, suppliance of tense‐aspect forms did not differ significantly between the preterite‐first and imperfect‐first groups (printed ηp2 = 0.06, non-significant at p = .073). [→ Sánchez‐Gutiérrez 2025](#sanchezgutierrez-2025)

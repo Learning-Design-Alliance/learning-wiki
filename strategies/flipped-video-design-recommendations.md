@@ -58,6 +58,7 @@ The article distills participants' recommendations for making flipped-classroom 
 - [Align online video design and incentives with the concrete content students perceive as needed for assignment completion](align-online-videos-with-assignment-perceived-value.md)
 - [Use two-way communication feedback from online meetings to adjust lecture speed, teaching strategy, and course material, as instructors do in classrooms](tele-instruction-feedback-driven-course-adjustment.md)
 - [Use a very short (under 5 minutes) instructional video teaching a concrete graphical trend-identification procedure to improve novice teachers' prediction of learning progress](short-video-tukey-tri-split-instruction-strategy.md)
+- [Use synchronous flipped-classroom delivery for teaching sensitive, value-laden counseling topics such as sexual health during pregnancy](flipped-classroom-sensitive-counseling-strategy.md)
 
 ## Examples
 -

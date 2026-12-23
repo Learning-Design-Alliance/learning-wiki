@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Rebecca Upsher 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` Agreement with embedding a wellbeing focus in the curriculum decreased non-significantly for intervention versus control groups (SMD = −0.09), with students on average agreeing. [→ Rebecca Upsher 2022](#rebecca-upsher-2022)

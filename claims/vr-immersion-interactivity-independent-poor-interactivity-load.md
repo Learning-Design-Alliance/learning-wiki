@@ -50,3 +50,4 @@ Narrative review of theoretical-framework refinement, attributed by this paper t
 - [Immersion in VR increases learner presence and minimizes distractions but can create extraneous cognitive load that detracts from learning objectives](vr-immersion-balance-extraneous-load.md) — related
 - [VR induces higher extraneous cognitive load than video, and extraneous load is negatively associated with self-efficacy](vr-higher-extraneous-cognitive-load-than-video.md) — related
 - [Higher perceived presence and realism are associated with lower extraneous cognitive load, which in turn relates to more aid use and more time spent in VR training](sem-presence-realism-lower-extraneous-load.md) — reports the opposite
+- [Exploratory SEM: VR immersion relates to learning indirectly via lower extraneous-load-related workload (β = −.54) and enhanced presence (β = .71)](sem-immersion-indirect-pathworkload-presence.md) — a narrower finding that bears on this claim

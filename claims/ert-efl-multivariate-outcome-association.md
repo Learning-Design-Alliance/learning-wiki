@@ -72,3 +72,4 @@ Printed pretest t-tests on the same 80-learner sample showed the conditions "did
 - [Speaking anxiety scores decreased significantly from pretest to posttest after self-regulated strategy instruction, in one group of Egyptian EFL university students with no comparison group](srl-strategy-instruction-reduced-speaking-anxiety.md) — related
 - [Low- and high-proficiency EFL learners differ significantly in self-efficacy, intrinsic goal orientation, and test anxiety](proficiency-groups-differ-motivational-factors.md) — related
 - [Control and value appraisals are proximal predictors of EFL achievement emotions](appraisals-predict-efl-achievement-emotions.md) — related
+- [Training in Wolters' motivational regulation strategies significantly reduces posttest test anxiety among undergraduate students after adjustment for pretest scores](motivational-regulation-training-reduces-test-anxiety.md) — related

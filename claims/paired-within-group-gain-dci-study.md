@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Misnawati M 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i3` The paired-samples t-test showed a significant pre-test to post-test increase (t(29) = -12.33, p < 0.001, Cohen's d = 2.25). [→ Misnawati M 2026](#misnawati-m-2026)

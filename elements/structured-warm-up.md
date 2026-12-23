@@ -70,7 +70,9 @@ No claim in this wiki tests a warm-up as a session opener. The guidance below is
 - [Embodied Choreographic Assessment](../elements/embodied-choreographic-assessment.md): a related embodied element that can follow a warm-up.
 
 ## Examples
+
 - Patterns that use this element are listed in the reverse index.
+- [Deliver VSM and stimulative preferred music as structured warm-up supplements in secondary physical education](../strategies/vsm-preferred-music-warm-up-protocol-strategy.md)
 
 ## Key Sources
 - Carol Marie Webster, Panagiotis Pantidos, DeNapoli Clarke and Jiannis K. Pachos. (2022). Break-in' Point: Somatic Narratives - the convergence of arts and science in the transformation of temporal communities. Originally published 2015. [doi:10.48550/arXiv.2208.08441](https://doi.org/10.48550/arXiv.2208.08441)

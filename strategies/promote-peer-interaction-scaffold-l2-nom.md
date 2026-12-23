@@ -49,6 +49,7 @@ The authors close by recommending that primary EFL instructors promote task-base
 - [Instructors compile native-speaker video lessons and pair students for peer-supported immersive multimedia learning of L2 oral skills](compile-native-video-lessons-peer-pairs-strategy.md)
 - [Scaffold interaction by task type, gender pairing, proficiency, explicit instruction and pre-task planning](scaffold-efl-interaction-strategies.md)
 - [Proficiency-tailored scaffolding and negotiation cues during chatbot interaction](proficiency-tailored-scaffolding-negotiation-cues.md)
+- [Add collaborative tasks, peer discussion, and group problem-solving to VR-supported humanities lessons](add-collaborative-tasks-to-vr-humanities-instruction.md)
 
 ## Examples
 -

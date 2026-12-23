@@ -52,3 +52,4 @@ Paired-samples t-tests on the externalized problems subscale of the PKBS problem
 - [Swimming training reduces parent-rated externalizing behavior problems in children with ADHD](swimming-reduces-externalizing-behavior-adhd.md) — related
 - [The intervention group showed significantly greater improvement than the control group on externalizing problems at posttest](play-program-greater-externalizing-improvement.md) — related
 - [OUT to IN did not effectively decrease preschoolers' externalizing behaviors](out-to-in-no-externalizing-behavior-reduction.md) — related
+- [Internalizing and externalizing behavioral problems decreased more in children taught by intervention-group preservice teachers than in the control group](integrated-teacher-training-reduced-behavioral-problems.md) — related

@@ -74,3 +74,4 @@ Between-group ANOVA on post-questionnaire scores; the article reports significan
 - [Attitude scores rose markedly in the active learning group while the control group's attitudes stayed almost unchanged](attitude-gain-experimental-only-active-learning.md) — related
 - [Process oriented writing activities improve the attitudes of preservice primary school teachers toward writing](process-writing-improves-preservice-teacher-attitude.md) — related
 - [Process oriented writing activities improve the writing achievement of preservice primary school teachers](process-writing-improves-preservice-teacher-achievement.md) — related
+- [Post-intervention motivation increased from 2.83 to 4.12 and correlated with writing improvement (r = 0.49)](corpus-instruction-motivation-gain.md) — related

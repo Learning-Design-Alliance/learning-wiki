@@ -60,8 +60,10 @@ VR's value here comes from situational realism combined with safe, repeatable fa
 - [Practice with Simulated People](../patterns/practice-with-simulated-people.md): carries out the whole pattern
 
 ## Related Strategies
+
 - [Simulation-based training](../strategies/simulation-based-training.md) — VR assessment is a simulation strategy with an embedded measurement layer
 - [Role-play](../strategies/acting-role-play.md) — the non-immersive predecessor; VR adds standardization and behavioral capture
+- [Combine immersive VR technology with development of participants' psychological resources when training for high-stress decision-making](combine-vr-with-psychological-resources-strategy.md)
 
 ## Related Elements
 - [Assess Performance](../elements/assess-performance.md) — the measurement core of the strategy

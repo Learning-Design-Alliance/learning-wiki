@@ -47,3 +47,4 @@ Ogunyemi D, Haltigin C, Vallie S, Ferrari TM, Hayashi S. (2020). Evolution of an
 ## Related Claims
 - [Trainees consistently assign themselves lower autonomy and performance scores than faculty, with dis-attenuated inter-rater correlations of 0.71–0.88 for autonomy and 0.45–0.63 for performance](trainees-underrate-autonomy-performance-versus-faculty.md) — a broader claim this one bears on
 - [Third-year medical students rate their own SDM skills lower than standardized patients rate them](students-rate-sdm-lower-than-sps.md) — related
+- [Approximately two-thirds of simulation participants assigned themselves lower scores than their instructors assigned them in formative self-assessment](simulation-self-assessment-lower-than-instructor.md) — related

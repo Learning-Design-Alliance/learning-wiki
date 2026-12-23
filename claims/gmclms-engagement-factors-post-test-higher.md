@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
 > **Currency** · newest study 2025 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Ahmed 2025: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Students in the GMCLMS experimental group achieved a significantly higher mean engagement post-test score than students in the Moodle control group (p < 0.05). [→ Ahmed 2025](#ahmed-2025)

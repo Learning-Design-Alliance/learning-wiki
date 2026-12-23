@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q3` · `i3` large
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Chacko A 2013: the intervention came bundled with another change (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q3 i3` CWMT Active participants demonstrated significantly greater improvements in nonverbal working memory storage (Dot Matrix, d = 1.17) and verbal storage (Digit Recall, d = .28) relative to CWMT Placebo. [→ Chacko A 2013](#chacko-a-2013)

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Gianluca Gravino 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q1 i?` The intervention produced new transversal relationships and reduced static subgroups typical of high school, and teachers reported positive effects of new friendship networks on school participation. [→ Gianluca Gravino 2026](#gianluca-gravino-2026)

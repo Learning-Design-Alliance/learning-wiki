@@ -64,3 +64,4 @@ The review's synthesis reports that 17 studies examined affective outcomes. Stud
 - [Optimism about AI feedback is largely perception-driven: 70% of included studies are Tier C/D designs while Tier A/B designs yield more cautious, mixed evidence](perception-driven-optimism-evidence-imbalance.md) — a broader claim this one bears on
 - [Digital tool use shows predominantly positive effects on student attitudes toward the subject](digital-tools-positive-attitude-effects.md) — a broader claim this one bears on
 - [Affective outcomes (confidence, self-efficacy, motivation) were the most consistently reported positive domain across all 17 studies, but between-group differences in RCTs were often non-significant](vr-affective-outcomes-consistent-within-group.md) — related
+- [The intervention showed no effects on measures assessing epistemic beliefs and a number of motivational outcomes](cs-intervention-no-motivational-effects.md) — related

@@ -62,6 +62,7 @@ The article prescribes a repeatable session structure for SP-based MSE training:
 - [Use a short post-consultation questionnaire to give fast formative feedback between simulated patient interviews](quick-formative-feedback-between-simulated-consultations.md)
 - [Use a briefing–simulation–debriefing structure around a clinical virtual simulator scenario in a case-based lesson](briefing-simulation-debriefing-cvs-strategy.md)
 - [Use SP feedback, video review, and facilitated group debriefing after each simulated encounter to build HCW skills](sp-encounter-feedback-debriefing-cycle.md)
+- [Wrap the VR video observation in a structured 10-minute pre-briefing and 15-minute reflective debriefing following simulation standards](vr-prebriefing-debriefing-structure-strategy.md)
 
 ## Examples
 -

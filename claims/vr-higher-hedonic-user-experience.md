@@ -56,3 +56,4 @@ UEQ-S data from both conditions of the quantitative study (44 participants). The
 - [Slideshow control participants outperformed both VR conditions on spatial learning tasks in RHOME-VR](rhome-vr-spatial-control-outperformed.md) — related
 - [Children's UX descriptions with tablet and math application split into pragmatic aspects (functionality, technical, ease of use) and hedonic experiences (enjoyable, exciting, confusing, upsetting)](children-ux-pragmatic-hedonic-categorisation.md) — related
 - [The virtual tour received significantly higher user experience ratings than traditional material on all UEQ subscales and performed above the benchmark](vt-higher-user-experience-ueq-all-subscales.md) — related
+- [The VR group rated engagement and usability higher than the traditional training group](vr-group-higher-engagement-usability.md) — related

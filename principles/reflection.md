@@ -39,7 +39,7 @@ sources:
 # Reflection
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 28 claims (16 for, 11 mixed, 1 against) · 34 studies (12 causal, 6 quant-synthesis, 6 review, 5 theoretical, 2 associational, 2 design, 1 qualitative), `q1`–`q4` · 6 of 34 report an effect size · 21 claims rest on one study
+> **Evidence** · 29 claims (17 for, 11 mixed, 1 against) · 35 studies (13 causal, 6 quant-synthesis, 6 review, 5 theoretical, 2 associational, 2 design, 1 qualitative), `q1`–`q4` · 7 of 35 report an effect size · 22 claims rest on one study
 
 ## Conditional relationship
 
@@ -136,6 +136,7 @@ Re-read 2026-10-19: twelve of the fourteen claims listed here were read against 
 - [In Luddy VR, experiment-cohort users who completed a Reflective phase with data visualizations achieved significantly faster completion times in their second navigation trial than control users](../claims/luddy-vr-reflective-phase-faster-trial2-completion.md) [+W] — attached 2026-11-19 from Bueckle et al. (2021), which proposed "Reflective phase: inspecting visualizations of one's own task data between two task sets"; tests this page's relationship.
 - [Students reported transferring confidence-rating and explanation strategies from the practice tool to actual midterms and future courses](../claims/metacognitive-strategies-transferred-to-real-exams.md) [+W] — attached 2026-11-21 from How Adding Metacognitive Requirements in Support of AI Feedback in Practice Exams Transfor, which proposed "Embed structured reflection requirements (confidence ratings and explanations) into practice assessments, as these may matter more than feedback sophistication"; tests this page's relationship.
 - [The authors conclude that reflection by itself may not suffice for helping students learn a complex writing task](../claims/reflection-alone-insufficient-complex-writing.md) [~W] — attached 2026-12-02 from van der Loo J et al. (2019), which proposed "Prompt reflection in writing instruction because students consider it a useful learning activity, even when it does not raise performance"; tests this page's relationship.
+- [Integrating Borton's reflective model into routine morning reports is associated with a significant increase in overall reflective thinking among medical residents and interns](../claims/borton-morning-report-reflective-thinking-increase.md) [+M] — attached 2026-12-23 from Hoda Ahmari Tehran et al. (2026), which proposed "Make structured reflection an explicit component of routine clinical case discussions rather than relying exclusively on clinical exposure"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

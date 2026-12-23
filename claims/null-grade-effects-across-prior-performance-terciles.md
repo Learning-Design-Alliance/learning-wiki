@@ -52,3 +52,4 @@ Heterogeneity analysis grouping students into terciles by AbilityRank (course-re
 - [More GenAI-susceptible courses show no raised grade floor after ChatGPT: passing-margin and failing/withdrawal probabilities are null under both COVID assumptions](no-raised-grade-floor-genai-susceptible-courses.md) — related
 - [Positive average grade effects appear only under COVID-laden treatment anchors, indicating such readings reflect the COVID shock rather than ChatGPT](covid-laden-anchors-produce-spurious-positive-grade-effect.md) — related
 - [SDL-R shows a consistent performance-linked gradient across perceived class rank and self-reported GPA terciles, most pronounced in planning and implementation](sdlr-performance-linked-gradient-rank-gpa.md) — related
+- [The class-adjusted intervention difference did not vary across the five grade cohorts (Grades 2–6)](no-grade-cohort-moderation-effect.md) — related

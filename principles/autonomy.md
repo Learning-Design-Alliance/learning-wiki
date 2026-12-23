@@ -257,6 +257,7 @@ Motivation during a task, free-choice engagement afterwards, immediate learning,
 - [Let learners select the words and texts they want to learn from Wikipedia](../strategies/learner-word-selection-from-wikipedia.md)
 - [Offer a wide variety of optional form-focussed activities learners choose from according to individual needs, pre- or post-task](../strategies/optional-choice-based-fonf-activities.md)
 - [Students can recruit greater autonomy support by proactively communicating needs, preferences, and suggestions to teachers](../strategies/agentic-engagement-recruits-autonomy-support.md)
+- [Adopt a Guided Autonomy framework: phased freedom with recommended routes plus cognitive scaffolding for dynamic difficulty](../strategies/guided-autonomy-vr-narrative-design-strategy.md)
 
 ### Illustrative
 

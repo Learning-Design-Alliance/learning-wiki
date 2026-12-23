@@ -65,3 +65,4 @@ Interaction term of the same two-way ANOVA on gain. The article reports that "ge
 
 ## Related Claims
 - [Boys had a higher mean inquiry-skill gain than girls, a statistically significant difference without practical importance (η2 = 0.004)](gender-gap-inquiry-gain-without-practical-importance.md) — related
+- [No significant Method × Sequence interaction or main effects in a 2×2 mixed ANOVA of TMJ teaching evaluation scores](mixed-anova-method-sequence-interaction-null-tmj.md) — related

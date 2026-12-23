@@ -70,3 +70,4 @@ One-way ANOVA on argument quality scores from the same ABSI activity reports; th
 - [College students taught with ABSI plus multi-modal instruction outscored ABSI-only peers on science achievement midterm and final exams](absi-multimodal-higher-science-achievement.md) — related
 - [ABSI activity-report writing scores were significantly higher for the multi-modal treatment group than the ABSI-only comparison group](absi-multimodal-higher-writing-scores.md) — related
 - [Multi-modal representation coherence scores strongly correlate with argument quality scores](multimodal-coherence-correlates-argument-quality.md) — related
+- [The multimodal advantage in writing quality is strongest for evidence use and analytical depth, and weaker for argument structure and coherence](writing-subdimensions-evidence-use-analytical-depth.md) — related

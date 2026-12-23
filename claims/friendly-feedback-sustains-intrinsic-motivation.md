@@ -69,3 +69,4 @@ Post hoc analysis of the intrinsic motivation data located the Friendly Feedback
 - [Friendly Feedback raises medical students' self-efficacy during the dissection course compared with weekly testing](friendly-feedback-raises-self-efficacy.md) — related
 - [Replacing formal tests with friendly feedback reduces medical students' experienced stress during the anatomy dissection course compared with weekly testing](friendly-feedback-reduces-stress-in-dissection-course.md) — related
 - [Self-perceived knowledge and preparation for the first major examination do not differ between Friendly Feedback, stress-management, and control groups despite rising from t5 to t8](self-perceived-preparation-does-not-differ-between-groups.md) — related
+- [The program increased intrinsic motivation to experience stimulation relative to regular training despite no overall time effect](pmr-imagery-intrinsic-stimulation.md) — related

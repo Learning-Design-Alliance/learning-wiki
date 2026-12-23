@@ -50,3 +50,4 @@ ANOVA on the 35-item Attitude Scale Towards Physiotherapy Profession in the thre
 - [The animation-assisted 5E application produced a significant pre-to-post attitude change in the experimental group while the control group's attitudes did not change](animation-5e-attitude-change-experimental-only.md) — related
 - ANCOVA controlling for pre-test scores showed a significant post-test attitude difference favoring the project-based group — related
 - Within the experimental group, pre-post gains were significant only for attitudes and uses, while the control group showed no significant change on any dimension — related
+- [GBL intervention does not change professional attitudes toward the physiotherapy profession in either group](gbl-no-professional-attitude-change.md) — a narrower finding that bears on this claim

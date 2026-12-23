@@ -54,3 +54,4 @@ Homogeneity analysis using Q statistics (chi-square) on the Hedges' g distributi
 - [Heterogeneity of experiential learning intervention effects is high for behaviour outcomes and low for attitude outcomes, with minimal publication bias](heterogeneity-publication-bias-experiential-pa.md) — related
 - [Aggregated IQ-response effect sizes were homogeneous: type of IQ test, age, and reading outcome did not moderate the relation](iq-response-no-moderators-homogeneity.md) — related
 - [Effect sizes show substantial residual heterogeneity across and within studies of dialogue-based CALL](dialogue-based-call-heterogeneity-substantial.md) — related
+- [Study effects of STEM–PjBL in solar energy education are heterogeneous, with moderate overall I² but high residual heterogeneity](stem-pjbl-solar-studies-heterogeneity.md) — a narrower finding that bears on this claim

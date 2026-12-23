@@ -13,7 +13,7 @@ generated:
 # Bloom's Taxonomy
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 14 claims (8 for, 4 mixed, 2 against) · 13 studies (4 review, 3 causal, 3 associational, 3 design), `q1`–`q3` · 0 of 13 report an effect size · 14 claims rest on one study
+> **Evidence** · 16 claims (8 for, 6 mixed, 2 against) · 15 studies (5 causal, 4 review, 3 associational, 3 design), `q1`–`q3` · 1 of 15 report an effect size · 15 claims rest on one study
 
 ## Description
 Benjamin Bloom (1913-1999), working with his mentor Ralph W. Tyler at the University of Chicago and with collaborators Engelhart, Furst, Hill, and Krathwohl, published *Taxonomy of Educational Objectives: Handbook I, The Cognitive Domain* in 1956, followed by a second handbook on the affective domain in 1964 (Krathwohl, Bloom, & Masia, 1973). Bloom et al. (1956) identified three domains of educational goals — often summarized as **KSA**:
@@ -95,6 +95,8 @@ As Morshead (1965) pointed out on publication of the affective-domain handbook, 
 - [Multiple-choice questions combined with description and open-description items can measure higher-level thinking, including concept understanding at levels C1–C6](../claims/multilevel-mcq-measures-higher-order-chemistry-understanding.md) [+W]
 - [59.14% of geriatric core competencies are classified as Apply in Bloom's cognitive process dimension and 64.2% as Conceptual Knowledge](../claims/geriatric-competencies-apply-conceptual-bloom.md) [+W] — attached 2026-10-31 from Yang Deng-Chi et al. (2025), which proposed "Bloom's revised taxonomy as a framework for classifying geriatric core competencies".
 - [Introductory biology assessment items overwhelmingly target low-level cognitive skills, with 93% of 9713 items rated at Bloom's levels 1 or 2](../claims/intro-biology-assessments-93-percent-low-bloom.md) [+W] — attached 2026-12-14 from Momsen et al. (2010), which proposed "Bloom's taxonomy as a six-level classification tool for the cognitive skills targeted by objectives and assessments".
+- [Seventh-graders' advantage after an inquiry-based tea-heritage package was uneven across seven cognitive levels, smaller but significant at analysis (r = 0.403) and evaluation (r = 0.387)](../claims/ibl-gains-uneven-hierarchical-distribution.md) [~W] — attached 2026-12-23 from Long Y et al. (2026), which proposed "Seven-level hierarchical framework for assessing TCH cognition adapted from Bloom's taxonomy".
+- [IBL's between-group contrasts are largest at passive application, active application and synthesis (r = 0.816–0.831) where both groups had near-zero baselines](../claims/ibl-largest-effects-application-synthesis.md) [~W] — attached 2026-12-23 from Long Y et al. (2026), which proposed "Seven-level hierarchical framework for assessing TCH cognition adapted from Bloom's taxonomy".
 
 ## The evidence by question
 - *Are questions at higher Bloom levels harder for learners, as the taxonomy's hierarchy assumes?* [Students perform better overall on LOCS exam questions than on HOCS exam questions](../claims/locs-exam-questions-outperform-hocs.md) [+M]

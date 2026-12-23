@@ -53,3 +53,4 @@ Pilot randomized controlled trial at West China School of Medicine with 18 first
 - [Both traditional and VR training significantly improved post-training test scores over pre-test](both-training-modes-significantly-improve-scores.md) — related
 - [Both intervention and control groups improved significantly from pre-test to post-test, with larger absolute and relative gains in the crossword group](crossword-group-larger-learning-gain.md) — related
 - [Both VR and lecture groups improved clinical reasoning capacity pre-to-post, with no significant difference between groups](vr-covid19-clinical-reasoning-gains-no-group-difference.md) — related
+- [Digital-textbook practice produced higher immediate post-test knowledge than time-matched printed practice (adjusted difference 2.21 points), a randomized trial finding in introductory echocardiography](digital-textbook-practice-higher-immediate-knowledge-echo.md) — related

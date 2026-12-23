@@ -51,3 +51,4 @@ SEM direct-effect model from the RCT for the externalizing composite of the CBCL
 - [Swimming training reduces parent-rated externalizing behavior problems in children with ADHD](swimming-reduces-externalizing-behavior-adhd.md) — related
 - [In a one-group pre-test/post-test study, CBCL scores for children’s withdrawn, social, attention, rule-breaking and aggressive behaviour problems decreased significantly from baseline to six months after a 24-week support group intervention](support-group-intervention-decreases-cbcl-behaviour-problems.md) — related
 - [AC1 reduced externalizing problems in the experimental group, with a small between-group effect (d = 0.24)](ac1-externalizing-problems-reduction.md) — related
+- [Internalizing and externalizing behavioral problems decreased more in children taught by intervention-group preservice teachers than in the control group](integrated-teacher-training-reduced-behavioral-problems.md) — related

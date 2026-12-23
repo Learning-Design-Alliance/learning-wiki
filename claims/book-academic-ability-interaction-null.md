@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Suprihatin 2023: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` The article concludes that the interactions between the scientific-approach instructional books and academic ability have no effect on students' learning outcomes in scientific writing. [→ Suprihatin 2023](#suprihatin-2023)

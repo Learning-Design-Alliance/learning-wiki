@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Altindağ Kumaş Ö 2024: no comparison group · Altindağ Kumaş Ö 2024 (2): no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Teachers reported that children wanted more math activities after the implementation, waited impatiently for the sessions, and improved their math skills. [→ Altindağ Kumaş Ö 2024](#altindag-kumas-o-2024)

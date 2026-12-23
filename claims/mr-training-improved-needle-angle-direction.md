@@ -53,3 +53,4 @@ Table 4 reports pre- vs post-training performance on the mannequin: correct need
 - [Needle tip visualization during the in-plane approach rose from pre-test to posttest after training with the modular system, in one uncontrolled pre-post study](needle-tip-visualization-improved-after-training.md) — related
 - [Simulation training improved dynamic needle-tip positioning ability in real patients](simulation-training-improves-dynamic-needle-tip-positioning.md) — related
 - [Neurosurgical residents trained with the Perk Station outperformed controls on lumbar puncture distance, needle insertion time and tissue damage](perk-station-lumbar-puncture-outperformance.md) — related
+- [In a pilot RCT of medical interns, MR-glass-assisted mannequin training produced a higher baseline-adjusted total lumbar puncture skill score than mannequin-only training](mr-assisted-mannequin-training-higher-total-lp-score.md) — related

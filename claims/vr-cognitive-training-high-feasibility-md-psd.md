@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Jespersen Andreas E. 2023: no comparison group (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q3 i?` 100% of patients completed both training sessions, 75% completed both homework assignments, and participants reported high satisfaction (89% ± 12%), moderate-to-high presence (M = 5.2 of 7), and minimal simulation sickness (M = 0.4 of 4). [→ Jespersen Andreas E. 2023](#jespersen-andreas-e-2023)

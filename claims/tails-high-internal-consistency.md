@@ -107,3 +107,6 @@ The article's abstract reports the psychometric outcome across the validation sa
 - [The DigCompEdu Check-In instrument showed high internal consistency in this sample, with a Cronbach's alpha of 0.949 across the 22 items](digcompedu-checkin-high-reliability-utm-sample.md) — related
 - [The TA self-efficacy questionnaire showed high internal consistency and validity (Cronbach's alpha 0.906; KMO 0.903; two-factor solution explaining 65.57% of variance)](ta-self-efficacy-questionnaire-reliability-validity.md) — related
 - [Pre- and post-test scores correlated strongly (r = 0.791), and the instruments showed adequate internal consistency and content validity](pre-post-instrument-reliability-validity-stem-pbl-study.md) — related
+- [The belonging and self-efficacy scales and the four-domain composite dropout risk index showed acceptable reliability and coherence](dropout-risk-index-reliability-properties.md) — related
+- [The five-dimension VR teaching questionnaire shows good overall reliability and construct validity](vr-questionnaire-reliability-validity.md) — related
+- [The study's performance and engagement instruments showed high reliability and content validity](vr-study-instrument-reliability-validity.md) — related

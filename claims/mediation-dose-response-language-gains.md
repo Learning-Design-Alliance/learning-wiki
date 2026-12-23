@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Keung 2022: no comparison group; the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i2` GOTI score at session 10 correlated with language improvement (r = .35, p < .05), but not significantly with the other five outcomes. [→ Keung 2022](#keung-2022)

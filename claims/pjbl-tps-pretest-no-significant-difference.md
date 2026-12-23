@@ -56,3 +56,4 @@ Pre-test comparison in the same quasi-experimental control-group study: before t
 - [High and low CT groups showed comparable prior coding knowledge before the AICA intervention](comparable-prior-knowledge-high-low-ct.md) — related
 - [Both groups were equal on the pre-test before the teaching intervention](equal-pretest-combined-vs-control.md) — related
 - [Students self-reported improvements in all four creative thinking skills after the PjBL-TPS course](pjbl-tps-self-perceived-creativity-gains.md) — related
+- [Controlled experiment: STEM–PjBL and control groups did not differ at pre-test but did at post-test, with a large effect (d = 1.27)](stem-pjbl-solar-experiment-post-test-difference.md) — related

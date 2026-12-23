@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Zary Nabil 2022: the intervention came bundled with another change · Zary Nabil 2022 (2): no comparison group; the intervention came bundled with another change (removal from the learning setting and a brief break/activity period) (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` After a brief VR drawing session, blinded staff rated overall learner behavior as significantly improved from baseline (no change), with a large effect size. [→ Zary Nabil 2022](#zary-nabil-2022)

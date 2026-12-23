@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q3` · `i0` negligible
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Kyaruzi F 2020: groups were assigned but students were analysed as independent · Kyaruzi F 2020 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q3 i0` Latent mean analysis showed gains for the experimental group over the control group were statistically significant only for student perception of teacher support in error situations (d = 0.12). [→ Kyaruzi F 2020](#kyaruzi-f-2020)

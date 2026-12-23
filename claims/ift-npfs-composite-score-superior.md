@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Zheng C 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i3` After ANCOVA adjustment for baseline, the IFT group's NPFS composite improvement exceeded the control group's (adjusted mean difference 8.784, η2 = 0.595). [→ Zheng C 2026](#zheng-c-2026)
@@ -47,3 +48,4 @@ In a 14-week parallel-group assessor-blinded RCT with 60 preschoolers (30 per gr
 - [Percentage improvements across all six components were consistently greater in the IFT group than in the control group](ift-percent-gains-versus-control.md) — a narrower finding that bears on this claim
 - [Within the IFT group, all six fitness components improved significantly from pre to post, with large to very large effect sizes](ift-within-group-all-six-gains.md) — related
 - [Conventional PE produced significant improvement in only four of six fitness indicators, with no significant change in sit-and-reach or balance beam](conventional-pe-four-of-six-gains.md) — related
+- [A gain-score sensitivity analysis produced findings consistent with the ANCOVA results, showing greater improvement in the LBP group](gain-score-sensitivity-lbp-consistent.md) — related

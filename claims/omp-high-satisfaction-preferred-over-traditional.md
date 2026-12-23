@@ -48,3 +48,4 @@ The review's synthesis of OMP evaluation studies: instructors stated it was more
 - [Research comparing the models demonstrates that SNAPPS performed better for clinical reasoning scores while OMP had a higher user satisfaction rating](snapps-better-clinical-reasoning-omp-higher-satisfaction.md) — related
 - [Supporting evidence is unevenly distributed across the eight clinical teaching models, with OMP and SNAPPS the most extensively studied](omp-snapps-most-studied.md) — related
 - [The review reports that learners and preceptors favor the One-Minute Preceptor over traditional teaching models](omp-favored-over-traditional-teaching.md) — possibly the same claim (merge candidate)
+- [FC-SNAPPS did not increase satisfaction with preceptor competence or learning burden relative to lecture-based teaching](fc-snapps-no-difference-instructor-competence-burden.md) — related

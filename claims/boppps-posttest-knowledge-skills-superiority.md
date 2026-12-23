@@ -64,3 +64,4 @@ Between-group independent t-test comparison in a two-group pre-test–post-test 
 - [Undergraduate nursing students completing the EducaPlay gamified digital assessment package scored higher on an immediate post-assessment case-based learning test than students completing traditional paper-based assessment](educaplay-higher-case-based-learning-score.md) — related
 - [Nursing students taught via OFC+CBL achieved slightly higher post-test knowledge scores than a historical on-site SBL control group](ofc-cbl-slightly-higher-posttest-knowledge-than-sbl.md) — related
 - [I3E intervention improves comprehensive clinical assessment and theoretical examination scores](i3e-intervention-improves-clinical-performance-and-theoretical-scores.md) — related
+- [Simulation-based PBLS training is associated with higher adjusted post-test knowledge than lecture-demonstration among undergraduate nursing students](simulation-pbls-higher-post-test-knowledge-quasi-experimental.md) — related

@@ -54,3 +54,4 @@ Quasi-experimental intervention study of 79 Saudi sixth-grade EFL learners (expe
 - [CBLT produces a significant multivariate effect on EFL students' combined literal, inferential, and critical reading comprehension after controlling for pretest scores](cblt-multivariate-effect-reading-comprehension.md) — related
 - [CBLT significantly improves literal reading comprehension relative to conventional instruction after controlling for pretest scores](cblt-improves-literal-comprehension.md) — related
 - [Within the CBLT group, literal and inferential comprehension improved significantly from pretest to posttest while critical comprehension did not](cblt-within-group-gains-mixed-across-levels.md) — related
+- [The combined-training advantage is statistically significant on the omnibus multivariate comparison and grows rather than fades over one year](combined-training-omnibus-effect-persists-one-year.md) — related

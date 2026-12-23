@@ -121,7 +121,7 @@ This narrative review builds its case on human cognitive architecture, expert–
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Should learners explore a new idea with guidance, rather than be told it or left to find it alone?* This table gathers the studies behind this claim and the 34 narrower claims that bear on it: **37 distinct studies** (13 causal, 9 review, 6 quant-synthesis, 4 theoretical, 4 qualitative, 1 design), `q1`–`q4`, 6 of 37 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Should learners explore a new idea with guidance, rather than be told it or left to find it alone?* This table gathers the studies behind this claim and the 34 narrower claims that bear on it: **39 distinct studies** (15 causal, 9 review, 6 quant-synthesis, 4 theoretical, 4 qualitative, 1 design), `q1`–`q4`, 6 of 39 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -139,6 +139,7 @@ This narrative review builds its case on human cognitive architecture, expert–
 | Liu 2010 | q2 · review · r1 | i? | [A review's historical account reports that Taiwan's constructivist mathematics reform, int](taiwan-constructivist-math-reform-stopped-2003.md) (supports) |
 | [Kalyuga et al. 2003](https://doi.org/10.1207/s15326985ep3801_4) | q2 / q3 · review · r2 | i? | [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (qualifies); [Worked-example guidance becomes less effective as learner expertise increases.](worked-examples-less-effective-with-expertise.md) (qualifies) |
 | [Kalyuga et al. 1998](https://doi.org/10.1518/001872098779480587) | q3 · causal · r? | i? | [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (qualifies) |
+| [Reisslein et al. 2007](https://doi.org/10.1002/j.2168-9830.2007.tb00914.x) | q3 · causal · r2 | i? | [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (qualifies) |
 | Obikwelu 2013 | q1 · theoretical · r2 | i? | [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (qualifies) |
 | [Slava Kalyuga 2010](https://doi.org/10.1007/s11251-009-9102-0) | q2 · review · r2 | i? | [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (qualifies) |
 | [Leonard Tetzlaff 2021](https://doi.org/10.1007/s10648-020-09570-w) | q2 · review · r2 | i? | [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (qualifies) |
@@ -161,6 +162,7 @@ This narrative review builds its case on human cognitive architecture, expert–
 | [Renkl & Atkinson 2003](https://doi.org/10.1207/s15326985ep3801_3) | q3 · theoretical · r? | i? | [Example-based sequences outperform problem-only practice for novices, and fading support i](worked-examples-with-practice-improve-transfer.md) (supports); [Worked-example guidance becomes less effective as learner expertise increases.](worked-examples-less-effective-with-expertise.md) (qualifies) |
 | [Yu S 2026](https://doi.org/10.3389/fpsyg.2026.1937845) | q3 · causal · r3 | i2 | [Open-ended tasks produce higher AI literacy performance than structured tasks](oet-outperforms-stt-ai-literacy-performance.md) (qualifies) |
 | [Tanmay Sinha and Manu Kapur 2021](https://doi.org/10.3102/00346543211019105) | q4 · quant-synthesis · r2 | i? | [PS-I effects vary by grade level: negative for 2nd–5th graders and increasing with age](psi-effect-increases-with-grade-level.md) (qualifies) |
+| [Reisslein et al. 2006](https://doi.org/10.1016/j.learninstruc.2006.02.008) | q3 · causal · r2 | i? | [Example-first conditions outperformed problem-first conditions on an immediate circuit tes](worked-example-problem-sequences.md) (supports) |
 | [Howard Ziyu Han 2026](https://doi.org/10.48550/arxiv.2608.04166) | q3 · causal · r2 | i3 | [Only the interactive antagonistic agent, not stepwise guidance, significantly shifted novi](agent-enacted-conflict-shifts-design-thinking.md) (counts against) |
 <!-- synthesis:end -->
 

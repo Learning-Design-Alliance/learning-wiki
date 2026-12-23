@@ -99,6 +99,7 @@ Advance organizers improve comprehension and retention by giving learners a subs
 **Khan Academy unit overviews** — Each unit opens with a map of the concepts to come, positioning individual videos within a larger structure.
 - [Provide concept maps and hypermaps so learners see conceptual relationships and their own location in the system](../strategies/concept-maps-hypermaps-navigation-support.md)
 - [Concept-map group construction, presentation and reflection lesson sequence for History lessons](../strategies/concept-map-group-construction-lesson-sequence.md)
+- [Use collaborative concept mapping within flipped classrooms in content-intensive courses requiring structured knowledge organization and self-regulation support](../strategies/ccm-fc-for-content-intensive-courses-strategy.md)
 
 ## Key Sources
 - Ausubel, D. P. (1968). *Educational psychology: A cognitive view*. Holt, Rinehart & Winston.

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Bermejo V 2021: the intervention came bundled with another change (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q3 i?` A 2 (groups) × 2 (time) ANOVA on TEDI-MATH pre-post difference scores showed significant main effects for measurement time and group. [→ Bermejo V 2021](#bermejo-v-2021)

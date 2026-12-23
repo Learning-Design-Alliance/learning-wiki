@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q3` · `i2` medium
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Thomas Wyssenbach 2025: no comparison group (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q3 i2` For 2D video groups, Interest/Enjoyment showed a strong positive correlation with PU (rs = 0.54) and BI (rs = 0.52), and a small correlation with PEOU (rs = 0.25). [→ Thomas Wyssenbach 2025](#thomas-wyssenbach-2025)

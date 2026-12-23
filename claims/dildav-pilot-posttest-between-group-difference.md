@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Diken IH 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Independent samples t-tests showed no significant pre-test difference between groups (t(118) = 1.39, p > .008), but the experimental group scored significantly higher than the control group at post-test (t(118) = 15.45, p < .008). [→ Diken IH 2026](#diken-ih-2026)
@@ -51,3 +52,5 @@ Baseline comparison in the pilot quasi-experiment of 120 teachers: "no statistic
 - [Before the intervention, the control and experimental groups were statistically equivalent in geometric thinking](vhpi-groups-equivalent-at-pretest.md) — related
 - [High and low CT groups showed comparable prior coding knowledge before the AICA intervention](comparable-prior-knowledge-high-low-ct.md) — related
 - [The time × group interaction was statistically significant: knowledge gains over time were substantially greater for teachers in the DilDav experimental group than for control group teachers](dildav-pilot-time-group-interaction-knowledge-gain.md) — related
+- [Experimental and control groups were statistically equivalent on critical thinking skills at pretest](ctss-pretest-equivalence-groups.md) — related
+- [Baseline pretest scores did not differ significantly between the experimental and control groups](proteus-study-baseline-pretest-equivalence.md) — related

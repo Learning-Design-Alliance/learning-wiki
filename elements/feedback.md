@@ -13,7 +13,7 @@ generated:
 # Feedback
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 303 claims (152 for, 132 mixed, 19 against) · 223 studies (102 causal, 37 review, 27 quant-synthesis, 21 associational, 16 design, 10 qualitative, 10 theoretical), `q1`–`q4` · 52 of 223 report an effect size · 277 claims rest on one study
+> **Evidence** · 305 claims (154 for, 132 mixed, 19 against) · 225 studies (104 causal, 37 review, 27 quant-synthesis, 21 associational, 16 design, 10 qualitative, 10 theoretical), `q1`–`q4` · 54 of 225 report an effect size · 279 claims rest on one study
 
 ## Description
 Feedback is information provided to learners about their performance or understanding, intended to close the gap between current and desired performance. Effective feedback answers three questions: Where am I going? How am I doing? Where to next? ([Hattie & Timperley, 2007](https://doi.org/10.3102/003465430298487)). It functions as the corrective mechanism in any instructional cycle that includes [Practice](practice.md) or [Assessment](assessment.md).
@@ -353,6 +353,8 @@ Feedback is among the most powerful influences on learning, but its effects are 
 - [Deformable-object interaction feedback produced a greater perceived learning effect than the other feedback types](../claims/deformable-object-feedback-greater-learning-effect.md) [+W] — attached 2026-12-23 from Shin et al. (2023), which proposed "Immersive VR virtual chemistry classroom with three interaction feedback types"; tests this page's relationship.
 - [Audio feedback shows major effects on interest, understanding, and remembering, and is judged most suitable for remembering](../claims/audio-feedback-most-suitable-for-remembering.md) [+W] — attached 2026-12-23 from Shin et al. (2023), which proposed "Immersive VR virtual chemistry classroom with three interaction feedback types"; tests this page's relationship.
 - [Scale-transformation (breathing animation) visual feedback significantly raises perceived interest and preference compared with no feedback, but not understanding or remembering](../claims/scale-transformation-feedback-interest-preference-significant.md) [~W] — attached 2026-12-23 from Shin et al. (2023), which proposed "Immersive VR virtual chemistry classroom with three interaction feedback types"; tests this page's relationship.
+- [After controlling for pretest performance, students receiving AI-supported iterative feedback earned higher design quality scores than students in teacher-led critique](../claims/aiff-higher-design-quality-than-teacher-led-critique.md) [+M] — attached 2026-12-23 from Dai et al. (2027), which proposed "AIDesignCoach: a three-layer AI feedback system for iterative design critique"; tests this page's relationship.
+- [Both AI-generated and teacher feedback produced higher revised-essay quality than a no-feedback control in undergraduate argumentative writing](../claims/ai-and-teacher-feedback-beat-control-revised-essay-quality.md) [+M] — attached 2026-12-23 from Liu Y et al. (2026), which proposed "Locally deployed Qwen2.5-27B-Instruct rubric-based AI feedback pipeline"; tests this page's relationship.
 
 ## Design Decisions
 <!-- Decision section (2026-09-30 pilot): drafted from the linked claim pages only; every choice

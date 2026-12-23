@@ -38,9 +38,9 @@ The article's teaching innovation organized five simulated clinical sessions wit
 
 ## Claims
 
-- [The authors interpret expert supervision and accompaniment as key factors in the observed competence development](../claims/expert-supervision-interpreted-as-key-factor.md) [+W]
+- [The authors interpret expert supervision and accompaniment as key factors in the gains in self-reported competence they observed, which the uncontrolled design does not test](../claims/expert-supervision-interpreted-as-key-factor.md) [+W]
 - [Five competencies showed large effects and four medium effects by conventional benchmarks after the simulated-patient program](../claims/large-medium-effect-sizes-competencies.md) [+W]
-- [A supervised simulated-patient accompaniment program produced statistically significant pre-post improvements in nine of ten evaluated competencies among third-year psychology students](../claims/supervised-simulated-patient-program-improved-nine-competencies.md) [+W]
+- [Third-year psychology students' self-reports improved significantly on nine of ten competencies from before to after a supervised simulated-patient accompaniment program](../claims/supervised-simulated-patient-program-improved-nine-competencies.md) [+W]
 - [Teamwork showed no significant pre-post change in the supervised simulated-patient program, unlike the other nine competencies](../claims/teamwork-no-significant-change-simulated-program.md) [~W]
 
 ## Related Strategies

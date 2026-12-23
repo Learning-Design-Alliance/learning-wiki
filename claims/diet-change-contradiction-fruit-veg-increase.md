@@ -54,3 +54,4 @@ Descriptive survey finding with an internal discrepancy the authors themselves n
 - [An online nutrition course increased family medicine residents' nutrition knowledge test scores (p = 0.027) in a small pre-post study](online-nutrition-course-knowledge-increase-residents.md) — related
 - [Most surveyed family medicine residents reported receiving inadequate nutrition training and believed additional training would help their clinical care](residents-inadequate-nutrition-training-perception.md) — related
 - [Interventions improving healthcare professionals' own personal health habits led to healthier lifestyles and greater counselling confidence](personal-health-habits-nutrition-counselling.md) — related
+- [Patients of intensively trained physicians adopted healthier lifestyle behaviors, including reduced drinking, higher fruit and vegetable intake, and better sleep duration](roleplay-training-patient-lifestyle-behaviors.md) — related

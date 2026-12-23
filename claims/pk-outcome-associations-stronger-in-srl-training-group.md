@@ -1,0 +1,49 @@
+---
+type: claim
+title: Within-group associations between prior domain knowledge and learning outcomes were more consistently positive in the experimental group
+description: Within-group associations between prior domain knowledge and learning outcomes were more consistently positive in the experimental group
+id: pk-outcome-associations-stronger-in-srl-training-group
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-23
+evidence_strength: weak
+newest_evidence: 2026
+sources:
+  - id: shruti-athavale-2026
+    resource: "https://doi.org/10.1007/s11409-026-09500-1"
+    title: "Shruti Athavale, Lyn Lim, Maria Bannert. (2026). Effects of a self-regulated learning training on adolescents’ metacognitive awareness, learning processes and outcomes: a multi-method perspective. Metacognition and Learning. https://doi.org/10.1007/s11409-026-09500-1"
+    author: Shruti Athavale, Lyn Lim, Maria Bannert
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 2
+---
+
+# Within-group associations between prior domain knowledge and learning outcomes were more consistently positive in the experimental group
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r2` · `q2`
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i?` Positive links between prior domain knowledge and learning outcomes (essay performance, domain-knowledge gain, transfer) were more consistent in the experimental group than in the control group. [→ Shruti Athavale 2026](#shruti-athavale-2026)
+
+## Evidence
+
+### Shruti Athavale 2026
+
+Shruti Athavale, Lyn Lim, Maria Bannert. (2026). Effects of a self-regulated learning training on adolescents’ metacognitive awareness, learning processes and outcomes: a multi-method perspective. Metacognition and Learning. https://doi.org/10.1007/s11409-026-09500-1
+
+`q2 · i?` · `causal · r2`
+
+Within-group Spearman rank-order correlations between PK and learning outcomes showed 'more consistent positive links between PK and learning outcomes in the EG' than in the control group; the supplied text prints no correlation coefficients for this finding.
+
+> "Within-group associations showed more consistent positive links between PK and learning outcomes in the EG."
+
+## Discussion
+
+
+## Related Claims
+- [Prior domain knowledge moderated training effects on cognitive processes: rereading and writing frequencies decreased with increasing PK in the experimental group but increased slightly in the control group](pk-moderates-srl-training-cognitive-processes.md) — related
+- [Effects of collaboration scripts combined with heuristic worked examples on mathematical argumentation skills depend on prior knowledge and working-memory capacity, consistent with a Matthew Effect](script-worked-example-fading-matthew-effect.md) — related

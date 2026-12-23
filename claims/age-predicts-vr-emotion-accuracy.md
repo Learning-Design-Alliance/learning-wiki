@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1` · `q3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Geraets C.N.W. 2021 (2): no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` Age significantly predicted VR task accuracy (b = −0.59, p < 0.001), with performance decreasing on average by 5.9% per ten years of age. [→ Geraets C.N.W. 2021](#geraets-cnw-2021)

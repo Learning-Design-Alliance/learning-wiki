@@ -65,3 +65,4 @@ Independent-samples t-test (SPSS 13) on pretest listening scores of the experime
 - [Multimodal and monomodal groups showed no significant baseline difference in English proficiency](multimodal-monomodal-equivalent-english-proficiency-baseline.md) — related
 - [Before the intervention, the treatment and control groups did not differ significantly in collaboration level](pbl-collaboration-pretest-no-difference.md) — related
 - [The two universities' participants showed no statistically significant difference in reading ability before the flipped-class treatment](pretest-reading-equivalence-two-universities.md) — related
+- [Baseline pretest scores did not differ significantly between the experimental and control groups](proteus-study-baseline-pretest-equivalence.md) — related

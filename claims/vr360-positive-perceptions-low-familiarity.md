@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Sultan L 2019: no comparison group (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q3 i?` 92.8% of students (157) thought VR can be used in medical education, though 50% were only slightly familiar with VR and 158 (94%) had not tried it in medical education. [→ Sultan L 2019](#sultan-l-2019)

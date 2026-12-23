@@ -48,6 +48,7 @@ The article recommends leveraging low-cost, 3D-printed models as "a cost-effecti
 - [Adopt mastery learning and peer-assisted learning models to maximize ultrasound training effectiveness in resource-limited settings](mastery-peer-assisted-ultrasound-resource-limited.md)
 - [Build simulation models from patient imaging with 3D printing to accommodate anatomical variations at low cost](imaging-based-3d-printing-custom-simulation-models.md)
 - [Multi-source funding model to remove trainee financial barriers to robotic training](deanery-industry-funded-robotic-training-access-strategy.md)
+- [Use patient-derived 3D-printed difficult airway models as a low-cost adjunct to commercial manikins for FBI training, especially for non-novice trainees and settings with limited clinical exposure](3d-printed-models-adjunct-fbi-training-strategy.md)
 
 ## Examples
 -

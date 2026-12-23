@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2018 · checked against its sources 2026-12-13 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Chacko 2018: no comparison group (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q3 i?` Average attendance across the eight FSSP sessions was 79%, which the authors contrast with other prevention programs. [→ Chacko 2018](#chacko-2018)

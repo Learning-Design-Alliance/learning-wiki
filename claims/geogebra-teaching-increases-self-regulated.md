@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2021 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Zetriuslita 2021: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q3 i?` Experimental-class students' self-regulated gain (mean 0.36) was significantly better than control-class gain (mean 0.16), a difference of 0.20. [→ Zetriuslita 2021](#zetriuslita-2021)

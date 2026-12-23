@@ -73,5 +73,5 @@ Subdomain analysis of the Mini-CEX ratings found "significantly higher performan
 - [Most SOM-PBL students report high satisfaction, but about one-third report the method imposed additional cognitive load](som-pbl-satisfaction-and-cognitive-load.md) — related
 - [SOM-PBL improves monitoring technology application and adverse-event management subdomains but not clinical decision-making or aseptic technique](som-pbl-subdomain-mixed-results.md) — related
 - [Control-group higher-order clinical reasoning regressed from Week 4 to Week 8 while the experimental group progressed](control-group-reasoning-regression-week8.md) — related
-- [PBL did not significantly improve critical thinking, logical reasoning, or decision-making skills](pbl-no-significant-gain-critical-thinking-logical-reasoning-decision-making.md) — reports the opposite
+- [Students' self-rated gains in critical thinking, logical reasoning and decision-making did not differ significantly between PBL and traditional instruction](pbl-no-significant-gain-critical-thinking-logical-reasoning-decision-making.md) — reports the opposite
 - [Metacognition in simulation-based education enhances clinical reasoning and decision-making and reduces cognitive biases among health profession learners](metacognition-simulation-enhances-clinical-reasoning.md) — related

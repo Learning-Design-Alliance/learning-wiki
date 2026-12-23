@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q2`–`q3` · `i2` medium
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Kratochvil T 2023: the intervention came bundled with another change (a redesign of the whole ICT course/coursework, rather than gamification alone); groups were assigned but students were analysed as independent · Kratochvil T 2023 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i2` Gamified ICT students opened course materials sooner than non-gamified controls, with a medium effect (d = 0.63). [→ Kratochvil T 2023](#kratochvil-t-2023)

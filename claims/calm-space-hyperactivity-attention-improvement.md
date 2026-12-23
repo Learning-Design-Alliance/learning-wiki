@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q3`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Janz P 2019: groups were assigned but students were analysed as independent · Janz P 2019 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q3 i?` The SDQ hyperactivity/inattention subscale showed a significant Group by Time interaction favoring CalmSpace children. [→ Janz P 2019](#janz-p-2019)
@@ -66,3 +67,4 @@ Simple effects of the significant interaction showed CalmSpace children (M = 1.8
 - [CalmSpace improved cognitive flexibility on the DCCS relative to waitlist control in children in Preparatory to Grade 2](calm-space-dccs-cognitive-flexibility-improvement.md) — related
 - [Teacher-rated SDQ total difficulties improved more for CalmSpace children than for waitlist controls](calm-space-sdq-total-difficulties-improvement.md) — related
 - [The karate intervention produced no significant benefits on total psychosocial difficulties or most SDQ subscales](karate-intervention-no-psychosocial-benefits.md) — related
+- [The intervention reduces hyperactivity/inattention (SDQ) in an exploratory secondary analysis](soroban-intervention-reduces-hyperactivity-inattention-sdq.md) — possibly the same claim (merge candidate)

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Dietrich 2021: no comparison group (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q2 i?` Accesses peaked the day before the exam; 33.5% of students used the activities as a repeated self-assessment strategy; behavior diverged substantially from instructions with large heterogeneity in learning paths. [→ Dietrich 2021](#dietrich-2021)

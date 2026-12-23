@@ -57,3 +57,4 @@ Gender-stratified analysis of the quasi-experiment found "significantly higher n
 - [The RCI shows a gender bias absent from the same course's homework, exam, and ATAR measures](rci-gender-bias-not-in-other-assessment.md) — related
 - [Female and male participants scored similarly on quantum outreach satisfaction measures](gender-similar-scores-quantum-outreach.md) — related
 - [The instructional advantage of AI-assisted assessment held for both female and male students on cognitive load and achievement](aaam-simple-main-effects-gender.md) — related
+- [Descriptive gender-stratified results suggest larger kick-time reductions in the peer-led group for both male and female students, but no formal interaction test was conducted](gender-stratified-improvement-patterns-exploratory.md) — related

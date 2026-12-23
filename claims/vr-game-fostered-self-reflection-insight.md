@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Danique Smeijers 2021: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` In post-training qualitative interviews, several patients reported gaining insight into what triggered their irritation, into others' positive intentions, and into how their mood shaped their evaluations of others. [→ Danique Smeijers 2021](#danique-smeijers-2021)

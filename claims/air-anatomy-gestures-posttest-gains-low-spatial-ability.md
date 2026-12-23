@@ -60,3 +60,4 @@ The review's introduction summarizes, citing Yohannan et al., a randomized contr
 - [Spatial training studies report statistically significant improvements in spatial anatomy performance despite null effects on knowledge test scores](spatial-training-improves-spatial-anatomy-performance.md) — related
 - [The authors conclude spatial ability may not be the only factor predicting dental students' academic performance, and low-spatial-ability students may need supplementary techniques](spatial-ability-not-only-performance-predictor.md) — a broader claim this one bears on
 - [Experimental participants performed the stopcock hand-turning gesture significantly more often during recall, while three other gestures were matched](stopcock-gesture-recall-significant.md) — related
+- [Gesture-based instruction produced a significant posttest advantage in spatial reasoning for EFL learners over traditional instruction.](gesture-based-efl-spatial-reasoning-gains.md) — related

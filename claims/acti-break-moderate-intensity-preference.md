@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Watson 2017: no comparison group (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q2 i?` Teachers preferred moderate-intensity active breaks to vigorous-intensity breaks, which they considered disruptive because students needed to get drinks and take off sweaters. [→ Watson 2017](#watson-2017)

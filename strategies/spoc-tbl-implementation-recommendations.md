@@ -51,7 +51,8 @@ The article's discussion sets out four areas of work needed to popularize the SP
 - [No between-group difference in satisfaction with teachers or in demand for more SPOC&TBL training](../claims/no-satisfaction-difference-teachers-training-demand.md) [~W]
 
 ## Related Strategies
-- 
+
+- [Extend the SPOC+TBL blended model to clinical skills training with OSCE assessment and toward other disciplines](spoc-tbl-extension-osce-other-disciplines-strategy.md)
 
 ## Examples
 -

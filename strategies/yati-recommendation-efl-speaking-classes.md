@@ -50,6 +50,7 @@ The article's closing recommendation is that curriculum designers and teachers a
 
 - [Adopt voice-message WhatsApp groups as a basic platform for out-of-class EFL verbal practice](adopt-voice-message-whatsapp-platform-strategy.md)
 - [Deliver imitation materials (YouTube clips and audio tracks with transcripts) via WhatsApp for out-of-class listening before in-class imitation](yati-whatsapp-imitation-delivery-strategy.md)
+- [Recommend EFL teachers use the YouTube video platform within their instructional strategies for speaking](ytvp-teacher-recommendation-efl-speaking-strategy.md)
 
 ## Examples
 -

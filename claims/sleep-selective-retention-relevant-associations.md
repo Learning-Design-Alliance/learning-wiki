@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · van Dongen Eelco V. 2012: the intervention came bundled with another change (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i?` Post-hoc analysis within the SLEEP group showed better retention of relevant than irrelevant associations from TEST to RETEST. [→ van Dongen Eelco V. 2012](#van-dongen-eelco-v-2012)

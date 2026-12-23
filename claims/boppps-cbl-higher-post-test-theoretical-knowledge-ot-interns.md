@@ -56,3 +56,5 @@ Randomised controlled trial of 60 undergraduate OT interns (30 per group) in a o
 - [Blended BOPPPS teaching is associated with higher total scores than lecture-based learning in Chinese medical undergraduates](blended-boppps-higher-total-scores.md) — a broader claim this one bears on
 - [The BOPPPS advantage in knowledge and skills remained statistically significant after ANCOVA adjustment for baseline scores](ancova-adjusted-boppps-effects.md) — related
 - [Occupational therapy students taught with an AR-based virtual patient app were nearly four times more likely to answer diagnostic questions correctly than students receiving traditional lecture instruction](vpar-intervention-beats-lecture-nerve-diagnosis.md) — related
+- [Simulation-based PBLS training is associated with higher adjusted post-test knowledge than lecture-demonstration among undergraduate nursing students](simulation-pbls-higher-post-test-knowledge-quasi-experimental.md) — related
+- [TIBLEP students achieved significantly higher adjusted post-test achievement than traditionally taught students, F(1, 180) = 133.83, p < .001, partial η2 = .426](tiblep-higher-achievement-ancova.md) — related

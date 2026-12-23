@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Rahmaniar Rahmaniar 2025: no comparison group (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i?` In post-intervention feedback, 93% of VR-group students reported a more immersive and engaging experience, 87% felt more confident understanding hydropower and solar PV concepts, and 80% said the tour helped them visualise abstract concepts better. [→ Rahmaniar Rahmaniar 2025](#rahmaniar-rahmaniar-2025)
@@ -49,3 +50,5 @@ A concise qualitative feedback questionnaire distributed to the experimental gro
 - [The vast majority of nursing students report positive emotional experiences in virtual simulation teaching, including excitement, reduced psychological burden, and boosted confidence](vs-positive-emotional-experiences.md) — related
 - [Qualitative feedback identifies novelty, immersion and helpful spatial visualisation in MR, but distraction, overwhelm and unhelpfulness for nominal learning](qualitative-themes-mr-novelty-distraction.md) — related
 - [Qualitative findings indicate SVVR immersion enhanced engagement, concentration, perceived realism, patient assessment, clinical decision-making, and interdisciplinary collaboration](qualitative-immersion-enhanced-engagement-realism.md) — related
+- [Most MR-group interns rated the MR glasses positively for confidence, accuracy and spatial understanding, reported only as acceptability](mr-acceptability-intern-ratings.md) — related
+- [Participants rated immersive VR training as more engaging and confidence-building than video training](vr-bess-higher-engagement-confidence.md) — related

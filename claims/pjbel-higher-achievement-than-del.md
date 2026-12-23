@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Santyasa 2021: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q3 i?` Student achievement differs significantly between PjBeL and DeL students, with PjBeL higher (posttest M = 43.00 vs 34.30). [→ Santyasa 2021](#santyasa-2021)

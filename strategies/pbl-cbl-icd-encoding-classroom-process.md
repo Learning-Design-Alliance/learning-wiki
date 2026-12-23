@@ -51,6 +51,7 @@ The article's implementable recipe for each PBL-CBL lesson: before class teacher
 - [Pre-class case distribution plus in-class group reporting within a flipped classroom](pre-class-case-distribution-group-reporting-strategy.md)
 - [Run the MF + CBL course as a two-period sequence: teacher-led CBL discussion first, student micro-film presentations with expert comments second](two-period-cbl-then-micro-film-presentation.md)
 - [Upload more concise pre-class materials and provide presentation tutorial guidance when running the WeChat flipped-TBL blended model](wechat-blended-concise-materials-presentation-guidance.md)
+- [Implement BOPPPS-PBL with authentic clinical case problem chains, pre-class materials and quizzes, group problem-solving, and structured summary](boppps-pbl-implementation-strategy.md)
 
 ## Examples
 -

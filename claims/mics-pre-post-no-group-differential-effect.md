@@ -84,3 +84,4 @@ Paired t-tests on RC MICS pre- and post-scores: VNT t = -5.45, p = .000; NT t = 
 - [No differential effect of feedback condition on writing performance: no significant time*group interaction](no-differential-feedback-type-effects-on-writing-performance.md) — related
 - [Significant Time x Intervention Condition interaction for all 10 outcome measures in both conditions](time-condition-interaction-all-ten-outcomes.md) — reports the opposite
 - [Optimized and control conditions showed no significant difference in post-test or two-week-later retention performance](no-performance-difference-optimized-vs-control-tutor.md) — related
+- [Video and Visual-text formats yielded significantly higher post-intervention knowledge scores than text-only instruction](multimedia-formats-higher-post-test-than-text-only.md) — related

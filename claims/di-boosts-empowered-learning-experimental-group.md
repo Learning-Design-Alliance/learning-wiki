@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Differentiated instruction significantly increased overall empowered learning scores from pre-test to post-test in the experimental group
-description: Differentiated instruction significantly increased overall empowered learning scores from pre-test to post-test in the experimental group
+title: "Students' self-reported empowered learning scores rose significantly from pre-test to post-test in the group given differentiated instruction"
+description: "Students' self-reported empowered learning scores rose significantly from pre-test to post-test in the group given differentiated instruction"
 id: di-boosts-empowered-learning-experimental-group
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# Differentiated instruction significantly increased overall empowered learning scores from pre-test to post-test in the experimental group
+# Students' self-reported empowered learning scores rose significantly from pre-test to post-test in the group given differentiated instruction
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In the randomised experiment, the experimental group's mean overall empowered learning scores differed significantly between pre-test and post-test. [→ Titus 2025](#titus-2025)
+`q3 i?` In the randomised experiment, the experimental group's mean overall empowered learning scores differed significantly between pre-test and post-test (self-reported). [→ Titus 2025](#titus-2025)
 `q3 i?` The choice subscale of empowered learning also differed significantly from pre-test to post-test in the experimental group. [→ Titus 2025 (2)](#titus-2025-2)
 
 ## Evidence

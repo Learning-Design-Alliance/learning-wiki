@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Formative self- and peer-assessment interventions improved sixth graders' self-regulation at posttest, and the gains persisted after the transition to secondary education"
-description: "Formative self- and peer-assessment interventions improved sixth graders' self-regulation at posttest, and the gains persisted after the transition to secondary education"
+title: "Sixth graders given formative self- or peer-assessment reported better self-regulation at posttest, and the gains persisted after the transition to secondary education"
+description: "Sixth graders given formative self- or peer-assessment reported better self-regulation at posttest, and the gains persisted after the transition to secondary education"
 id: formative-assessment-self-regulation-gains-persist-transition
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-10
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-12-10
 sources:
   - id: beekman-k-2021
     title: Beekman K 2021
@@ -25,11 +24,11 @@ sources:
     rigour: 2
 ---
 
-# Formative self- and peer-assessment interventions improved sixth graders' self-regulation at posttest, and the gains persisted after the transition to secondary education
+# Sixth graders given formative self- or peer-assessment reported better self-regulation at posttest, and the gains persisted after the transition to secondary education
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q3`
-> **Currency** · newest study 2021 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Sixth graders in the self-assessment and peer-assessment conditions showed significant self-regulation effects at posttest, while participants in the control condition showed no significant effects. [→ Beekman K 2021](#beekman-k-2021)

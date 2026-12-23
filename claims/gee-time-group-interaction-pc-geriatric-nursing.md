@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2024 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Samira Mohajer 2024: the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` GEE analysis showed a significant interaction between time and group effects on overall professional competency and on communication skills, physical examination abilities, clinical judgment, health education, professionalism, and organizational efficacy. [→ Samira Mohajer 2024](#samira-mohajer-2024)
@@ -55,3 +56,4 @@ Quasi-experimental pretest–posttest study with two groups of nursing internshi
 - [Baseline professional competency did not differ significantly between groups; age was the only baseline variable that differed and was adjusted as a covariate](baseline-pc-equivalence-age-covariate.md) — related
 - [A flipped classroom approach produces greater pre-to-post gains than traditional teaching in overall self-evaluated core nursing competencies in an RN-to-BSN adult-health nursing course](flipped-classroom-greater-secc-gains-adult-health-nursing.md) — related
 - [Blended learning improved NCD-related knowledge and competencies of health professionals across reviewed studies](blended-learning-ncd-knowledge-rct.md) — related
+- [VR use was followed by significant pre-to-post gains in six of seven generic competency dimensions (r = 0.35–0.45)](vr-gains-six-of-seven-generic-competencies.md) — related

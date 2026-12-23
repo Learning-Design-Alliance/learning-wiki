@@ -71,3 +71,4 @@ Narrative synthesis of the agency-supportive theme family (118 of 123 included s
 - [A game mechanic's motivational potential depends on how it is implemented and perceived, not only on which mechanic is chosen](mechanic-motivational-potential-context-dependent.md) — related
 - [Students in the R&E AI course reported strong gains in academic agency and preparedness for college-level work (mean = 4.37)](re-ai-course-student-academic-agency-gains.md) — a narrower finding that bears on this claim
 - [Educator self-efficacy at baseline significantly predicted perceived self-regulation program effectiveness and perceived competence to implement the PRSIST program](educator-self-efficacy-predicts-program-perceptions.md) — related
+- [Whether AI literacy training effects differ by baseline self-efficacy remains an open empirical question not tested by this study](baseline-self-efficacy-differential-effects-open-question.md) — related

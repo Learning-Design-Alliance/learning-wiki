@@ -76,3 +76,4 @@ Material experts' judgement with three validators. Scores of 3.16, 3.04 and 3.64
 - [The learning-style database classroom-management application is rated very feasible on technical and content aspects in beta testing.](learning-style-dbms-app-very-feasible.md) — related
 - [Quality ratings placed the Hess' Law multiple-representation multimedia in the good criterion in both small-group and field trials](hess-law-multimedia-quality-good-ratings.md) — a narrower finding that bears on this claim
 - [Expert panels rated the historical VR media very appropriate, with total scores of 90/96, 94/100, and 88/92](vr-history-media-expert-validation-very-appropriate.md) — related
+- [Content, media, and language experts rated the project-based e-book highly valid, with all percentages above the 81% threshold and minor-revision recommendations](expert-validation-project-based-ebok-high.md) — related

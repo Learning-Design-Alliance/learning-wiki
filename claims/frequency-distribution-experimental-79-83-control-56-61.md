@@ -75,3 +75,4 @@ Frequency distribution of final-test scores in the control class, presented as F
 - [Students showed strong mathematical reasoning on AI-related tasks, with 47.83% achieving the highest score on frequency-distribution interpretation and 43.48% scoring full marks on set-theory tasks](ai-path-strengthens-frequency-and-set-reasoning.md) — related
 - [The BOPPPS score advantage concentrated in the 80–89 band, with more control students in the 70–79 band, in a post-hoc reading of the score distribution](boppps-score-range-80-89-gain-pattern.md) — related
 - [ChatGPT usage did not statistically significantly affect overall course final achievement in the novice programming course](chatgpt-no-overall-grade-difference.md) — related
+- [The personalized-learning class scored significantly higher on the post-test mathematics achievement test than the control class (d = 0.76)](posttest-advantage-conflict-personalized.md) — related

@@ -59,3 +59,4 @@ Moderator analyses across 172 effect sizes. Against passive controls the effect 
 - [Moderator analyses show no effects of age, training dose, training type (single vs. dual), or transfer task content on n-back training transfer](no-moderator-effects-nback-training.md) — related
 - [Teachers' mediation skills at the 10th session correlated moderately with children's language improvement, suggesting a dose–response relation](mediation-dose-response-language-gains.md) — related
 - [The effect of AI-assisted surgical training differs significantly by comparator type in an exploratory subgroup test (χ² = 4.51, df = 1, P = 0.03)](comparator-type-subgroup-interaction.md) — related
+- [IBL's between-group contrasts are largest at passive application, active application and synthesis (r = 0.816–0.831) where both groups had near-zero baselines](ibl-largest-effects-application-synthesis.md) — related

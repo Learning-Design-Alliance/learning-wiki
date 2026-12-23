@@ -45,4 +45,4 @@ Correlational analysis of virtual-survey data from 1,150 students in four Peruvi
 ## Related Claims
 - Four Component Practice Systematization Model
 - [Only 16% of surveyed students considered they had developed their research skills](research-skills-largely-undeveloped.md) — related
-- [Applying the four-component systematization model produced significantly higher post-test research skills in a quasi-experiment](systematization-model-improves-research-skills.md) — related
+- [Education students' self-reported research skills were significantly higher at post-test after applying the four-component systematization model](systematization-model-improves-research-skills.md) — related

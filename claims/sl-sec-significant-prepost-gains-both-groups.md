@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Capella-Peris C 2021: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` SECS results rose significantly from pre-test to post-test for Experimental Group I, in a pre-test/post-test study without a comparison group. [→ Capella-Peris C 2021](#capella-peris-c-2021)
@@ -49,4 +50,4 @@ Paired-samples t tests in the quasi-experimental pre-test/post-test design of tw
 - [Qualitative life histories of EGI students showed substantial development of all personal, social, and innovative SEC features, with more than 2,400 interview references to social entrepreneurship](sl-life-histories-substantial-sec-development.md) — related
 - [Control-group improvement was limited to compliance with social norms, so that gain cannot be attributed to service learning](control-group-only-social-norms-improved.md) — related
 - [Service-learning significantly improved the SECS features ability to take risks and ability to learn and evolve](sl-improves-risk-taking-learn-evolve-features.md) — related
-- [In one uncontrolled one-group pre-test/post-test study, pre-service teachers' social entrepreneurship competence overall and in all three feature categories was significantly higher at post-test than at pre-test after a physical education service-learning programme](sl-programme-improves-sec-pst.md) — possibly the same claim (merge candidate)
+- [In one uncontrolled one-group pre-test/post-test study, pre-service teachers' self-reported social entrepreneurship competence, overall and in all three feature categories, was significantly higher after a physical education service-learning programme](sl-programme-improves-sec-pst.md) — possibly the same claim (merge candidate)

@@ -63,7 +63,7 @@ sources:
 # Active Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 118 claims (74 for, 40 mixed, 4 against) · 93 studies (52 causal, 11 quant-synthesis, 9 review, 8 associational, 6 theoretical, 4 design, 3 qualitative), `q1`–`q4` · 19 of 93 report an effect size · 110 claims rest on one study
+> **Evidence** · 119 claims (75 for, 40 mixed, 4 against) · 94 studies (53 causal, 11 quant-synthesis, 9 review, 8 associational, 6 theoretical, 4 design, 3 qualitative), `q1`–`q4` · 19 of 94 report an effect size · 111 claims rest on one study
 
 ## Conditional relationship
 
@@ -199,6 +199,7 @@ Claims read against the model on 2026-10-19 that do not change it. Each says why
 - [Students in prescribed active-learning designs earned significantly more exam points and scored higher on an identical midterm than students in the prior course version](../claims/prescribed-active-learning-higher-exam-scores.md) [+W] — attached 2026-12-14 from Freeman S. et al. (2007), which proposed "Prescribe active participation by grading daily and weekly practice exercises rather than leaving active learning voluntary"; tests this page's relationship.
 - [Active learning produced greater short-term knowledge gains than Passive instruction (Cohen's d = 0.61)](../claims/active-gains-exceed-passive-short-term.md) [+M] — attached 2026-12-17 from Dalman Mark M (2026), which proposed "Align instructional activities with course objectives and give students opportunities to apply, explain, and receive feedback"; tests this page's relationship.
 - [Jigsaw-based education did not significantly increase diabetic foot risk assessment knowledge compared with traditional teaching](../claims/jigsaw-core-knowledge-null.md) [~M] — attached 2026-12-23 from Tok Özen Aslı; Çetin Yasin (2026), which proposed "Prefer active learning processes over passive lectures, using the Jigsaw Technique with attention to group dynamics"; tests this page's relationship.
+- [An eight-stage active-learning intervention is associated with improved total prescription-writing quality among undergraduate medical students, with partial retention at 15 days](../claims/active-learning-improves-prescription-quality-medical-students.md) [+W] — attached 2026-12-23 from Marcus Vinicius Dutra dos Santos et al. (2026), which proposed "Embed prescription-writing training in undergraduate health curricula through structured active-learning interventions rather than isolated exercises".
 
 ## Objective and learner-valued goal
 

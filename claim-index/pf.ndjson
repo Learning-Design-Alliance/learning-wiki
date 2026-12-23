@@ -95,3 +95,4 @@
 {"f": [["feil-2014", "other", "other", "delayed", "+", "randomized", "mixed", "days-weeks", "child", "?", "complex-skill", "pre-k-12", 1, "full text", [["g", 0.79, null, 1]]]], "id": "pfs-reduces-teacher-reported-problem-behavior"}
 {"f": [["feil-2016", "other", "other", "delayed", "+", "randomized", "mixed", "days-weeks", "child", "?", "?", "pre-k-12", 1, "full text", []]], "id": "pfs-responder-analysis-parent-report-clinical-response"}
 {"f": [["feil-2016", "rewards-incentives", "other", "delayed", "+", "randomized", "mixed", "days-weeks", "child", "?", "complex-skill", "pre-k-12", 1, "full text", []]], "id": "pfs-responder-analysis-teacher-report-clinical-response"}
+{"f": [["sullivan-r-2026", "learner-difference", "skill-performance", "immediate", "ns", "correlational", "lab", "single-session", "adult", "?", "complex-skill", "postsecondary", 1, "full text", [["r", 0.2716, null, 1], ["R2", 9.4, null, 1]]]], "id": "pft-not-significant-predictor-pe-performance"}

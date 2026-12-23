@@ -55,3 +55,4 @@ Anonymous post-class survey of all 269 participants, reported in Results §3.3, 
 - [PBL-CBL outperforms LBL on subjective comprehensive competencies including self-learning, interest, efficiency, clinical thinking, teamwork, and communication](pbl-cbl-subjective-competencies-orthopedics.md) — related
 - [No significant difference was found between the teaching methods in improving interns' understanding of cerebrovascular diseases](3d-printing-pbl-no-difference-understanding.md) — reports the opposite
 - [Students rated learning motivation, understanding, interaction, and clinical skills significantly higher in the PBL–CBL group than in the traditional group](pbl-cbl-higher-survey-ratings-than-lecture.md) — related
+- [PBL-CBL-RISE interns outperformed controls across all five comprehensive competency dimensions, with teamwork improvement the most modest](pbl-cbl-rise-five-competency-dimensions.md) — related

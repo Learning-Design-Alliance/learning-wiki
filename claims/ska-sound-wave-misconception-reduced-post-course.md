@@ -51,3 +51,4 @@ Pre-course SKA question answered by 73 students and post-course three-option que
 - [College students commonly misconstrue radio images of the Milky Way as depictions of sound rather than light](radio-image-sound-misconception.md) — related
 - [Conceptual appropriation of astrophysics topics reached the rubric's highest levels by Workshop 4, with more explicit and vocabulary-rich responses than in earlier workshops](conceptual-appropriation-gains-ct-sequence.md) — related
 - [Textbook circle representations of waves do not convey that wave speed is unchanging in a medium](circle-representation-hides-unchanging-wave-speed.md) — related
+- [In Study 1, participants’ agreement with communication misconceptions was lower at post-test than at pre-test in a single-group pre-post study, including agreement that clear communication automatically guarantees understanding.](reduced-communication-misconceptions.md) — related

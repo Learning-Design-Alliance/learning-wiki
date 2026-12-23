@@ -48,6 +48,7 @@ The article recommends that curricula embed repeated, structured instruction and
 
 - [Use direct observation, OSCEs, or chart reviews instead of self-report to assess students' clinical fluid-management competence](direct-observation-osce-chart-review-assessment.md)
 - [Integrate OSCE simulation videos repeatedly into coursework rather than only once before the test](repeat-osce-simulation-video-integration-strategy.md)
+- [Embed repeated formative DOPS assessments with structured feedback and radar-chart visualisation inside each module of a modularised clinical curriculum](mes-dops-integrated-cycle-strategy.md)
 
 ## Examples
 -

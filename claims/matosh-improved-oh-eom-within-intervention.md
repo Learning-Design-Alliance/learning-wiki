@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Sheng Qian Yew and Mohd Firdaus Ismail 2025: the intervention came bundled with another change (conventional occupational health lectures) (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` OH-EOM understanding scores rose significantly from pre-test to post-test among intervention-group students (p < 0.001). [→ Sheng Qian Yew and Mohd Firdaus Ismail 2025](#sheng-qian-yew-and-mohd-firdaus-ismail-2025)

@@ -1,0 +1,9 @@
+---
+type: revisions
+page: ../claims/control-group-modest-socfl-increase.md
+---
+
+# Revision history: [claims/control-group-modest-socfl-increase](../claims/control-group-modest-socfl-increase.md)
+
+### 2026-12-23 · ingest · process:wiki-ingest
+Ingested from oa-w7214644554 (Effects of AI- and VR-supported multicomponent learning intervention configurations on supervisor-rated feedback-literacy behaviors in medical students: a randomized controlled trial) via eval_harness.py + ingest_extractions.py

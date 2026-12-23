@@ -46,6 +46,7 @@ Based on the null between-group pre-literacy result, the authors recommend revis
 ## Related Strategies
 
 - [Teachers can add EF-related tasks, frequent movement changes, and cooperative-competitive group play to preschool sports activities](add-ef-tasks-and-group-play-to-preschool-pa.md)
+- [Integrate explicit executive function stimulation into early phonological-awareness and literacy instruction](integrate-executive-functions-into-early-literacy-instruction.md)
 
 ## Examples
 -

@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Salhab R and Aboushi MM 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` After controlling for pre-test engagement, the AI-assisted microlearning group scored significantly higher on overall post-test engagement than the control group. [→ Salhab R and Aboushi MM 2026](#salhab-r-and-aboushi-mm-2026)

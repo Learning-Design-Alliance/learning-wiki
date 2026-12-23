@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · David Kablitz 2025: no comparison group; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i3` Agency correlated positively with interest (r = 0.29) and negatively with cognitive load (r = −0.35); presence correlated significantly with interest, motivation, self-efficacy, embodiment and self-regulation but not cognitive load. [→ David Kablitz 2025](#david-kablitz-2025)

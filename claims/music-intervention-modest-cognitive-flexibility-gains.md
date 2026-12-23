@@ -50,3 +50,4 @@ Mixed-design ANOVA on the Dimensional Change Card Sort Task in the randomized co
 - [Four weeks of music listening with rhythm-based clapping improves preschool children's inhibitory control relative to a quiet-activity control, with gains maintained at one-month follow-up](music-clapping-improves-preschool-inhibitory-control.md) — related
 - [The music intervention improves preschool children's working memory relative to control, with gains maintained at follow-up](music-clapping-improves-preschool-working-memory.md) — related
 - [Twelve weeks of pom cheerleading training improves preschool children's inhibitory control and working memory but not cognitive flexibility](pom-cheerleading-improves-inhibitory-control-working-memory.md) — related
+- [Joint phonological-awareness and executive-function training improves the executive functions themselves, with persistent one-year effects](combined-training-improves-executive-functions.md) — related

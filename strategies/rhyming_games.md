@@ -65,6 +65,7 @@ Rhyming games work because they direct attention to the rime unit (vowel + final
 - [Phonemic Awareness Drills](phonemic-awareness-drills.md) — the next developmental step after rhyme, moving to individual phonemes
 - [Teach phonics and fluency together through a three-step rhyming poetry sequence](rhyming-poetry-three-step-instruction-sequence.md)
 - [Assess all students and form small groups with similar abilities so phonological awareness instruction can be provided at the appropriate level](assess-and-group-for-phonological-awareness.md)
+- [Implement playful oral-language stimulation sessions three times per week using rhymes, chants, and tongue twisters with trained teachers](oral-language-stimulation-session-strategy.md)
 
 ## Examples
 - **Rhyming bingo** — children cover pictures that rhyme with a called word; combines recognition practice with peer play in small groups

@@ -70,4 +70,6 @@ Same repeated-measures ANOVA for the subsequent interval: the article reports th
 - [LASSI and SDLRS scores significantly decreased between the first and second measurements, and the drop made LASSI subscales better predictors](lassi-scores-decrease-between-measures.md) — related
 - [Medical students' self-directed learning readiness increases significantly one year after admission and then remains stable through the third year](sdlrs-increases-year-one-then-stable.md) — related
 - [After the waitlist control group crossed over to the intervention, only the desire-for-learning and personal-control subscales differed significantly between groups at the 16th week](waitlist-delayed-sdl-ps-gains-week16.md) — related
-- [TFC improved problem-solving skills on the PSI, with the improvement not extending to the Negative Problem Orientation subscale](tfc-improves-problem-solving-skills.md) — related
+- [Students in the TFC group reported better problem-solving on the PSI than controls, except on the Negative Problem Orientation subscale](tfc-improves-problem-solving-skills.md) — related
+- [Integrated model produces greater gains in self-directed learning readiness, with significant group-by-time interaction on SDLRS total scores](flipped-mini-cex-sdlrs-gains.md) — related
+- [Self-rated PSI subdomains changed significantly across four assessment points in one group with no comparison group, with the largest change in problem-solving confidence](psi-subdomain-changes-confidence-control.md) — a narrower finding that bears on this claim

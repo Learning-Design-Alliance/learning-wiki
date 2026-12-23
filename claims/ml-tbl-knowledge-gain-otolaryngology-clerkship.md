@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Sedaghatkar 2023: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` In a quasi-experimental non-equivalent group study, ANCOVA-adjusted knowledge post-test scores differed significantly among the routine, TBL-only and combined ML–TBL groups (F = 3.423, p = 0.040). [→ Sedaghatkar 2023](#sedaghatkar-2023)

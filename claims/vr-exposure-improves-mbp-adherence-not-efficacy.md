@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r3` · `q3` · `i2` medium
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Modrego-Alarcón 2019: the intervention came bundled with another change · Modrego-Alarcón 2019 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q3 i?` The MBP+VR group attended more sessions and retained more completers than MBP and Relaxation (p < .001). [→ Modrego-Alarcón 2019](#modrego-alarcon-2019)

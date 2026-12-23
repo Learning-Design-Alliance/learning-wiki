@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Nix 2016: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q3 i1` Children who had been in Head Start REDI were more likely than children from Head Start as usual to follow the high-stable developmental trajectory of learning engagement (43% vs. 29%, OR = 1.93). [→ Nix 2016](#nix-2016)

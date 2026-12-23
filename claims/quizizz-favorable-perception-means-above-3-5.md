@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Benjamin Panmei and Budi Waluyo 2023: no comparison group (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` Students rated Quizizz favorably for both learner training and autonomy, with all descriptive means larger than 3.5. [→ Benjamin Panmei and Budi Waluyo 2023](#benjamin-panmei-and-budi-waluyo-2023)

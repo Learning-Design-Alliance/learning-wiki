@@ -49,3 +49,4 @@ In the same RCT's knowledge-test results, learning gain (post minus pre) average
 - [Pre-training OSCE and knowledge-test performance did not differ significantly between the VR and lecture groups](vr-lecture-baseline-comparable-mci.md) — related
 - [VR-trained trainees outperform lecture-trained trainees on all three post-training OSCE stations and on total OSCE score in mass casualty management](vr-training-higher-osce-all-stations.md) — related
 - [VR-trained trainees report greater confidence and perceived competence in mass casualty tasks, but not higher ratings of session structure or overall management understanding](vr-training-questionnaire-confidence-mixed.md) — related
+- [VR training increased reflective thinking and decision-making more than traditional training in ECE trainees](vr-training-reflective-thinking-gain.md) — related

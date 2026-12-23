@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2022 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · A Kaps and F Stallmach 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` After completing the exercises, the intervention group reported significantly lower extrinsic cognitive load than the control group (p < 0.05), with no significant differences in intrinsic or germane load. [→ A Kaps and F Stallmach 2022](#a-kaps-and-f-stallmach-2022)

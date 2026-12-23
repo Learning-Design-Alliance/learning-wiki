@@ -81,3 +81,4 @@ Classroom experiment with 126 seventh-graders practicing the same graph and slop
 - [Recent studies have each found a spacing effect in mathematics classrooms, extending an effect established mostly with laboratory verbal materials](spacing-effect-mathematics-classrooms.md) — related
 - [Teachers in an interleaving trial largely endorsed interleaved practice, though most reported that problems are easier within blocks](teachers-endorse-interleaved-practice-feasibility.md) — related
 - [Interleaved practice produces much greater retention than massed practice in problem-solving domains, though benefits do not extend to all disciplines](interleaved-practice-improves-retention-mixed-domains.md) — a broader claim this one bears on
+- [Study limitations: small effect, intact classes, no delayed post-test, no individual level transitions tracked](geogebra-study-limitations.md) — related

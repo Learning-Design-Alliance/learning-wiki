@@ -56,3 +56,4 @@ Phenomenological analysis of debriefing data, performed by a senior surgical att
 - [Simulation-specific themes of fidelity and the simulation instructor's multiple roles emerged only in debrief data](simulation-specific-themes-fidelity-facilitator-roles.md) — related
 - [Facilitated post-scenario debrief was the key agent supporting both clinical and non-clinical skill learning in the simulation programme](debrief-key-behaviour-change-agent.md) — related
 - [Focus group participants described the hybrid training's effectiveness through three themes: educational achievement, dynamic learning experiences, and satisfaction and suggestion](qualitative-three-theme-effectiveness.md) — related
+- [Mothers of participants reported perceived necessity, observed behavioral change at home, and willingness to recommend the instruction, and children affirmed its usefulness](social-validity-earthquake-training-mothers-asd.md) — related

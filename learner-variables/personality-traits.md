@@ -13,7 +13,7 @@ generated:
 # Personality Traits
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 216 claims (140 show a difference, 48 mixed, 28 no difference) · 102 studies (54 associational, 19 review, 13 causal, 10 quant-synthesis, 6 theoretical), `q1`–`q4` · 35 of 102 report an effect size · 216 claims rest on one study
+> **Evidence** · 217 claims (140 show a difference, 48 mixed, 29 no difference) · 103 studies (54 associational, 19 review, 14 causal, 10 quant-synthesis, 6 theoretical), `q1`–`q4` · 36 of 103 report an effect size · 217 claims rest on one study
 
 ## Description
 Personality traits are relatively stable individual differences, most often measured on the Big Five dimensions. For learning, conscientiousness (being organised, persistent and self-controlled) is the trait most consistently associated with achievement, and openness (curiosity, breadth of interests) the second; agreeableness, extraversion and neuroticism show little association. Traits correlate with other variables here, such as [self-regulation](self-regulation.md) and [need for cognition](need-for-cognition.md).
@@ -254,6 +254,7 @@ Personality traits are relatively stable individual differences, most often meas
 - [Self-control and grit are strongly correlated but separable, with domain-specific predictive dissociations](../claims/self-control-grit-predictive-dissociation.md) [~M] — learners who differ on it differ in outcomes
 - [Conscientiousness shows neither a main effect nor moderation of camera-condition effects on stress or performance](../claims/conscientiousness-no-effect-no-moderation.md) [-M] — an instructional effect differs with it
 - [Neuroticism shows a small positive association with perceived stress but does not moderate camera-condition effects](../claims/neuroticism-stress-main-effect-no-moderation.md) [+M] — learners who differ on it differ in outcomes
+- [The intervention effect on self-leadership remains significant after controlling for baseline self-efficacy, trait anxiety, neuroticism, and conscientiousness, with no covariate moderation](../claims/intervention-effect-robust-to-covariates.md) [-M] — an instructional effect differs with it
 
 ## Related Learner Variables
 

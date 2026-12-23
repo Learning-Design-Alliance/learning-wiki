@@ -9,6 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-23
 sources:
   - id: wu-lingyi-2026
     resource: "https://doi.org/10.3389/fpubh.2026.1922688"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The groups differed in instructional structure and feedback source in addition to modality, so the comparison cannot isolate the effect of VR technology itself. [→ Wu Lingyi 2026](#wu-lingyi-2026)
@@ -55,3 +56,4 @@ In the limitations section, the authors state the comparison "compared two compr
 - [Highest learning gains occurred in classes with small-group collaboration, but implementation factors confound modality comparisons](small-group-and-prior-instruction-moderate-lt-gains.md) — a narrower finding that bears on this claim
 - [General modality comparisons confound multiple technological features, making it difficult to isolate what drives social presence](modality-comparisons-confound-social-presence-predictors.md) — possibly the same claim (merge candidate)
 - [The observed effects reflect the combined educational package, not the BOPPPS-CBL model itself, because instructor identity was confounded with group and dosage was unequal](instructor-confounding-unequal-dosage-limit-package-interpretation.md) — a narrower finding that bears on this claim
+- [The authors attribute the observed learning gains to the integrated teaching package and acknowledge the intervention group's structured study and mandatory peer-discussion time as a confounding factor](integrated-package-attribution-and-engagement-time-confound.md) — related

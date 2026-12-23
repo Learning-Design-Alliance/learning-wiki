@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2002 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Rittle-Johnson 2002: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i?` The gain-score ANOVA showed an interaction between condition and knowledge type, F(1, 72) = 4.91, such that the effect of condition was mostly on the procedural knowledge items. [→ Rittle-Johnson 2002](#rittle-johnson-2002)

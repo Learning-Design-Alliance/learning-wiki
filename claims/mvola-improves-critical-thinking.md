@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Mobile video online learning improved nursing staff's critical thinking more than lecture-based teaching (d = 0.38)"
-description: "Mobile video online learning improved nursing staff's critical thinking more than lecture-based teaching (d = 0.38)"
+title: "Nursing staff taught with mobile video online learning reported higher critical thinking than those taught by lecture (d = 0.38)"
+description: "Nursing staff taught with mobile video online learning reported higher critical thinking than those taught by lecture (d = 0.38)"
 id: mvola-improves-critical-thinking
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Mobile video online learning improved nursing staff's critical thinking more than lecture-based teaching (d = 0.38)
+# Nursing staff taught with mobile video online learning reported higher critical thinking than those taught by lecture (d = 0.38)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i1` small
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i1` Nursing staff taught with the MVOLA scored significantly higher on critical thinking than the control group (d = 0.38). [→ Hsiu-Ju Jen 2022](#hsiu-ju-jen-2022)
+`q2 i1` Nursing staff taught with the MVOLA scored significantly higher on critical thinking than the control group (d = 0.38) (self-reported). [→ Hsiu-Ju Jen 2022](#hsiu-ju-jen-2022)
 
 ## Evidence
 

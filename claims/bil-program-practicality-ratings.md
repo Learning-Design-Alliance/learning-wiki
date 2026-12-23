@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Dewi 2021 (2): no comparison group (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` Observation of lecturer performance across the BIL learning steps reached 91.89% practicality, in the excellent category. [→ Dewi 2021](#dewi-2021)

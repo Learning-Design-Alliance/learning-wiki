@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Huda S. Alazmi · Ghader M. Alemtairy 2024: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i?` Pre-test t-test scores (t = -0.379, p = 0.47) showed no significant difference between groups before the study began. [→ Huda S. Alazmi · Ghader M. Alemtairy 2024](#huda-s-alazmi-ghader-m-alemtairy-2024)
@@ -51,3 +52,4 @@ Independent-samples t-test on the 25-point pre-test (15 multiple-choice, 10 true
 - [Before the intervention the three groups did not differ significantly in prior pronunciation knowledge](pretest-no-significant-group-differences.md) — related
 - [A one-way ANOVA found no significant difference in writing proficiency among the five pre-test groups](pretest-anova-five-groups-no-difference.md) — related
 - [Control group students began the study with significantly higher pre-test scores than intervention group students (28.4 vs 23.6, p = 0.004)](control-group-higher-pretest-scores.md) — related
+- [Experimental and control groups were equivalent in prior knowledge before the VR intervention](vr-groups-equivalent-prior-knowledge.md) — related

@@ -1,0 +1,49 @@
+---
+type: claim
+title: VR-supported Tang poetry instruction produced significantly higher perceived classroom interaction, but the effect was modest (partial η² = 0.03)
+description: VR-supported Tang poetry instruction produced significantly higher perceived classroom interaction, but the effect was modest (partial η² = 0.03)
+id: vr-tang-poetry-interaction-gain
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-23
+evidence_strength: moderate
+newest_evidence: 2026
+sources:
+  - id: lin-cheng-2026
+    resource: "https://doi.org/10.1007/s44217-026-02229-8"
+    title: "Lin Cheng, Jazihan Mahat, Mohd Hazwan Mohd Puad, Riyan Hidayat. (2026). Immersive virtual reality supports Tang poetry learning among primary school students. Discover Education. https://doi.org/10.1007/s44217-026-02229-8"
+    author: Lin Cheng, Jazihan Mahat, Mohd Hazwan Mohd Puad, Riyan Hidayat
+    q: 2
+    i: 1
+    kind: causal
+    rigour: 2
+---
+
+# VR-supported Tang poetry instruction produced significantly higher perceived classroom interaction, but the effect was modest (partial η² = 0.03)
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r2` · `q2` · `i1` small
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i1` A significant between-group difference on classroom interaction favoured the VR group, with only a modest effect size. [→ Lin Cheng 2026](#lin-cheng-2026)
+
+## Evidence
+
+### Lin Cheng 2026
+
+Lin Cheng, Jazihan Mahat, Mohd Hazwan Mohd Puad, Riyan Hidayat. (2026). Immersive virtual reality supports Tang poetry learning among primary school students. Discover Education. https://doi.org/10.1007/s44217-026-02229-8
+
+`q2 · i1` · `causal · r2`
+
+ANCOVA on a 13-item scale of students' perceived instructional interaction with the teacher in the six-week quasi-experiment. The article reports "F (1, 163) = 4.79, p = .03, partial η² = 0.03", a modest advantage.
+
+> "Classroom interaction: A significant between-group difference was observed (F (1, 163) = 4.79, p = .03, partial η² = 0.03), and VR-based learning has a modest advantage."
+
+## Discussion
+
+
+## Related Claims
+- [VR-supported Tang poetry instruction produced significantly higher sixth-grade achievement than traditional instruction, with a small effect (partial η² = 0.04)](vr-tang-poetry-achievement-gain.md) — related
+- [VR-supported Tang poetry instruction produced significantly higher student engagement than traditional instruction, with a large effect (partial η² = 0.19)](vr-tang-poetry-engagement-gain.md) — related

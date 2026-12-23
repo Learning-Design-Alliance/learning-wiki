@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2023 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Figols Pedrosa M 2023: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` Primary healthcare professionals trained with VR scored significantly higher on the end-of-course BLS knowledge test than those trained with role-playing (84.0% vs 76.4% correct, p = 0.036). [→ Figols Pedrosa M 2023](#figols-pedrosa-m-2023)

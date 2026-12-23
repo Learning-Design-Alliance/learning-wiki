@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Hui Lin 2021: no comparison group (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i?` 39 of 98 surveyed students reported that self-study before class increased their learning burden, and 52 cited not enough time as the reason for being unable to complete the assignment. [→ Hui Lin 2021](#hui-lin-2021)

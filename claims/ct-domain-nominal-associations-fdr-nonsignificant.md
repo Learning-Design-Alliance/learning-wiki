@@ -69,3 +69,4 @@ Benjamini–Hochberg false-discovery-rate sensitivity analysis across the 55 exp
 - [CCTDI subscale improvements favour non-traditional methods on six of seven dispositions, with maturity not reaching significance](cctdi-subscales-favour-non-traditional-methods.md) — related
 - [HOTS-oriented teaching improves disposition towards critical thinking subscales including truth-seeking, open-mindedness, self-confidence, and maturity](hots-teaching-improves-ct-dispositions.md) — related
 - [Critical thinking disposition and self-directed learning ability are not independently associated with theory examination scores in nursing interns after covariate adjustment](ct-sdl-not-associated-theory-exam-nursing-interns.md) — related
+- [LLM-assisted gains were nominally significant across all four AHTQS question domains](llm-assistance-gains-all-four-domains.md) — related

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Martínez 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Students in both the high-intensity coached group and the low-intensity uncoached group improved significantly from pre-test to post-test on all studied variables, with large effect sizes reported. [→ Martínez 2022](#martinez-2022)

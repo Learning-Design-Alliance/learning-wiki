@@ -60,6 +60,8 @@ Based on the demonstrated consistency gap, the authors recommend that AI systems
 - [Design hybrid learning models that integrate LLMs with critical reflection, and establish secondary validation mechanisms for AI-driven clinical decisions](hybrid-llm-learning-secondary-validation-strategy.md)
 - [Provide expert-written image hints and human oversight when using multimodal LLMs for image-based medical learning or decision support](expert-image-hints-with-human-oversight-strategy.md)
 - [Apply human quality-check supervision before deploying LLM-generated hint content in tutoring systems](human-quality-checks-for-llm-hints.md)
+- [Use multimodal AI-supported simulation as a supplement to educator-guided empathic communication training, with educator oversight of feedback interpretation](ai-simulation-supplement-to-educator-training.md)
+- [Practical recommendations for integrating Gen-AI into primary science reading](gen-ai-science-reading-integration-recommendations.md)
 
 ## Examples
 -

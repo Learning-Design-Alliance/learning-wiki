@@ -54,3 +54,4 @@ Randomized controlled trial, progressing-in-school outcome conditional on remain
 - [Twelve Together has potentially positive effects on staying in school, based on a lower (non-significant) dropout rate than control](twelve-together-potentially-positive-staying-in-school.md) — related
 - [Ninth-grade on-track status predicts graduation more strongly than prior achievement, with a 55 percentage point gap after controls](ontrack-predicts-graduation-beyond-prior-achievement.md) — a broader claim this one bears on
 - [EWS-style programs (Check & Connect, ALAS) showed positive effects on staying in school in U.S. WWC reviews](check-connect-alas-positive-staying-in-school.md) — related
+- [The intervention is associated with lower chronic absenteeism but not with a statistically significant retention difference](synergistic-intervention-absenteeism-retention-vocational.md) — related

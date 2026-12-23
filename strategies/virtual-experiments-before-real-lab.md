@@ -47,6 +47,7 @@ In the electrical engineering technology module, students build a circuit at a c
 - [Scale up simple school-based experiments to realistic monument dimensions, turning the outdoor classroom into a mathematics laboratory](scale-up-experiments-monument-mathematics-laboratory.md)
 - [Alternate pen-and-paper predictions with IBM Q runs so students test their own circuit calculations](predict-then-test-pen-paper-ibm-q.md)
 - [Assign a pre-experiment spreadsheet calculation comparing instrument readouts under ideal versus real internal impedance.](pre-experiment-ideal-vs-real-instrument-assignment.md)
+- [Use simulation combined with varied evidence-based activities as a pragmatic solution to laboratory infrastructure limitations in vocational schools](simulation-package-strategy-lab-infrastructure-gaps.md)
 
 ## Examples
 -

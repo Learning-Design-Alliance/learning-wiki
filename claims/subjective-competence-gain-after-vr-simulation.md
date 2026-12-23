@@ -53,3 +53,4 @@ Pre/post survey in the most recent course run (cohort 6), analysed with a paired
 - [Competency scores rose significantly from 86.14% to 98.16% after SMART VHV Plus Model training, in one uncontrolled pre-post study (Cohen's d = 1.96)](smart-vhv-plus-model-significant-competency-gain.md) — a broader claim this one bears on
 - [VR BLS training produced a significantly greater subjective learning gain than classic training in 6 out of 11 comparative self-assessment items](vr-bls-higher-csa-learning-gain.md) — related
 - [Both teaching formats produce highly significant self-rated gains in knowledge and skills from pre to post course](significant-within-group-gains-both-formats.md) — related
+- [Participants' confidence increased after VR training with a large paired effect size (Cohen's d = −1.220)](vr-training-confidence-large-effect.md) — related

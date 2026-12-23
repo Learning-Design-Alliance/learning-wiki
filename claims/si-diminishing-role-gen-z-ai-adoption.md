@@ -56,3 +56,4 @@ SEM analysis of the extended UTAUT model reports a "diminishing role of Social I
 - [Social influence positively predicts perceived trust in generative AI](social-influence-predicts-perceived-trust.md) — related
 - [Trust in DeepSeek moderates the relationship between social influence and intention to use, amplifying it at higher trust](trust-moderates-social-influence-intention.md) — related
 - [Construct means ranked PE highest and HM lowest, with a full range of only 0.28 scale points](construct-ranking-pe-highest-hm-lowest.md) — related
+- [Social influence and perceived privacy showed comparatively less influence on metaverse adoption attitudes](social-influence-privacy-less-influence-on-adoption.md) — related

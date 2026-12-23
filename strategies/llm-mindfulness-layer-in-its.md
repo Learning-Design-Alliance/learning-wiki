@@ -50,6 +50,7 @@ The article recommends embedding mindfulness into structured ITSs through LLM-dr
 - [Incorporate Mindfulness Techniques](incorporate_mindfulness_techniques.md)
 - [Mindfulness Techniques](mindfulness_techniques.md)
 - [Embed whole-class computerized SEL activities as a universal, cost-effective supplement to PSHE provision](whole-class-computerized-sel-universal-provision.md)
+- [Integrate self-compassion-based strategies (guided reflection, mindfulness exercises, emotional regulation techniques) into mental preparation programs for young athletes](integrate-self-compassion-youth-mental-preparation-strategy.md)
 
 ## Examples
 -

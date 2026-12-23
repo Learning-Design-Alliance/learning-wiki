@@ -66,3 +66,4 @@ Descriptive comparison of final-test means from the results section, with 31 res
 - [The experimental and existing classes had similar pretest means, but the experimental-class posttest mean was higher (81 vs 72.55)](cel-badis-posttest-mean-advantage-similar-pretests.md) — related
 - [ChatGPT-assisted instruction produced significantly higher overall post-test academic writing scores than conventional writing instruction](chatgpt-outperformed-conventional-writing-instruction-posttest.md) — related
 - [ChatGPT-integrated reading instruction was associated with larger reading comprehension gains than traditional instruction in B1 EFL classes](chatgpt-integrated-reading-larger-comprehension-gains.md) — related
+- [The personalized-learning class scored significantly higher on the post-test mathematics achievement test than the control class (d = 0.76)](posttest-advantage-conflict-personalized.md) — related

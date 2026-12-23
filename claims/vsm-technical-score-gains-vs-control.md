@@ -1,0 +1,50 @@
+---
+type: claim
+title: Combined VSM and music, and VSM alone, produced larger technical-score gains than control at formative and summative assessments
+description: Combined VSM and music, and VSM alone, produced larger technical-score gains than control at formative and summative assessments
+id: vsm-technical-score-gains-vs-control
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-23
+evidence_strength: mixed
+newest_evidence: 2026
+sources:
+  - id: manar-boujabli-2026
+    resource: "https://doi.org/10.1038/s41598-026-75738-z"
+    title: "Manar Boujabli, Nidhal Jebabli, Safaa M. Elkholi, Marouen Souaifi, Hamdi Chtourou & Wissem Dhahbi (2026). Combined effects of video self-modeling and preferred music on motor skill acquisition and psychological engagement in adolescent shot-put learning. Scientific Reports. https://doi.org/10.1038/s41598-026-75738-z"
+    author: "Manar Boujabli, Nidhal Jebabli, Safaa M. Elkholi, Marouen Souaifi, Hamdi Chtourou & Wissem Dhahbi"
+    q: 2
+    i: 3
+    kind: causal
+    rigour: 2
+---
+
+# Combined VSM and music, and VSM alone, produced larger technical-score gains than control at formative and summative assessments
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i3` ST–PT delta contrasts showed significant technical-score increases for the combined group (d = 1.32) and VSM group (d = 0.84) versus control. [→ Manar Boujabli 2026](#manar-boujabli-2026)
+
+## Evidence
+
+### Manar Boujabli 2026
+
+Manar Boujabli, Nidhal Jebabli, Safaa M. Elkholi, Marouen Souaifi, Hamdi Chtourou & Wissem Dhahbi (2026). Combined effects of video self-modeling and preferred music on motor skill acquisition and psychological engagement in adolescent shot-put learning. Scientific Reports. https://doi.org/10.1038/s41598-026-75738-z
+
+`q2 · i3` · `causal · r2`
+
+Post hoc between-group contrasts of summative-minus-predictive delta scores in the four-condition pilot. Technical score showed "a significant increase in technical score for the CVSMPM group" with d = 1.32 and d = 0.84 for the VSM group versus control.
+
+> "Intergroup comparisons of the ST–PT delta scores (Δ) showed a significant increase in technical score for the CVSMPM group (p < 0.001, d = 1.32 medium, mean difference 95% CI = [0.78 to 2.24]) and VSM group (p = 0.01, d = 0.84 medium, mean difference 95% CI = [0.24 to 1.73]) compared with the control condition."
+
+## Discussion
+
+
+## Related Claims
+- [All four groups improved physical and technical performance over the nine-week program, with control gains indicating substantial practice/familiarization effects](control-group-practice-familiarization-gains.md) — related
+- [Post hoc subgroup correlations were significant for technical–distance change in the combined group and affect–technical change in the music group, with no whole-cohort correlation](subgroup-change-correlations-hypothesis-generating.md) — related
+- [Combined VSM and preferred music during warm-up is associated with medium-to-large descriptive effect-size advantages over control in shot-put distance across a nine-week learning program](vsm-preferred-music-combined-shot-put-distance.md) — related

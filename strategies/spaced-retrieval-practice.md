@@ -120,6 +120,7 @@ Retrieval attempts strengthen memory more than restudying, and spacing those att
 - [After a learner errs on a drill item, schedule the next test at a lag long enough to produce many errors](long-lag-rescheduling-after-errors-in-drill-systems.md)
 - [Semi-automatic workflow for generating contextual flashcards with AI and scheduling them in Anki](semi-automatic-ai-flashcard-generation-workflow.md)
 - [Combine structured Active learning with spaced reinforcement to support longer-term retention](active-learning-spaced-reinforcement-strategy.md)
+- [Integrate jigsaw learning for introducing conceptually difficult topics with student-generated flashcards for later revision and self-directed retrieval practice](jigsaw-introduction-flashcard-revision-integration-strategy.md)
 
 ## Examples
 - **[Anki](https://apps.ankiweb.net)** — open-source spaced-repetition flashcard software using the SM-2 expanding-interval algorithm; widely used in medical education.

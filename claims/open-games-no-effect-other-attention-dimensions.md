@@ -43,7 +43,7 @@ Posttest comparisons in the same quasi-experiment found no significant group eff
 
 
 ## Related Claims
-- [Open physical games improve children's social emotional skills more than closed physical games, except others' management](open-games-improve-social-emotional-skills.md) — related
+- [Children who played open physical games had higher self-reported social emotional skills than children who played closed physical games, except for others' management](open-games-improve-social-emotional-skills.md) — related
 - [Cognitive training did not produce measurable working memory gains beyond the control condition for either digit span or picture span](cognitive-training-no-working-memory-gains-gifted.md) — related
 - [FMS, attention, and social emotional skills show selective positive partial correlations after the intervention](fms-attention-social-emotional-correlations.md) — related
 - [Explanation prompts direct attention to targeted information and can reduce attention to other important information](explanation-prompts-redirect-attention-with-hidden-costs.md) — related

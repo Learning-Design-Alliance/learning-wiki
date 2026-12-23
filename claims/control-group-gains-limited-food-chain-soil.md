@@ -47,3 +47,4 @@ Wilcoxon signed-rank tests of initial versus final measurements in the control g
 ## Related Claims
 - [Students showed low readiness on ecosystem, biodiversity, and environmental topics, with weakest knowledge of soil formation and food-chain consequences](low-readiness-rt-need-assessment.md) — related
 - [Some achievement-test items on ecosystem elements, biodiversity, and pollution causes were answered correctly by low percentages of experimental students](low-percentage-at-items-remaining-gaps.md) — related
+- [The intervention increased elementary students' content knowledge about soil](cs-intervention-increases-soil-content-knowledge.md) — related

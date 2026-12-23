@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
+> **Design limits** · Abeer Alabbas and Khalid Alomar 2025: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q1 i?` PCA on the standardized metrics produced weights of 0.696 for effectiveness, 0.267 for CUQ, 0.073 for UES-SF, and −0.036 for efficiency. [→ Abeer Alabbas and Khalid Alomar 2025](#abeer-alabbas-and-khalid-alomar-2025)

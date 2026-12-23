@@ -43,7 +43,7 @@ Based on the improvement of clinical competency in the intervention group, the a
 - [Mini-CEX evaluation produced significantly higher post-intervention clinical competency scores than portfolio evaluation in nursing students](../claims/mini-cex-higher-clinical-competency-than-portfolio.md) [+W]
 - [Clinical competency improved with a greater slope under Mini-CEX evaluation than under portfolio evaluation](../claims/mini-cex-steeper-competency-slope-than-portfolio.md) [+W]
 - [Portfolio evaluation did not affect the clinical competency of nursing students in this study, unlike in prior studies against conventional evaluation](../claims/portfolio-no-effect-this-study.md) [+W]
-- [Clinical competency scores increased significantly within both the Mini-CEX and portfolio groups over the course](../claims/within-group-competency-increase-both-groups.md) [+W]
+- [Self-reported clinical competency scores increased significantly within both the Mini-CEX and portfolio groups over the course](../claims/within-group-competency-increase-both-groups.md) [+W]
 - [SBAR combined with mini-CEX improves mini-CEX-rated comprehensive clinical ability across all seven core competencies](../claims/sbar-minicex-comprehensive-ability-minicex.md) [+W]
 
 ## Related Patterns

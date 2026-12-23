@@ -53,3 +53,5 @@ One-way ANCOVA on posttest behavioral engagement with pretest covariate in the q
 - [No significant medium, context, or medium-by-context effects on written response length as a measure of behavioral engagement](no-medium-context-effect-response-length.md) — related
 - [AI assistance significantly affected EFL learners' writing motivation, self-efficacy, engagement, and collaborative writing tendency](chatgpt-affects-motivation-self-efficacy-engagement.md) — a broader claim this one bears on
 - [AI-application use produces significant gains on each engagement dimension, with cognitive engagement showing the strongest effect](ai-apps-engagement-dimensions-ancova.md) — a broader claim this one bears on
+- [After controlling for pretest performance, students receiving AI-supported iterative feedback earned higher design quality scores than students in teacher-led critique](aiff-higher-design-quality-than-teacher-led-critique.md) — related
+- [Structured AI feedback was associated with higher cognitive and behavioral engagement but not emotional engagement](structured-ai-feedback-engagement-cognitive-behavioral.md) — related

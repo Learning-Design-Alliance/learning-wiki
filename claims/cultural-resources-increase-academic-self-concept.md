@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Nja CO 2022 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Post-test academic self-concept (M = 66.37) was greater than pre-test academic self-concept (M = 23.37) for students taught with cultural resources. [→ Nja CO 2022](#nja-co-2022)

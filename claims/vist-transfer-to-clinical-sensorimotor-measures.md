@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Reneker Jennifer C. 2020: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q3 i?` The experimental group improved significantly on CCFT3 (p < 0.0001), DNFT endurance (p = 0.009), all cervical isometric strength measurements, all Sway balance stances and overall balance (p-values between <0.0001 and 0.005), and inspection time (p = 0.008), but not on simple reaction time or impulse control. [→ Reneker Jennifer C. 2020](#reneker-jennifer-c-2020)

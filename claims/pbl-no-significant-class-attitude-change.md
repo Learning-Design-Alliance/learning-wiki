@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Amangul Sagatbek 2024: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` The overall CLASS gain from pre-test to post-test was not statistically significant, indicating no detectable change in attitudes and beliefs toward physics. [→ Amangul Sagatbek 2024](#amangul-sagatbek-2024)

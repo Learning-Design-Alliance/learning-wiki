@@ -41,6 +41,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Bauer and Koedinger 2008: groups were assigned but students were analysed as independent · Bauer and Koedinger 2008 (3): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q3 i?` Presence of an idea in notes was a significant positive factor for learning and interacted with condition, significant only for the two novel tools. [→ Bauer and Koedinger 2008](#bauer-and-koedinger-2008)

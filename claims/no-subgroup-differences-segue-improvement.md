@@ -51,3 +51,5 @@ Exploratory subgroup analyses in the same pilot cohort, with subgroup sizes of 9
 - [Exploratory subgroup and correlation analyses show mostly no significant differences in benefit or experience scores by child and family characteristics](aac-perceptions-null-subgroup-associations.md) — related
 - [Accuracy, confidence, and overconfidence do not differ significantly between basic knowledge and clinical questions](no-question-type-differences-llm-endodontic-performance.md) — related
 - [Intervention efficacy did not differ by child sex or age, while camp residence showed mixed subgroup patterns](wlr-subgroup-sex-age-null-camp-mixed.md) — related
+- [Exploratory subgroup analyses show no evidence of differential learning effects across age, gender, or professional background](foamed-subgroups-no-differential-effects.md) — related
+- [No significant differences between anesthesiology and emergency medicine residents on any outcome measure, suggesting generalizability across specialties](no-specialty-differences-retention-outcomes.md) — related

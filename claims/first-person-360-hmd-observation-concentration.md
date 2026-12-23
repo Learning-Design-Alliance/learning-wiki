@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q1`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Hallberg Susanne 2020: no comparison group · Hallberg Susanne 2020 (2): no comparison group; the intervention came bundled with another change (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q1 i?` Interviewees reported that the 1st-person perspective made working posture and tool handling more concrete and easier to imitate. [→ Hallberg Susanne 2020](#hallberg-susanne-2020)

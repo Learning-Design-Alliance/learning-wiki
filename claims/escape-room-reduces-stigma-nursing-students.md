@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3` · `i3` large
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Rodríguez-Ferrer 2022: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i3` Post-test stigmatizing attitudes (AQ14) were significantly lower in the escape-room group than the control group, with large effect sizes on all factors. [→ Rodríguez-Ferrer 2022](#rodriguez-ferrer-2022)

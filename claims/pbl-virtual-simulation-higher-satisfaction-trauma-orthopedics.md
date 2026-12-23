@@ -113,3 +113,8 @@ Same assessor-blinded RCT of 50 clinical medical students. Teaching effectivenes
 - [CBL combined with scenario simulation showed favourable short-term acceptability among intervention-group interns](cbl-ss-favourable-short-term-acceptability.md) — related
 - [PBL combined with skeletal simulation training yields higher comprehensive teaching assessment scores than conventional PBL among orthopedic interns](pbl-skeletal-simulation-higher-teaching-assessment.md) — related
 - [AI-based learning produced higher assessment scores than traditional-resource-based learning among undergraduate medical students](ai-based-learning-higher-scores-than-traditional-resources.md) — related
+- [A larger share of blended-arm students scored 4 or higher and achieved full marks (88.7% vs. 61.9%; exploratory chi-square 18.71, p < 0.001)](high-mcq-score-proportions-blended-arm.md) — related
+- [Course satisfaction was high in both groups with no significant between-group differences, and 71.67% of students said blended teaching most helped knowledge integration and clinical transformation](high-satisfaction-knowledge-integration.md) — reports the opposite
+- [Intervention-group students rated the blended model significantly higher than the traditional model on paired 10-point retrospective ratings (p < 0.001)](paired-ratings-blended-over-traditional.md) — related
+- [Post-simulation satisfaction and simulation design agreement ratings concentrated toward higher agreement categories](post-simulation-satisfaction-design-ratings-high-agreement.md) — related
+- [VR-based instruction produced significantly higher procedural skill scores than lecture-based instruction in powder bed fusion learning among undergraduates](vr-procedural-skills-pbf-quasi-experiment.md) — related

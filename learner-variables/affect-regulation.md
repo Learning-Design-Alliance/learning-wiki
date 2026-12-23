@@ -13,7 +13,7 @@ generated:
 # Affect Regulation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 430 claims (294 show a difference, 86 mixed, 50 no difference) · 288 studies (107 associational, 87 causal, 36 review, 21 qualitative, 17 quant-synthesis, 10 design, 10 theoretical), `q1`–`q4` · 70 of 288 report an effect size · 417 claims rest on one study
+> **Evidence** · 435 claims (297 show a difference, 88 mixed, 50 no difference) · 293 studies (107 associational, 92 causal, 36 review, 21 qualitative, 17 quant-synthesis, 10 design, 10 theoretical), `q1`–`q4` · 72 of 293 report an effect size · 422 claims rest on one study
 
 ## Description
 What a learner does with frustration, anxiety and failure while the work is still in front of them. It decides whether a hard check needs a recoverable framing and how failure is surfaced. Anxiety is not only unpleasant — it consumes the same working memory the task needs, so it degrades performance through a mechanism entirely separate from motivation [-M]. Naming an emotion measurably reduces its grip, which is why the strategies here look unexpectedly linguistic.
@@ -488,6 +488,11 @@ What a learner does with frustration, anxiety and failure while the work is stil
 - [Interactive multimedia legal publicity improves positive coping strategies more than traditional legal publicity](../claims/multimedia-legal-publicity-improves-positive-coping.md) [+M] — measured as an outcome of the instruction studied
 - [Interactive multimedia legal publicity reduces negative coping strategies more than traditional legal publicity](../claims/multimedia-legal-publicity-reduces-negative-coping.md) [+M] — measured as an outcome of the instruction studied
 - [Positive coping strategies completely mediate the intervention's effect on anxiety reduction](../claims/positive-coping-completely-mediates-anxiety-reduction.md) [+M] — measured as an outcome of the instruction studied
+- [Effects were larger for cognitive and state anxiety than for somatic anxiety, and state-anxiety effects (η2p = 0.108) were smaller than trait-anxiety effects (η2p = 0.215) in this program](../claims/pst-cognitive-versus-somatic-state-versus-trait-anxiety-pattern.md) [~M] — measured as an outcome of the instruction studied
+- [The combined intervention improves teacher-rated emotional regulation in young primary school children](../claims/soroban-motor-games-intervention-improves-emotional-regulation.md) [+M] — measured as an outcome of the instruction studied
+- [Training in Wolters' motivational regulation strategies significantly reduces posttest test anxiety among undergraduate students after adjustment for pretest scores](../claims/motivational-regulation-training-reduces-test-anxiety.md) [+M] — measured as an outcome of the instruction studied
+- [VR-based instruction lowered NASA-TLX frustration relative to traditional lecture](../claims/vr-lower-frustration-nasa-tlx.md) [+W] — measured as an outcome of the instruction studied
+- [Within-group changes differed between groups: the Kahoot group reduced test anxiety, state anxiety, trait anxiety, and total CSI scores, while the paper-based group reduced only test anxiety](../claims/kahoot-within-group-changes-versus-paper.md) [~M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 

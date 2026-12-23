@@ -45,7 +45,7 @@ Randomized two-group comparison of change in parent pointing from pre- to post-t
 
 
 ## Related Claims
-- [Growth in sensorimotor response to observed pointing mediates the link between gesture exposure and infant receptive vocabulary growth](mu-erd-growth-mediates-gesture-exposure-vocabulary-link.md) — related
+- [Growth in sensorimotor response to observed pointing mediates the link between gesture exposure and growth in infants' parent-reported receptive vocabulary](mu-erd-growth-mediates-gesture-exposure-vocabulary-link.md) — related
 - [Random assignment to the pointing training did not produce a significant direct group difference in infant receptive vocabulary growth](no-direct-group-difference-infant-vocabulary-change.md) — related
 - [Increases in parent pointing are associated with greater infant mu desynchronization while observing pointing, specifically over the right hemisphere and specifically for pointing](parent-pointing-increase-raises-right-hemisphere-mu-erd.md) — related
 - [The training increased parent word tokens but not word types, and parent pointing rather than parent speech predicted infant mu change](training-increased-parent-word-tokens-not-word-types.md) — related

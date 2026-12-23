@@ -50,3 +50,4 @@ SUS usability assessment with 30 participants using a 10-item questionnaire (six
 - [The VR system received a mean System Usability Scale score of 76.68, indicating good usability](vr-als-system-sus-76-good-usability.md) — related
 - [Caregiver-proxy usability (SUS, USE) did not differ between the VR and active control conditions](vr-usability-comparable-to-video-mobile-game.md) — related
 - [vIS receives a higher average SUS usability score (76) than 2D video (72) and text manual (62)](vis-sus-score-76-higher-than-comparisons.md) — related
+- [System Usability Scale ratings did not differ meaningfully between the 360° video and 2D conditions (p = 0.25), and both exceeded the SUS = 68 benchmark](sus-usability-comparable-360-vs-2d.md) — related

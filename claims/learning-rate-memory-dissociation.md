@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Rouhani 2018: no comparison group · Rouhani 2018 (2): no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` Learning rate on a trial did not predict recognition memory for that trial's scene, controlling for absolute prediction error. [→ Rouhani 2018](#rouhani-2018)

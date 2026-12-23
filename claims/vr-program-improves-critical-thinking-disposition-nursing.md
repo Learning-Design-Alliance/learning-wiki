@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Mona Ahmed Mohamed Gabr 2025: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` Mean critical thinking disposition scores improved significantly across all evaluations (p < 0.001), with an effect size of η²p ≥ 0.14. [→ Mona Ahmed Mohamed Gabr 2025](#mona-ahmed-mohamed-gabr-2025)

@@ -83,7 +83,7 @@ Functional specificity check substituting central mu during observe-grasp trials
 
 
 ## Related Claims
-- [Growth in sensorimotor response to observed pointing mediates the link between gesture exposure and infant receptive vocabulary growth](mu-erd-growth-mediates-gesture-exposure-vocabulary-link.md) — related
+- [Growth in sensorimotor response to observed pointing mediates the link between gesture exposure and growth in infants' parent-reported receptive vocabulary](mu-erd-growth-mediates-gesture-exposure-vocabulary-link.md) — related
 - [At baseline, mu activity during observation of pointing showed no significant suppression and no association with infant pointing experience](no-baseline-mu-suppression-or-experience-effect-in-pointing.md) — related
 - [Random assignment to the pointing training did not produce a significant direct group difference in infant receptive vocabulary growth](no-direct-group-difference-infant-vocabulary-change.md) — related
 - [A one-month parent-directed pointing training produces a significantly greater increase in parents' pointing variety than control condition](parent-pointing-training-increases-parent-point-types.md) — related

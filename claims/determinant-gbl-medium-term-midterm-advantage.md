@@ -41,6 +41,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1`–`r2` · `q2` · `i1` small
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Szilvia Szilágyi 2025: the intervention came bundled with another change · Szilvia Szilágyi 2025 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent · Szilvia Szilágyi 2025 (3): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i?` On the midterm exam determinant tasks, the control group's mean score of 2.5 was notably lower than the experimental group's mean score of 3.14. [→ Szilvia Szilágyi 2025](#szilvia-szilagyi-2025)

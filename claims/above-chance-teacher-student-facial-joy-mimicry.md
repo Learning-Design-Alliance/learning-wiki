@@ -50,3 +50,4 @@ Observational study of 13 university instructors and 69 students videotaped duri
 - [Automated facial joy coding showed high sensitivity and specificity against human coding for both instructor and student videos](automated-facial-joy-coding-validity.md) — related
 - [Instructors' post-session self-reported joy correlated positively with class-average instructor–student joy mimicry, but students' self-reported joy did not](instructor-joy-correlated-with-mimicry-quantity.md) — related
 - [Instructor–student joy mimicry was predominantly dyad-specific: only 16.4% of variance in the mimicry index was attributable to instructors](joy-mimicry-predominantly-dyad-specific.md) — related
+- [Joy was the most dominant facially expressed emotion during VR-based learning, exceeding all six other measured emotions](joy-dominant-emotion-vr-learning.md) — related

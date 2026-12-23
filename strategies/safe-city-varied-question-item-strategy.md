@@ -38,8 +38,8 @@ Based on the differential effects of mini-game question types, the authors recom
 
 ## Claims
 
-- [MCQ mini-game performance shows curvilinear associations with safety knowledge gains and predicts internalizing improvements](../claims/safe-city-mcq-curvilinear-outcomes.md) [+W]
-- [Spot the Danger and Matching mini-game performance predicts improvements in safety knowledge at 1 and 3 months postintervention](../claims/safe-city-minigame-performance-safety-knowledge.md) [+W]
+- [Among players, MCQ mini-game performance shows curvilinear associations with gains in self-reported safety knowledge and predicts internalizing improvements](../claims/safe-city-mcq-curvilinear-outcomes.md) [+W]
+- [Among players, Spot the Danger and Matching mini-game performance predicts improvements in self-reported safety knowledge at 1 and 3 months postintervention](../claims/safe-city-minigame-performance-safety-knowledge.md) [+W]
 
 ## Related Strategies
 

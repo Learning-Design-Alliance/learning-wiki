@@ -45,3 +45,4 @@ Ascertaining-phase (reproductive experiment) percentages from the Results sectio
 ## Related Claims
 - [Students in the experimental group responded at heuristic, innovative and creative levels while control-group students repeated lecture content](experimental-group-independent-thinking-beyond-lectures.md) — related
 - [At the innovative and creative levels, value-based axiological development indicators differed significantly between control and experimental groups, favouring the experimental group](innovative-creative-levels-favour-experimental-group.md) — related
+- [Growth differed by formation criterion: motivational-axiological rose most (+24.3 points) and reflexive-creative least (+20.5 points)](criterion-level-differential-growth.md) — related

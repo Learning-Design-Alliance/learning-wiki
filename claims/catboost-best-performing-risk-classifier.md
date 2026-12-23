@@ -75,3 +75,4 @@ Model evaluation using a modified k-fold cross-validation training on nine cours
 - [Elastic net logistic regression performs comparably to random forest and gradient boosting in predicting first-round Physics Olympiad success and is selected as the final model](elastic-net-comparable-performance-olympiad-success.md) — related
 - [The measurement submodel predicted gaming with an adequate AUC of 0.87 on held-out testing data](gaming-measurement-model-auc-087.md) — related
 - [Worse time 1 error disclosure performance was associated with increased likelihood of dropping out before time 2](worse-time1-performance-predicts-dropout.md) — related
+- [Random Forest achieved the best classification performance among three supervised models, with macro-averaged accuracy of 0.823 and F1-score of 0.819 under 5-fold cross-validation](rf-best-classifier-italian-gesture-recognition.md) — related

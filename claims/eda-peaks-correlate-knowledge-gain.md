@@ -64,4 +64,4 @@ Same Pearson correlation analysis; the null association with higher-order scenar
 
 
 ## Related Claims
--
+- [The effect of VR interaction modality on cognitive-load physiology in an IVR serious game is phase-dependent, with no uniform main effect on blink rate or EDA peaks](ivr-interaction-modality-cognitive-load-phase-dependent.md) — related

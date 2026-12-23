@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Setyowati 2023: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` N-gain analysis classified the experimental class's average gain of 0.5 as moderate and the control class's average gain of 0.2 as low under Hake's criteria. [→ Setyowati 2023](#setyowati-2023)
@@ -56,3 +57,4 @@ N-gain analysis supplementing the SPSS results in the same quasi-experiment, sco
 - [In a grade XI geography class, learning with the REACT strategy raised geography skills from a pretest average of 76.08 to a posttest average of 84.41, an N-gain of 0.901 in the high category](react-strategy-raises-geography-skills-high-ngain.md) — related
 - [On questionnaire items requiring visualization, the VR group achieved a medium normalized gain (0.27) while the control group achieved a low gain (0.14)](vr-vectors-visualization-items-gain.md) — related
 - [Senior high school students using the AIIL physics chatbot achieved a higher normalized gain (0.87, high category) than control students (0.60, medium category) on global warming learning outcomes](aiil-chatbot-higher-normalized-gain-global-warming.md) — related
+- [VR instruction raises cultural cognition scores about Nanjing brocade to 87.4 points, 1.84 times the control group's 47.6](vr-weaving-cultural-cognition-gain.md) — related

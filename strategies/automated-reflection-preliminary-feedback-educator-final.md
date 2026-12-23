@@ -59,6 +59,7 @@ The article recommends deploying automatic reflection-level classifiers as assis
 - [Use LLM grading for programmatic assessment and triage, not for unreviewed student-facing feedback](llm-grading-programmatic-assessment-triage.md)
 - [Implement automated XR performance scoring as hybrid formative feedback with limited expert review](hybrid-xr-automated-formative-feedback-pocus.md)
 - [Deploy the chatbot as a support tool alongside human teaching, with teachers using conversation logs to diagnose student weaknesses](chatbot-as-support-tool-teacher-logs.md)
+- [Deploy AI as a prior-trust-aware process-feedback generator within a multi-component hybrid intervention](prior-trust-aware-ai-process-feedback-strategy.md)
 
 ## Examples
 -

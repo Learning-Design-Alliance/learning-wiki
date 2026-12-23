@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Muslimin 2023: groups were assigned but students were analysed as independent · Muslimin 2023 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` The two-way ANOVA gender factor was not significant (significance value 0.868 > 0.05), so gender differences did not affect students' critical thinking abilities. [→ Muslimin 2023](#muslimin-2023)

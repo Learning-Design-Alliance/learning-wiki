@@ -57,6 +57,7 @@ The authors' forward-looking recommendation for instructors choosing between tea
 - [Use blended designs to optimize classroom time in practical courses by delivering theory through self-paced online modules](blended-pe-classroom-time-optimization.md)
 - [Adopt theory-driven flipped frameworks with targeted digital-pedagogy training in music curriculum design](strategy-theory-driven-flipped-adoption.md)
 - [Before adopting the flipped classroom, evaluate subject suitability, pre-class workload, and the student evaluation system](flipped-classroom-adoption-considerations-ophthalmology.md)
+- [Gradual implementation with focused pre-class preparation, clearly structured peer tasks, and active facilitation](boppps-peer-instruction-implementation-strategy.md)
 
 ## Examples
 -

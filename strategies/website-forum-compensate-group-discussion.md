@@ -47,6 +47,7 @@ The authors offer an interpretation of their positive theoretical-knowledge resu
 - [Add tutor interaction channels (virtual forum and optional in-person sessions) and strengthen statistical explanations in online critical appraisal courses](tutor-forum-and-statistics-support-strategy.md)
 - [Iteratively refine hybrid genomics courses using student feedback: add synchronous video sessions, moderate discussion boards, and add a genomics policy advocacy assignment](iterative-refinement-hybrid-genomics-courses-strategy.md)
 - [Future e-learning developments should add practical exercises, an interactive forum, and more practical examples based on learner feedback](add-practical-exercises-forum-and-examples-to-e-learning.md)
+- [Add synchronous sessions or discussion forums to microlearning implementations to compensate for limited interaction](add-synchronous-sessions-or-forums-to-microlearning.md)
 
 ## Examples
 -

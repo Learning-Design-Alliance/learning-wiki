@@ -60,3 +60,4 @@ A scoping review of 18 studies of simulation in biomedical science teaching. Its
 - [After operation training, second theoretical scores improved significantly over the first in the combined groups (V-J and J-V, P < 0.0001)](operation-training-improved-theoretical-scores-combined-groups.md) — related
 - [Immersive VR-based teaching significantly improved immediate cognitive learning outcomes for identifying computer hardware components in a single-group study of 12 students](vr-immersive-teaching-improved-hardware-cognition-immediate.md) — related
 - [Procedural accuracy was comparable between VR and physical lab conditions](vr-comparable-procedural-accuracy-composite-lab.md) — related
+- [VR-supported physiology students significantly outperformed dissection-lab controls in post-practice assessment and 15-day retention (p < 0.001)](vr-physiology-outperformed-dissection-post-and-retention.md) — related

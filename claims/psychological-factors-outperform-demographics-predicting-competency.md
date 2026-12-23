@@ -54,3 +54,4 @@ Two-stage OLS regression on posttest scores of 501 nurses; Model 1 demographics 
 - [Spiritual health is the strongest predictor of core competencies, explaining 42.9% of variance after controlling for demographic factors](spiritual-health-strongest-predictor-competencies-42-9-variance.md) — related
 - [Selected demographic factors did not significantly explain course grades, and models poorly explained BCI normalized change scores.](demographics-not-explain-grades-bci.md) — a narrower finding that bears on this claim
 - [Platform leadership predicted novice nurses' core competence after demographic controls, and adding achievement motivation dimensions raised explained variance to 49.0%](platform-leadership-regression-predicts-core-competence.md) — related
+- [VR use intensity, psychological resilience, and emotional self-regulation are the strongest predictors of VR training effectiveness](vr-training-effectiveness-regression-predictors.md) — related

@@ -34,6 +34,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2022 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
+> **Design limits** · Silva 2022: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Silva 2022 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` Over one semester, students in the two cooperative learning classes improved their total CCT test scores significantly more than students in the lectured class. [→ Silva 2022](#silva-2022)

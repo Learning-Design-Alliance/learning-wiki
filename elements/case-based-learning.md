@@ -111,6 +111,7 @@ Case-based learning improves exam performance and supports transfer by forcing l
 **[National Center for Case Study Teaching in Science](https://www.nsta.org/national-center-case-study-teaching-science)** — Published peer-reviewed science cases (e.g., on genetics, epidemiology) with teaching notes, used in undergraduate STEM courses.
 
 **[Problem-based medical curricula](https://www.maastrichtuniversity.nl/education/why-um/problem-based-learning)** (e.g., Maastricht University) — Patient cases drive small-group inquiry, integrating biomedical knowledge with clinical reasoning.
+- [Embed short theory segments and Socratic feedback linked to clinical questions within hands-on microsurgical practice sessions](../strategies/theory-practice-integrated-microsurgery-strategy.md)
 
 ## Key Sources
 - Kolodner, J. L. (1997). Educational implications of analogy: A view from case-based reasoning. *American Psychologist, 52*(1), 57–66. [doi:10.1037/0003-066X.52.1.57](https://doi.org/10.1037/0003-066X.52.1.57)

@@ -54,3 +54,4 @@ Qualitative cross-sectional study at Debre Berhan University medical school (Feb
 - [Periodic evaluations showed active student participation and tutor-reported improvement in theoretical study and scientific research abilities](wechat-pbl-periodic-evaluation-participation.md) — related
 - [Students and tutors positively welcomed the blended PBL course and used PBL strategies to resolve implementation issues](positive-reception-pbl-strategies-resolve-issues.md) — related
 - [As socio-scientific issues were integrated, students' classroom interactions shifted from passivity to active communication with the teacher](ssi-classroom-interaction-activation.md) — related
+- [Interviews identify cross-cultural cognitive overload, emotional comfort zones, implicit engagement displacement, checklist-like feedback, and over-feedback resistance as barriers to translating need satisfaction into engagement](qualitative-barriers-needs-to-engagement-translation.md) — related

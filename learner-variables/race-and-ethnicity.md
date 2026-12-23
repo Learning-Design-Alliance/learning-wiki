@@ -13,7 +13,7 @@ generated:
 # Race and Ethnicity
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 311 claims (236 show a difference, 52 mixed, 23 no difference) · 238 studies (124 associational, 46 causal, 36 review, 13 theoretical, 8 qualitative, 8 design, 3 quant-synthesis), `q1`–`q4` · 16 of 238 report an effect size · 309 claims rest on one study
+> **Evidence** · 314 claims (239 show a difference, 52 mixed, 23 no difference) · 240 studies (124 associational, 48 causal, 36 review, 13 theoretical, 8 qualitative, 8 design, 3 quant-synthesis), `q1`–`q4` · 16 of 240 report an effect size · 312 claims rest on one study
 
 ## How to read this page
 
@@ -362,6 +362,9 @@ Race and ethnicity are social categories, recorded in most education research fr
 - [Faculty mindset beliefs predicted the racial achievement gap above and beyond faculty gender, race/ethnicity, age, teaching experience, and tenure status](../claims/mindset-predicts-gap-beyond-faculty-characteristics.md) [+M] — an instructional effect differs by group
 - [The racial achievement gap in STEM courses was nearly twice as large in courses taught by fixed-mindset faculty as in courses taught by growth-mindset faculty](../claims/fixed-mindset-faculty-twice-achievement-gap.md) [+M] — an instructional effect differs by group
 - [A utility-value writing intervention in introductory biology benefited all students and especially first-generation underrepresented minority students](../claims/utility-value-intervention-intro-biology-first-gen-urm.md) [+M] — an instructional effect differs by group
+- [Both Indigenous and non-Indigenous elementary students showed learning gains after VR360 instruction, with the non-Indigenous group showing greater improvement](../claims/vr360-learning-gains-both-groups-non-indigenous-greater.md) [+M] — an instructional effect differs by group
+- [In the delayed-intervention RCT with all District B students, neither cohort assignment nor other covariates had statistically significant coefficients, with the exception of SBAC math score and Latino ethnicity](../claims/rampup-district-b-all-students-nonsignificant.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [Learning achievement varied more within the Indigenous group than within the non-Indigenous group, which the authors attribute to differences in prior knowledge, comprehension, cultural familiarity and engagement](../claims/vr360-greater-achievement-variability-indigenous-group.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## The evidence by question
 - *For whom: does it narrow gaps for underrepresented and low-income students?* [Active learning narrows achievement gaps for disadvantaged and underrepresented students](../claims/active-learning-narrows-achievement-gaps.md) [+S]

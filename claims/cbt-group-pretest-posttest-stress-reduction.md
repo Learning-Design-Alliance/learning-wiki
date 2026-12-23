@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Eneogu et al. 2024: groups were assigned but students were analysed as independent · Eneogu et al. 2024 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q3 i?` The CBT group's pretest score differed significantly from its posttest (M = 88.43, SD = 5.84 vs M = 39.88, SD = 4.51; t (87) = 13.789, p = .000). [→ Eneogu et al. 2024](#eneogu-et-al-2024)

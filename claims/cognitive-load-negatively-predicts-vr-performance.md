@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Pingping Wen 2024: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i3` Cognitive load correlated negatively with academic performance (r = −0.41) and significantly predicted it in linear regression (β = −0.41, R² = 0.17). [→ Pingping Wen 2024](#pingping-wen-2024)

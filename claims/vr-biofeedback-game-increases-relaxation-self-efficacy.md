@@ -51,3 +51,4 @@ Repeated-measures ANOVA on the 10-item relaxation-related self-efficacy scale (�
 - [Skill-specific self-efficacy improves substantially over training with no difference between feedback-frequency groups](self-efficacy-improves-regardless-of-feedback-frequency.md) — related
 - [Each VR training session increased momentary relaxation from pre-session to post-session, equally across sessions](vr-biofeedback-game-sessions-increase-momentary-relaxation.md) — related
 - [In one uncontrolled pre-post study, objective diaphragmatic breathing measures—including relative shares and durations of inhalation and exhalation movements—rose across six sessions](vr-biofeedback-game-increases-objective-diaphragmatic-breathing.md) — related
+- [Both VR groups reach comparable confidence levels after training, with Group A's gains maintained over follow-up](vr-confidence-gains-maintained-followup.md) — related

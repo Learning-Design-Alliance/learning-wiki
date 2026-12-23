@@ -48,3 +48,4 @@ Quasi-experimental pre/post study with 102 sixth-grade students comparing an exp
 - [A 13-week PERMA-based positive education intervention significantly increased intrinsic motivation among Chinese college students relative to a control group](perma-pe-intervention-increases-intrinsic-motivation.md) — related
 - [Girls improved intrinsic motivation to experience, autonomy, and all climate-related variables under TPSR, with additional gains in the whole-context group](tpsr-female-students-broader-improvements.md) — related
 - [Game-based PE students reported higher intrinsic motivation than conventionally taught peers at both pre- and post-intervention](gbl-pe-intrinsic-motivation-higher.md) — related
+- [The program increased intrinsic motivation to experience stimulation relative to regular training despite no overall time effect](pmr-imagery-intrinsic-stimulation.md) — related

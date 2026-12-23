@@ -64,6 +64,7 @@ The article recommends that interventions to strengthen students' sense of coher
 - [Embed a brief illness-script template within existing case-based teaching rather than introducing a separate course](embed-illness-script-template-case-based-teaching.md)
 - [Embed resilience-building strategies, mentorship, and early psychological support into clinical training programs, with routine monitoring of burnout and fear of failure](embed-resilience-mentorship-monitoring-nursing-clinical-training.md)
 - [Embed emotion regulation routines into ordinary speaking lessons rather than treating them as separate counseling](ert-efl-embedded-speaking-lesson-routines.md)
+- [Reorganise existing curricular spaces such as physical education as relational learning environments structured around paired interaction](reorganise-curricular-spaces-as-relational-environments.md)
 
 ## Examples
 -

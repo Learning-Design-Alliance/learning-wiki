@@ -55,3 +55,4 @@ Sensitivity analyses of the meta-analysis: no influential outliers met the state
 - [The pooled burnout–dropout intentions effect appears robust to outliers and minimally influenced by publication bias](meta-analysis-robustness-burnout-dropout.md) — related
 - [Learning effects model estimates were robust to missing experience data and to overly influential observations from sparse peripheral experience regions](rolarr-learning-model-robustness-checks.md) — related
 - [The overall effect is robust to one-study-removed and outlier analyses](chess-meta-analysis-robustness-sensitivity.md) — possibly the same claim (merge candidate)
+- [Class-aware sensitivity analyses yielded estimates of 5.32–6.42 skips and leave-one-class-out estimates of 5.87–6.92 skips, all directionally consistent with the primary estimate](sensitivity-analyses-directionally-consistent.md) — related

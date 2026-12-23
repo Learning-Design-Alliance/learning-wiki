@@ -47,3 +47,4 @@ Baseline comparability analysis of 67 control and 83 intervention students; age,
 ## Related Claims
 - [Students achieving an A grade accessed e-modules on more days than B–C and D–F bands, and accessed them earlier than the B–C band](grade-band-regularity-timeliness-association.md) — related
 - [Higher Quizzical quiz-participation engagement is associated with higher formal exam performance after controlling for prior GPA](quizzical-participation-exam-performance.md) — related
+- [At the mean prior GPA, BIM-based digital scaffolding was associated with higher odds of attaining a higher sustainability competency-performance category (OR = 5.20) in a five-cohort quasi-experiment](bim-scaffolding-higher-competency-odds-or-5-20.md) — related

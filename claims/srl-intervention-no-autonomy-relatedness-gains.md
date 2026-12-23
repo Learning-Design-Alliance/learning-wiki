@@ -61,3 +61,5 @@ Multivariate repeated-measures analysis of the three basic psychological needs i
 - [Teacher-implemented SRL intervention produced a significant multivariate group × time interaction on classroom engagement](srl-intervention-multivariate-engagement-interaction.md) — related
 - [Teacher-implemented SRL intervention increased fourth-graders' perceived competence relative to the comparison group](srl-intervention-increased-perceived-competence.md) — related
 - [ChatGPT-integrated reading instruction was associated with larger gains in perceived reading autonomy than traditional instruction](chatgpt-integrated-reading-larger-autonomy-gains.md) — related
+- [At one-month follow-up, nominally significant unadjusted within-group increases in relatedness and overall basic psychological need satisfaction in the intervention group](psychoeducational-program-followup-needs-increases.md) — related
+- [No statistically significant between-group differences in change for overall relative deprivation or basic psychological need satisfaction](psychoeducational-program-null-deprivation-needs.md) — related

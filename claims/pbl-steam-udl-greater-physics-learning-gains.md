@@ -1,0 +1,48 @@
+---
+type: claim
+title: Students in the integrated PBL–STEAM–UDL condition achieved significantly greater physics learning gains than students in the ERCA-based UDL control condition
+description: Students in the integrated PBL–STEAM–UDL condition achieved significantly greater physics learning gains than students in the ERCA-based UDL control condition
+id: pbl-steam-udl-greater-physics-learning-gains
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-23
+evidence_strength: moderate
+newest_evidence: 2026
+sources:
+  - id: jiménez-gamboa-d-2026
+    title: Jiménez-Gamboa D 2026
+    q: 3
+    i: 2
+    kind: causal
+    rigour: 1
+---
+
+# Students in the integrated PBL–STEAM–UDL condition achieved significantly greater physics learning gains than students in the ERCA-based UDL control condition
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r1` · `q3` · `i2` medium
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q3 i2` Between-group comparison of gain scores showed a statistically significant difference in favor of the experimental group, with a moderate effect size of r = .351. [→ Jiménez-Gamboa D 2026](#jimenez-gamboa-d-2026)
+
+## Evidence
+
+### Jiménez-Gamboa D 2026
+
+Jiménez-Gamboa D, Morales-Urrutia E and Núñez-Naranjo A (2026) Integrating universal design for learning into STEAM-based physics teaching: impact on accessibility, student engagement, and learning outcomes. Front. Educ. 11:1945882. https://doi.org/10.3389/feduc.2026.1945882
+
+`q3 · i2` · `causal · r1`
+
+Quasi-experimental pretest–posttest study with two intact classes (experimental n = 23, control n = 20) of third-year Automotive Electromechanics students. Gain scores compared with the Mann–Whitney U-test; the article reports U = 324.00, p = .021, r = .351, and means rising from "5.87 to 9.04" versus "5.45 to 6.80".
+
+> "Mean scores increased from 5.87 to 9.04 in the experimental group and from 5.45 to 6.80 in the control group, with significantly greater learning gains in the experimental group (U = 324.00, p = .021, r = .351)."
+
+## Discussion
+
+
+## Related Claims
+- [Descriptive perception-scale results indicated more favorable student engagement in the PBL–STEAM–UDL condition across emotional engagement, cognitive persistence, and emotional regulation](descriptive-engagement-favorable-pbl-steam-udl.md) — related
+- [PBL students showed significantly greater post-test gains in conceptual understanding and problem-solving than lecture-based controls, with a very large effect size (Cohen's d = 1.85) versus a moderate one (d = 0.72)](pbl-physics-large-gains-conceptual-problem-solving.md) — related
+- [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related

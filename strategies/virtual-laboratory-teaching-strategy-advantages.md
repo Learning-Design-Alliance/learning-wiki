@@ -49,6 +49,7 @@ The authors recommend integrating virtual laboratories into science and chemistr
 
 - [Use computer-based simulations to teach chemistry topics that are difficult to demonstrate, as a gender-friendly bridge of the achievement gap](cbs-gender-friendly-chemistry-strategy.md)
 - [Adapt virtual reality content to science topics that are difficult or impossible to observe directly](adapt-vr-for-unobservable-science-topics-strategy.md)
+- [Use simulation combined with varied evidence-based activities as a pragmatic solution to laboratory infrastructure limitations in vocational schools](simulation-package-strategy-lab-infrastructure-gaps.md)
 
 ## Examples
 -

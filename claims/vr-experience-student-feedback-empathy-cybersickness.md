@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q1`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Peng-Hsu Chen 2024: no comparison group · Peng-Hsu Chen 2024 (2): no comparison group (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q1 i?` Open-ended responses from the 30 VR students indicated the experience was realistic and easy to operate, deepened understanding of course content, and fostered empathy for older adults with visual impairment. [→ Peng-Hsu Chen 2024](#peng-hsu-chen-2024)

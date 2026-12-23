@@ -122,6 +122,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Four-phase OMP/FC clinical teaching session: pre-class gap identification, pre-class case preparation, in-class flipped discussion, post-class personalized feedback](../designs/omp-fc-four-phase-session-structure.md)
 - [P-I-T-D-S extended flipped classroom model](../designs/pitds-flipped-classroom-model.md)
 - [Three-phase flipped learning unit: pre-class online tasks, in-class problem-solving, post-class self-assessment](../designs/three-phase-flipped-efl-unit.md)
+- [SPOC (Chaoxing platform) online course for undergraduate ophthalmology](../designs/chaoxing-spoc-ophthalmology-course.md)
 
 ## Key Sources
 - Rewadee Chantoem & Saowalak Rattanavich. (2016). Just-In-Time Teaching Techniques through Web Technologies for Vocational Students' Reading and Writing Abilities. English Language Teaching, 9(1). http://dx.doi.org/10.5539/elt.v9n1p65

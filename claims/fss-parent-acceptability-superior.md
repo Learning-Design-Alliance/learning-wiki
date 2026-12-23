@@ -68,3 +68,4 @@ Teacher IRP ratings did not differ between groups; the article also reports high
 - [FSS improved the quality of the parent-teacher relationship relative to CARE at 3-month follow-up (ES = 0.28)](fss-improves-parent-teacher-relationship-followup.md) — related
 - [Teachers and parents reported high satisfaction with First Step, and coach-teacher alliance was high, supporting social acceptability](first-step-satisfaction-alliance-asd-subsample.md) — related
 - [FSS reduced parent-rated negative/ineffective discipline relative to CARE at post intervention (ES = 0.59), maintained at follow-up (ES = 0.33)](fss-reduces-negative-discipline.md) — related
+- [Educators and parents rated the ASAP intervention as highly acceptable, with similar ratings across PD conditions](asap-high-social-acceptability.md) — related

@@ -53,6 +53,8 @@ The discussion lays out practical steps for institutions adopting the approach: 
 - [Adopt integrated 3D visualization, software-assisted annotation, and PBL for orthopedic training, with multi-institution and longitudinal validation](adopt-3d-annotation-pbl-orthopedic-training-strategy.md)
 - [Integrate ECE into dental curricula through hybrid models balancing simulation and real patient contact](hybrid-ece-curriculum-integration-strategy.md)
 - [Plan resources, preparatory design workshops, and extended implementation time before integrating 3D printing into courses](3dp-implementation-resource-planning-workshops-strategy.md)
+- [Resource and implementation recommendations for adopting digital project-driven teaching: extend digital practice time, increase equipment access, and phase in demonstrations](digital-dentistry-resource-allocation-strategy.md)
+- [Derive PBL problems and simulation scenarios from learners' pre-test performance and self-identified concerns, then deliver a low-resource simulation model without high-fidelity equipment](needs-driven-low-resource-pbl-simulation-strategy.md)
 
 ## Examples
 -

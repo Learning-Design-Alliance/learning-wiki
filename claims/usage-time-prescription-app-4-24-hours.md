@@ -51,3 +51,4 @@ Descriptive result on self-reported usage hours collected via the online questio
 - [Most participants assigned to the app downloaded it, but fewer engaged, averaging about 11 days and 128 minutes of practice over four weeks](hmp-app-engagement-adherence-pattern.md) — related
 - [Treatment children sustained high engagement with the app across the 16-week study, averaging 101 minutes and 61 unique activities per week.](abcmouse-english-16-week-engagement.md) — related
 - [Students in treatment schools used the Core5 digital component for an average of 78.4 minutes per week, with usage varying by grade](core5-digital-component-usage-patterns.md) — related
+- [Students showed substantial behavioral engagement with PharmaQuest, averaging over 8 hours of app use and 92% level completion](pharmaquest-behavioral-engagement-analytics.md) — related

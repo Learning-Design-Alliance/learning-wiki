@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The metaverse simulation program increased nursing students' critical thinking ability more than an online lecture alone"
-description: "The metaverse simulation program increased nursing students' critical thinking ability more than an online lecture alone"
+title: "Nursing students' self-reported critical thinking disposition rose more after a metaverse simulation program than after an online lecture alone"
+description: "Nursing students' self-reported critical thinking disposition rose more after a metaverse simulation program than after an online lecture alone"
 id: metaverse-simulation-increases-critical-thinking
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# The metaverse simulation program increased nursing students' critical thinking ability more than an online lecture alone
+# Nursing students' self-reported critical thinking disposition rose more after a metaverse simulation program than after an online lecture alone
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`

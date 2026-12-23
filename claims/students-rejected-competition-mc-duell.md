@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Kirsch J 2023: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` 73.8% of surveyed students did not enjoy engaging themselves in competition with fellow students. [→ Kirsch J 2023](#kirsch-j-2023)

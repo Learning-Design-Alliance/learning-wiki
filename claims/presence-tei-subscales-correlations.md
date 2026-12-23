@@ -49,3 +49,4 @@ Correlational analysis in the same 18-physician VR feasibility study, reported i
 - [Self-rated intrinsic motivation scores rose from pretest to posttest after VR training in one uncontrolled pre-post study (d=0.61), and presence correlated strongly with posttraining intrinsic motivation (r=.62)](vr-training-increased-intrinsic-motivation.md) — related
 - [Participants experience the VR emergency scenarios with a high degree of presence (mean IPQ general presence 6.0 of 7) without differences between experience groups](vr-scenarios-high-presence-ipq.md) — related
 - [Objective performance correlates with subjective ratings of enjoyment, presence and self-efficacy items in the movement and feedback tasks](performance-subjective-rating-correlations-abi.md) — related
+- [Immersive presence and perceived cultural authenticity correlate with knowledge and attitude gains in VR participants](presence-authenticity-correlate-outcomes.md) — related

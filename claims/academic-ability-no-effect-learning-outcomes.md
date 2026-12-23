@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Ghufron 2023: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q1 i?` The authors conclude that students' critical thinking skills do not affect student learning outcomes. [→ Ghufron 2023](#ghufron-2023)
@@ -52,7 +53,7 @@ The authors' concluding statement printed in the conclusion section, that "stude
 - [The authors conclude that reasoning ability, as measured by the CTSR, can be affected by classroom practice](ctsr-affected-by-classroom-practice.md) — reports the opposite
 - [The authors of one course-based design study conclude, without printed measures, that structured AI integration can enhance students' digital literacy, content retention and critical thinking](structured-ai-integration-enhances-literacy-retention-critical-thinking.md) — reports the opposite
 - [Participating in game jams develops 4C skills (critical thinking, creativity, communication, collaboration) in adolescent students, though skill gains are difficult to verify](game-jams-develop-4c-skills.md) — reports the opposite
-- [The SciPreneur skill aspects of critical thinking, problem-solving, communication, collaboration, observation, and creativity could be improved through CEL-BaDiS Up activities](scipreneur-aspects-improved-celbadis.md) — reports the opposite
+- [The authors conclude from questionnaire self-reports that CEL-BaDiS Up activities can improve six SciPreneur skill aspects: critical thinking, problem-solving, communication, collaboration, observation, and creativity](scipreneur-aspects-improved-celbadis.md) — reports the opposite
 - [British empirical research concluded that students do not naturally progress in historical understanding with age but progress because of targeted instruction designed to support it](targeted-instruction-drives-historical-thinking-progression.md) — related
 - [The 4C learning model influenced students' psychomotor and affective learning outcomes](4c-influences-psychomotor-affective-outcomes.md) — related
 - [The authors interpret the traditional six-step approach as unable to nurture creative thinking, in contrast to the experimental model](traditional-approach-limits-creative-thinking.md) — related

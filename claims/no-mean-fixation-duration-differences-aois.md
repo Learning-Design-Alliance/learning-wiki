@@ -63,3 +63,5 @@ Descriptive analysis of mean fixation duration per AOI in phase 1: "The mean fix
 - [Total fixation time is significantly longer on method syntax LINQ queries than query syntax queries](linq-method-syntax-longer-fixation-time.md) — related
 - [Total number of gazes differs significantly across interface interest areas, with the font size area drawing more gazes than the link area](aoi-total-gazes-font-size-link-difference.md) — related
 - [Average saccade duration is significantly shorter and average saccade distance significantly shorter for method syntax LINQ queries](linq-method-syntax-shorter-saccades.md) — reports the opposite
+- [Visual attention differs significantly across areas of interest within the graphical alcohol intervention, with the most fixation and visit time on upper quadrants](eye-tracking-aoi-attention-differences-graphical-intervention.md) — related
+- [Upper quadrants of the graphical intervention attracted significantly longer fixation than lower quadrants, with the bottom text block among the least-fixated areas](upper-quadrants-longer-fixation-than-lower.md) — related

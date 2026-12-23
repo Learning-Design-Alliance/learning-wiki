@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Dumitru C 2024: the intervention came bundled with another change (PBL, peer-tutoring, academic supervision, collaborative learning, and learning diaries) (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Experimental-group students scored significantly higher on absorption (focus, concentration and satisfaction while studying) than control-group students on the UWES-9S post-test. [→ Dumitru C 2024](#dumitru-c-2024)
@@ -48,3 +49,4 @@ Post-test independent sample t-test of UWES-9S scores in the same quasi-experime
 - [Online PBL tutoring with academic supervision raised vigor among master's students relative to standard online courses (EC M = 23.18 vs CC M = 19.76)](pbl-tutoring-online-raised-vigor-masters.md) — related
 - [Among master's students, age correlated significantly with vigor (r = 0.281) and dedication (r = 0.247), but not with absorption](age-correlated-vigor-dedication-masters.md) — related
 - [Online PBL students reported a stronger sense of connectedness than traditional online students on the Classroom Community Scale](online-pbl-connectedness-higher.md) — related
+- [Learning engagement (UWES-S) did not differ between VR and video instruction, with only a nonsignificant absorption trend favoring VR](uwes-engagement-null-vr-video-older-adults.md) — related

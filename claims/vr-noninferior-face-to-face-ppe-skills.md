@@ -73,3 +73,4 @@ The trial's noninferiority conclusion: this difference, "along with the predefin
 - [Simulation-based training improved PPE donning/doffing performance and reduced cognitive load from pre-test to post-test](simulation-ppe-donning-doffing-pre-post-gains.md) — related
 - [Blended learning improved PPE doffing skill retention and contaminated-zone knowledge retention four to eight weeks after training](blended-peyton-better-doffing-skill-retention.md) — related
 - [In-situ simulation significantly increases physician comfort with PPE donning and doffing for COVID-19 aerosol-generating procedures](insitu-sim-ppe-comfort-gain.md) — related
+- [Medical staff trained with the SPARID virtual hybrid format scored significantly higher on PPE donning and doffing skills than staff trained with passive video self-learning, both groups sharing the same face-to-face practice](sparid-hybrid-higher-ppe-skills.md) — related

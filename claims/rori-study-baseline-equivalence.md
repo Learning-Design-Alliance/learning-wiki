@@ -53,3 +53,4 @@ Baseline equivalence analyses comparing the 241 control and 236 treatment comple
 - [Students who dropped out before endline had lower baseline math scores than completers, though age and gender did not differ](rori-study-attrition-baseline-difference.md) — related
 - The two intervention groups were equivalent at baseline except in practical reasoning, where group 1 scored higher — related
 - [At baseline, the intervention and control groups showed no statistically significant differences in demographics, evaluation location, or referral type, and comparable low pre-intervention Mini-CEX scores](serious-game-burn-trial-baseline-equivalence.md) — related
+- [The control and experimental groups did not differ significantly at baseline in AI competence-level distribution](ticii-baseline-comparability.md) — related

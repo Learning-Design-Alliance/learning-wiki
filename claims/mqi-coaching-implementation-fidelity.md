@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q2`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Kraft 2019: no comparison group (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q2 i?` During the 2014–2015 school year, 63 of 72 treatment teachers participated in at least one coaching session, averaging 9.7 cycles. [→ Kraft 2019](#kraft-2019)

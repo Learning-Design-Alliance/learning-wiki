@@ -49,3 +49,4 @@ The trial's 2 (Phase: Assessment vs Retention) X 3 (Training Group) mixed ANOVA 
 - [The three training groups did not differ significantly at baseline shoulder examination assessment](baseline-equivalence-shoulder-examination-groups.md) — related
 - [No significant assessment-to-retention changes for Task 2 or Task 3 in any group](no-significant-retention-changes-task2-task3.md) — related
 - [Face-to-face seminar teaching outperformed both the video tutorial and the textbook for shoulder examination scores](seminar-beats-video-and-textbook-shoulder-examination.md) — related
+- [No significant difference between training groups on the shoulder portion of the physical exam (p = 0.263)](shoulder-portion-no-significant-difference.md) — related

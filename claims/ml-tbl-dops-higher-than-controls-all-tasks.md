@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Sedaghatkar 2023: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Kruskal–Wallis comparison of mean DOPS scores showed the intervention group scored higher than both control groups on every task assessed during the rotation. [→ Sedaghatkar 2023](#sedaghatkar-2023)

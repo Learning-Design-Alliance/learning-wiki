@@ -56,3 +56,4 @@ Exploratory moderation analysis in the randomized sample; the camera × conscien
 - [Neuroticism, Conscientiousness, Agreeableness, and Extraversion did not significantly moderate the stress–achievement relationship](other-big-five-traits-no-moderation-stress-achievement.md) — related
 - [Extraversion, Agreeableness, and Conscientiousness are positively associated with non-performance and performance components of academic achievement](personality-traits-academic-achievement-paths.md) — related
 - [Camera-on teaching receives higher expert-rated performance than camera-off teaching (d = 1.32), but raters could not be blinded to condition](camera-on-higher-expert-rated-performance.md) — related
+- [The intervention effect on self-leadership remains significant after controlling for baseline self-efficacy, trait anxiety, neuroticism, and conscientiousness, with no covariate moderation](intervention-effect-robust-to-covariates.md) — related

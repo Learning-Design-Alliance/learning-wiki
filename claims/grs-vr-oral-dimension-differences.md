@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3` · `i2` medium
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Chu 2023: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q3 i2` The GRS-VR group scored significantly higher on comprehensibility and pronunciation (η² = 0.10), fluency (η² = 0.13), content (η² = 0.16) and maturity of the language (η² = 0.12), with no significant difference on accuracy or comprehension. [→ Chu 2023](#chu-2023)
@@ -51,3 +52,4 @@ Dimension-level ANCOVA of the same quasi-experiment (Table 3) found significant 
 - [Cooperative Learning activities improve EFL university students' oral fluency of speaking compared with conventional instruction](cooperative-learning-activities-improve-efl-oral-fluency.md) — related
 - [Debate contributed 96.1% to speaking skill achievement, with fluency the largest contributing aspect (67.4%)](debate-contribution-speaking-aspects.md) — related
 - [Cooperative learning and conventional instruction produced no statistically significant difference in pronunciation improvement among Spanish-speaking ELLs in a six-week quasi-experiment](cl-vs-conventional-no-significant-pronunciation-improvement-difference.md) — related
+- [All six oral-language dimensions improved significantly, with the largest gains in verbal fluency, phonological development, pragmatic skills, and receptive and expressive vocabulary](oral-language-dimension-gains-significant.md) — related

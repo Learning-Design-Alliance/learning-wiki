@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "TBL improves nursing students' problem-solving ability in high-risk pregnancy nursing compared with instructor-centered lectures"
-description: "TBL improves nursing students' problem-solving ability in high-risk pregnancy nursing compared with instructor-centered lectures"
+title: "Nursing students' self-reported problem-solving ability in high-risk pregnancy nursing rose more with TBL than with instructor-centered lectures"
+description: "Nursing students' self-reported problem-solving ability in high-risk pregnancy nursing rose more with TBL than with instructor-centered lectures"
 id: tbl-improves-problem-solving-high-risk-pregnancy
 status: review
 generated:
@@ -20,14 +20,15 @@ sources:
     rigour: 2
 ---
 
-# TBL improves nursing students' problem-solving ability in high-risk pregnancy nursing compared with instructor-centered lectures
+# Nursing students' self-reported problem-solving ability in high-risk pregnancy nursing rose more with TBL than with instructor-centered lectures
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Lee Sunhee 2021: the intervention came bundled with another change (Different instructors taught the experimental and control groups); groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-13)
 
 ## Subclaims
-`q2 i?` The experimental group's problem-solving ability gain was significantly larger than the control group's (t=–2.59, p=.011). [→ Lee Sunhee 2021](#lee-sunhee-2021)
+`q2 i?` The experimental group's problem-solving ability gain was significantly larger than the control group's (t=–2.59, p=.011) (self-reported). [→ Lee Sunhee 2021](#lee-sunhee-2021)
 
 ## Evidence
 

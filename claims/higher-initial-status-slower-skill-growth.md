@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2`–`i3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Capio 2024: no comparison group; groups were assigned but students were analysed as independent · Capio 2024 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i2` In the object control growth model, the intercept–slope covariance was negative (β = − 0.24, p < 0.001): higher initial status came with slower growth. [→ Capio 2024](#capio-2024)
@@ -70,3 +71,4 @@ In the executive function latent growth curve model, the intercept–slope covar
 - [Children with higher initial levels in NRS or CS show slower subsequent linear growth in the same component](negative-intercept-slope-correlations-numeracy.md) — a broader claim this one bears on
 - [Initial level and growth were negatively related within phonological awareness and letter-name knowledge, consistent with a compensatory pattern](negative-intercept-slope-within-code-related-skills.md) — a broader claim this one bears on
 - [Most support for mechanisms predicting slower treatment-group skill growth relative to controls](most-support-slower-treatment-growth-mechanisms.md) — related
+- [Lower-proficiency learners showed proportionally higher growth rates than high achievers from pre-test to post-test in a single-group pre-post study with no comparison group](compensatory-effect-lower-proficiency-learners.md) — related

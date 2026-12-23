@@ -46,7 +46,8 @@ The study used GenAI solely on the instructor side for instructional material de
 - [No reliable evidence that the intervention effect differs by academic major](../claims/genai-cbl-subgroup-major.md) [~W]
 
 ## Related Strategies
-- 
+
+- [Assess communicative performance without AI assistance to separate scaffolded practice from independent ability](assess-communicative-performance-without-ai-assistance.md)
 
 ## Examples
 -

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2009 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Komesu Yuko 2009: the intervention came bundled with another change (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q3 i?` Among 64 qualified residents, 25 of 26 (92%) imagery-group residents versus 19 of 28 (68%) controls performed their assigned preoperative preparation (P = .01). [→ Komesu Yuko 2009](#komesu-yuko-2009)

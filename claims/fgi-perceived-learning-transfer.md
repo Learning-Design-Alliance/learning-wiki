@@ -54,3 +54,4 @@ Embedded qualitative focus group interviews with 4 interns (2 VR, 2 HFS) at 5 mo
 - [Digital interventions show sustained improvements in performance and retention, with confidence and diagnostic ability remaining elevated four months post-intervention in some studies](digital-learning-knowledge-retention-four-months.md) — related
 - [Newly graduated registered nurses' self-assessed overall competence fluctuates over the first 5 months, dipping after 15 days and rising by 3 and 5 months](ngrn-competence-fluctuates-first-5-months.md) — related
 - [VR and HFS did not differ significantly in their effect on interns' desaturation confidence change, though the trial was not powered as a noninferiority study](no-group-difference-confidence-change.md) — related
+- [A confidence–competence mismatch was observed after VR training, with perceived abilities exceeding objective performance in some domains](vr-bess-confidence-competence-mismatch.md) — related

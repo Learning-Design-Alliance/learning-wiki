@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q4` · `i3` large
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Giulia Conte 2024: the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q4 i3` PSI performance was significantly better in the PA group than waitlist over time (F(1,68) = 91.257, partial η² = 0.58). [→ Giulia Conte 2024](#giulia-conte-2024)

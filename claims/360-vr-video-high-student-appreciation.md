@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Arents V 2021: no comparison group (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q2 i?` Nearly all students in the 360° VR video group described the video as useful, fun and inspiring, and most reported that more 360° VR videos should be used in future courses. [→ Arents V 2021](#arents-v-2021)

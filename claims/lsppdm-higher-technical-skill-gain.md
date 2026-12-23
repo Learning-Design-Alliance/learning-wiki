@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2021 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Liaqat M 2021: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` In a randomized controlled trial of 60 nursing students, the mean change in technical skill score (reported as "mean difference in post technical skill score") was significantly higher (p < 0.001) in the LSPPDM pedagogy group than in the traditional group. [→ Liaqat M 2021](#liaqat-m-2021)

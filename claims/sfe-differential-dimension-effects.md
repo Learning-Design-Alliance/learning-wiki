@@ -1,0 +1,69 @@
+---
+type: claim
+title: The integrated intervention produced differential effects on the five resilience dimensions, improving Emotion Control, Goal Focus, Interpersonal Assistance, and Positive Cognition but not Family Support
+description: The integrated intervention produced differential effects on the five resilience dimensions, improving Emotion Control, Goal Focus, Interpersonal Assistance, and Positive Cognition but not Family Support
+id: sfe-differential-dimension-effects
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-23
+evidence_strength: moderate
+newest_evidence: 2026
+sources:
+  - id: yu-q-2026
+    title: Yu Q 2026
+    q: 3
+    i: 2
+    kind: causal
+    rigour: 2
+  - id: yu-q-2026-2
+    title: Yu Q 2026 (2)
+    q: 3
+    i: "?"
+    kind: causal
+    rigour: 2
+---
+
+# The integrated intervention produced differential effects on the five resilience dimensions, improving Emotion Control, Goal Focus, Interpersonal Assistance, and Positive Cognition but not Family Support
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 2 studies · 2 causal `r2` · `q3` · `i2` medium
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q3 i2` Experimental-group scores on Emotion Control, Goal Focus, Interpersonal Assistance, and Positive Cognition improved significantly, with effects ranging from d = 0.32 to 0.76, while Family Support did not change significantly. [→ Yu Q 2026](#yu-q-2026)
+`q3 i?` Post-test dimension scores did not differ significantly between the two groups, though the experimental group scored higher on all dimensions. [→ Yu Q 2026 (2)](#yu-q-2026-2)
+
+## Evidence
+
+### Yu Q 2026
+
+Yu Q, Zhang H, Yuan H and Deng C (2026) The effect of integrating situational frustration education into physical education teaching on the psychological resilience of junior high school students: a 16 week parallel controlled teaching experimental study. Front. Psychol. 17:1848049. https://doi.org/10.3389/fpsyg.2026.1848049
+
+`q3 · i2` · `causal · r2`
+
+Paired-samples t-tests on the five RSCA dimensions within the experimental group (n = 57), confirming hypothesis H2's predicted pattern. Printed effects range "d = 0.76" down to "d = 0.32"; Family Support was unchanged (d = 0.02).
+
+> "scores on Emotion Control (t = −5.760, p < 0.001, d = 0.76), Goal Focus (t = −3.094, p = 0.003, d = 0.41), Interpersonal Assistance (t = −5.399, p < 0.001, d = 0.72), and Positive Cognition (t = −2.426, p = 0.018, d = 0.32) all increased significantly, while no significant change was observed in the Family Support dimension (p > 0.05)."
+
+### Yu Q 2026 (2)
+
+Yu Q, Zhang H, Yuan H and Deng C (2026) The effect of integrating situational frustration education into physical education teaching on the psychological resilience of junior high school students: a 16 week parallel controlled teaching experimental study. Front. Psychol. 17:1848049. https://doi.org/10.3389/fpsyg.2026.1848049
+
+`q3 · i?` · `causal · r2`
+
+Independent-samples t-tests comparing post-test dimension scores between the two classes (n = 57 per group). No dimension contrast reached significance; the largest was Emotion Control (p = 0.067, d = 0.35 per Table 3).
+
+> "In terms of dimensions, the differences between the two classes did not reach statistical significance (p > 0.05), but students in the experimental group had higher scores on all dimensions (Emotion Control, Goal Focus, Interpersonal Assistance, Positive Cognition, and Family Support) than those in the control group."
+
+## Discussion
+
+
+## Related Claims
+- [In the conventional PE control group, total resilience and the dimensions Emotion Control, Goal Focus, and Positive Cognition rose significantly from pre-test to post-test, while Interpersonal Assistance and Family Support did not change significantly](conventional-pe-also-improves-resilience.md) — related
+- [Cognitive behavioral group counseling significantly increased psychological resilience from pre-test to post-test in the experimental group](cbgc-increases-psychological-resilience.md) — related
+- [The intervention effect does not differ by gender: both male and female students improved significantly, with no significant gender difference](sfe-no-gender-difference-effect.md) — related
+- [Integrating structured formative assessment into peer-assisted learning produced significant group × time interactions favoring the intervention group on all primary outcomes](pal-fa-group-time-interactions-all-outcomes.md) — related
+- [A school-based social-emotional skills program produced significant pre-post gains in interpersonal relationships and defining goals, while a waiting-list group showed no significant change](isc-program-improves-interpersonal-relationships-and-goal-definition.md) — related
+- [Integrating situational frustration education into PE significantly improves overall psychological resilience of junior high school students (within-group effect)](sfe-improves-total-resilience.md) — a broader claim this one bears on
+- [A significant Time × Group interaction shows the integrated situational frustration education group improved total psychological resilience more than the conventional PE control group](sfe-pe-greater-resilience-gain-than-conventional.md) — a broader claim this one bears on

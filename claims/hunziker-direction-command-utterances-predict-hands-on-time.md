@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2009 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Hunziker S 2009: no comparison group (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q3 i?` In a stepwise multiple regression on hands-on time, only direction/command utterances remained in the equation, with a parameter estimate of +4.6 sec support per utterance (r2 = 0.16). [→ Hunziker S 2009](#hunziker-s-2009)

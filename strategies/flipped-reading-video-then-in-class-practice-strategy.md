@@ -60,6 +60,7 @@ The article recommends that EFL teachers adopt and adapt the flipped model: teac
 - [Flip the classroom by assigning pre-recorded multimedia lectures rather than textbook readings as the pre-class material](assign-multimedia-prelectures-when-flipping.md)
 - [Tailor in-class flipped classroom design to students' prior knowledge and the learning context](context-aligned-in-class-flipped-design.md)
 - [Integrate video-based online pre-reading with personalized, self-paced learning to improve EFL reading comprehension](video-prereading-personalized-pacing-strategy.md)
+- [Implement blended active learning with short aligned pre-class materials, recall-to-application in-class questions, and microteaching reserved for difficult concepts](blended-active-learning-implementation-strategy.md)
 
 ## Examples
 -

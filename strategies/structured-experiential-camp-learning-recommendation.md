@@ -41,7 +41,7 @@ Based on the camp's measured gains, the authors recommend that "Universities and
 ## Claims
 
 - [Experimental-group means rose for both subjective wellbeing (4.20 to 4.44) and life skills (4.17 to 4.48) while control means stayed nearly constant or declined](../claims/camp-marginal-means-wellbeing-life-skills-gains.md) [+W]
-- [A five-day camp intervention produced a significant Time × Group interaction, with camp participants improving more than controls in life skills and subjective wellbeing](../claims/camp-time-group-interaction-life-skills-wellbeing.md) [+M]
+- [After a five-day camp, participants' self-reported life skills and subjective wellbeing rose more than those of controls (significant Time × Group interaction)](../claims/camp-time-group-interaction-life-skills-wellbeing.md) [+M]
 
 ## Related Strategies
 - 

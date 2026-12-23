@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Gaupp 2016: no comparison group · Gaupp 2016 (2): no comparison group (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q2 i?` Students perceived ELPAS as easy to use (SUS score 73.4) and were satisfied with all modules, with slightly lower satisfaction for the situational awareness module. [→ Gaupp 2016](#gaupp-2016)

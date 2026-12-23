@@ -56,3 +56,4 @@ NASA-TLX workload ratings from the 44-participant experiment; the t-test "did no
 - [Participants in the VR condition reported increased self-efficacy and immersion, with marginally significant differences in presence and temporal demand](vr-condition-self-efficacy-immersion-gains.md) — related
 - [Cognitive workload (NASA-TLX) did not differ significantly between conventional and VR-based 3D modelling, though the VR mean was higher](nasa-tlx-no-significant-difference-vr-modelling.md) — related
 - [Feedback condition did not change self-efficacy, task load, or presence in VR motor skill training](no-feedback-effect-self-efficacy-task-load-presence.md) — related
+- [Immersive VR imposes slightly higher global cognitive load than desktop VR, though both remain low-to-moderate](immersive-vr-higher-cognitive-load-than-desktop.md) — related

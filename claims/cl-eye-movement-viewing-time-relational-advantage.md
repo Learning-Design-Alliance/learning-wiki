@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Monti et al. 2012: the intervention came bundled with another change · Monti et al. 2012 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q3 i?` The aerobic exercise group differed significantly from controls in proportion of viewing time allocated to the correctly identified face, selectively for the relational memory condition and not the item memory condition. [→ Monti et al. 2012](#monti-et-al-2012)

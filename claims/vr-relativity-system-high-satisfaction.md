@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Wernhuar Tarng 2022: no comparison group (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i?` The experimental group's overall system-satisfaction mean was 4.04 on a five-point scale, with cognitive ease of use (4.27) and user satisfaction (4.18) highest; descriptive results only. [→ Wernhuar Tarng 2022](#wernhuar-tarng-2022)

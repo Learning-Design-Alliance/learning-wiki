@@ -55,3 +55,4 @@ Review synthesis in Results §3.3, drawing on longitudinal studies it defines as
 - [Functionally superfluous extrinsic incentives undermine later interest in activities of initial intrinsic interest](superfluous-extrinsic-incentives-undermine-later-interest.md) — a broader claim this one bears on
 - [Overreliance on extrinsic rewards may diminish intrinsic interest, known as the overjustification effect](overreliance-extrinsic-rewards-undermines-intrinsic-motivation.md) — a broader claim this one bears on
 - [Gamification strategies generally show a positive influence on students' motivation, but motivation can decline with long-term exposure](gamification-positive-motivation-declines-long-term.md) — possibly the same claim (merge candidate)
+- [Observed gains may partly reflect a novelty effect and cannot be assumed to persist over time](novelty-effect-short-term-technology-impact.md) — related

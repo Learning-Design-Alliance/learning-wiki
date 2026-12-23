@@ -87,3 +87,4 @@ A pattern observed in the two-dimensional embedding visualization (Fig. 6): the 
 - [k-means and k-medoids clustering merged conceptually distinct mechanistic reasoning types, making them less effective than HDBSCAN for this data](kmeans-kmedoids-merged-distinct-reasoning-types.md) — related
 - [Clusters computed from pre-trained LLM embeddings show low overall alignment with theory-driven Knowledge Profiles of student biology responses](llm-embedding-clusters-low-alignment-kps.md) — related
 - [Research-informed and ML-based rubrics assess students' mechanistic reasoning comparably, supporting ML techniques in rubric development](ml-and-research-informed-rubrics-assess-comparably.md) — related
+- [Exploratory HDBSCAN clustering suggests integrated cross-domain familiarity, including conceptual PBF knowledge, characterizes the highest pre-learning performers](hdbscan-familiarity-profiles-prelearning.md) — a narrower finding that bears on this claim

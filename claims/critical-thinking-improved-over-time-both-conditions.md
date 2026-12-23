@@ -53,3 +53,4 @@ Repeated-measures analysis across both conditions (N=190) found "an effect of ti
 - The ARDESOS program produced a significant pre-post improvement in overall critical thinking scores — related
 - [The ARDESOS-DIAPROVE intervention significantly improved critical thinking skills, with higher PENCRISAL medians after intervention in the total score and all five factors](ardesos-diaprove-improves-pencrisal-scores.md) — related
 - [Management vignette showed no significant gains unlike Legal and Motivation](management-vignette-no-significant-gains.md) — a broader claim this one bears on
+- [Overall critical thinking performance rose from pre-test to post-test among undergraduate students after a four-week case-based socio-legal module, in one uncontrolled pre-post study](socio-legal-case-module-overall-ct-gain.md) — related

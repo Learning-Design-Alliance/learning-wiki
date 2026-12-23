@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Nix 2016: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q3 i1` Children from Head Start REDI were more likely than children from Head Start as usual to follow the low-decreasing developmental trajectory of aggressive-oppositional behavior (53% vs. 37%, OR = 1.88). [→ Nix 2016](#nix-2016)

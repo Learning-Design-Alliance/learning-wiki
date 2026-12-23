@@ -79,3 +79,4 @@ Six-month ENC 2 knowledge-check results for the cohort, showing stable median sc
 - [Knowledge was retained at 6 months, and retention was higher among participants who applied their knowledge in clinical practice (66% vs 39%)](malnutrition-elearning-knowledge-retention-application.md) — related
 - [Knowledge gains from the IVR mLearning course persisted 10 months after training without further reinforcement](knowledge-gains-persisted-10-months-ivr-mlearning.md) — related
 - [E-learning and face-to-face disaster medicine training both significantly improve knowledge and 1-month retention with no significant difference between modalities](elearning-f2f-comparable-disaster-medicine-knowledge.md) — related
+- [Knowledge scores were higher at one-month follow-up than pretest after microlearning, with no significant difference from immediate posttest in one single-group pre-post study](microlearning-knowledge-retained-one-month.md) — related

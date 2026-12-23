@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Bozzi 2021: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q2 i3` In the final test the studied group achieved statistically better outcomes than the control group in both academic years, with a large effect in 2017–2018 (d = 0.97) and a negligible one in 2018–2019 (d = −0.040). [→ Bozzi 2021](#bozzi-2021)

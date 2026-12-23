@@ -53,3 +53,4 @@ Pre-test/post-test quasi-experiment in one Lithuanian secondary school; experime
 - [Yoga and regular PE classes both improved body image and mood with no significant difference between groups (review reports Halliwell et al., 2018)](yoga-versus-pe-body-image-null-difference.md) — related
 - [A sport education model physical education programme significantly reduced adolescents' negative affect, with a medium effect size](sport-education-programme-reduced-negative-affect.md) — related
 - [Anxiety moderated the programme's effect on self-esteem: low- and medium-anxiety adolescents improved, high-anxiety adolescents did not.](anxiety-moderates-emotic-self-esteem-effect.md) — related
+- [After baseline adjustment, several mood-state differences favored the experimental group, but anxiety–tension showed no difference and confusion–perplexity was higher in the experimental group](ancova-adjusted-mood-differences-mixed.md) — related

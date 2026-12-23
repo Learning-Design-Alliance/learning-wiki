@@ -61,3 +61,4 @@ The review reports a single-group observational study of beginner CFL learners u
 - [Intelligent tutoring systems show generally positive effects on learning, whereas naive chatbots delivering pre-digested answers limit reflection and critical engagement](pedagogically-aligned-ai-enhances-outcomes.md) — related
 - [Pilot course observations are consistent with the three-phase inoculation cycle](pilot-course-inoculation-cycle-observations.md) — related
 - [Gamification's short-term performance advantages over control groups do not necessarily translate into sustained improvements in final learning outcomes](short-term-gains-not-sustained-outcomes-gamification.md) — a narrower finding that bears on this claim
+- [The spatial-course performance proxy followed a W-shaped trajectory with an initial significant decline, supporting the cognitive-offloading pathway only in a preliminary, directional way](spatial-proxy-w-shaped-trajectory-directional.md) — related

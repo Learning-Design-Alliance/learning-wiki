@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · David Kablitz 2023: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i2` In a quasi-experimental pretest-posttest study (N = 79), the IVR group's knowledge-test score increased significantly more over time than the control group's (partial η² = 0.261). [→ David Kablitz 2023](#david-kablitz-2023)

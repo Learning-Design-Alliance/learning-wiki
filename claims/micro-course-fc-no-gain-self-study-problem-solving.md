@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Yang C 2023: groups were assigned but students were analysed as independent · Yang C 2023 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Responses to Q4 (enhancement of capacity for self-study) did not differ statistically between the experimental and control groups. [→ Yang C 2023](#yang-c-2023)

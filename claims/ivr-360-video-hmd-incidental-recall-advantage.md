@@ -9,6 +9,7 @@ generated:
   at: 2026-10-28
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-23
 sources:
   - id: peney-2024
     resource: "https://doi.org/10.1007/s11423-024-10402-9"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Recall was significantly higher in the immersive condition (M = 9.30, SD = 1.75) than in the non-immersive condition (M = 7.55, SD = 2.21), t(38) = 2.77, p = .009. [→ Peney 2024](#peney-2024)
@@ -53,3 +54,5 @@ Between-subjects experiment with 40 undergraduates viewing a 3-minute 360° vide
 - [The 1st-person 360° view clarified working posture and tool handling, and the HMD helped half of participants focus on the demonstration](first-person-360-hmd-observation-concentration.md) — related
 - [Media immersiveness does not significantly affect cued recall, though immersive conditions show a trend of more low scores](immersiveness-no-cued-recall-difference.md) — reports the opposite
 - [SLP students who used immersive 360-degree videos before practicum achieved significantly higher supervisor-rated clinical placement performance than students who used non-immersive videos](immersive-video-higher-slp-placement-performance.md) — a narrower finding that bears on this claim
+- [The 2D video group achieved statistically higher comprehension and recall scores than the 360° video group using virtual reality glasses](2d-video-outperforms-vr-glasses-comprehension-recall.md) — reports the opposite
+- [Non-immersive 360° video viewed on computers shows no statistically significant difference from 2D video in comprehension and recall of news content](360-computer-video-no-recall-comprehension-deficit.md) — related

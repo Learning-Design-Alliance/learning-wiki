@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Mujiono 2021: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` Normalized gain was low in both groups: <g> = .116 in the experimental group and .043 in the control group, which the article reads as low effectiveness of EL-based sociolinguistic instruction. [→ Mujiono 2021](#mujiono-2021)

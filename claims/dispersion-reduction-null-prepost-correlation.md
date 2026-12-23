@@ -48,3 +48,5 @@ Descriptive statistics of total scores (Table 5, n = 128). The article reports t
 - [Final exam performance in the graduate course shows no significant correlation with undergraduate-level QMCS conceptual scores](final-exam-uncorrelated-qmcs.md) — related
 - [Hake's survey found interactive-engagement courses achieved average normalized gains about two standard deviations greater than traditional courses, with overall gain–pretest correlation of +0.02](hake-ie-gains-two-sd-greater.md) — related
 - [Provider care variation decreased across serial cases, with a 37.0% relative standard deviation reduction in the diabetes cases](qualityiq-reduces-care-variation-diabetes.md) — related
+- [Relative inequality in competency outcomes declined (Gini from 0.665 to a 2024 minimum of 0.333) while absolute dispersion rose modestly (SD from 0.60 to 0.80–0.82)](gini-decline-absolute-dispersion-increase.md) — related
+- [Score dispersion decreased from pre-test to post-test among children in one uncontrolled pre-post study, with more homogeneous oral-language performance observed at post-test](oral-language-dispersion-reduction-homogeneity.md) — related

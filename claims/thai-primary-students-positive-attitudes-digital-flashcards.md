@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Chadaporn Yowaboot & Apisak Sukying 2022: no comparison group (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` Experimental group students' overall attitude toward digital flashcards was very positive (mean 4.52 on a five-point scale). [→ Chadaporn Yowaboot & Apisak Sukying 2022](#chadaporn-yowaboot-apisak-sukying-2022)

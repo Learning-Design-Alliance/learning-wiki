@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Wernhuar Tarng 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i?` Both groups improved alternating attention (VR p < 0.001; APT p = 0.008), and ANCOVA showed significantly greater VR effectiveness (p = 0.016). [→ Wernhuar Tarng 2022](#wernhuar-tarng-2022)
@@ -55,3 +56,4 @@ ANCOVA on the alternating attention subscale in the 66-student quasi-experiment 
 - [VR training significantly improved focused attention while computerized APT did not](vr-improves-focused-attention-apt-does-not.md) — related
 - [No significant difference between VR and APT training effectiveness on divided attention](no-group-difference-divided-attention.md) — related
 - [VR training produced lower learning anxiety and cognitive load than computerized APT](vr-lower-anxiety-cognitive-load-than-apt.md) — related
+- [The between-group post-test difference remained significant in Quade’s nonparametric ANCOVA and in a linear mixed-effects model accounting for game-group clustering](smrpg-effect-robust-sensitivity-analyses.md) — related

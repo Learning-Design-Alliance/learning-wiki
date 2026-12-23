@@ -50,3 +50,4 @@ Quasi-experimental study of 70 6th graders (35 per group) in Samsun; experimenta
 - [WebQuest-based instruction improves 7th-grade science achievement more than classical curriculum-based teaching](webquest-improves-science-achievement-grade-7.md) — related
 - Practical competencies-oriented teaching materials with supplementary local cases produce significantly better learning achievement than traditional lecture in a Human Resource Management unit — related
 - [Using virtual reality in 6th-grade cell-topic teaching has a significant effect on students' academic achievement, per the authors' conclusion](vr-cell-topic-significant-achievement-effect.md) — related
+- [Achievement with VR teaching media on the human body organ system was higher than conventional learning](vr-achievement-higher-than-conventional.md) — related

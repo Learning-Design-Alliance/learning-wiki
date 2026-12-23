@@ -50,3 +50,4 @@ Descriptive reporting of the pretest-posttest nonequivalent control group study 
 - [Same-class peer mentorship did not significantly improve mentees' overall subjective vitality relative to controls](peer-mentorship-no-significant-subjective-vitality-gain.md) — related
 - [A one-day introductory bronchoscopy course significantly improves technical skill scores in novice bronchoscopists](one-day-bronchoscopy-course-technical-skill-gain.md) — related
 - [Both Edu-Board Game-Assisted STAD and ice-cream-stick-assisted PBL produced substantial pretest-to-posttest improvement in Grade IV mathematical problem solving](both-active-conditions-substantial-lcm-gcf-gains.md) — related
+- [The experimental group's average learning gain (M = 21.32, SD = 26.80) was descriptively larger than the control group's (M = 7.03, SD = 19.60)](descriptive-learning-gain-comparison.md) — related

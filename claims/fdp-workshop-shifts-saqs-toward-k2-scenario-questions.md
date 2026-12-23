@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Abdulghani HM 2021: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Scenario-based K2 questions rose from 30% to 45.5% of SAQs while K1 questions fell from 70% to 54.5% after the workshop. [→ Abdulghani HM 2021](#abdulghani-hm-2021)

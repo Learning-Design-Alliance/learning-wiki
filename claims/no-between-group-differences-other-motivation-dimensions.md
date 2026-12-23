@@ -56,3 +56,5 @@ Kruskal-Wallis H tests on post-test scores of the remaining five SMTML dimension
 - [Questionnaire results show no statistically significant differences between groups across all five domains](online-pbl-cbl-questionnaire-no-significant-differences.md) — related
 - [The experimental group improved significantly on all five motivation subdomains while the control group showed no significant change](fsmpa-within-group-all-domains.md) — related
 - [The four groups differed in pre-test mathematical competency scores, with Group 3 showing a deficiency relative to Groups 1 and 2](prepatec-pretest-group-differences.md) — related
+- [Generative learning students scored higher on five of six motivation dimensions (self-efficacy, active learning strategies, value of learning, performance goals, stimulating learning environment), but not on science achievement goals](generative-learning-motivation-dimensions-mixed.md) — reports the opposite
+- [The generative learning model showed no statistically significant effect on the science achievement goals motivation dimension (p = 0.058)](generative-learning-no-effect-science-achievement-goals.md) — related

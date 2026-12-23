@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · A Kaps and F Stallmach 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` The learning-achievement effect of the smartphone exercises varied across the two topics, being significant with a medium effect for dynamics of rigid bodies but small and non-significant for rotational motion. [→ A Kaps and F Stallmach 2022](#a-kaps-and-f-stallmach-2022)

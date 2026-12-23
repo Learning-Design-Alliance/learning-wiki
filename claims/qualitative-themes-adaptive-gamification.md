@@ -65,3 +65,4 @@ Technical-challenge theme from the same thematic analysis of open-ended feedback
 
 ## Related Claims
 - [Open-ended survey feedback praised real-time stepwise feedback and reduced instructor reliance while flagging handwriting input, interface lag, and unreliable AI responses](open-ended-feedback-strengths-usability-issues.md) — related
+- [Thematic analysis of open-ended feedback found most students viewed the gamified approach as more engaging, enjoyable, and motivating than traditional formats, while some cited time pressure and technical issues](qualitative-themes-gamified-engagement-time-pressure.md) — related

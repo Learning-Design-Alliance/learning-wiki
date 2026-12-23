@@ -58,3 +58,4 @@ Post-course student feedback questionnaire (chi-square tests on Likert items) in
 - [Post-training satisfaction and self-confidence ratings were significantly higher for VR training than traditional training](vr-training-higher-satisfaction-self-confidence.md) — related
 - [Nursing students report significantly greater satisfaction and motivation after serious-game simulation than after traditional teaching](sg-greater-satisfaction-motivation.md) — related
 - [VSP trainees report higher training satisfaction than academic-study controls](vsp-higher-training-satisfaction.md) — related
+- [A confidence–competence mismatch was observed after VR training, with perceived abilities exceeding objective performance in some domains](vr-bess-confidence-competence-mismatch.md) — related

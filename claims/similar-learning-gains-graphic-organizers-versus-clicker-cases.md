@@ -58,3 +58,4 @@ Quasi-experimental matched comparison of two large-lecture introductory biology 
 - [Classes that use no group worksheets are predicted to have consistently small effect sizes, comparable to fully lecture classes, even when other active learning strategies are used](no-group-worksheets-small-effect-sizes.md) — related
 - [Participation in the SUR CURE did not compromise understanding of fundamental biological concepts covered in lecture](cure-does-not-compromise-fundamental-content.md) — related
 - [PBL students showed significantly greater post-test gains in conceptual understanding and problem-solving than lecture-based controls, with a very large effect size (Cohen's d = 1.85) versus a moderate one (d = 0.72)](pbl-physics-large-gains-conceptual-problem-solving.md) — related
+- [The control group showed no significant gain from pre-test to post-test on either biology measure](control-group-no-significant-gain-biology.md) — related

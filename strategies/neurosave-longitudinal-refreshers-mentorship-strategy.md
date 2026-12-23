@@ -63,6 +63,7 @@ Because retention at follow-up was variable, the article recommends that a singl
 - [Full-day standardisation workshops to consolidate quality-control procedures](qc0-standardisation-workshops.md)
 - [Keep learners connected with experts after continuing education ends, for example through mentorship](post-workshop-expert-connection-mentorship.md)
 - [Schedule recurring, posting-targeted IPC refresher training throughout internship rather than a single entry-level session](recurring-posting-targeted-ipc-refresher-training.md)
+- [Use the brief workshop as an entry module embedded in existing courses with longitudinal reinforcement toward clinical placement](teamstepps-workshop-as-entry-module-strategy.md)
 
 ## Examples
 -

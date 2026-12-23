@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Pavlova IV 2021: groups were assigned but students were analysed as independent · Pavlova IV 2021 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i?` Pre-to-Post SRBCI scores improved significantly more for CURE students than for matched traditional students in both semesters and the combined semesters (p<0.001 combined). [→ Pavlova IV 2021](#pavlova-iv-2021)

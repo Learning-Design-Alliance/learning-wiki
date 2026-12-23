@@ -53,6 +53,7 @@ The article frames grading as a choice between two conceptions: grading students
 
 - [Grading by contract: students propose specific work and criteria within teacher-presented options](../principles/competency-based-assessment.md)
 - [Cohen-type standard-setting method](../research-methods/cohen-type-standard-setting-method.md)
+- [Group learners by a criterion-referenced institutional passing threshold and use proficient peers as a descriptive benchmark, not an inferential control](../strategies/criterion-referenced-70-percent-cohort-grouping-strategy.md)
 
 ## Key Sources
 - Ericksen, S. C. (1976). Grading by Contract. Memo to the Faculty, n57. https://eric.ed.gov/?id=ED127854

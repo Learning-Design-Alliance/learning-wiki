@@ -49,3 +49,4 @@ Mann-Whitney comparison of HbA1c change between 21 participants under BHW whose 
 - [Cohort HbA1c fell from pre-test to post-test over one year after integrating primary diabetes care with existing health services, in a single-group pre-post study](filtdare-integration-reduces-hba1c.md) — related
 - [Community health workers (BHW) show larger knowledge gains from training than formally credentialed healthcare workers](bhw-larger-knowledge-gains-than-formal-workers.md) — related
 - [Adding simulation education and case management to standard DSME produced a significantly greater HbA1c decrease than DSME alone over 6 months in adults with type 2 diabetes](se-cm-added-to-dsme-greater-hba1c-reduction-t2dm.md) — related
+- [Patients whose physicians received role-playing–based intensive training had a higher HbA1c control rate at 6 months than patients whose physicians received regular training](roleplay-physician-training-hba1c-control-6-months.md) — related

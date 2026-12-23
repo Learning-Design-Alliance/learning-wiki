@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Chowarat Lampai & Apisak Sukying 2023: the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i3` Production test (L1TT) scores of form-meaning links improved significantly from pre-test to post-test after audio-visual instruction, with a large effect size (d = 2.29). [→ Chowarat Lampai & Apisak Sukying 2023](#chowarat-lampai-apisak-sukying-2023)

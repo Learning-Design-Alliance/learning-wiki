@@ -13,7 +13,7 @@ generated:
 # Attention
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 307 claims (196 show a difference, 65 mixed, 46 no difference) · 226 studies (97 causal, 46 associational, 38 review, 18 quant-synthesis, 11 qualitative, 10 design, 6 theoretical), `q1`–`q4` · 53 of 226 report an effect size · 295 claims rest on one study
+> **Evidence** · 308 claims (197 show a difference, 65 mixed, 46 no difference) · 227 studies (98 causal, 46 associational, 38 review, 18 quant-synthesis, 11 qualitative, 10 design, 6 theoretical), `q1`–`q4` · 53 of 227 report an effect size · 296 claims rest on one study
 
 ## Description
 How long a learner can sustain focus, and how readily something else takes it. Distinct from [working memory](working-memory.md): attention governs what *reaches* the store, capacity governs what it holds. It converts into segment length, distractor design, and how much a page may hold in one uninterrupted run. The design lever is mostly subtractive — the strongest findings here are about what to remove [-M].
@@ -354,6 +354,7 @@ How long a learner can sustain focus, and how readily something else takes it. D
 - [A proposed counseling program reduced mind wandering among students of the experimental group compared to the control group at post-test](../claims/counseling-program-reduces-mind-wandering-versus-control.md) [+M] — measured as an outcome of the instruction studied
 - [Traditional culture picture book intervention improves preschool children's cognitive function indicators including sustained attention, working memory and Stroop reaction time](../claims/picture-book-intervention-improves-cognitive-functions.md) [+M] — measured as an outcome of the instruction studied
 - [Within the experimental group, mind wandering scores decreased significantly from pre-test to post-test after the counseling program](../claims/mind-wandering-decrease-pre-to-post-experimental-group.md) [+M] — measured as an outcome of the instruction studied
+- [Experimental-group children significantly improved in maintaining stable attention for more than 10 minutes while controls did not](../claims/game-intervention-sustained-attention-gain.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does making material more interesting with details that do not carry the target cost learning?* [Interesting but irrelevant details can impair comprehension and transfer, with effects that vary with the material and the learner](../claims/seductive-details-effect.md) [+S]

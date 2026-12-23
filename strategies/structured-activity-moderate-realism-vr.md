@@ -49,6 +49,7 @@ The article recommends that shared VR learning environments employ structured ac
 - [Virtual Reality Immersive Training](virtual-reality-immersive-training.md)
 - [Virtual Reality Simulations](virtual-reality-simulations.md)
 - [Simulations](simulations.md)
+- [Add collaborative tasks, peer discussion, and group problem-solving to VR-supported humanities lessons](add-collaborative-tasks-to-vr-humanities-instruction.md)
 
 ## Examples
 -

@@ -13,7 +13,7 @@ generated:
 # Collaboration
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 241 claims (184 show a difference, 37 mixed, 20 no difference) · 209 studies (82 causal, 34 review, 28 qualitative, 23 associational, 21 design, 13 quant-synthesis, 8 theoretical), `q1`–`q3` · 24 of 209 report an effect size · 239 claims rest on one study
+> **Evidence** · 243 claims (186 show a difference, 37 mixed, 20 no difference) · 211 studies (84 causal, 34 review, 28 qualitative, 23 associational, 21 design, 13 quant-synthesis, 8 theoretical), `q1`–`q3` · 24 of 211 report an effect size · 241 claims rest on one study
 
 ## Description
 Collaboration is the ability to work with a diverse group toward a common goal: putting forward one's own ideas, listening to others' thoughts and needs, being flexible and compromising, and sharing responsibility for the result. It is measured in several ways, including observation, self-report, rating scales, standardised measures and performance tasks.
@@ -280,7 +280,7 @@ It overlaps with [social awareness and relationship skills](social-awareness-and
 - [Four themes affect social interdependence in online collaborative learning: communication, task-sharing process, perception of other groups, and working facilities](../claims/four-themes-social-interdependence-ocl.md) [~M] — measured as an outcome of the instruction studied
 - [Online groups transition more quickly to smaller-group or individual work with minimal discussion during integration, unlike face-to-face groups](../claims/online-task-sharing-smaller-units.md) [~M] — measured as an outcome of the instruction studied
 - [The escape room improves cooperative-learning dimensions relative to lecture, with small-to-medium effect sizes and no difference in group processing](../claims/escape-room-cooperative-learning-gains.md) [~M] — measured as an outcome of the instruction studied
-- [The SciPreneur skill aspects of critical thinking, problem-solving, communication, collaboration, observation, and creativity could be improved through CEL-BaDiS Up activities](../claims/scipreneur-aspects-improved-celbadis.md) [+M] — measured as an outcome of the instruction studied
+- [The authors conclude from questionnaire self-reports that CEL-BaDiS Up activities can improve six SciPreneur skill aspects: critical thinking, problem-solving, communication, collaboration, observation, and creativity](../claims/scipreneur-aspects-improved-celbadis.md) [+M] — measured as an outcome of the instruction studied
 - [Interpersonal relations of experimental students were not enhanced despite cooperative learning embedded in the programs](../claims/gift-interpersonal-relations-not-enhanced.md) [-M] — measured as an outcome of the instruction studied
 - [Students attending ASSC reported collaboration and teamwork, including leading collaborative activities, as a dominant acquired skill](../claims/assc-collaboration-teamwork-skill.md) [+M] — measured as an outcome of the instruction studied
 - [Teachers rated peer feedback's contribution to competence development highest for teamwork (M = 4.9), followed by critical reflective thinking and communication (M = 4.80)](../claims/peer-feedback-highest-agreement-teamwork-nursing-teachers.md) [+W] — measured as an outcome of the instruction studied
@@ -297,6 +297,8 @@ It overlaps with [social awareness and relationship skills](social-awareness-and
 - [SVVR training does not significantly improve teamwork among inexperienced volunteers compared with no training](../claims/svvr-no-teamwork-improvement.md) [-M] — measured as an outcome of the instruction studied
 - [Collaboration develops through a four-phase process: relationship initiation, partnership consolidation, collaborative implementation, and outcome optimization](../claims/four-phase-collaboration-process.md) [+M] — measured as an outcome of the instruction studied
 - [Instructor-rated learning performance differed among the three groups in course engagement, teamwork collaboration, problem-solving ability, and overall performance](../claims/mdtbl-instructor-rated-engagement-teamwork-problem-solving-differences.md) [+W] — measured as an outcome of the instruction studied
+- [Students in peer-led swimming instruction reported higher satisfaction, learning initiative, collaborative communication and self-rated swimming skill than students in traditional instruction](../claims/peer-led-higher-satisfaction-and-learning-experience.md) [+W] — measured as an outcome of the instruction studied
+- [Students in the AI–VR+peer configuration more frequently described collaborative sense-making, normalization of uncertainty, and reduced emotional threat in qualitative reflections](../claims/peer-config-reflections-collaborative-sensemaking.md) [+W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Measuring Student Collaboration** (Evans et al., 2020): a guide to collaboration measures of several types: observation, self-report, rating scales, standardised measures and performance assessments.

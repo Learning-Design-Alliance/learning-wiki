@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Mendoza-Muñoz 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` The experimental group improved significantly on the total physical competence domain and its component tests (p < 0.001), except the plank test (p = 0.260). [→ Mendoza-Muñoz 2022](#mendoza-munoz-2022)

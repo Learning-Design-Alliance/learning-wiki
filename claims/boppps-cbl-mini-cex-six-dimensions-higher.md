@@ -83,3 +83,9 @@ Null result within the same randomized trial's Mini-CEX assessment: physical exa
 - [Blended teaching improved every CINS dimension, with the largest between-group difference in critical thinking and reasoning](blended-teaching-improves-all-cins-dimensions.md) — related
 - [The segmented teaching group scored higher than the traditional group on six Mini-CEX aspects: history taking, physical examination, professionalism, doctor-patient communication, organizational efficiency, and comprehensive abilities](segmented-teaching-higher-mini-cex-six-aspects.md) — related
 - [Two further trials' skill outcomes, which could not be pooled, both favoured AI assistance](unpooled-skill-outcomes-favour-ai.md) — related
+- [Teachers in the BOPPPS-PBL group reported higher self-efficacy for questioning, assessment, alternative strategies and fostering critical thinking](boppps-pbl-teacher-self-efficacy.md) — related
+- [FC combined with SNAPPS produced significantly higher Mini-CEX scores in history taking, physical examination, condition assessment, and clinical judgment](fc-snapps-higher-minicex-core-competencies.md) — related
+- [FC-SNAPPS showed no significant advantage over lecture-based teaching in doctor-patient communication or professional behavior](fc-snapps-no-gain-communication-professionalism.md) — related
+- [Mini-CEX dimensional scores improve across most competencies from first to final encounter, except humanistic qualities and professionalism](mini-cex-dimension-gains-humanistic-null.md) — related
+- [No significant SBL-LBL difference in Mini-CEX pre-procedure preparation or communication and humanistic care](minicex-no-difference-communication-preparation.md) — related
+- [SBL interns scored significantly higher than LBL interns in six Mini-CEX technical and professional domains](sbl-higher-minicex-technical-domains.md) — related

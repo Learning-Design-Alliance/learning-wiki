@@ -1,0 +1,55 @@
+---
+type: claim
+title: Posttest problem-solving scores were higher in the experimental group than the control group but the difference was not statistically significant
+description: Posttest problem-solving scores were higher in the experimental group than the control group but the difference was not statistically significant
+id: sbl-polya-go-posttest-control-difference-not-significant
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-23
+evidence_strength: weak
+newest_evidence: 2026
+sources:
+  - id: lapon-jirasophin-2026
+    resource: "https://doi.org/10.5430/wje.v16n2p17"
+    title: "Lapon Jirasophin. (2026). The Effects of Scenario-Based Learning Using Go on Problem-Solving Competency among Undergraduate Students: Integrating Polya’s Problem-Solving Framework. World Journal of Education. https://doi.org/10.5430/wje.v16n2p17"
+    author: Lapon Jirasophin
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: "?"
+---
+
+# Posttest problem-solving scores were higher in the experimental group than the control group but the difference was not statistically significant
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r?` · `q2`
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i?` The experimental group's posttest scores exceeded the control group's, but the between-group difference was not statistically significant. [→ Lapon Jirasophin 2026](#lapon-jirasophin-2026)
+
+## Evidence
+
+### Lapon Jirasophin 2026
+
+Lapon Jirasophin. (2026). The Effects of Scenario-Based Learning Using Go on Problem-Solving Competency among Undergraduate Students: Integrating Polya’s Problem-Solving Framework. World Journal of Education. https://doi.org/10.5430/wje.v16n2p17
+
+`q2 · i?` · `causal · r?`
+
+Between-group comparison in the same quasi-experiment comparing an experimental group receiving the instructional approach with a control group receiving conventional instruction. The article states the "difference was not statistically significant"; no effect size or test statistic is printed in the available text.
+
+> "Furthermore, although the posttest scores of the experimental group were higher than those of the control group, the difference was not statistically significant."
+
+## Discussion
+
+
+## Related Claims
+- [Undergraduate students taught with the scenario-based, Polya-integrated Go instructional approach showed higher problem-solving competency after the intervention than before](sbl-polya-go-improved-problem-solving-within-group.md) — related
+- [Across all four measured HOTS skills, the experimental group's posttest means exceeded the control group's, and pretest-posttest values were significantly linear](experiment-group-higher-means-all-skills.md) — related
+- [Computer-Based Problem Solving produced significantly higher HOTS post-test scores than expository learning among prospective primary teachers](cbps-significant-hots-gain-prospective-teachers.md) — reports the opposite
+- [Web-supported well-structured problem-solving instruction produced higher academic achievement in an introductory C programming course than web-supported traditional instruction](ps-instruction-higher-cp-achievement.md) — reports the opposite
+- [At-risk grade 3 students taught with the Problem Patterns approach showed significantly higher posttest ranks than control students](pp-approach-grade3-posttest-significant.md) — reports the opposite
+- [In Experiment 1, the three PEIM experimental groups exceeded the two control groups significantly in verbal problem-solving means at end-of-course evaluation](peim-experiment1-experimental-groups-exceed-control.md) — reports the opposite
+- [Prompted AI-supported learning raises overall post-test scores above both slide-based and unprompted AI conditions](prompted-ai-raises-overall-post-test-score.md) — reports the opposite
+- [PBL-treated undergraduates produced higher-quality problem solutions than non-PBL controls](pbl-improves-solution-quality-malaysian-undergraduates.md) — reports the opposite

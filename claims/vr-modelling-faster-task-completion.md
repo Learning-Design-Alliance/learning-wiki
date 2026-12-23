@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Shakti Banerjee 2023: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` Average time to complete the water bottle modelling task was 18.15 min with VR-based software versus 21.12 min with conventional 3D software, a significant difference. [→ Shakti Banerjee 2023](#shakti-banerjee-2023)

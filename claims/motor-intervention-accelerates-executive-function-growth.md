@@ -34,6 +34,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i1` small
 > **Currency** · newest study 2024 · checked against its sources 2026-12-11 (automated, 2 of 2 entries) · not reviewed by a person
+> **Design limits** · Capio 2024: groups were assigned but students were analysed as independent · Capio 2024 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i1` In latent growth curve models, the intervention predicted a faster linear rate of growth in executive function (slope β = 0.14, p < 0.001). [→ Capio 2024](#capio-2024)
@@ -72,3 +73,4 @@ Results text accompanying Fig. 3 and Table 4 states executive function "demonstr
 - [Faster object control skill growth predicted higher initial status and faster growth of executive function](faster-object-control-growth-predicts-executive-function-growth.md) — related
 - [A year-long errorless motor skills intervention accelerated the development of object control skills in young children](motor-intervention-accelerates-object-control-growth.md) — related
 - [Children with higher initial object control or executive function status showed slower subsequent growth rates](higher-initial-status-slower-skill-growth.md) — related
+- [Post-intervention, the experimental group showed positive changes across all key parameters, with the most pronounced growth in cognitive interest and learning-behavioral engagement and more moderate executive regulation dynamics](constructive-play-intervention-positive-changes-experimental-group.md) — related

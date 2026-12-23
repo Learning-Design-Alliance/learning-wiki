@@ -81,3 +81,4 @@ Experimental study with N = 178 pre-service teachers working on simulations of p
 - [Collaboration format (individual vs. dyad) was experimentally manipulated alongside feedback format in simulation-based teacher learning](individual-versus-dyad-simulation-collaboration.md) — related
 - [The field's greatest need is an extensive experimental and critical study of the relative diagnostic value of available individual tests, followed by establishment of norms](need-for-critical-study-of-test-relative-value-and-norms.md) — related
 - [Students criticized the feedback for limited adaptivity to individual, valid alternative solution approaches](llm-feedback-limited-adaptivity.md) — related
+- [FIT-based adaptive feedback raises VR learners' motivation more than static feedback](fit-adaptive-feedback-raises-vr-motivation.md) — related

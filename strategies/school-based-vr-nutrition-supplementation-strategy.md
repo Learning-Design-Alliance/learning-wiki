@@ -51,6 +51,9 @@ The authors recommend considering VR in intervention design for community settin
 - [Deploy evidence-based serious games as a health promotion tool for disseminating national dietary guidelines, with classroom implementation research](serious-games-dietary-guideline-dissemination-strategy.md)
 - [Use immersive VR headset training as a feasible, accessible option for robotic set-up training in resource-limited settings](ivr-resource-limited-robotic-setup-training-strategy.md)
 - [Deploy 'Tuberculosis Alert' beyond classrooms in community outreach, awareness campaigns, and screening-related educational activities](tb-alert-community-outreach-deployment.md)
+- [Deploy low-cost smartphone-based VR with structured teacher guidance as a scalable, equitable route to improving STEM learning in resource-limited rural schools](low-cost-smartphone-vr-rural-stem-strategy.md)
+- [Implement classroom VR instruction with a scaffolded multi-week sequence, shared headsets with turn-taking, and a constant instructional structure across conditions](scaffolded-turn-taking-vr-classroom-implementation.md)
+- [Use smartphones with low-cost Cardboard VR headsets to bring culturally grounded immersive learning to under-resourced Indigenous communities](smartphone-cardboard-vr360-digital-inclusion-strategy.md)
 
 ## Examples
 -

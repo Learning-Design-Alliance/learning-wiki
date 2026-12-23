@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 1963 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Kleinsmith and Kaplan 1963: the intervention came bundled with another change (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q3 i?` Word-number pairs learned under high arousal were recalled significantly less well than low arousal pairs at immediate recall, but significantly better after 1 wk. [→ Kleinsmith and Kaplan 1963](#kleinsmith-and-kaplan-1963)

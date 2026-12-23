@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Kannikar Intawong 2025: no comparison group (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i?` Participants spent the most time in the Interactive Game Zone (M = 15.3 min), followed by Motion Showcase (9.9 min), Video and AI Interaction (8.4 min), and Knowledge Exhibition (5.4 min). [→ Kannikar Intawong 2025](#kannikar-intawong-2025)

@@ -84,3 +84,7 @@ Table 8 comparison of average scores shows the control group began higher (43.91
 - [Control groups using traditional prototyping showed greater improvement in AAPS scores than experimental groups using 3D printing](control-group-greater-aaps-improvement-3dp-study.md) — reports the opposite
 - [Medical students' communication skills OSCE scores increased modestly but nonsignificantly over one academic year](osce-communication-gain-nonsignificant-one-year.md) — related
 - [The VR group outperformed the control group on post-tests across all five STEM topics, with the highest gains in Trigonometry and Human Anatomy and Physiology](vr-outperforms-across-stem-topics.md) — related
+- [The experimental group's average learning gain (M = 21.32, SD = 26.80) was descriptively larger than the control group's (M = 7.03, SD = 19.60)](descriptive-learning-gain-comparison.md) — related
+- [All 16 students in the STEM PjBL group improved from pre-test to post-test (median gain 27 points), whereas in the control group 14 of 16 improved (median gain 4.5 points)](pjbl-optics-individual-gain-distribution.md) — related
+- [Experimental post-test scores exceed regional normative data with large effect sizes](post-test-exceeds-regional-norms-large-effects.md) — related
+- [Classes 11B and 11V were selected as experimental and control groups because their pretest means differed by only 0.4 percentage points](pretest-baseline-equivalence-0-4-percentage-points.md) — related

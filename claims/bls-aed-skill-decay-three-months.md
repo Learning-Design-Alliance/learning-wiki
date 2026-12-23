@@ -55,3 +55,4 @@ Prospective follow-up of the same randomised layperson cohorts (n=65 two-stage, 
 - [Three months after training, laypersons taught BLS/AED with a two-stage teaching technique show no difference in skill retention compared to those taught with a four-stage technique](two-stage-vs-four-stage-bls-aed-retention-null.md) — related
 - [Complex spinal manipulation skills decline significantly within at least 6 months regardless of instructional method](spinal-manipulation-skills-decline-six-months.md) — related
 - [Overall basic life support technique scores improved significantly after simulation training and were maintained at 12 months](cl-bls-overall-technique-gain-retained-12-months.md) — related
+- [Residents reported significantly greater self-confidence in performing the surgical technique at both initial training and six-month follow-up, with confidence declining for both techniques](greater-confidence-surgical-technique.md) — related

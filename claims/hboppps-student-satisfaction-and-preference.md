@@ -81,3 +81,4 @@ The final questionnaire item asked Class 2019 students about their future teachi
 - [Students suggested a hybrid online-offline teaching format and higher-fidelity simulators to improve the course](student-suggestions-hybrid-teaching-fidelity.md) — related
 - [Field-trial participants were generally satisfied but most had difficulty recovering from problems or mistakes](field-trial-satisfaction-recovery-difficulty.md) — related
 - [Students in the SLP cohort reported high engagement and satisfaction, with 79.8% using the platform in every class and 93.3% satisfied or very satisfied](slp-high-engagement-satisfaction-2022-cohort.md) — related
+- [Intervention-group students reported favorable perceptions: 90.9% found the blended model useful, 86.4% reported better engagement, and 78.4% preferred the question-based model](perceptions-favor-blended-dental-model.md) — related

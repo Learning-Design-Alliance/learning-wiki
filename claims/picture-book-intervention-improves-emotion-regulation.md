@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Wang J 2026: groups were assigned but students were analysed as independent · Wang J 2026 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i3` After 12 weeks, the experimental group showed significantly better accuracy of emotion recognition, expression normativity, strategy usage rate, and shorter negative-emotion duration than the control group, with Cohen's d 1.23–2.15. [→ Wang J 2026](#wang-j-2026)
@@ -71,3 +72,5 @@ Post-intervention comparison in the Discussion section of the same cluster rando
 - [The structured picture-book intervention reshaped the ability–negative-strategy link: significantly negative posttest correlation in the intervention group, significantly positive in the passive-exposure control group](ability-negative-strategy-correlation-reshaped.md) — related
 - [The picture book intervention's long-term stability and generality are unestablished: regional convenience sample, no active control, and uncontrolled confounders](picture-book-intervention-evidence-limits.md) — related
 - [The picture-book intervention increased positive emotion-regulation strategy use relative to control, while the negative-strategy between-group difference did not reach significance](picture-book-strategy-type-group-interaction.md) — related
+- [Descriptive perception-scale results indicated more favorable student engagement in the PBL–STEAM–UDL condition across emotional engagement, cognitive persistence, and emotional regulation](descriptive-engagement-favorable-pbl-steam-udl.md) — related
+- [Mixed ANOVA shows significant Group × Time interactions for the primary outcomes in the randomized controlled trial](soroban-intervention-group-time-interaction-primary-outcomes.md) — related

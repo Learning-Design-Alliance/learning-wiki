@@ -56,3 +56,4 @@ Same one-group quasi-experiment (forty third-year English majors), measured with
 - [Emotion regulation training was associated with lower speaking anxiety after baseline adjustment in Chinese undergraduate EFL learners](ert-efl-speaking-anxiety-reduction.md) — related
 - [Eight weeks of emotion regulation training was associated with a multivariate group difference in adjusted speaking anxiety, academic engagement, and oral performance among Chinese undergraduate EFL learners](ert-efl-multivariate-outcome-association.md) — related
 - [Emotion regulation training was associated with higher oral performance after baseline adjustment in Chinese undergraduate EFL learners](ert-efl-oral-performance-improvement.md) — related
+- [Training in Wolters' motivational regulation strategies significantly reduces posttest test anxiety among undergraduate students after adjustment for pretest scores](motivational-regulation-training-reduces-test-anxiety.md) — related

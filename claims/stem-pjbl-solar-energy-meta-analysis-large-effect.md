@@ -1,0 +1,49 @@
+---
+type: claim
+title: "Meta-analysis finds a large overall effect of STEM–PjBL in solar energy education on students' research and engineering activities (d = 1.75)"
+description: "Meta-analysis finds a large overall effect of STEM–PjBL in solar energy education on students' research and engineering activities (d = 1.75)"
+id: stem-pjbl-solar-energy-meta-analysis-large-effect
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-23
+evidence_strength: moderate
+newest_evidence: 2026
+sources:
+  - id: sherzod-ramankulov-2026
+    resource: "https://doi.org/10.1038/s41598-026-55791-4"
+    title: "Sherzod Ramankulov, Ali Coruh, Makpal Nurizinova, Mazhyn Skakov, Nurkozha Zhaksylyk & Bakitzhan Kurbanbekov. (2026). Impact of STEM Project-Based Learning on research autonomy and engineering thinking in solar energy education. Scientific Reports. https://doi.org/10.1038/s41598-026-55791-4"
+    author: "Sherzod Ramankulov, Ali Coruh, Makpal Nurizinova, Mazhyn Skakov, Nurkozha Zhaksylyk & Bakitzhan Kurbanbekov"
+    q: 3
+    i: 3
+    kind: quant-synthesis
+    rigour: 2
+---
+
+# Meta-analysis finds a large overall effect of STEM–PjBL in solar energy education on students' research and engineering activities (d = 1.75)
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i3` large
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q3 i3` Across 15 empirical studies, STEM Project-Based Learning in solar/renewable energy education shows a large, statistically significant pooled effect (d = 1.75; 95% CI [1.29, 2.22]; p < 0.001) on students' research, engineering, and applied skills. [→ Sherzod Ramankulov 2026](#sherzod-ramankulov-2026)
+
+## Evidence
+
+### Sherzod Ramankulov 2026
+
+Sherzod Ramankulov, Ali Coruh, Makpal Nurizinova, Mazhyn Skakov, Nurkozha Zhaksylyk & Bakitzhan Kurbanbekov. (2026). Impact of STEM Project-Based Learning on research autonomy and engineering thinking in solar energy education. Scientific Reports. https://doi.org/10.1038/s41598-026-55791-4
+
+`q3 · i3` · `quant-synthesis · r2`
+
+Random-effects meta-analysis of 15 empirical studies published 2015–2025, selected via PRISMA from Web of Science, Scopus, and Google Scholar. The pooled "mean effect size was d = 1.75, with a 95% confidence interval ranging from 1.29 to 2.22"; the Z-test (Z = 7.39; p < 0.001) rejected the null hypothesis.
+
+> "The mean effect size was d = 1.75, with a 95% confidence interval ranging from 1.29 to 2.22. This indicates that the intervention demonstrates an above-average and statistically significant effect"
+
+## Discussion
+
+
+## Related Claims
+- [Study effects of STEM–PjBL in solar energy education are heterogeneous, with moderate overall I² but high residual heterogeneity](stem-pjbl-solar-studies-heterogeneity.md) — related
+- [Controlled experiment: STEM–PjBL and control groups did not differ at pre-test but did at post-test, with a large effect (d = 1.27)](stem-pjbl-solar-experiment-post-test-difference.md) — a narrower finding that bears on this claim

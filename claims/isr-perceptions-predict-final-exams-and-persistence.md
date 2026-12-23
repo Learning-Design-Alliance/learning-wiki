@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q2`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Robinson et al. 2019: no comparison group (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q2 i?` A one-unit increase in student and instructor ISR perceptions is associated with final exam increases of 0.22 and 0.58 GPA units respectively; in joint models only instructor perceptions remained associated (B = 0.50). [→ Robinson et al. 2019](#robinson-et-al-2019)

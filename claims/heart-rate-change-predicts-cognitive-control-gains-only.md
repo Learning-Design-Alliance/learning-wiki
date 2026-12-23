@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Moreau David 2017: no comparison group · Moreau David 2017 (2): no comparison group (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q2 i?` Change in resting heart rate was a reliable predictor of Cognitive Control gains in the HIT group (BF10 = 6.34) but not Working Memory gains (BF10 = 0.56). [→ Moreau David 2017](#moreau-david-2017)

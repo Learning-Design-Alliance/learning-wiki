@@ -46,6 +46,7 @@ Because PBLCCS improved critical thinking but not curiosity, the authors recomme
 ## Related Strategies
 
 - [Label interventions as SDL only when learners have genuine autonomy in resource selection and self-assessment](label-sdl-only-with-genuine-learner-autonomy.md)
+- [Pair game-based learning with explicit metacognitive scaffolding and structured teacher guidance when targeting learner autonomy](gbl-with-metacognitive-scaffolding-for-autonomy.md)
 
 ## Examples
 -

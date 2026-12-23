@@ -41,6 +41,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2007 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Große 2007: no comparison group · Große 2007 (2): no comparison group · Große 2007 (3): no comparison group (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q3 i3` In the correct-and-incorrect conditions of Experiment 1, correct self-explanations correlated with near and far transfer (r = .74 each). [→ Große 2007](#groe-2007)

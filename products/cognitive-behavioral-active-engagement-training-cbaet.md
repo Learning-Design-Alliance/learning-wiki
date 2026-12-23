@@ -22,8 +22,8 @@ CBAET is a CBT-informed active-engagement training programme developed by Ede an
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Cognitive behavioral active engagement training significantly improved primary school teachers' test item construction skills relative to a waitlist control at posttest and at both follow-ups](../claims/cbaet-improves-test-construction-skills.md) [+M]
-- [Years of practice significantly moderated teachers' test construction skill scores after CBAET, with teachers of 16 or more years scoring highest](../claims/years-of-practice-moderates-cbaet-gains.md) [~M]
+- [Cognitive behavioral active engagement training raised primary school teachers' self-reported test item construction skills relative to a waitlist control at posttest and at both follow-ups](../claims/cbaet-improves-test-construction-skills.md) [+M]
+- [Teachers' self-reported test construction skill scores differed significantly by years of practice, highest among teachers with 16 or more years; whether experience changes the effect of CBAET was not tested](../claims/years-of-practice-moderates-cbaet-gains.md) [~M]
 
 ## Related Products and Programmes
 -

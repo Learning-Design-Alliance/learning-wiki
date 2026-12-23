@@ -34,6 +34,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2022 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
+> **Design limits** · AL-Mugheed K 2022: the intervention came bundled with another change (online education) · AL-Mugheed K 2022 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i?` Post-observation, the game-based virtual reality phone application group had higher mean compliance domain scores than the traditional lecture group. [→ AL-Mugheed K 2022](#al-mugheed-k-2022)

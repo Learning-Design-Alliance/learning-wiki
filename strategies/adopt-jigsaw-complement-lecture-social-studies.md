@@ -51,6 +51,7 @@ Based on the finding that jigsaw students showed more favourable attitudes, the 
 ## Related Strategies
 
 - [Adopt Jigsaw in science teaching and train science teachers in its effective use](adopt-and-train-teachers-in-jigsaw-science.md)
+- [Prefer active learning processes, including the Jigsaw Technique, over passive lecture courses, attending to group dynamics](prefer-active-learning-jigsaw-nursing-courses.md)
 
 ## Examples
 -

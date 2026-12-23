@@ -97,3 +97,4 @@ The review reports that Xu (2022) "analyzed growth and fixed mindsets as separat
 - [Achievement level does not appear to moderate the growth mindset–SRL association: positive associations hold for low, average, and high achievers with comparable magnitudes](achievement-level-does-not-moderate-mindset-srl.md) — related
 - [Many growth mindset studies fail to demonstrate or report that the intervention changed students' mindsets, and mindset measures have validity problems](manipulation-checks-often-missing-or-failed.md) — related
 - [Deliberate practice behavior correlates with practice-specific expectancy-value beliefs but not consistently with non-practice-specific beliefs](dpt-correlates-practice-specific-ev-beliefs.md) — related
+- [Within the Treatment group, growth mindset was moderately associated with mathematics gains](growth-mindset-moderately-associated-with-math-gains.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: PjBL video-clip production increased nursing competency for high-risk newborns more than individual reflection tasks in a NICU practicum
-description: PjBL video-clip production increased nursing competency for high-risk newborns more than individual reflection tasks in a NICU practicum
+title: "Nursing students' self-reported competency for high-risk newborns rose more after PjBL video-clip production than after individual reflection tasks in a NICU practicum"
+description: "Nursing students' self-reported competency for high-risk newborns rose more after PjBL video-clip production than after individual reflection tasks in a NICU practicum"
 id: pjbl-video-clip-increases-nursing-competency-high-risk-newborns
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# PjBL video-clip production increased nursing competency for high-risk newborns more than individual reflection tasks in a NICU practicum
+# Nursing students' self-reported competency for high-risk newborns rose more after PjBL video-clip production than after individual reflection tasks in a NICU practicum
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Nursing students who participated in the PjBL program showed a significantly different pre-post pattern of nursing competency for high-risk newborns than the control group (group × time F = 8.23, p = 0.006). [→ Koo 2022](#koo-2022)
+`q2 i?` Nursing students who participated in the PjBL program showed a significantly different pre-post pattern of nursing competency for high-risk newborns than the control group (group × time F = 8.23, p = 0.006) (self-reported). [→ Koo 2022](#koo-2022)
 
 ## Evidence
 

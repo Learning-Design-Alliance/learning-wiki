@@ -70,3 +70,4 @@ Paired samples t-test within the experimental group (N = 58), which received fou
 - The control group receiving traditional word-list instruction showed no sufficiently significant progress in productive vocabulary size — reports the opposite
 - [Students showed significant improvement in vocabulary recognition and understanding from pre-test to post-test over the seven-week module](vks-pre-post-significant-improvement.md) — related
 - [Both the experimental and the control group improved significantly from pre-test to post-test](icpbl-both-groups-prepost-gains.md) — related
+- [Overall learning gains were observed across all three instructional groups, with mean post-test score of 6.37 (SD = 1.608) versus pre-test 3.8 (SD = 1.157)](all-groups-improved-pre-post.md) — related

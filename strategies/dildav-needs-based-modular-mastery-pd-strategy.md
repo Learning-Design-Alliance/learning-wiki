@@ -50,7 +50,8 @@ The article's implementation combines (a) deriving program content from a needs 
 - [Within the control group, the change from pre-test to post-test knowledge scores was not statistically significant](../claims/dildav-pilot-control-group-no-significant-change.md) [~W]
 
 ## Related Strategies
-- 
+
+- [Needs-assessment-based selection of program topics targeting adolescents' specific psychosocial challenges](teacher-needs-assessment-topic-selection-strategy.md)
 
 ## Examples
 -

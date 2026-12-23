@@ -58,3 +58,4 @@ Bootstrapped correlation-matrix community detection applied to incorrect FCI res
 - [Impetus misconceptions are the most dominant incorrect answers, with impetus-supplied-by-hit (I1) chosen by more than 70% of students answering incorrectly across attempts](impetus-misconceptions-most-dominant-fci.md) — related
 - [Latent class analysis identifies seven qualitatively different answer patterns, and most students change class between pretest and posttest](lca-seven-classes-class-shifts.md) — related
 - [MNCM-Bayes analysis of ~34,000 FCI administrations extracts 21 dimensions and yields 22 robust distractor patterns identifiable as misconceptions](mncm-bayes-34k-fci-21-dimensions-22-misconceptions.md) — related
+- [Descriptive distractor analyses showed mixed misconception-level change: treatment students' misconception-consistent responses decreased for some categories and increased for others](misconception-distractor-patterns-mixed.md) — related

@@ -47,3 +47,4 @@ ANOVA on a recall score (sum of five multiple-choice recognition items) in the r
 - [The recall disadvantage of multisensory VR is attributed to undesired cognitive load from manually handling low-cost VR goggles and the olfactory stimulus](vr-goggle-handling-undesired-cognitive-load.md) — related
 - [Both VR alone and VR with a congruent scent produced more creative tweet output (lower cosine similarity) than the plain 2D control video](vr-conditions-enhance-creativity.md) — related
 - [Olfactory stimulus combined with either VR or traditional 2D video prompted higher self-reported ratings of sensations and emotions related to immersion than plain 2D video](scent-conditions-higher-immersion-ratings.md) — related
+- [VR and video training produced similar step and sequence recall of the BESS shutdown procedure](vr-video-similar-sequence-recall.md) — related

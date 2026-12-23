@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q2` · `i0` negligible
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Lasse F. Lui 2025: no comparison group (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i0` The number of accuracy-focused tasks was not correlated with improved speed or accuracy on either the virtual or physical wire. [→ Lasse F. Lui 2025](#lasse-f-lui-2025)

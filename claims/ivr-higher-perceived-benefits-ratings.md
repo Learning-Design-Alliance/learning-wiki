@@ -64,3 +64,4 @@ Post-operation Likert questionnaire in the randomized trial: "the participants r
 - [VSP trainees report higher training satisfaction than academic-study controls](vsp-higher-training-satisfaction.md) — related
 - [Technology acceptance was high for both VR variants, with the simpler controller-based VRlow rated significantly easier and more enjoyable than the hand-tracking VRhigh](vrlow-higher-technology-acceptance-than-vrhigh.md) — related
 - [VR-arm students report significantly higher satisfaction than traditional-visit students on all satisfaction variables except the environment variable](vr-higher-satisfaction-except-environment.md) — related
+- [Technology acceptance differed significantly across the six training formats on all three TAM scales, with iVR classroom the only condition significantly different from training-as-usual on every scale after Bonferroni correction](tam-scales-differ-across-formats-ivr-classroom-consistent.md) — related

@@ -54,3 +54,4 @@ Randomized block design with treated control group (speech training) and repeate
 - [Explicit reflection on epistemic beliefs during science units has been followed by changes in student teachers' epistemic beliefs](explicit-reflection-interventions-change-teacher-beliefs.md) — related
 - [Justification-dimension epistemic beliefs increased on average from pre- to post-test in both assessment versions](justification-eb-mean-increase-inclusive-science.md) — related
 - [Students learning with an extensive UDL environment did not outperform students learning in a multiple-representations environment on epistemic beliefs](udl-environment-no-outperformance-epistemic-beliefs.md) — related
+- [The citizen science intervention did not significantly change elementary students' epistemic beliefs about the source of scientific knowledge](cs-intervention-no-effect-source-epistemic-beliefs.md) — related

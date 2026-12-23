@@ -41,6 +41,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Suprihatin 2023: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Suprihatin 2023 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent · Suprihatin 2023 (3): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` The experimental class taught with the scientific-approach book scored significantly higher on the posttest of scientific writing than the control class taught with lecturing-method books. [→ Suprihatin 2023](#suprihatin-2023)
@@ -86,3 +87,4 @@ Figure 1 posttest score distribution (captioned critical thinking ability): "The
 - [The scientific-approach instructional book influenced psychomotor and affective learning outcomes but not cognitive outcomes](domain-effects-scientific-approach-book.md) — related
 - [The scientific-approach book group outscored the lecturing group on five scientific-writing aspects but the control group scored higher on the linguistics aspect](scientific-approach-book-aspect-level-writing-gains.md) — possibly the same claim (merge candidate)
 - [Students taught with Inquiry Collaboration Project Based Learning achieved higher post-test scores in the Indonesian language course than students taught by lecturing](icpbl-posttest-achievement-higher-than-lecture.md) — related
+- [Undergraduate students taught research proposal writing with a project-based interactive e-book scored higher on the posttest than students taught conventionally, with a large standardized difference (d = 1.49)](pjbl-interactive-ebook-posttest-proposal-writing.md) — related

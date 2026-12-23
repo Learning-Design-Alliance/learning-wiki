@@ -60,3 +60,6 @@ Single-group pretest–posttest quasi-experiment with 80 OR nurses at one tertia
 - [Intensive care nurses have significantly higher MDRPI knowledge scores than nurses working in surgical and internal clinics](icu-nurses-higher-mdrpi-knowledge-than-ward-nurses.md) — related
 - [Experimental-group students' mean knowledge scores rose from 54.78 to 81.69 after using the interactive e-book](ebook-within-group-gain-26-91.md) — a narrower finding that bears on this claim
 - [S-PBL in a maternity nursing practicum significantly improved nursing students' learning attitude compared with a traditional clinical practicum](s-pbl-improves-learning-attitude-nursing.md) — related
+- [Anaphylactic shock management knowledge scores rose significantly from pre- to post-training in both the PBL-only and simulation-integrated PBL groups](both-groups-significant-pre-post-knowledge-gains.md) — related
+- [Across the full cohort, mean scores rose from 62.4% pre-test to 81.7% post-test, a 19.3-point knowledge gain](cohort-knowledge-gain-19-3-points.md) — related
+- [In one single-group pretest-posttest study with no comparison group, scores were higher at post-test than pre-test on all four evaluation dimensions: usability (dz = 1.82), functionality (dz = 1.62), reliability (dz = 1.63), and educational content (dz = 1.96)](vr-haptic-dimension-paired-t-effects.md) — related

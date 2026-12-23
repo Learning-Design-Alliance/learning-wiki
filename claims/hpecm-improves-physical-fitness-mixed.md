@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Dai S 2024: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` With pre-test scores as covariates, the experimental class had significantly lower WHR and significantly higher lung capacity, 20-meter shuttle run, grip strength, and standing long jump scores than the control class for both male and female students. [→ Dai S 2024](#dai-s-2024)
@@ -53,3 +54,4 @@ Covariance analysis of physical fitness in the 12-week basketball quasi-experime
 - [Experimental-group children significantly improved balance beam, 10-m turnback run, and standing long jump performance after the innovative course](cl-experimental-group-motor-skill-gains.md) — related
 - [Control-group students gained hand grip strength more than TPSR-based basketball students](cl-control-greater-grip-strength-gain.md) — related
 - [Sports skill instruction produced greater physical fitness gains, with a significant gender difference in physical fitness](sports-skill-pe-greater-physical-fitness-gains.md) — related
+- [Physical fitness indicators — height, vital capacity, standing long jump and 50-m sprint time — are significantly correlated with 25-m breaststroke kick time at baseline in university students](fitness-indicators-correlate-breaststroke-kick-time.md) — related

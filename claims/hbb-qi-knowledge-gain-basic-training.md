@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Chaulagain DR 2021: the intervention came bundled with another change · Chaulagain DR 2021 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Mean knowledge score rose from 14.12 pre-basic to 15.91 post-basic during basic training (p < 0.001). [→ Chaulagain DR 2021](#chaulagain-dr-2021)

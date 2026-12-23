@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2022 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Chen Chen 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i?` After the three-month CCMT, the experimental group scored higher than the control group on total knowledge of cognition, on-line metacognition, and off-line metacognition. [→ Chen Chen 2022](#chen-chen-2022)

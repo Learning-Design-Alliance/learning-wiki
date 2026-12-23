@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Ryall T 2022: no comparison group · Ryall T 2022 (2): no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` A qualitative theme was that working with the MASK-ED™ character was an enjoyable way to learn that helped consolidate theory and practical skills. [→ Ryall T 2022](#ryall-t-2022)

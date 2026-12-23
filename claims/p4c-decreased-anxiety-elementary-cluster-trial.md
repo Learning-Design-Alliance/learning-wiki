@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3` · `i3` large
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Malboeuf-Hurtubise 2021: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i3` Elementary school students who received the P4C intervention showed significantly lower post-intervention anxiety than wait-list control students, partial η2 = 0.16. [→ Malboeuf-Hurtubise 2021](#malboeuf-hurtubise-2021)

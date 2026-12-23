@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Undergraduate students' classroom action research competency was higher after implementing the STEM lesson plans than before"
-description: "Undergraduate students' classroom action research competency was higher after implementing the STEM lesson plans than before"
+title: "Undergraduate students' self-rated classroom action research competency was higher after implementing the STEM lesson plans than before"
+description: "Undergraduate students' self-rated classroom action research competency was higher after implementing the STEM lesson plans than before"
 id: car-competency-increase-after-stem
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Undergraduate students' classroom action research competency was higher after implementing the STEM lesson plans than before
+# Undergraduate students' self-rated classroom action research competency was higher after implementing the STEM lesson plans than before
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Classroom action research competency of the students increased after implementing the STEM education lesson plans. [→ Apantee Poonputta 2021](#apantee-poonputta-2021)
+`q2 i?` Classroom action research competency of the students increased after implementing the STEM education lesson plans (self-reported). [→ Apantee Poonputta 2021](#apantee-poonputta-2021)
 
 ## Evidence
 

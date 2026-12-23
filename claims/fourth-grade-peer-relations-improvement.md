@@ -35,6 +35,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 3 causal `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Coelho V 2023: groups were assigned but students were analysed as independent · Coelho V 2023 (2): groups were assigned but students were analysed as independent · Coelho V 2023 (3): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` An interactive effect on mutual affection favored the comparison group, and no effects were found on comfort. [→ Coelho V 2023 (3)](#coelho-v-2023-3)

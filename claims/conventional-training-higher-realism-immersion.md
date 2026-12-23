@@ -82,3 +82,4 @@ Primary outcome domain C in the within-participants comparison of 20 students; W
 - [End-of-workshop evaluation scores did not differ between the VR and conventional groups](vr360-workshop-evaluation-no-difference.md) — related
 - [Students playing the serious game (VR or desktop) report significantly higher satisfaction and learning beliefs than students receiving a webcam-based conventional lecture, with VR highest](vr-serious-game-higher-satisfaction-than-lecture.md) — related
 - [Content relevance, visual quality, animation realism, learning-material quality, text clarity and transversal-skill development correlate with learners' intention to adopt VR training](correlates-of-vr-adoption-intention.md) — reports the opposite
+- [Students rated the immersive VR flight-simulation experience higher than the desktop experience on realism, immersion/usability, satisfaction/value, and overall training quality](vr-flight-sim-favorable-experience.md) — related

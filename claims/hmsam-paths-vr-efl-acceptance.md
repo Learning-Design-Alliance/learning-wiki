@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1` · `q2` · `i2`–`i3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Hsu Liwei 2024: no comparison group (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i3` Perceived ease of use significantly affected perceived usefulness (β = 0.735), curiosity (β = 0.695), joy (β = 0.706), and control (β = 0.723); perceived usefulness (β = 0.345) and joy (β = 0.340) significantly influenced behavioral intention, with perceived usefulness having a stronger effect than joy. [→ Hsu Liwei 2024](#hsu-liwei-2024)

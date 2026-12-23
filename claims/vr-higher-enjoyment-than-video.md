@@ -81,3 +81,6 @@ MANCOVA in the same randomized experiment (N = 91) using five enjoyment items fr
 - [No significant difference in overall quality of experience ratings across VR, 2D, audio, and text environments](no-qoe-difference-across-environments.md) — related
 - [VR simulation produces larger increments in self-efficacy in classroom management than a video viewing task](vr-higher-self-efficacy-than-video-classroom-management.md) — related
 - Slideshow outperformed immersive VR on science posttest despite higher headset motivation; segmenting the lesson improved scores — related
+- [Passive 360° video via HMD does not confer a significant physical-exam performance advantage over 2D computer displays in a randomized pilot study of 19 students](360-hmd-no-advantage-over-2d-physical-exam.md) — related
+- [Hands-on 3D model instruction significantly increased situational affective outcomes — lesson enjoyment, model construction interest, perceived mastery, perceived utility, and modeling skill need — relative to conventional instruction](affective-gains-3d-phage-model.md) — related
+- [Perceived presence does not differ significantly between 360° video viewed on computers and 360° video viewed with VR glasses](presence-no-difference-computer-vs-vr-glasses.md) — related

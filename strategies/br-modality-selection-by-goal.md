@@ -45,7 +45,10 @@ The article's future-directions section recommends that educators choose examina
 - [After removing poorly performing questions, physical specimens showed higher point biserial discriminatory capacity than VR, though both exceeded the accepted threshold](../claims/point-biserial-physical-higher-than-vr.md) [~W]
 
 ## Related Strategies
+
 - [Most students remained open to VR use in anatomy examinations despite preferring physical specimens](../claims/students-open-to-vr-despite-preference.md) [~M]
+- [Select VR modality by pedagogical criteria and design for cognitive load management](modality-by-context-and-load-design-strategy.md)
+
 ## Examples
 -
 

@@ -41,6 +41,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Pooja Ajayan 2025: groups were assigned but students were analysed as independent · Pooja Ajayan 2025 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent · Pooja Ajayan 2025 (3): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i?` No significant correlation between Concept Inventory and assessment scores was found in the control group, whereas significant correlations appeared in the experimental group for all assessments except the chemical kinetics final exam. [→ Pooja Ajayan 2025](#pooja-ajayan-2025)

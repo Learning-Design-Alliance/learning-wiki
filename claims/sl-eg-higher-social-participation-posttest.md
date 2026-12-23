@@ -61,4 +61,4 @@ Between-group posttest comparison on social participation: students "who were in
 
 ## Related Claims
 - [SL outcomes vary by study cycle, area of study, and prior participation in university service activities](sl-outcome-moderators-cycle-area-prior-service.md) — a narrower finding that bears on this claim
-- [Service-learning is associated with teamwork gains in the experimental group only, while leadership improves in both groups and civic-social competences show no between-group differences at posttest](sl-teamwork-gain-eg-only-leadership-both-groups.md) — related
+- [Self-reported teamwork rose only among service-learning students, while self-reported leadership rose in both groups and civic-social competences show no between-group differences at posttest](sl-teamwork-gain-eg-only-leadership-both-groups.md) — related

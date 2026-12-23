@@ -67,3 +67,4 @@ Study 2 (91 students, Circles unit): multivariate repeated measures ANOVA showed
 - [No condition differences between tutor versions on practiced skills or Study 1 dependent measures in either classroom study](no-condition-effects-practiced-tutor-skills.md) — related
 - [In the classroom study, students in all three tutor conditions made significant pretest-to-posttest learning gains](classroom-all-conditions-significant-learning-gains.md) — related
 - [Third-fifth grade students' target vocabulary scores rose significantly from pretest to posttest in one uncontrolled pre-post study of the Dragon's Lair WKe-Book](wkebook-dragons-lair-word-knowledge-gains.md) — related
+- [Both prompt and control groups showed significant pretest-to-posttest gains in declarative and procedural knowledge, with no between-group posttest differences](no-posttest-difference-proximity-prompts-vr.md) — related

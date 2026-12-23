@@ -48,6 +48,7 @@ The article recommends that the methods and technology used to train CMS users i
 ## Related Strategies
 
 - [Future training plans: software understanding and in-house Python instruction for operations staff](software-and-python-training-plan.md)
+- [Reuse recommendations: cluster-aware inference, documented analytic decisions, and ethical safeguards for secondary analysis](ai-vr-dataset-reuse-strategy.md)
 
 ## Examples
 -

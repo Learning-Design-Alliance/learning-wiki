@@ -93,3 +93,5 @@ Subjective-question sub-score from the same randomized comparison: "the stu- den
 - [BOPPPS-flipped classroom reform is linked to significantly higher regular academic grades in pediatric dentistry than traditional instruction](boppps-flipped-higher-regular-grades-pediatric-dentistry.md) — related
 - [Escape room participants scored significantly higher on final exams than non-participants in a quasi-experimental human physiology study](carrasco-er-participants-higher-final-exam.md) — related
 - [Observation-group students earned higher theoretical and practical exam scores than control-group students](sa-cbs-higher-theoretical-practical-scores.md) — related
+- [A BOPPPS-based peer instruction approach was associated with higher final physiology examination scores than lecture-based teaching in a class-based quasi-experiment](boppps-peer-instruction-higher-physiology-exam-scores.md) — related
+- [Undergraduates in the cross-grade collaborative learning group obtained significantly higher overall final examination scores than the lecture-based control group in a pharmaceutical practical course](collaborative-model-higher-final-exam-scores-pharma.md) — related

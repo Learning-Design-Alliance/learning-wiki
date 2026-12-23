@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Mona Ahmed Mohamed Gabr 2025: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q1 i?` The article argues that VR-based learning aligns with Atkinson and Shiffrin's Information Processing Learning Theory and describes sensory engagement, working memory activation, and long-term retention. [→ Mona Ahmed Mohamed Gabr 2025](#mona-ahmed-mohamed-gabr-2025)

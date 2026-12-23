@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Coggins JV 2023: no comparison group; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` A posthoc linear regression on combined grades showed EasyCBM Passage Fluency reading-rate and accuracy improvements accounted for 14% of the improvement in CCSS Reading Comprehension raw scores. [→ Coggins JV 2023](#coggins-jv-2023)

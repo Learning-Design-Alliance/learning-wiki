@@ -95,6 +95,7 @@ The review's forward-looking recommendations for VS teaching design: future devi
 - [Use commercial off-the-shelf VR as a complementary practice device for safety-critical control training, prioritizing interaction design for complex controls over adding vibrotactile feedback](vr-complementary-practice-safety-critical-controls.md)
 - [Design VR nursing education for inclusivity, shorter sessions, and device-specific tradeoffs, with international collaboration for standardization](vr-nursing-design-recommendations-inclusivity-collaboration.md)
 - [Train practising speech therapists in VR use, progress-tracking tools, and specified timing and frequency of VR in therapy](vr-slt-therapist-training-strategy.md)
+- [Use immersive interactive VR with real-time translation as a gateway to offline heritage engagement](vr-gateway-strategy-for-heritage-engagement.md)
 
 ## Examples
 -

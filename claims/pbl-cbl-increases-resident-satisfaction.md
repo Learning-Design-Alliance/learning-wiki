@@ -52,3 +52,4 @@ Satisfaction was measured on a 10-point scale questionnaire with a 100% response
 - [Most new teaching methods reduce dissatisfaction relative to LBL, with WeChat-based combinations most favoured by residents](new-methods-reduce-dissatisfaction-versus-lbl.md) — related
 - [Students report higher class satisfaction with CBL than with LBL (RR = 1.63)](cbl-higher-class-satisfaction-than-lbl.md) — related
 - [Students taught with PBL-CBL reported higher course satisfaction and teacher-student interaction than LBL students](pbl-cbl-higher-satisfaction-interaction.md) — a broader claim this one bears on
+- [Student satisfaction with real case-based learning does not differ significantly from satisfaction with lecture-based teaching, with both groups reporting high levels](cbl-satisfaction-not-different-lbl-midwifery.md) — related

@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2021 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Santyasa 2021: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-06)
 
 ## Subclaims
 `q3 i?` Critical thinking skills differ significantly between PjBeL and DeL students, with PjBeL higher (posttest M = 45.83 vs 38.88). [→ Santyasa 2021](#santyasa-2021)

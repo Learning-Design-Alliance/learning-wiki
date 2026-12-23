@@ -50,3 +50,4 @@ Logistic regression model with random intercept, controlling for prior CMV educa
 - [Maternity professionals' total knowledge scores rose significantly from pre-course to immediately post-course after completing the CMV eLearning course, in one uncontrolled pre-post study](cmv-elearning-increases-knowledge-scores.md) — related
 - [Knowledge gains from the CMV eLearning course decline by three months but remain significantly above pre-course levels](cmv-elearning-knowledge-retained-three-months.md) — related
 - [Knowledge improvement varies across course modules, with the largest gains where baseline knowledge was lowest and a ceiling effect for the counselling-role module](cmv-elearning-module-level-knowledge-variation.md) — related
+- [BPH students reached 100% technology awareness on 9 of 11 tools at T2, with six tools rising from 0% to 100%](technology-awareness-gains-hi471.md) — related

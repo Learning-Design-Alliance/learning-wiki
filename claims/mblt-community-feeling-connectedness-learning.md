@@ -41,6 +41,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q2` · `i2`–`i3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Çelik 2024: groups were assigned but students were analysed as independent · Çelik 2024 (2): groups were assigned but students were analysed as independent · Çelik 2024 (3): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i2` Connectedness was significantly higher in the experimental group (t(84) = 3.460, p = 0.001, d = 0.746). [→ Çelik 2024](#celik-2024)

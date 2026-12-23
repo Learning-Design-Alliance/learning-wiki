@@ -50,3 +50,4 @@ Exploratory non-parametric analyses (Kruskal–Wallis, Mann–Whitney U) of comp
 - [Healthcare professionals with prior triage experience triage VR MCI victims faster than those without, with no difference in triage correctness](prior-triage-experience-faster-vr-triage.md) — related
 - [Computer-recorded VR triage performance: correct triages of the first 10 victims ranged 4–10 (median 8) and triage took 3.10–15.57 minutes (median 7)](vr-triage-performance-descriptives.md) — related
 - [Previous multi-casualty experience, years in service, education level and age do not measurably affect triage accuracy or retention](background-variables-no-effect-on-triage-accuracy.md) — related
+- [The VR experience showed no significant gender differences in perceptions, but grade differences appeared only in prior VR familiarity](gender-grade-differences-vr-perceptions.md) — related

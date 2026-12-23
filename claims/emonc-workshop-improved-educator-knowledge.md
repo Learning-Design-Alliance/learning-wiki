@@ -51,3 +51,4 @@ Quasi-experimental pre-post study of 30 university midwifery educators in Kenya;
 - [Providers' hands-on resuscitation skills (OSCE B) scores declined significantly from immediately post-training to 4 and 9 months after training in one uncontrolled pre-post study](osce-b-skills-decline-after-training.md) — related
 - [Training on the updated EmONC-enhanced curriculum significantly improved midwifery educators' EmONC knowledge and confidence to teach EmONC](educator-training-improved-emonc-knowledge-confidence.md) — related
 - [Before-and-after studies of labor and partograph training report significant skill gains, including competency rising from 0% to 77.2% and 0% to 55% in virtual-classroom interventions](partograph-labor-elearning-prepost-competency-gains.md) — related
+- [All participants showed significant knowledge and skill improvements immediately after the 5-day BEmONC-based workshop](bemonc-workshop-significant-knowledge-skill-gains.md) — related

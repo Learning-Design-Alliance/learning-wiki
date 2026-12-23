@@ -14,7 +14,7 @@ grain_size: course
 # Mentored Small-Group Research Projects
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 28 claims (14 for, 13 mixed, 1 against) · 24 studies (11 design, 6 qualitative, 4 associational, 2 causal, 1 review), `q1`–`q3` · 1 of 24 report an effect size · 28 claims rest on one study
+> **Evidence** · 29 claims (15 for, 13 mixed, 1 against) · 27 studies (11 design, 6 qualitative, 5 causal, 4 associational, 1 review), `q1`–`q3` · 1 of 27 report an effect size · 28 claims rest on one study
 
 ## Description and scope
 
@@ -103,6 +103,7 @@ This pattern is scoped to a course-length project design. It is not a substitute
 5. **Report and present** (culminate): [Performance-Based Assessment](../elements/performance-based-assessment.md). Each group produces a written report or poster and presents it publicly to the community.
 
 ## Further evidence, not yet read against this model
+
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [A majority of students voluntarily took part in the research-proposal element, and the computer exercises and proposals gave students insights into research processes](../claims/research-proposal-participation-and-insights.md) [+M]
 - [Repeating one short lesson six times with small groups gave the mentee repeated opportunities to review and modify her classroom management strategies and build confidence](../claims/repeated-short-lessons-scaffold-mentee-behaviour-management.md) [~M]
@@ -110,6 +111,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [A second cohort given a peer-teaching task appeared to understand the module better, and the authors recommend the approach](../claims/second-cohort-peer-teaching-better-understanding.md) [+W]
 - [Academics reject the TD format in its current practice and favour replacing it with tutoring, while approving an exclusive cours-TD modality](../claims/td-rejected-tutorat-cours-td-approved.md) [~M]
 - [Get-started information from PEER gave participants in a three-person case study a roadmap: for one, from research interest to a viable DBER research question and project; for another, for moving an existing project forward](../claims/get-started-information-roadmap-dber.md) [~M]
+- [Thematic analysis identified exemplary peer mentorship, tiered bidirectional knowledge transfer, and transformation of positive peer pressure into intrinsic motivation as three interrelated potential mechanisms of the model](../claims/three-mechanisms-cross-grade-collaborative-learning.md) [+W] — attached 2026-12-23 from Hu W et al. (2026), which proposed "Successful cross-grade collaborative learning implementation requires well-aligned progressive project design, clear role division with pre-service mentor training, and repositioning instructors as designers and facilitators".
 
 ## Related Patterns
 - [Problem-Based Learning](../patterns/problem-based-learning.md): this pattern's problems are open research topics, often drawn from mentors' own work, pursued by stable groups with a near-peer mentor whose direction fades, and it ends in a public report.

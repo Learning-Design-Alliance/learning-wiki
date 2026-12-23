@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2001 · checked against its sources 2026-12-12 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Van Meter 2001: no comparison group (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q3 i?` In the draw condition 71% of self-monitoring events occurred while constructing drawings, a weaker but repeated pattern in the IC and PIC conditions. [→ Van Meter 2001](#van-meter-2001)

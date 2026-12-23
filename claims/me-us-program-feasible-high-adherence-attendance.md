@@ -35,6 +35,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 3 causal `r2` · `q3`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Xavier A 2023: no comparison group · Xavier A 2023 (3): no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` Facilitators reported high adherence, with sessions on average implemented very close to totally as planned (M = 4.81, SD = 0.46). [→ Xavier A 2023](#xavier-a-2023)

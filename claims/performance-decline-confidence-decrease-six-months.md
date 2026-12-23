@@ -57,3 +57,5 @@ A Wilcoxon signed-rank test on 127 participants' averaged OSCE ratings found per
 - [The control group's knowledge decreased significantly over the study period while its confidence in symptom management increased significantly](control-group-knowledge-decrease.md) — related
 - [Theoretical and OSCE scores declined at the 2-month follow-up in both instruction groups, with no significant time-by-instruction-type interaction](scores-declined-2-months-no-time-type-interaction.md) — related
 - [Students' degree of certainty increases over the course of learning but decreases between the two learning sessions four months apart](certainty-increases-within-decreases-between-sessions.md) — related
+- [Residents reported significantly greater self-confidence in performing the surgical technique at both initial training and six-month follow-up, with confidence declining for both techniques](greater-confidence-surgical-technique.md) — related
+- [Both VR groups reach comparable confidence levels after training, with Group A's gains maintained over follow-up](vr-confidence-gains-maintained-followup.md) — reports the opposite

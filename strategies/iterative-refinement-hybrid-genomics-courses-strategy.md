@@ -49,6 +49,7 @@ Based on evaluation findings, the authors recommend specific future modification
 - [Refine assignment-only assessment by adding a written or oral exam and motivating course evaluation participation](add-exam-and-motivate-evaluation-strategy.md)
 - [Iteratively refine virtual laboratory teaching using student feedback: add group discussions, advance reading materials, and clearer in-experiment guidance](feedback-driven-vlab-refinement-strategy.md)
 - [Add a website forum to a virtual course so students can interact with peers and the mentor](website-forum-compensate-group-discussion.md)
+- [Add synchronous sessions or discussion forums to microlearning implementations to compensate for limited interaction](add-synchronous-sessions-or-forums-to-microlearning.md)
 
 ## Examples
 -

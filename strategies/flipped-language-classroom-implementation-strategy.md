@@ -53,6 +53,7 @@ The article distils its meta-analytic findings into implementation guidance for 
 - [Flipped Classroom](flipped-classroom.md)
 - [Standard Inverted Classroom](standard_inverted_classroom.md)
 - [Low Stakes Quizzing](low-stakes-quizzing.md)
+- [Low-technology flipped writing instruction using printed pre-class materials and structured in-class guided writing](low-tech-flipped-writing-strategy.md)
 
 ## Examples
 -

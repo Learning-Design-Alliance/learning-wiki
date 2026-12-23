@@ -41,6 +41,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3` · `i2`–`i3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Peters 2021 (3): no comparison group (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q3 i?` Across all participants analysed as a single group, improvement in low-contrast flicker fusion correlated positively with reading accuracy improvement. [→ Peters 2021](#peters-2021)

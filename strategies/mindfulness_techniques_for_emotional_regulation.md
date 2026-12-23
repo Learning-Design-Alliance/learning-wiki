@@ -107,6 +107,7 @@ Mindfulness training functions as a self-regulation support: by strengthening at
 - [Deliver scalable socio-emotional support in ITSs via LLM-based mindful chat, breathing exercises, and mindful hint language](llm-mindfulness-layer-in-its.md)
 - [Set up learning environments encouraging mind and body balance by implementing wellness techniques such as meditation, yoga, and exercise in daily instruction, and use Zoom Cafés for social presence](wellness-techniques-zoom-cafes-daily-instruction.md)
 - [Launch long-term school-based trauma support: teacher training in emotional-state recognition, arts-based mindfulness group activities, and rotating class cadre roles](yushu-long-term-school-trauma-support-strategy.md)
+- [Integrate self-compassion-based strategies (guided reflection, mindfulness exercises, emotional regulation techniques) into mental preparation programs for young athletes](integrate-self-compassion-youth-mental-preparation-strategy.md)
 
 ## Examples
 - **[MindUP](https://mindup.org)** — an evidence-informed curriculum embedding daily "Core Practice" breathing exercises across K–8 classrooms.

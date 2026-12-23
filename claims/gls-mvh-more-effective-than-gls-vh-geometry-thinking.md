@@ -34,6 +34,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2021 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
+> **Design limits** · Naufal 2021: groups were assigned but students were analysed as independent · Naufal 2021 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims
 `q2 i?` Post-intervention geometry thinking levels differed significantly between the GLS-MvH and GLS-vH groups (Mann-Whitney U = 234.000, p = 0.001). [→ Naufal 2021](#naufal-2021)
