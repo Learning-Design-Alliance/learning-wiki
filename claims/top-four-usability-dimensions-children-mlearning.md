@@ -53,3 +53,4 @@ Systematic literature review assessing past research on usability dimensions and
 - [Usability evaluation of children's m-learning apps is prominent only during the implementation phase of development](usability-evaluation-implementation-phase-only.md) — related
 - [The PediAppRREST app received positive usability evaluations across all six UEQ scales in a simulation pilot with pediatric residents](pediaprrrest-positive-usability-ueq-pilot.md) — related
 - [Pilot participants rated the CAI highly usable and effective for nutritional assessment learning](cai-pilot-high-usability-effectiveness-ratings.md) — related
+- [The study evaluates how easily children of different age groups respond to applications, how effectively they understand core features, and how easily they use the applications by themselves.](three-foci-child-usability-evaluation.md) — related

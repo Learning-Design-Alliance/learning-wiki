@@ -53,6 +53,7 @@ The article distills five actionable guidelines: "instructors should prioritize 
 ## Related Strategies
 
 - [Support comprehensive-school students learning in IVR with pre-training, scaffolding of contour-line subskills, and summarising strategies](pretraining-scaffolding-summarising-for-ivr.md)
+- [Design VR instruction to foster control and curiosity, add challenging game-like tasks to induce flow, and choose IVR or Desktop VR by teaching objective](vr-design-control-curiosity-challenge-strategy.md)
 
 ## Examples
 -

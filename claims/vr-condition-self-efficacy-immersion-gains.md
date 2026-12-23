@@ -47,3 +47,4 @@ Self-report questionnaire data from the same 87-participant between-subjects stu
 ## Related Claims
 - [VR-trained students reported mixed workload profiles: less temporal demand but more mental demand, physical demand, and effort than controls, none statistically significant](vr-mixed-nasa-tlx-workload-profile.md) — related
 - [Perceived cognitive load did not differ between VR and slideshow learning conditions](no-cognitive-load-difference-vr-slideshow.md) — related
+- [Feedback condition did not change self-efficacy, task load, or presence in VR motor skill training](no-feedback-effect-self-efficacy-task-load-presence.md) — related

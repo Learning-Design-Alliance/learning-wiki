@@ -13,7 +13,7 @@ generated:
 # Digital Tools
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 196 claims (118 for, 66 mixed, 12 against) · 163 studies (76 causal, 25 review, 18 design, 17 associational, 14 quant-synthesis, 7 theoretical, 6 qualitative), `q1`–`q4` · 20 of 163 report an effect size · 195 claims rest on one study
+> **Evidence** · 199 claims (119 for, 68 mixed, 12 against) · 165 studies (77 causal, 25 review, 19 design, 17 associational, 14 quant-synthesis, 7 theoretical, 6 qualitative), `q1`–`q4` · 20 of 165 report an effect size · 198 claims rest on one study
 
 ## Description
 Digital tools are the element in which learners use software, platforms, or digital applications to create, collaborate, practice, or receive feedback. They are useful when a tool meaningfully extends what learners can do.
@@ -237,6 +237,9 @@ Digital tools are the element in which learners use software, platforms, or digi
 - [Omani EFL students receiving instruction through an interactive WhatsApp chatbot completed more voluntary assignments than students receiving face-to-face instruction](../claims/chatbot-higher-voluntary-task-completion.md) [+W] — attached 2026-12-22 from Behforouz et al. (2024), which proposed "Interactive WhatsApp chatbot for EFL self-directed learning".
 - [Extra interactive chatbot practice via WhatsApp produces significantly better vocabulary gains than face-to-face classes alone for intermediate EFL learners](../claims/whatsapp-chatbot-extra-practice-better-vocabulary-gains.md) [+M] — attached 2026-12-22 from Behnam Behforouz et al. (2025), which proposed "WhatsApp-based interactive chatbot for supplementary EFL vocabulary practice".
 - [Chatbot practice differentially favored receptive vocabulary while control instruction favored productive tasks](../claims/chatbot-receptive-control-productive-advantage.md) [~M] — attached 2026-12-22 from Behnam Behforouz et al. (2025), which proposed "WhatsApp-based interactive chatbot for supplementary EFL vocabulary practice".
+- [The Google Classroom environment had the highest usability value (86.45) among the three Google cloud applications tested](../claims/google-classroom-highest-usability-86-45.md) [+W] — attached 2026-12-23 from Abdullah Alqahtani (2019), which proposed "Web-based training environments built on Google cloud applications (Google Classroom, Google Plus, Google Drive)".
+- [The three Google cloud training environments (Google Classroom, Google Plus and Google Drive) showed convergence in usability as rated by students](../claims/google-cloud-environments-usability-convergence.md) [~W] — attached 2026-12-23 from Abdullah Alqahtani (2019), which proposed "Web-based training environments built on Google cloud applications (Google Classroom, Google Plus, Google Drive)".
+- [The article presents a usability study of Islamic learning mobile applications for children on the Android platform, evaluating children's responsiveness, understanding of core features, and independent use across age groups.](../claims/usability-study-islamic-learning-apps-children-android.md) [~W] — attached 2026-12-23 from Bibi et al. (2020), which proposed "Islamic learning mobile applications for children on the Android platform".
 
 ## The evidence by question
 - *Does putting instruction on a digital medium change learning by itself, or only through the method, time and teaching it carries?* [Media comparison studies produce uninterpretable "no significant difference" findings.](../claims/media-comparison-studies-produce-uninterpretable-results.md) [+M]

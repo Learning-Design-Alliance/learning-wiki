@@ -51,3 +51,4 @@ Pearson correlation analysis (BCa bootstrapped) in the cross-sectional survey te
 - [Psychological needs correlate more strongly with more self-determined motivation types, from intrinsic motivation down to near-zero with external regulation](needs-gradient-correlations-motivation-types.md) — related
 - [German emergency physicians show high learning motivation for POCUS but correctly identify only about 60% of pathologies on ultrasound loops](pocus-high-motivation-low-diagnostic-accuracy.md) — related
 - [No overplacement effect was detected: physicians did not rate their own POCUS competencies higher than those of peers](pocus-no-overplacement.md) — related
+- [Group-specific correlation patterns: Involvement negatively correlates with External Regulation and Amotivation only in the VR group, while VR sickness negatively correlates with Intrinsic Motivation and Usability only in the MR group](group-specific-correlation-patterns-vr-mr.md) — related

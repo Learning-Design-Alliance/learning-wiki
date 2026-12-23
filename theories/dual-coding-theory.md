@@ -13,7 +13,7 @@ generated:
 # Dual Coding Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 41 claims (35 for, 5 mixed, 1 against) · 31 studies (22 causal, 5 review, 1 quant-synthesis, 1 associational, 1 qualitative, 1 design), `q1`–`q4` · 4 of 31 report an effect size · 41 claims rest on one study
+> **Evidence** · 42 claims (35 for, 5 mixed, 2 against) · 33 studies (24 causal, 5 review, 1 quant-synthesis, 1 associational, 1 qualitative, 1 design), `q1`–`q4` · 4 of 33 report an effect size · 41 claims rest on one study
 
 ## Description
 Dual Coding Theory proposes that verbal and nonverbal information can be processed in partly distinct but connected representational systems. Learning can improve when instruction coordinates language with meaningful imagery or other visual representation.
@@ -67,6 +67,7 @@ Dual Coding Theory proposes that verbal and nonverbal information can be process
 - [Drawing with or without support produced no significant effects on the multiple-choice recognition posttest](../claims/no-drawing-effect-recognition-posttest.md) [~W] — attached 2026-12-12 from Van Meter et al. (2006), which proposed "Generative Theory of Drawing Construction".
 - [Students using the integrated diagram-based tutor performed best at identifying and explaining false applications of geometry rules at posttest](../claims/integrated-tutor-false-item-transfer-advantage.md) [+W] — attached 2026-12-12 from Butcher et al. (2007), which proposed "Integrated representations support construction of coordinated visual-verbal knowledge"; tests this page's relationship.
 - [Students using the integrated tutor were better able to explain how to make unsolvable problems solvable, with a marginally significant interaction](../claims/integrated-tutor-unsolvable-explanation-advantage.md) [+W] — attached 2026-12-12 from Butcher et al. (2007), which proposed "Integrated representations support construction of coordinated visual-verbal knowledge"; tests this page's relationship.
+- [Adding short textual annotations to a VR learning environment does not significantly improve learning outcome on any level of Bloom's taxonomy](../claims/annotations-no-significant-main-effect-vrle.md) [-W] — attached 2026-12-23 from Vogt A et al. (2021), which proposed "Integrated Model of Text and Picture Comprehension (IMTPC) with CTML as the framework for coherence formation in VRLEs"; tests this page's relationship.
 
 ## Related Theories
 

@@ -76,3 +76,4 @@ Error counts in the physical post-test were 0.50 (SD 0.93) for the experimental 
 - [RTS-trained students completed the RPD drawing test significantly faster than controls, with no significant difference in theoretical test completion time](rts-reduces-drawing-test-time.md) — related
 - [AI-trained physicians perform the final test bronchoscopy significantly faster (shorter procedure time) than expert-tutor-trained physicians](ai-trained-shorter-procedure-time-bronchoscopy.md) — related
 - [Physically trained participants assembled the puzzle significantly faster than virtually trained participants on the initial test, whether tested wood-first or color-first](physical-training-faster-initial-assembly-test.md) — related
+- [Participants completed the IVR skeleton-assembly task averaging 6 min 57 s, 2.5 uses of supplementary material, and 12.5 mistakes](ivr-task-performance-metrics.md) — related

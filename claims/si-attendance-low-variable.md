@@ -79,3 +79,4 @@ Descriptive participation data from the 255 invited treatment-group students acr
 - [Offering supplemental instruction cost €385.88 per invited student in the trial quarter](si-cost-385-88-per-invited-student.md) — related
 - [Being offered supplemental instruction did not significantly change mental well-being](si-offer-no-effect-mental-wellbeing.md) — related
 - [Chatbot outreach increased supplemental instruction tutoring attendance by about two percentage points, mediating a small share of the grade effect](chatbot-increases-tutoring-attendance.md) — related
+- [The postcards increased attendance at multiple tutoring sessions by 6.5 percentage points, suggesting durable changes in study habits](postcards-increase-multiple-tutoring-sessions.md) — related

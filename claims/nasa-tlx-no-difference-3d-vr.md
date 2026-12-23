@@ -65,3 +65,4 @@ Secondary outcome of the feasibility RCT, NASA TLX completed after the video and
 - [IVR-based 3D modeling reduced students' cognitive load, including both mental load and mental effort, compared with CVR-based 3D modeling](ivr-3d-modeling-reduces-cognitive-load.md) — related
 - [Subjective cognitive load rose above reference values after video learning but did not differ between the 360° VR and 2D video groups](subjective-cognitive-load-comparable-between-modules.md) — related
 - [Using the iLearnTech AI chatbot significantly reduces junior secondary students' cognitive load compared with traditional instruction](chatbot-reduces-cognitive-load-jss.md) — related
+- [Cognitive workload (NASA-TLX) did not differ significantly between conventional and VR-based 3D modelling, though the VR mean was higher](nasa-tlx-no-significant-difference-vr-modelling.md) — related

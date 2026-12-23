@@ -59,3 +59,7 @@ Descriptive analysis of mean fixation duration per AOI in phase 1: "The mean fix
 - [Time to first fixation relates to success in some cases, with a different predictive area of interest in each case](time-to-first-fixation-case-specific-aois.md) — related
 - [Cumulative time to first fixation within the answer area also differs across the five cognitive aids, favoring the SPA aid](time-to-first-fixation-differs-across-aids.md) — related
 - [Longer fixation on the Symptoms area does not reliably predict correct diagnosis, except in the final case](symptoms-fixation-not-reliable-performance-predictor.md) — related
+- [Mean number of eye jumps differs significantly across interest areas, with title, link and font size areas exceeding layout and font areas](aoi-saccade-count-differences.md) — related
+- [Total fixation time is significantly longer on method syntax LINQ queries than query syntax queries](linq-method-syntax-longer-fixation-time.md) — related
+- [Total number of gazes differs significantly across interface interest areas, with the font size area drawing more gazes than the link area](aoi-total-gazes-font-size-link-difference.md) — related
+- [Average saccade duration is significantly shorter and average saccade distance significantly shorter for method syntax LINQ queries](linq-method-syntax-shorter-saccades.md) — reports the opposite

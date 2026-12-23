@@ -49,3 +49,4 @@ Exploratory analysis of voluntary additional play time in the feasibility study 
 - [Patients with MCI and dementia report high satisfaction, interest, security and low discomfort, anxiety and fatigue in both VR and paper attention-task conditions](vr-attention-task-acceptable-mci-dementia.md) — related
 - [Apathetic participants showed a significantly stronger preference for the VR condition over the paper condition than non-apathetic participants](apathetic-stronger-vr-interest-preference.md) — related
 - [Participants preferred the VR condition over the paper condition despite the VR task being more difficult](vr-preferred-over-paper-mci-dementia.md) — related
+- [Older people with MCI and university students significantly prefer simultaneous dual-task VR cycling training over the same training in a lab environment](vrada-vr-condition-preferred-over-lab.md) — related

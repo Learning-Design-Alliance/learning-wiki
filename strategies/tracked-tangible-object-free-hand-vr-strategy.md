@@ -44,7 +44,8 @@ When free-hand tracking is desired in VR training, the article recommends attach
 - [Free-hand VR interaction yields significantly lower haptic realism ratings than controller, tangible, and real-world training](../claims/free-hand-vr-lowest-haptic-realism.md) [+M]
 
 ## Related Strategies
-- 
+
+- [Use hand tracking as user input for VR medical training where natural free-hand gestures benefit self-learning](hand-tracking-input-vr-medical-training-strategy.md)
 
 ## Examples
 -

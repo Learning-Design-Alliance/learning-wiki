@@ -50,3 +50,4 @@ Paired t-test on the 6-item self-efficacy scale (pre M = 54.09, post M = 45.31) 
 - [IVR simulation significantly improves nursing students' self-efficacy but not satisfaction or confidence](ivr-improves-self-efficacy-not-satisfaction-confidence.md) — reports the opposite
 - [VR medical education does not significantly improve self-efficacy (g = 0.46, ns)](vr-education-self-efficacy-not-significant.md) — reports the opposite
 - [In one single-group pre-post study, scrub nurses' confidence scores rose significantly and anxiety scores fell significantly from before to after the iVR curriculum while scrubbing for revision TKA procedures](ivr-confidence-anxiety-scrub-nurses.md) — related
+- [Task completion time and contact time for the fine motor task decreased from pretest to post-test after immersive VR buzzwire training across all feedback conditions in one pre-post study](ivr-buzzwire-training-improves-performance-all-conditions.md) — related

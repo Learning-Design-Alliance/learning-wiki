@@ -58,3 +58,5 @@ The review reports, citing Al-Khiami et al., that VR "significantly improved the
 - [VR-based learning of a construction detail yields significantly better knowledge gain than 2D drawings for participants with little pre-existing knowledge](vr-better-knowledge-gain-low-prior-knowledge.md) — related
 - [VR produced superior learning outcomes than 2D desktop applications for English prepositions of place, but with higher time investment and error rates](vr-superior-to-2d-desktop-prepositions-with-usability-costs.md) — related
 - [Review reports a multi-year VR biology study showing increased engagement, motivation, and significantly improved test scores](vr-biology-multi-year-engagement-test-scores.md) — related
+- [The developed IVR learning object outperformed a certified 2D desktop interactive learning object on all WBLT constructs (learning, design, engagement) with statistically significant differences](ivr-lo-outperforms-2d-lo-wblt.md) — related
+- [University students reported high motivation in Second Life-based activities, with a statistically significant difference favouring VR over traditional teaching](second-life-higher-motivation.md) — related

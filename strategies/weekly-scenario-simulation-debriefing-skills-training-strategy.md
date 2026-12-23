@@ -73,6 +73,7 @@ The article's intervention model combines weekly scenario simulation courses wit
 - [Combine pre-learning, lectures, skill stations and simulated multi-disciplinary scenarios with structured debriefing for trauma team training](ttrrt-session-structure-strategy.md)
 - [Structure the internship with a simple and progressive weekly learning task list of technical operations and teaching hours](progressive-weekly-internship-task-list.md)
 - [Use small-group role-play sessions with observer note-taking and instructor feedback to develop dialogue skills](role-play-dialogue-corner-group-procedure.md)
+- [Implement XR case simulations with a simulation checklist, fiction contract, structured debriefing, and a competence-oriented approach delivered by a competent simulation faculty](xr-simulation-checklist-fiction-contract-debriefing-strategy.md)
 
 ## Examples
 -

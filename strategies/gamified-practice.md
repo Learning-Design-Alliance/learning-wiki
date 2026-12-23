@@ -78,6 +78,7 @@ Gamification works when game mechanics amplify the learning mechanics of practic
 - [Phase gamified activities from simple knowledge-retrieval games to complex platform-integrated tasks](phased-gamified-activity-progression.md)
 - [Use reward-based incentives such as points and badges to sustain motivation in grammar practice](ai-reward-incentives-grammar-motivation.md)
 - [Integrate assessment questions subtly into gameplay environments instead of explicit question-and-reward formats to preserve immersion and autonomy](subtle-question-integration-game-strategy.md)
+- [Interest-sustaining tactics: interview-style chatbot conversation, gamified rewards, and a named chatbot persona](chatbot-interest-sustaining-tactics.md)
 
 ## Examples
 - **[Khan Academy](https://www.khanacademy.org)** — energy points, badges, and mastery levels layered onto practice exercises; progress mechanics reward accuracy over speed.

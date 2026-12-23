@@ -77,3 +77,4 @@ Independent-samples t-test (Hypothesis 5) on the delayed posttest after the full
 - [HMD VR and 3D desktop VR assessments show no significant difference in concurrent validity for predicting training transfer](hmd-vs-desktop-vr-transfer-validity-null.md) — related
 - [IVR-supported experiential learning produced significantly higher knowledge retention, creative design abilities, engagement, interest, and perceived competency than a traditional classroom in middle-school Arts lessons](ivr-elm-higher-retention-creativity-engagement.md) — related
 - [VR immersion did not improve poem memorization; the control group scored significantly higher overall](vr-no-memorization-advantage.md) — related
+- [The developed IVR learning object outperformed a certified 2D desktop interactive learning object on all WBLT constructs (learning, design, engagement) with statistically significant differences](ivr-lo-outperforms-2d-lo-wblt.md) — related

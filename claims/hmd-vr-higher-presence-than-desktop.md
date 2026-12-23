@@ -50,3 +50,4 @@ ANOVA on IPQ-based presence scale (10 questions, Cronbach's alpha 0.73) from the
 - [Mobile HMD VR gives higher presence than screen-based alternatives, which the authors link to higher learning effect](hmd-presence-higher-than-screen-based-vr.md) — a broader claim this one bears on
 - [HMD VR improves learning achievement more effectively than desktop VR in a virtual ecological environment for the Taipei tree frog](hmd-vr-more-effective-than-desktop-vr-tree-frog.md) — related
 - [HMD VR produced significantly higher perceived presence than 3D desktop VR, confirming the immersion manipulation](hmd-higher-presence-than-desktop-vr.md) — possibly the same claim (merge candidate)
+- [Sense of presence is higher in the immersive HMD presentation than in the semi-immersive monitor presentation for both healthy participants and patients](hmd-higher-presence-than-monitor.md) — a narrower finding that bears on this claim

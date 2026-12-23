@@ -44,6 +44,7 @@ Because XR devices reach only a small share of users (the article cites 2.13% of
 ## Related Strategies
 
 - [Use asymmetric VR-plus-desktop collaboration to involve more learners with the same number of VR kits](asymmetric-vr-desktop-more-learners-fewer-kits.md)
+- [Design VR instruction to foster control and curiosity, add challenging game-like tasks to induce flow, and choose IVR or Desktop VR by teaching objective](vr-design-control-curiosity-challenge-strategy.md)
 
 ## Examples
 -

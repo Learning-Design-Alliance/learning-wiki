@@ -92,3 +92,5 @@ Qualitative inductive content analysis of participants' open-ended responses in 
 - [Participants wanted more interaction with the 360° environment and perceived teacher presence as crucial when a skill is new or difficult](360-vle-interaction-and-teacher-presence-needs.md) — related
 - [Experiments and questionnaires were the dominant evaluation methods for ILEs, with evaluations showing improved performance and engagement but usability issues](ile-review-evaluation-methods-outcomes.md) — related
 - [Lack of social interaction and emotional support in digital environments hinders online learning](socio-communicative-limits-hinder-online-learning.md) — related
+- [Teachers noted occasional technical issues and a lack of personal connection as limitations of AIvaluate compared with face-to-face assessment](aivaluate-teacher-noted-limitations.md) — related
+- [Online and face-to-face VR-based instruction show no significant differences in most learners' perceptions of learning-material quality, comprehension, skill development, interest, teacher-presence necessity, future use or recommendation](vr-modality-no-difference-most-perceptions.md) — related

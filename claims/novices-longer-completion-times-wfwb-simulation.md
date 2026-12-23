@@ -68,3 +68,4 @@ ANOVA of task completion times in the same 41-participant simulation study showe
 - [Beginner operators achieved higher first-pass success and fewer passes than intermediate-level operators, despite lower cumulative experience](mt-beginners-outperform-intermediate-on-first-pass-and-passes.md) — related
 - [Simulator GRS scores discriminate PTED experience levels, with novice scores significantly lower than intermediate and experienced groups](simulator-grs-discriminates-experience.md) — related
 - [Participants took significantly longer to complete the hand lay-up task in VR than in the physical lab](vr-longer-completion-time-composite-lab.md) — related
+- [Prior video gaming experience predicted faster task completion in the VR fire drill simulator, with non-experienced gamers taking roughly double the time of experienced gamers](gaming-experience-predicts-vr-drill-speed.md) — related

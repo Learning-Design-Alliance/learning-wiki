@@ -60,6 +60,7 @@ The article's discussion derives design recommendations from its subgroup and li
 - [Provide postscenario feedback that lets learners review errors, rationales, and expert responses](postscenario-feedback-review-errors-rationales.md)
 - [Extend simulation-enhanced PBL with digital virtual simulation, 3D-printed skeletal models and intelligent assessment systems](digital-3d-printing-intelligent-orthopedic-simulation-strategy.md)
 - [Next step: add interaction with the trained tool inside the virtual environment and link it to the ongoing story](add-in-vr-tool-interaction-to-story-training.md)
+- [Use commercial off-the-shelf VR as a complementary practice device for safety-critical control training, prioritizing interaction design for complex controls over adding vibrotactile feedback](vr-complementary-practice-safety-critical-controls.md)
 
 ## Examples
 -

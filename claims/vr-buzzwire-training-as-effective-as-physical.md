@@ -50,3 +50,5 @@ Between-subjects experiment with 87 participants randomly distributed across VR 
 - [VR and conventional teaching produce equivalent short-term learning success in a quasi-randomized field experiment](vr-unit-equivalent-short-term-learning-success.md) — related
 - [Contact time (accuracy) and completion time (speed) on a virtual fine motor task fell from pre-test to post-test after IVR-based training, in one single-group pre-post study](ivr-training-improves-virtual-performance.md) — related
 - [On the real wire, accuracy rose but speed fell from pre-test to post-test in one group with no comparison group after IVR training](limited-skill-transfer-ivr-to-physical.md) — reports the opposite
+- [Task completion time and contact time for the fine motor task decreased from pretest to post-test after immersive VR buzzwire training across all feedback conditions in one pre-post study](ivr-buzzwire-training-improves-performance-all-conditions.md) — related
+- [No feedback condition (visual/kinesthetic, visual/vibrotactile, visual only) outperformed the others on buzzwire performance](no-feedback-condition-difference-buzzwire-performance.md) — related

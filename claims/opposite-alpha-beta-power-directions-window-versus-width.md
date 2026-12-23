@@ -47,3 +47,4 @@ In the significant-feature analysis of the EEG dataset, the One-Window compariso
 ## Related Claims
 - [Isolated changes in classroom window placement and room width in a virtual classroom produce no significant differences in cognitive test performance](no-behavioral-differences-vr-classroom-window-room-width.md) — related
 - [The most discriminative EEG features for classroom design lie in theta and alpha band power over centro-parietal and frontal regions, with altered centro-parietal-to-frontal information transfer](theta-alpha-centroparietal-frontal-eeg-design-features.md) — related
+- [Windowed virtual environments increase fast alpha brainwave activity, indicating relaxed alertness](windows-increase-fast-alpha-relaxed-alertness.md) — related

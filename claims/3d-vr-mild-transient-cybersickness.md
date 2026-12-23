@@ -9,6 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-23
 sources:
   - id: shakir-t-2025
     resource: "https://doi.org/10.1007/s00464-025-12153-x"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` 3 participants (21.4%) in the 3D VR group reported mild cybersickness symptoms that resolved within a few minutes; no 2D group participant reported symptoms. [→ Shakir T. 2025](#shakir-t-2025)
@@ -74,3 +75,4 @@ Descriptive safety outcome of the feasibility RCT. The article reports "3 partic
 - [Qualitative feedback showed the 360° VR module was fun but caused mild dizziness, while the 2D module was easy to follow but tedious](qualitative-feedback-vr-fun-dizziness-2d-tedious.md) — related
 - [Cybersickness decreased significantly over time for novice firefighters but not for experts, and individual susceptibility to cybersickness varied widely, with one participant terminating participation](vr-cybersickness-novice-decrease-expert-increase.md) — related
 - [Most VR-group students reported cybersickness symptoms, most commonly dizziness and headaches](cybersickness-middle-school-vr.md) — reports the opposite
+- [Most participants prefer the physical simulator over VR, and post-exposure simulator sickness moves from minimal to significant symptoms in VR, driven mainly by three participants](pfs-preference-simulator-sickness-vr.md) — related

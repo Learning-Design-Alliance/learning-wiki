@@ -48,3 +48,4 @@ Linear regression analyses on the trial data. Presence explained 7% (F(1,77) = 5
 - [Sense of presence and motivation significantly predicted performance in SEM, but flow experience did not](sem-presence-motivation-significant-flow-not.md) — related
 - [Performance correlated negatively and weakly with sense of presence, positively and moderately with motivation, and not at all with flow experience](correlations-performance-presence-motivation-flow.md) — related
 - [Sense of presence and emotional empathy predict the immediate change in intercultural sensitivity of the VR group](presence-empathy-predict-iss-change.md) — related
+- [Presence positively affects the flow state in VR learning, explaining 65.1% of flow variance](presence-drives-flow-vr-learning.md) — related

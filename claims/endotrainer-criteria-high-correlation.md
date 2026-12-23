@@ -51,3 +51,4 @@ Correlation analysis across the five evaluation criteria (ET, AC, EO, TT, TR) co
 - [Pairwise sub-score correlations across physical, 2D, and VR modalities provide evidence of convergent validity for bellringer testing](convergent-validity-across-br-modalities.md) — related
 - [The AIxSuture dataset shows strong inter-rater agreement (average pairwise Pearson correlation of 0.8) with systematic individual rater biases](open-suturing-rater-agreement-and-bias.md) — related
 - [In RUI VR, mean Ramp-Up performance correlates significantly with subsequent improvement for completion time and rotation accuracy but not for position accuracy](ramp-up-performance-correlates-with-improvement.md) — related
+- [Movement trajectory offset from the calibrated path grows with exercise repetitions, indicating fatigue, leading to a recommended 15 cm deviation allowance](vr-dementia-fatigue-trajectory-offset.md) — related

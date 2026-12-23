@@ -44,6 +44,7 @@ Based on the null trial, the authors recommend targeting the online intervention
 ## Related Strategies
 
 - [Tailor institutional GenAI training to teachers' prior GenAI use experience](experience-tailored-genai-teacher-training.md)
+- [Adapt VR controller modality to trainee expertise: standard controllers for novices, real tools for experienced trainees](controller-modality-by-expertise.md)
 
 ## Examples
 -

@@ -49,3 +49,4 @@ Kruskal-Wallis test with Bonferroni post-hoc adjustment on passed subjects by de
 - [Number of passed subjects differs significantly by the operating system used to connect to the LMS](os-passed-subjects-differences.md) — related
 - [An M5Rules rule model predicts the number of passed subjects from device and connection data with about 72% correlation on average](m5rules-predict-passed-subjects.md) — related
 - [Students who ever log into the LMS pass significantly more subjects than students who never connect, in every educational stage](lms-access-more-passed-subjects.md) — related
+- [Perceived sociability and distance learning motivation in synchronous distance courses do not differ by connecting device (computer or smartphone/tablet)](sociability-motivation-no-device-difference.md) — related

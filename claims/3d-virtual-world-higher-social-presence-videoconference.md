@@ -65,3 +65,4 @@ Perception finding from the same mixed-methods comparison of 20 experimental and
 - [Virtual-world-based teaching helped lecturers deliver courses more interactively than pure online video-based modes during the pandemic.](vw-more-interactive-than-video-only-mode.md) — related
 - [Sense of presence in the 3D mode was moderate (involvement, realism, and spatial presence below 5 out of 7) with no differences between groups, attributed to a static virtual world](rineo-3d-presence-moderate-static-world.md) — related
 - [In a CAVE-based VR sales simulation, condition had no significant effect on presence (IPQ) or social presence (SPQ)](cave-sales-vr-no-presence-condition-effect.md) — related
+- [Undergraduates in 3D VR-based synchronous distance courses report higher perceived sociability than those in web-based synchronous courses](vr-synchronous-courses-higher-perceived-sociability.md) — related

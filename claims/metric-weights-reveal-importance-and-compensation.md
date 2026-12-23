@@ -47,3 +47,4 @@ Authors' analysis of the platform's individual metric scoring feature (Discussio
 ## Related Claims
 - [Blinded expert OSATS ratings favored the VOA group on overall performance and economy of movement despite measured efficiency losses, exposing a limitation of granular metric-based assessment](osats-economy-of-movement-discrepancy.md) — related
 - [Regression tree and non-linear optimization analyses identify Casper as the dominant admission metric, with optimal weights of 0.84 for Casper and 0.16 for GPA](casper-dominant-admission-weight-0-84.md) — related
+- [PCA-derived weights for the composite UX metric favor effectiveness most heavily, with efficiency weighted negatively](pca-weights-favor-effectiveness.md) — related

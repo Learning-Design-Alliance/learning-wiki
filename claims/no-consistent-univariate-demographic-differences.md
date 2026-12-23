@@ -87,3 +87,4 @@ Mann–Whitney U and Kruskal–Wallis tests comparing CINS and CBI-30 scores acr
 - [No significant statistical correlation was found between nursing students’ mean empathy scores and demographic and academic variables](no-demographic-correlation-empathy-scores.md) — related
 - [Worker age and length of employment showed no significant correlation with OSH knowledge scores or gains in VR training](no-significant-correlation-age-employment-knowledge-scores.md) — related
 - [Knowledge scores at two months differed significantly by gender, with no significant relationship between personal characteristics and knowledge before or immediately after the program](gender-knowledge-two-month-difference.md) — related
+- [Null findings: no gender differences in training indicators, no correlations among personal characteristics, and no factor correlated with objective improvement](individual-difference-null-findings-vr-reflection.md) — related

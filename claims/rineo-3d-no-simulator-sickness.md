@@ -58,3 +58,4 @@ Simulator Sickness Questionnaire administered after the 3D simulation to 11 cont
 - [RiNeo MR is a proof-of-concept whose effectiveness for learning outcomes has not yet been validated against manikin-based training](rineo-proof-of-concept-effectiveness-untested.md) — related
 - [Simulation sickness scores did not differ between AR and manikin simulations](simulation-sickness-no-difference.md) — related
 - [IVR-based lessons produce moderate motion sickness symptoms, with means below the scale midpoint across three measurement points](moderate-motion-sickness-ivr-lessons.md) — related
+- [Cybersickness in the simulator is low and acceptable across all three circuits](cybersickness-low-acceptable-simulator.md) — related

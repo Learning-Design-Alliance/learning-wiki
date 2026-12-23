@@ -52,3 +52,4 @@ Questionnaire study of 58 pupils aged 10–11 in three Turin primary classes; pr
 - [Year 7 Einsteinian gravity instruction conflicted with concurrent Euclidean geometry teaching, producing persistent confusion](year-7-euclidean-geometry-conflict-curved-space.md) — related
 - [Describing gravity as spacetime curvature increases markedly only in Years 10, 12 and 13, and the intervention fails to dispel force-based misconceptions overall](curvature-source-gravity-only-upper-years.md) — reports the opposite
 - [Belief that space has no shape falls from 58.2% to 42.4%, with 9.2% post-intervention noting space is curved around masses but flat otherwise](space-shape-misconception-partially-shifts.md) — related
+- [Deformable-object interaction feedback produced a greater perceived learning effect than the other feedback types](deformable-object-feedback-greater-learning-effect.md) — related

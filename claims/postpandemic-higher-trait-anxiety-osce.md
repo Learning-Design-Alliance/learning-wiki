@@ -50,3 +50,4 @@ Cross-sectional comparison of two cohorts (56 prepandemic, 65 postpandemic) meas
 - [State anxiety measured before the OSCE decreased after completing the test in both cohorts, suggesting exam-related rather than persistent anxiety](state-anxiety-decreases-after-osce.md) — related
 - [Logistic regression identified access score, final exam knowledge score, final skill score and OSCE score as associated with cohort, but not anxiety measures](regression-factors-pandemic-cohort.md) — related
 - [Prepandemic students significantly outperformed postpandemic students at OSCE station 1, associated by the authors with reduced in-person practical training](station1-osce-decline-postpandemic.md) — related
+- [STAI trait anxiety scores differed between groups at baseline and follow-up, but were stable within both groups](trait-anxiety-stable-within-groups.md) — related

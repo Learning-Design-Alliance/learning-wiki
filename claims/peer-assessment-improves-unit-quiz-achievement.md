@@ -90,3 +90,4 @@ Crossover RCT in a large introductory statistics class using within-student comp
 - [Evidence on whether initial short-answer questions produce more learning than initial multiple-choice questions is mixed, with recent studies finding little or no difference](short-answer-versus-multiple-choice-retrieval-practice-evidence-is-mixed.md) — related
 - [Critical reflection during peer evaluation of peer presentations does not significantly improve quiz performance in a physics senior seminar](critical-reflection-peer-evaluation-no-quiz-gain.md) — related
 - [Questions revised using generative students' signals received significantly higher scores in a classroom experiment](generative-students-revised-question-score-increase.md) — related
+- [The redesign significantly improved learning outcomes, with mean quiz and assignment scores rising from 72.4 to 85.3](redesign-learning-outcomes-improved.md) — related

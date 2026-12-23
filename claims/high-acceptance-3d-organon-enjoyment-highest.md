@@ -53,3 +53,5 @@ Descriptive analysis of GETAMEL feedback-questionnaire composite scores from 17 
 - [Immersion in virtual reality adds extraneous load yet can boost transfer, enjoyment, and motivation, with no significant effect on retention](immersion-cost-benefit-transfer-motivation.md) — related
 - [Expert clinicians rate the VR-based airway training system positively on feasibility, perceived usefulness and ease of use](vr-airway-tam-positive-ratings.md) — related
 - [Students in all feedback groups reported more positive curriculum enjoyment than the control group, with the enjoyment boost most pronounced among younger students](feedback-groups-greater-enjoyment-and-skill-growth.md) — related
+- [Industrial design students enjoyed VR-based 3D modelling significantly more than conventional 3D modelling software](vr-3d-modelling-higher-enjoyment.md) — related
+- [Students' acceptance rating was significantly higher for the VR-based modelling tool than for conventional 3D software](vr-modelling-higher-acceptance-rating.md) — related

@@ -52,3 +52,4 @@ Heuristic evaluation by the researchers against Nielsen-recognized usability pri
 - [Match between system and real world and consistency and standards were the two most frequently violated heuristics, together accounting for 57% of violations](pemt-most-violated-heuristics-match-consistency.md) — related
 - [Five evaluators are generally accepted to identify about 85% of usability issues, and four evaluators are optimal for small projects by cost-benefit](five-evaluators-85-percent-usability-issues.md) — related
 - [Experiments and questionnaires were the dominant evaluation methods for ILEs, with evaluations showing improved performance and engagement but usability issues](ile-review-evaluation-methods-outcomes.md) — related
+- [Expert heuristic inspection finds that the user interfaces of FluentU, Duolingo, Livemocha, and Hello English adhere to most usability heuristics](four-language-apps-adhere-most-heuristics.md) — related

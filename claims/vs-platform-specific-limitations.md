@@ -59,3 +59,4 @@ Discussion-section comparison across the 17 included studies, of which 10 used c
 - [Reported challenges of applying immersive learning environments include headset discomfort, inadequate tracking, lack of tutorials, inadequate vision, and difficulty handling equipment](ile-review-usability-challenges.md) — related
 - [Uptake of immersive VR training is limited by health-related headset unsuitability while AR achieves full uptake](immersive-vr-uptake-health-limits.md) — related
 - [Students report technical and comfort difficulties with VR head-mounted displays, including for glasses wearers](vr-headset-setup-difficulties-librarian-students.md) — related
+- [First-time low-cost VR users report predominantly positive initial impressions alongside technical challenges and physiological problems](first-time-low-cost-vr-mixed-initial-impressions.md) — related

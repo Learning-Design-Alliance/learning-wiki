@@ -61,3 +61,4 @@ Internal validation through model usability tests with the instructional design 
 - [Refinement cycles show course activities effective at addressing knowledge revision, organization, and epistemological challenges at a local level](refinement-cycles-local-effectiveness-quantum-course.md) — related
 - [The AI Literacy for All curriculum was refined through teaching across multiple settings including general education, CS-major courses, and a summer camp](ai-literacy-curriculum-taught-across-settings.md) — related
 - [Small-scale iterative testing can improve usability: two questionnaire cycles showed improvement after design changes in one reviewed study](two-cycle-testing-improved-usability.md) — related
+- [Three elementary teachers rated the design principles maximally usable for lesson planning](usability-evaluation-teachers-rated-principles-helpful.md) — related

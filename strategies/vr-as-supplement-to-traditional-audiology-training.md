@@ -68,6 +68,8 @@ The article recommends deploying immersive VR training alongside traditional cli
 - [Deploy AI-assisted systems in surgical education as a complement to, not a replacement for, expert human instruction](ai-as-complement-not-replacement-surgical-training.md)
 - [Use gamified mobile-based learning as a complementary adjunct to, not a replacement for, routine laboratory internship training](gamified-mobile-learning-as-complementary-adjunct-strategy.md)
 - [Replace traditional physics lab activities with VR virtual experiments and evaluate with pre/post-tests](vr-lab-replacement-prepost-ttest-strategy.md)
+- [Use the VR simulator as a safe, repeatable complement to real-circuit PWC driving training, preferring real-life practice first](simulator-complement-pwc-training-strategy.md)
+- [Use VR simulation alongside, not instead of, traditional video in teacher education](use-vr-alongside-video-teacher-education.md)
 
 ## Examples
 -

@@ -1,0 +1,9 @@
+---
+type: revisions
+page: ../claims/callout-linking-challenging-in-tiles.md
+---
+
+# Revision history: [claims/callout-linking-challenging-in-tiles](../claims/callout-linking-challenging-in-tiles.md)
+
+### 2026-12-23 · ingest · process:wiki-ingest
+Ingested from oa-w3108401701 (Bite-Sized Virtual Reality Learning Applications: A Pattern-Based Immersive Authoring Environment) via eval_harness.py + ingest_extractions.py

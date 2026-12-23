@@ -54,3 +54,4 @@ User-study participants reviewed and corrected the system's predicted emotions i
 - [An intelligent affective tutoring system recognizing facial expressions reduced anxiety and improved Japanese learning](affective-tutoring-reduces-japanese-learning-anxiety.md) — related
 - [EATS detected disgust with lower agreement (90%) than other basic emotions, highlighting a limitation of facial-expression-only measurement](eats-disgust-lower-agreement-limitation.md) — related
 - [The system integrates VRET with biofeedback therapy to externalize shy users' emotional states into visible multimodal feedback](vret-biofeedback-integration-externalize-emotions.md) — related
+- [Rule-based FACS emotion detection matched expected emotions for only some testers, because the predefined emotion list diverged from testers' actual reactions](facs-emotion-detection-accuracy-limited-by-predefined-list.md) — related

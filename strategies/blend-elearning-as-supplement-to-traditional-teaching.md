@@ -100,6 +100,7 @@ The review's design recommendation is that educators should not seek to replace 
 - [Adopt the flipped classroom approach to teach studio-based Visual Art subjects and supplement it with virtual simulations](adopt-fc-studio-visual-art-strategy.md)
 - [Adopt hybrid educational models that integrate AI tools alongside traditional instruction to support both immediate performance and sustained retention](hybrid-ai-traditional-instruction-models.md)
 - [Use gamified mobile-based learning as a complementary adjunct to, not a replacement for, routine laboratory internship training](gamified-mobile-learning-as-complementary-adjunct-strategy.md)
+- [Use VR simulation alongside, not instead of, traditional video in teacher education](use-vr-alongside-video-teacher-education.md)
 
 ## Examples
 -

@@ -90,3 +90,4 @@ Post-task questionnaire with 25 items (21 Likert-scale) completed by 30 students
 - [Students in the chatbot-supported blended course achieved high academic performance, with an average score of 77.81 percent](chatbot-blended-course-high-achievement.md) — related
 - [Students rated the chatbot highly for cultural content learning, engagement and usability, but only 48% were positive about using it for foreign-language learning](chatbot-learner-experience-ratings.md) — related
 - [Participants report positive perceptions of the AI-integrated VR FCT training experience](vr-fct-training-positive-social-validity.md) — related
+- [Three elementary teachers rated the design principles maximally usable for lesson planning](usability-evaluation-teachers-rated-principles-helpful.md) — related

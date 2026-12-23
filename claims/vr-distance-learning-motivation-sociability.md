@@ -9,6 +9,7 @@ generated:
   at: 2026-12-22
 evidence_strength: weak
 newest_evidence: 2023
+source_checked: 2026-12-23
 sources:
   - id: muz-2023
     resource: "https://doi.org/10.14686/buefad.1285901"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In synchronous distance courses, VR environments significantly affected motivation and perceived sociability compared to Web-based environments. [→ Muz 2023](#muz-2023)
@@ -47,3 +48,7 @@ The review reports, citing Çoban and Göksu (2022), a study of synchronous dist
 ## Related Claims
 - [Meta-thematic analysis identified affective effects of immersive VR: sense of presence, motivation, excitement, satisfaction, interest, and increased self-confidence](immersive-vr-meta-thematic-affective-effects.md) — related
 - [Real-time, online-controlled observing sessions foster team-building and synchronous collaborative working among distance learners](real-time-observing-team-building.md) — related
+- [Perceived sociability and distance learning motivation in synchronous distance courses do not differ by connecting device (computer or smartphone/tablet)](sociability-motivation-no-device-difference.md) — related
+- [Undergraduates in 3D VR-based synchronous distance courses report higher distance learning motivation than those in web-based synchronous courses](vr-synchronous-courses-higher-motivation.md) — a narrower finding that bears on this claim
+- [Undergraduates in 3D VR-based synchronous distance courses report higher perceived sociability than those in web-based synchronous courses](vr-synchronous-courses-higher-perceived-sociability.md) — a narrower finding that bears on this claim
+- [Perceived sociability and distance learning motivation in synchronous distance courses do not differ by gender](sociability-motivation-no-gender-difference.md) — related

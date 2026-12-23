@@ -91,3 +91,5 @@ Factorial ANOVA on total dispositional flow scores in the same natural experimen
 - [Flow experience does not differ between feedback and control groups in simulated laparoscopy](flow-no-group-difference-laparoscopy.md) — related
 - [The program improved the Flow dimensions of sense of control (d = 0.47) and loss of self-consciousness (d = 0.70) but not transformation of time or autotelic experience](hami-improved-control-and-self-consciousness-dimensions.md) — reports the opposite
 - [The gamified AIER group reported higher flow experience than both comparison groups](gaier-higher-flow-experience-lab-safety.md) — related
+- [Flow experience increased significantly with VRAM, but the flow dimension altered sense of time did not](vram-flow-increased-altered-time-did-not.md) — related
+- [The self-reported altered sense of time flow dimension showed no significant change from pre-test to post-test after VRAM](vram-altered-sense-of-time-null.md) — related

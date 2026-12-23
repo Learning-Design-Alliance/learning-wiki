@@ -51,6 +51,7 @@ The article recommends that "PBL should therefore be used as an additional teach
 - [Keep mathematics teaching and evaluation gender bias-free and give boys and girls the same opportunities and challenges](gender-bias-free-mathematics-teaching.md)
 - [Develop challenging mathematics teaching materials that trigger cognitive conflict alongside PBL implementation](challenging-materials-trigger-cognitive-conflict.md)
 - [Run preparatory pre-activities to adapt students and teachers before PBL treatment](pbl-pre-activities-adaptation.md)
+- [Design environmental education courses to overcome gender differences in empathy and proactive behaviors](design-ee-courses-to-overcome-gender-differences.md)
 
 ## Examples
 -

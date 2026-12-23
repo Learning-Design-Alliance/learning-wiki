@@ -110,3 +110,4 @@ Separate multi-level model on the same survey data comparing exam types. The stu
 - [Most students reported lower pre-exam anxiety before the collaborative whisper exam compared to traditional individual written examinations](whisper-exam-lower-perceived-stress.md) — related
 - [Students perceived traditional grading practices as harmful to motivation and well-being](traditional-grading-harms-motivation-wellbeing.md) — related
 - [A hybrid take-home/in-class exam produced lower self-reported stress while completing the exam than a traditional in-class exam in introductory physics (pMW = 0.019)](hybrid-exam-lower-completion-stress.md) — related
+- [Teachers issued significantly higher grades to students in AIvaluate-supported oral PBAs than in face-to-face assessments (p = 0.033)](aivaluate-higher-grades-pba.md) — reports the opposite

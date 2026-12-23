@@ -54,3 +54,4 @@ Subjective symptom reports collected during the two-week usability assessment wi
 - [A majority of students experienced side effects such as dizziness, headache or nausea while viewing the 360° VR video](360-vr-video-side-effects-nausea-dizziness.md) — related
 - [Physical symptoms such as dizziness and nausea are common during VR MCI training and can degrade training quality for some users](vr-mci-training-physical-symptoms.md) — related
 - [Senior midwives rated the ViRGiD VR delivery-training system favourably usable, with a PSSUQ overall mean of 2.08 below the published benchmark of 2.82](virgid-favorable-pssuq-usability-senior-midwives.md) — related
+- [Cybersickness in the simulator is low and acceptable across all three circuits](cybersickness-low-acceptable-simulator.md) — related

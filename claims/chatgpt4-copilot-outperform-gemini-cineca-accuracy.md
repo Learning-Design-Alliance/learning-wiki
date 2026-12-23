@@ -48,3 +48,6 @@ Bonferroni-adjusted pairwise chi-square comparisons among the three chatbots' an
 ## Related Claims
 - [The three AI chatbots differ significantly in overall accuracy on the Italian CINECA entrance test for healthcare science degrees (p < 0.001)](ai-chatbots-accuracy-differ-cineca-entrance-test.md) — a broader claim this one bears on
 - [Google Gemini generates accurate, context-sensitive voice scripts for visually rich academic PowerPoint slides from a single-line prompt](gemini-accurate-scripts-visual-slides.md) — related
+- [Pairwise Mann-Whitney tests found a significant accuracy difference only between Google Bard and Microsoft Bing, with a medium effect](bard-bing-accuracy-difference-medium-effect.md) — related
+- [Kruskal-Wallis tests revealed significant differences in completeness and accuracy among ChatGPT, Google Bard, and Microsoft Bing](kruskal-wallis-difference-among-chatbots.md) — related
+- [Microsoft Bing ranked first among the three chatbots in correct answers, followed by ChatGPT and Google Bard](bing-ranked-first-accuracy.md) — related

@@ -46,3 +46,4 @@ This is the review's methodological scope: publications were selected from the E
 
 ## Related Claims
 - [Focused attention on interface design and user experience of eLearning systems is crucial for effective learning in higher education](ux-ui-attention-crucial-effective-elearning.md) — related
+- [Web analytics of Platform 1 over one year revealed a 72.64% bounce rate and average engagement under 39 seconds, exceeding usability concerns](web-analytics-high-bounce-rate-design-platform.md) — a narrower finding that bears on this claim

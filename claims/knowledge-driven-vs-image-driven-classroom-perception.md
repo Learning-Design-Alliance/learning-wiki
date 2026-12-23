@@ -108,3 +108,4 @@ The article reports eye-tracking research (Wolff et al. 2016) showing novices' s
 - [Higher noticing accuracy is positively associated with the share of fixations on students](noticing-accuracy-fixation-share-association.md) — related
 - [Assessors giving higher versus lower scores exhibit different eye movement patterns, with the higher scorers' fixations matching experts on the best-designed site and lower scorers' fixations matching experts on the worst-designed site](score-level-differentiates-eye-movement-patterns.md) — related
 - [Experts read honest kinematic signals of opponents while novices attend to deceptive movements](experts-honest-signals-novices-deceptive-movements.md) — related
+- [Eye-tracking studies in other fields support the conclusion that non-professionals, students and lecturers generally perceive architectural items differently](experts-laypeople-perceive-architecture-differently.md) — related

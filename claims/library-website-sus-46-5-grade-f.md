@@ -47,3 +47,4 @@ Subjective satisfaction measured with the System Usability Scale survey administ
 ## Related Claims
 - [Library website users who took long on tasks or quit them were hindered, in the authors' account, by its complex design](design-complexity-increases-task-time-and-quit.md) — related
 - [International students successfully completed less than half of pre-defined tasks on the evaluated library website (mean completion 47.22%)](library-website-task-completion-47-percent.md) — related
+- [An initial webuse survey of the Digilib Unsri website found user satisfaction of only 0.55 with moderate level of use](digilib-unsri-initial-webuse-satisfaction-055.md) — related

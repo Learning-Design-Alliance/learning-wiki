@@ -49,3 +49,4 @@ Pierpaolo Vittorini, Stefano Menini, Sara Tonelli. (2021). An AI-Based System fo
 - [Students reported positive usability and acceptance of MentorChat](mentorchat-positive-usability-acceptance.md) — related
 - [The system receives a good average usability rating (SUS 69.7, grade B) but with wide individual variation, which the authors take to suggest UI consistency issues](photon-fusion-sus-good-but-variable-usability.md) — related
 - [Adults rated the LLM-powered iCub storytelling system as usable, with a total SUS score of 76.70 indicating good product usability](icub-storytelling-sus-76-good-usability.md) — related
+- [After-Scenario Questionnaire usability ratings are significantly higher for the VR system than the traditional paper-based system](asq-usability-higher-vr.md) — related

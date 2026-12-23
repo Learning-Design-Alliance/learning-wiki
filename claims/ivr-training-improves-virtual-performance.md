@@ -52,3 +52,4 @@ Paired samples t-tests comparing pre- and post-test performance on the virtual b
 - [Immersive VR training is as good as, or slightly better than, physical training for improving buzz-wire fine motor task performance](vr-buzzwire-training-as-effective-as-physical.md) — related
 - [Dynamic self-efficacy for both accuracy and speed increased linearly across the ten training repetitions](dynamic-self-efficacy-increased-across-repetitions.md) — related
 - [Self-efficacy significantly decreased after IVR training despite performance gains](self-efficacy-decreased-after-ivr-training.md) — related
+- [Task completion time and contact time for the fine motor task decreased from pretest to post-test after immersive VR buzzwire training across all feedback conditions in one pre-post study](ivr-buzzwire-training-improves-performance-all-conditions.md) — possibly the same claim (merge candidate)

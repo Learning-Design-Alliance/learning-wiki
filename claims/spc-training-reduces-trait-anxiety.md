@@ -47,3 +47,4 @@ In the same randomized trial (60 students, 30 per group), multiple linear regres
 ## Related Claims
 - [Surgical preference card training reduces state anxiety among operating room nursing students compared with usual lecture training](spc-training-reduces-state-anxiety.md) — related
 - [Higher stress is associated with lower academic progress among operating room students](stress-associated-lower-academic-progress-or-students.md) — related
+- [VR-based preoperative education lowers trait anxiety in hemodialysis patients before invasive surgical procedures compared with routine training](vr-preoperative-education-lowers-trait-anxiety-hemodialysis.md) — related

@@ -53,3 +53,4 @@ Mann-Whitney U tests on NASA TLX ratings in the between-subjects study found no 
 - [Switching from long-form videos to LLM-generated reels did not increase cognitive load](reelsed-no-cognitive-load-increase.md) — related
 - [Adding scratch-off interaction to LLM scaffolding did not increase perceived workload and the interface was rated highly usable](interactive-scaffolding-no-workload-increase.md) — related
 - [Controller-VR training produces lower perceived workload than Free-Hand-VR training](controller-vr-lower-workload.md) — related
+- [Cognitive workload (NASA-TLX) did not differ significantly between conventional and VR-based 3D modelling, though the VR mean was higher](nasa-tlx-no-significant-difference-vr-modelling.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-10-30
 evidence_strength: moderate
 newest_evidence: 2022
+source_checked: 2026-12-23
 sources:
   - id: sülter-2022
     resource: "https://doi.org/10.1016/j.compedu.2021.104384"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` State anxiety decreased during the first two practice sessions. [→ Sülter 2022](#sulter-2022)
@@ -54,3 +55,4 @@ This evidence comes from the study's first reported finding, a within-condition 
 - [High-school students perceived VR public-speaking training as more useful and beneficial for their future oral presentations than classroom rehearsal](students-rate-vr-training-more-useful.md) — related
 - [Three sessions of public-speaking practice, in VR or alone in a classroom, significantly reduce high-school students' self-assessed anxiety at post-training](vr-or-classroom-practice-reduces-speaking-anxiety.md) — related
 - [Repeated VR-simulated interviews with personality-differentiated virtual agents significantly reduce interview anxiety in shy college students across training sessions](vr-agent-interview-training-reduces-anxiety-shy-students.md) — related
+- [Students receiving three VRT sessions in an online public speaking course showed a -17% rate of change in public speaking anxiety versus -4% for the control group](vrt-reduces-public-speaking-anxiety-online-course.md) — related

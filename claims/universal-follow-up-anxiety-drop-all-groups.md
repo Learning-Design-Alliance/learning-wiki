@@ -53,3 +53,4 @@ Follow-up observation in the randomized trial (N = 134 answering follow-up; 17.2
 - [IBSR is significantly more effective than reflecting on a worry thought in reducing thought-related test anxiety, with a medium effect size at follow-up](ibsr-more-effective-than-reflection.md) — related
 - [A 20-minute IBSR intervention reduces thought-related test anxiety relative to pooled reflection and distraction control groups, immediately and 2 days later](ibsr-reduces-test-anxiety-vs-pooled-controls.md) — related
 - [Expressive writing did not reduce exam anxiety; state anxiety increased from baseline through exam day and was indistinguishable from the no-intervention condition](expressive-writing-no-anxiety-reduction-this-trial.md) — related
+- [Task completion time on the line-following task decreases across repeated trials regardless of avatar condition](line-following-duration-decreases-over-trials.md) — related

@@ -50,3 +50,4 @@ Unweighted NASA-TLX administered after each testing round of the telemedicine si
 - [The virtual physical examination was the most difficult simulation step, receiving the lowest Single Ease Question rating (median 4.50)](seq-virtual-physical-exam-hardest-step.md) — related
 - [The dominant barrier to EPAAs was high workload, and most interns could not easily fit EPAAs into their day](high-workload-dominant-barrier-to-epaas.md) — related
 - [Deliberate practice carries stated limitations: it is time-consuming, mentally and physically demanding, and risks burnout without rest](deliberate-practice-limitations-burnout.md) — related
+- [Participants required approximately 36% perceived work effort (NASA TLX) to perform the VR scenario activities, with performance the highest-weighted subscale](nasa-tlx-36-percent-workload.md) — related

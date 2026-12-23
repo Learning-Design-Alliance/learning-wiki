@@ -50,3 +50,4 @@ The review attributes to Al-Samarraie & Saeed (2018) the finding that VR enables
 - [Body movements and positions focusing on virtual objects, and shifts away from or around them, signal key interactional collaborative events in shared VR](body-movement-signals-collaborative-events-vr.md) — related
 - [A wiki with a thinking-together approach can provide a dialogic space in which students co-construct shared understanding](wiki-dialogic-space-co-construction.md) — related
 - [Collaborative social dynamics in learning groups enable agentic learning by making challenges a shared responsibility](collective-social-dynamics-enable-agentic-learning.md) — related
+- [A collaborative VR feature lets faculty mark corrections directly on student 3D models and view them at 1:1 scale](vr-collab-faculty-feedback-overlay.md) — a narrower finding that bears on this claim

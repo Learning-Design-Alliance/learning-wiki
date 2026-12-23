@@ -49,3 +49,4 @@ One-way ANCOVA of post-intervention engagement with the pre-questionnaire as cov
 - [IVR presentation promoted a stronger sense of self-location in the virtual environment than desktop VR](ivr-promotes-self-location.md) — related
 - [Prior single-exposure IVR studies show mixed cognitive outcomes: affective gains without cognitive benefits (Parong & Mayer) and short-lived retention gains (Christopoulos)](ivr-single-exposure-mixed-cognitive-outcomes.md) — related
 - [Immersive lessons show a small effect size advantage over less immersive technology, but increased presence does not necessarily lead to more learning](immersive-lessons-small-advantage-presence-not-sufficient.md) — a broader claim this one bears on
+- [Positive affect is higher in the immersive VR group than the desktop VR group both before and after the scenario (small-to-medium effects)](immersive-vr-higher-positive-affect-pre-post.md) — related

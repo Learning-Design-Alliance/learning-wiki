@@ -49,7 +49,8 @@ The article recommends starting points that fit constrained curricula: incorpora
 - [Physicians show limited awareness of environmental health aspects and zoonotic disease prevention in patient care](../claims/physician-limited-environmental-zoonotic-awareness.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Use elective curriculum hours to introduce eye-tracking classes, since the 2019 Polish ordinance leaves 405 undergraduate and 145 postgraduate hours to the university](eye-tracking-classes-curriculum-hours-strategy.md)
 
 ## Examples
 -

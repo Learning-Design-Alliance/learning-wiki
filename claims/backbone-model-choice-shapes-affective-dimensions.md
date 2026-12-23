@@ -47,3 +47,4 @@ Model comparison within the expert evaluation (Study 1) across GPT-4o (w/ RAG), 
 
 ## Related Claims
 - [OpenAI o1 achieved the highest aggregated mean score among the five LLMs, followed by Copilot, DeepSeek, Gemini, and GPT-4o](openai-o1-highest-aggregated-mean-five-llms.md) — related
+- [Document elements' forms and organizational methods and GPT configurations affect interaction effectiveness between GPT and software learners](document-forms-organization-affect-gpt-interaction.md) — related

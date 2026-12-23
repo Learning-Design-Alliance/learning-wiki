@@ -73,3 +73,6 @@ NASA-TLX experienced-performance subscale comparison between groups using the Wi
 - [Experienced welders scored higher than novices on welding quality when using a VR welding simulator](experienced-welders-outscore-novices-vr-simulator.md) — related
 - [Perceived workload did not differ significantly between novice and expert firefighters, though the difference in mental demand approached significance with experts higher](vr-workload-no-group-difference.md) — related
 - [VR elicited significantly higher frustration than the physical lab, attributed to navigation challenges and motion discomfort](vr-higher-frustration-composite-lab.md) — related
+- [Participants required approximately 36% perceived work effort (NASA TLX) to perform the VR scenario activities, with performance the highest-weighted subscale](nasa-tlx-36-percent-workload.md) — related
+- [Skin conductance response amplitude correlates moderately with temporal demand during VR training](scramp-temporal-demand-correlation.md) — related
+- [Cognitive workload (NASA-TLX) did not differ significantly between conventional and VR-based 3D modelling, though the VR mean was higher](nasa-tlx-no-significant-difference-vr-modelling.md) — related

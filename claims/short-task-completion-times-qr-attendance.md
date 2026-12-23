@@ -52,3 +52,4 @@ Descriptive analysis of task-completion times extracted from time records in the
 - [Six expert teachers completed grading tasks in ASYST with 100% effectiveness, median 2:15 minutes, and an average SUS score of 88.8](asyst-usability-study-high-sus.md) — related
 - [Time to complete the operating room set-up tasks did not differ between IVR and e-learning groups](no-time-difference-ivr-e-learning-setup.md) — related
 - [The smart spreadsheet system recorded 208 teaching activities by 51 instructors totaling 218.32 teaching hours with 1,211 trainee evaluations in one year](system-use-208-activities-51-instructors.md) — related
+- [Participants completed the IVR skeleton-assembly task averaging 6 min 57 s, 2.5 uses of supplementary material, and 12.5 mistakes](ivr-task-performance-metrics.md) — related

@@ -77,3 +77,4 @@ Multiple linear regression (Table 3) shows non-significant coefficients for GPA 
 - [None of the studied background variables (age group, sex, sexual orientation, marital status, IPV survivor status) significantly relate to changes in IPV self-efficacy](no-background-variable-effect-on-ipv-se-change.md) — related
 - [In one single-group pre-post study, clinical reasoning ability as the main outcome did not differ by general characteristics (p > .05)](general-characteristics-no-confounding-effects.md) — related
 - [No significant statistical correlation was found between nursing students’ mean empathy scores and demographic and academic variables](no-demographic-correlation-empathy-scores.md) — related
+- [Null findings: no gender differences in training indicators, no correlations among personal characteristics, and no factor correlated with objective improvement](individual-difference-null-findings-vr-reflection.md) — related

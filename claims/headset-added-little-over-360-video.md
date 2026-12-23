@@ -9,6 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-23
 sources:
   - id: nabeela-c-2025
     resource: "https://doi.org/10.1186/s12909-025-06946-w"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students found the VR headset a cool concept but said it provided little over the 360 video alone, and setup effort and expense could put students off. [→ Nabeela C 2025](#nabeela-c-2025)
@@ -51,3 +52,4 @@ Focus-group finding on the headset: participants noted the headset lacked contro
 - [Prior single-exposure IVR studies show mixed cognitive outcomes: affective gains without cognitive benefits (Parong & Mayer) and short-lived retention gains (Christopoulos)](ivr-single-exposure-mixed-cognitive-outcomes.md) — related
 - [Pre-recording lectures added little production time once equipment was set up, but moving problem sets online increased grading workload](production-time-and-grading-workload-remote.md) — related
 - [Adding a 360° VR video of a caesarean section to the obstetrics internship curriculum did not improve long-term retention of specific or general obstetric knowledge](360-vr-video-no-knowledge-retention-gain.md) — related
+- [Using low-cost cardboard VR headsets increased negative 360°-video experiences compared with watching without a headset](low-cost-vr-headset-increases-negative-experience.md) — related

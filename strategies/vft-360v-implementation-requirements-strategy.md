@@ -54,6 +54,7 @@ For schools adopting 360°-video VFTs, the article recommends planning for produ
 - [Prepare and test technology before launch, scaffold the learning curve, and leverage tech-savvy students as peer resources](prepare-test-technology-before-launch-scaffold.md)
 - [Use accessible SV-IVR (360-degree video with cardboard goggles) as a low-cost VR alternative when field visits are impossible](sv-ivr-accessible-alternative-strategy.md)
 - [Lessons-learned planning recommendations for institutions creating a cineVR medical curriculum](cinevr-production-lessons-learned-recommendations.md)
+- [Use 360° video rather than 3D object modeling to produce VR education for procedural skills cheaply and quickly](360-video-production-over-3d-modeling.md)
 
 ## Examples
 -

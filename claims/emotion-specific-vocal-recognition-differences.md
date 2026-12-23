@@ -52,3 +52,4 @@ Pairwise post-hoc comparisons of the four emotions in five age groups (children,
 - [Adult-level vocal emotion recognition performance is reached between 14 and 15 years of age, with a non-linear trajectory of faster childhood improvement followed by a late-adolescent plateau](adult-level-vocal-emotion-recognition-reached-14-15.md) — related
 - [The ability to identify basic emotions from non-linguistic vocal bursts improves significantly with age from 5 to 17 years](vocal-emotion-recognition-improves-age-5-17.md) — a broader claim this one bears on
 - [Children's average vocal emotion recognition performance is significantly below the adult group's average](children-adolescent-below-adult-vocal-emotion-accuracy.md) — related
+- [Per-emotion accuracy differs across tasks: disgust is least accurately recognized in VR, while anger and surprise are rated better in VR than video](vr-per-emotion-accuracy-differences.md) — related

@@ -47,3 +47,4 @@ Review-level descriptive finding from the intervention characteristics section a
 ## Related Claims
 - [VBC session length of over 20 minutes is likely optimal, with shorter sessions more often failing to show significant benefit](vbc-session-length-over-20-minutes.md) — related
 - [SEM sessions of at least 60 minutes are most effective; shorter sessions show smaller effects](sem-session-duration-moderator.md) — related
+- [Participants completed the IVR skeleton-assembly task averaging 6 min 57 s, 2.5 uses of supplementary material, and 12.5 mistakes](ivr-task-performance-metrics.md) — a narrower finding that bears on this claim

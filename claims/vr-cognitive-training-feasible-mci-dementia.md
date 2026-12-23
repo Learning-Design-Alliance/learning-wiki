@@ -71,3 +71,4 @@ Self-report feasibility questionnaire from 11 patients with mild cognitive impai
 - [VR sickness in the system is minimal overall (SSQ total 12.88), with nausea lowest and oculomotor symptoms most significant](photon-fusion-minimal-vr-sickness-ssq.md) — a narrower finding that bears on this claim
 - [Short-term immersive VR cognitive training is highly feasible and engaging for patients with mood or psychosis-spectrum disorders](vr-cognitive-training-high-feasibility-md-psd.md) — related
 - [Students reported high learning satisfaction with the immersive VR experience across fondness, motivation, and resistance dimensions](vr-learning-satisfaction-high-hardware-course.md) — related
+- [Older people with MCI and university students significantly prefer simultaneous dual-task VR cycling training over the same training in a lab environment](vrada-vr-condition-preferred-over-lab.md) — related

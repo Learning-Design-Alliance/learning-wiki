@@ -56,3 +56,4 @@ Independent-samples t-test in the between-subjects experiment (49 HMD, 53 2D vid
 - [HMD VR produces a higher sense of presence than desktop VR in the virtual ecological environment](hmd-vr-higher-presence-than-desktop.md) — related
 - [The VR group scored significantly higher (+2.17 points) than the 2D video group on residential environment evaluation skills](vr-group-higher-rea-evaluation-skills.md) — related
 - [VR-based poetry learning produces a significantly stronger sense of presence than conventional learning](vr-poetry-stronger-presence.md) — related
+- [Sense of presence is higher in the immersive HMD presentation than in the semi-immersive monitor presentation for both healthy participants and patients](hmd-higher-presence-than-monitor.md) — a narrower finding that bears on this claim

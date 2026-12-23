@@ -50,3 +50,4 @@ Between-subjects user study with 26 students in an introductory Mechanical Engin
 - [The augmented-cues VR group made significantly fewer real-task error penalties than the conventional-cues VR group](atv-fewer-error-penalties-than-nc.md) — related
 - [A learning-curve offset method estimates augmented-cues VR training as equivalent to 0.93 real tyre-change sessions versus 0.37 for conventional VR training](equivalent-training-sessions-learning-curve-offset.md) — related
 - [VR users complete the autonomous assembly assignment significantly faster and with fewer errors than desktop users](vr-faster-fewer-errors-assignment.md) — related
+- [Participants completed the IVR skeleton-assembly task averaging 6 min 57 s, 2.5 uses of supplementary material, and 12.5 mistakes](ivr-task-performance-metrics.md) — related

@@ -54,6 +54,7 @@ The article recommends combining physiological sensors with other data sources t
 - [Combine vertical and horizontal approaches into integrated analyses that temporally align multimodal data streams, using AI-based methods and human-AI synergies](align-multimodal-streams-integrated-srl-analysis.md)
 - [Enrich AI-based education systems with multimodal data, including physiological data, to better understand teaching and learning processes](multimodal-data-for-teacher-ai-systems.md)
 - [Explore multimodal signal combinations to capture less-represented competency dimensions](multimodal-signals-for-underassessed-dimensions.md)
+- [Use eye tracking as an objective process measure in video-based learning research, and extend bibliometric mapping to other databases and domains](eye-tracking-vbl-future-research-strategy.md)
 
 ## Examples
 -

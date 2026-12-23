@@ -72,3 +72,5 @@ Same preregistered experiment; hypothesis 2 tested change in self-efficacy betwe
 - [Increased perceptual fidelity fails to reliably improve serious game learning outcomes (the fidelity fallacy)](fidelity-fallacy-serious-games.md) — a broader claim this one bears on
 - [Time to complete the operating room set-up tasks did not differ between IVR and e-learning groups](no-time-difference-ivr-e-learning-setup.md) — related
 - [Randomized controlled trials show improved trainee performance with iVR relative to control in analogous operating room assessments, but skill-translation evidence was previously limited to surrogate operating rooms](ivr-rct-evidence-improved-trainee-performance.md) — related
+- [Task completion time and contact time for the fine motor task decreased from pretest to post-test after immersive VR buzzwire training across all feedback conditions in one pre-post study](ivr-buzzwire-training-improves-performance-all-conditions.md) — related
+- [Feedback condition did not change self-efficacy, task load, or presence in VR motor skill training](no-feedback-effect-self-efficacy-task-load-presence.md) — related

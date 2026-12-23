@@ -51,3 +51,4 @@ Manipulation check using the IPQ (α = 0.851) administered after the assessment 
 - [HMD VR improves learning achievement more effectively than desktop VR in a virtual ecological environment for the Taipei tree frog](hmd-vr-more-effective-than-desktop-vr-tree-frog.md) — related
 - [VET students using VR with HMDs detected significantly more housing defects than students using a desktop computer](hmd-vr-more-defects-than-desktop-vet.md) — related
 - [HMD VR and 3D desktop VR assessments show no significant difference in concurrent validity for predicting training transfer](hmd-vs-desktop-vr-transfer-validity-null.md) — related
+- [Desktop VR participants had significantly more previous experience with their device than immersive VR participants](desktop-group-higher-previous-device-experience.md) — related

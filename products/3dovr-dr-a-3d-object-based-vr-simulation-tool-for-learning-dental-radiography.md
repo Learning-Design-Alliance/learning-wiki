@@ -28,6 +28,7 @@ generated:
 ## Related Products and Programmes
 
 - [Gamified virtual dental clinic (GVDC)](gamified-virtual-dental-clinic-gvdc.md)
+- [EMBAT-VR](embat-vr.md)
 
 ## Key Sources
 - Im Ji-Eun, Gu Ja-Young, Bae Jung-Hee, Lee Jae-Gi. (2025). Development and user experience of a three-dimensional object-based virtual reality-simulation tool for dental radiography training: a randomized controlled trial. BMC Medical Education. https://doi.org/10.1186/s12909-024-06623-4

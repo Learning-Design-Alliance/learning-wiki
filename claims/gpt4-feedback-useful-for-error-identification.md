@@ -55,3 +55,4 @@ Discussion-section interpretation. The article did not rigorously assess feedbac
 - [Students encountered usability obstacles: text-recognition errors, feedback-generation delays, and overly complex vocabulary](ai-helper-usability-obstacles.md) — related
 - [A design-based study with 42 undergraduates reported a 15% improvement in rubric alignment and faster correction cycles from proactive agentic feedback loops](agentic-feedback-42-undergrads-rubric-alignment-gain.md) — related
 - [All 17 schools detail compulsory courses and individual performance, while none include dean comments, research award explanations, or standardized examination scores](mspr-universal-and-absent-criteria.md) — related
+- [Three AI chatbots scored 80.0% of available marks when answering grade-12 IT exam questions](ai-chatbots-80-percent-exam-marks.md) — related

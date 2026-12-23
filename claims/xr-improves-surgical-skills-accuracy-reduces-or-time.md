@@ -57,3 +57,4 @@ Umbrella review of 44 systematic reviews and meta-analyses, synthesized descript
 - [No evidence currently supports transfer of simulator-based VRS training to the operating room](no-evidence-vrs-simulator-transfer-operating-room.md) — related
 - [VR training improves surgical performance and reduces the learning curve for complex procedures](vr-training-improves-surgical-performance.md) — a narrower finding that bears on this claim
 - [Economic, social and regulatory constraints on operating-room training foster demand for digital training environments](cl-or-constraints-digital-training-demand.md) — related
+- [Related work indicates that context-related authoring addressing domain goals makes VR application authoring more accessible for domain experts and reduces development time and effort](context-related-authoring-accessibility-benefit.md) — related

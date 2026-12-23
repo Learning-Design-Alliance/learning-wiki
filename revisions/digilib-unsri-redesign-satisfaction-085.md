@@ -1,0 +1,9 @@
+---
+type: revisions
+page: ../claims/digilib-unsri-redesign-satisfaction-085.md
+---
+
+# Revision history: [claims/digilib-unsri-redesign-satisfaction-085](../claims/digilib-unsri-redesign-satisfaction-085.md)
+
+### 2026-12-23 · ingest · process:wiki-ingest
+Ingested from oa-w4396559754 (Perancangan Ulang Desain UI/UX Website Digilib Universitas Sriwijaya Menggunakan Metode Double Diamond) via eval_harness.py + ingest_extractions.py

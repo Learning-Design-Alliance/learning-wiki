@@ -49,3 +49,5 @@ Wilcoxon Signed-Rank tests in the between-subjects experiment (N = 87) showed si
 - [Higher media immersiveness predicts a larger increase in negative affect, with VR differing significantly from the article](immersiveness-increases-negative-affect.md) — related
 - [Media immersiveness does not differentially affect positive affect change across article, 2D, and VR conditions](immersiveness-no-positive-affect-difference.md) — related
 - [Higher post-treatment negative affect predicts lower cued recall of the presented content](negative-affect-predicts-lower-cued-recall.md) — related
+- [360° videos create a stronger positive affect than conventional 2D videos among higher education students](360-video-stronger-positive-affect-than-2d.md) — related
+- [Positive affective user experiences of videos correlate with social media sharing intentions](positive-affect-correlates-social-sharing-intention.md) — related

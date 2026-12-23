@@ -48,3 +48,4 @@ Eye-tracking study with test persons asked to search for particular courses at t
 ## Related Claims
 - [Combining task-oriented eye tracking with a subsequent questionnaire yields tangible indications of test users' search patterns and their appraisal of usability and web design](eye-tracking-survey-yields-search-pattern-indications.md) — a broader claim this one bears on
 - [Library website users who took long on tasks or quit them were hindered, in the authors' account, by its complex design](design-complexity-increases-task-time-and-quit.md) — related
+- [Educational websites deliver users' needs better than e-commerce websites, which the authors attribute to fewer distracting images](education-sites-deliver-needs-better-than-ecommerce.md) — related

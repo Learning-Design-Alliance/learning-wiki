@@ -50,3 +50,4 @@ Composite score built by PCA over six behavioral metrics; the LME showed "a sign
 - [Task errors (drops, collisions, collision duration) decrease significantly over teleoperation training and are retained](teleoperation-error-metrics-decrease-over-training.md) — related
 - [Subjective cognitive workload decreases across teleoperation training and lower workload is associated with higher performance](workload-decreases-with-teleoperation-skill.md) — related
 - [Kinematic-based metrics such as reduced path length and lower instrument vibration correlate with higher rubric scores and distinguish experts from novices](kinematic-metrics-correlate-rubric-performance.md) — related
+- [PCA-derived weights for the composite UX metric favor effectiveness most heavily, with efficiency weighted negatively](pca-weights-favor-effectiveness.md) — related

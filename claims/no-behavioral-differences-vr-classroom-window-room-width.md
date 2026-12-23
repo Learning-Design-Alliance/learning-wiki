@@ -48,3 +48,4 @@ Within-subject laboratory experiment with 23 adults performing the DST, BT, ST, 
 ## Related Claims
 - [Adding a side window increased relative alpha and beta power whereas adding front windows or widening the room decreased them in the same regions](opposite-alpha-beta-power-directions-window-versus-width.md) — related
 - [EEG features classify which virtual classroom design a participant is experiencing significantly above scrambled-data chance levels](eeg-classifies-virtual-classroom-design-conditions.md) — related
+- [No significant differences in Stroop task performance across virtual classroom window conditions](stroop-null-across-window-conditions.md) — possibly the same claim (merge candidate)

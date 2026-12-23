@@ -46,6 +46,7 @@ The article recommends designing VR input for elderly patients with cognitive im
 - [Design VR learning tools with learner-centered UI/UX choices that limit cybersickness and extraneous cognitive load](learner-centered-vr-design-limit-cybersickness-load.md)
 - [Use VR-based cognitive training to improve adherence and interest in elderly people with cognitive impairment, with more naturalistic target-selection interfaces](vr-training-adherence-cognitive-impairment.md)
 - [Enhance gesture-aided e-learning platforms with automated pose estimation, real-time feedback, and wearable sensors](ml-pose-estimation-future-e-gal.md)
+- [Use hand tracking as user input for VR medical training where natural free-hand gestures benefit self-learning](hand-tracking-input-vr-medical-training-strategy.md)
 
 ## Examples
 -

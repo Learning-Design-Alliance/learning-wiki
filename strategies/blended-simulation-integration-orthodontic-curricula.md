@@ -82,6 +82,7 @@ The review recommends that educators integrate simulation-based methods into ort
 - [New education technologies should mimic the key features of face-to-face teaching](mimic-face-to-face-features-in-emerging-technologies.md)
 - [Adopt hybrid educational models that integrate AI tools alongside traditional instruction to support both immediate performance and sustained retention](hybrid-ai-traditional-instruction-models.md)
 - [During disrupted clinical education, use digital simulations and online lectures for theory, combined with targeted self-learning and enhanced instructor feedback, to complement rather than replace hands-on clinical training](digital-learning-complement-hands-on-clinical-training.md)
+- [Use VR simulation alongside, not instead of, traditional video in teacher education](use-vr-alongside-video-teacher-education.md)
 
 ## Examples
 -

@@ -55,3 +55,4 @@ Correlational analysis within the 21-child user study: familiarity with video ga
 - [Primed search travel time did not differ between the FLEX and desktop platforms](primed-travel-no-platform-difference.md) — related
 - [VR users complete the autonomous assembly assignment significantly faster and with fewer errors than desktop users](vr-faster-fewer-errors-assignment.md) — related
 - [Students found the video conferencing platform easier to use than the VR social platform, attributed to its familiarity and user-friendliness](vc-easier-to-use-than-vr.md) — related
+- [Prior video gaming experience predicted faster task completion in the VR fire drill simulator, with non-experienced gamers taking roughly double the time of experienced gamers](gaming-experience-predicts-vr-drill-speed.md) — related

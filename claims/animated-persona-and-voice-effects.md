@@ -52,3 +52,4 @@ Secondhand reporting: this retrospective article attributes these findings to th
 - [APAs produce more definitive results for affective gain and group learning than for cognitive achievement gains](apa-affective-gain-stronger-than-cognitive.md) — related
 - [Screencast design findings: static vs. dynamic screen movement, explicit vs. implicit narration, and handwriting preferred though typefaces judged more legible](screencast-design-movement-narration-handwriting.md) — related
 - [Emotional feedback from an animated pedagogical agent produced no significant learning performance gain but made the learning process more engaging](emotional-feedback-engaging-not-performance.md) — related
+- [Scale-transformation (breathing animation) visual feedback significantly raises perceived interest and preference compared with no feedback, but not understanding or remembering](scale-transformation-feedback-interest-preference-significant.md) — related

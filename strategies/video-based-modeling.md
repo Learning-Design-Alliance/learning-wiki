@@ -69,6 +69,7 @@ Video modeling draws on observational learning research: learners extract a symb
 - [Watch-Read-Think (WRT) pre-class strategy for online self-learning of sports action video content](watch-read-think-preclass-strategy.md)
 - [Use pre-recorded OSCE-style skills videos with pause and replay to build procedural knowledge before practice](pre-recorded-osce-skills-videos-strategy.md)
 - [Use first-person point-of-view video recording of student technique attempts followed by one-on-one expert review as a formative feedback activity in laboratory skills courses](pov-video-recording-expert-review-strategy.md)
+- [Add narration and on-screen visual instructions to auto-generated instructional videos](add-narration-to-generated-instructional-videos.md)
 
 ## Examples
 - **[JoVE](https://www.jove.com)** — peer-reviewed video journal demonstrating laboratory methods in science; each protocol video models technique step by step before students attempt it at the bench.

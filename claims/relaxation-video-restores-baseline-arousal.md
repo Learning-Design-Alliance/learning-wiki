@@ -1,0 +1,51 @@
+---
+type: claim
+title: A five-minute nature relaxation video reliably returns participants to baseline arousal after VR exposure
+description: A five-minute nature relaxation video reliably returns participants to baseline arousal after VR exposure
+id: relaxation-video-restores-baseline-arousal
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-23
+evidence_strength: moderate
+newest_evidence: 2023
+sources:
+  - id: kleinbeck-2023
+    resource: "https://doi.org/10.1109/TVCG.2023.3320224"
+    title: "Kleinbeck, C., Schieber, H., Kreimeier, J., Martin-Gomez, A., Unberath, M., and Roth, D. (2023). Injured Avatars: The Impact of Embodied Anatomies and Virtual Injuries on Well-being and Performance. IEEE Transactions on Visualization and Computer Graphics. https://doi.org/10.1109/TVCG.2023.3320224"
+    author: Kleinbeck, C., Schieber, H., Kreimeier, J., Martin-Gomez, A., Unberath, M., and Roth, D.
+    q: 3
+    i: 3
+    kind: causal
+    rigour: 2
+---
+
+# A five-minute nature relaxation video reliably returns participants to baseline arousal after VR exposure
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q3 i3` SAM arousal decreased significantly from before to after VR exposure, and the article attributes baseline restoration to the relaxation video. [→ Kleinbeck 2023](#kleinbeck-2023)
+
+## Evidence
+
+### Kleinbeck 2023
+
+Kleinbeck, C., Schieber, H., Kreimeier, J., Martin-Gomez, A., Unberath, M., and Roth, D. (2023). Injured Avatars: The Impact of Embodied Anatomies and Virtual Injuries on Well-being and Performance. IEEE Transactions on Visualization and Computer Graphics. https://doi.org/10.1109/TVCG.2023.3320224
+
+`q3 · i3` · `causal · r2`
+
+Three-way ANOVA comparing pre- and post-exposure SAM arousal across conditions in the VR study; arousal fell from M = 7.81 to M = 7.00, η2p = .469, with no main or interaction effects of Avatar Type or Injury.
+
+> "There was a significant main effect between measurements of Arousal before (M = 7.81, SE = .198) and after exposure (M = 7.00, SE = .223), F(1, 41) = 36.28, p =< .001, η2p = .469."
+
+## Discussion
+
+
+## Related Claims
+- [During relaxation training, DeLight biofeedback lowered heart rate and skin conductance responses to baseline levels while graphic biofeedback did not](delight-lower-hr-and-arousal-than-graphic.md) — related
+- [A 30-minute pre-OSCE HPOT session of relaxation, breathing and positive reinforcement significantly reduces medical students' pre-exam anxiety](hpot-reduces-pre-osce-anxiety.md) — related
+- [Heart rate did not differ between VR and 2D video groups, but skin conductance responses were significantly more frequent in the 2D video group](scr-higher-in-2d-video-group-hr-no-difference.md) — related
+- [In the 2012 study, SAM calibration showed participants understood the emotion scale, with valence decreasing and arousal increasing across standardized images](sam-calibration-understood-2012-study.md) — related

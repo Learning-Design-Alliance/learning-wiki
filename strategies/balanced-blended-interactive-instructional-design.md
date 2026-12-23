@@ -49,6 +49,7 @@ The article's implication for practice is balanced instructional design: while i
 
 - [Hybrid gamification design combining traditional instruction with gamified elements that emphasize individual progress and feedback over intense competition](hybrid-gamification-individual-progress-strategy.md)
 - [Balance explanation-focused and prediction-focused methodological strategies in motivation research](balance-explanation-and-prediction-motivation-research.md)
+- [Capitalize on VR's benefits for self-reflection within interpersonal settings, and carefully validate gamified translations of neurocognitive tasks before implementation](vr-self-reflection-and-validate-gamified-translation.md)
 
 ## Examples
 -

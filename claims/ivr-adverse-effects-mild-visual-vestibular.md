@@ -79,3 +79,5 @@ Narrative synthesis of adverse-effect reporting across 7 included RCTs. The most
 - [IVR-based lessons produce moderate motion sickness symptoms, with means below the scale midpoint across three measurement points](moderate-motion-sickness-ivr-lessons.md) — related
 - [Motion sickness symptoms experienced during IVR lessons show no significant link to domain-specific posttest performance](motion-sickness-no-link-posttest.md) — related
 - [Patients with M-NCD report moderate-to-high satisfaction with non-immersive VRT and report no adverse events](vrt-satisfaction-moderate-high-mncd.md) — related
+- [The VRTS receives acceptable usability (SUS above 70 in both groups), tolerable cybersickness (SSQ 43.5) and high presence (PQ 180.3)](vrts-acceptable-usability-cybersickness-presence.md) — related
+- [Perceived adverse effects of the VRADA dual-task VR training were minimal, indicating satisfactory tolerability](vrada-tolerability-minimal-adverse-effects.md) — a narrower finding that bears on this claim

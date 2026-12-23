@@ -58,3 +58,4 @@ One-way ANOVAs across four feedback conditions (n = 6 novices per condition) wit
 - [EEG-measured awakeness during learning does not differ significantly between the text-only, 3DM and MR groups](eeg-bis-awakeness-no-group-differences.md) — related
 - [Coverage, search-pattern heterogeneity, interruptions, and review time showed no statistically significant change with feedback](secondary-search-metrics-no-significant-change.md) — related
 - [Order of feedback condition and instructor identity did not affect performance scores in the trial](order-and-instructor-no-performance-impact.md) — related
+- [All evaluation results for the deformable visual feedback condition were statistically significant (p < 0.05) across the four learning-effect measures](deformable-feedback-all-measures-significant.md) — related

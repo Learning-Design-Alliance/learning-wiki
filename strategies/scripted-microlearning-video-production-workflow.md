@@ -50,6 +50,7 @@ The article prescribes a three-step production process for short videos covering
 - [Video Based Instruction](video-based-instruction.md)
 - [Storyboard the video before recording, pairing a word-for-word script with representative images](storyboard-before-recording-strategy.md)
 - [Workflow for producing animated video lessons: identify the problem, build animations first, then add narration](manim-animated-video-lesson-workflow.md)
+- [Produce VR patient-education videos by recording real ward experiences, scripting them into expert-reviewed scenarios, and sequencing them across the care episode](record-real-experiences-expert-reviewed-vr-scenarios-strategy.md)
 
 ## Examples
 -

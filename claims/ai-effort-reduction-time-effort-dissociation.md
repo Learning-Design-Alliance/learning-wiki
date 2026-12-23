@@ -118,3 +118,4 @@ Completion-sample participants answered the 5-question NASA-TLX after each task.
 - [Real-time feedback increased subjective workload in both resuscitation tasks](subjective-workload-increased-with-feedback.md) — related
 - [Task completion clicks were close to the criterion group while completion times were longer, supporting efficiency](efficiency-clicks-close-duration-longer.md) — related
 - [IVR-based 3D modeling reduced students' cognitive load, including both mental load and mental effort, compared with CVR-based 3D modeling](ivr-3d-modeling-reduces-cognitive-load.md) — related
+- [Higher NASA-TLX mental load is associated with longer completion times and more collisions in VR](mental-load-predicts-time-and-collisions-vr.md) — related

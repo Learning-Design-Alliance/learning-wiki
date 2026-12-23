@@ -91,6 +91,7 @@ The review recommends that immersive technologies like VR and AR be used as supp
 - [During disrupted clinical education, use digital simulations and online lectures for theory, combined with targeted self-learning and enhanced instructor feedback, to complement rather than replace hands-on clinical training](digital-learning-complement-hands-on-clinical-training.md)
 - [Use VR ecological simulations to replace or supplement travel to real habitats for environmental education](vr-simulation-replaces-habitat-trips-environmental-education.md)
 - [Use immersive VR training sessions to develop sport-specific motor skills in novices](immersive-vr-sessions-for-novice-sport-skills.md)
+- [Use VR simulation alongside, not instead of, traditional video in teacher education](use-vr-alongside-video-teacher-education.md)
 
 ## Examples
 -

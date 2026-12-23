@@ -49,6 +49,7 @@ To address the cost and logistics of equipping large classes with VR kits, the a
 - [Multi-pronged cost-mitigation strategies for deploying live-video teaching equipment in low-resource settings](ltm-cost-mitigation-strategies.md)
 - [Support both VR and desktop platforms and add tutorial elements to reduce VR control difficulty](dual-platform-vr-desktop-with-tutorials.md)
 - [Assign asymmetric main and secondary user roles with screen sharing to create a need for collaboration](main-secondary-user-screen-sharing-strategy.md)
+- [Combine immersive and conventional 2D authoring ('mixed' or 'asymmetric immersive authoring') according to task suitability](mixed-asymmetric-immersive-authoring-strategy.md)
 
 ## Examples
 -

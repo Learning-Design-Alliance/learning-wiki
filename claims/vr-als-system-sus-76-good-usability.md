@@ -61,3 +61,9 @@ Standardized SUS questionnaire administered to the 101 participants (Fig. 4 dist
 - [Stressjam receives a high usability rating on the System Usability Scale](stressjam-high-sus-usability.md) — related
 - [The perceived usability of the evaluated LMSs (eClass and Moodle) is at a satisfactory level, with a mean SUS score of 76.27](lms-perceived-usability-satisfactory-mean-sus-76-27.md) — related
 - [vIS receives a higher average SUS usability score (76) than 2D video (72) and text manual (62)](vis-sus-score-76-higher-than-comparisons.md) — related
+- [The IVR prototype achieved a high System Usability Scale score of 85.88, superior to over 96 percent of evaluated systems](ivr-prototype-sus-85-88.md) — related
+- [The VR scenarios achieved above-average system usability, with a total SUS score of 74.25](vr-scenarios-sus-74-25.md) — related
+- [The VR education system scores statistically significantly higher on the System Usability Scale than traditional paper-based education, though the total is only average](vr-system-usability-scale-superior-but-average.md) — related
+- [Caregiver-proxy usability (SUS, USE) did not differ between the VR and active control conditions](vr-usability-comparable-to-video-mobile-game.md) — related
+- [The VR MVF system achieves above-average usability and a substantial level of presence](vr-mvf-system-usability-presence-ratings.md) — related
+- [Usability testing with five child-caregiver dyads showed high usability, immersion, and willingness to eat healthier](vr-usability-study-high-immersion-children.md) — related

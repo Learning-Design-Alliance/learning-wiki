@@ -50,3 +50,4 @@ Free-response questions coded by the author into positive/negative or yes/mixed/
 - [Most European final‐year medical students lack confidence in prescribing skills and feel inadequately prepared and dissatisfied with their undergraduate CPT education](low-confidence-and-dissatisfaction-with-cpt-teaching.md) — related
 - [Final-year students report low confidence in prescription writing and feel underprepared for prescribing](students-underprepared-prescription-writing-confidence.md) — related
 - [More experimental-group than control-group pre-service teachers felt sufficiently prepared to teach and assess writing](hybrid-feedback-greater-perceived-assessment-preparedness.md) — related
+- [Ashtari et al. found domain experts could use VR authoring tools but did not feel confident creating VR from scratch and wanted existing examples as starting points](domain-experts-lack-confidence-vr-from-scratch.md) — related

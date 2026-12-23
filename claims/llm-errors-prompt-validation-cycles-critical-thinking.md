@@ -74,3 +74,4 @@ The review's synthesis of included studies (RQ1 findings section) reports that i
 - [Review reports personalized, interactive LLM content has the potential to improve student engagement, retention, and learning outcomes](llm-personalized-tutoring-engagement-outcomes.md) — related
 - [Unguided use of AI chatbots lets students complete assignments without engaging critical thinking because chatbots are designed to be helpful, not to promote learning.](unguided-ai-chatbots-bypass-critical-thinking.md) — reports the opposite
 - [AI chatbot use fostered students' learning independence, with students becoming more accustomed to finding answers and solutions independently](ai-chatbot-use-fostered-learning-independence.md) — related
+- [Chatbot responses were mostly rated incomplete (76.2%) on completeness yet mostly correct (83.3%) on accuracy](responses-incomplete-but-accurate.md) — related

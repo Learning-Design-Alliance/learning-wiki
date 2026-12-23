@@ -47,6 +47,7 @@ The review recommends confronting gaze data with data gathered through other sys
 - [Combine game log data with eye-tracking data to inform adaptive AI feedback and scaffolding in educational software](combine-log-and-eye-tracking-for-adaptive-ai.md)
 - [Future eye tracking research in education should examine interacting pairs and groups, emotions, and combinations with other process measures](eye-tracking-future-directions-classroom.md)
 - [Explore multimodal signal combinations to capture less-represented competency dimensions](multimodal-signals-for-underassessed-dimensions.md)
+- [Use eye tracking as an objective process measure in video-based learning research, and extend bibliometric mapping to other databases and domains](eye-tracking-vbl-future-research-strategy.md)
 
 ## Examples
 -

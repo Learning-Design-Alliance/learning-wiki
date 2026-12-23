@@ -54,3 +54,4 @@ Case study observation and email-interview data from the I-TEP course. The study
 - [Theoretical BLS knowledge outcomes do not differ between instructor-led sessions and self-directed computer CD/DVD learning](bls-theory-instructor-vs-self-directed-no-difference.md)
 - [Downloading and editing online video to a local file is presented as the optimum route, solving reliability, cropping, display and portability problems, but it violates most sites' terms of use and likely copyright unless the owner grants permission](download-edit-video-optimum-but-legally-limited.md) — related
 - [The games and sketches increased online visibility, with growing downloads, views and webpage visits during 2011](gw-games-growing-online-engagement-2011.md) — related
+- [FluentU delivers video-based language learning with real-time captions and downloadable audio, but requires comparatively more internet bandwidth](fluentu-video-captions-bandwidth.md) — related

@@ -297,6 +297,7 @@ The expectation should weaken if controlled comparisons of the same practice wit
 - [Design virtual gamified learning apps with points coupled to grouped leaderboards and publicly shareable badges](../strategies/virtual-app-points-grouped-leaderboards-badges-strategy.md)
 - [Kahoot-based gamification added to scenario-based CPR training in teams of four](../strategies/kahoot-team-competition-cpr-gamification-strategy.md)
 - [FantasyClass](../products/fantasyclass.md)
+- [Interest-sustaining tactics: interview-style chatbot conversation, gamified rewards, and a named chatbot persona](../strategies/chatbot-interest-sustaining-tactics.md)
 
 ### Illustrative
 

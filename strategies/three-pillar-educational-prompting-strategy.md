@@ -57,6 +57,7 @@ The article's implementable recipe for educational prompting: "a prompt was craf
 - [Prompt LLMs to simulate knowledge-deficient students by providing example MCQs, role-playing a predicting teacher, and leaving some rules unknown](prompt-engineering-simulating-knowledge-deficient-students.md)
 - [Give students a starter pack of topic-specific guiding questions plus a prompting guide with role assignment before pre-class ChatGPT use](chatgpt-starter-pack-guiding-questions-prompting-guide.md)
 - [Prompt-engineering measures for raising the cognitive level and accuracy of AI-generated MCQs](prompt-engineering-higher-order-ai-mcqs.md)
+- [Iteratively optimize a knowledge base document and use the improved version as a reusable template](iterative-document-optimization-template.md)
 
 ## Examples
 -

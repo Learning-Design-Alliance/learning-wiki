@@ -47,3 +47,4 @@ The article reports, citing G.G. Lee and Zhai (2023), that NERIF (Notation-Enhan
 
 ## Related Claims
 - [GPT-4V scores student-drawn models against a rubric with 60% accuracy on structure and 80% on distribution, and flags creative interpretations](gpt4v-scores-student-drawings-rubric.md) — related
+- [Trials identified better methods for realizing text and image displaying and jump action in GPT interactions](trials-text-image-display-jump-action.md) — related

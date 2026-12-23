@@ -50,3 +50,4 @@ Experiment 1 randomly assigned 116 undergraduates to multiple-choice, true—fal
 - [Competitive true-false questions can produce benefits similar to competitive multiple-choice questions for previously asked and related questions](competitive-true-false-similar-benefits.md) — related
 - [Adding feedback to closed-ended practice tests yields no added comprehension benefit, while the multiple-choice advantage over true—false persists (Experiment 3)](feedback-no-added-benefit-mc-advantage-persists.md) — related
 - [Computer-delivered feedback benefits learning from text more than non-computer-delivered feedback, especially during reading](computer-delivered-feedback-more-beneficial.md) — related
+- [Video-based instructions are not more effective than text-based instructions for knowledge acquisition in acquired brain injury patients, though patients prefer video](video-instructions-preferred-not-more-effective.md) — related

@@ -50,3 +50,4 @@ The review reports, citing Adelman, Brown and Quesada (ref 32), that "the number
 - [Training experiments with adults suggest linguistic diversity supports word learning](linguistic-diversity-training-supports-learning.md) — related
 - [Text experience offers unique lexical learning opportunities: most new vocabulary after reading onset is learned via reading, and children's text is more lexically diverse than speech](text-experience-unique-lexical-learning.md) — related
 - [Corpus disambiguation can assign inaccurate word senses, which frequency statistics partly mitigate](corpus-disambiguation-inaccuracies.md) — related
+- [People with dyslexia read texts containing infrequent or very long words with more difficulty](infrequent-long-words-harder-dyslexia.md) — related

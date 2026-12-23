@@ -49,3 +49,4 @@ Evaluation of the e-learning programme by participants of both groups using it (
 - [Blended learning is as effective as face-to-face lecture and e-learning alone for acquiring practical local anaesthesia skills](blended-equal-practical-skills-local-anaesthesia.md) — related
 - [Replacing face-to-face lectures and seminars with fully online teaching did not significantly change first real-patient root canal treatment quality compared with face-to-face teaching plus e-learning](online-teaching-maintains-treatment-quality.md) — related
 - [Residents strongly prefer VR as an adjunct to conventional training rather than a replacement (89% support adjunct use; only 3.4% prefer VR alone)](residents-prefer-vr-as-adjunct.md) — related
+- [Students rated real-time VR as more replaceable by actual clinical practice (Q12), and text mining extracted 'realistic' as the VR group's characteristic word](vr-more-realistic-clinical-experience.md) — related

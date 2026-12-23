@@ -26,7 +26,8 @@ A Unity-developed, offline standalone virtual-reality application by Amari Shoic
 - [NCPR-VR showed moderate usability (median SUS 65.0) with midwives scoring lower than physicians and nurses](../claims/ncpr-vr-sus-moderate-usability.md) [+M]
 
 ## Related Products and Programmes
--
+
+- [Portable stand-alone VR-based mirror visual feedback system with behavioral performance monitoring](portable-stand-alone-vr-based-mirror-visual-feedback-system-with-behavioral-performance-mo.md)
 
 ## Key Sources
 - Amari Shoichiro, Eto Masato, Oyama Hiroshi. (2026). Feasibility Evaluation of a Standalone Virtual Reality System for Neonatal Resuscitation Training. Journal of Medical Systems 50:94. https://doi.org/10.1007/s10916-026-02423-z

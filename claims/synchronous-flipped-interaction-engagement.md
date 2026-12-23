@@ -49,3 +49,4 @@ MANCOVA among 121 undergraduates found a significant multivariate interaction, W
 - [No significant main effect of learning approach on behavioral, emotional, or cognitive engagement](no-main-effect-learning-approach-engagement.md) — related
 - [Online flipped learning improves self-regulation more than online learning in a basic math course](online-flipped-learning-improves-self-regulation.md) — related
 - [Synchronous online discussions produce higher behavioral, emotional, and cognitive engagement than asynchronous online discussions in online math courses](synchronous-discussion-increases-engagement.md) — related
+- [Adopting a clinician's perspective yields greater emotional engagement than a patient's (parents') perspective](clinician-perspective-emotional-engagement.md) — related

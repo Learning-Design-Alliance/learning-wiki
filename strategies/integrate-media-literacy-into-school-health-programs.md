@@ -47,7 +47,8 @@ The article recommends embedding media literacy in school health programs: "Futu
 - [The media literacy intervention showed no significant effect on adolescents’ purchase intentions for weight-control products](../claims/media-literacy-intervention-no-effect-on-purchase-intention.md) [~M]
 
 ## Related Strategies
-- 
+
+- [Use digital game-based learning to empower adolescents to cope critically with advertising](dgbl-empower-adolescent-ad-literacy-strategy.md)
 
 ## Examples
 -

@@ -48,3 +48,4 @@ Descriptive survey of 70 K–12 teachers rating the dyslexia-profile worksheet (
 - [Viewer comments identified readability problems, suggesting color and font changes for future videos](viewer-feedback-color-font-improvements.md) — related
 - [Preliminary field testing with nine students of mixed ability rated the NGSS worksheet 3.22, indicating it could be understood across ability levels](ngss-worksheet-preliminary-field-test-mixed-ability.md) — related
 - [Teachers rate FACET-generated scaffolding-oriented worksheets favorably for didactic structure and clarity](teachers-rate-scaffolded-worksheets-favorably.md) — related
+- [Text presentation has a significant effect on reading and comprehension for people with dyslexia](text-presentation-significant-effect-dyslexia.md) — related

@@ -51,3 +51,4 @@ Controlled within-participant comparison of five novice surgeons performing land
 - [Both novice and expert surgeons rated the VR environment significantly higher than cross-sectional viewing on overall user experience](vr-higher-user-experience-ratings.md) — related
 - [Novices' task performance in VR approached expert level after five temporal bone sessions, suggesting a shorter learning curve](vr-shorter-learning-curve-novices.md) — related
 - [VR-enhanced anatomy training improves overall ultrasonography task performance in novice medical students](vr-anatomy-improves-ultrasound-task-performance.md) — related
+- [Task completion time was significantly shorter with VR-based 3D modelling than with conventional 3D software](vr-modelling-faster-task-completion.md) — related

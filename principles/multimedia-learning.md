@@ -253,6 +253,7 @@ A learning-phase preference, immediate recall, explanation of a mechanism, delay
 - [Use AR overlays aligned with multimedia learning principles: pair words with nearby, simultaneous images and segment lessons into self-paced chunks](../strategies/ar-design-multimedia-principles-strategy.md)
 - [Use web-assisted conceptual change texts with visualizations to prevent and remediate science misconceptions](../strategies/web-assisted-cct-misconception-strategy.md)
 - [Integrate aesthetic pictures into physics tasks at the start of a lesson and for application and transfer](../strategies/aesthetic-pictures-in-tasks-teaching-strategy.md)
+- [Provide short, effective pre-module instructions and consider adding static visual images to text-based instructions for acquired brain injury patients](../strategies/short-instructions-static-images-abi.md)
 
 ### Illustrative
 

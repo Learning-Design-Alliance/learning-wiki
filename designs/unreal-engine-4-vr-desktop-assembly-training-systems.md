@@ -45,7 +45,8 @@ The study developed "two structural cognition training systems using Unreal Engi
 - 
 
 ## Related Designs
-- 
+
+- [Semi-immersive VR environmental education course based on the Extinction of Polar Bears documentary](semi-immersive-vr-environmental-course-polar-bears.md)
 
 ## Examples
 -

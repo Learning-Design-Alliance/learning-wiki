@@ -50,3 +50,4 @@ Self-report questionnaire data from the single-session within-subjects feasibili
 - [Participants preferred the VR condition over the paper condition despite the VR task being more difficult](vr-preferred-over-paper-mci-dementia.md) — related
 - [Participants express high satisfaction with VR MCI training and motivation to repeat it](vr-mci-training-satisfaction-motivation-repeat.md) — related
 - [Fully immersive enriched-environment VR cognitive training is feasible and usable for patients with mild cognitive impairment and mild dementia, with high satisfaction among specialists and patients](vr-cognitive-training-feasible-mci-dementia.md) — related
+- [Older people with MCI and university students significantly prefer simultaneous dual-task VR cycling training over the same training in a lab environment](vrada-vr-condition-preferred-over-lab.md) — related

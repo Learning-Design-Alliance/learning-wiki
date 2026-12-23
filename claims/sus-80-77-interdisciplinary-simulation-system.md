@@ -56,3 +56,4 @@ Modified SUS questionnaire interviews with 71 fourth-year clinical medical stude
 - [Learner satisfaction with the telestroke simulation training is excellent, with more than 95% rating it 5/5](high-satisfaction-telestroke-simulation-training.md) — related
 - [Third- and fourth-year medical students reported high overall satisfaction (85%) with simulation based learning](sbl-high-satisfaction-85-percent-medical-students.md) — related
 - [The AR learning environment achieved excellent usability among secondary school students, with an average SUS score of 80.18 (SD: 12.06).](ar-lorentz-force-sus-80-excellent-usability.md) — related
+- [The IVR prototype achieved a high System Usability Scale score of 85.88, superior to over 96 percent of evaluated systems](ivr-prototype-sus-85-88.md) — related

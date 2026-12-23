@@ -51,6 +51,7 @@ The review recommends that German universities move CM beyond electives into the
 - [Integrate nutrition-related competencies horizontally and vertically and teach them in practical teaching formats from the start of studies through specialist training](horizontal-vertical-nutrition-competency-integration.md)
 - [Teach the missing nutrition-counselling topics in communication courses or culinary medicine programs, and deepen breastfeeding counselling in mandatory paediatric specialist training](targeted-courses-for-nklm-nutrition-gaps.md)
 - [Implement comprehensive nutrition education from the undergraduate level, coupled with continuing professional development and interprofessional collaboration](undergraduate-nutrition-education-oncology-nurses.md)
+- [Use elective curriculum hours to introduce eye-tracking classes, since the 2019 Polish ordinance leaves 405 undergraduate and 145 postgraduate hours to the university](eye-tracking-classes-curriculum-hours-strategy.md)
 
 ## Examples
 -

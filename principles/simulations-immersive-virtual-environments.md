@@ -123,7 +123,7 @@ sources:
 # Simulations & Immersive Virtual Environments
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 653 claims (424 for, 203 mixed, 26 against) · 425 studies (209 causal, 82 review, 46 design, 45 quant-synthesis, 27 qualitative, 12 theoretical, 4 associational), `q1`–`q4` · 75 of 425 report an effect size · 646 claims rest on one study
+> **Evidence** · 657 claims (427 for, 204 mixed, 26 against) · 428 studies (212 causal, 82 review, 46 design, 45 quant-synthesis, 27 qualitative, 12 theoretical, 4 associational), `q1`–`q4` · 76 of 428 report an effect size · 650 claims rest on one study
 
 ## Conditional relationship
 
@@ -651,6 +651,10 @@ Read against this model on 2026-10-15 and again on 2026-10-19; the claims below 
 - [Perceived interaction control, VR visual reality, immersive learning, and motivation show substantial positive correlations, the highest between interaction control and VR visual reality](../claims/substantial-correlations-immersion-motivation-factors.md) [+W] — attached 2026-12-22 from Bhatt MW et al. (2025), which proposed "Prioritize interactive controls such as grab-and-turn gestures alongside rich visuals when deploying low-cost WebVR in engineering curricula".
 - [Two-way repeated measures ANOVA showed a significant method-by-time interaction for conceptual understanding favouring the VR group](../claims/anova-interaction-conceptual-understanding.md) [+W] — attached 2026-12-22 from Rahmaniar Rahmaniar et al. (2025), which proposed "Use VR tours to give students access to remote or inaccessible technical installations when site visits are impractical".
 - [VR-enhanced physics instruction increased student engagement and conceptual understanding of body acceleration](../claims/vr-instruction-engagement-conceptual-understanding.md) [+W] — attached 2026-12-22 from Bakitzhan Kurbanbekov et al. (2025), which proposed "Use interactive, immersive VR simulations to teach complex physical phenomena that traditional instruction leaves abstract"; tests this page's relationship.
+- [Embodied anatomical and injured avatars do not impair motor performance on a line-following task](../claims/injured-avatars-no-motor-performance-impairment.md) [~M] — attached 2026-12-23 from Kleinbeck et al. (2023), which proposed "Use anatomical and mildly injured avatars in medical VR learning and communication scenarios without expecting mental-state or motor drawbacks".
+- [Full-level motion cues produce the smoothest braking to a target point in a driving simulator, with warning signs adding no significant benefit under full motion](../claims/full-motion-cues-smoothest-simulator-braking.md) [+W] — attached 2026-12-23 from Sara El Hamdani et al. (2023), which proposed "Use full-level motion cues in simulator braking training because they improve braking smoothness and keep gaze on the road".
+- [Higher motion-cue levels gradually shift gaze fixation from the speedometer toward the track in the simulator](../claims/motion-level-increases-track-fixation.md) [+W] — attached 2026-12-23 from Sara El Hamdani et al. (2023), which proposed "Use full-level motion cues in simulator braking training because they improve braking smoothness and keep gaze on the road".
+- [Positive affect is higher in the immersive VR group than the desktop VR group both before and after the scenario (small-to-medium effects)](../claims/immersive-vr-higher-positive-affect-pre-post.md) [+W] — attached 2026-12-23 from Lønne Tuva Fjærtoft et al. (2023), which proposed "Recommend immersive VR over desktop VR in higher-education learning situations where boosting engagement matters".
 
 ## Objective and learner-valued goal
 
