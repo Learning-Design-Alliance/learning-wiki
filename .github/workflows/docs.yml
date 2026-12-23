@@ -73,10 +73,19 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           open=$(gh pr list --repo "$GITHUB_REPOSITORY" --state open --limit 200 --json number --jq '.[].number')
+          size() { du -sb "$1" | cut -f1; }
           for n in $open; do
             if git cat-file -e "origin/gh-pages:pr-preview/pr-$n" 2>/dev/null; then
+              # A full preview is as large as the site itself. On 2026-12-23 one open PR's preview took
+              # the site from 770 MB to 1,519 MB and stopped two deploys. The site always goes first:
+              # a preview that would take it past 850 MB is left out, and comes back when its PR is pushed to.
               git archive origin/gh-pages "pr-preview/pr-$n" | tar -x -C site
-              echo "carried pr-preview/pr-$n"
+              if [ "$(size site)" -gt 850000000 ]; then
+                rm -rf "site/pr-preview/pr-$n"
+                echo "::warning title=PR preview dropped::pr-preview/pr-$n does not fit beside the site under GitHub Pages' limit; this deploy leaves it out."
+              else
+                echo "carried pr-preview/pr-$n"
+              fi
             fi
           done
 

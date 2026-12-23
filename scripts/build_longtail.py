@@ -385,6 +385,21 @@ def _description(folder: str, slug: str) -> str:
     return two_tier._scalar(re.search(r"^description:\s*(.+)$", m.group(1), re.M)) if m else ""
 
 
+def sampled(owned) -> set:
+    """Every long-tail page, or with LONGTAIL_SAMPLE=N the first N of each folder: a pull request's preview shows
+    how pages render, and a full one is a second copy of the site beside the real one (2026-12-23: 1,519 MB)."""
+    n = int(os.environ.get("LONGTAIL_SAMPLE") or 0)
+    if not n:
+        return set(owned)
+    seen, keep = {}, set()
+    for page in sorted(owned):
+        folder = page.split("/")[0]
+        seen[folder] = seen.get(folder, 0) + 1
+        if seen[folder] <= n:
+            keep.add(page)
+    return keep
+
+
 def compress(site: Path, css: list) -> None:
     """Move each long-tail page's article into its folder's shards and write its stub."""
     import gzip
@@ -395,7 +410,7 @@ def compress(site: Path, css: list) -> None:
     (site / "assets" / "javascripts" / "lt-page.js").write_text(
         LOADER_JS % (json.dumps(footer, ensure_ascii=False), palette, SHARD_DIR), encoding="utf-8")
     scan = two_tier._scan(ROOT)
-    owned = two_tier.longtail(ROOT)
+    owned = sampled(two_tier.longtail(ROOT))
     total = 0
     for folder in two_tier.LONGTAIL_FOLDERS:
         rows = [(slug, t, d) for slug, t, d, _ in scan[folder] if f"{folder}/{slug}" in owned]
@@ -457,8 +472,9 @@ def main() -> None:
     for folder in two_tier.LONGTAIL_FOLDERS:
         print(f"{folder}: {render_listings(folder)} listing page(s)")
     with ProcessPoolExecutor(args.workers, initializer=_init, initargs=(str(site), css, set(owned))) as ex:
-        list(ex.map(render_page, owned, chunksize=200))
-    print(f"rendered {len(owned)} long-tail page(s) into {site}")
+        pages = sorted(sampled(owned))
+        list(ex.map(render_page, pages, chunksize=200))
+    print(f"rendered {len(pages)} long-tail page(s) into {site}")
 
 
 if __name__ == "__main__":

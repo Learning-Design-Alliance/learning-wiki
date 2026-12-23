@@ -5,6 +5,15 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-23 (later) · Pooled estimates page folded up; a preview no longer blocks the deploy
+
+- **`pooled-estimates.md` is a list of 45 closed rows under seven themes** (maintainer: "hard to navigate with the ultra long
+  scrolling lists"). A row says how many reviews and estimates there are and which way they point; an approach with more than ten
+  estimates opens to its outcomes first. The same 971 estimates and labels; links such as `#feedback` still open their section.
+- **Two deploys failed at 1,473 and 1,519 MB, and the wiki was not the cause**: each carried the full preview of an open pull request
+  (#735), a second copy of the site. The deploy now leaves out a preview that would take the site past 850 MB, and previews are built
+  with 200 long-tail pages a folder (`LONGTAIL_SAMPLE`, `build_longtail.sampled`).
+
 ## 2026-12-23 · December refresh finished: batches c, d and e, and the prune
 
 - **918 more sources** (c 316, d 294, e 308; e was extracted by agents), read in three git worktrees beside batch b and merged with the
@@ -13,7 +22,8 @@ at the top, under this paragraph.
 - **Load-bearing failures**: all 164 raised in c, d and e settled, about three in four by correcting the page.
 - **Tier B prune of the month's claims**: 2,576 new candidates read by agents, who would drop 523; the second model agreed on 181, of
   which 108 were removed and 73 stay because a page added in the same month cites them (the reverse index was stale when they were listed).
-- **Site size**: 732 MB on the last deploy before these batches (141,700 pages); the wiki is now about 147,000 pages.
+- **Site size**: 732 MB on the last deploy before these batches (141,700 pages), 741 MB with batch b; see the entry above for the
+  two deploys that failed after it.
 - 51 study-table specs no longer name removed claims.
 
 ## 2026-12-23 · Corrections to published claims; leftovers of removed claims cleared

@@ -60,6 +60,9 @@ jobs:
       - name: Build docs site
         env:
           COMPRESS_LONGTAIL: "1"
+          # 200 long-tail pages a folder: enough to see how each kind renders. Links to the rest are
+          # dead in a preview. A full preview is as large as the site and does not fit beside it.
+          LONGTAIL_SAMPLE: "200"
         run: scripts/build_site.sh --strict
 
       - name: Deploy preview
