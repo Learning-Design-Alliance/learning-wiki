@@ -52,3 +52,4 @@ Null beta-regression findings from the real-world eye-tracking study of 40 teach
 - [Teacher scanpaths are most dissimilar across combined expertise-and-culture sub-groups, significantly for attentional gaze and marginally for communicative gaze](expertise-culture-subgroup-scanpath-difference.md) — related
 - [Teacher scanpaths are more similar within expertise levels than across expertise once culture is controlled, for both attentional and communicative gaze](expertise-differentiates-teacher-scanpaths.md) — related
 - [Expert teachers begin gaze sequences with student fixation and return to students throughout, whereas Hong Kong experts intersperse student scans that UK experts never use](expert-scanpaths-student-fixation-recycling.md) — related
+- [Culture influences communication priorities of teachers observed with eye tracking](culture-influences-teacher-gaze-communication.md) — related

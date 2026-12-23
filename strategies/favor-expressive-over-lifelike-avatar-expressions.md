@@ -46,6 +46,8 @@ The article recommends that future avatar-based training systems favor emotional
 
 - [Improve VR simulation realism by adding dynamic elements, animated avatars, and improved rendering](vr-realism-dynamic-avatars-rendering-strategy.md)
 - [Hybrid training pathways that pair GPT questioning practice with human or avatar-delivered non-verbal cues](hybrid-gpt-nonverbal-cue-training-pathways.md)
+- [Use validated immersive VR emotional avatars for assessment and training of emotion recognition, with unrestrained response time windows](vr-emotion-avatars-assessment-training-strategy.md)
+- [Design implications for MR remote training systems: prefer volumetric playback for presence, avoid poorly animated avatars, use annotations when presence is unimportant](mr-training-cue-selection-implications.md)
 
 ## Examples
 -

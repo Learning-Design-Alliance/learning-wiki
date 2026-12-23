@@ -19,7 +19,7 @@ sources:
 # Knowledge Organization
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 36 claims (22 for, 14 mixed) · 40 studies (14 causal, 8 review, 6 quant-synthesis, 4 associational, 4 theoretical, 3 design, 1 qualitative), `q1`–`q4` · 10 of 40 report an effect size · 30 claims rest on one study
+> **Evidence** · 36 claims (22 for, 14 mixed) · 41 studies (15 causal, 8 review, 6 quant-synthesis, 4 associational, 4 theoretical, 3 design, 1 qualitative), `q1`–`q4` · 10 of 41 report an effect size · 30 claims rest on one study
 
 ## Conditional relationship
 

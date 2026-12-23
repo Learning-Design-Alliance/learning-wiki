@@ -51,3 +51,4 @@ Systematic review of medical wikis identified through Google queries in ten lang
 - [Physicians contributed to 22 of 25 medical wikis, medical learners to nine, and lay persons to four](medical-wikis-contributor-types.md) — related
 - [The median information framework quality score of the 25 medical wikis was 6 out of 16, and only one wiki organized standardized peer-reviews](medical-wikis-low-framework-quality.md) — related
 - [Only purpose-built platforms managed detailed user disclosures, and among open communities only 48% of medical wikis asked for credentials to register](purpose-built-platforms-user-disclosures.md) — related
+- [Educational chatbot tools most often target students: 42% aim at students, 29% at both students and teachers, 18% at external users, and 11% at teachers](chatbot-user-target-distribution-review.md) — related

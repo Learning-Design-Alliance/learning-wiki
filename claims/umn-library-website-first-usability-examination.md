@@ -9,6 +9,7 @@ generated:
   at: 2026-12-22
 evidence_strength: weak
 newest_evidence: 2017
+source_checked: 2026-12-23
 sources:
   - id: rumbiak-2017
     resource: "https://doi.org/10.31937/si.v8i2.618"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Before this study, the library.umn.ac.id website had never been examined with usability, especially its user interfaces, and the evaluation led to recommended new user interfaces. [→ Rumbiak 2017](#rumbiak-2017)
@@ -48,3 +49,4 @@ The abstract states the evaluation gap: "The website has never been examined wit
 - [A redesigned user-interface prototype for the UMN library website was rated by students as easier to use and easier to understand than the old version](umn-library-prototype-easier-than-old-version.md) — related
 - [The authors report that the user-based heuristic evaluation method is an easier and more cost-effective way to evaluate the usability of educational websites](heuristic-evaluation-cost-effective-educational-websites.md) — related
 - [Heuristic evaluation and usability study findings were applied in an iterative redesign of an LIS library Web site to better serve its special academic library population](ucd-lis-site-iterative-redesign.md) — related
+- [After the Double Diamond redesign, the Digilib Unsri website prototype reached a webuse satisfaction score of 0.85, at the excellent usage level](digilib-unsri-redesign-satisfaction-085.md) — related

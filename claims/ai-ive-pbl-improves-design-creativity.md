@@ -62,3 +62,4 @@ Two-group quasi-experiment in a Public Space Interior Design course at a vocatio
 - [The article reports that PBL raised average creative thinking ability above a class taught with the ATI model, which it calls the control class](pbl-above-control-creative-thinking.md) — related
 - [Students' mathematical creative thinking ability is lowest on complex tasks requiring idea extension and linking facts to mathematical models](creative-thinking-lowest-on-complex-tasks.md) — related
 - [The review reports that project-based learning participation was associated with higher motivation and academic achievement than traditional instruction](pbl-higher-motivation-achievement-review.md) — related
+- [The digital game-based AI chatbot fostered problem-solving tendency and computational thinking more than the traditional chatbot, but not creativity tendency](game-based-ai-chatbot-higher-order-thinking.md) — related

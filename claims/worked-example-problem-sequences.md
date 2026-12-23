@@ -3,8 +3,8 @@ type: claim
 title: Example-first conditions outperformed problem-first conditions on an immediate circuit test
 status: review
 generated:
-  by: claude/unspecified
-  at: 2026-09-25
+  by: "process:article-ingest"
+  at: 2026-12-22
 id: worked-example-problem-sequences
 aliases: [example-problem-sequences-reduce-cognitive-load-and-improve-learning-outcomes, worked-examples-example-problem-sequences, example-problem-sequences-reduce-cognitive-load]
 evidence_strength: low
@@ -19,12 +19,21 @@ sources:
     n: 96
     kind: causal
     rigour: "?"
+  - id: reisslein-et-al-2006
+    resource: "https://doi.org/10.1016/j.learninstruc.2006.02.008"
+    title: "Reisslein, J., Atkinson, R. K., Seeling, P., & Reisslein, M. (2006). Encountering the expertise reversal effect with a computer-based environment on electrical circuit analysis. *Learning and Instruction, 16*(2), 92–103. [doi:10.1016/j.learninstruc.2006.02.008](https://doi.org/10.1016/j.learninstruc.2006.02.008)"
+    author: "Reisslein, J., Atkinson, R. K., Seeling, P., & Reisslein, M."
+    q: 3
+    i: "?"
+    n: 185
+    kind: causal
+    rigour: 2
 ---
 
 # Example-first conditions outperformed problem-first conditions on an immediate circuit test
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q3` · n=96
+> **Evidence** · 2 studies · 2 causal `r2` · `q3`
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
@@ -34,6 +43,8 @@ sources:
 `q3 i?` Sequences that begin with a worked example (examples only, or example–problem pairs) produce lower invested mental effort than problems only for novices; problem–example pairs do not. [→ van Gog et al. 2011](#van-gog-et-al-2011)
 
 `q3 i?` Sequences that begin with a worked example produce higher test performance than problems only for novices; problem–example pairs do not outperform problems only. [→ van Gog et al. 2011](#van-gog-et-al-2011)
+
+`q3 i?` Among 185 engineering students, putting the worked example before or after the practice problem, or fading its steps, made no detected difference overall to immediate near- or far-transfer scores. [→ Reisslein et al. 2006](#reisslein-et-al-2006)
 
 ## Evidence
 
@@ -76,6 +87,16 @@ Van Gog, T., Kester, L., & Paas, F. (2011). Effects of worked examples, example-
 <!- - merged 2026-10-09 from worked-examples-example-problem-sequences: that page's entry for this study, which differed from the one above, kept verbatim.
 -->
 
+### Reisslein et al. 2006
+
+Reisslein, J., Atkinson, R. K., Seeling, P., & Reisslein, M. (2006). Encountering the expertise reversal effect with a computer-based environment on electrical circuit analysis. *Learning and Instruction, 16*(2), 92–103. [doi:10.1016/j.learninstruc.2006.02.008](https://doi.org/10.1016/j.learninstruc.2006.02.008)
+
+`q3 · peer-reviewed randomised experiment, not pre-registered` · `i? · no overall difference detected; no effect size printed for ordering` · `n=185` · `causal · r2`
+
+185 students in introductory engineering courses at a US university (mean age 20.77) were blocked by a circuits pretest (high: 7 or more of 12; low: below 7) and randomly assigned to one of three orderings in a single computer session on series and parallel resistance: [worked example](../elements/worked-examples.md) then [problem](../elements/practice.md), problem then example, or [backward fading](../elements/fading.md) of worked steps. Every condition had eight items and 12 steps for the learner to solve. The paper posttest came straight after the lesson, with four near-transfer problems (same structure, new surface features) and four far-transfer problems (different structure), each set scored out of 12.
+
+The totals for example–problem and problem–example pairs were 11.39 (SD 1.33) and 11.33 (1.72) on near transfer and 7.28 (4.74) and 6.95 (4.55) on far transfer; the main effect of ordering was not significant on either (F(2,179) = .06 and 2.28, both p > .05). Time in the module and accuracy on the practice steps did not differ between orderings either. Equivalence was not tested, and near-transfer scores were close to the maximum. Ordering did interact with prior knowledge on near transfer: see [the interaction claim](expertise-reversal-prior-knowledge-interaction.md).
+
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
@@ -104,6 +125,8 @@ Do not conflate example→problem pairs with completion problems: the latter omi
 **Relation to fading and completion problems.** Sequencing is closely related to fading strategies in which worked steps are progressively replaced by problem-solving steps — see [Example-based sequences outperform problem-only practice for novices, and fading support is argued to aid transfer](worked-examples-with-practice-improve-transfer.md). Alternating full examples with full problems is the coarsest form of this; faded examples are a finer-grained variant.
 
 **Single-study limitation.** Both subclaims currently rest on one experiment with 96 analyzed participants in electrical-circuits troubleshooting. Replication in other domains and with larger samples would strengthen confidence; do not generalize this ordering contrast to delayed or far-transfer outcomes without further evidence.
+
+**A second circuit study with a different sample.** Reisslein et al. (2006) found no overall difference between example–problem and problem–example pairs, where van Gog et al. (2011) found an example-first advantage. The studies differ in learners (engineering undergraduates, about 60% with earlier circuits instruction, against secondary-school novices) and in task (calculating total resistance against troubleshooting). Neither study tested whether these differences explain the results.
 
 ## Related Claims
 

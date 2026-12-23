@@ -64,3 +64,4 @@ Review synthesis of Rowe (2002), a predictive-validity evaluation of the AccuTou
 - [Simulator training before real patients speeds bronchoscopy skill acquisition versus traditional training](simulator-training-transfers-to-real-patients.md) — related
 - [Four of five studies testing transfer to real-patient procedures reported significant simulation-attributable gains, but transfer evidence is of very-low certainty](ir-simulation-clinical-transfer-limited.md) — a broader claim this one bears on
 - [Access to longitudinal simulation is not universal in Canadian respirology training, particularly for pleural procedures](longitudinal-simulation-access-limited.md) — related
+- [Interaction time per procedure does not differ significantly between controller and hand-tracking input across all seven VR intubation procedures](interaction-time-no-difference-vr-procedures.md) — related

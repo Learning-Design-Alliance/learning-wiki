@@ -52,6 +52,7 @@ The article recommends that psychologists, learning scientists, and experimental
 ## Related Strategies
 
 - [Collaborate with stakeholders and with ethicists and lawyers to enable classroom eye-tracking under data-protection law](stakeholder-ethicist-collaboration-classroom-eye-tracking-data.md)
+- [Use wearable eye-trackers and gaze-based feedback to develop teachers' professional vision](gaze-feedback-teacher-professional-vision-strategy.md)
 
 ## Examples
 -

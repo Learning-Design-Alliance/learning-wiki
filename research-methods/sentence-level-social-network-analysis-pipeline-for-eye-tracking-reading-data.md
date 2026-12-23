@@ -28,6 +28,7 @@ A reusable analytic pipeline in which fixations are filtered (Tobii I-VT), sente
 ## Related Research Methods
 
 - [Microscopic network measures as indicators of sentence-level integration during reading](microscopic-network-measures-as-indicators-of-sentence-level-integration-during-reading.md)
+- [K-mer analysis of object-related gaze sequences for expertise development](k-mer-analysis-of-object-related-gaze-sequences-for-expertise-development.md)
 
 ## Key Sources
 - Catrysse, L., van Daal, T., Jarodzka, H., Kaakinen, J. K., Donche, V., & Gijbels, D. (2025). How Eye Read: A Social Network Approach. Educational Psychology Review. https://doi.org/10.1007/s10648-025-10000-y

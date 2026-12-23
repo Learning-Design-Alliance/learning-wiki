@@ -47,7 +47,7 @@ sources:
 # Game-based Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 155 claims (96 for, 56 mixed, 3 against) · 119 studies (64 causal, 19 quant-synthesis, 19 review, 9 design, 4 theoretical, 3 associational, 1 qualitative), `q1`–`q4` · 37 of 119 report an effect size · 147 claims rest on one study
+> **Evidence** · 156 claims (97 for, 56 mixed, 3 against) · 122 studies (67 causal, 19 quant-synthesis, 19 review, 9 design, 4 theoretical, 3 associational, 1 qualitative), `q1`–`q4` · 37 of 122 report an effect size · 147 claims rest on one study
 
 ## Conditional relationship
 
@@ -218,6 +218,7 @@ Claims read against this model that do not change it. Each says what it is and w
 - [Between-group effects of Plan-It Commander on total social skills and teacher-reported planning/organizing skills were nonsignificant](../claims/plan-it-commander-null-total-social-skills-planning-between-groups.md) [~W] — attached 2026-12-13 from Bul Kim CM et al. (2016), which proposed "Teach daily-life behavioral strategies through a narrative serious game rather than repeated executive function drills".
 - [The puzzle-based GBL advantage in learning scores remained significant after ANCOVA adjustment for age and gender (adjusted mean difference = 3.07; partial η² = 0.01)](../claims/puzzle-gbl-adjusted-learning-outcome-ancova.md) [+W] — attached 2026-12-17 from Tafti Faezeh Dehghani et al. (2026), which proposed "Educational games are most effective when game mechanics reflect the cognitive demands of the target practice rather than relying primarily on motivational features"; tests this page's relationship.
 - [76.2% of intervention students reported positive perceptions of the puzzle-based GBL experience](../claims/positive-perceptions-puzzle-gbl-cardiology.md) [+W] — attached 2026-12-17 from Tafti Faezeh Dehghani et al. (2026), which proposed "Educational games are most effective when game mechanics reflect the cognitive demands of the target practice rather than relying primarily on motivational features".
+- [The serious mini-game platform increased adolescents' flow experience more than an informational booklet, which in turn raised enjoyment and perceived learning](../claims/mini-game-platform-raises-flow-enjoyment-perceived-learning.md) [+W] — attached 2026-12-23 from De Jans et al. (2019), which proposed "Balance game challenge with player skill to induce flow in game-based learning".
 
 ## Objective and learner-valued goal
 

@@ -52,3 +52,4 @@ Perception-of-other-groups theme from the focus groups, linked by the authors to
 - [Students report mixed social perceptions of DPBL, with some feeling isolated and others valuing the focused learning environment](dpbl-mixed-social-perceptions-isolation-focus.md) — related
 - [Virtual-world-based teaching helped lecturers deliver courses more interactively than pure online video-based modes during the pandemic.](vw-more-interactive-than-video-only-mode.md) — related
 - [Outcome interdependence improved significantly only in the online group, while boundary and means interdependence improved significantly in both environments](outcome-interdependence-improved-only-online.md) — related
+- [Desktop-based VR social platforms did not notably impact long-term knowledge retention in online synchronous learning](vr-social-platforms-no-longterm-retention-effect.md) — related

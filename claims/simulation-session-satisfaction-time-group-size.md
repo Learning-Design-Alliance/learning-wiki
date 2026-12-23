@@ -55,3 +55,4 @@ Satisfaction survey using a 4-point Likert scale (neutral midpoint intentionally
 - [Most students express positive attitudes and willingness toward virtual simulation training, but a substantial minority doubt it can match real clinical practice](student-attitudes-virtual-simulation-survey.md) — related
 - [Organisational factors, including insufficient allocated time and incomplete teams, hindered effective EVT simulation training](organisational-barriers-evt-simulation.md) — related
 - [Students in the SBME group allocate more practice time to communicating with others](sbme-students-allocate-more-communication-time.md) — related
+- [Post-session feedback on C-IVAL was predominantly positive, with 48 of 65 students expressing satisfaction and constructive feedback focused on technical issues](c-ival-positive-feedback-themes.md) — related

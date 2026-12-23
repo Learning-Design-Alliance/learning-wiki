@@ -70,3 +70,4 @@ Legal discussion in 'Legal issues revisited' for the third route, assuming an or
 - [Students with low internet bandwidth could complete the course when offered offline video download and batch mode alternatives](low-bandwidth-mitigation-strategies.md) — related
 - [No developing-region digital literacy framework in the review explicitly represents the copyright and licenses sub-competence](copyright-licenses-absent-developing-region-frameworks.md) — related
 - [Showing online video live in the lecture via a web interface enables in-class introduction and discussion but carries risks of technical failure, slow streaming, poor visibility, distraction and awkward seeking](web-interface-video-in-lecture-risks.md) — related
+- [FluentU delivers video-based language learning with real-time captions and downloadable audio, but requires comparatively more internet bandwidth](fluentu-video-captions-bandwidth.md) — related

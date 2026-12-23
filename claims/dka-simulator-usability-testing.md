@@ -58,3 +58,4 @@ Heuristic evaluation of the simulator prototype by a human factors engineer usin
 - [Heuristic evaluation was effective in the number and nature of problems identified in a web-based learning application by a complementary team of experienced experts](he-effective-wbl-problem-identification.md) — related
 - [Heuristic Evaluation by one usability expert identified 28 interface problems in the VULMS e-learning system](heuristic-evaluation-28-interface-problems-vulms.md) — related
 - [Severity ratings were highest for help and documentation (median 4) and error recovery heuristics (median 3), with several heuristics showing majority-major violations](pemt-severity-help-documentation-highest.md) — related
+- [Five evaluators are generally accepted to identify about 85% of usability issues, and four evaluators are optimal for small projects by cost-benefit](five-evaluators-85-percent-usability-issues.md) — related

@@ -52,7 +52,8 @@ The article's theoretical framework integrates personalized learning theory, cog
 - [Adaptive Learning](../principles/adaptive-learning.md)
 
 ## Related Designs
-- 
+
+- [Conceptual framework integrating design principles (Golden Proportion, Dynamic Symmetry, Colour Usage, Cognitive Load Theory) with usability evaluation techniques for online learning platforms](design-principles-usability-evaluation-framework.md)
 
 ## Examples
 -

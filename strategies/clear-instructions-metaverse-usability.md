@@ -43,7 +43,8 @@ The authors recommend that "educators and developers should address usability is
 - [High school L2 learners reported an overall moderate engagement with the metaverse environment, with the Reward Factor dimension yielding a mean of 3.77](../claims/mblt-user-engagement-descriptive-profile.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Future Metaverse heritage platforms should add voice interaction, collaborative multi-user modes, longitudinal assessment, and broader intangible heritage content](metaverse-heritage-future-improvements.md)
 
 ## Examples
 -

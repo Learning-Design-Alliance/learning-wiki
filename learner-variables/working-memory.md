@@ -13,7 +13,7 @@ generated:
 # Working Memory
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 217 claims (122 show a difference, 60 mixed, 35 no difference) · 178 studies (75 causal, 38 associational, 30 review, 18 quant-synthesis, 9 theoretical, 4 qualitative, 3 design), `q1`–`q4` · 37 of 178 report an effect size · 208 claims rest on one study
+> **Evidence** · 221 claims (126 show a difference, 60 mixed, 35 no difference) · 182 studies (79 causal, 38 associational, 30 review, 18 quant-synthesis, 9 theoretical, 4 qualitative, 3 design), `q1`–`q4` · 39 of 182 report an effect size · 212 claims rest on one study
 
 ## Description
 How much a learner can hold and manipulate at once. It is the best-evidenced dimension here and the most directly actionable: it converts into element counts per screen, whether two sources must be read together, and whether a problem is given whole or as a worked example. Capacity is near-fixed, but *effective* capacity is not — prior knowledge supplies the schemas that let several items be held as one, which is why the same screen overloads a novice and not an expert [~S].
@@ -263,6 +263,10 @@ How much a learner can hold and manipulate at once. It is the best-evidenced dim
 - [Connecting abstract math content to concrete bodily experience is expected to optimize comprehension and memory, and breaking up cognitive load is expected to limit working memory overload](../claims/bodily-experience-math-comprehension-rationale.md) [+W] — measured as an outcome of the instruction studied
 - [The training-related gain in fluid intelligence is not restricted by initial fluid intelligence or initial working-memory capacity](../claims/gf-gain-independent-of-initial-ability.md) [-M] — an instructional effect differs with it
 - [Exercise capacity is associated with better sustained attention and spatial working memory but not the other tested cognitive domains](../claims/exercise-capacity-associated-sustained-attention-spatial-working-memory.md) [+M] — measured as an outcome of the instruction studied
+- [In VR labs, cognitive load negatively predicts academic performance: performance improves as cognitive load decreases](../claims/cognitive-load-negatively-predicts-vr-performance.md) [+M] — learners who differ on it differ in outcomes
+- [IVR-based social studies lessons lowered both Mental Load and Mental Effort dimensions of cognitive load relative to conventional teaching](../claims/ivr-lower-mental-load-and-effort.md) [+W] — measured as an outcome of the instruction studied
+- [The VR advantage in reduced cognitive load is stronger for mental load than for mental effort](../claims/vr-mental-load-reduction-stronger-than-mental-effort.md) [+W] — measured as an outcome of the instruction studied
+- [VR induces higher extraneous cognitive load than video, and extraneous load is negatively associated with self-efficacy](../claims/vr-higher-extraneous-cognitive-load-than-video.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 

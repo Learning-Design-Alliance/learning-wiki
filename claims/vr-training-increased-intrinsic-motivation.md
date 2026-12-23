@@ -72,3 +72,6 @@ Bivariate correlation and linear regression in the same 18-physician study, rela
 - [High-immersion VR produced significantly higher enjoyment than video instruction, with a medium effect size](vr-higher-enjoyment-than-video.md) — related
 - [Competence need satisfaction is the strongest psychological-need predictor of students' self-determined motivation types](competence-strongest-need-predictor-student-motivation.md) — related
 - [VR training produced only a small, nonsignificant increase in anaphylaxis knowledge scores (d=0.42, P=.09)](vr-training-nonsignificant-knowledge-increase.md) — related
+- [A virtual tour of a manufacturing plant increased students' intrinsic motivation compared to a slide-based control condition](vt-increases-intrinsic-motivation-business-production.md) — related
+- [Perceived interaction control, VR visual reality, immersive learning, and motivation show substantial positive correlations, the highest between interaction control and VR visual reality](substantial-correlations-immersion-motivation-factors.md) — related
+- [Objective performance correlates with subjective ratings of enjoyment, presence and self-efficacy items in the movement and feedback tasks](performance-subjective-rating-correlations-abi.md) — related

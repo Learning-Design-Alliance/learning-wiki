@@ -60,3 +60,5 @@ The BTAT, a researcher-developed instrument of 25 multiple-choice objective test
 - [GenAI-assisted item sets showed lower KR-20 internal consistency reliability, and Spearman-Brown projections implied far more items would be needed to reach KR-20=0.70](genai-mcq-lower-reliability.md) — related
 - [The final exam multiple-choice set showed acceptable internal consistency (KR-20 = 0.63) and item-total correlations from 0.15 to 0.51](final-exam-kr20-reliability-063.md) — related
 - [SAQ test reliability (Kr-20) stayed above 0.84 before and after the workshop](saq-kr20-reliability-unchanged-above-084.md) — related
+- [Using the iLearnTech AI chatbot significantly improves junior secondary students' Basic Technology achievement](chatbot-improves-achievement-jss.md) — related
+- [The chatbot usability questionnaire and course tests showed high reliability in this study](chatbot-study-instruments-reliability.md) — related

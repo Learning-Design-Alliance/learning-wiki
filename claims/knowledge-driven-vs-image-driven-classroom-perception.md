@@ -10,7 +10,7 @@ generated:
   at: 2026-10-18
 evidence_strength: weak
 newest_evidence: 2020
-source_checked: 2026-11-05
+source_checked: 2026-12-22
 recheck_by: 2025
 sources:
   - id: charlotte-e-wolff-2016
@@ -35,7 +35,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 associational `r1`, 1 theoretical `r3` · `q1`–`q2`
-> **Currency** · newest study 2020 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person · **overdue for a recheck since 2025**: baselines and conditions change
+> **Currency** · newest study 2020 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person · **overdue for a recheck since 2025**: baselines and conditions change
 
 ## Subclaims
 
@@ -108,3 +108,4 @@ The article reports eye-tracking research (Wolff et al. 2016) showing novices' s
 - [Higher noticing accuracy is positively associated with the share of fixations on students](noticing-accuracy-fixation-share-association.md) — related
 - [Assessors giving higher versus lower scores exhibit different eye movement patterns, with the higher scorers' fixations matching experts on the best-designed site and lower scorers' fixations matching experts on the worst-designed site](score-level-differentiates-eye-movement-patterns.md) — related
 - [Experts read honest kinematic signals of opponents while novices attend to deceptive movements](experts-honest-signals-novices-deceptive-movements.md) — related
+- [Eye-tracking studies in other fields support the conclusion that non-professionals, students and lecturers generally perceive architectural items differently](experts-laypeople-perceive-architecture-differently.md) — related

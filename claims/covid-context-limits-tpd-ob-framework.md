@@ -56,3 +56,4 @@ The author's interpretive argument (type e) in the abstract: the framework is fl
 - [Seven responses to Philipsen et al.'s study offer valuable ideas and guidelines for developing TPD for OBL in times of crisis](seven-responses-apply-tpd-obl-framework-in-crisis.md) — related
 - [The study's applicability is limited by its optional app positioning and single-course, single-university setting](optional-app-single-course-limitations.md) — related
 - [International organisations UNESCO and ILO identify teacher professional development for online and blended learning as a priority, per this response](unesco-ilo-tpd-online-blended-priority.md) — related
+- [The Covid-19 pandemic acted as a catalyst for a paradigm shift in curriculum development toward online learning in higher education](covid-catalyst-curriculum-paradigm-shift.md) — related

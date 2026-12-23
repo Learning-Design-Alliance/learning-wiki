@@ -68,3 +68,4 @@ Analysis of the five training results and final test across 26 students (Table 1
 - [Students with above-median practice exposure had significantly higher competence scores for several procedures](above-median-practice-exposure-higher-competence.md) — related
 - [Learning-curve literature suggests a certain number of repetitions is required for proficiency, favouring trainees with a workplace to themselves](learning-curve-repetitions-favour-solo-workplace.md) — a broader claim this one bears on
 - [Learning curves differed by environment: assembly time halved with each doubling of assemblies, with the physical group reaching a plateau quickly and the virtual group still improving](learning-curves-differ-physical-virtual.md) — related
+- [Repetitive training reduces performance time over the course of a VR MVF session](vr-mvf-performance-time-decreases-with-repetition.md) — related

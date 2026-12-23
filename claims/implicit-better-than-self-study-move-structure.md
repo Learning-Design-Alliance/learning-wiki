@@ -9,6 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: weak
 newest_evidence: 2016
+source_checked: 2026-12-22
 sources:
   - id: khodabandeh-2016
     resource: "https://doi.org/10.5539/elt.v9n3p139"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q1`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Lexical and discourse features also appeared in the implicit group's post-test ads, and the author concludes that implicit genre-based teaching was better than self-study; no direct test between the two groups is reported. [→ Khodabandeh 2016](#khodabandeh-2016)

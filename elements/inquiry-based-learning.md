@@ -14,7 +14,7 @@ generated:
 # Inquiry-Based Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 33 claims (18 for, 12 mixed, 3 against) · 32 studies (14 causal, 7 quant-synthesis, 7 review, 2 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 6 of 32 report an effect size · 29 claims rest on one study
+> **Evidence** · 33 claims (18 for, 12 mixed, 3 against) · 33 studies (15 causal, 7 quant-synthesis, 7 review, 2 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 6 of 33 report an effect size · 29 claims rest on one study
 
 ## Description
 Inquiry-based learning is the element in which learners investigate questions, evidence, or problems in order to build understanding through guided exploration.

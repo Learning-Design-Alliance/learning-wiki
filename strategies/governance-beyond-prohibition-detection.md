@@ -109,6 +109,7 @@ The article recommends that effective institutional governance extend beyond pro
 - [Academic institutions should develop LLM-use guidelines, subscribe to detection tools, provide training, and favor assessment for learning](institutional-guidelines-training-llm-use.md)
 - [Three-question clinical governance cycle for deployed AI tools](three-question-ai-clinical-governance-strategy.md)
 - [Structured LLM utilization guidelines with permitted and prohibited uses and logged supervision](llm-utilization-guidelines-permitted-prohibited-uses.md)
+- [Train education stakeholders on benefits, limitations, and risks of AI tools and implement data-protection policies](responsible-ai-use-training-and-policies.md)
 
 ## Examples
 -

@@ -48,3 +48,5 @@ Study 1 reliability generalization yielded aggregated alphas of 0.86 (ICL), 0.80
 - [Correlations among cognitive load types partially contradict theory-based assumptions of the additivity hypothesis](load-type-correlations-partially-contradict-clt.md) — related
 - [The improved naïve rating questionnaire is a useful, feasible, and reliable instrument for differentiated cognitive load measurement](naive-rating-v2-useful-reliable.md) — related
 - [Pilot study identified three redesigned germane-load items that discriminate high from low GCL tasks with large effect sizes](pilot-gcl-items-discriminate.md) — related
+- [The two cognitive load instrument pairs (Leppink et al. 2014 vs. Klepsch et al. 2017) correlate positively for all three CL types](cl-instrument-pairs-correlate-positively.md) — related
+- [Germane Cognitive Load was rated higher in 2D video conditions than in HMD VR conditions on both CL scales](gcl-higher-2d-video-than-vr.md) — related

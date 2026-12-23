@@ -69,3 +69,5 @@ Regression and descriptive comparison of students grouped by total utterances (b
 - [Chatbot performance differences between groups were not explained by students' prior programming experience](chatbot-performance-not-explained-prior-programming-experience.md) — related
 - [ChatGPT use is associated with higher prior academic performance but no statistically significant effect on final academic outcomes](chatgpt-use-no-significant-final-outcome-effect.md) — related
 - [ChatGPT usage did not statistically significantly affect midterm exam results in the novice programming course](chatgpt-no-midterm-score-difference.md) — related
+- [Chatbot usage improves tenth-grade students' knowledge quality in physics self-study](chatbot-usage-improves-physics-knowledge-quality.md) — related
+- [Habitual everyday AI-chatbot use was positively associated with the number of exams taken and passed, but not with course grades](everyday-ai-use-more-exams-not-better-grades.md) — related

@@ -54,3 +54,4 @@ Self-report check in the IVR experiment using nine presence items and six realis
 - [The low- and high-coercion versions of NTool did not differ on perceived sociability or social presence](ntool-no-social-aspect-differences.md)
 - [Children report moderate to high sense of presence in IVR](children-moderate-high-presence-ivr.md) — related
 - [Participants experienced a good sense of presence in the virtual classroom, stable across the three sessions](good-sense-of-presence-virtual-classroom.md) — related
+- [Students in IVR-based social studies lessons reported high multimodal presence across physical, social, and self-presence dimensions](ivr-high-multimodal-presence-social-studies.md) — related

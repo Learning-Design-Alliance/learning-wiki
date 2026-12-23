@@ -49,3 +49,4 @@ Descriptive Likert-scale results from the post-simulation survey in the 179-stud
 - [In an initial feedback survey, students strongly agreed the embodied activities were memorable, helped learning beyond lecture alone, and were recommendable to future groups](initial-student-feedback-memorability-and-recommendation.md) — related
 - [Students overwhelmingly support VR as a supplementary anatomy learning tool but a majority do not see it fully replacing physical labs](students-support-vr-supplement-not-replacement.md) — related
 - [IVR application shows face validity for realism of anatomy and equipment, but tissue-interaction realism is rated low due to suboptimal haptic feedback](ivr-face-validity-haptic-limitation.md) — related
+- [Students in the VR group strongly agree that VR helped them learn and understand 3D vectors, with agreement between 82 and 97% across learning-tool items](vr-learning-tool-perceptions.md) — related

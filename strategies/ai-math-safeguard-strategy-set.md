@@ -42,6 +42,7 @@ The review consolidates the strategic approaches recommended by recent research 
 - [Design verification and mutual-evaluation assessments for fairness and feasibility: alternative response modes, equitable AI access, selective documentation, and planned workload](fair-feasible-ai-assessment-design-strategies.md)
 - [Suite of NAPLAN reforms: online testing, writing redesign, LBOTE investment, My School redesign, public assessment literacy, and broadened scope](naplan-reform-recommendations-strategy.md)
 - [Expand AI access in underserved STEM environments through open-source models, low-cost platforms, and inconsistency auditing](ai-access-strategies-underserved-environments.md)
+- [Train education stakeholders on benefits, limitations, and risks of AI tools and implement data-protection policies](responsible-ai-use-training-and-policies.md)
 
 ## Examples
 -

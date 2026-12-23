@@ -55,3 +55,4 @@ Subgroup analysis of AI application types (AR/VR k = 8, ITS k = 61, games k = 23
 - [Personalized learning models combining classroom use with student-centered pedagogies (Model C) exert larger effects than fully automated platforms (Model A)](hybrid-learning-models-outperform-fully-automated.md) — related
 - [Worked-example effects in a 3D role-playing game for chemical formulas: significant on knowledge comprehension, marginal on knowledge application](worked-example-effect-3d-game-chemical-formulas.md) — related
 - [Game type moderates the effect of game-based learning on cognitive development, with puzzle games showing a larger effect than other game types](puzzle-games-larger-cognitive-effect-moderator.md) — related
+- [VR art appreciation literature shows trends in application forms across knowledge types, art-specific interaction design, and cognitive load solutions](vr-art-appreciation-trends-knowledge-types-interaction-cognitive-load.md) — related

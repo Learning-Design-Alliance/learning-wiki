@@ -76,3 +76,5 @@ The Group × Gender row for Post_Academic_Achievement in the ANCOVA summary tabl
 - [Continuous evaluation does not significantly moderate the relationship between gamification and course total score (Hypothesis 3 not supported)](continuous-evaluation-moderation-null-result.md) — related
 - [Gender did not significantly influence mathematics posttest achievement, and gender did not interact with teaching approach](no-gender-effect-mathematics-achievement.md) — related
 - [Gender did not significantly influence metacognitive awareness posttest scores, and gender did not interact with teaching approach](no-gender-effect-metacognitive-awareness.md) — related
+- [The interaction between teaching method and gender significantly influences empathy and actual behaviors but not immersion](interaction-teaching-method-gender-empathy-behavior.md) — related
+- [Gender significantly influences empathy and actual behaviors but not immersion in environmental education](gender-influences-empathy-behaviors-not-immersion.md) — related

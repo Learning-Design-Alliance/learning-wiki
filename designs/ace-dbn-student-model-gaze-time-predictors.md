@@ -8,9 +8,9 @@ generated:
   by: "process:settle-candidates"
   at: 2026-10-16
 sources:
-  - id: christina-merten-and-cristina-conati-2005
+  - id: christina-merten-and-cristina-conati-2006
     resource: "https://www.cs.ubc.ca"
-    title: "Christina Merten and Cristina Conati. (2005). Eye-Tracking to Model and Adapt to User Meta-cognition in Intelligent Learning Environments. https://www.cs.ubc.ca"
+    title: "Christina Merten and Cristina Conati. (2006). Eye-Tracking to Model and Adapt to User Meta-cognition in Intelligent Learning Environments. https://www.cs.ubc.ca"
     author: Christina Merten and Cristina Conati
 ---
 
@@ -55,4 +55,4 @@ ACE's student model is a Dynamic Bayesian Network that assesses exploratory beha
 -
 
 ## Key Sources
-- Christina Merten and Cristina Conati. (2005). Eye-Tracking to Model and Adapt to User Meta-cognition in Intelligent Learning Environments. https://www.cs.ubc.ca
+- Christina Merten and Cristina Conati. (2006). Eye-Tracking to Model and Adapt to User Meta-cognition in Intelligent Learning Environments. https://www.cs.ubc.ca

@@ -48,6 +48,7 @@ The authors close by recommending that primary EFL instructors promote task-base
 - [Use gamified information gap activities with time pressure and forced output to promote L2 oral interaction practice](gamified-information-gap-oral-interaction.md)
 - [Instructors compile native-speaker video lessons and pair students for peer-supported immersive multimedia learning of L2 oral skills](compile-native-video-lessons-peer-pairs-strategy.md)
 - [Scaffold interaction by task type, gender pairing, proficiency, explicit instruction and pre-task planning](scaffold-efl-interaction-strategies.md)
+- [Proficiency-tailored scaffolding and negotiation cues during chatbot interaction](proficiency-tailored-scaffolding-negotiation-cues.md)
 
 ## Examples
 -

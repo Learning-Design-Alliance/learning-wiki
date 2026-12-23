@@ -50,3 +50,4 @@ The authors' stated method-selection judgment, reported in the abstract with no 
 - [Heuristic evaluation and usability study findings were applied in an iterative redesign of an LIS library Web site to better serve its special academic library population](ucd-lis-site-iterative-redesign.md) — related
 - [Expert heuristic evaluation identified interface and content improvements before the student pilot](heuristic-evaluation-expert-feedback-improvements.md) — related
 - [The UMN library website had never previously been examined for usability, motivating new interface recommendations](umn-library-website-first-usability-examination.md) — related
+- [Expert heuristic inspection finds that the user interfaces of FluentU, Duolingo, Livemocha, and Hello English adhere to most usability heuristics](four-language-apps-adhere-most-heuristics.md) — related

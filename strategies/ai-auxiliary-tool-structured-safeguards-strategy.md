@@ -62,6 +62,7 @@ The article recommends that although AI provides scalable educational support, "
 - [Deploy solar-powered edge devices with community review and local data governance for sustainable AI-driven education](solar-community-governed-edge-deployment.md)
 - [Teach AI ethics through real-life case studies covering bias, privacy, consent, transparency, and automation bias](ai-ethics-case-based-curriculum-topics.md)
 - [Counter algorithmic bias with representative training datasets and continuous algorithm auditing](bias-mitigation-representative-datasets-auditing.md)
+- [Safeguard emotional data in AI-supported assessment: anonymise, restrict use to teacher support, and exclude it from grading](aivaluate-emotion-data-ethics-strategy.md)
 
 ## Examples
 -

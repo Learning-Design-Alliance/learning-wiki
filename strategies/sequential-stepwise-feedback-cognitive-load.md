@@ -44,6 +44,7 @@ The article proposes studying iterative error resolution in which the system sur
 
 - [Chunk Directions](chunk_directions.md)
 - [Revision Cycles](revision-cycles.md)
+- [Sequential prerequisite learning path with feedback at each step](prerequisite-learning-path-with-feedback.md)
 
 ## Examples
 -

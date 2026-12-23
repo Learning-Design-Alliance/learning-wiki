@@ -5,6 +5,40 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-23 · Published pooled estimates side by side; the rest of the HCI queue turned away
+
+- **`pooled-estimates.md`** (maintainer: "try the pooled estimates update") replaces the "Toward pooled estimates" note in
+  `evidence.md`. It lists meta-analyses' own main results by teaching approach, as printed, and averages nothing. Two models
+  labelled about 3,950 printed effects from meta-analysis entries (about $3), agreeing on role for some 92%; a row needs both to call
+  the number a main result of the same approach. Read by an agent against the claim pages: 77 rows, 2 wrong (one end of a
+  range; a What Works Clearinghouse single study, a kind now excluded).
+- **Effect reader fixed** (`build_claim_index.parse_effects`, so `claim-index/` too). An effect could take the interval of the
+  next number in its sentence; intervals written "CI of", "CrI" or "confidence interval", and "SMD 0.88" without an equals
+  sign, were missed.
+- **HCI queue closed.** 190 sources left at the end of the queue were turned away at the maintainer's request, 173 of them
+  single-product evaluations or measuring-method studies, which `INCLUSION.md` now excludes; `rank_hci.py --drop` applies the
+  rule to each monthly refresh. The 118 that could not be fetched keep their place.
+
+## 2026-12-23 · HCI sweep, batch 4
+
+`j-scrhci-4`: 94 ingested, 4 rejected for invalid extractions; 437 claims, 32 designs, 31 products, 6 research methods,
+65 strategies. Settled 6 load-bearing failures. A container restart stopped it part-way; it was finished with
+`--post-only --verified`. This is the last batch of learning studies, syntheses and design comparisons: what remains
+in the queue is single-product usability evaluations and measurement studies, held for the maintainer.
+
+## 2026-12-22 · HCI sweep, batch 3
+
+`j-scrhci-3`: 92 ingested, 6 rejected for invalid extractions; 381 claims, 28 designs, 21 products, 7 research methods, 76 strategies. Settled:
+2 load-bearing failures (1 reworded, 1 dismissed). No lint issue, stripped DOI or open validity finding.
+
+## 2026-12-22 · HCI sweep, batch 2
+
+`j-scrhci-2`, the first batch from the reordered queue: 120 taken, 86 fetched, 82 ingested; 400 claims, 27 designs, 13
+products, 52 strategies, almost all learning effects, design comparisons or syntheses. It ran in under two hours, from
+over three. Settled: 3 load-bearing failures, one invented DOI (Bujic 2023, on eight pages), and a correct DOI stripped
+from seven claims because the gate compared the cited year only with the print year; it now accepts any year the
+registry records for the work (online or print).
+
 ## 2026-12-22 · HCI sweep, batch 1; queue ordered by kind of evidence; slow steps and DOI bugs fixed
 
 The maintainer approved the HCI sweep (671 queued sources). Batch `j-scrhci-1`: 120 taken, 82 fetched, 81 ingested,

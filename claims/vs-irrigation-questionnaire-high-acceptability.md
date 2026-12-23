@@ -110,3 +110,4 @@ Reliability analysis of the four questionnaire domains (perceived learning effec
 - [Medical students report high satisfaction, perceived helpfulness and relevance for an AI-based simulated patient exercise, with mean ratings above 5 on a 1–6 scale](ai-simulated-patient-high-feasibility-ratings.md) — related
 - [Simulated virtual consultation training received high learner satisfaction ratings, with items such as practical utility rated 100%](high-learner-satisfaction-simulated-virtual-consultation-training.md) — related
 - [Users rated the e-learning environment's usability at a good level on the Website Usability Scale (dimension means 3.98–4.34)](website-usability-scale-good-ratings.md) — related
+- [Nurses rated the web-based program's usability and quality positively, with overall course evaluation highest and computer use lowest among usability variables](nurses-positive-usability-quality-ratings.md) — related

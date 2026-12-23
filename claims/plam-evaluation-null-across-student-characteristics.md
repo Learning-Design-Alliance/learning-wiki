@@ -50,3 +50,4 @@ Difference analysis of the 95-student survey using independent samples t-tests a
 - [Learning engagement, PsyCap, and commitment differ by gender, student-leader status, and grade level](demographic-differences-engagement-psycap-commitment.md) — related
 - [Gender bias in peer recognition across introductory STEM studies is consistently associated with course level, not gender composition, discipline, instructional style, or class size](course-level-associated-with-gender-bias-peer-recognition.md) — related
 - [Evaluation scores differed significantly by demographics: female, younger, and undergraduate students rated e-learning quality higher](elearning-quality-demographic-differences.md) — reports the opposite
+- [Prior VR knowledge significantly affected VR-based systems thinking scores, with above-average VR knowledge students scoring higher than average-knowledge students](prior-vr-knowledge-raises-sts-score.md) — related

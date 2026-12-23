@@ -61,3 +61,5 @@ Usability test with eight participants in two groups (chatbot designers and inst
 - [Model usability testing across two rounds led to structural improvements including separated course and lesson level design and a central formative evaluation step](usability-testing-improved-model-structure.md) — related
 - [Cited pilot trial and transcript-grading work show scenario-dependent strengths and reliability limits of AI in OSCE-adjacent tasks](ai-osce-evidence-mixed-strengths-limits.md) — related
 - [A usability evaluation of SCeLE combining student questionnaires and lecturer/student interviews identified usability problems and solution alternatives](scele-usability-evaluation-identified-problems.md) — related
+- [A key challenge for educational chatbots is evaluation and research into their effectiveness for education](chatbot-effectiveness-evaluation-challenge.md) — related
+- [Three elementary teachers rated the design principles maximally usable for lesson planning](usability-evaluation-teachers-rated-principles-helpful.md) — related

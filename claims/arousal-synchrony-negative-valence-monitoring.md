@@ -80,3 +80,5 @@ GEE model predicting negative valence monitoring duration from physiological mea
 - [Low arousal was the most dominant state during learning (on average 60%), with medium arousal in 24% and high arousal in 17%.](low-arousal-dominant-learning-state.md) — related
 - [A U-shaped EDA curve was found during physics tasks: arousal increased at the start, dropped during the first part, and increased again at the end.](u-shaped-eda-curve-physics-tasks.md) — related
 - [Nine of fourteen studies found a significant relationship between physiological arousal as measured by EDA and learning outcomes, while three reported no significant relations.](nine-of-fourteen-eda-learning-outcome-significant.md) — related
+- [Correlations between performance metrics and arousal were not statistically significant, though participants with lower EDA arousal showed better performance improvements](lower-arousal-better-motor-improvement.md) — related
+- [Participants in the VR condition showed on average less physiological arousal during training than those in the physical condition](vr-training-lower-physiological-arousal.md) — related

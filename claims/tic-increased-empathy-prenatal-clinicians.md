@@ -52,3 +52,4 @@ Thematic analysis of semi-structured interviews with 23 prenatal clinicians foun
 - [Prenatal clinicians report lacking confidence and competence in applying TIC principles](tic-lack-confidence-competence-prenatal.md) — related
 - [Prenatal clinicians describe inadequate, generic, and disengaging TIC training relying heavily on self-directed learning](inadequate-generic-tic-training-prenatal.md) — related
 - [Some physicians' perspectives evolved from individualistic merit-based frameworks toward systemic understanding through patient care, educational and professional experiences](perspective-evolution-toward-systemic-understanding.md) — related
+- [Adopting a clinician's perspective yields greater emotional engagement than a patient's (parents') perspective](clinician-perspective-emotional-engagement.md) — related

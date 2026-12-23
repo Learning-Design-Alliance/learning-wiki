@@ -100,3 +100,4 @@ RQ3 thematic analysis of focus groups reports these output-quality concerns; par
 - [AI-generated educational content may be imprecise, distorted, or fabricated and should be treated as preliminary drafts requiring verification and refinement](ai-outputs-require-teacher-verification.md) — a broader claim this one bears on
 - [The review reports multi-agent LLM systems showed promise in generating balanced exam content with improved accuracy and reduced hallucination rates, while other cited studies flag algorithmic bias risks](multi-agent-llm-balanced-exam-content-bias-risks.md) — related
 - [Nursing students' top reported generative AI barriers are information accuracy, variable output quality, and medical terminology misunderstanding](ai-barriers-accuracy-terminology-nursing.md) — related
+- [Chatbot information reliability poses obstacles in subjects with high academic content such as physics](chatbot-reliability-obstacle-high-academic-content.md) — related

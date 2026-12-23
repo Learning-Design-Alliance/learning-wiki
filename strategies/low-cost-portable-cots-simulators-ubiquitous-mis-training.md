@@ -62,6 +62,7 @@ The review recommends exploring COTS gesture-detection technology as the basis f
 - [Use low-cost finger tracking on a suturing simulator for independent, expert-free training and objective self-assessment of open suturing skills](low-cost-finger-tracking-independent-suturing-assessment-strategy.md)
 - [Deploy portable low-cost VR simulation for ubiquitous learning and preoperative warm-up before surgery](portable-vr-preoperative-warm-up-strategy.md)
 - [Use an affordable mobile box simulator with instrument tracking for accessible suturing practice and pre-operative warm-up](eosim-accessible-warmup-training-strategy.md)
+- [Use commercial off-the-shelf VR as a complementary practice device for safety-critical control training, prioritizing interaction design for complex controls over adding vibrotactile feedback](vr-complementary-practice-safety-critical-controls.md)
 
 ## Examples
 -

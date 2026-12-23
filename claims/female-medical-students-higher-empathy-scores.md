@@ -55,3 +55,4 @@ Synthesis across the review's 30 included studies. The review reports "Female st
 - [Female students were more ethically sensitive than male students regardless of educational context group](females-more-ethically-sensitive.md) — related
 - [Female students score higher on empathy than male students in both teaching groups before and after class](female-higher-empathy-both-groups.md) — a narrower finding that bears on this claim
 - [Female students were significantly more likely than male students to revisit learning objectives from the feedback report](gender-difference-revisiting-objectives.md) — related
+- [Female students scored better than male students in empathy in the immersive VR learning experience](female-students-higher-empathy-vr.md) — a narrower finding that bears on this claim

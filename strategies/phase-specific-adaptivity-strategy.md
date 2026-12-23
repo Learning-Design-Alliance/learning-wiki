@@ -52,6 +52,7 @@ The article's third design recommendation is to vary adaptivity intensity across
 - [Balance structure and open-endedness by scaffolding agency with modeling, coaching, and fading support](scaffold-agency-modeling-coaching-fading.md)
 - [Adapt open-endedness to learner skill level and scaffold exploration with graduated guidance](adapt-open-endedness-to-skill-level.md)
 - [Guided Inquiry](guided_inquiry.md)
+- [Use real-time eye-tracking in adaptive learning systems to personalize feedback and pacing](real-time-eye-tracking-adaptive-learning-strategy.md)
 
 ## Examples
 -

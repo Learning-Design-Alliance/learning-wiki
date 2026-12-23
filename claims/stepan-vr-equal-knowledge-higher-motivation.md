@@ -91,3 +91,9 @@ Randomised controlled study with 66 medical students (33 per group) comparing a 
 - [A 3D presentation of drug-receptor interactions significantly enhanced students' understanding compared with conventional 2D graphics in an included randomized controlled trial](3d-drug-receptor-presentation-enhanced-understanding.md) — reports the opposite
 - [AR-assisted learning produced higher performance in learning complex motor skills than video-and-textbook instruction in physical education](ar-assisted-learning-complex-motor-skills.md) — related
 - [VR and 2-D videos have similar effects on short-term retention, with VR providing no extra retention performance](vr-2d-video-similar-short-term-retention.md) — related
+- [Both video modules produced significantly positive learning experiences on all AttrakDiff2 scales, with no significant differences between the 360° VR and 2D video groups](attrakdiff2-positive-experience-both-modules.md) — related
+- [Textbook-based learning transferred granular knowledge more effectively than the VR learning environment in firefighter training](textbook-beats-vr-granular-knowledge-firefighter-training.md) — reports the opposite
+- [VR laboratories enhance learning experiences and knowledge levels, and can match traditional laboratory outcomes](vr-laboratories-enhance-learning.md) — related
+- [Review reports VR simulations produced higher knowledge retention and engagement than traditional methods in a UCL science education study](vr-simulations-higher-retention-engagement-ucl.md) — related
+- [Interactive VR teaching yields higher course concentration and knowledge mastery than non-interactive VR and traditional video](interactive-vr-higher-concentration-knowledge-mastery.md) — related
+- [VR-based hand hygiene training performs at least as well as traditional lectures, with one trial showing significantly higher post-test scores for the VR group](vr-at-least-as-effective-as-lectures-hand-hygiene.md) — related

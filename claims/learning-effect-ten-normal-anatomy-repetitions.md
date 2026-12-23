@@ -48,3 +48,4 @@ Proficiency gain curves for time, number of movements and path length were gener
 - [CogEvolution's simulated learning trajectory fits the human power-law trajectory far better than baselines (R²LC 0.92 vs 0.78 PEERS, 0.45 static agents)](cogevolution-learning-curve-power-law-fit.md) — a broader claim this one bears on
 - [Laparoscopy learning follows an inverse learning curve with most gains in the first few repetitions](laparoscopy-inverse-learning-curve-early-gains.md) — related
 - [Learning-curve literature suggests a certain number of repetitions is required for proficiency, favouring trainees with a workplace to themselves](learning-curve-repetitions-favour-solo-workplace.md) — related
+- [Movement trajectory offset from the calibrated path grows with exercise repetitions, indicating fatigue, leading to a recommended 15 cm deviation allowance](vr-dementia-fatigue-trajectory-offset.md) — related

@@ -57,6 +57,7 @@ The article recommends that simulation-based training with VR platforms "may be 
 - [Intensify preclinical training, add early clinical exposure, and use simulation (problem-based learning, high-fidelity and virtual reality simulators) to prepare students for endodontic emergencies](preclinical-intensification-early-exposure-simulation-endodontic-emergencies.md)
 - [Use interactive 3D object-based VR to let students repeat radiation-involved procedures without exposure and with feedback](3d-object-vr-repeat-procedures-without-radiation-strategy.md)
 - [Begin neurointerventional training with simulator sessions before patient contact](simulator-first-neurointerventional-onboarding.md)
+- [Introduce VR-based preparation before physical lab sessions to build procedural familiarity and reduce errors](vr-prelab-preparation-before-physical-lab.md)
 
 ## Examples
 -

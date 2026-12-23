@@ -86,3 +86,4 @@ A quasi-experiment in a courseware project compared two intact classes: one (42 
 - [Writing essentials and reflective writing factors of writing self-efficacy improved significantly under generative AI platforms](genai-writing-essentials-reflective-gains.md) — related
 - [AI-integrated instruction enhances undergraduate EAP students’ self-determined motivation, with the largest effect for intrinsic motivation](ai-integrated-instruction-self-determined-motivation-gains.md) — related
 - [AI-supported PBL students reported significantly higher intrinsic motivation than traditional PBL students](ai-supported-pbl-motivation-effect.md) — related
+- [The digital game-based AI chatbot raised both intrinsic and extrinsic learning motivation more than the traditional AI chatbot](game-based-ai-chatbot-learning-motivation.md) — related

@@ -24,7 +24,7 @@ A web-based virtual expedition and laboratory environment designed by education,
 
 ### Claims
 
-- [Topic complexity moderates the simulation advantage: the multidimensional Baltic Sea topic showed a much larger simulation benefit than the one-dimensional ocean acidification topic](../claims/complexity-moderates-simulation-advantage.md) [+W]
+- [The simulation advantage was larger in a study on a complex Baltic Sea topic than in one on a simpler ocean acidification topic, which the authors attribute to complexity](../claims/complexity-moderates-simulation-advantage.md) [+W]
 
 ## Related Products and Programmes
 -

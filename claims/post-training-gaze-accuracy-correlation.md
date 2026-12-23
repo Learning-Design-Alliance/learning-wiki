@@ -51,3 +51,4 @@ Pearson correlation analyses between fixation hits and diagnostic accuracy (Fig.
 - [After perceptual learning training, novices' diagnostic accuracy matches that of senior students with formal clinical training and exceeds the no-training control](plm-novices-match-senior-benchmark-accuracy.md) — related
 - [Perceptual learning training doubles novices' fixations on pathological areas to a level statistically identical to senior students](plm-reshapes-fixation-patterns-expert-like.md) — related
 - [Diagnostic accuracy correlates negatively with total examination time and LPF main object gaze metrics](accuracy-negative-correlation-examination-time-lpf-metrics.md) — related
+- [Experimental material correlates strongly with mean gaze time (Pearson r = 0.942, significant at the 0.01 level)](material-gaze-time-correlation.md) — related

@@ -101,3 +101,4 @@ Authors' noted limitation of the voice-only system: prompt-described nonverbal c
 - [Students reported that the physical square wave synthesis experiment is operationally complex and produces unstable waveforms](square-wave-experiment-operational-challenges.md) — related
 - [Participating teams face challenges including low astronomy interest, internet and electricity costs, lack of computers, and missing Windows operating systems](pacselab-participation-challenges.md) — related
 - [The voice recognition system in the VR module was highly accurate, with incorrect NLP interpretations affecting under 2% of scoring modifications](vr-voice-recognition-high-accuracy.md) — related
+- [Students identified chatbot limitations including lack of voice recognition, internet dependency, limited AI language capacity, and lack of dynamic content](student-identified-chatbot-limitations.md) — related

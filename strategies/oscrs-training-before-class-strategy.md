@@ -50,6 +50,7 @@ The article recommends deploying the OSCRS simulation and clinical observation m
 - [Tiered ECE implementation: virtual and case-based learning first, then simulated patient interaction, then supervised real patient contact](tiered-ece-implementation-strategy.md)
 - [Seven implementation recommendations for educators deploying virtual environments in teaching](dvsim-seven-implementation-recommendations.md)
 - [Supervise and score pre-class self-learning through the learning management system to support students who struggle with autonomy](platform-supervised-scored-pre-class-self-learning.md)
+- [Schedule 360° video observation before hands-on practice so classroom time is used for supervised practice and feedback (flipped learning)](flipped-360-video-before-hands-on-practice.md)
 
 ## Examples
 -

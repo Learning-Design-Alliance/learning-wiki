@@ -57,3 +57,4 @@ Content analysis of two focus group interviews with 10 students, coded by three 
 - [Working with ready-made computer models aids clarity and motivation but is largely reproductive](ready-made-models-reproductive-limitation.md) — related
 - [Grade 12 students who experienced SLI reported that the approach increased their motivation for learning chemistry.](sli-increases-student-motivation-chemistry.md) — related
 - [Focus group participants reported deep rather than rote learning and conceptual clarity after building the models](fgd-deep-learning-clarity-concepts.md) — related
+- [Focus group participants reported the virtual tour felt game-like and immersive and helped them understand the manufacturing process](vt-focus-group-motivation-immersion-comprehension.md) — related

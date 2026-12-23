@@ -72,3 +72,9 @@ SUS questionnaire completed by the eight HL-group students after tutorials. The 
 - [The tangible Engineering Toolkit was rated significantly more usable than Mixed Reality on the System Usability Scale, d = 1.58](et-higher-usability-than-mr.md) — related
 - [Intervention-group participants rated the game positively on experience and usability (SUS total 71.5, SD=5.92; high positive affect, flow and immersion; PAESIS α=0.74)](reverie-user-experience-sus-geq-paesis.md) — related
 - [Stressjam receives a high usability rating on the System Usability Scale](stressjam-high-sus-usability.md) — related
+- [vIS receives a higher average SUS usability score (76) than 2D video (72) and text manual (62)](vis-sus-score-76-higher-than-comparisons.md) — related
+- [The nursing VR simulation content achieved a usability score of 78.13±9.80 out of 100, rated acceptable and good](vr-nursing-simulation-usability-78-good.md) — related
+- [The IVR prototype achieved a high System Usability Scale score of 85.88, superior to over 96 percent of evaluated systems](ivr-prototype-sus-85-88.md) — related
+- [System usability was above average in all cue conditions except the avatar condition, with volumetric playback rated highest](sus-above-average-except-avatar.md) — related
+- [The VR scenarios achieved above-average system usability, with a total SUS score of 74.25](vr-scenarios-sus-74-25.md) — related
+- [The VR education system scores statistically significantly higher on the System Usability Scale than traditional paper-based education, though the total is only average](vr-system-usability-scale-superior-but-average.md) — related

@@ -50,6 +50,7 @@ The review recommends that "LMS data are preferably combined with self-reports o
 - [Integrate server-log network analysis with other methodological approaches to capture student learning strategies](integrate-log-network-analysis-with-other-methods.md)
 - [Use multimodal data and time-sensitive analyses to capture situational motivational processes](multimodal-data-time-sensitive-analyses-motivation.md)
 - [Use simulation-based assessment as one component of a multimodal assessment approach rather than as a stand-alone tool](multimodal-simulation-assessment-strategy.md)
+- [Explore multimodal signal combinations to capture less-represented competency dimensions](multimodal-signals-for-underassessed-dimensions.md)
 
 ## Examples
 -

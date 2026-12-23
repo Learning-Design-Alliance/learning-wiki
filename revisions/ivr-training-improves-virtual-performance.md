@@ -1,0 +1,9 @@
+---
+type: revisions
+page: ../claims/ivr-training-improves-virtual-performance.md
+---
+
+# Revision history: [claims/ivr-training-improves-virtual-performance](../claims/ivr-training-improves-virtual-performance.md)
+
+### 2026-12-22 · ingest · process:wiki-ingest
+Ingested from oa-w4406253436 (The efficacy of adaptive training in immersive virtual reality for a fine motor skill task) via eval_harness.py + ingest_extractions.py

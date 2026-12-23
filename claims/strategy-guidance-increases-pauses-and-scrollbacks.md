@@ -52,3 +52,4 @@ Behavioural process measure from the between-subjects experiment: log counts of 
 - [Video-watching sequences involving pausing and rewinding are negatively correlated with math task performance in a flipped precalculus lesson](video-pause-rewind-sequences-negative-performance.md) — related
 - [Strategy guidance yields better immediate recall and comprehension and higher efficiency than continuous presentation without learner control](strategy-guidance-beats-continuous-presentation-immediate.md) — related
 - [Learner control over video playback (pause and rewind) allows students to manage the intrinsic cognitive load of a task](video-playback-control-manages-intrinsic-load.md) — related
+- [Participants switch back to instructions less often when following instructional videos than when following text manuals](m2v-videos-lower-switching-frequency.md) — related

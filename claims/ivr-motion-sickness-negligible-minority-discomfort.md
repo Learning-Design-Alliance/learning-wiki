@@ -9,7 +9,7 @@ generated:
   at: 2026-10-28
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-01
+source_checked: 2026-12-23
 sources:
   - id: trinidad-fernández-2026
     resource: "https://doi.org/10.1007/s11423-026-10620-3"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-01 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The experimental group's mean Simulator Sickness Questionnaire score of 3.8 fell in the negligible category, though two participants reported significant discomfort. [→ Trinidad-Fernández 2026](#trinidad-fernandez-2026)
@@ -69,3 +69,9 @@ Simulator Sickness Questionnaire administered to the experimental group after th
 - [Most students found the teaching mode combining virtual simulation experiments with Icourse useful, though a small number experienced discomfort](virtual-simulation-acceptance-clinical-biochemistry.md) — related
 - [VR firearms training was generally well tolerated, though several officers exceeded simulator sickness thresholds](simulator-sickness-ssq-thresholds-exceeded.md) — related
 - [VR sickness was minimal and unchanged by training (pretest and posttest means both 0.44)](vr-sickness-minimal-unchanged.md) — related
+- [Engagement in an IVR pedestrian safety experience significantly improves children's traffic knowledge and pedestrian behavior regardless of debriefing](ivr-experience-improves-childrens-pedestrian-knowledge-and-behavior.md) — related
+- [IVR-based lessons produce moderate motion sickness symptoms, with means below the scale midpoint across three measurement points](moderate-motion-sickness-ivr-lessons.md) — related
+- [Motion sickness symptoms experienced during IVR lessons show no significant link to domain-specific posttest performance](motion-sickness-no-link-posttest.md) — related
+- [VR tour participants described positive experiences of autonomy and immersiveness, desired a wider range of actions, and at times reported motion sickness and discomfort](vr-tour-perceptions-autonomy-immersion.md) — related
+- [Median SSQ Total Severity after VR exposure remained below the problematical threshold (TS < 20) for all three groups](median-ts-below-concern-threshold.md) — related
+- [Simulator motion cues at the tested levels induced minimal motion sickness, with 95% of participants scoring low on the MISC scale](minimal-motion-sickness-motion-cues.md) — related

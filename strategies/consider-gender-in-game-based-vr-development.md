@@ -46,7 +46,8 @@ The article recommends that developers and educators pay explicit attention to g
 - [Experimental group achieved higher scores than the control group on the third physics test (radioactivity unit), with no significant gender differences across the three tests](../claims/vr-experimental-group-higher-third-test-radioactivity.md) [~M]
 
 ## Related Strategies
-- 
+
+- [Consider personal factors such as presence, gender, age, video game use and prior HMD-VR experience when designing HMD-VR motor learning and rehabilitation applications](consider-personal-factors-hmd-vr-motor-rehab-design.md)
 
 ## Examples
 -

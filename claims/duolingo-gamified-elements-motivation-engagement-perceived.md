@@ -54,3 +54,4 @@ Thematic analysis of post-intervention semi-structured interviews with a stratif
 - [Points, badges, and leaderboards are the most prevalent and most effective gamification elements for intrinsic motivation](points-badges-leaderboards-most-effective.md) — a broader claim this one bears on
 - [Gamification shows a double-edged dynamic: controlling rewards can undermine intrinsic interest, and leaderboards cause anxiety more pronounced in undergraduates than graduate students](gamification-leaderboard-anxiety-intrinsic-motivation-tradeoff.md) — related
 - [Gamified reading with Duolingo did not significantly change reading self-efficacy relative to traditional instruction, though self-efficacy rose over time in both groups](no-duolingo-effect-reading-self-efficacy.md) — related
+- [Duolingo offers a flexible, personalized interface with gamified rewards and immediate grades](duolingo-personalized-gamified-interface.md) — related

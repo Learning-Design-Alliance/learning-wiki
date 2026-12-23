@@ -54,3 +54,4 @@ Secondary-outcome synthesis of five of the 15 included trials that assessed sati
 - [Remote Anatomage Teaching via a smart digital podium is technically feasible for large-group anatomy lectures without interruption](rat-technically-feasible-large-group-lectures.md) — related
 - [Metaverse-based interactive VR instruction is associated with higher overall anatomy test performance than a conventional 2D online lecture](metaverse-vr-higher-overall-anatomy-test-performance.md) — related
 - [Students studying musculoskeletal anatomy with an interactive 3D digital model show greater pre-to-post test score improvement than students studying textbook images](3d-model-greater-score-gains-than-textbook-images.md) — related
+- [VR learning produced higher reported situational interest than textbook learning](vr-higher-situational-interest-firefighter-training.md) — related

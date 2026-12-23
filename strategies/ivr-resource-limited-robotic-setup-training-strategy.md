@@ -57,6 +57,7 @@ The article recommends IVR headset training as an adjunct for teaching operating
 - [Incorporate VR-based simulation training into spine surgery residency curricula as an adjunct to traditional methods](incorporate-vr-training-into-residency-curricula-strategy.md)
 - [Use immersive VR to give scrub nurses a safe, low-pressure environment for repetitive practice of complex operations](ivr-safe-practice-environment-scrub-nurses.md)
 - [Incorporate remote cloud-accessible quantum experiments to extend experimental-skills opportunities to students at less-resourced institutions](remote-quantum-experiments-access-strategy.md)
+- [Deploy brief school-based VR nutrition education using inexpensive headsets to supplement health concepts](school-based-vr-nutrition-supplementation-strategy.md)
 
 ## Examples
 -

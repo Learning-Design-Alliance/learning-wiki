@@ -169,6 +169,9 @@ def resolve_doi(doi: str) -> dict:
         if parts and parts[0] and parts[0][0]:
             year = parts[0][0]
             break
+    # Every year the work appeared: an article online in 2021 and in a 2023 issue is cited either way.
+    years = sorted({p[0][0] for k in ("published-print", "published-online", "issued")
+                    if (p := (msg.get(k) or {}).get("date-parts")) and p[0] and p[0][0]})
     return {
         "doi": doi,
         "resolved": True,
@@ -180,6 +183,7 @@ def resolve_doi(doi: str) -> dict:
         "authors": _names(msg.get("author")),
         "editors": _names(msg.get("editor")),
         "year": year,
+        "years": years,
         "type": msg.get("type"),
         # Bibliographic fields, so a caller can check the journal/volume/pages
         # a page asserts rather than only its title. Crossref omits any of

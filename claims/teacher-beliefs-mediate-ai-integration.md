@@ -91,3 +91,4 @@ Narrative review attribution: the article reports, citing Kazmaci et al. (2025) 
 - [Extended teacher preparation programs show no discernible advantage over traditional bachelor's programs and a negative effect on career-satisfaction attitudes](extended-teacher-preparation-programs-no-advantage.md) — related
 - [Post-training AI literacy positively predicted pre-service physics teachers' perceived behavioral control over AI technology](ai-literacy-predicts-perceived-behavioral-control.md) — related
 - [Post-training AI literacy positively predicted pre-service physics teachers' perceived usefulness of AI](ai-literacy-predicts-perceived-usefulness-ai.md) — related
+- [Perceived Integrated Teaching Alignment positively affects learning satisfaction and significantly moderates the relevance-to-satisfaction relationship in GenAI-supported instruction](ita-moderates-relevance-satisfaction-genai.md) — related

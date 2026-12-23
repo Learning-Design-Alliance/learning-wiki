@@ -50,3 +50,4 @@ Paired-sample t tests within each group in the quasi-experimental study showed t
 - [A CSLS-based gamified bingo activity improved university students' News English learning performance more than lecture-based instruction](csls-gamified-bingo-improves-news-english-performance.md) — reports the opposite
 - [Within the high-fidelity simulation group, cardiac auscultation knowledge, skill, and overall scores improved significantly from pretest to post-test, while the traditional-instruction control group's gains were not statistically significant](hfs-within-group-gains-control-null.md) — related
 - [Both the experimental and control classes improved significantly from pre-test to post-test in listening](otil-both-classes-significant-pre-post-gains.md) — reports the opposite
+- [Pre-test and post-test scores both influence learning outcomes, with the post-test showing the more pronounced positive influence](posttest-score-stronger-influence-than-pretest.md) — related

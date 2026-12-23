@@ -77,3 +77,5 @@ Questionnaire administered to all 102 students after the intervention with 100% 
 - [Learning satisfaction is significantly higher under ChatGPT-supported personalized adaptive learning than under traditional teaching](chatgpt-pal-learning-satisfaction-gain.md) — related
 - [Students taught through traditional lecture-based instruction reported significantly higher engagement than students learning with AI assistants](traditional-lecture-students-show-higher-engagement.md) — reports the opposite
 - [Participant feedback scores do not differ significantly across experience groups and are uniformly favorable](simulator-feedback-favorable-no-group-difference.md) — related
+- [AI chatbot use produced no significant difference in student engagement compared with traditional instruction](ai-chatbots-no-engagement-difference.md) — related
+- [VR-arm students report significantly higher satisfaction than traditional-visit students on all satisfaction variables except the environment variable](vr-higher-satisfaction-except-environment.md) — related

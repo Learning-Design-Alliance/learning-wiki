@@ -48,3 +48,4 @@ Observational pretest-posttest study of 43 practitioners attending two HFS deliv
 ## Related Claims
 - [Seven of 36 individual self-rated Flow State Scale item scores were significantly higher at the end of M2 than M1 in one uncontrolled pre-post study of practitioners, chiefly items concerning performance awareness and reduced self-consciousness](seven-fss-items-improved-m1-m2.md) — a narrower finding that bears on this claim
 - [Most Flow State Scale measures showed no significant change between the two simulation courses: 29 of 36 items and 5 of 9 subscales did not differ significantly](most-fss-measures-unchanged.md) — related
+- [VR simulation did not significantly increase overall learning flow, but did increase the action-awareness merging subdomain](vr-simulation-learning-flow-null-action-awareness-significant.md) — related

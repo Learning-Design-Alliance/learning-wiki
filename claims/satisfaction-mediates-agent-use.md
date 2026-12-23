@@ -70,3 +70,5 @@ SEM path analysis identifies satisfaction as "a critical mediating factor" with 
 - [Behavioural intention to use GenAI tools significantly predicts in-service teachers' self-reported pedagogical digital competence for curriculum planning](bi-predicts-genai-digital-competence.md) — related
 - [In Study 1, Penquiry V1 reduced physical demand and better maintained learning flow, and received higher TAM ratings, than a keyboard baseline](penquiry-v1-lower-physical-demand-higher-flow.md) — related
 - [Technology acceptance directly predicts reflective AI use and learning engagement in AI-supported programming (survey SEM, N=131)](ta-predicts-reflective-use-and-engagement-survey.md) — related
+- [Among Nielsen usability aspects, only satisfaction impacts continuance usage intention, and only in Duolingo and Elsa Speak](satisfaction-only-aspect-impacting-cui.md) — related
+- [Usability aspects of gamification features generally significantly influence continuance usage intention in language learning apps](usability-aspects-influence-cui.md) — related

@@ -121,3 +121,4 @@ A meta-analysis of research on undergraduate science, mathematics, engineering, 
 - [Meta-analytic evidence cited by the article shows cooperative goal structures outperform competitive ones in most offline task scenarios](sit-meta-analysis-cooperation-outperforms-competition-offline.md) — related
 - [Collaborative gains from active methodologies rely on structured roles, clear goals, shared rubrics, and teacher guidance](collaborative-gains-rely-on-structure-and-teacher-guidance.md) — related
 - [Cooperative goal structures are associated with higher achievement and more positive peer relationships than competitive or individualistic structures](cooperative-goal-structures-achievement-peer-relationships.md) — related
+- [A prior Chemistry laboratory study found no learning-gain difference between collaborative and individual laboratory work but more positive attitudes under collaboration](cl-chemistry-lab-attitude-no-gain-difference.md) — related

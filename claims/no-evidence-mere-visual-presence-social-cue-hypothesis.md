@@ -75,3 +75,4 @@ The review reports Domagk's (2008) finding that "likeable agents lead to a highe
 - [CASTLE's activation hypothesis states that social cues activate social schemata and trigger social processes](social-cues-activate-social-schemata-hypothesis.md) — related
 - [The pedagogical agent cue reduced physical presence compared to no cueing and self-presence compared to both other conditions](pedagogical-agent-cue-reduces-presence.md) — related
 - [Personalized, conversational narration shows moderate-to-large effects on friendliness, cognitive processing, retention, and transfer](personalization-effect-sizes-multimedia.md) — related
+- [Prior meta-analytic evidence indicates pedagogical agents increase learning, with female agents, human voices, and STEM topics associated with larger effects](meta-analytic-pa-learning-moderators.md) — related

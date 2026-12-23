@@ -125,3 +125,4 @@ Longitudinal multilevel analysis (HLM) of weekly self-reports from 194 universit
 - [Positive activating emotions (enjoyment, hope, pride) relate positively to motivation, flexible strategies, self-regulation, and GPA](positive-activating-emotions-linked-to-learning-and-gpa.md) — related
 - [Perceived control and value appraisals shape achievement emotions, which in turn affect learning and achievement](control-value-appraisals-shape-achievement-emotions.md) — related
 - [Induced positive emotions broaden thought-action repertoires while induced negative emotions narrow them](positive-emotions-broaden-thought-action-repertoires.md) — related
+- [Academic self-efficacy increased over time for both groups and correlated inversely with peak state anxiety](self-efficacy-increases-inversely-related-to-peak-anxiety.md) — related

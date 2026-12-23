@@ -44,6 +44,7 @@ The article recommends calibrating LLM sampling parameters to the psychological 
 - [Use structured multi-stage prompts with clearly defined constructs when eliciting LLM topic labels for qualitative coding](structured-prompts-clear-construct-definitions-llm-labeling.md)
 - [Use deterministic, fully replicable text-analysis methods with documented search terms when analyzing large text corpora](deterministic-replicable-text-analysis-methods.md)
 - [Configure the LLM simulated patient with behavioral constraints and standardized scripts to ensure consistency](llm-simulated-patient-prompt-constraints-strategy.md)
+- [Three-stage API prompt engineering separating session context, decision-tree state, and user utterance to control LLM-driven training dialogue](three-stage-api-prompting-llm-training-dialogue.md)
 
 ## Examples
 -

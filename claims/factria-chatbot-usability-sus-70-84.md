@@ -100,3 +100,5 @@ Post-survey questionnaire results from the think-aloud study. Participants repor
 - [Field-trial participants were generally satisfied but most had difficulty recovering from problems or mistakes](field-trial-satisfaction-recovery-difficulty.md) — related
 - [System usability was high overall but significantly lower with the omnidirectional treadmill than with the gamepad](vronsite-sus-lower-with-treadmill.md) — related
 - [Users showed a good level of attitude toward the e-learning environment, indicating satisfaction](positive-attitudes-e-learning-satisfaction.md) — related
+- [Students rated the ARCS-based Facebook Messenger chatbot's usability at a good level overall (4.20, S.D. = 0.32)](chatbot-usability-rated-good.md) — related
+- [System usability was above average in all cue conditions except the avatar condition, with volumetric playback rated highest](sus-above-average-except-avatar.md) — related

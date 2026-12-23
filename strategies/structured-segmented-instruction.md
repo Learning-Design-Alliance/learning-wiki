@@ -12,7 +12,7 @@ generated:
 # Structured/Segmented Instruction
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 8 claims (6 for, 2 mixed) · 20 studies (8 causal, 5 quant-synthesis, 5 review, 2 theoretical), `q1`–`q4` · 4 of 20 report an effect size · 3 claims rest on one study
+> **Evidence** · 8 claims (6 for, 2 mixed) · 22 studies (10 causal, 5 quant-synthesis, 5 review, 2 theoretical), `q1`–`q4` · 4 of 22 report an effect size · 2 claims rest on one study
 
 ## Description
 Structured instruction involves systematically teaching information that has been chunked into manageable pieces. Complex skills or large bodies of information are analyzed into component parts, which are taught in a planned sequence; after the parts are mastered, they are recombined so learners perceive the process or concept as a whole. The strategy pairs segmentation (ordering) with chunking (sizing) — the instructor controls both what is presented at once and in what order.
@@ -70,6 +70,7 @@ Structured/segmented instruction works because working memory is severely limite
 - [Decompose complex open statistics exercises into path-dependent stages with fallback stages and accepted input corridors](staged-path-dependent-exercise-decomposition.md)
 - [Sequence the quizzes so prerequisite mastery gates access to later course work](quiz-sequencing-mastery-gating-strategy.md)
 - [Stage-gated practice: time each operation stage separately, give per-stage feedback, reinforce weak stages, and only then advance to the next stage](segmented-stage-gating-feedback-reinforcement.md)
+- [Sequential prerequisite learning path with feedback at each step](prerequisite-learning-path-with-feedback.md)
 
 ## Related Elements
 - [Chunking](../principles/chunking.md) — the sizing mechanism; determines how much is presented per segment

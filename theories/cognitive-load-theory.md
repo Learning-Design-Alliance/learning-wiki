@@ -35,7 +35,7 @@ moved_from: [pattern/cognitive-load-theory]
 # Cognitive Load Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 182 claims (124 for, 46 mixed, 12 against) · 146 studies (69 causal, 30 review, 21 theoretical, 14 quant-synthesis, 5 associational, 5 design, 2 qualitative), `q1`–`q4` · 29 of 146 report an effect size · 168 claims rest on one study
+> **Evidence** · 183 claims (125 for, 46 mixed, 12 against) · 149 studies (72 causal, 30 review, 21 theoretical, 14 quant-synthesis, 5 associational, 5 design, 2 qualitative), `q1`–`q4` · 30 of 149 report an effect size · 168 claims rest on one study
 
 ## Description
 Cognitive Load Theory (CLT) proposes that learning is constrained by the limited capacity of working memory. When the total cognitive demand of a learning task exceeds that capacity, learning breaks down — not because the learner lacks ability, but because the instructional design has exhausted the resources available for processing. The theory distinguishes three sources of load and argues that effective instruction reduces unnecessary load to free capacity for the mental work that actually builds schema.
@@ -254,6 +254,7 @@ CLT was developed by John Sweller and colleagues in the 1980s–1990s, drawing o
 - [Instructional support that reduces extraneous load for novices can increase extraneous load for more proficient learners (expertise reversal effect), so support should fade gradually](../claims/expertise-reversal-support-should-fade.md) [+W] — attached 2026-12-13 from Jimmie Leppink (2015), which proposed "Holistic cube model for medical education design: task fidelity, task complexity, and instructional support as three dimensions constituting three steps to proficient learning"; tests this page's relationship.
 - [Informed rating after CLT training differentiated intrinsic, extraneous and germane cognitive load across learning scenarios as the designs intended, evidence that it seems to be a valid measure](../claims/informed-rating-valid-differentiated-load.md) [+W] — attached 2026-12-13 from Klepsch M et al. (2017), which proposed "Cognitive Load Theory three-partite framework of intrinsic, extraneous, and germane load as described in this article".
 - [First-version naïve rating questionnaire reliable for ICL and ECL but invalid for GCL because learners failed to differentiate germane load levels](../claims/naive-rating-v1-gcl-invalid.md) [~W] — attached 2026-12-13 from Klepsch M et al. (2017), which proposed "Cognitive Load Theory three-partite framework of intrinsic, extraneous, and germane load as described in this article".
+- [Cognitive load correlates negatively with achievement, attitude and retention, which correlate positively with one another](../claims/cl-achievement-attitude-retention-correlations.md) [+W] — attached 2026-12-22 from Olugbade et al. (2024), which proposed "Cognitive Load Theory as the framework for chatbot-supported learning".
 
 ## The evidence by question
 

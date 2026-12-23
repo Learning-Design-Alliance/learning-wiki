@@ -49,7 +49,8 @@ The article presents a learning experience (LX) design that integrates an immers
 - [Inquiry-based Learning](../principles/inquiry-based-learning.md)
 
 ## Related Designs
-- 
+
+- [Three-factor account of VR simulation: interaction, imagination, and immersion](vr-interaction-imagination-immersion-framework.md)
 
 ## Examples
 -

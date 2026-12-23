@@ -67,6 +67,7 @@ The report recommends treating infrastructure investment as inseparable from tec
 - [Expand AI access in underserved STEM environments through open-source models, low-cost platforms, and inconsistency auditing](ai-access-strategies-underserved-environments.md)
 - [Three-priority policy agenda for equitable AI adoption in LMICs: foundational infrastructure investment, sustained teacher training, and clear governance frameworks](three-priority-lmic-ai-policy-agenda.md)
 - [Centralize low-volume, high-complexity procedures and build expertise networks to sustain shared retraining infrastructure](centralization-expertise-networks-skill-maintenance.md)
+- [Implement 360°-video VFTs with dedicated camera equipment, instructional-design expertise, and adequate design time](vft-360v-implementation-requirements-strategy.md)
 
 ## Examples
 -

@@ -8,7 +8,7 @@ after a container reset wiped the scratch copies along with the ignored queues a
 | File | What it does |
 |---|---|
 | `rebuild_queues.py` | Writes `eval/runs/queues/sweep-*.ndjson` from committed data: universe members, both models' screening votes, and the manifest. Run it on a fresh container. |
-| `rank_hci.py` | Orders the HCI queue by what each source's abstract reports (two models, votes in `eval/screening/openalex-hci-learning-kinds.ndjson`): learning studies and syntheses first, single-product usability evaluations last. Excludes nothing. Run it after every `rebuild_queues.py`; it only pays for unclassified sources. |
+| `rank_hci.py` | Orders the HCI queue by what each source's abstract reports (two models, votes in `eval/screening/openalex-hci-learning-kinds.ndjson`): learning studies and syntheses first, single-product usability evaluations last. `--drop` turns away single-product evaluations and measuring-method studies (maintainer, 2026-12-23). Run it after every `rebuild_queues.py`, and on `sweep-refresh.ndjson` in a monthly refresh; it only pays for unclassified sources. |
 | `drive.sh` | Runs the next batch from the first queue with unsettled entries (PubMed Central, arXiv, ERIC, then split votes), writes `ATTENTION` and waits until it is removed. |
 | `start.sh` | Starts `drive.sh` detached from the shell. |
 | `watch.sh` | Exits with a `HOLD` line when `ATTENTION` appears, so a waiting agent session is woken. |

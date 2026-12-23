@@ -56,3 +56,4 @@ Repeated-measures MANOVA of accuracy percentages on the seven reading tests foun
 - [Faster rate of learning may be negatively related to long-term retention (efficiency-effectiveness trade-off)](learning-rate-retention-tradeoff.md) — related
 - [The contrasting pattern of significant speed fluency growth without lexical accuracy improvement lends some support to Skehan's Trade-off Hypothesis in ASR-enhanced task-based language learning](asr-tradeoff-hypothesis-support.md) — related
 - [Accuracy gains from repeated reading generalize and maintain less well than rate and comprehension gains, and increasing rate may trade off against accuracy](rr-accuracy-generalization-tradeoff.md) — reports the opposite
+- [Receiving more accuracy-focused training was associated with lower training success and lower self-efficacy, but not with performance improvements](accuracy-focused-training-harder-lower-confidence.md) — related

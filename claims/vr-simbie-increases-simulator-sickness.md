@@ -71,3 +71,6 @@ Table 4 oculomotor subscale differences: arm A 2.64 (P=.58), arm B 8.03 (P=.15),
 - [Simulator sickness decreased over virtual training relative to baseline for the conventional-cues group, with no increase for either VR group](ssq-discomfort-decreased-over-vr-training.md) — related
 - [MetaRoundWorm users reported moderate simulator sickness, with disorientation most prominent](vr-condition-moderate-simulator-sickness.md) — related
 - [Pooled total SSQ scores across all HMD content types were relatively high (M = 28.00) relative to recommended cut-off scores, and the mean dropout rate due to VR sickness was 15.6%](pooled-ssq-high-dropout-15-6-percent.md) — related
+- [Mild simulator sickness occurred in 36% of medical students during 360° VR learning and was accompanied by larger VLF and total power HRV during the dynamic segment](mild-ss-36-percent-larger-vlf-tp-360vr.md) — related
+- [IVR-based lessons produce moderate motion sickness symptoms, with means below the scale midpoint across three measurement points](moderate-motion-sickness-ivr-lessons.md) — related
+- [VR sickness symptoms at a 'significant' level (SSQ total score 11.43) occur after VR/MR paramedic team training](vr-sickness-significant-ssq-paramedic-training.md) — related

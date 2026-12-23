@@ -51,3 +51,5 @@ The WBLT questionnaire assessed learning, engagement, and design on a 5-point Li
 - [Students reported positive usability and acceptance of MentorChat](mentorchat-positive-usability-acceptance.md) — related
 - [Pilot participants rated the CAI highly usable and effective for nutritional assessment learning](cai-pilot-high-usability-effectiveness-ratings.md) — related
 - [Teachers rate LearnLens positively across usability, relevance, and accuracy, with all nine Likert items averaging at least 4.1/5](learnlens-teacher-satisfaction-4-1-of-5.md) — related
+- [The single WBLT item favoring the 2D LO was ease of use, while the highest-rated IVR item was that the learning object made learning fun](ivr-engagement-vs-ease-of-use.md) — related
+- [The developed IVR learning object outperformed a certified 2D desktop interactive learning object on all WBLT constructs (learning, design, engagement) with statistically significant differences](ivr-lo-outperforms-2d-lo-wblt.md) — related

@@ -60,3 +60,5 @@ Two-group parallel RCT with 108 registered nurses (54 per arm) at a Taiwanese me
 - [Clinical virtual simulation improves nursing students' knowledge retention and clinical reasoning immediately after a lesson and 2 months later](cvs-improves-knowledge-retention-nursing.md) — related
 - [Interactive video control improves learning outcomes and satisfaction compared with noninteractive video](interactive-video-control-improves-learning.md) — related
 - [Nursing students overwhelmingly preferred interactive over noninteractive simulation](cl-students-prefer-interactive-simulation.md) — related
+- [SVVR training significantly improves inexperienced drug-use-prevention volunteers' problem-solving skills compared with no training](svvr-improves-volunteer-problem-solving.md) — related
+- [VR-related knowledge improved substantially, with 81.1% of students reaching satisfactory knowledge two months after a program in which 100% started unsatisfactory (Cohen's d = 1.15)](vr-knowledge-improvement-large-effect.md) — related

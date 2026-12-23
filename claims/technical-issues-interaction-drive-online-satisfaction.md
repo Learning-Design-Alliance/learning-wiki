@@ -53,3 +53,5 @@ Authors' interpretation in the Discussion (type e), not a tested result of the r
 - [Technological challenges, including platform access failures and unavailable resources, reduced the effectiveness of online learning](technological-challenges-reduce-online-learning-effectiveness.md) — related
 - [Students were relatively satisfied with online exams (74.5% found them well-structured) despite 63% facing technical problems while attempting them](online-exams-well-structured-despite-connectivity-problems.md) — related
 - [Student and teacher focus groups identified two themes beyond the Regmi and Jones framework: mental wellbeing and technical issues](focus-groups-extend-regmi-jones-framework-wellbeing-technical.md) — related
+- [Teachers noted occasional technical issues and a lack of personal connection as limitations of AIvaluate compared with face-to-face assessment](aivaluate-teacher-noted-limitations.md) — related
+- [Teachers issued significantly higher grades to students in AIvaluate-supported oral PBAs than in face-to-face assessments (p = 0.033)](aivaluate-higher-grades-pba.md) — related

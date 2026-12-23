@@ -67,3 +67,4 @@ The paper cites two audits as evidence that AI errors exist in research and ever
 - [Chatbot explanations achieved acceptable content validity (average CVI ≥0.92) despite occasional hallucinated or fabricated references](chatbot-explanations-acceptable-cvi-despite-hallucinated-references.md) — related
 - [LLMs returned false citations, links, or paper summaries about 20% of the time during graduate literature research](llm-false-citations-twenty-percent.md) — related
 - [AI-generated educational content may be imprecise, distorted, or fabricated and should be treated as preliminary drafts requiring verification and refinement](ai-outputs-require-teacher-verification.md) — a broader claim this one bears on
+- [Chatbot information reliability poses obstacles in subjects with high academic content such as physics](chatbot-reliability-obstacle-high-academic-content.md) — related

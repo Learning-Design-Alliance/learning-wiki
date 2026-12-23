@@ -562,6 +562,10 @@ def run(args) -> None:
             _run_chained_step([sys.executable, "-u", *step], SCRAPE_CONSOLE_LOG_PATH)
         _run_chained_step([sys.executable, "-u", "scripts/add_evidence_profile.py", "--apply"],
                           SCRAPE_CONSOLE_LOG_PATH)
+        # Which of a new meta-analysis's printed effects are its main results, for pooled-estimates.md.
+        print(f"\n=== labelling new pooled estimates ===", flush=True)
+        _run_chained_step([sys.executable, "-u", "scripts/build_pooled_estimates.py", "--code", "--budget", "1"],
+                          SCRAPE_CONSOLE_LOG_PATH)
         # A page this batch edited can leave its contract view quoting a passage or a marker it no longer
         # has (eval/contracts/, issue #715): re-draft those, or remove one that cannot be, so CI stays green.
         _run_chained_step([sys.executable, "-u", "scripts/draft_contracts.py", "--stale", "--budget", "2"],

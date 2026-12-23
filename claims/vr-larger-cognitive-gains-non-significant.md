@@ -49,3 +49,4 @@ Comparison of individual normalized change (c) on a 21-question multiple-choice 
 - [Review syntheses: VR/AR most often improved academic achievement and motivation, but sometimes performed no better than conventional technologies](vr-ar-advantages-achievement-motivation-with-null-contrast.md) — a broader claim this one bears on
 - [Time to complete the operating room set-up tasks did not differ between IVR and e-learning groups](no-time-difference-ivr-e-learning-setup.md) — related
 - [VR safety training for hazard identification significantly outperforms traditional methods for reinforced concrete and stone cladding tasks](vr-hazard-training-outperforms-traditional-methods.md) — related
+- [VR and AR show no significant difference in higher-order cognitive-depth performance on open-ended scenario tasks](vr-ar-no-difference-cognitive-depth.md) — related

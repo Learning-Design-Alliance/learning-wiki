@@ -77,3 +77,8 @@ The review reports, from Sakowitz et al.'s randomized controlled trial comparing
 - [Video-based interventions outperformed conventional teaching methods in 7 of 9 comparison studies](video-beats-conventional-surgical-teaching.md) — reports the opposite
 - [Students who viewed the 3D animations found the interactive multimedia teaching methods a valuable supplement to conventional surgical videos.](3d-animation-valued-as-supplement.md) — related
 - [Structured education with hands-on practice outperformed no training and theory-only instruction](hands-on-pocus-practice-beats-theory-only.md) — related
+- [Both conventional and conventional-plus-VR teaching significantly improve written and practical examination scores from baseline](both-teaching-modes-improve-pelvic-exam-scores.md) — possibly the same claim (merge candidate)
+- [VR-supported and control groups show no significant difference in overall normalized learning gain on a 14-item 3D vectors questionnaire](vr-vectors-no-overall-gain-difference.md) — related
+- [Interactive VR teaching yields higher course concentration and knowledge mastery than non-interactive VR and traditional video](interactive-vr-higher-concentration-knowledge-mastery.md) — related
+- [VR-based hand hygiene training performs at least as well as traditional lectures, with one trial showing significantly higher post-test scores for the VR group](vr-at-least-as-effective-as-lectures-hand-hygiene.md) — related
+- [No significant difference between VR drawing and conventional drawing in improving learner behavior](no-difference-vr-conventional-drawing-behavior.md) — related

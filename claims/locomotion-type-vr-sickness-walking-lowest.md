@@ -65,3 +65,4 @@ Authors' interpretation of the locomotion pooling: walking content showed the lo
 - [No sex difference in VR sickness was found: the percentage of females in studies was not significantly correlated with total SSQ scores](no-sex-difference-vr-sickness-ssq.md) — related
 - [Older samples (mean age ≥35 years) scored significantly lower total SSQ means than younger samples, though based on a small evidence base](older-samples-lower-vr-sickness.md) — related
 - [Across HMD studies, the highest pooled SSQ subscale score is disorientation, followed by oculomotor and nausea, differing from the motion-sickness symptom profile](vr-sickness-symptom-profile-disorientation-highest.md) — related
+- [Simulator sickness onset tracked fast camera movement, beginning in the 4th minute and peaking in the 8th minute of the 360° video](ss-onset-tracks-fast-movement.md) — related

@@ -17,7 +17,7 @@ sources:
 # Fading
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 7 claims (4 for, 3 mixed) · 10 studies (4 causal, 4 review, 2 theoretical), `q1`–`q3` · 1 of 10 report an effect size · 4 claims rest on one study
+> **Evidence** · 8 claims (4 for, 4 mixed) · 11 studies (5 causal, 4 review, 2 theoretical), `q1`–`q3` · 1 of 11 report an effect size · 5 claims rest on one study
 
 ## Description
 Fading is the element in which instructional support is deliberately reduced as learner competence grows. It is useful when the design goal is to transition from supported performance to independence without either over-supporting or abandoning learners too early.

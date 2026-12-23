@@ -50,6 +50,7 @@ An immersive 360°-VR scenario developed to explore all obstetrical maneuvers ne
 ## Related Designs
 
 - [360° VR video workshop with pre-briefing and debriefing for communication and collaboration skills](vr360-communication-workshop-element.md)
+- [Real-time 360-degree VR online clinical practice setup (AVATOUR with Meta Quest 2)](avatour-realtime-vr-clinical-practice-setup.md)
 
 ## Examples
 -

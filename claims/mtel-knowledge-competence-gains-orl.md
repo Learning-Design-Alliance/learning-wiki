@@ -53,3 +53,4 @@ Randomized controlled trial of 60 novice undergraduate medical students learning
 - [An elective EBM course for pharmacy students improved pre-post course scores from 8.6/15 to 13.7/15, with preceptors and students reporting improved literature critique and interpretation confidence](pharmacy-elective-course-gains-and-preceptor-views.md) — related
 - [Knowledge test performance rose significantly from pre- to post-VR training (46.7% to 86.7%) in one uncontrolled pre-post study](vr-chest-tube-knowledge-gains-significant.md) — related
 - [The PowerPoint show (PPS) group's competence scores rose significantly from pre-test to post-test, while the interactive multimedia (IM) group's did not](pps-module-competence-gain-im-not.md) — related
+- [A single-session Metaverse-based Lanna Dance learning environment significantly improved participants' knowledge acquisition](metaverse-lanna-knowledge-gains.md) — related

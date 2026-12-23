@@ -52,6 +52,7 @@ The article describes self-developed 3D and 4D VR educational materials containi
 ## Related Designs
 
 - [Blended training model combining VR simulation, thinking-path tracking map method, and bedside assignments](vr-thinking-path-bedside-assignment-blended-model.md)
+- [VR preoperative education content covering the full hospitalization process](vr-preoperative-education-content-system.md)
 
 ## Examples
 -

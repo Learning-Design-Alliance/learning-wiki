@@ -49,7 +49,8 @@ The review proposes integrating digital and in-person PBL activities as a potent
 - [Staying motivated was the most pervasive challenge of learning remotely, and students missed instructor feedback, peer collaboration, and hands-on experiences](../claims/motivation-and-lost-interaction-challenges-remote.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Combine teacher training, accessible and flexible content, and collaborative inclusion-oriented pedagogical strategies to address online learning barriers](teacher-training-flexible-content-collaboration-strategy.md)
 
 ## Examples
 -

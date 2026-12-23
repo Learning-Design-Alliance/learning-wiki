@@ -66,3 +66,4 @@ Same box-trainer simulation, left-hand trials: deep spots took "0.28 to 0.42" an
 - [Under mirror-image conditions, the surgeon's hand movement diverges greatly from the straight-line forceps-tip movement, which the authors consider a cause of confusion](mirror-image-hand-tip-movement-divergence-causes-confusion.md) — related
 - [Operating with the left hand takes longer than with the right hand under mirror-image conditions](mirror-image-left-hand-slower-than-right.md) — related
 - [Locations close to the forceps port are the most difficult to access under mirror-image conditions, with the hardest site differing by hand](mirror-image-port-proximal-locations-most-difficult.md) — related
+- [Mirror conditions yield significantly longer performance times than non-mirror conditions in a VR motor task](vr-mvf-mirror-conditions-longer-performance-times.md) — related

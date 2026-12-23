@@ -70,3 +70,4 @@ Participant interview statement from Theme 1 findings on learning modes. Zahra, 
 - [Technical issues (login scanning, internet connectivity, projector setup, and glitches) frustrated students and created a significant barrier to playlist implementation](technical-issues-barrier-playlist-implementation.md) — related
 - [Infrastructure and access constraints were reported in 18 of 54 studies (33%) as the second higher-order technical limitation category](infrastructure-access-constraints-ai-efl.md) — related
 - [Insufficient technical support, infrastructure, and resources negatively impacted uptake and learning outcomes of educational technologies in PBL](insufficient-support-infrastructure-negative-uptake.md) — related
+- [Poor pedagogical design is a main barrier type in online education](poor-pedagogical-design-hinders-online-learning.md) — related

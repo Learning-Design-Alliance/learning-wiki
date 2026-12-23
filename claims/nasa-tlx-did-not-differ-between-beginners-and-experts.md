@@ -52,3 +52,5 @@ NASA-TLX administered after each simulated case; medians [IQR] for mental demand
 - [Perceived mental, physical and technical workload on the cadaver model was higher the lower the participant's endoscopic experience level](rhccs-workload-nasa-tlx.md) — reports the opposite
 - [Time to reach the virtual target did not differ between expert and beginner groups (83.50 s vs. 83.00 s; P = 0.194)](epidurosim-time-to-target-no-group-difference.md) — related
 - [Self-reported cognitive load (NASA TLX) is high and does not differ between expert and resident anesthetists in simulated PPH](nasa-tlx-no-group-difference-pph.md) — related
+- [Perceived workload did not differ significantly between novice and expert firefighters, though the difference in mental demand approached significance with experts higher](vr-workload-no-group-difference.md) — related
+- [Skin conductance response amplitude correlates moderately with temporal demand during VR training](scramp-temporal-demand-correlation.md) — related

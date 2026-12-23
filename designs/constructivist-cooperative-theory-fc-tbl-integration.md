@@ -59,6 +59,7 @@ The authors ground their FC-TBL instructional model in constructivist and cooper
 ## Related Designs
 
 - [FC with TBL model grounded in Piaget's active learning theory and Bloom's taxonomy](fc-tbl-pedagogical-theory-basis.md)
+- [TESLA custom instructional design model for deep meaningful learning built on Assure, TPACK and Kirkpatrick](tesla-instructional-design-model-vr.md)
 
 ## Examples
 -

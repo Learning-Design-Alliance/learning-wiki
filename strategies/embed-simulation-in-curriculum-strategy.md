@@ -55,6 +55,7 @@ The review recommends that simulation be treated "not as a standalone interventi
 - [Embed simulation tools into official curricula as standardized preclinical modules and pursue multi-institutional validation](curricular-integration-of-rpd-simulation.md)
 - [Integrate VR learning applications into broader teaching strategies with teacher introduction and gamification rather than using them standalone](integrate-vr-into-broader-teaching-strategies.md)
 - [Design NIV training as context-adapted multimodal interventions combining theory, simulation, hands-on practice, and clinical workflow integration](context-adapted-multimodal-niv-training-strategy.md)
+- [Implement VR orientation experiences within the pharmacy curriculum as a standardized complement or precursor to experiential site visits](vr-orientation-in-pharmacy-curriculum-strategy.md)
 
 ## Examples
 -

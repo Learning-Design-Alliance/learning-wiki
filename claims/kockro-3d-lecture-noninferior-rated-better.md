@@ -148,3 +148,14 @@ Randomised study of 169 second-year medical students comparing a stereoscopicall
 - [Students who viewed the 3D animations found the interactive multimedia teaching methods a valuable supplement to conventional surgical videos.](3d-animation-valued-as-supplement.md) — related
 - [Fourth-year medical students taught with 360° VR videos scored significantly higher on post-session MCQs than students taught by interactive lecture](vr360-post-mcqs-higher-than-lecture.md) — related
 - [Pre-session MCQ knowledge scores did not differ significantly between the VR and conventional groups](vr360-pre-mcqs-no-difference.md) — related
+- [Immersive stereoscopic VR produced stronger learning gains than an equally interactive 2D flatscreen version of Cellverse](stereoscopic-vr-beats-2d-equally-interactive.md) — related
+- [The review concludes that VR and AR captivate students' interest and facilitate deeper understanding and retention of complex material](vr-ar-interest-understanding-retention.md) — related
+- [VR experiential learning produced a significant 20.67-point knowledge improvement in assistive technology, whereas 2D video produced a non-significant 3.67-point improvement](vr-experiential-learning-knowledge-gain-assistive-technology.md) — related
+- [Immersive VR-based teaching significantly improved immediate cognitive learning outcomes for identifying computer hardware components in a single-group study of 12 students](vr-immersive-teaching-improved-hardware-cognition-immediate.md) — related
+- [Students playing the serious game (VR or desktop) report significantly higher satisfaction and learning beliefs than students receiving a webcam-based conventional lecture, with VR highest](vr-serious-game-higher-satisfaction-than-lecture.md) — related
+- [Interactive VR teaching yields higher course concentration and knowledge mastery than non-interactive VR and traditional video](interactive-vr-higher-concentration-knowledge-mastery.md) — related
+- [The developed IVR learning object outperformed a certified 2D desktop interactive learning object on all WBLT constructs (learning, design, engagement) with statistically significant differences](ivr-lo-outperforms-2d-lo-wblt.md) — related
+- [MAR n-back training did not produce significantly higher immersion than traditional 2D n-back training on the modified IEQ](mar-nback-no-immersion-advantage-over-2d.md) — related
+- [Industrial design students enjoyed VR-based 3D modelling significantly more than conventional 3D modelling software](vr-3d-modelling-higher-enjoyment.md) — related
+- [The single WBLT item favoring the 2D LO was ease of use, while the highest-rated IVR item was that the learning object made learning fun](ivr-engagement-vs-ease-of-use.md) — related
+- [Real-time online clinical practice improves images of the elderly with dementia (IED) in both VR and 2D groups, with no between-group difference](realtime-online-practice-improves-dementia-images.md) — related

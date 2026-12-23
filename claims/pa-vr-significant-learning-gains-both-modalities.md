@@ -52,3 +52,4 @@ Comparative experiment with 92 undergraduates randomly split into control (3D de
 - [Focus-group participants report that VR-based pedagogical agents positively impacted their learning through engagement and deep understanding](vr-pas-focus-groups-positive-learning-experience.md) — related
 - [Focus-group participants report generally positive acceptance of VR-based pedagogical agents across all four investigated UTAUT dimensions](vr-pas-focus-groups-positive-acceptance.md) — related
 - [Embodied pedagogical agents improve students' post-test performance in a 3D virtual world (GroupB 8.090 vs GroupA 6.750, p = 0.000)](embodied-agents-improve-virtual-world-post-test-performance.md) — related
+- [Both HMD VR and desktop VR significantly improve learning achievement about the Taipei tree frog](both-vr-interfaces-improve-achievement.md) — related

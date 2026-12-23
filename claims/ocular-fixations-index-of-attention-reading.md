@@ -47,3 +47,4 @@ A conference report of Dearborn's Dodge photographic recording of eye-movements 
 
 ## Related Claims
 - O'Brien's eye-movement records showed reading improvement came chiefly from fewer fixation pauses rather than shorter ones. — related
+- [Reading skill and language proficiency differences are reflected in children's eye movements](reading-skill-eye-movement-differences.md) — related

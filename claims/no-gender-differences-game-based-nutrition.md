@@ -51,7 +51,7 @@ Post-hoc ANCOVA on posttest scores of 17 males and 16 females (experimental grou
 - [Students expressed highly positive feedback toward the game-based learning approach across knowledge, attitude, habit, and viewpoint aspects](positive-student-feedback-game-based-nutrition.md) — related
 - Male students taught algebraic expressions with games achieved significantly higher adjusted scores than female students — related
 - The effect of games-based instruction on algebraic expressions achievement interacted significantly with gender, favoring male students — related
-- [Experiential learning activities improve children's knowledge, attitudes, and behaviors towards healthy eating](experiential-learning-improves-children-healthy-eating-outcomes.md) — related
+- [A review concludes that experiential learning is a useful strategy for children's healthy-eating knowledge, attitudes, and behaviors, though results across its trials are mixed](experiential-learning-improves-children-healthy-eating-outcomes.md) — related
 - [Educational games significantly improve self-help for eating food in 8-12-year-old educable mentally retarded girls](educational-games-improve-self-help-eating.md) — related
 - Gender was not a significant factor in students' attitudes toward entrepreneurial skills acquisition after gardening instruction — related
 - [Gender had no significant effect on learning outcomes under game-based instruction after adjusting for prior knowledge](gender-no-significant-effect-game-based-outcomes.md) — a broader claim this one bears on

@@ -47,6 +47,7 @@ The authors propose extending their findings on eye movement pattern and consist
 ## Related Strategies
 
 - [Use eye movement consistency during face processing as a cost-effective early biomarker for ASD and support visual-routine training for children with face-processing difficulties](eye-movement-consistency-asd-biomarker-strategy.md)
+- [Use eye-tracking as a screening method to sample students and target interventions in classrooms](et-classroom-screening-for-interventions.md)
 
 ## Examples
 -

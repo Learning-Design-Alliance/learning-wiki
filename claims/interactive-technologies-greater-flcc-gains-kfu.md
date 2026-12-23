@@ -55,3 +55,4 @@ Re-testing at the end of the school year compared the experimental group taught 
 - [Vocabulary instruction with the educational marble game produced significantly higher adjusted post-test scores than traditional instruction in a German second-foreign-language course](marble-game-higher-vocabulary-posttest-than-traditional.md) — related
 - [Culture-based activities improve EFL learners' communicative and linguistic competence](culture-based-activities-improve-communicative-linguistic-competence.md) — related
 - [Students in the online communication training reported a significantly larger pre/post gain in self-assessed communication skills than the face-to-face group](online-group-double-self-assessed-gain.md) — related
+- [A step-by-step chatbot-practice method outperformed traditional instruction on seven of ten foreign language speech skills](chatbot-practice-improves-seven-speech-skills.md) — related

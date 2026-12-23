@@ -58,3 +58,4 @@ Content analysis of two open-ended questions in the satisfaction survey. Facilit
 - [Learners are more likely to accept an online course they perceive as advantageous, technically easy, and compatible with their values](online-course-acceptance-advantage-ease-compatibility.md) — related
 - [Interviews indicated the e-Writing program improved writing skills, allowed study anytime and anywhere, and reinforced autonomous learning](ewriting-interview-autonomy-satisfaction-themes.md) — related
 - [Success features of Internet-based courses are not intrinsic to any course but a function of the course-context interaction](success-features-function-of-course-context-interaction.md) — related
+- [Online learning offers flexible scheduling, access to educational content, and communication with instructors and other students via the Internet](online-learning-advantages-flexibility-access-communication.md) — related

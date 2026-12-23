@@ -70,3 +70,4 @@ Cross-sectional behavioral analysis of 36 participants in three age groups (12�
 - [Older age is associated with poorer face recognition: lower d′, higher false alarm rate, and longer response time](aging-poorer-face-recognition-dprime-false-alarm.md) — reports the opposite
 - [Overall dynamic search performance declines with age, with accuracy decreasing and response times slowing](overall-dynamic-search-performance-declines-with-age.md) — reports the opposite
 - [Synonym fillers do not increase false alarm rates or confidence in false alarms in delayed recognition](synonym-fillers-do-not-increase-false-alarms.md) — related
+- [Age negatively predicts VR emotion recognition accuracy, while sex and education predict accuracy in none of the three tasks](age-predicts-vr-emotion-accuracy.md) — reports the opposite

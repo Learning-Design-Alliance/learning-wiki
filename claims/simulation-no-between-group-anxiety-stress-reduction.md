@@ -81,3 +81,8 @@ Within-group paired comparisons in the experimental group from T1 to T2 on STAI-
 - [Both breathing interventions lower self-reported stress and raise internal relaxation before simulated critical scenarios](breathing-lowers-stress-raises-relaxation.md) — related
 - [Brief didactic BTSF mental skills training did not change EM residents' subjective stress response (STAI-6) during a simulated resuscitation](stai6-change-no-difference-btsf-em-residents.md) — related
 - [The six-session VR training reduced perceived stress after training relative to untreated baselines](vr-biofeedback-game-reduces-perceived-stress.md) — related
+- [Three sessions of public-speaking practice, in VR or alone in a classroom, significantly reduce high-school students' self-assessed anxiety at post-training](vr-or-classroom-practice-reduces-speaking-anxiety.md) — related
+- [The proportion of patients above the state-anxiety cut-off rose during the waiting period in controls but fell in the VR group](anxious-threshold-proportions-shift.md) — related
+- [At follow-up, STAI state anxiety was significantly lower in the VR group than in the control group](vr-group-lower-state-anxiety-at-follow-up.md) — reports the opposite
+- [VR-based preoperative education lowers state anxiety in hemodialysis patients before invasive surgical procedures compared with routine training](vr-preoperative-education-lowers-state-anxiety-hemodialysis.md) — reports the opposite
+- [VR-based preoperative education lowers trait anxiety in hemodialysis patients before invasive surgical procedures compared with routine training](vr-preoperative-education-lowers-trait-anxiety-hemodialysis.md) — related

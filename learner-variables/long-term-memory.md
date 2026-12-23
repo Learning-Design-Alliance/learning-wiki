@@ -13,7 +13,7 @@ generated:
 # Long-Term Memory
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 362 claims (208 show a difference, 90 mixed, 64 no difference) · 239 studies (134 causal, 50 review, 20 quant-synthesis, 16 theoretical, 11 associational, 5 design, 3 qualitative), `q1`–`q4` · 69 of 239 report an effect size · 351 claims rest on one study
+> **Evidence** · 364 claims (209 show a difference, 90 mixed, 65 no difference) · 241 studies (136 causal, 50 review, 20 quant-synthesis, 16 theoretical, 11 associational, 5 design, 3 qualitative), `q1`–`q4` · 69 of 241 report an effect size · 353 claims rest on one study
 
 ## Description
 Long-term memory holds information, such as words, facts, events, concepts and procedures, so that it can be retrieved and used later, over spans from hours to decades, and in principle indefinitely. Skills and knowledge get there through repeated practice and use, and stay accessible while they continue to be used. It matters for learning because what is stored there is the base for everything that follows: the [prior knowledge](prior-knowledge.md) and vocabulary that support reading and writing, and the arithmetic facts and procedures that free a learner to work on new mathematics problems. It develops through childhood and adolescence as the brain systems supporting it mature, and older learners lean more on memory-based strategies, for example in mathematics. It is measured with standardised memory batteries that ask learners to recall stories, lists or figures after a delay. It is distinct from [working memory](working-memory.md), which holds information briefly while it is being used; rehearsal and use move material from one to the other.
@@ -412,6 +412,8 @@ Long-term memory holds information, such as words, facts, events, concepts and p
 - [Partial navigation control (low navigation and itinerary control) enhanced episodic memory in both young and older adults](../claims/partial-navigation-control-enhances-episodic-memory.md) [+M] — measured as an outcome of the instruction studied
 - [Place cells active during virtual navigation are reactivated during subsequent episodic recall of items tied to those locations](../claims/virtual-navigation-place-cell-reinstatement-retrieval.md) [+M] — measured as an outcome of the instruction studied
 - [VR has a significant effect on long-term retention compared with traditional 2-D videos](../claims/vr-significant-long-term-retention.md) [+M] — measured as an outcome of the instruction studied
+- [Desktop-based VR social platforms did not notably impact long-term knowledge retention in online synchronous learning](../claims/vr-social-platforms-no-longterm-retention-effect.md) [-M] — measured as an outcome of the instruction studied
+- [The article frames VR-based learning as an experiential cognitive tool aligned with the Information Processing Learning Theory and describes encoding, working-memory activation, and long-term retention](../claims/information-processing-theory-vr-alignment.md) [+W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Wechsler Memory Scale (WMS)** (Wechsler, 2010): its logical memory subtest asks for details of a story heard once, as a measure of declarative memory.

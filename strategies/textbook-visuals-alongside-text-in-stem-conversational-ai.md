@@ -44,6 +44,7 @@ The article recommends that conversational AI systems for visually rich STEM dom
 
 - [Add visual elements, improve audio quality, and explore multimodal generative lessons when designing AI-generated educational content](ai-podcast-multimodal-design-strategy.md)
 - [Tailor AI-generated supplementary material format to individual learner preferences](preference-matched-genai-supplements-strategy.md)
+- [Design e-magazine articles with succinct, relevant information at the outset and visual and textual elements in close proximity](e-magazine-frontload-and-proximity-strategy.md)
 
 ## Examples
 -

@@ -49,3 +49,4 @@ Omnibus repeated-measures ANOVA on grammar performance over four weeks, within-s
 - [Video tutorials produced large learning gains from pre-test to training test, with significant decline at later post-tests and no condition effect](video-tutorials-learning-gains-decline-no-condition-effect.md) — related
 - [In an eight-week PSAU pilot, the adaptive gamified group outperformed the control group on post-test scores](adaptive-gamified-posttest-gains-psau.md) — related
 - [Children with learning disabilities using an AI-based adaptive grammar tool achieved significantly higher post-test grammar accuracy than a paper-based control group, with a large effect size](ai-grammar-tool-posttest-accuracy-ld.md) — related
+- [Test performance developed more favorably over time in the IVR group (significant time × group interaction)](time-group-interaction-favors-ivr.md) — related

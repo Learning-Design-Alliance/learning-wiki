@@ -69,3 +69,4 @@ Paired-samples t test comparing the experimental group's (n=36) post-test and pe
 - [Learning gains from the transformed course persisted when taught four years later by a different instructor using the same materials](deliberate-practice-gains-sustain-second-instructor.md) — related
 - [Reading comprehension improved in both groups, with a between-group difference only at follow-up](comprehension-gains-limited-follow-up-only.md) — related
 - [Delayed posttests 10 weeks after the interventions showed participants maintained their listening and vocabulary ability](delayed-posttests-retention-10-weeks.md) — related
+- [Practical examination performance declines significantly from posttest to two-week follow-up while written performance is retained](practical-skill-declines-two-week-follow-up.md) — related

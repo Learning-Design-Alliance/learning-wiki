@@ -64,6 +64,8 @@ The paper's policy recommendations center on inclusive digital strategies: "A ke
 - [Institutional recommendations: continuous teacher training, robust technology infrastructure and digital literacy as a priority](continuous-teacher-digital-training-recommendations-unasam.md)
 - [Close the digital divide through multi-stakeholder partnerships for affordable technology, internet access, and digital literacy](multi-stakeholder-partnerships-digital-access.md)
 - [Three-priority policy agenda for equitable AI adoption in LMICs: foundational infrastructure investment, sustained teacher training, and clear governance frameworks](three-priority-lmic-ai-policy-agenda.md)
+- [Policy and practice strategies for ethical, equitable integration of AI chatbots in schools](ai-chatbot-school-integration-policy-strategies.md)
+- [Prioritize hybrid metaverse models that balance innovation with equity, supported by inclusive policies, faculty training, and robust ethical frameworks](hybrid-metaverse-models-equity-strategy.md)
 
 ## Examples
 -

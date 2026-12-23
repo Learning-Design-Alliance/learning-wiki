@@ -58,3 +58,6 @@ Thematic analysis of semi-structured interviews (30–45 min) with 25 Malaysian 
 - [AI assistance significantly affected EFL learners' writing motivation, self-efficacy, engagement, and collaborative writing tendency](chatgpt-affects-motivation-self-efficacy-engagement.md) — related
 - [Chinese EFL undergraduates perceived WeChat as user-friendly for collaborative writing and reported improved confidence, vocabulary and grammar](efl-student-perceptions-wechat-collaborative-writing.md) — related
 - [A cited EFL case study found learners were more satisfied with teacher-mediated than ChatGPT-assisted writing tasks, valuing ChatGPT mainly for ease of use and grammar corrections](efl-learners-prefer-teacher-over-chatgpt-writing-tasks.md) — related
+- [ChatBot-assisted instruction raised EFL students' writing self-efficacy, with scores increasing from 20.46 to 30.38](chatbot-instruction-raises-efl-writing-self-efficacy.md) — related
+- [Chatbot-assisted self-regulated vocabulary learning improves EFL learners' incidental vocabulary knowledge more than traditional instruction](chatbot-srl-improves-incidental-vocabulary.md) — related
+- [Chatbot interaction effects differ by learner proficiency, so lessons must be differentiated by level](chatbot-effects-differ-by-proficiency-level.md) — related

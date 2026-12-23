@@ -86,3 +86,6 @@ Reflexive thematic analysis (Braun & Clarke) of open-response reflections collec
 - [Interview themes also included challenges and limitations and the perceived value of gamification in language learning](interview-themes-challenges-and-gamification-value.md) — related
 - [Extensive reliance on self-paced AI tools was perceived to reduce peer interaction opportunities in ESL classrooms](self-paced-ai-reduces-peer-interaction-esl.md) — related
 - [Engineering students responded more strongly to structured AI feedback items while language students responded better on reflective items, though the article attributes this partly to measurement bias](faculty-differential-response-structured-reflective-items.md) — related
+- [Teachers issued significantly higher grades to students in AIvaluate-supported oral PBAs than in face-to-face assessments (p = 0.033)](aivaluate-higher-grades-pba.md) — related
+- [Teachers noted occasional technical issues and a lack of personal connection as limitations of AIvaluate compared with face-to-face assessment](aivaluate-teacher-noted-limitations.md) — possibly the same claim (merge candidate)
+- [Thematic analysis identified automated question prompts, real-time emotional insights, and remote operation as key strengths of AIvaluate](aivaluate-thematic-strengths.md) — related

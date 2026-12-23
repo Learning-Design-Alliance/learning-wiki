@@ -78,3 +78,6 @@ Sign-test analysis of 66 Phase 1 follow-up respondents found pre-to-follow-up qu
 - [Knowledge retention four weeks post-intervention was sustained and superior for the AI-enhanced instruction group](ai-enhanced-instruction-knowledge-retention.md) — related
 - [Knowledge was significantly retained three weeks after intervention, with no significant difference in retention between the three groups](vr-video-equal-knowledge-retention-ets.md) — related
 - [Objective anatomy knowledge scores declined slightly from pre- to post-intervention in both metacognitive awareness groups](cpssm-knowledge-slight-decline.md) — related
+- [Anatomy knowledge acquired in C-IVAL is retained over two months, with no significant drop from immediate to delayed post-test](c-ival-two-month-retention.md) — related
+- [Students who used the iLearnTech AI chatbot retained Basic Technology content better four weeks after the intervention](chatbot-improves-retention-jss.md) — related
+- [Gymnasium students retained and continued improving knowledge at one month while comprehensive school students' scores remained at pre-test levels](school-type-retention-difference-delayed-posttest.md) — related

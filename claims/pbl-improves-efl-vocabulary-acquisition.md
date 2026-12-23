@@ -55,3 +55,4 @@ Narrative synthesis of five studies (Studies 4, 5, 11, 19, 23) on vocabulary acq
 - [Reading with marginal glosses is the most beneficial task condition for incidental vocabulary acquisition gains](marginal-glosses-most-beneficial-task.md) — related
 - [Earlier meta-analyses, as reported second-hand, find that glosses improve L2 vocabulary learning and that text-and-picture glosses outperform single-mode glosses](glossing-medium-large-effects-l2-vocabulary.md) — related
 - [PBL is reported to improve specific EFL language skills, including vocabulary, speaking, persuasive writing, and reading comprehension](pbl-improves-efl-language-skills.md) — a broader claim this one bears on
+- [Vocabulary acquisition and speaking are the most common VR language targets; VR facilitates initial vocabulary learning but shows less evidence of long-term retention](vr-vocabulary-acquisition-most-common-target.md) — related

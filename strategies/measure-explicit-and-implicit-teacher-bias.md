@@ -51,6 +51,7 @@ In the discussion, the authors recommend that future studies combine explicit st
 - [Checking Your Blind Spot](checking_your_blind_spot.md)
 - [Avoid labeling student questions or problems as easy, trivial or obvious, and address observed bias or microaggression rather than staying silent](avoid-trivial-labels-address-bias-physics.md)
 - [Incorporate explicit anti-Indigenous bias questions into medical school admissions files or interviews, but exclude implicit association measures](explicit-bias-screening-in-admissions-not-implicit.md)
+- [Triangulate teacher gaze data with gaze replays, interviews and questionnaires](teacher-gaze-data-triangulation.md)
 
 ## Examples
 -

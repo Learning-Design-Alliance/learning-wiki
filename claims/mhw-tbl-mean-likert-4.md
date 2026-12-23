@@ -71,3 +71,6 @@ Descriptive statistical analysis of the pilot's 5-point Likert questionnaire (1 
 - [Participants rated the educational board game extremely positively on satisfaction, enjoyment, usefulness and willingness to recommend it.](board-game-high-satisfaction-ratings.md) — related
 - [First-year students evaluated the DETerminator learning experience positively, with interest in learning mathematics averaging 3.64 and enjoyment of mathematics 3.26 on a 5-point scale](determinant-gbl-student-attitudes-questionnaire.md) — related
 - [Students evaluated the TBL teaching model positively in a post-class feedback survey](tbl-positive-student-feedback.md) — related
+- [Experiments and questionnaires were the dominant evaluation methods for ILEs, with evaluations showing improved performance and engagement but usability issues](ile-review-evaluation-methods-outcomes.md) — a broader claim this one bears on
+- [Learners report high satisfaction with the VR system, highest for cognitive ease of use and user satisfaction](vr-relativity-system-high-satisfaction.md) — related
+- [Students rate an immersive VR chemistry class better than neutral on interest, understanding, preference, and remembering, with the highest ratings for remembering](vr-chemistry-class-high-perceived-learning-effects.md) — related

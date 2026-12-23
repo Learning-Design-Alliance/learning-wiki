@@ -63,3 +63,5 @@ Pre-/post-training self-assessment using a 10-point Likert scale among the enrol
 - [VR training on the SimNow platform significantly improved performance on all VR task metrics from pretest to posttest for the whole cohort and for each PGY class](simnow-vr-training-effectiveness.md) — related
 - [Laparoscopic suturing task performance rose significantly from pre-test to post-test after an intensive hands-on training course, in one uncontrolled pre-post study](suturing-scores-improve-after-training-course.md) — related
 - [Haptic technology with force feedback efficiently trained hand-eye coordination and spatial reasoning in junior dental students](haptic-technology-force-feedback-dental-training.md) — related
+- [Eye-tracking feedback accelerated practitioner feedback and improved student procedure efficiency](eye-tracking-speeds-feedback-loop.md) — related
+- [Eight days of immersive Beat Saber VR training significantly improves eye–hand coordination and its accuracy (TPED) in amateur e-athletes](vr-beat-saber-training-improves-ehc-tped-esports.md) — related

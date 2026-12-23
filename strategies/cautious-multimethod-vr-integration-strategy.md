@@ -58,6 +58,8 @@ Based on findings that NIVR matched conventional training on knowledge and drill
 - [Run larger randomized controlled trials and involve multiple stakeholders before setting LLM education policy](larger-rcts-multistakeholder-llm-adoption.md)
 - [Scale the combined OMP/FC model to other medical specialties and run multicenter trials to test broader applicability](omp-fc-scale-to-other-specialties.md)
 - [Conduct a large, well-designed, preferably multicenter RCT of virtual simulation for competent and safe clinical robotic-assisted surgery](multicenter-rct-robotic-simulator-efficacy.md)
+- [Integrate VR into chemistry instruction to promote higher-order thinking and learning outcomes](integrate-vr-chemistry-instruction-strategy.md)
+- [Prioritize simulator-sickness testing when extending VR training duration or intensity](prioritize-simulator-sickness-testing-extended-vr.md)
 
 ## Examples
 -

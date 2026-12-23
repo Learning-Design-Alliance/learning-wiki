@@ -48,6 +48,7 @@ Based on their log analyses, the authors recommend future system revisions that 
 - [Use dynamic user models to recognize non-optimal learning behaviors and redirect students toward more effective behaviors](dynamic-user-models-redirect-non-optimal-behaviors.md)
 - [Scaffold question formulation and active help-seeking in AI-supported tutoring systems](scaffold-question-formulation-ai-help-seeking.md)
 - [Recognize high-spendency behavior and prompt students toward less spending and more generative practice](prompt-high-spendency-students-toward-generative-practice.md)
+- [Issue a digitally nudged call to action to direct students toward an online learning activity](digital-nudge-call-to-action-strategy.md)
 
 ## Examples
 -

@@ -46,3 +46,4 @@ BESD analysis (Table 5) of posttest punctuation categories: period in sentence s
 
 ## Related Claims
 - [Both explicit correction and or-choice feedback improved beginner EFL learners' accurate use of English tense markers over a ten-session instructional period](both-feedback-types-improve-tense-markers.md) — related
+- [Gamified chatbot-driven sessions improved English language proficiency in reading and language use](smart-sender-chatbot-improved-english-proficiency.md) — a broader claim this one bears on

@@ -59,3 +59,6 @@ Structural equation model estimated on the same N = 1287 student survey sample, 
 - [Cognitive load was positively associated with pedagogical knowledge but negatively associated with teaching efficacy](cognitive-load-opposite-associations-knowledge-efficacy.md) — related
 - [Extraneous cognitive load in IVR negatively predicted learning outcomes: environmental load reduced SRL gains in both groups, and instructional load reduced knowledge in the NSRL group](extraneous-load-negatively-predicts-ivr-outcomes.md) — related
 - [Review reports a strong inverse correlation between flow experience and cognitive load impacting learning outcomes](flow-cognitive-load-inverse-correlation.md) — related
+- [Interest, motivation and self-regulation correlate with knowledge acquisition in IVR-integrated teaching](camil-factors-knowledge-acquisition.md) — related
+- [VR induces higher extraneous cognitive load than video, and extraneous load is negatively associated with self-efficacy](vr-higher-extraneous-cognitive-load-than-video.md) — related
+- [Flow negatively affects extraneous cognitive load in VR learning](flow-reduces-extraneous-cognitive-load.md) — related

@@ -13,7 +13,7 @@ generated:
 # Case-Based Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 36 claims (28 for, 4 mixed, 4 against) · 39 studies (21 causal, 6 review, 4 quant-synthesis, 3 design, 2 associational, 2 qualitative, 1 theoretical), `q1`–`q4` · 7 of 39 report an effect size · 30 claims rest on one study
+> **Evidence** · 36 claims (28 for, 4 mixed, 4 against) · 40 studies (22 causal, 6 review, 4 quant-synthesis, 3 design, 2 associational, 2 qualitative, 1 theoretical), `q1`–`q4` · 7 of 40 report an effect size · 30 claims rest on one study
 
 ## Description
 Case-based learning places learners in the role of analyst or decision-maker confronting a realistic scenario — a patient presentation, a business dilemma, a legal dispute — and asks them to apply theoretical concepts to interpret it and choose a course of action. The case functions as an authentic problem context in which abstract principles must be retrieved, adapted, and defended rather than merely recalled.

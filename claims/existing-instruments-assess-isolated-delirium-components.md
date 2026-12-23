@@ -53,3 +53,4 @@ Theoretical-phase finding on empirical referents: the article reports a lack of 
 - [Qualitative findings indicate SVVR immersion enhanced engagement, concentration, perceived realism, patient assessment, clinical decision-making, and interdisciplinary collaboration](qualitative-immersion-enhanced-engagement-realism.md) — related
 - [Both SVVR and noninteractive video groups improve attitudes toward delirium care with no significant between-group difference](attitudes-improve-both-groups-no-group-difference.md) — related
 - [Fieldwork with 20 ICU nurses yielded four conceptual categories comprising eight subcategories of CDCC](cdcc-fieldwork-four-categories-eight-subcategories.md) — related
+- [AIET assessment of engineering competency is fragmented, with meta-competency seriously lacking](fragmented-aiet-competency-assessment.md) — related

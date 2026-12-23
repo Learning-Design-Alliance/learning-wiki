@@ -49,3 +49,4 @@ Questionnaire administered at the end of the VR sessions to the 45-student pilot
 - [Participants rated NCPR-VR highly useful and were willing to recommend it (median 5 of 5 on both)](ncpr-vr-usefulness-recommend-medians.md) — related
 - [Undergraduate students' self-rated perceived level of competence rose from a median of 2 to 4 on a 5-point scale from pre-test to post-test in one uncontrolled pre-post study of VR pediatric emergency training, for both scenarios](vr-pem-training-increased-perceived-competence.md) — related
 - [Expert clinicians rate the VR-based airway training system positively on feasibility, perceived usefulness and ease of use](vr-airway-tam-positive-ratings.md) — related
+- [Experimental-group students report high agreement on the usefulness, ease of use, and intention to continue using VR-assisted teaching](high-agreement-vr-teaching-questionnaire.md) — related

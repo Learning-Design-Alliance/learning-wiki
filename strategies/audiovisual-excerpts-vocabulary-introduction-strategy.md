@@ -50,6 +50,7 @@ The authors recommend extending audiovisual materials beyond listening comprehen
 - [Listening and reading for specific information](listening_and_reading_for_specific_information.md)
 - [Apply authentic materials in teaching listening comprehension and have students practice with them independently](apply-authentic-materials-listening-strategy.md)
 - [Do not use multimodal independent study resources in a condensed course to introduce new material](independent-resources-reinforce-not-introduce-strategy.md)
+- [Use analysis and discussion of printed chatbot dialogue transcripts in small groups as the control instrument of out-of-class practice](transcript-analysis-as-chatbot-practice-control.md)
 
 ## Examples
 -

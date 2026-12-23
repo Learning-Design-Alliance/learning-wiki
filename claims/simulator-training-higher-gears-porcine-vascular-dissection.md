@@ -60,3 +60,4 @@ Prospective, controlled, non-randomized feasibility study of 12 novice robotic s
 - [Procedural VR training is more effective than both basic VR training and no training for robotic surgical skill transfer](procedural-vr-more-effective-than-basic-vr.md) — related
 - [VR simulator training improves tissue-exercise performance only in trainees with low baseline robotic skills, indicating a need for tailored curricula](vr-training-benefit-limited-to-low-baseline-trainees.md) — related
 - [In one RCT of skills transfer, the simulator-trained experimental group outperformed controls on overall GEARS score (p = 0.012) for urethrovesical anastomosis on an inanimate model](rct-skills-transfer-gears-anastomosis.md) — related
+- [VR-trained novices achieve a higher overall table tennis test battery score than untrained controls](vr-training-higher-overall-test-battery-score.md) — a narrower finding that bears on this claim

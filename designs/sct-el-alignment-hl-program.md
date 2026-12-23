@@ -39,7 +39,7 @@ The HL program was underpinned by Social Cognitive Theory combined with experien
 
 ### Claims
 
-- [Experiential learning activities improve children's knowledge, attitudes, and behaviors towards healthy eating](../claims/experiential-learning-improves-children-healthy-eating-outcomes.md) [+W]
+- [A review concludes that experiential learning is a useful strategy for children's healthy-eating knowledge, attitudes, and behaviors, though results across its trials are mixed](../claims/experiential-learning-improves-children-healthy-eating-outcomes.md) [+W]
 - [Successful interventions combined multiple experiential strategies, involved parents, used theory, and were shorter but more intense](../claims/successful-intervention-features-multiple-strategies-parents-intensity.md) [+W]
 - [Caregivers perceived only minimal changes in children's healthy eating and physical activity knowledge, attitudes and behaviour](../claims/hl-perceived-impact-minimal.md) [~W]
 - [Stakeholders perceived the museum-delivered Healthy Living program as feasible, with all 56 planned sessions implemented](../claims/hl-program-feasible-museum.md) [+W]

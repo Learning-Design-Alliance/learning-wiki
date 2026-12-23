@@ -53,3 +53,4 @@ Within-student process contrasts from platform telemetry and the voice provider'
 - [Turn-taking with an AI partner shows slower responses, reduced learner floor share, and greater within-turn fluency](ai-turn-taking-latency-floor-pause.md) — related
 - [In retrospective within-subject comparison, no core metric distinguished synthesized TTS narration from recorded instructor voice, and equivalence testing supported non-inferiority](tts-narration-equivalent-instructor-voice-retrospective.md) — related
 - [In one reviewed study, Anatomage virtual dissection increased medical student engagement by 34% over cadaver-based practice, constrained by equipment costs exceeding $72,000 per station](anatomage-vr-engagement-34-percent.md) — related
+- [Students ask significantly more history-taking questions in an open chatbot than in a constrained chat system, with a weak effect size](open-chatbot-more-questions-than-constrained.md) — related

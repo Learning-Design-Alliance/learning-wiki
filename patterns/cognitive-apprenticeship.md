@@ -38,7 +38,7 @@ grain_size: course, unit
 # Cognitive Apprenticeship
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 34 claims (16 for, 15 mixed, 3 against) · 32 studies (12 causal, 5 quant-synthesis, 4 review, 4 qualitative, 3 associational, 3 theoretical, 1 design), `q1`–`q4` · 4 of 32 report an effect size · 30 claims rest on one study
+> **Evidence** · 34 claims (16 for, 15 mixed, 3 against) · 33 studies (13 causal, 5 quant-synthesis, 4 review, 4 qualitative, 3 associational, 3 theoretical, 1 design), `q1`–`q4` · 4 of 33 report an effect size · 29 claims rest on one study
 
 ## Description and scope
 

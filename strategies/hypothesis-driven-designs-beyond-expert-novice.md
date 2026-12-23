@@ -48,6 +48,7 @@ The article recommends that research on professional vision shift from explorati
 - [Complement lesson study with a theoretical perspective on learning so teachers can plan individually with the theory](complement-lesson-study-with-theoretical-perspective.md)
 - [Examine the causal relationship between arts involvement and academic performance with experimental designs controlling for IQ and motivation](experimental-design-arts-transfer-causality.md)
 - [Teacher education should develop teachers' theoretical understanding and train theory-based reflection on practice](teacher-education-theory-based-reflection.md)
+- [Use wearable eye-trackers and gaze-based feedback to develop teachers' professional vision](gaze-feedback-teacher-professional-vision-strategy.md)
 
 ## Examples
 -

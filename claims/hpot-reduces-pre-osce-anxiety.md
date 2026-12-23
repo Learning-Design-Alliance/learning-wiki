@@ -57,3 +57,4 @@ Prospective single-centre randomized study in Nice medical school; 96 HPOT stude
 - [In one pre-post study, STAI-6 anxiety scores fell from pre-test to post-test in the medical sector but did not significantly change in the nursing sector; self-reported readiness to identify and manage neurological emergencies rose from pre-test to post-test in both sectors](sbme-anxiety-reduction-medical-not-nursing-sector.md) — related
 - [Encouragement messages do not reduce students’ test anxiety before exams](encouragement-no-test-anxiety-effect.md) — reports the opposite
 - [An anxiety coping program before an OSCE substantially reduced pre- to post-exam anxiety scores among first-year nursing students](anxiety-coping-program-reduced-osce-anxiety.md) — related
+- [A five-minute nature relaxation video reliably returns participants to baseline arousal after VR exposure](relaxation-video-restores-baseline-arousal.md) — related

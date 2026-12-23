@@ -53,3 +53,4 @@ The authors' overall conclusion across the study's nine t-test comparisons: only
 - [Font type, font size, and line spacing have no significant effect on EFL learners' reading comprehension](typography-no-effect-comprehension-efl.md) — related
 - [12-point text is read faster than 10-point text among Iranian intermediate EFL learners](12pt-read-faster-than-10pt-efl.md) — a narrower finding that bears on this claim
 - [Line spacing (set solid vs. double) has no significant effect on EFL learners' reading speed](line-spacing-no-effect-reading-speed-efl.md) — reports the opposite
+- [Text presentation has a significant effect on reading and comprehension for people with dyslexia](text-presentation-significant-effect-dyslexia.md) — related

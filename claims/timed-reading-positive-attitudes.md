@@ -53,3 +53,4 @@ Qualitative analysis of an open-ended questionnaire completed by all 20 experime
 - [A scripted-imagery and goal-setting intervention increased motivation, confidence, and positive attitudes toward English in 90% of the experimental group versus 50%, 75%, and 90% respectively in the control group](magid-2014-ideal-l2-self-intervention-motivation-gains.md) — related
 - [Teachers independently reported increased motivation, confidence, and positive attitudes in program participants](magid-2014-teacher-corroboration.md) — related
 - [Culture-based activities increase student willingness to participate](culture-activities-increase-participation.md) — related
+- [EFL learners report positive attitudes toward chatbot-assisted vocabulary learning, citing autonomy, motivation, and reduced boredom](efl-learner-attitudes-chatbot-vocabulary.md) — related

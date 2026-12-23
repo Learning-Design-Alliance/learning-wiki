@@ -35,7 +35,7 @@ sources:
 # Self-Regulated Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 210 claims (96 for, 103 mixed, 11 against) · 147 studies (60 causal, 27 review, 23 associational, 18 quant-synthesis, 13 theoretical, 5 design, 1 qualitative), `q1`–`q4` · 40 of 147 report an effect size · 197 claims rest on one study
+> **Evidence** · 212 claims (98 for, 103 mixed, 11 against) · 148 studies (61 causal, 27 review, 23 associational, 18 quant-synthesis, 13 theoretical, 5 design, 1 qualitative), `q1`–`q4` · 40 of 148 report an effect size · 199 claims rest on one study
 
 ## Conditional relationship
 
@@ -173,6 +173,8 @@ Claims read against the model above that do not bear on its relationship, steps 
 - [Self-efficacy, self-evaluation, and task strategies show the largest effect sizes among SRL strategies for Chinese students, while goal orientation and attribution show small ones](../claims/srl-key-strategies-self-efficacy-task-strategies-self-evaluation.md) [+M] — attached 2026-12-13 from Li J et al. (2018), which proposed "Prioritize improving self-efficacy, teaching task strategies, and guiding self-evaluation when fostering SRL in Chinese elementary and secondary classrooms".
 - [Most undergraduates improvise their study methods, schedule study by urgency rather than planning, and stop studying material once they feel they know it](../claims/undergraduate-study-habits-survey.md) [+W] — attached 2026-12-13 from Nate Kornell et al. (2007), which proposed "Teach students how to learn, since most improvise study methods and are misled by subjective indices of learning".
 - [Learners misapprehend the benefits of spacing: most perform better with spaced presentation but believe massed presentation helped more](../claims/spacing-benefits-misapprehended.md) [+W] — attached 2026-12-13 from Nate Kornell et al. (2007), which proposed "Teach students how to learn, since most improvise study methods and are misled by subjective indices of learning".
+- [Metacognitive support delivered via a pedagogical agent in a flipped classroom produces statistically significantly higher self-regulation skills than no such support](../claims/pedagogical-agent-metacognitive-support-raises-self-regulation.md) [+M] — attached 2026-12-22 from Karaoğlan Yılmaz et al. (2017), which proposed "Support self-regulation directly when learning depends on it, rather than assuming students already possess the skill"; tests this page's relationship.
+- [Self-regulation skills are important for students to successfully complete the online learning process of the flipped classroom model](../claims/self-regulation-needed-for-flipped-classroom-online-success.md) [+W] — attached 2026-12-22 from Karaoğlan Yılmaz et al. (2017), which proposed "Support self-regulation directly when learning depends on it, rather than assuming students already possess the skill".
 
 ## Objective and learner-valued goal
 

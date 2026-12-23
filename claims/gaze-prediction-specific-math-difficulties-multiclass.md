@@ -58,3 +58,4 @@ Machine learning classification study with 143 upper-secondary students using a 
 - [A random forest classified flagged versus non-flagged word problems with the best accuracy of five tested models (AUC = 0.75)](random-forest-best-auc-flagged-problems.md) — related
 - [Machine learning, including neural nets, can detect localized instances of good or poor collaboration during collaborative learning](neural-nets-detect-collaboration-quality.md) — related
 - [Machine learning classification of trainee skill level from automatically recorded robotic motion data achieved high accuracy](svm-classifies-skill-level.md) — related
+- [Teachers can predict with great accuracy whether students answered math problems correctly based solely on eye-tracking videos](teachers-predict-accuracy-from-et-videos.md) — related

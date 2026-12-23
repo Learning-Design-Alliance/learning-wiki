@@ -50,6 +50,7 @@ The AI tool incorporates gamified reinforcement: "The system includes reward-bas
 - [Award extra credit and small rewards to sustain engagement in an optional review game](extra-credit-incentives-optional-game.md)
 - [Promote chatbot-based learning tool usage with incentives and rewards plus regular progress feedback](incentives-and-regular-feedback-chatbot-adoption.md)
 - [Gamified team point system with public tracking and a final excellence award](gamified-team-points-excellence-award.md)
+- [Interest-sustaining tactics: interview-style chatbot conversation, gamified rewards, and a named chatbot persona](chatbot-interest-sustaining-tactics.md)
 
 ## Examples
 -

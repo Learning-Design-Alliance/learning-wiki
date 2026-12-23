@@ -70,3 +70,4 @@ Description of the dashboard output of the same prototype: interaction informati
 - [Learning analytics interventions for study success include alerts enabling teachers to give more individual attention, peer-to-peer communication facilitation, and recommendations for adaptive learning materials](la-interventions-alerts-peer-adaptive.md) — related
 - [It is unclear whether simulations designed for classroom use succeed in online, unsupervised courses](simulation-success-unsupervised-online-unclear.md) — related
 - [EJSS dashboard data can reveal students' specific misconceptions, e.g. confusing an angle with its complement in vector problems](ejss-dashboard-reveals-vector-angle-misconception.md) — related
+- [Educational test simulators and gamified tasks serve as the means of monitoring the results of higher education students in online learning](test-simulators-gamified-tasks-monitor-results.md) — related

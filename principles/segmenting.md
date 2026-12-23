@@ -50,7 +50,7 @@ sources:
 # Segmenting Principle
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 29 claims (15 for, 14 mixed) · 25 studies (8 review, 7 causal, 6 quant-synthesis, 1 associational, 1 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 6 of 25 report an effect size · 24 claims rest on one study
+> **Evidence** · 29 claims (15 for, 14 mixed) · 26 studies (8 causal, 8 review, 6 quant-synthesis, 1 associational, 1 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 6 of 26 report an effect size · 24 claims rest on one study
 
 ## Conditional relationship
 

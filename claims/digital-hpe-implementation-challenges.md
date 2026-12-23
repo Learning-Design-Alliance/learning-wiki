@@ -74,3 +74,4 @@ Cluster randomized trial of online diabetes education for rural general practiti
 - [Online self-study NCD courses largely improved learners' knowledge, including a 36% gain in an acute kidney injury course](online-self-study-ncd-knowledge-gains.md) — related
 - [Unreliable internet connectivity, power outages, and outdated hardware disrupted AI-assisted ESL instruction in under-resourced schools](infrastructure-barriers-ai-esl-pakistan.md) — related
 - [Hardware and software problems including small screens and system crashes hinder mLearning](hardware-software-problems-hinder-mlearning.md) — related
+- [Accessibility was the lowest-rated quality variable because heavy audio-visual content and low-speed internet limited quick access to the modules](lms-accessibility-lowest-rating-bandwidth.md) — a narrower finding that bears on this claim

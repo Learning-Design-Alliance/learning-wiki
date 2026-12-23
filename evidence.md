@@ -6,14 +6,14 @@ What the wiki's evidence adds up to. Every number counts **distinct studies**, k
 
 ## In short
 
-The wiki holds **23,607 distinct studies** behind 103,719 claims. What they add up to (the sections below have the detail):
+The wiki holds **23,882 distinct studies** behind 104,938 claims. What they add up to (the sections below have the detail):
 
 - **Few studies can show a cause.** 33% are experiments or systematic reviews (`q3` or `q4`); only 1% are pre-registered trials or well-powered meta-analyses (`q4`). 58% are quasi-experiments, observational studies or narrative reviews, and 9% are case studies, opinion or theory.
-- **Few print an effect size.** 6,123 of 23,607 studies (26%) report one for the finding the wiki cites; the rest report a significance test, a description, or nothing that says how large an effect was.
-- **Strong work is not only trials.** 2,638 studies are rated `r3`, done well for their kind; 1,745 of them are qualitative, design, theoretical or review work, which the design tier alone would rank low.
+- **Few print an effect size.** 6,228 of 23,882 studies (26%) report one for the finding the wiki cites; the rest report a significance test, a description, or nothing that says how large an effect was.
+- **Strong work is not only trials.** 2,647 studies are rated `r3`, done well for their kind; 1,751 of them are qualitative, design, theoretical or review work, which the design tier alone would rank low.
 - **Most findings stand alone.** 99% of claims rest on one study; a finding reported once, in one setting, has not been shown to hold elsewhere.
 - **Not all research reaches design.** 77% of studies, and 51% of claims, are cited by a principle, pattern, element, strategy or design; the rest are recorded but not connected to a design decision, either because none has been written or because the finding does not bear on one.
-- **Principles and patterns.** Of 306 pages written in the conditional format, 188 have research testing their central relationship, at least in part, and 118 carry a labelled default design because nothing in the wiki tests it. Their citations of claims are 3% strong, 35% moderate and 62% weak, and 55% supporting, 39% conditional and 5% against.
+- **Principles and patterns.** Of 306 pages written in the conditional format, 188 have research testing their central relationship, at least in part, and 118 carry a labelled default design because nothing in the wiki tests it. Their citations of claims are 2% strong, 35% moderate and 62% weak, and 55% supporting, 39% conditional and 5% against.
 
 These figures describe two things at once: what education research has produced, and what this wiki has collected so far. As inclusion is held to a higher standard the second will move; the first is why it has to.
 
@@ -21,23 +21,23 @@ These figures describe two things at once: what education research has produced,
 
 | | |
 |---|---|
-| Claims | 103,719 |
-| Evidence entries | 125,424 |
-| Distinct studies | 23,607 |
-| Claims resting on one study | 102,221 (99%) |
+| Claims | 104,938 |
+| Evidence entries | 126,819 |
+| Distinct studies | 23,882 |
+| Claims resting on one study | 103,416 (99%) |
 | Claims with no coded evidence | 0 |
-| Studies reporting an effect size | 6,123 of 23,607 (26%) |
+| Studies reporting an effect size | 6,228 of 23,882 (26%) |
 
 **Studies by kind and rigour** (rigour is judged against the standard of the study's own kind, so an `r3` interview study and an `r3` trial are each strong for what they are; `r?` means the text available could not show it):
 
 | kind | r3 | r2 | r1 | r? | all |
 |---|---|---|---|---|---|
-| causal | 227 | 4,693 | 3,202 | 498 | 8,620 |
-| quant-synthesis | 339 | 614 | 107 | 155 | 1,215 |
-| review | 496 | 1,396 | 201 | 170 | 2,263 |
-| associational | 327 | 2,917 | 1,587 | 329 | 5,160 |
-| qualitative | 617 | 729 | 123 | 128 | 1,597 |
-| design | 281 | 2,513 | 592 | 87 | 3,473 |
+| causal | 230 | 4,798 | 3,296 | 509 | 8,833 |
+| quant-synthesis | 339 | 615 | 108 | 156 | 1,218 |
+| review | 496 | 1,410 | 202 | 174 | 2,282 |
+| associational | 327 | 2,917 | 1,589 | 330 | 5,163 |
+| qualitative | 617 | 731 | 123 | 128 | 1,599 |
+| design | 287 | 2,538 | 594 | 89 | 3,508 |
 | theoretical | 351 | 719 | 111 | 97 | 1,278 |
 | not yet coded | | | | | 1 |
 
@@ -45,9 +45,9 @@ These figures describe two things at once: what education research has produced,
 
 | q1 case / opinion / theory | q2 quasi-experiment, observational, narrative review | q3 experiment or systematic review | q4 pre-registered RCT or well-powered meta-analysis |
 |---|---|---|---|
-| 2,201 (9%) | 13,729 (58%) | 7,386 (31%) | 291 (1%) |
+| 2,211 (9%) | 13,868 (58%) | 7,512 (31%) | 291 (1%) |
 
-**Studies per claim:** 0: 0, 1: 102,221, 2: 1,309, 3: 160, 4 or more: 29.
+**Studies per claim:** 0: 0, 1: 103,416, 2: 1,333, 3: 160, 4 or more: 29.
 
 Most claims rest on one study because of how the wiki grows: an extraction turns one article into claims, so every new claim starts with exactly one source, and gains a second only when a later article is merged into it. The single-study share measures how much merging remains, as much as it measures the literature.
 
@@ -92,7 +92,7 @@ The claims the rest of the wiki cites most, beside what they rest on. A claim ci
 | [Learners' task-specific self-efficacy beliefs predict whether they initiate, persist …](claims/self-efficacy-predicts-academic-persistence.md) | 332 pages | 2 | q2 | 0 of 2 |
 | [Self-regulated learning models treat self-monitoring as a core process through which …](claims/self-monitoring-improves-self-regulation.md) | 309 pages | 2 | q3 | 0 of 2 |
 | [Comparing cases side by side improves learning and transfer by a moderate average amount, …](claims/comparing-contrasting-cases-improves-learning.md) | 248 pages | 5 | q3–q4 | 3 of 5 |
-| [Instructional guidance that helps novices can become redundant or counterproductive as …](claims/expertise-reversal-effect.md) | 232 pages | 5 | q1–q3 | 0 of 5 |
+| [Instructional guidance that helps novices can become redundant or counterproductive as …](claims/expertise-reversal-effect.md) | 232 pages | 6 | q1–q3 | 0 of 6 |
 | [Belonging Interventions Improve Outcomes](claims/belonging-interventions-improve-outcomes.md) | 229 pages | 2 | q3 | 0 of 2 |
 | [Active Learning Improves Exam Performance](claims/active-learning-improves-exam-performance.md) | 219 pages | 4 | q2–q4 | 3 of 4 |
 | [Assessment for learning improves achievement](claims/assessment-for-learning-improves-achievement.md) | 212 pages | 3 | q2–q3 | 2 of 3 |
@@ -110,13 +110,13 @@ The claims the rest of the wiki cites most, beside what they rest on. A claim ci
 | [Adding relevant pictures or graphics to text improves learning from it, with a small …](claims/dual-coding-improves-learning.md) | 86 pages | 3 | q2–q4 | 1 of 3 |
 | [Building Empathy Improves Intergroup Attitudes](claims/building-empathy-improves-intergroup-attitudes.md) | 81 pages | 3 | q3–q4 | 0 of 3 |
 
-Of the 42 claims cited from 50 or more pages, **6 rest on one study or none**: [In one 37-student classroom experiment, learning scores differ across …](claims/media-combinations-affect-recall-and-retention.md), [Part-task practice reduces cognitive load for absolute novices during …](claims/part-task-practice-reduces-load-for-novices.md), [Relevancy of emphasized text directs attention and influences test …](claims/relevancy-of-emphasis-directs-attention.md), [A training-design argument, not tested by any study recorded here, …](claims/whole-task-performance-improves-transfer.md), [Example-first conditions outperformed problem-first conditions on an …](claims/worked-example-problem-sequences.md), [Worked examples reduce unnecessary search for novices.](claims/worked-examples-reduce-novice-search.md).
+Of the 42 claims cited from 50 or more pages, **5 rest on one study or none**: [In one 37-student classroom experiment, learning scores differ across …](claims/media-combinations-affect-recall-and-retention.md), [Part-task practice reduces cognitive load for absolute novices during …](claims/part-task-practice-reduces-load-for-novices.md), [Relevancy of emphasized text directs attention and influences test …](claims/relevancy-of-emphasis-directs-attention.md), [A training-design argument, not tested by any study recorded here, …](claims/whole-task-performance-improves-transfer.md), [Worked examples reduce unnecessary search for novices.](claims/worked-examples-reduce-novice-search.md).
 
 ## Contested claims
 
 Claims cited as support on some pages and as counter-evidence on others (`[+]` and `[-]` markers on the same claim). The disagreement is in how pages use the claim, which is often the point: a boundary condition cited against a strategy it limits. It is still where a reader should look twice.
 
-1140 claims are cited both ways.
+1160 claims are cited both ways.
 
 | Claim | For | Mixed | Against | Studies |
 |---|---|---|---|---|
@@ -127,7 +127,7 @@ Claims cited as support on some pages and as counter-evidence on others (`[+]` a
 | [Chunking reduces working memory load by grouping information into fewer, more meaningful …](claims/chunking-reduces-working-memory-load.md) | 488 | 66 | 17 | 3 |
 | [Learning Styles Matching Does Not Improve Learning](claims/learning-styles-matching-does-not-improve-learning.md) | 5 | 1 | 15 | 4 |
 | [Coherence Principle Irrelevant Material Hurts Learning](claims/coherence-principle-irrelevant-material-hurts-learning.md) | 23 | 7 | 11 | 4 |
-| [Instructional guidance that helps novices can become redundant or counterproductive as …](claims/expertise-reversal-effect.md) | 10 | 212 | 10 | 5 |
+| [Instructional guidance that helps novices can become redundant or counterproductive as …](claims/expertise-reversal-effect.md) | 10 | 212 | 10 | 6 |
 | [Learners' task-specific self-efficacy beliefs predict whether they initiate, persist …](claims/self-efficacy-predicts-academic-persistence.md) | 298 | 24 | 10 | 2 |
 | [Praise for intelligence, rather than for effort, after success undermines children's …](claims/feedback-praise-reduces-learning.md) | 5 | 7 | 8 | 3 |
 | [Example-based sequences outperform problem-only practice for novices, and fading support …](claims/worked-examples-with-practice-improve-transfer.md) | 44 | 1 | 8 | 2 |
@@ -139,7 +139,7 @@ Claims cited as support on some pages and as counter-evidence on others (`[+]` a
 | [English academic self-concept did not significantly moderate the association of social …](claims/boredom-path-not-moderated-by-self-concept.md) | 1 | 0 | 4 | 1 |
 | [Executive functions do not directly predict syntactic complexity or story content once …](claims/ef-no-direct-effect-syntactic-complexity-story-content.md) | 2 | 0 | 4 | 1 |
 | [Even with an explicit instruction to make an analogy with a solved tension problem, only …](claims/explicit-analogy-instruction-insufficient-friction.md) | 1 | 0 | 4 | 1 |
-| [A train-the-trainer, mono-professional simulation-based obstetric training program did …](claims/mono-professional-obstetric-simulation-no-combined-mortality-change.md) | 3 | 0 | 4 | 1 |
+| [Immersion principle: people do not necessarily learn better in 3D immersive virtual …](claims/immersion-principle-no-vr-benefit.md) | 2 | 5 | 4 | 1 |
 
 ## Evidence by kind of page
 
@@ -150,16 +150,18 @@ Each page that cites claims carries its own profile under its title. Summarised 
 | [principles](principles/index.md) | 175 | 175 | 37 | 0 |
 | [elements](elements/index.md) | 1,086 | 827 | 2 | 0 |
 | [patterns](patterns/index.md) | 131 | 131 | 25 | 0 |
-| [strategies](strategies/index.md) | 19,826 | 14,484 | 1 | 0 |
+| [strategies](strategies/index.md) | 20,019 | 14,651 | 1 | 0 |
 | [processes](processes/index.md) | 18 | 17 | 14 | 0 |
 | [methods](methods/index.md) | 37 | 22 | 1.5 | 0 |
 | [theories](theories/index.md) | 1,368 | 932 | 1 | 0 |
-| [learner-variables](learner-variables/index.md) | 75 | 75 | 125 | 0 |
-| [designs](designs/index.md) | 6,972 | 4,428 | 1 | 0 |
-| [products](products/index.md) | 6,852 | 4,479 | 1 | 0 |
-| [research-methods](research-methods/index.md) | 1,850 | 1,349 | 1 | 0 |
+| [learner-variables](learner-variables/index.md) | 75 | 75 | 126 | 0 |
+| [designs](designs/index.md) | 7,059 | 4,500 | 1 | 0 |
+| [products](products/index.md) | 6,917 | 4,530 | 1 | 0 |
+| [research-methods](research-methods/index.md) | 1,868 | 1,359 | 1 | 0 |
 
-## Toward pooled estimates
+## Published pooled estimates
 
-A standardised-mean-difference family can now form; pooling it is a separate analysis step that this page does not run.
+[Published Pooled Estimates](pooled-estimates.md) sets **959 pooled effects from 441 meta-analyses** side by side, by teaching approach, as each review prints them. 546 carry a confidence interval.
+
+The wiki does not pool effects itself. A pool needs studies chosen by a systematic search, and the wiki holds the ones it happens to have read; published reviews also overlap, so averaging them would count the same studies twice. The `i` codes are not a substitute either: they are bins, and averaging them would state a precision nobody measured.
 

@@ -51,3 +51,5 @@ ANCOVA compared 113 undergraduate medical students with prior-knowledge scores a
 - [VR-based basic life support training shows comparable three-month retention to traditional training despite lower immediate post-training scores](vr-bls-comparable-three-month-retention.md) — related
 - [VR module matched a textbook on anatomy knowledge at pre-, post- and retention testing while being rated more engaging and motivating (Stepan et al.)](stepan-vr-equal-knowledge-higher-motivation.md) — reports the opposite
 - [Stereoscopic 3D lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — reports the opposite
+- [VR-based teaching produces significantly better immediate test performance than the control condition](vr-immediate-test-performance-significant.md) — related
+- [VR-based simulation of sustainable manufacturing scenarios yields a larger post-test improvement (25%) than traditional instruction (10%) in undergraduate engineering education](vr-treatment-25-percent-posttest-improvement-vs-control.md) — related

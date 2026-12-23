@@ -121,3 +121,4 @@ Qualitative interview findings from the discussion of concerns; faculty worried 
 - [GAI use in higher education raises risks of student overreliance, diminished metacognitive engagement, and demotivation for independent study](gai-overreliance-reduces-metacognitive-engagement.md) — related
 - [Privacy concerns, algorithmic biases, and the digital divide challenge the integration of AI in education](privacy-concerns-algorithmic-biases-and-the-digital-divide-challenge-ai-in-education.md) — related
 - [The article identifies inconsistent, potentially inaccurate ChatGPT answers and overreliance as challenges that may hinder critical thinking and communication skills](chatgpt-inconsistent-answers-overreliance-challenges.md) — related
+- [Interviews indicate GenAI use followed a stage-related cognitive-load pattern (initially higher effort, then reduced) and raised concerns about thinking depth and ownership](interviews-genai-load-pattern-ownership.md) — related

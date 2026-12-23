@@ -88,3 +88,4 @@ Subjective satisfaction evaluation of the prototype using the SUS scoring approa
 - [Participants evaluated the pancreatic cancer awareness game favourably, with a mean System Usability Scale score of 59.16 out of 70 and predominantly high star ratings.](participants-rated-pancreatic-game-favourably.md) — related
 - [The evaluated Blackboard system achieved an overall usability score of 343 out of 500, which students considered usable](blackboard-overall-usability-score-343.md) — related
 - [VLEYE receives an average SUS score of about 85.67, corresponding to an adjective rating of about Excellent](vleye-sus-score-85-67-excellent.md) — related
+- [The IVR prototype achieved a high System Usability Scale score of 85.88, superior to over 96 percent of evaluated systems](ivr-prototype-sus-85-88.md) — related

@@ -57,3 +57,5 @@ Primary outcome domain D in the within-participants comparison of 20 students; W
 - [Scores rose after virtual lab simulations for blood typing, with reported motivation benefits and technical and language barriers](virtual-labs-improve-blood-typing-knowledge-motivation.md) — related
 - [VR-based acupuncture training was associated with higher theoretical knowledge posttest scores than conventional instruction](vr-acupuncture-higher-theoretical-knowledge.md) — related
 - [The VR group rated class evaluation, simulation design evaluation, and practice immersion significantly higher than the e-book control group](vr-group-higher-secondary-outcomes-dka-simulation.md) — related
+- [Knowledge test scores rose from pre-test to immediately after immersive LV VR electrical safety training in one group with no comparison group, with Cohen's d greater than 0.80 for all knowledge categories and total score](vr-lv-electrical-knowledge-gain.md) — related
+- [The VR sample group's scores were significantly higher at post-test than pre-test (mean 5.88 to 9.25), based on a within-group pre-test/post-test comparison](vr-sample-significant-prepost-gain.md) — related

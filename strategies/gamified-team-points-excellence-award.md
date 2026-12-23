@@ -44,6 +44,7 @@ The article reports a "low-tech and transparent" gamified incentive: student tea
 - [Use school credit, apprenticeship-hour recognition and material awards to incentivize student and teacher participation in a reading program](asimov-prize-incentives-pcto-credits-awards.md)
 - [Award extra credit and small rewards to sustain engagement in an optional review game](extra-credit-incentives-optional-game.md)
 - [Use reward-based incentives such as points and badges to sustain motivation in grammar practice](ai-reward-incentives-grammar-motivation.md)
+- [Interest-sustaining tactics: interview-style chatbot conversation, gamified rewards, and a named chatbot persona](chatbot-interest-sustaining-tactics.md)
 
 ## Examples
 -

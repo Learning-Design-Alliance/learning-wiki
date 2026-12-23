@@ -52,3 +52,4 @@ Interaction-log analysis of 272 prompts created by the 27 ChatGPT-condition part
 - [Shallow, copy-pasting engagement occurred but was not the dominant mode of GenAI Tutor use, and was lowest during exam preparation](shallow-engagement-not-dominant-mode.md) — reports the opposite
 - [Participants' main strategy for using ChatGPT on programming tasks is copying the assignment's textual description into the tool and then adapting the retrieved code](chatgpt-copy-paste-assignment-description-strategy.md) — related
 - [Pre-service teachers successfully guided ChatGPT-3.5 to improve most wrong initial answers in a pilot study](pilot-teachers-guide-chatgpt35-successfully.md) — related
+- [When the AI assistant generated an incorrect answer, 92% of affected students accepted it, and 61% copied and pasted the erroneous response directly into the answer field](students-accept-incorrect-ai-answers-92-percent.md) — related

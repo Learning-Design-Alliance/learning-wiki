@@ -48,3 +48,4 @@ Controlled between-subject study with 69 novices across 10 sessions. Overall tra
 - [AI code generator access reduces stress and increases eagerness to continue learning programming](codex-reduces-stress-increases-eagerness.md) — related
 - [Retention test one week later shows slight Codex-group advantage that does not reach statistical significance](codex-retention-not-significant.md) — related
 - [Codex and Baseline groups perform similarly on immediate post-test without AI access](codex-similar-immediate-posttest.md) — related
+- [Post-redesign task performance improved significantly, with completion rates rising and assignment-submission error rates falling](redesign-task-completion-error-improvements.md) — related

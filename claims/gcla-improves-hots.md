@@ -89,3 +89,4 @@ ANCOVA row from Table 10 for the critical thinking dimension in the same RCT, sh
 - [A 15-week PBL geometry course significantly improved creativity skills compared with traditional instruction](pbl-improves-creativity-geometric-construction.md) — related
 - [ChatGPT-supported structured exercises significantly enhanced undergraduate foundational cognitive skills (remembering, understanding, applying)](chatgpt-enhanced-foundational-bloom-skills.md) — related
 - [ChatGPT use showed negligible effects on undergraduate higher-order critical thinking (analyzing, evaluating, creating)](chatgpt-negligible-higher-order-effects.md) — reports the opposite
+- [The digital game-based AI chatbot fostered problem-solving tendency and computational thinking more than the traditional chatbot, but not creativity tendency](game-based-ai-chatbot-higher-order-thinking.md) — related

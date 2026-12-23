@@ -28,7 +28,7 @@ sources:
 # Process-based Writing
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 50 claims (28 for, 20 mixed, 2 against) · 64 studies (26 causal, 11 quant-synthesis, 8 review, 6 associational, 6 theoretical, 5 qualitative, 2 design), `q1`–`q4` · 15 of 64 report an effect size · 40 claims rest on one study
+> **Evidence** · 51 claims (29 for, 20 mixed, 2 against) · 66 studies (28 causal, 11 quant-synthesis, 8 review, 6 associational, 6 theoretical, 5 qualitative, 2 design), `q1`–`q4` · 15 of 66 report an effect size · 41 claims rest on one study
 
 ## Conditional relationship
 
@@ -142,6 +142,7 @@ Claims this page cited before it was rewritten, and claims found for it that bea
 - [Under the BW intervention the two student subgroups grew similarly (no significant difference), whereas under PW general education students outperformed special education/at-risk students](../claims/bw-closes-subgroup-gap-pw-does-not.md) [~W] — attached 2026-11-03 from Fontenot et al. (2015), which proposed "Embed research-validated teaching strategies into a standard writing-process curriculum rather than replacing it".
 - [Strategy-focused planning instruction improves first-graders' narrative structure, coherence, and holistic quality immediately after intervention](../claims/planning-strategy-instruction-first-grade-holistic-gains.md) [+M] — attached 2026-12-02 from María Arrimada et al. (2019), which proposed "Teach explicit planning strategies for content and structure from the start of writing instruction, before transcription automaticity"; tests this page's relationship.
 - [Holistic writing gains from first-grade planning-strategy instruction persist at 7-week follow-up](../claims/planning-instruction-gains-sustained-follow-up.md) [+M] — attached 2026-12-02 from María Arrimada et al. (2019), which proposed "Teach explicit planning strategies for content and structure from the start of writing instruction, before transcription automaticity"; tests this page's relationship.
+- [Writing Instagram captions through a process approach has a positive effect on vocational high school students' English writing skill in recount text](../claims/instagram-caption-process-approach-writing-effect.md) [+W] — attached 2026-12-22 from Mauliya Avivi et al. (2020), which proposed "Process-approach writing cycle embedded in social media posting"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

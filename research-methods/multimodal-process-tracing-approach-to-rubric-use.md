@@ -26,7 +26,8 @@ The article adopts a methodological framework combining eye-tracking with think-
 - [University students visually prioritize the highest performance level (PL4) when first reading a rubric](../claims/students-attend-most-to-highest-rubric-performance-level.md) [+M]
 
 ## Related Research Methods
--
+
+- [Integrated AI and webcam eye-tracking methodology for educational reading research](integrated-ai-and-webcam-eye-tracking-methodology-for-educational-reading-research.md)
 
 ## Key Sources
 - Panadero, E., Delgado, P., Zamorano, D., Pinedo, L., Fernández-Ortube, A., & Barrenetxea-Mínguez, L. (2025). Putting excellence first: How rubric performance level order and feedback type influence students' reading patterns and task performance. Learning and Instruction. https://doi.org/10.1016/j.learninstruc.2025.102168

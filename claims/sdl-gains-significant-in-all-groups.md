@@ -46,3 +46,4 @@ Wilcoxon Signed Ranks tests per group printed Z = -4.172 (p = .000) for the expe
 
 ## Related Claims
 - [Self-regulated learning scores increased significantly within the blended group and Control 1 but not significantly within Control 2](srl-within-group-gains-mixed-across-controls.md) — reports the opposite
+- [The experimental group scored significantly higher than the control group on the posttest of self-directed learning](chatbot-posttest-between-group-difference.md) — related

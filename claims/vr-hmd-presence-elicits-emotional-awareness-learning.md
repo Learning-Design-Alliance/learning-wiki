@@ -58,3 +58,9 @@ Focus-group and observational data from the theme 'Playful and emotionally affec
 - [Immediate and specific feedback in immersive VR significantly improved EFL learners' performance compared to no such feedback](immediate-specific-feedback-immersive-vr-improves-performance.md) — related
 - [Expert karate athletes preferred HMD over CAVE as a display for VR training](karate-athletes-prefer-hmd-over-cave.md) — related
 - [VR presence improved windsurfing pumping performance across force, heart rate and cadence](vr-presence-improved-windsurfing-pumping-performance.md) — related
+- [The 1st-person 360° view clarified working posture and tool handling, and the HMD helped half of participants focus on the demonstration](first-person-360-hmd-observation-concentration.md) — related
+- [VR-based poetry learning produces a significantly stronger sense of presence than conventional learning](vr-poetry-stronger-presence.md) — related
+- [360° videos create a stronger positive affect than conventional 2D videos among higher education students](360-video-stronger-positive-affect-than-2d.md) — related
+- [Sense of presence is higher in the immersive HMD presentation than in the semi-immersive monitor presentation for both healthy participants and patients](hmd-higher-presence-than-monitor.md) — related
+- [Students experience a higher sense of presence in immersive VR than in desktop VR when playing an educational conflict scenario (large effect)](immersive-vr-higher-sense-of-presence-than-desktop.md) — related
+- [Positive affect is higher in the immersive VR group than the desktop VR group both before and after the scenario (small-to-medium effects)](immersive-vr-higher-positive-affect-pre-post.md) — related

@@ -59,6 +59,7 @@ The article's discussion recommends that web-assisted activities and simulations
 - [Use digital learning material within a blended learning approach in social studies learning](blended-learning-approach-for-digital-social-studies.md)
 - [Combine a web-based theory seminar with a VR BLS training when hands-on training is not possible](web-seminar-plus-vr-bls-training-strategy.md)
 - [During disrupted clinical education, use digital simulations and online lectures for theory, combined with targeted self-learning and enhanced instructor feedback, to complement rather than replace hands-on clinical training](digital-learning-complement-hands-on-clinical-training.md)
+- [Use VR simulation alongside, not instead of, traditional video in teacher education](use-vr-alongside-video-teacher-education.md)
 
 ## Examples
 -

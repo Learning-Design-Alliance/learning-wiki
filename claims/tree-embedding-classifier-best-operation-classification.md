@@ -50,3 +50,4 @@ Numerical experiments on the CogTutor dataset (Table 2) training on the OK subse
 - [Training on synthetically generated steps, tree embedding-based methods significantly outperform GRU and CNN encoders when tested on real student data](synthetic-training-tree-embeddings-outperform-real-data.md) — related
 - [Tree embedding-based encoding with a classifier performs best at classifying feedback types for incorrect steps, reaching 78.71% accuracy across 24 feedback types](tree-embedding-best-feedback-type-classification.md) — related
 - [Tree embedding-based encoding outperforms GRU-based encoding when generalizing across question difficulty levels in equation solving](tree-embeddings-outperform-gru-across-difficulty-levels.md) — related
+- [The TextRCNN model with randomly initialized word embeddings achieved the highest classification accuracy of 78.77% among seven deep learning models tested](rcnn-highest-accuracy-78-77-kano-text-classification.md) — related

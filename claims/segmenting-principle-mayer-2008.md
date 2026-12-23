@@ -60,3 +60,4 @@ Controlled experiments breaking a continuous narrated animation into learner-pac
 - [Signaling and segmenting principles positively affected learning in roughly two-thirds or more of reviewed studies](signaling-segmenting-positive-effects.md) — a broader claim this one bears on
 - [Learner-paced part-part presentation yielded better transfer than whole-whole presentation in Experiment 2](exp2-part-part-transfer-advantage.md) — a narrower finding that bears on this claim
 - [Learner-paced part-before-whole presentation yielded better transfer than whole-before-part presentation in Experiment 1](exp1-part-whole-transfer-advantage.md) — a narrower finding that bears on this claim
+- [Continuous presentation produced significantly higher Objective Knowledge than segmented presentation, contradicting the segmenting principle](continuous-beats-segmented-objective-knowledge.md) — reports the opposite

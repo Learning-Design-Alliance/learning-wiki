@@ -63,3 +63,4 @@ Blinded construct validity comparison of recorded SP chicken anastomosis perform
 - [Experienced operators completed the phantom biometry task far faster than novices](experienced-operators-faster-task-completion-ultrasound.md) — related
 - [Novices reached expert-set proficiency levels for all six tasks within about two weeks of at-home training](proficiency-reached-two-weeks-home-training.md) — related
 - [Objective kinematic measures differentiated expert from novice performance across robotic surgical tasks](kinematic-parameters-differentiate-novice-expert.md) — a broader claim this one bears on
+- [Participants took significantly longer to complete the hand lay-up task in VR than in the physical lab](vr-longer-completion-time-composite-lab.md) — related

@@ -46,3 +46,4 @@ Pilot study with 27 participants rating nine new GCL items across eight tasks. T
 - [The improved naïve rating questionnaire is a useful, feasible, and reliable instrument for differentiated cognitive load measurement](naive-rating-v2-useful-reliable.md) — a broader claim this one bears on
 - [First-version naïve rating questionnaire reliable for ICL and ECL but invalid for GCL because learners failed to differentiate germane load levels](naive-rating-v1-gcl-invalid.md) — related
 - [Germane load measurement is problematic: GCL-outcome correlations and item understanding show weaknesses across instruments](germane-load-measurement-problems.md) — related
+- [Germane Cognitive Load was rated higher in 2D video conditions than in HMD VR conditions on both CL scales](gcl-higher-2d-video-than-vr.md) — related

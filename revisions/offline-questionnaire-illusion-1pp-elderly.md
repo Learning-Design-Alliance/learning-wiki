@@ -1,0 +1,9 @@
+---
+type: revisions
+page: ../claims/offline-questionnaire-illusion-1pp-elderly.md
+---
+
+# Revision history: [claims/offline-questionnaire-illusion-1pp-elderly](../claims/offline-questionnaire-illusion-1pp-elderly.md)
+
+### 2026-12-22 · ingest · process:wiki-ingest
+Ingested from oa-w3170599886 (Repeated Exposure to Illusory Sense of Body Ownership and Agency Over a Moving Virtual Body Improves Executive Functioning and Increases Prefrontal Cortex Activity in the Elderly) via eval_harness.py + ingest_extractions.py

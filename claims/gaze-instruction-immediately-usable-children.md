@@ -49,3 +49,4 @@ Observational user study in two LEGO toy stores with 72 children aged 6–12, ea
 - [VR behavioural measures (word gaze, assembly time, rotation) did not predict word learning outcomes](vr-behavioural-measures-null-prediction.md) — related
 - [Most EMME experiments that measured immediate learning scores reported at least one positive effect of gaze visualization on immediate learning](emme-positive-immediate-learning-effects.md) — a broader claim this one bears on
 - [No significant interactions occur between Intrinsic, Extraneous, and Germane Load manipulations in VR assembly training](no-interactions-among-three-cognitive-load-types.md) — related
+- [Hand gesture cues enabled faster assembly task completion than eye gaze cues in MR training](hand-gestures-faster-than-eye-gaze.md) — related

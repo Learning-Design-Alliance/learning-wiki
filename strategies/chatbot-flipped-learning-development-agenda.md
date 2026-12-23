@@ -48,6 +48,7 @@ The review proposes a development agenda to address its identified challenges: "
 
 - [Implement sustained educator development programs including needs assessment, coaching, communities of practice, and experiential learning](educator-ai-development-support-programs.md)
 - [Six engagement-based incentive mechanisms that build evaluative moments into chatbot interaction](six-engagement-mechanisms-trust-calibration.md)
+- [Develop AI-based independent-learning chatbots through the ADDIE research-and-development model](addie-rd-chatbot-development-strategy.md)
 
 ## Examples
 -

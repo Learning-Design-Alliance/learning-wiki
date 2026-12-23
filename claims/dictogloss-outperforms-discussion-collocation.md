@@ -50,3 +50,4 @@ One-way ANOVA on teacher-made collocation posttest scores of 65 female high-scho
 - Meaning-focused listening input significantly enhances productive vocabulary size of Iranian intermediate EFL learners compared with traditional instruction — related
 - [Proactive intensive FFI significantly improves the grammatical knowledge of both intermediate and advanced Iranian EFL learners](proactive-intensive-ffi-improves-grammar-intermediate-advanced.md) — related
 - [Task with highest involvement load produced lower collocation learning gains than lower-load tasks, contradicting the ILH](ilh-fails-verb-noun-collocations.md) — related
+- [Chatbot-assisted self-regulated learning improves EFL learners' receptive knowledge of collocations more than traditional instruction](chatbot-srl-improves-collocation-knowledge.md) — related

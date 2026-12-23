@@ -54,3 +54,4 @@ SEM path analysis of the 639 valid responses supports H2 (PU→BI) and H3 (PEOU�
 - [Students found the inquiry-based mobile learning environment interest-generating, citing integration, ease of use, learning outside the classroom, and collaboration, with no sign of a novelty effect wearing off](students-found-mobile-environment-interest-generating.md) — related
 - Children perceived the JCLS as highly useful and easy to use, with PU and PEOU means near the scale maximum — related
 - [Sophisticated mobile proficiency mediates the effect of perceived usability and usefulness on intention to accept m-learning](mobile-proficiency-mediates-usability-usefulness-on-acceptance.md) — related
+- [Usability aspects of gamification features generally significantly influence continuance usage intention in language learning apps](usability-aspects-influence-cui.md) — related

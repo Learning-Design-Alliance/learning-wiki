@@ -59,3 +59,4 @@ Wilcoxon signed-rank within-group tests in the pilot RCT of 35 interns. VR SA ro
 - [Error reduction after SA training is specific: clip misplacement improved while liver-bed preparation errors did not](sa-error-reduction-structure-specific.md) — related
 - [VR-based BLS–AED training produced knowledge and mannequin-evaluated practical skills similar to traditional training immediately after the course](bls-vr-similar-knowledge-mannequin-skills-post-course.md) — related
 - [VR implementation in university physical education reduced security incidents by 65% and increased independence in practice by more than 20%](vr-reduced-security-incidents-increased-independence.md) — related
+- [The VR sample group's scores were significantly higher at post-test than pre-test (mean 5.88 to 9.25), based on a within-group pre-test/post-test comparison](vr-sample-significant-prepost-gain.md) — related

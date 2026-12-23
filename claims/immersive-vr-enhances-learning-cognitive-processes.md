@@ -50,3 +50,4 @@ Narrative review assertion: the authors state they discuss why "cognitive proces
 - [Early adopters use immersive VR simulation primarily to teach cognitive skills, with psychomotor skill teaching limited by haptic technology](vr-simulation-teaches-cognitive-skills-limited-psychomotor.md) — a narrower finding that bears on this claim
 - [Integrating virtual reality and gamification increased students' learning outcomes, motivation, engagement, and self-efficacy](gamified-vr-increased-learning-outcomes-motivation-engagement-self-efficacy.md) — related
 - [Immersive technologies such as virtual reality should reinforce, not substitute, the original educational action](vr-reinforcement-not-substitute.md) — related
+- [The authors conclude VR technology holds significant potential for improving cognitive outcomes and motivation in STEM education](vr-potential-stem-cognitive-outcomes-motivation.md) — a broader claim this one bears on

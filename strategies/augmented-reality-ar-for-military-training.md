@@ -12,7 +12,7 @@ generated:
 # Augmented Reality (AR) for Military Training
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 9 studies (3 quant-synthesis, 3 review, 2 causal, 1 theoretical), `q1`–`q4` · 3 of 9 report an effect size
+> **Evidence** · 3 claims (2 for, 1 mixed) · 10 studies (3 causal, 3 quant-synthesis, 3 review, 1 theoretical), `q1`–`q4` · 3 of 10 report an effect size
 
 ## Description
 AR overlays virtual objects — enemy combatants, vehicles, hazards, equipment callouts — onto the physical world as seen through head-mounted displays, tablets, or projected systems. This lets trainees rehearse tactical, maintenance, and decision-making tasks in real terrain and on real equipment without the cost, travel, range time, and risk of fully live exercises. Unlike [Virtual Reality](../strategies/virtual-reality-simulations.md), AR preserves the physical cues of the actual environment, supporting [situated learning](../theories/situated-learning.md) [~M].
@@ -58,10 +58,12 @@ AR's training value comes from combining real-world context with controllable, r
 5. **Fade and transfer** — progressively remove overlays and cues, then confirm performance in live training [Application](../elements/application.md).
 
 ## Related Strategies
+
 - [Simulation-Based Training](../strategies/simulation-based-training.md) — AR is a variant that preserves real-world context
 - [Virtual Reality Training](virtual-reality-immersive-training.md) — fully synthetic alternative when real terrain is unavailable
 - [Scenario-Based Training](../strategies/scenario-based-training.md) — AR supplies the scenario content layer
 - [After-Action Review](../strategies/after-action-review.md) — the debrief method that converts AR exercise data into learning
+- [Use repeatable VR emergency scenarios as a safe precursor to live-fire training](vr-repeatable-emergency-training-precursor.md)
 
 ## Related Elements
 - [Practice](../elements/practice.md) — AR enables high-repetition, low-cost practice

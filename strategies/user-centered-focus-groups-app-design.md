@@ -50,6 +50,7 @@ The article recommends a user-centered approach in which focus group discussions
 - [Design E-learning for adoption by involving target users throughout development, catering to diverse learning preferences, and integrating the tool department-wide](strategy-design-for-adoption-e-learning.md)
 - [User-centered R&D with A/B tests and rapid prototyping to tailor interventions to a target population](user-centered-intervention-rd-process.md)
 - [Develop D/deaf patient simulation with Deaf community involvement from the start, and evaluate with rigorous longitudinal designs](deaf-community-involved-simulation-design-strategy.md)
+- [Use patient interviews to elicit preferences that shape VR training content](patient-interview-preference-elicitation.md)
 
 ## Examples
 -

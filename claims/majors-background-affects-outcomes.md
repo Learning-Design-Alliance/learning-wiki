@@ -75,3 +75,4 @@ Two-way ANOVA on self-efficacy: majors' background significant, "F(2,64)=4.63, p
 - [Student background variables significantly affect learning motivation and demographic variables significantly affect learning achievement](background-demographic-variables-affect-motivation-achievement.md) — related
 - [Students from General Science and Agricultural Science SHS backgrounds had higher odds of belonging to higher GPA categories than Home Economics students](shs-science-background-higher-gpa-nursing-ghana.md) — related
 - [No significant difference in gain scores between participants from different STEM-related educational backgrounds](no-background-difference-quantum-gain-scores.md) — reports the opposite
+- [Prior VR knowledge significantly affected VR-based systems thinking scores, with above-average VR knowledge students scoring higher than average-knowledge students](prior-vr-knowledge-raises-sts-score.md) — related

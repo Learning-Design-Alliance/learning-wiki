@@ -45,6 +45,8 @@ The article recommends fixing the speech recognition layer of virtual patient sy
 ## Related Strategies
 
 - [Integrate AI-generated feedback with voice-enabled, conversational VP platforms using natural speech interaction](voice-enabled-conversational-vp-ai-feedback.md)
+- [Use AI-NLP tools (wit.ai and voice SDK) to generate dynamic alternative examples and voiced feedback within VR](witai-dynamic-example-generation-strategy.md)
+- [Address language-specific speech recognition accuracy before deploying voice interfaces in VR-based training modules](optimize-ai-voice-recognition-language-accuracy-strategy.md)
 
 ## Examples
 -

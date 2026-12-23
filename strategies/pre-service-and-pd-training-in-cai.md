@@ -52,6 +52,7 @@ A training-recommendation strategy addressed to teacher-preparation programs and
 - [Eight recommendations for supporting teachers' technology integration, including personalized professional learning and formalized coaching](pr-eight-recommendations-technology-integration-support.md)
 - [Provide in-service training, workshops, seminars and conferences on ICT utilization for teachers](in-service-ict-training-for-teachers.md)
 - [Future research and program design: online collaboration activities, in-service ICT training needs follow-up, and investigating characteristics of best blends](future-research-online-collaboration-best-blends.md)
+- [Provide professional IVR technology training to pre- and in-service teachers before classroom IVR deployment](ivr-teacher-professional-training-strategy.md)
 
 ## Examples
 -

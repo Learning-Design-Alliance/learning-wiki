@@ -65,3 +65,4 @@ Interview findings: editing students finished early and had lighter loads, progr
 - [Students identified authentic cases, collaborative learning, feedback, worksheets, journal writing, and appropriate difficulty as beneficial, with time constraints and workload as challenges](focus-group-benefits-challenges-flipped-reasoning.md) — related
 - [Interdisciplinary communication between medical departments is perceived as essential, particularly in the ICU where multiple specialties cooperate](interdisciplinary-communication-icu-priority.md) — related
 - [Disciplinary egocentrism hinders student-centric approaches in undergraduate education](disciplinary-egocentrism-undergraduate-barrier.md) — related
+- [Navigators tended to take the lead in the cross-platform collaborative game, revealing information imbalance between roles](navigator-lead-information-imbalance.md) — related

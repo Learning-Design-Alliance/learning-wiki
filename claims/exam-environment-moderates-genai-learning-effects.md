@@ -54,3 +54,4 @@ Univariate mixed-effects meta-regression across 11 learning effect sizes testing
 - [Students received significantly higher homework scores during GenAI-evaluation periods, but this advantage did not transfer to downstream exams](genai-homework-advantage-no-transfer.md) — related
 - [GenAI coding assistance produces a statistically significant moderate positive effect on developer productivity (g = 0.33), with substantial heterogeneity across settings.](genai-coding-assistance-moderate-positive-productivity-effect.md) — related
 - [GenAI-assisted education produces significantly higher learning motivation than non-GenAI approaches (g = 0.81)](genai-learning-motivation-g081.md) — related
+- [Students' programming exam scores rose significantly from 48.33 to 74.47 between exams without and with the AI assistant, in one group measured before and after with no comparison group (d = 1.56)](ai-assistant-raises-programming-exam-scores-d-1-56.md) — related

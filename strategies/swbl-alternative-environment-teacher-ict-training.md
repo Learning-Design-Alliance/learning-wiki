@@ -50,6 +50,7 @@ The article recommends SWBL as an alternative to traditional teaching for pre-se
 - [Train L2 teachers in social media and digital literacy through pre- and in-service teacher education](l2-teacher-social-media-digital-literacy-training.md)
 - [Train language instructors in L2 digital literacy within pre- and in-service teacher education](instructor-l2-digital-literacy-training.md)
 - [Conduct more empirical studies on pre-service teachers' AI use to build AI awareness and skills for future classrooms](more-research-preservice-teacher-ai-use.md)
+- [Provide professional IVR technology training to pre- and in-service teachers before classroom IVR deployment](ivr-teacher-professional-training-strategy.md)
 
 ## Examples
 -

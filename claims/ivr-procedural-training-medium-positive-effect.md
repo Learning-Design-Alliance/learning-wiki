@@ -56,3 +56,5 @@ Meta-analysis of media-comparison studies (16 experimental results from 11 studi
 - [Less-immersive VR is more effective than fully immersive VR for knowledge outcomes (g = 0.87 vs −0.13)](less-immersive-vr-better-for-knowledge.md) — reports the opposite
 - [Immersive virtual reality environments had a positive, medium effect (d = 0.526) on students' academic achievement](immersive-vr-medium-positive-effect-academic-achievement.md) — related
 - [IVR is not necessarily the ideal medium for teaching factual knowledge; comparative findings are mixed](ivr-not-ideal-factual-knowledge.md) — related
+- [Meta-analysis finds a low to moderate, statistically non-significant mean effect (Hedge's g = 0.31) of high-immersion VR activities on post-compulsory students' learning performance](vr-high-immersion-post-compulsory-pooled-effect-g031.md) — related
+- [In a low-immersion didactic VR environment, no statistically significant changes in tone, excitement or well-being were found](low-immersion-vr-no-mental-state-changes.md) — related

@@ -51,6 +51,7 @@ Participants' answers to the desired-feedback question point to what future tuto
 
 - [Iterate real-time tutor feedback based on user questionnaires: add explanations, positive feedback, session summaries and pause warnings](cpr-tutor-questionnaire-driven-feature-improvements.md)
 - [Use gaze-based automated strategy identification for teacher dashboards and personalized feedback in online statistics learning](gaze-based-teacher-dashboards-feedback.md)
+- [Provide visual cues or guiding audio to support trainees during immersive emergency drill training](visual-cues-or-guiding-audio-for-drill-training.md)
 
 ## Examples
 -

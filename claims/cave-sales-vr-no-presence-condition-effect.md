@@ -50,3 +50,4 @@ RM-ANOVA on IPQ total value across four conditions in the 20-participant within-
 - [Prior VR experience had no statistically significant impact on survey scores except a sense of virtual presence (IPQ, p < 0.05)](prior-vr-experience-null-except-presence.md) — related
 - [Sense of presence in the 3D mode was moderate (involvement, realism, and spatial presence below 5 out of 7) with no differences between groups, attributed to a static virtual world](rineo-3d-presence-moderate-static-world.md) — related
 - [Distance education students using a 3D virtual world reported notably higher social presence than students using a traditional video conference environment](3d-virtual-world-higher-social-presence-videoconference.md) — related
+- [Subjective presence did not differ between HMD and triple-monitor conditions, and objective and subjective presence measures were uncorrelated](subjective-presence-no-display-difference-uncorrelated-measures.md) — related

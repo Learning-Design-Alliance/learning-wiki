@@ -67,3 +67,4 @@ Pearson correlation analysis of posttest scores in both groups found enthusiasm 
 - [Guided inquiry-based laboratory instruction (GIBLEI) produced significantly higher overall attitudes toward biology than traditional laboratory instruction among Ethiopian grade 10 students](giblei-overall-attitude-posttest-advantage.md) — related
 - [GIBLEI did not significantly change students' views of biology as a career](giblei-career-attitude-non-significant.md) — related
 - [GIBLEI promoted gender equity in biology attitudes while gender gaps persisted under traditional instruction](giblei-gender-equity-in-attitudes.md) — related
+- [Using virtual laboratories in university biology study is associated with stronger connections between students' research skills and their attitudes toward the learning environment](virtual-labs-stronger-research-skills-environment-attitude-link.md) — related

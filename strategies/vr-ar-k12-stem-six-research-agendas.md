@@ -43,6 +43,7 @@ The review derives future research agendas from its findings: developing VR/AR m
 ## Related Strategies
 
 - [Test multimedia learning principles in VR and AR environments and with non-STEM subjects and younger learners to close identified gaps](extend-principles-vr-ar-nonstem.md)
+- [Use the review's practical implications and future research agenda to guide VR-based instruction design and research](vr-art-appreciation-practical-implications-agenda.md)
 
 ## Examples
 -

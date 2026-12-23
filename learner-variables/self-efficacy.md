@@ -13,7 +13,7 @@ generated:
 # Self-Efficacy
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 431 claims (326 show a difference, 62 mixed, 43 no difference) · 339 studies (120 causal, 105 associational, 38 review, 29 qualitative, 23 design, 14 quant-synthesis, 9 theoretical), `q1`–`q4` · 70 of 339 report an effect size · 426 claims rest on one study
+> **Evidence** · 433 claims (328 show a difference, 62 mixed, 43 no difference) · 341 studies (122 causal, 105 associational, 38 review, 29 qualitative, 23 design, 14 quant-synthesis, 9 theoretical), `q1`–`q4` · 71 of 341 report an effect size · 428 claims rest on one study
 
 ## Description
 Self-efficacy is Bandura's term for task-specific confidence: how sure a learner is that they can do what a task requires. It is measured with self-report scales tied to a domain (mathematics self-efficacy, writing self-efficacy, computer self-efficacy). It predicts effort, persistence and achievement, it moderates some instructional effects, and it is itself an outcome that instruction can raise, chiefly through experiences of success, seeing similar others succeed, and specific feedback. It is narrower than [motivation](motivation.md) and distinct from general self-esteem.
@@ -480,6 +480,8 @@ Self-efficacy is Bandura's term for task-specific confidence: how sure a learner
 - [Academic self-efficacy correlated positively with academic performance among undergraduate science students](../claims/gase-self-efficacy-spearman-academic-performance.md) [+M] — learners who differ on it differ in outcomes
 - [The level of self-identification with a first-person-perspective vicarious experience affects self-efficacy after the experience: in a public-speaking VR experiment, self-efficacy decreased significantly in the high-level condition while showing no significant change in the low-level condition](../claims/self-identification-level-affects-self-efficacy-after-vicarious-experience.md) [~M] — measured as an outcome of the instruction studied
 - [In the explorative analysis, SUD and heart rate correlated negatively with self-efficacy, while speech length and self-esteem showed no significant correlation with self-efficacy](../claims/sud-hr-negative-correlation-self-efficacy-explorative.md) [~W] — learners who differ on it differ in outcomes
+- [Interest, motivation, general self-efficacy, embodiment and self-regulation correlate with transfer-related self-efficacy in IVR teaching](../claims/camil-factors-transfer-self-efficacy.md) [+M] — learners who differ on it differ in outcomes
+- [The study concludes AI chatbots are an effective and innovative learning tool that improves academic outcomes and builds students' confidence in understanding learning materials](../claims/ai-chatbots-effective-tool-confidence.md) [+W] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 

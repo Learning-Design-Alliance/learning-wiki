@@ -57,3 +57,4 @@ Randomized 2-period crossover study (cohort 1, AO Trauma Basic Principles course
 - [HMD VR groups completed tibial intramedullary nail tasks more often and with fewer errors than technique-guide-only controls among novice medical students (review reports, citing Orland et al. and Blumstein et al.)](hmd-vr-tibial-nail-novice-completion-orland-blumstein.md) — related
 - [VR sessions are about 21 minutes shorter and US $103.68 less expensive per single-learner session than HFS, with savings amplifying at scale](vr-acls-time-cost-savings.md) — related
 - [VR-trained novices completed the simulated tibial IMN procedure faster than standard-guide trainees in phase I](vr-faster-procedure-completion-phase1.md) — related
+- [A single VRPST session with three practice runs produced the performance benefit, without multiple sessions over time](vrpst-single-session-three-runs-effective.md) — related

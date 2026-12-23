@@ -54,6 +54,9 @@ The authors recommend integrating CV-DL-extracted AOI-dependent and motion metri
 - [Design adaptive online learning interventions that model and visualize peer attention to optimize student attentiveness](peer-attention-visualization-intervention-strategy.md)
 - [Use gaze-based network metrics for real-time self-assessment feedback and personalized learning interventions in visual tasks](gaze-network-metrics-self-assessment-feedback-strategy.md)
 - [Teach novices where to look in clinical circumstances and use Eye Movement Modelling Examples rather than instructing faster looking](teach-where-to-look-emme.md)
+- [Use eye-tracking gaze data to deliver targeted, on-the-spot feedback in clinical skills training](gaze-based-targeted-feedback-strategy.md)
+- [Use real-time eye-tracking in adaptive learning systems to personalize feedback and pacing](real-time-eye-tracking-adaptive-learning-strategy.md)
+- [Use k-mer gaze patterns to assess a trainee's current stage of expertise during skill training](gaze-pattern-expertise-stage-assessment.md)
 
 ## Examples
 -

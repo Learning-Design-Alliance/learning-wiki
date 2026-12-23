@@ -59,3 +59,4 @@ Follow-up assessment of the same quasi-experimental cohort: 36 of 43 students (8
 - [Students who completed at least half the Web-based modules showed greater immediate gains in mental health knowledge and positive automatic thoughts than low completers, with no sustained difference at 6 months](doremifa-high-completion-immediate-gains.md) — related
 - [STI knowledge scores rose by 3.846 points from pre-test to post-test 2 at the 15-day follow-up in one group with no comparison group (p < 0.001)](previna-sti-knowledge-gain-retained-15-days.md) — related
 - [Effects of computer-tailored interventions peak at 4-12 months post baseline and decline significantly after intervention completion](tailored-effects-peak-4-12-months-then-decline.md) — related
+- [Memorization improved from pretest to posttest but declined significantly by the 7-day retention test](poem-recall-gain-then-decline.md) — related

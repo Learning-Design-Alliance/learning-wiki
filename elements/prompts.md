@@ -13,7 +13,7 @@ generated:
 # Prompts
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 49 claims (16 for, 28 mixed, 5 against) · 51 studies (27 causal, 9 review, 6 quant-synthesis, 4 theoretical, 2 associational, 2 qualitative, 1 design), `q1`–`q4` · 11 of 51 report an effect size · 41 claims rest on one study
+> **Evidence** · 49 claims (16 for, 28 mixed, 5 against) · 53 studies (29 causal, 9 review, 6 quant-synthesis, 4 theoretical, 2 associational, 2 qualitative, 1 design), `q1`–`q4` · 11 of 53 report an effect size · 40 claims rest on one study
 
 ## Description
 A prompt is a cue, question, or instruction embedded in a learning task that directs learner attention, elicits a response, or scaffolds a cognitive process at the moment it is needed. Prompts range from simple procedural reminders ("check your units") to elaborative questions ("why does this solution work?") to metacognitive self-questioning stems ("what strategy am I using, and is it working?").

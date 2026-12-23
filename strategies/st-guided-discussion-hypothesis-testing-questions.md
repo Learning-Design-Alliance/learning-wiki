@@ -44,6 +44,7 @@ The course runs as three six-hour classes a week apart in which students develop
 
 - [Implementation recipe for a graduate PBL course: administration support, facilitator buy-in, group continuity, curricular coordination, and recognized effort](pbl-graduate-course-implementation-strategy.md)
 - [Instructor recommendations for running a module-development course project](module-development-course-recommendations.md)
+- [Student-run group experiments: prepare design variants, state hypotheses, and verify them by eye-tracking tests on fellow students](student-designed-eye-tracking-experiments-strategy.md)
 
 ## Examples
 -

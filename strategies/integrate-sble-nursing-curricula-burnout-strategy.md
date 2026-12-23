@@ -65,6 +65,7 @@ The authors recommend integrating simulation-based learning experiences into nur
 - [Phase-specific and culture-level recommendations to strengthen resilience teaching](phase-specific-resilience-recommendations.md)
 - [Integrate emotional development programs that incorporate emerging technology into university curricula](integrate-emerging-technology-ei-programs-university-curricula.md)
 - [Embed resilience-building strategies, mentorship, and early psychological support into clinical training programs, with routine monitoring of burnout and fear of failure](embed-resilience-mentorship-monitoring-nursing-clinical-training.md)
+- [Integrate VR empathy experiences designed around clinician-perspective-taking into nursing curricula, starting with affordable solutions and pilot programs](vr-clinician-perspective-empathy-curriculum-strategy.md)
 
 ## Examples
 -

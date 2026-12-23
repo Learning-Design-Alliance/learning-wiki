@@ -73,3 +73,4 @@ Thematic grouping of 28 free-text responses to the question comparing the VI wit
 - [Teachers identified cost, bulky headsets, Wi-Fi connectivity, and technical issues as key challenges to integrating VR into ML2 teaching](vr-challenges-cost-headsets-wifi.md) — related
 - [Students reported mostly positive experiences with video-based assignments, but technical issues posed a barrier to embracing this approach](vba-positive-experience-technical-barriers.md) — related
 - [Seven of 67 videoconference MCF participants reported technical difficulties in free-text survey responses](videoconference-mcf-technical-difficulties-reported.md) — related
+- [First-time low-cost VR users report predominantly positive initial impressions alongside technical challenges and physiological problems](first-time-low-cost-vr-mixed-initial-impressions.md) — related

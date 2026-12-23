@@ -14,7 +14,7 @@ grain_size: course
 # AI Tutoring
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 460 claims (208 for, 195 mixed, 57 against) · 317 studies (132 causal, 60 review, 42 design, 28 theoretical, 22 quant-synthesis, 17 associational, 16 qualitative), `q1`–`q4` · 69 of 317 report an effect size · 443 claims rest on one study
+> **Evidence** · 465 claims (213 for, 195 mixed, 57 against) · 321 studies (135 causal, 60 review, 43 design, 28 theoretical, 22 quant-synthesis, 17 associational, 16 qualitative), `q1`–`q4` · 70 of 321 report an effect size · 448 claims rest on one study
 
 ## Description and scope
 
@@ -340,6 +340,11 @@ Claims linked to this pattern that the model above does not use. All were read a
 - [Practical creative problem-solving performance was significantly enhanced through interaction with the GAI chatbot](../claims/gai-chatbot-interaction-enhanced-cps-practical-performance.md) [+W] — attached 2026-12-11 from Yu Song et al. (2025), which proposed "Use GAI chatbots prudently, with structured themed interactions and training, to facilitate university students' learning achievement in CPS"; tests this page's relationship.
 - [ChatGPT-integrated reading instruction was associated with larger reading comprehension gains than traditional instruction in B1 EFL classes](../claims/chatgpt-integrated-reading-larger-comprehension-gains.md) [+W] — attached 2026-12-12 from Ironsi CS et al. (2026), which proposed "Three-phase ChatGPT-integrated reading cycle with restricted, purpose-specific AI use"; tests this page's relationship.
 - [ChatGPT-assisted students score higher than controls on the orthopedics examination after a 2-week intervention](../claims/chatgpt-group-higher-orthopedics-test-score.md) [+W] — attached 2026-12-13 from de Azevedo Cardoso Taiane et al. (2024), which proposed "Use ChatGPT as an auxiliary learning aid for basic medical knowledge teaching, not for clinical diagnosis and treatment"; tests this page's relationship.
+- [Senior high school students using the AIIL physics chatbot achieved a higher normalized gain (0.87, high category) than control students (0.60, medium category) on global warming learning outcomes](../claims/aiil-chatbot-higher-normalized-gain-global-warming.md) [+W] — attached 2026-12-22 from Kusuma et al. (2024), which proposed "Use AI chatbot-based independent learning to raise physics learning outcomes, because the developed chatbot showed high effectiveness"; tests this page's relationship.
+- [The AIIL chatbot produced a Cohen's d effect size of 0.93 (high category) for increasing learning outcomes](../claims/aiil-chatbot-cohens-d-093-learning-outcome.md) [+W] — attached 2026-12-22 from Kusuma et al. (2024), which proposed "Use AI chatbot-based independent learning to raise physics learning outcomes, because the developed chatbot showed high effectiveness"; tests this page's relationship.
+- [Expert validation converged from low initial agreement to full agreement on the design principles](../claims/expert-validation-raised-cvi-ira-to-1-00.md) [+W] — attached 2026-12-23 from Jihee Han et al. (2024), which proposed "Ten-principle design framework for elementary English speaking lessons using AI chatbots".
+- [Three elementary teachers rated the design principles maximally usable for lesson planning](../claims/usability-evaluation-teachers-rated-principles-helpful.md) [+W] — attached 2026-12-23 from Jihee Han et al. (2024), which proposed "Ten-principle design framework for elementary English speaking lessons using AI chatbots".
+- [A step-by-step chatbot-practice method outperformed traditional instruction on seven of ten foreign language speech skills](../claims/chatbot-practice-improves-seven-speech-skills.md) [+W] — attached 2026-12-23 from Sysoyev et al. (2023), which proposed "Seven-stage method integrating chatbot practice with in-class analysis of dialogue transcripts"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

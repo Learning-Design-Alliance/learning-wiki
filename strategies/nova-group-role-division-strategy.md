@@ -48,6 +48,7 @@ To make ChatGPT-based simulation work productive, the article recommends dividin
 - [Combine CTF performance data with team discussion for role assignment in team projects](combine-ctf-data-with-team-discussion-strategy.md)
 - [Assign a data analyst to review school data before team meetings and define problems with precision before selecting solutions](data-analyst-precise-problem-definition-strategy.md)
 - [Keep chatbot prompts short, concise, and structured, and specify the simulated star's spectral type to improve response accuracy](nova-short-prompt-strategy.md)
+- [Assign students into groups of four with distinct roles during XR labs to reduce inactive waiting time](xr-lab-group-roles-reduce-inactive-time.md)
 
 ## Examples
 -

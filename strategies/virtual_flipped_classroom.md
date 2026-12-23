@@ -101,6 +101,7 @@ The flipped model's advantage comes from spending scarce synchronous time on act
 - [Begin web-based distance education with asynchronous delivery (prerecorded lectures, presentations, or SMS text messages) before attempting synchronous forms](asynchronous-first-distance-education-rollout.md)
 - [Combine asynchronous individual sessions with synchronous facilitated group sessions, with human support available on demand, in online competency programs](combine-async-sync-human-support-online-programs.md)
 - [Adopt online blended flipped case-study teaching when distance delivery is required](online-flipped-case-study-blended-recommendation-pandemic.md)
+- [Replace traditional course logistics with synchronous and collaborative activities on a virtual world island](second-life-island-activity-redesign-strategy.md)
 
 ## Examples
 - **Michigan State University's fully online flipped calculus courses** — students watch short videos and complete online checks before live problem-solving sessions; published studies report improved pass rates over lecture-based online sections.

@@ -49,3 +49,4 @@ Two-way ANOVA (Table 5) in a Solomon-design study of 150 female EFL learners ran
 - [Authentic video materials significantly improve vocabulary learning of Iranian EFL learners compared with no video treatment](authentic-video-improves-efl-vocabulary.md) — related
 - [Instructional video materials significantly improve vocabulary learning of Iranian EFL learners compared with no video treatment](instructional-video-improves-efl-vocabulary.md) — related
 - [Song-based instruction improved spoken-form recognition, form-meaning connection, and collocation recognition relative to traditional instruction](songs-improve-sfr-fmc-cr.md) — related
+- [Chatbot-assisted self-regulated vocabulary learning improves EFL learners' incidental vocabulary knowledge more than traditional instruction](chatbot-srl-improves-incidental-vocabulary.md) — related

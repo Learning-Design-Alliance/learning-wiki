@@ -25,7 +25,8 @@ A Krieglstein et al. self-report questionnaire that measures learners' perceived
 ### Claims
 
 ## Related Products and Programmes
--
+
+- [Custom 10-item cognitive load questionnaire for database course activities](custom-10-item-cognitive-load-questionnaire-for-database-course-activities.md)
 
 ## Key Sources
 - Krieglstein, F., Beege, M., Rey, G. D., Sanchez-Stockhammer, C., & Schneider, S. (2023). Development and Validation of a Theory-Based Questionnaire to Measure Different Types of Cognitive Load. Educational Psychology Review. https://doi.org/10.1007/s10648-023-09738-0

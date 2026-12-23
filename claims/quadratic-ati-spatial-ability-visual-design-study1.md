@@ -64,3 +64,4 @@ Multi-level model analysis of the experiment with N = 77 university students per
 - The multimedia advantage was concentrated on tasks demanding visual and spatial comprehension, while scores on definitional tasks were similar between groups — related
 - [Stress affects performance in an inverted-U fashion, so increased stress does not necessarily impair performance](stress-performance-inverted-u.md) — related
 - [Where measured, spatial ability favors learning from both dynamic and static formats, and no study found spatial ability helping only dynamic visualizations](spatial-ability-favors-both-visualization-formats.md) — related
+- [Task complexity exhibits a nonlinear relationship with flow state: high-complexity tasks yield the highest flow scores while medium-complexity tasks show bottleneck effects](task-complexity-nonlinear-flow-relationship.md) — a narrower finding that bears on this claim

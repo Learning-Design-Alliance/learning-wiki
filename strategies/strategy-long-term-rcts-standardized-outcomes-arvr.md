@@ -67,6 +67,7 @@ The review recommends a research agenda for strengthening the evidence base on A
 - [Future mLearning research agenda: validated measures, powered trials, theoretical grounding, LMIC and allied-health coverage, cost and retention data](mlearning-future-research-agenda.md)
 - [Future DGBL research agenda: RCTs, learning-dynamics comparisons, broader outcome areas, and traditional-teaching comparisons](dgbl-future-research-agenda-strategy.md)
 - [Prioritize adequately powered studies of clinical transfer, standardized validation frameworks, and curricular integration for VR orthopedic training](future-vr-orthopedic-research-priorities-strategy.md)
+- [Use the review's practical implications and future research agenda to guide VR-based instruction design and research](vr-art-appreciation-practical-implications-agenda.md)
 
 ## Examples
 -

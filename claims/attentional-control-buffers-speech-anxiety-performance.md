@@ -75,3 +75,4 @@ Regression analysis in the Results section predicting seconds of speech from mea
 - [Speakers rate their own speeches more harshly than independent judges do](self-assessments-harsher-than-judges.md) — related
 - [Number of rubric sessions interacts negatively with mean age: intervention length matters less for older students](sessions-mean-age-interaction-rubrics.md) — related
 - [The SpeakApp-Kids! condition showed a larger decrease in general public speaking anxiety from the first practice session until one week after the actual presentation compared to control.](vr-condition-larger-decrease-general-public-speaking-anxiety.md) — related
+- [Participants with greater public speaking anxiety were less willing to use avatar-on-monitor playback (condition 2), a condition-specific negative correlation](anxiety-willingness-negative-correlation-avatar-monitor.md) — related

@@ -66,3 +66,4 @@ Mixed repeated-measures ANOVA in an RCT of 483 TVET students randomized to treat
 - [CBT significantly reduced test anxiety — emotional, worry and overall — among adolescents relative to waitlist control](cbt-reduces-test-anxiety-adolescents-rct.md) — related
 - [CBT significantly reduced academic stress among rural community secondary school economics students compared with a waitlisted control group, with a large time-treatment interaction effect](cbt-reduces-academic-stress-rural-economics-students.md) — related
 - [University students who completed an online stress-and-learning self-help program showed reduced anxiety symptoms over 8 weeks, while control students did not](online-self-help-program-reduces-student-anxiety-covid.md) — related
+- [Both intervention groups showed a lasting reduction in self-reported symptoms of depression, anxiety, and stress at one-month follow-up](self-talk-training-reduces-dass-symptoms.md) — related

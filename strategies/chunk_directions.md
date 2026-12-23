@@ -13,7 +13,7 @@ generated:
 # Chunk Directions
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 14 studies (5 review, 4 quant-synthesis, 3 causal, 1 associational, 1 theoretical), `q1`–`q4` · 3 of 14 report an effect size
+> **Evidence** · 4 claims (3 for, 1 mixed) · 15 studies (5 review, 4 causal, 4 quant-synthesis, 1 associational, 1 theoretical), `q1`–`q4` · 3 of 15 report an effect size
 
 ## Description
 Chunk Directions means delivering instructions in small, sequenced units — one step or two at a time — rather than as a single long string of directions. Each chunk is presented, acted on, and checked before the next is introduced, so learners hold only a manageable amount of procedural information in working memory at once.
@@ -83,6 +83,7 @@ Working memory can hold only a few novel elements at a time, and long instructio
 - [Use STOP blocks as explicit pacing primitives to manage information overload in AI-as-instructor instruction](stop-blocks-step-pacing-strategy.md)
 - [Five-step CLE instructional sequence for vocational English classes](cle-five-step-vocational-english-sequence.md)
 - [Deliver sequential, step-by-step feedback addressing one error at a time to support cognitive load management](sequential-stepwise-feedback-cognitive-load.md)
+- [Sequential prerequisite learning path with feedback at each step](prerequisite-learning-path-with-feedback.md)
 
 ## Examples
 - **Elementary transitions:** A teacher gives directions in three chunks ("First, put your crayons in the basket… show me when you're ready. Next, move to the carpet…"), waiting for a readiness signal between each.

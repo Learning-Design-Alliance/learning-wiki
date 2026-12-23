@@ -48,6 +48,7 @@ The guide recommends introducing students to the components of the writing proce
 - [Process Writing Workshop](process-writing-workshop.md)
 - [Process Writing Approach](process_writing_approach.md)
 - [Workshop-Based Writing Instruction](workshop-based_writing_instruction.md)
+- [Guide students to write Instagram captions through a process approach: draft, receive teacher feedback, edit and revise, then publish](instagram-caption-process-approach-strategy.md)
 
 ## Examples
 -

@@ -52,3 +52,4 @@ Pre-post analysis of a 30-item multiple-choice knowledge test administered befor
 - [Students show large immediate pre-to-post knowledge gains within a single LLM-supported learning session](large-immediate-gains-llm-supported-session.md) — related
 - [Scores for all three orthopedic casting rubric components (equipment, procedural steps, postapplication care) rose from pre-test to post-test in one uncontrolled pre-post study](casting-rubric-components-all-improved.md) — related
 - [In an RCT of trauma orthopedic teaching, PBL combined with virtual simulation produced significantly higher written examination scores than lecture-based teaching (88.48 ± 4.02 vs. 77.04 ± 5.31, p < 0.01)](pbl-virtual-simulation-higher-written-exam-trauma-orthopedics.md) — related
+- [A single-session Metaverse-based Lanna Dance learning environment significantly improved participants' knowledge acquisition](metaverse-lanna-knowledge-gains.md) — related

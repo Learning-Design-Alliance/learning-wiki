@@ -49,3 +49,4 @@ Open-ended feedback from 285 students summarized in Table 2; the article reports
 - [Thematic analysis of open-ended feedback found students valued interactive 3D models, concise case presentation, and clinical context, while requesting labeled structures, step-by-step platform guidance, videos, technical fixes, and embedded quizzes](xr-cbl-feedback-thematic-analysis.md) — related
 - [Perceived usefulness and realism are the most common UX dimensions assessed, with less experienced users rating usefulness more positively](ux-usefulness-realism-dominant-dimensions.md) — related
 - [Blended-group students reported that the model stimulated their interest in learning biochemistry](wechat-tbl-flipped-stimulated-interest.md) — related
+- [Students perceived IVR-based 3D modeling as more intuitive, natural, and immersive, and as improving spatial ability, more than CVR-based 3D modeling](ivr-3d-modeling-student-perceptions.md) — related

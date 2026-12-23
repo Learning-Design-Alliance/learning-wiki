@@ -79,3 +79,4 @@ Meta-analysis of 15 randomized controlled trials with 816 learners (745 medical 
 - [No significant difference in knowledge gain between VR and 2D-drawing groups among participants with professional background](no-vr-gain-for-professionals.md) — reports the opposite
 - [VR-based learning of a construction detail yields significantly better knowledge gain than 2D drawings for participants with little pre-existing knowledge](vr-better-knowledge-gain-low-prior-knowledge.md) — related
 - [Embodied VR laboratory modules improved pre- to post-test scores on all three test questions in an engineering student trial](embodied-vle-pre-post-score-gains.md) — related
+- [VR is reported as more effective when applied as an alternative training method than traditional teaching methods in Türkiye](vr-more-effective-than-traditional-methods-turkiye.md) — related

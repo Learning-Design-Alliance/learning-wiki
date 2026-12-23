@@ -1,0 +1,54 @@
+---
+type: claim
+title: Physical VR controllers required lower task workload than Microsoft HoloLens 1 hand gesticulation in the virtual DO examination (Stage 1)
+description: Physical VR controllers required lower task workload than Microsoft HoloLens 1 hand gesticulation in the virtual DO examination (Stage 1)
+id: controllers-lower-rtlx-workload-than-gesticulation
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-23
+evidence_strength: weak
+newest_evidence: 2021
+sources:
+  - id: michael-chan-2021
+    resource: "https://doi.org/10.3390/mti5110066"
+    title: "Michael Chan, Alvaro Uribe-Quevedo, Bill Kapralos, Michael Jenkin, Norman Jaimes, Kamen Kanev. (2021). Virtual and Augmented Reality Direct Ophthalmoscopy Tool: A Comparison between Interactions Methods. Multimodal Technol. Interact. 5(11), 66. https://doi.org/10.3390/mti5110066"
+    author: Michael Chan, Alvaro Uribe-Quevedo, Bill Kapralos, Michael Jenkin, Norman Jaimes, Kamen Kanev
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 1
+---
+
+# Physical VR controllers required lower task workload than Microsoft HoloLens 1 hand gesticulation in the virtual DO examination (Stage 1)
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r1` · `q2`
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i?` NASA RTLX workload scores in Stage 1 were lowest for the HTC Vive controller (M = 30.66) and highest for Microsoft HoloLens 1 hand gesticulation (M = 47.5), with participants finding gesticulation more mentally and physically demanding. [→ Michael Chan 2021](#michael-chan-2021)
+
+## Evidence
+
+### Michael Chan 2021
+
+Michael Chan, Alvaro Uribe-Quevedo, Bill Kapralos, Michael Jenkin, Norman Jaimes, Kamen Kanev. (2021). Virtual and Augmented Reality Direct Ophthalmoscopy Tool: A Comparison between Interactions Methods. Multimodal Technol. Interact. 5(11), 66. https://doi.org/10.3390/mti5110066
+
+`q2 · i?` · `causal · r1`
+
+Stage 1 five-participant within-subjects study collecting Raw NASA TLX scores after each examination. The printed means show "the physical controllers required less workload than the hand gesticulation"; the article reports no inferential test for this contrast.
+
+> "the physical controllers required less workload than the hand gesticulation, HTC Vive controller (M = 30.66, sd = 4.42), Valve Index controller (M = 43.33, sd = 11.73), and Microsoft HoloLens 1 hand gesticulation (M = 47.5, sd = 15.04)."
+
+## Discussion
+
+
+## Related Claims
+- [Physical VR controllers (HTC Vive, Valve Index) received higher usability scores than Microsoft HoloLens 1 hand gesticulation in a virtual direct ophthalmoscopy examination (Stage 1, n=5)](vr-controllers-higher-sus-than-hololens-gesticulation-do.md) — related
+- [Locating virtual eye fundus landmarks was perceived as least difficult with the HTC Vive controller and most difficult with Microsoft HoloLens 1 hand gesticulation (Stage 1)](landmark-localization-difficulty-controller-ordering.md) — related
+- [Stage 1 controller-versus-gesticulation findings replicate the authors' prior 10-participant preliminary study](stage1-replicates-preliminary-usability-study.md) — related
+- [Chan et al. found physical-controller VR examination has higher ease of use and lower cognitive load than hand-tracking gestures](physical-controller-vr-higher-ease-of-use-lower-cognitive-load.md) — related
+- [Controller-VR training produces lower perceived workload than Free-Hand-VR training](controller-vr-lower-workload.md) — a broader claim this one bears on
+- [SUS usability scores do not differ significantly between VR controller and hand-tracking input in VR intubation training](sus-no-difference-controllers-hand-tracking-vr-intubation.md) — related
+- [No statistically significant difference in usability between the Oculus Quest controller and Oculus Quest hand tracking, despite a large printed effect size (Stage 2, n=13)](quest-controller-vs-hand-tracking-sus-null.md) — related

@@ -48,3 +48,4 @@ Expert-coach rated improvement across five categories (ball height, strength, co
 - [Control participants' scores rose substantially from pre-test to post-test without any training](control-group-improved-without-training.md) — related
 - [Adolescent tennis players who supplemented regular training with an adaptive VR cognitive training program showed significantly greater Universal Tennis Rating improvement than a training-as-usual control group](vr-cognitive-training-greater-utr-improvement-ancova.md) — related
 - [Novice trainees completing a structured VR simulation curriculum achieved significantly higher total GOALS scores than controls in a porcine cholecystectomy post-test](structured-vrst-curriculum-higher-goals-total.md) — a broader claim this one bears on
+- [VR-trained novices achieve a higher overall table tennis test battery score than untrained controls](vr-training-higher-overall-test-battery-score.md) — related

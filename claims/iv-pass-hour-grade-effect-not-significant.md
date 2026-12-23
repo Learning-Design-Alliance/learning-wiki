@@ -48,3 +48,4 @@ Alfredo R. Paloyo, Sally Rogan, Peter Siminski. (2016). The Effect of Supplement
 - [Pass Impact Larger First Semester Suggestive](pass-impact-larger-first-semester-suggestive.md)
 - [OLS estimates associate one hour of PASS attendance with a 0.07 increase in standardized grades, with no evidence of selection on observables into participation](ols-pass-attendance-grade-association.md) — related
 - [The randomized incentive increased PASS attendance by an estimated 0.474 sessions, with point estimates more than twice as large for low-SES students](pass-incentive-first-stage-attendance-effect.md) — related
+- [Instrumental-variable estimates found no evidence that tutoring affected term grades, though the experiment was underpowered for grade effects](tutoring-no-grade-effect-underpowered.md) — related

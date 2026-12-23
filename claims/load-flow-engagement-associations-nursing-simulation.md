@@ -52,3 +52,4 @@ Structural equation model on the same 2016-respondent cross-sectional survey; th
 - [A sequential indirect association runs from usability through extraneous load and flow to engagement](sequential-indirect-association-usability-load-flow-engagement.md) — related
 - [Subjective cognitive load is negatively correlated with achievement scores in nursing digital learning](negative-correlation-cognitive-load-achievement.md) — related
 - [Skill influences flow, which influences emotion; skill also influences experience consequence and usability](skill-flow-emotion-usability-relations.md) — related
+- [Flow negatively affects extraneous cognitive load in VR learning](flow-reduces-extraneous-cognitive-load.md) — related

@@ -52,3 +52,4 @@ MANOVA between-subjects test reported in the Results section of the quasi-experi
 - [Instagram feed-based tasks improved EFL learners' grammar post-test performance relative to webinar-based online instruction](instagram-feed-based-tasks-improve-efl-grammar.md) — related
 - [Instagram feed-based vocabulary activities reduced technostress among intermediate EFL learners relative to control](instagram-feed-technostress-reduction.md) — related
 - [EFL learners held positive attitudes toward using social media, including Instagram, to support learning](positive-attitudes-social-media-efl-learning.md) — related
+- [Using Instagram captions significantly improves vocabulary mastery of grade eight EFL students at SMPN 4 Tanantovea Donggala](instagram-captions-improve-grade-eight-vocabulary-mastery.md) — related

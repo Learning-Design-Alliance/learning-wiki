@@ -48,3 +48,4 @@ Pre/post assessments in the study's quasi-experimental design: the article repor
 - [ChatGPT use showed negligible effects on undergraduate higher-order critical thinking (analyzing, evaluating, creating)](chatgpt-negligible-higher-order-effects.md) — related
 - [Students using GCLA rated their higher-order thinking skills—critical thinking, problem-solving, and creativity—higher than students using traditional ChatGPT](gcla-improves-hots.md) — related
 - [Human-AI writing practices were perceived to enhance doctoral students' cognitive and metacognitive engagement, confidence, and learner agency](ai-writing-engagement-confidence-agency.md) — related
+- [Mobile AI-powered ChatGPT post-lesson review significantly enhances academic achievement in an assessment and evaluation course](chatgpt-mobile-review-achievement-gain.md) — related

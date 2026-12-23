@@ -52,3 +52,4 @@ Post-scenario questionnaire data from the 59 participants using the Igroup Prese
 - [Intermediate and experienced operators differ on practical and overall scores but not on theoretical scores](osce-tus-intermediate-experienced-practical-only-difference.md) — related
 - [Emergency physicians' experience of presence in immersive VR correlates strongly with their perceived training effectiveness (r=.53)](presence-correlates-perceived-training-effectiveness-vr.md) — related
 - [Presence correlates significantly with several TEI subscales (subjective enjoyment, perceived usefulness, attitude towards training) but not perceived difficulty](presence-tei-subscales-correlations.md) — related
+- [The IVR application performed better than average on all IPQ subscales compared to igroup database reference data](ivr-ipq-above-average-presence.md) — related

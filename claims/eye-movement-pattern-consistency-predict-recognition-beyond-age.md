@@ -57,3 +57,4 @@ Confirmatory hierarchical regression with age entered first (β = -.223, R2 = .0
 - [In partially trained DNN+HMM models simulating children, eye movement consistency (lower entropy) predicts recognition accuracy but eye movement pattern does not](partially-trained-model-consistency-predicts-accuracy.md) — related
 - [Gaze time on task-irrelevant areas relates to poorer retention performance and higher movement entropy](irrelevant-gaze-related-poorer-retention.md) — related
 - [Exploratory conditional gaze entropy showed no significant relation to the study's variables of interest](gaze-entropy-null-relation-climbing.md) — related
+- [Environmental distractors (street crowding) do not reduce VR emotion recognition accuracy in healthy adults, though gaze shifts marginally toward the eyes](vr-distractors-no-accuracy-effect.md) — related

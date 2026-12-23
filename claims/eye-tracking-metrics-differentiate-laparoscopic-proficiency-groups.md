@@ -76,3 +76,5 @@ One-way Welch ANOVA across the three novice clusters and the expert group in the
 - [The authors interpret early-stage laparoscopic skill improvement as reallocation of mental resources from the secondary task to the primary surgical task](early-stage-improvement-resource-reallocation.md) — related
 - [Fresh frozen cadaver training shows construct validity: experts scored significantly higher than novices on 4 of 5 laparoscopic tasks](ffc-training-construct-validity-four-of-five-tasks.md) — related
 - [Expert surgeons move faster and more smoothly than naive controls overall in the laparoscopic peg-transfer task](experts-faster-and-smoother-than-controls-overall.md) — related
+- [Eye-tracking metrics correlated with local anesthesia success and identified ergonomic design improvements](eye-tracking-anesthesia-ergonomics.md) — related
+- [Eye-tracking feedback improved dental students' clinical skills and radiograph interpretation](eye-tracking-dental-education-skill-gains.md) — related

@@ -53,3 +53,4 @@ Motivation questionnaire administered at pre- and post-measurement alongside the
 - [ARPS scores are positively and significantly correlated with all four RIMMS motivation dimensions](arps-rimms-positive-correlations.md) — related
 - [AI-featured methods significantly increased motivation across all four ARCS categories for computational problem-solving activities](ai-scaffolding-computational-problems-increases-all-arcs-motivation.md) — related
 - [Students' conceptual understanding and motivation correlate moderately (score correlation 0.46) when learning the Solar System with PhET simulation](phet-understanding-motivation-correlation.md) — related
+- [Gains in conceptual understanding and learning motivation were strongly positively correlated in the VR group](understanding-motivation-positive-correlation-vr.md) — reports the opposite

@@ -223,6 +223,7 @@ This pattern is scoped to explanations of structures, processes and relations pr
 - [Progressive sentence disclosure method combining word and sentence learning via sequential subject-verb-object revelation](../designs/progressive-sentence-disclosure-method.md)
 - [Paired quiz-based graph-structure serious game and equivalent instructional video for basic graph terminology](../designs/quiz-based-graph-structure-game-video-modules.md)
 - [WhatsApp-based mobile learning intervention with interactive multimedia and videocast](../designs/whatsapp-mlearning-multimedia-positioning.md)
+- [Provide short, effective pre-module instructions and consider adding static visual images to text-based instructions for acquired brain injury patients](../strategies/short-instructions-static-images-abi.md)
 
 ## Related Patterns
 

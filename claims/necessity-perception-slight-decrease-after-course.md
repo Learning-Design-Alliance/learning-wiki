@@ -51,3 +51,4 @@ Dependent t-test on the PTCD necessity dimension in the same 170-participant pre
 - [Presentation and assessment tools were perceived as the most necessary practical tools for future instruction](presentation-assessment-tools-most-necessary.md) — related
 - [Preservice teachers in inquiry-based courses slightly but significantly increased their perceptions of the relevance of science](hos-inquiry-increases-perceived-relevance.md) — related
 - [Perceived importance and usefulness of course contents decreased slightly after online PBL in 2019–2020](pbl-decreased-perceived-importance-course-contents.md) — related
+- [Online and face-to-face VR-based instruction show no significant differences in most learners' perceptions of learning-material quality, comprehension, skill development, interest, teacher-presence necessity, future use or recommendation](vr-modality-no-difference-most-perceptions.md) — related

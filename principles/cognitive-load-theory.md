@@ -32,7 +32,7 @@ sources:
 # Cognitive Load Theory
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 80 claims (39 for, 39 mixed, 2 against) · 75 studies (35 causal, 18 review, 14 theoretical, 6 quant-synthesis, 2 qualitative), `q1`–`q4` · 16 of 75 report an effect size · 68 claims rest on one study
+> **Evidence** · 81 claims (40 for, 39 mixed, 2 against) · 78 studies (38 causal, 18 review, 14 theoretical, 6 quant-synthesis, 2 qualitative), `q1`–`q4` · 17 of 78 report an effect size · 68 claims rest on one study
 
 ## Conditional relationship
 
@@ -130,6 +130,7 @@ Re-read 2026-10-19: thirteen of the sixteen claims listed here were moved into t
 - [Year 6 students with prior knowledge of the topic produced higher transfer scores from auditory-only than from audiovisual presentation in Experiment 1](../claims/year6-auditory-only-transfer-advantage-magnetism.md) [+W] — attached 2026-12-05 from Leslie et al. (2012), which proposed "Match audiovisual redundancy to learner expertise: omit redundant visual information for more knowledgeable learners"; tests this page's relationship.
 - [Experiment 2 replicated the expertise reversal pattern with the Light topic: Year 6 students were disadvantaged by the dual-mode presentation on transfer questions](../claims/exp2-light-year6-auditory-advantage-replication.md) [+W] — attached 2026-12-05 from Leslie et al. (2012), which proposed "Match audiovisual redundancy to learner expertise: omit redundant visual information for more knowledgeable learners"; tests this page's relationship.
 - [Cognitive load effects are only obtainable when intrinsic cognitive load is high (the element interactivity effect)](../claims/element-interactivity-effect-gates-load-effects.md) [+W] — attached 2026-12-12 from Sweller (2010), which proposed "Always reduce extraneous cognitive load; intrinsic cognitive load has an optimal level rather than a minimum"; tests this page's relationship.
+- [VR induces higher extraneous cognitive load than video, and extraneous load is negatively associated with self-efficacy](../claims/vr-higher-extraneous-cognitive-load-than-video.md) [+M] — attached 2026-12-23 from Yizhen Huang et al. (2023), which proposed "Design VR training environments to keep extraneous cognitive load low".
 
 ## Objective and learner-valued goal
 

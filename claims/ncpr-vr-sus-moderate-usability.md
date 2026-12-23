@@ -51,3 +51,5 @@ Descriptive SUS results from the feasibility study (n = 32), stratified by profe
 - [Controller-operation difficulty was the most commonly reported challenge and may have impeded immersion](ncpr-vr-controller-difficulty-feedback.md) — related
 - [Immersive VR training was acceptable and usable, but cybersickness affected nearly half of participants](vr-training-acceptable-usable-cybersickness.md) — related
 - [Pre-test success rates differed by professional role, while puncture accuracy rose from pre-test to post-test for participants after the system, in a single-group pre-post study](background-skill-level-may-not-affect-acquired-skill.md) — related
+- [Redesign improvements in SUS scores and learning outcomes did not differ significantly across student, educator, and professional groups](redesign-gains-equal-across-groups-null.md) — related
+- [The VRTS receives acceptable usability (SUS above 70 in both groups), tolerable cybersickness (SSQ 43.5) and high presence (PQ 180.3)](vrts-acceptable-usability-cybersickness-presence.md) — related

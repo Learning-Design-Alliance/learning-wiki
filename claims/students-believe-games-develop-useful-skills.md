@@ -47,3 +47,4 @@ Descriptive survey item from the cross-sectional study (N = 2145). The article r
 ## Related Claims
 
 - [Game jam activity unfolds in five phases (brainstorming, conceptualization, prototype creation, testing, pitch), each linked to different 4C skills](game-jam-five-phases-4c-links.md)
+- [Participants rated the Silver prototype as appealing but boring, and nearly half preferred a more comprehensive game covering feelings and relaxation](silver-appealing-but-boring-evaluation.md) — related

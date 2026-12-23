@@ -54,3 +54,4 @@ Pre- and post-training questionnaire in the single-arm study; participants rated
 - [Surgical technology students' cognitive function scores in the scrub technologist role rose from pre-test to post-test after playing the CABG surgery puzzle game, in one uncontrolled pre-post study](cabg-puzzle-game-improved-cognitive-function.md) — related
 - [Playing the CABG surgery puzzle game significantly improved surgical technology students' knowledge of CABG surgery stages and instruments](cabg-puzzle-game-improved-knowledge.md) — related
 - [Among students in the intervention group, confidence in performing visual acuity measurement rose from pre-test to post-test after viewing the EME visual acuity video.](eme-video-confidence-increase.md) — related
+- [Self-efficacy significantly decreased after IVR training despite performance gains](self-efficacy-decreased-after-ivr-training.md) — related

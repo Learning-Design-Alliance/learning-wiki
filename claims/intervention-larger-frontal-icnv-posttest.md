@@ -68,3 +68,4 @@ Planned site-wise comparisons of iCNV change scores in the ERP subset. "signific
 - [Terminal CNV amplitude decreases from pre- to post-test across both groups, with no group differences at any electrode site](tcnv-decreases-both-groups-no-group-effect.md) — related
 - [The magnitude of ERP prediction markers correlates with the behavioral reaction-time benefit of predictability](erp-prediction-markers-correlate-rt-benefit.md) — related
 - [Predictability enhances P3 amplitude, CNV amplitude, and shortens target-P3 latency equally at all ages, indexing mature prediction encoding, preparation, and implementation](prediction-erp-markers-no-age-differences.md) — related
+- [VR reaction training increases the Bereitschaftspotential, an index of motor preparation, in the experimental group only](vrrt-increases-bp-motor-preparation.md) — related

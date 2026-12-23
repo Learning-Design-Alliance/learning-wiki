@@ -51,3 +51,4 @@ ANCOVA of the postponed achievement test given three weeks after the experiment 
 - [No statistically significant gender difference or gender-by-method interaction in postponed achievement](no-gender-difference-postponed-achievement-modules-study.md) — related
 - [All three experimental approaches were equally effective for spelling achievement and significantly better than conventional instruction](three-approaches-equal-spelling-achievement.md) — related
 - [Science learning integrated with Islamic values has a significant effect on seventh-grade MTs students' learning results, with a corrected mean score 15.196% higher than conventional learning](islamic-values-integration-improves-science-learning-results.md) — related
+- [Chatbot-assisted instruction produced significantly higher corrected permanency test scores than constructivist teaching in two control groups, with a large effect size (η² = .196)](chatbot-higher-permanency-social-studies.md) — related

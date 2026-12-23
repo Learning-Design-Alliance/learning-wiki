@@ -70,3 +70,4 @@ Descriptive posttest means by gender group: "the mean score of critical thinking
 - [Gender is not a significant factor in EFL learners' critical thinking skill gains from debate instruction](gender-no-effect-critical-thinking-debate.md) — related
 - [Demographic variables do not predict peer leaders' critical thinking gains](demographics-not-indicators-ct-gains.md) — related
 - [Semester level does not significantly affect students' critical thinking skills in controversial religious issues learning](semester-level-no-effect-critical-thinking.md) — related
+- [Prior VR knowledge significantly affected VR-based systems thinking scores, with above-average VR knowledge students scoring higher than average-knowledge students](prior-vr-knowledge-raises-sts-score.md) — related

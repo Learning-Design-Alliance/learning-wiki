@@ -92,3 +92,4 @@ Wilcoxon signed-rank tests within each group (Tables 5-7); self-efficacy and per
 - [Peer education did not significantly change general self-efficacy compared with traditional lecturer-led education in nursing students](pe-no-self-efficacy-difference-nursing.md) — related
 - [Within-group knowledge scores improved significantly from pre- to post-test in both the intervention and control groups, while self-efficacy did not change significantly](within-group-knowledge-gains-both-conditions.md) — related
 - [RA knowledge did not change significantly during the intervention in any experimental condition](ra-knowledge-unchanged-all-conditions.md) — related
+- [No significant difference in self-efficacy change between VR and textbook conditions, though both groups improved](no-self-efficacy-difference-vr-textbook.md) — related

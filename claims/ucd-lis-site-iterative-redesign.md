@@ -56,3 +56,4 @@ The study reports a user-centered design life cycle for a library Web site servi
 - [A redesigned user-interface prototype for the UMN library website was rated by students as easier to use and easier to understand than the old version](umn-library-prototype-easier-than-old-version.md) — related
 - [The UMN library website had never previously been examined for usability, motivating new interface recommendations](umn-library-website-first-usability-examination.md) — related
 - [Prioritized redesign based on an expert usability review raised the website's overall Travis-guideline usability score from 63% to 73%](usability-score-improved-63-to-73.md) — related
+- [After the Double Diamond redesign, the Digilib Unsri website prototype reached a webuse satisfaction score of 0.85, at the excellent usage level](digilib-unsri-redesign-satisfaction-085.md) — related

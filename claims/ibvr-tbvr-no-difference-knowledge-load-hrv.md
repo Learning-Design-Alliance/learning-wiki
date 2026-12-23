@@ -74,3 +74,4 @@ Generalized estimating equations controlling for age, sex, residence level, and 
 - [Talk-aloud interviews with 28 junior residents and expert physicians identified 5 thematic sources of cognitive load in trauma resuscitation videos](cinevr-talk-aloud-five-cognitive-load-sources.md) — related
 - [E-learning modules and peer-reviewed PDF articles both improved global health conceptual knowledge with no statistically significant difference between the two approaches](e-learning-versus-pdf-articles-no-knowledge-difference-global-health.md) — related
 - [Video lecture-based pre-class preview was more effective than textbook-based preview for residents' pre-class quiz performance](video-preview-outperformed-textbook-preclass-scores.md) — related
+- [Heart rate variability indexes (SDNN, RMSSD, LF/HF ratio) showed no statistically significant intra-group or inter-group differences during video learning](hrv-indexes-no-significant-differences.md) — related

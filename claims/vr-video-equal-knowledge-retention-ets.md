@@ -48,3 +48,4 @@ Mixed ANOVA on the subsample of n = 53 participants (38.9% of N = 131) who retur
 - [Knowledge gains from the CMV eLearning course decline by three months but remain significantly above pre-course levels](cmv-elearning-knowledge-retained-three-months.md) — related
 - [Phase 1 participants retained their knowledge gains at a 4-week follow-up, with a slight nonsignificant decline from post-test.](venomventure-4week-retention.md) — related
 - [Skill gains from the Pavlik harness simulation module are retained at one month with no evidence of competency decay](pavlik-harness-simulation-skill-retention-one-month.md) — related
+- [VR and video are similarly effective in enhancing and retaining intercultural knowledge, with both exposure groups outperforming control](vr-video-similar-intercultural-knowledge.md) — related

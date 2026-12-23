@@ -53,6 +53,7 @@ The authors recommend embedding emotional development programs that use emerging
 - [Integrate resilience-building strategies into teacher training programs, prioritizing psychosocial facets of academic success and pairing them with study-skill instruction when grade improvement is the goal](resilience-building-teacher-training-strategy.md)
 - [Position AI simulation as a complement to—not a replacement for—traditional clinical placements, with faculty preparation and dedicated quiet spaces](ai-simulation-as-complement-not-replacement.md)
 - [Integrate AI literacy, digital skill development, and technology-focused career planning into coursework, with targeted support for higher-anxiety groups](ai-literacy-career-planning-support-strategy.md)
+- [Integrate VR empathy experiences designed around clinician-perspective-taking into nursing curricula, starting with affordable solutions and pilot programs](vr-clinician-perspective-empathy-curriculum-strategy.md)
 
 ## Examples
 -

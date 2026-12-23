@@ -13,7 +13,7 @@ generated:
 # Virtual Reality Immersive Training
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (3 for, 2 mixed, 1 against) · 18 studies (7 review, 5 causal, 4 quant-synthesis, 2 theoretical), `q1`–`q4` · 4 of 18 report an effect size
+> **Evidence** · 6 claims (3 for, 2 mixed, 1 against) · 19 studies (7 review, 6 causal, 4 quant-synthesis, 2 theoretical), `q1`–`q4` · 4 of 19 report an effect size
 
 ## Description
 Virtual reality (VR) immersive training places learners inside a simulated, interactive 3D environment — typically via a head-mounted display — where they can rehearse procedures, explore environments, or respond to scenarios that are dangerous, expensive, or logistically difficult to stage in reality. The strategy combines [Simulation](../elements/simulation.md) with embodied interaction: learners act in the environment rather than merely viewing it, and the system can capture performance data for [Feedback](../elements/feedback.md) and debriefing.
@@ -126,6 +126,8 @@ Immersion can increase engagement and situational interest, but engagement is no
 - [Use immersive VR to give scrub nurses a safe, low-pressure environment for repetitive practice of complex operations](ivr-safe-practice-environment-scrub-nurses.md)
 - [Design pediatric procedural preparation with interactivity and real-time feedback rather than passive immersion alone](interactive-feedback-procedural-preparation-strategy.md)
 - [Split-testing format: embodied interaction versus 3D video demonstration within the same VR environment](within-vr-split-testing-format.md)
+- [Use immersive VR training sessions to develop sport-specific motor skills in novices](immersive-vr-sessions-for-novice-sport-skills.md)
+- [Use repeatable VR emergency scenarios as a safe precursor to live-fire training](vr-repeatable-emergency-training-precursor.md)
 
 ## Examples
 - **Osso VR** (https://ossovr.com) — hands-on surgical training simulations with performance analytics used in medical device training and residency preparation.

@@ -60,3 +60,4 @@ Model-fit comparison of five competing SEMs (Table 5), with the hypothesized mod
 - [An alternate model shows family income is also directly associated with youth stress about needs, and a reverse-causality model fits worse](alternate-models-income-direct-youth-needs.md) — related
 - [A path model shows HIV status relates to worse educational outcomes through cascades of cognitive, mental-health and physical-health difficulties](path-model-hiv-educational-cascade.md) — a broader claim this one bears on
 - [A serial (visual-then-verbal) mediation model fits the strategy-outcome data better than a parallel model](serial-mediation-model-better-fit-strategies.md) — a narrower finding that bears on this claim
+- [Spatial presence promotes semantic knowledge acquisition through increased enjoyment, supporting a serial mediation pathway](presence-enjoyment-semantic-mediation.md) — a narrower finding that bears on this claim

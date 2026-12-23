@@ -96,3 +96,4 @@ Descriptive group-specific coefficients from Table 9; the authors present these 
 - [Specific VISAR interaction behaviors show differentiated associations with argumentative writing quality in classroom regression analyses](visar-interaction-behaviors-differentiated-argument-quality.md) — related
 - [SEM regression pathways did not differ based on race in multigroup moderation analysis](sem-regression-paths-no-race-moderation.md) — related
 - [Greater communication skills improvement was associated with decreased confidence in AI use within the AI group (exploratory)](confidence-decline-associated-skill-gain.md) — related
+- [Frame rate moderates the interaction-to-flow path: high frame rate (≥60FPS) yields a significantly higher path coefficient than low frame rate](frame-rate-moderates-interaction-flow-path.md) — related

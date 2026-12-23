@@ -97,3 +97,5 @@ Qualitative thematic analysis of 30-minute semi-structured interviews with 10 ra
 - [Interview themes also included challenges and limitations and the perceived value of gamification in language learning](interview-themes-challenges-and-gamification-value.md) — related
 - [Hands-on AI tasks enhanced pre-service teachers' technical skills and growing sense of confidence](hands-on-ai-tasks-build-pst-confidence.md) — related
 - [Experimental-group students reported improved efficiency, reduced stress and stronger engagement with the integrated model](mcd-pbl-student-feedback-benefits.md) — related
+- [Metaverse-enhanced learning produced 110% more peer interactions and higher quality group projects](metaverse-110-percent-more-peer-interactions.md) — related
+- [Interviews with ChatBot-group students highlighted increased confidence, motivation, and engagement, alongside concerns about over-reliance and plagiarism](chatbot-interviews-confidence-motivation-engagement.md) — possibly the same claim (merge candidate)

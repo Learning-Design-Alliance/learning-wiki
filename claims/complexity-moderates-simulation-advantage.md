@@ -1,6 +1,6 @@
 ---
 type: claim
-title: "Topic complexity moderates the simulation advantage: the multidimensional Baltic Sea topic showed a much larger simulation benefit than the one-dimensional ocean acidification topic"
+title: "The simulation advantage was larger in a study on a complex Baltic Sea topic than in one on a simpler ocean acidification topic, which the authors attribute to complexity"
 description: "Topic complexity moderates the simulation advantage: the multidimensional Baltic Sea topic showed a much larger simulation benefit than the one-dimensional ocean acidification topic"
 id: complexity-moderates-simulation-advantage
 status: review
@@ -9,6 +9,7 @@ generated:
   at: 2026-10-18
 evidence_strength: weak
 newest_evidence: 2022
+source_checked: 2026-12-23
 sources:
   - id: krüger-2022
     resource: "https://doi.org/10.1007/s11251-021-09566-1"
@@ -20,11 +21,11 @@ sources:
     rigour: 2
 ---
 
-# Topic complexity moderates the simulation advantage: the multidimensional Baltic Sea topic showed a much larger simulation benefit than the one-dimensional ocean acidification topic
+# The simulation advantage was larger in a study on a complex Baltic Sea topic than in one on a simpler ocean acidification topic, which the authors attribute to complexity
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Krüger 2022: the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 
 ## Subclaims
@@ -38,7 +39,7 @@ Krüger, J. T., Höffler, T. N., Wahl, M., Knickmeier, K., & Parchmann, I. (2022
 
 `q2 · i?` · `causal · r2`
 
-Authors' interpretation (type e) comparing the two studies: Study II treated warming, eutrophication, acidification and salinity simultaneously with organism interactions, whereas Study I treated one process; the d = 1.05 advantage is linked to this complexity.
+Authors' interpretation (type e) comparing the two studies: Study II treated warming, eutrophication, acidification and salinity simultaneously with organism interactions, whereas Study I treated one process; the d = 1.05 advantage (against d = 0.19 in Study I) is linked to this complexity. Complexity was not tested as a moderator: the two studies also differed in place, length and topic.
 
 > "The second study showed an even higher degree of complexity than the first, as all processes were considered together, whereas in the first study "only" one process was considered."
 

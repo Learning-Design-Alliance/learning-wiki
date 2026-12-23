@@ -49,3 +49,4 @@ Between-group comparison of the study's satisfaction and self-confidence survey,
 - [MyDispense and traditional classroom groups reach comparable post-learning knowledge despite a pre-learning difference between the groups](comparable-post-knowledge-mydispense-vs-classroom.md) — related
 - [Post-rotation educational satisfaction was higher in the iHEC cohort than in the conventional cohort](ihec-higher-satisfaction.md) — reports the opposite
 - [Participants rated a case-based antibiotic-prescribing e-learning module highly on the IMMS, with a median overall score of 71%](elearning-antibiotics-imms-ratings.md) — related
+- [Subjective satisfaction is high and does not differ between VR and physician-led education despite the knowledge difference](satisfaction-equal-despite-knowledge-gap.md) — related

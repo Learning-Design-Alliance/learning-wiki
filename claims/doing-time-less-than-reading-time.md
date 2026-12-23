@@ -48,3 +48,4 @@ Preliminary log-data analysis of time spent per feature in the psychology MOOC; 
 - [Doing interactive activities shows a stronger causal-modeled association with quiz scores than watching videos or reading pages in a psychology MOOC](doing-activities-stronger-than-watching-reading-quiz-scores.md) — related
 - [ChatGPT-guided PBL shifted study time toward pre-class preparation without increasing total learning time](chatgpt-pbl-shifts-study-time-total-unchanged.md) — related
 - [AI-tutored students spend less time on task than the 60-minute in-class lesson, with no correlation between time and scores](ai-tutor-less-time-on-task.md) — related
+- [Text manuals are read faster than videos are watched for simple tasks, but reading takes longer for manuals with many interpretive sentences](m2v-reading-vs-watching-time-moderators.md) — related

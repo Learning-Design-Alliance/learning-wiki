@@ -53,3 +53,5 @@ Systematic review synthesis of media-comparison studies (Table 4). The review re
 - [Three of four procedural-skill studies showed I-VR superior to less immersive methods for task performance](ivr-procedural-skill-advantage.md) — related
 - [HMD-based training is effective or noninferior for practical skills, especially in surgery](hmd-skills-training-noninferior.md) — related
 - [IVR is not necessarily the ideal medium for teaching factual knowledge; comparative findings are mixed](ivr-not-ideal-factual-knowledge.md) — reports the opposite
+- [Declarative knowledge shows a larger acquisition effect size when delivered via presentation-type format (DKPT) than via practical tasks in a realistic VR setting (DKVR)](dkpt-larger-acquisition-effect-than-dkvr.md) — reports the opposite
+- [IVR presentation did not outperform desktop VR on semantic knowledge acquisition in a randomized experiment with a virtual Sistine Chapel environment](ivr-no-advantage-semantic-knowledge.md) — related

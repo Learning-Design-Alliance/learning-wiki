@@ -53,3 +53,5 @@ Review synthesis of studies using HRV time-domain metrics (SDNN n = 9, RMSSD n =
 - [Candidates with higher pre-training resting HRV (RMSSD) pass a three-year military pilot course at a higher rate than those with lower HRV](higher-pretraining-hrv-predicts-pilot-course-completion.md) — related
 - [Heart rate and HRV parameters (RMSSD, VLF) differed significantly between baseline resting and all active shooting difficulty levels](hr-hrv-baseline-versus-shooting-difficulties.md) — related
 - [Warm-toned lighting biofeedback was followed by a small SDNN increase rather than the stress-typical decrease, which the authors attribute to deep-breathing self-regulation](warm-toned-biofeedback-sdnn-increase.md) — related
+- [Heart rate variability indexes (SDNN, RMSSD, LF/HF ratio) showed no statistically significant intra-group or inter-group differences during video learning](hrv-indexes-no-significant-differences.md) — related
+- [Positive performance changes during VR buzzwire training are linked to higher physiological arousal](arousal-performance-link-vr-motor-training.md) — related

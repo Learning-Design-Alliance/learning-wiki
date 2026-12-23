@@ -54,3 +54,4 @@ Secondary analysis of improvement scores by sex across the three randomized grou
 - [The flipped format alleviates the gender disparity in exam scores: female students underperform males in the standard class but do not differ significantly on two of three exams in the flipped class](flipped-format-alleviates-gender-disparity-exam-scores.md) — related
 - [Scaffolding does not preferentially benefit female students; apparent preferential gain is an artifact of achievement-level composition](scaffolding-gains-level-dependent-not-gender.md) — related
 - [The flipped classroom improvement in respiratory pathophysiology was significant in male students but not in female students, and males outperformed females in 2018](fc-gender-difference-improvement.md) — related
+- [Males reported significantly higher engagement and total immersion than females in the MAR n-back game](males-higher-engagement-total-immersion-mar-game.md) — related

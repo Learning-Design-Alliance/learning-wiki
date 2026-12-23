@@ -51,3 +51,4 @@ Mixed ANOVA with time (pre/post) as within-subjects and group (VR vs control) as
 - [VR training improved real-world quality of table tennis skills (technique, consistency, coordination) more than no training (d = 1.10)](vr-training-improves-skill-quality.md) — related
 - [In an eight-week PSAU pilot, the adaptive gamified group outperformed the control group on post-test scores](adaptive-gamified-posttest-gains-psau.md) — related
 - [No significant instruction-by-time interaction was found on the discourse completion test](dct-no-interaction-instruction-time.md) — related
+- [VR-trained novices achieve a higher overall table tennis test battery score than untrained controls](vr-training-higher-overall-test-battery-score.md) — related

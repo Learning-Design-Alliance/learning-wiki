@@ -52,3 +52,4 @@ Quantitative experiment with 164 preservice teachers in an introductory special 
 - [Video podcast instruction yields higher gain scores than conventional teaching in Educational Psychology among B.Ed students](video-podcast-higher-gain-scores-bed-psychology.md) — related
 - [AI-generated podcasts, both personalized and generalized, received significantly higher Attractiveness ratings than textbook reading](ai-podcasts-more-attractive-than-textbook.md) — related
 - [Personalized AI-generated podcasts produced significantly higher test scores than both generalized podcasts and textbook reading in the Philosophy subject](personalized-podcast-higher-philosophy-test-scores.md) — related
+- [Learning special relativity with a VR space-exploration system yields higher achievement than learning with physics textbooks](vr-spacecraft-relativity-higher-achievement-than-textbook.md) — a narrower finding that bears on this claim

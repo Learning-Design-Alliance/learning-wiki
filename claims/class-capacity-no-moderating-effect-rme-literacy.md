@@ -51,3 +51,4 @@ Moderator analysis of nine large-class and eight small-class studies using the Q
 - [PISA content domain does not significantly moderate the effect of RME on mathematical literacy](pisa-content-no-moderating-effect-rme-literacy.md) — related
 - [RME learning has a large positive overall effect on Indonesian students' mathematical literacy (g = 1.031)](rme-large-positive-effect-mathematical-literacy-indonesia.md) — related
 - [Implementing RME has a large positive overall effect on students' mathematical abilities compared to conventional approaches (g = 0.97)](rme-overall-positive-effect-mathematical-ability.md) — related
+- [Class capacity does not significantly differentiate students' academic achievement in VLR](vlr-class-capacity-not-significant.md) — related

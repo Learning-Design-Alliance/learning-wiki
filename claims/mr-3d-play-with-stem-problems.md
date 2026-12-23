@@ -53,3 +53,4 @@ Authors' argument in the Introduction (type e): mixed reality enables 3D interac
 - [AI-enhanced VR platforms offer immersive learning environments in three-dimensional space](ai-enhanced-vr-platforms-offer-immersive-learning-environments.md) — possibly the same claim (merge candidate)
 - [The authors argue that HoloLens-based mixed reality, by superimposing holograms onto the real world rather than isolating users, preserves haptic feedback and instructor interaction unlike fully immersive VR](mr-hololens-real-world-superimposition-argument.md) — related
 - [Tangible user interfaces' physical manipulatives enhance passage between physical and virtual representations, providing a transition between stages in the reasoning process](tui-manipulatives-physical-virtual-representation-passage.md) — related
+- [VR enables collaborative learning through shared virtual spaces regardless of physical location](vr-shared-virtual-space-collaboration.md) — related

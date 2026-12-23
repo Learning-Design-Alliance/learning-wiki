@@ -52,3 +52,4 @@ PLS-SEM test with 416 students; the path from emotional engagement to active lea
 - [A 2025 systematic review reports that AI tools raising social presence and emotional engagement may improve AI-supported collaborative learning outcomes](emotional-engagement-social-presence-ai-collaborative-learning.md) — related
 - [Learning motivation and perceived social presence are both positively associated with learner engagement in agentic AI-supported online learning](motivation-social-presence-boost-engagement-agentic-ai.md) — related
 - [Engagement influences presence and immersion, with no correlation between presence and immersion](engagement-influences-presence-and-immersion.md) — related
+- [Social presence mediates learning in collaborative tasks with superlinear growth relative to collaboration density, exceeding its mediating role in independent tasks](social-presence-superlinear-collaborative-tasks.md) — related

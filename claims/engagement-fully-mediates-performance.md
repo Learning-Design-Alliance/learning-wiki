@@ -55,3 +55,4 @@ SEM bootstrap mediation analysis (AMOS); indirect effects significant, e.g., tec
 - [Cognitive and behavioral engagement fully mediate the relationship between students' academic self-perceptions and academic achievement](engagement-mediation-academic-self-perceptions-achievement.md) — related
 - [Learning input and learning support mediated the online teaching intervention's effect on LPCFL](mediation-learning-input-support-lpcfl.md) — related
 - [Teacher performance fully mediates the effect of instructional leadership on student achievement](tp-fully-mediates-il-student-achievement.md) — related
+- [VR adoption completely mediates the effect of cognitive engagement on test performance but does not mediate the effect of emotional engagement](vr-complete-mediation-cognitive-not-emotional.md) — related

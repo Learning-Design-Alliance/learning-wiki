@@ -9,6 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: weak
 newest_evidence: 2025
+source_checked: 2026-12-23
 sources:
   - id: shilling-v-2025
     resource: "https://doi.org/10.1186/s12909-025-06726-6"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` 12 of 20 students preferred completing the module as virtual learning rather than traditional teaching, and 15 of 20 preferred the VR headset over the desktop app irrespective of allocated modality. [→ Shilling V 2025](#shilling-v-2025)
