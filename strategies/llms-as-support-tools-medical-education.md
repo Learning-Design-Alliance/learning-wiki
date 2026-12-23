@@ -62,6 +62,7 @@ Based on the demonstrated consistency gap, the authors recommend that AI systems
 - [Apply human quality-check supervision before deploying LLM-generated hint content in tutoring systems](human-quality-checks-for-llm-hints.md)
 - [Use multimodal AI-supported simulation as a supplement to educator-guided empathic communication training, with educator oversight of feedback interpretation](ai-simulation-supplement-to-educator-training.md)
 - [Practical recommendations for integrating Gen-AI into primary science reading](gen-ai-science-reading-integration-recommendations.md)
+- [Prioritize human-in-the-loop implementation of AI-based assessment, particularly in high-stakes evaluation](human-in-the-loop-ai-assessment-implementation.md)
 
 ## Examples
 -

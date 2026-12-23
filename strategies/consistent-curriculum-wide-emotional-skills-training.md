@@ -47,6 +47,7 @@ The article's forward-looking recommendation is that emotional skills training f
 
 - [Design RaT programs as longitudinal, integrated curricula with structured instruction, direct practice, formative feedback, and ongoing coaching](longitudinal-integrated-rat-program-design.md)
 - [Share digital curriculum content with parents and train all school professionals on related socio-emotional competencies to support generalization](share-sel-digital-content-parents-school-professionals.md)
+- [Embed social-emotional learning within problem-based learning rather than implementing it as a stand-alone programme](embed-sel-within-pbl-strategy.md)
 
 ## Examples
 -

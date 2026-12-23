@@ -56,6 +56,7 @@ The article's methodological recipe: generate a preliminary indicator pool from 
 - [Cross-cultural adaptation procedure combining two-round Delphi expert judgment, semantic pilot testing, and preliminary psychometric evaluation](delphi-semantic-pilot-cross-cultural-adaptation-strategy.md)
 - [Five-step systematic literature review approach for identifying usability evaluation dimensions](slr-five-step-usability-review-strategy.md)
 - [Run a multi-round Delphi with a mixed student-and-expert panel to build consensus on a contested construct](three-round-delphi-mixed-panel-consensus.md)
+- [Develop instructional models through systematic synthesis of recent studies plus expert validation](systematic-synthesis-expert-validation-rd-strategy.md)
 
 ## Examples
 -

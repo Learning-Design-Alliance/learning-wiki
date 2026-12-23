@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q4`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q4 i1` Undergraduates randomly allowed to use generative AI while learning an unfamiliar topic score 7.2 pp (0.28 SD) higher on an immediate unaided knowledge test than the AI-forbidden control group. [→ Zara Contractor and Germán Reyes 2026](#zara-contractor-and-german-reyes-2026)
@@ -84,3 +84,5 @@ Intent-to-treat estimate from a proctored, in-person randomized experiment (211 
 - [In high-school mathematics, standard and guarded GPT access raised assisted practice scores by 13.7 and 36.1 percentage points over control, but neither arm showed an adjusted unaided exam advantage](gpt-practice-gains-not-unaided-exam-advantage.md) — related
 - [In one uncontrolled pre-post study, student-teachers' total knowledge-test scores rose significantly from pre-test to post-test after an AI-assisted task in which ChatGPT was a peer-like group member, with the clearest rise in technology-related knowledge](chatgpt-peer-task1-knowledge-gain.md) — a narrower finding that bears on this claim
 - [Socratic LLM tutoring improved learning on practice-aligned transfer questions by 0.24 SD relative to explanation-only feedback conditions](socratic-tutoring-practice-aligned-transfer-benefit.md) — related
+- [The tutoring package produced positive effects on English (0.238 SD), AI knowledge (0.309 SD), and the independent third-term school exam (0.206 SD), but the digital-skills estimate was imprecise](generative-tutoring-domain-effects-english-ai-school-exam.md) — related
+- [Assignment to a six-week teacher-guided generative tutoring package raised overall assessment scores by 0.310 SD in resource-limited urban Nigerian secondary schools](generative-tutoring-package-overall-assessment-gain-nigeria.md) — related

@@ -48,3 +48,4 @@ Chi-square tests of independence with Holm correction across 19 binary belonging
 - [Teaching practices are associated with sense of belonging: higher group work characterizes agreement on most items that differ](group-work-belonging-simplex.md) — related
 - [Students in in-person sections report more helpful and fewer unhelpful aspects than students in remote sections](in-person-more-helpful-perceptions.md) — related
 - [Discussion section attendance significantly increases agreement with 10 of 19 sense of belonging items](attendance-predicts-belonging.md) — related
+- [Sociodemographic and vocational factors differentiate students with medium versus high sense of professional belonging](sociodemographic-factors-sense-of-belonging-medical-students.md) — related

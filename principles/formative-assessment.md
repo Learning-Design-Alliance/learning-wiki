@@ -44,7 +44,7 @@ sources:
 # Formative Assessment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 88 claims (59 for, 29 mixed) · 85 studies (34 causal, 15 review, 14 quant-synthesis, 8 design, 6 associational, 6 theoretical, 2 qualitative), `q1`–`q4` · 22 of 85 report an effect size · 73 claims rest on one study
+> **Evidence** · 6 claims (6 for) · 4 studies (1 causal, 1 quant-synthesis, 1 review, 1 theoretical), `q2`–`q3` · 0 of 4 report an effect size · 4 claims rest on one study
 
 ## Description
 
@@ -177,6 +177,8 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Peer tutors receiving structured formative assessment reported significantly lower teaching anxiety than control tutors (η2 = 0.14)](../claims/pal-fa-tutor-teaching-anxiety-reduced.md) [+W] — attached 2026-12-12 from Zhang D et al. (2025), which proposed "Embed structured formative assessment (Mini-CEX, DOPS, and reflective teaching journals with faculty feedback) within peer-assisted learning to raise teaching quality and learner outcomes".
 - [Grading one-minute papers is associated with worse subsequent test performance, so non-grading is recommended](../claims/grading-omp-worsens-performance.md) [+W] — attached 2026-12-13 from David R. Stead (2005), which proposed "The one-minute paper should be kept anonymous and ungraded because anonymity encourages open responses and grading reduces learning value"; tests this page's relationship.
 - [An anonymous, unchanging one-minute paper shows a sizeable decline in completion over the first few consecutive lectures](../claims/anonymous-omp-response-rates-decline-with-overuse.md) [~W] — attached 2026-12-13 from David R. Stead (2005), which proposed "The one-minute paper should be kept anonymous and ungraded because anonymity encourages open responses and grading reduces learning value".
+- [A cluster randomized trial in Hong Kong found that after 6 hours of teacher training, a formative-assessment-based intervention improved children's locomotor skills and overall fundamental movement skill proficiency relative to controls](../claims/formative-assessment-teacher-training-improves-fms.md) [+W] — attached 2026-12-23 from Tu Y et al. (2026), which proposed "Complement physical fitness testing with formative motor competence assessment that identifies learning needs and records progress rather than ranking children"; tests this page's relationship.
+- [First-year dental students who mastered all the incentivized weekly formative quizzes (Responders) scored higher on raw summative examinations than those who did not, across all three evaluation periods](../claims/responders-higher-raw-summative-scores.md) [+W] — attached 2026-12-23 from Beyer-Soto A et al. (2026), which proposed "Scale coordinated formative assessment in large courses by leveraging existing institutional infrastructure rather than new tools"; tests this page's relationship.
 
 ## Source verification and open tests
 
@@ -189,7 +191,7 @@ The examples are local design instances, not additional observations from those 
 # Analyze Student Dialogue Turns as Formative Assessment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 1 claim (1 mixed) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 6 claims (6 for) · 4 studies (1 causal, 1 quant-synthesis, 1 review, 1 theoretical), `q2`–`q3` · 0 of 4 report an effect size · 4 claims rest on one study
 
 ## Description
 The article argues that student turns in tutoring dialogues, not only tutor turns, should be analyzed, because open-ended student discourse may reveal flaws in knowledge and specific misconceptions. "Therefore, analyzing student dialogue turns can be a form of formative assessment to help tutors and AI-powered chatbots understand student progress and provide more targeted feedback." The dialogueKT framework operationalizes this by viewing dialogues "as sequences of (formative) assessments".
@@ -229,7 +231,7 @@ The article argues that student turns in tutoring dialogues, not only tutor turn
 # Use formative evaluation through student-teacher conferences to support learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · no claims cited
+> **Evidence** · 6 claims (6 for) · 4 studies (1 causal, 1 quant-synthesis, 1 review, 1 theoretical), `q2`–`q3` · 0 of 4 report an effect size · 4 claims rest on one study
 
 ## Description
 The article recommends conferences and feedback through which the student is informed of progress, and by which the student develops a framework for evaluating his own progress — what it calls 'formative' evaluation. It argues this makes a more significant contribution to the student's education than a final grade and is indispensable to the learning process. Contract grading is presented as a structure that makes such formative evaluation central.
@@ -269,7 +271,7 @@ The article recommends conferences and feedback through which the student is inf
 # Pair interpersonal audio discussion activities with instructor feedback and structured self-assessment to support pronunciation development in introductory L2 courses
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 6 claims (6 for) · 4 studies (1 causal, 1 quant-synthesis, 1 review, 1 theoretical), `q2`–`q3` · 0 of 4 report an effect size · 4 claims rest on one study
 
 ## Description
 The article recommends that pronunciation-focused audio discussions be embedded in a feedback-supported environment: students complete recorded discussions, receive instructor feedback on accuracy, fluency, comprehensibility, and overall performance, then complete self-assessment forms and journals. The study highlights "the importance of the need for activities that focus solely on spoken language followed by feedback that also accomplish the communicative goals of today's L2 classrooms." Self-assessment urged learners to become more reflective and independent and enabled closer monitoring of participation.

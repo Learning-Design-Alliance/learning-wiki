@@ -13,7 +13,7 @@ generated:
 # Reading Fluency
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 197 claims (125 show a difference, 34 mixed, 38 no difference) · 120 studies (67 causal, 18 associational, 15 review, 14 quant-synthesis, 4 design, 2 theoretical), `q1`–`q4` · 38 of 120 report an effect size · 192 claims rest on one study
+> **Evidence** · 196 claims (124 show a difference, 33 mixed, 39 no difference) · 120 studies (67 causal, 18 associational, 15 review, 14 quant-synthesis, 4 design, 2 theoretical), `q1`–`q4` · 38 of 120 report an effect size · 191 claims rest on one study
 
 ## Description
 Reading fluency is reading text accurately, at an appropriate rate and smoothly, whether silently or aloud. It rests on the word-level skills beneath it: [decoding](decoding.md), orthographic processing, phonological processing, [morphological awareness](morphological-awareness.md) and an understanding of [syntax](syntax.md). It is measured by counting words read correctly within a time limit and by having students read passages aloud, scored for accuracy and rate.
@@ -237,6 +237,8 @@ It is part of the wiki's broader [reading and language](reading-and-language.md)
 - [Reading automaticity (CWPM) rose from pre-test to post-test on trained texts after an adapted repeated reading intervention in one group of adolescents with intellectual disability without a comparison group](../claims/rr-intervention-increases-cwpm-trained-texts-id.md) [+W] — measured as an outcome of the instruction studied
 - [Automaticity gains from repeated reading generalize and are maintained on untrained texts with large effect sizes](../claims/rr-automaticity-gains-generalize-untrained-texts.md) [+W] — measured as an outcome of the instruction studied
 - [Errors per minute fell moderately during repeated reading in adolescents with intellectual disability but returned toward baseline on untrained texts](../claims/rr-epm-accuracy-small-or-null-generalization.md) [~W] — measured as an outcome of the instruction studied
+- [Second graders in a class given visual-search training had higher adjusted post-test Arabic reading accuracy than children in business-as-usual classes](../claims/visual-search-training-improved-arabic-reading-accuracy.md) [+M] — measured as an outcome of the instruction studied
+- [Visual-search training did not produce a between-group difference in Arabic reading speed, consistent with no speed–accuracy trade-off being observed](../claims/visual-search-training-reading-speed-no-difference.md) [-M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Test of Word Reading Efficiency (TOWRE)** (Torgesen et al., 1999): number of printed words read correctly in 45 seconds.

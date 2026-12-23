@@ -68,3 +68,4 @@ Fisher's LSD post hoc analysis of interaction effects in the same 2×2 ANOVA fou
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
 - [Students taught with the animation model significantly outperformed traditionally taught control students on the ATP generation post-test](animation-outperformed-traditional-instruction-atp-achievement.md) — related
 - [Mathematical knowledge on the geometry ethnomathematical task did not increase significantly after the intervention](pbedm-geometry-task-no-significant-gain.md) — reports the opposite
+- [Geometry scores did not differ between DMP and GP pupils](geometry-no-difference-dmp-gp.md) — related

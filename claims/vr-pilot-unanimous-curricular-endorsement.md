@@ -55,3 +55,4 @@ Table 2 presents matched pre- and post-intervention open reflections of the 11 s
 - [Trainees reported improved skills and self-confidence and supported making the at-home curriculum part of regular residency training](questionnaire-supports-curriculum-adoption.md) — related
 - [Self-reported pre/post feedback on a Docker training event showed a perceived improvement in knowledge, but the measure only probes self-reported learning](docker-training-self-reported-knowledge-gain.md) — related
 - [Students perceived improvements in academic reading, writing, presentation, collaboration, and digital literacy skills after the immersive flipped course](immersive-flipped-perceived-learning-outcomes.md) — related
+- [Students did not engage with the intervention uniformly: some reported initial difficulty with structured reflection and persistent hesitation despite the simulated environment](uneven-engagement-3c-reflection.md) — reports the opposite

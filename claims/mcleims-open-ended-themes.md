@@ -9,6 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-23
 sources:
   - id: liu-hsin-liang-2026
     resource: "https://doi.org/10.1186/s12909-026-09412-3"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Thematic analysis of 97 open-ended responses identified realism as the most common theme, followed by simulation patients and interprofessional collaboration. [→ Liu Hsin-Liang 2026](#liu-hsin-liang-2026)
@@ -76,3 +77,4 @@ Thematic analysis of open-ended responses from 97 students (response rate 89.8%)
 - [Collaboration among team members and faculty support were the primary enabling factors reported by students](collaboration-faculty-support-enabling-factors.md) — related
 - [Participants cited immersion, interactivity, and accessibility as engagement factors in post-test qualitative feedback](immersion-interactivity-accessibility-drivers.md) — related
 - [Thematic analysis of cadets' reflections yields three themes: theory–practice integration, confidence and professional readiness, and safety awareness and teamwork](onboard-training-reflections-three-themes.md) — related
+- [Students' free-text comments described presence, closer observation, instructor-supported interactivity, and standardization benefits, with minor technical and comfort issues](free-text-comments-benefits-and-minor-issues-immersive-video.md) — related

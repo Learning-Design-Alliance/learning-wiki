@@ -53,6 +53,7 @@ The authors recommend moving beyond online lectures toward dedicated online modu
 - [Design blended preceptor education by combining web-based modules with face-to-face case-based learning and planning logistics in the initial design phase](blend-wcp-case-based-preceptor-training-strategy.md)
 - [Intensify communication-skills training, including telephone- or internet-based physician-patient interaction, and integrate telemedicine via dedicated modules](intensify-communication-and-telemedicine-training.md)
 - [International resident fellowship model for developing shared online pathology teaching content](resident-fellowship-content-development-strategy.md)
+- [Blend digitally mediated learning for conceptual content with face-to-face instruction for practical skill development](blend-digital-conceptual-face-to-face-practical.md)
 
 ## Examples
 -

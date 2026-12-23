@@ -29,7 +29,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 4 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q1 i?` Children can imitate a series of actions far beyond the boundaries of their own possibilities, though not infinitely, which is what makes teaching effective. [→ Seng 1997](#seng-1997)
+`q1 i?` Children can imitate a series of actions far beyond the boundaries of their own possibilities, though not infinitely, and can, to a point, profit from instruction (Vygotsky's argument, as this review reports it). [→ Seng 1997](#seng-1997)
 
 ## Evidence
 

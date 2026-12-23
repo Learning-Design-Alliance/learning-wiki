@@ -55,3 +55,4 @@ Cross-study synthesis observation spanning five studies of RR with models and ma
 - [No speed–comprehension trade-off was detected: speed did not predict comprehension on children's fastest passage, and comprehension did not differ between their fastest and slowest spacing passages](no-speed-comprehension-tradeoff-children.md) — related
 - [Faster rate of learning may be negatively related to long-term retention (efficiency-effectiveness trade-off)](learning-rate-retention-tradeoff.md) — a broader claim this one bears on
 - [Repeated reading is associated with positive outcomes in reading rate, accuracy, and comprehension for elementary students with LD](rr-positive-outcomes-students-with-ld.md) — a broader claim this one bears on
+- [Visual-search training did not produce a between-group difference in Arabic reading speed, consistent with no speed–accuracy trade-off being observed](visual-search-training-reading-speed-no-difference.md) — related

@@ -72,3 +72,4 @@ The four profiles were labeled from standardized means: Consistent Achievers (n 
 - [Counts of specific tool-use events (WorkTime, Command, Compile, Editor, Profiler, IDE) correlate positively and significantly with final course grade](tool-use-events-correlate-with-final-grade.md) — related
 - [K-means clustering of admissions data yields four student signatures distinguished mainly by uGPA level and trajectory](four-medical-student-signatures-clustering.md) — related
 - [A 'struggling students' cluster shows high adaptive engagement yet low mathematics scores, contrary to prior findings](struggling-students-cluster-low-math-scores.md) — related
+- [Four decision-trajectory profiles differ in their association with analytical problem-solving success](trajectory-profiles-associated-with-problem-solving-success.md) — related

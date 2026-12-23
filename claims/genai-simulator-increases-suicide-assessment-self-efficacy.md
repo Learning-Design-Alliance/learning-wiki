@@ -58,3 +58,5 @@ Paired-sample t-test in a before-after pilot study of 27 psychiatrists using the
 - [In an interprofessional needs assessment, all 32 learners showed significant self-efficacy improvements and feedback redirected the simulation toward early-career medical students](needs-assessment-32-learners-self-efficacy.md) — related
 - [The brief gatekeeper training produces significantly greater improvement in suicide-prevention self-efficacy than an attention control](brief-gatekeeper-training-self-efficacy-gains.md) — related
 - [The brief praise training significantly increased teachers' self-efficacy scores](praise-training-increased-teacher-self-efficacy.md) — related
+- [More practice time was the most common improvement requested after a 20-minute GenAI safety-planning simulation (6 of 20 professionals)](open-ended-feedback-simulator-useful-innovative-time-limited.md) — related
+- [Willingness to actively manage patients experiencing suicidal ideation significantly increased after a single simulator session, while other self-ratings did not change significantly](simulator-session-increased-willingness-manage-suicidal-patients.md) — related

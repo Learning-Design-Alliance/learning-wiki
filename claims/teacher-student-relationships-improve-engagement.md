@@ -194,3 +194,4 @@ A narrative review reports this meta-analysis of more than 90 PreK–12 articles
 - [Teacher behavior showed no correlation with student learning gain in the intervention](teacher-behavior-uncorrelated-with-learning-gain.md) — related
 - [School belonging shows small-to-moderate positive correlations with motivational, social-emotional and behavioural outcomes (r between .30 and .39)](school-belonging-motivational-social-behavioural-correlations.md) — a narrower finding that bears on this claim
 - [Intervention effects are stronger for proximal teacher outcomes than for student learning](proximal-outcomes-stronger-than-student-learning.md) — related
+- [Quality of instructional practices is strongly associated with teacher-student relationships in crisis-affected schools](instructional-quality-associated-teacher-student-relationships.md) — related

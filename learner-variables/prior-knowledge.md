@@ -13,7 +13,7 @@ generated:
 # Prior Knowledge
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 359 claims (216 show a difference, 93 mixed, 50 no difference) · 290 studies (107 causal, 58 associational, 43 review, 27 design, 27 theoretical, 15 qualitative, 13 quant-synthesis), `q1`–`q4` · 46 of 290 report an effect size · 339 claims rest on one study
+> **Evidence** · 363 claims (217 show a difference, 95 mixed, 51 no difference) · 293 studies (108 causal, 59 associational, 43 review, 28 design, 27 theoretical, 15 qualitative, 13 quant-synthesis), `q1`–`q4` · 47 of 293 report an effect size · 343 claims rest on one study
 
 ## Description
 A learner's existing domain knowledge in the subject area before instruction begins — the organized network of concepts, procedures, and experiences that new learning must connect to. It is typically operationalized as a pretest score, a standardized prior-achievement measure, or instructor-rated expertise level, and functions as the single strongest predictor of learning gains in most instructional research [~S]. Prior knowledge is the learner-side variable that drives the [Expertise Reversal Effect](../theories/expertise-reversal-effect.md): the same technique that helps novices can hinder more knowledgeable learners.
@@ -399,6 +399,10 @@ The Learner Variability Navigator's Core Academic Literacies factor belongs here
 - [Students with lower sentence-copying pretest scores benefited more from Sentences on that outcome](../claims/sentences-copying-pretest-moderation.md) [+M] — an instructional effect differs with it
 - [In the high expertise condition, entropy for role O2 was significantly lower than in the low expertise after the tips condition, opposite to the pattern for role O3](../claims/o2-entropy-opposite-pattern-basketball.md) [~M] — learners who differ on it differ in outcomes
 - [The coefficient of variation in the distance between the key player and each other player is significantly larger in the high expertise condition than in the low expertise before the tips condition](../claims/cv-distance-key-player-higher-expertise.md) [+M] — learners who differ on it differ in outcomes
+- [Fixation duration during ECMO priming steps tended to increase in the order of experts, novices with appropriate performance, and novices with inappropriate performance](../claims/fixation-duration-increases-expert-appropriate-inappropriate.md) [+M] — learners who differ on it differ in outcomes
+- [In first grade, the intervention advantage in writing decreased as pretest score increased; the same pattern for vocabulary and sound counting was less certain](../claims/first-grade-condition-pretest-moderation-writing-sound-counting.md) [~M] — an instructional effect differs with it
+- [In Level 5, the intervention benefit for sound identification and letter knowledge decreased as pretest score increased but stayed significant at low, medium, and high levels](../claims/level5-letter-knowledge-sound-identification-pretest-moderation.md) [~M] — an instructional effect differs with it
+- [No significant differences between novice and experienced signers on any of the five usability items](../claims/sl-usability-novice-experienced-no-difference.md) [-M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Does knowing more beforehand mean learning more from the instruction?* [Prior Knowledge Determines New Learning](../claims/prior-knowledge-determines-new-learning.md) [+M]

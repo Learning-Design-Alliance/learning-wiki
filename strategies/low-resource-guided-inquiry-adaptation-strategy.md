@@ -17,7 +17,7 @@ sources:
 # Adapt guided inquiry laboratory instruction to resource-limited settings using locally available materials, virtual labs, and teacher training
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (6 for) · 2 studies (1 causal, 1 theoretical), `q1`–`q2` · 0 of 2 report an effect size · 6 claims rest on one study
+> **Evidence** · 7 claims (7 for) · 3 studies (1 causal, 1 design, 1 theoretical), `q1`–`q2` · 0 of 3 report an effect size · 7 claims rest on one study
 
 ## Description
 The article recommends that resource-limited schools implement guided inquiry laboratory instruction by using locally available materials for cost-effective experiments, incorporating virtual laboratory tools to simulate processes that limited equipment cannot support, and providing comprehensive teacher training in inquiry-based pedagogy. It also recommends gender-sensitive teaching practices so that both boys and girls participate actively in inquiry-based learning.
@@ -61,6 +61,7 @@ The article recommends that resource-limited schools implement guided inquiry la
 - [Combine a virtual laboratory with a physical experimental system so students develop their own understanding of the phenomenon](virtual-lab-plus-experiment-acoustics-strategy.md)
 - [Integrate virtual laboratories into biology lessons as a supplementary resource with teacher training and technical support](virtual-lab-supplementary-integration-strategy.md)
 - [Emphasize resourceful adaptation of evidence-based techniques using locally available materials in low-resource rehabilitation training](resourceful-adaptation-low-resource-rehab-techniques.md)
+- [Adapt the molecular biology experimental design to alternative model organisms (mammalian cell culture, zebrafish embryos, or bacteria) when budget or fly availability limits implementation](alternative-model-organism-molecular-lab-adaptation.md)
 
 ## Examples
 -

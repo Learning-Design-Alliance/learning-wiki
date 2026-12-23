@@ -70,3 +70,4 @@ Independent-samples t-test comparing the ChatGPT-integrated experimental group w
 - [Vocational students whose humanities course added ChatGPT scored higher on behavioral, cognitive and affective engagement than a traditionally taught group in a 10-week quasi-experiment](chatbot-raises-three-engagement-dimensions-vocational-humanities.md) — related
 - [EFL learners in a game-based class reported stronger directed motivational currents after 8 weeks than a traditionally taught class did](gbl-raises-dmc-levels.md) — related
 - [AI-enhanced EFL instruction showed no significant advantage over conventional instruction in undergraduates' self-reported social competence](no-social-competence-gain-ai-efl.md) — related
+- [AI-enhanced instruction raised learners' self-reported motivation with a large effect](ai-instruction-raises-motivation.md) — related

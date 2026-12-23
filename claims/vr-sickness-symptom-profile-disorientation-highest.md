@@ -52,3 +52,4 @@ Meta-analysis pooling SSQ subscale means across 38 experiments reporting subscal
 - [Players reported spatial unawareness and disorientation in VR, with Explorers more likely to experience it](spatial-unawareness-in-vr-explorers.md) — related
 - [Simulator sickness onset tracked fast camera movement, beginning in the 4th minute and peaking in the 8th minute of the 360° video](ss-onset-tracks-fast-movement.md) — related
 - [HMD use produced higher simulation sickness than a triple-monitor set-up in simulated driving](hmd-higher-simulation-sickness.md) — related
+- [Each viewpoint-sharing technique produced distinct comfort complaints: disorientation for teleport, sickness for streaming video, and distance concerns for Model Movement](viewpoint-technique-complaint-profiles.md) — related

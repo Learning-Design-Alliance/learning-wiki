@@ -80,3 +80,4 @@ Semi-structured interviews with eight purposively selected respondents, each las
 - [Students in the AI-assisted model reported anxiety about loss of epistemic authority, heightened cognitive load, and difficulty interpreting chatbot responses](chatbot-cognitive-epistemic-concerns.md) — related
 - Thematic analysis of reflective essays corroborated the expert ratings, with practical applicability and confidence with digital tools most frequently noted — related
 - [Thematic analysis of interviews identified three themes on ChatGPT's role: intelligent personal assistant, self-confidence, and laissez-faire attitude](interview-themes-chatgpt-role-telecollaboration.md) — related
+- [Qualitative interviews showed students perceived improved AI transparency, adaptive learning, sustainability awareness, human-AI collaboration, and workforce preparedness](egaie-qualitative-five-themes.md) — related

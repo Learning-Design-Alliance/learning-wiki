@@ -74,3 +74,4 @@ Respondent-perception findings from interviews and site visits across grantee si
 - [Staff perception of REACT as research rather than a clinical initiative impeded long-term uptake](react-perceived-as-research-impeded-uptake.md) — related
 - [Volunteer-based EDI work proved hard to sustain: the planned MDN 'playbook' of EDI practices was abandoned for lack of time, and the network pivoted to monthly-meeting and Slack knowledge sharing](mdn-volunteer-burden-playbook-abandoned.md) — related
 - [Centralized gifted education achieves institutional coherence but standardized testing may narrow the operational definition of giftedness](centralized-model-coherence-testing-constraint.md) — related
+- [Administrators judged the model appropriate, feasible, correct, and useful, but flagged funding, staffing, bureaucracy, and long-term sustainability constraints](cipp-administrator-evaluation-constraints.md) — related

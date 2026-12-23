@@ -75,3 +75,4 @@ Correlation analysis of the neuroticism factor across models: negative and weak 
 - [All five Big Five personality traits significantly predict academic achievement among medical master's students](big-five-traits-predict-achievement-medical-postgraduates.md) — related
 - [Big Five traits correlate significantly with Academic Behavioural Confidence subscales, positively except neuroticism, with conscientiousness showing the strongest correlations](big-five-correlations-academic-behavioural-confidence.md) — related
 - [Personality traits correlate with GPA: openness, agreeableness and conscientiousness positively, neuroticism negatively, per the review's report](personality-traits-correlate-with-gpa.md) — related
+- [Cooperation scores correlate positively with all five personality traits](cooperation-correlates-with-all-five-traits.md) — related

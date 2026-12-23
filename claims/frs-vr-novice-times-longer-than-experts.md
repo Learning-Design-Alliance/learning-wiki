@@ -56,3 +56,5 @@ One-sample t tests comparing 16 novices' first-attempt times to expert means acr
 - [On a baseline vaginal cuff suturing task, experts perform significantly faster and score significantly better than novices](maisurge-baseline-suturing-experts-faster.md) — related
 - [Novice medical students required far more time and clutch use on robotic tasks than an expert benchmark](novice-expert-performance-gap-robotic-tasks.md) — related
 - [Novices reached expert-benchmark performance levels on the four construct-valid tasks between the eighth and tenth repetition](novices-reach-benchmark-eight-to-ten-repetitions.md) — related
+- [VR novices complete VR assembly tasks slower than operators with prior VR experience](vr-novices-slower-assembly-completion.md) — related
+- [Novice trainees take longer to complete a VR rear-side aircraft inspection than a front-side inspection](vr-rear-side-inspection-longer-completion-time.md) — related

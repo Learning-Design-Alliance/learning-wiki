@@ -48,3 +48,4 @@ H2 comparison of TG1 vs TG2: "our results do not reveal any significant differen
 - [WritingTutor with high learner control was rated easier to use than static tutoring (TG1 vs CG), but not after Bonferroni correction.](cts-high-learner-control-ease-of-use-tg1-cg.md) — related
 - [TG1 rated learning enjoyment higher than CG (d = 0.49), not significant after Bonferroni correction.](cts-high-learner-control-enjoyment-tg1-cg.md) — related
 - [No significant difference in essay-assessment learning gains between TG1 and CG.](cts-learner-control-no-learning-outcome-gain.md) — related
+- [The UDL-only training group did not differ significantly from the control group in adjusted posttest lesson-plan scores](tg1-udl-only-no-adjusted-gain-over-control.md) — related

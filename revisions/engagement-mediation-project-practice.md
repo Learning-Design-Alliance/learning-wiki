@@ -1,0 +1,9 @@
+---
+type: revisions
+page: ../claims/engagement-mediation-project-practice.md
+---
+
+# Revision history: [claims/engagement-mediation-project-practice](../claims/engagement-mediation-project-practice.md)
+
+### 2026-12-23 · ingest · process:wiki-ingest
+Ingested from oa-w7221779613 (Course-embedded AI-augmented teaching is associated with engagement and performance in software education) via eval_harness.py + ingest_extractions.py

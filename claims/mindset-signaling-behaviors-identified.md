@@ -56,3 +56,4 @@ Narrative review reporting the behavior taxonomy from Muenks and Yan (2024)—co
 - [Students overwhelmingly categorize specific teaching practices as signaling growth versus fixed instructor mindsets](teaching-practices-signal-mindset-to-students.md) — related
 - [Student buy-in matters for PER-based pedagogies: explicitly discussing that struggling is integral to learning, and improving students' attitudes and beliefs about physics, supports motivation and learning](student-buy-in-struggle-physics-beliefs.md) — related
 - [Peer praise and support centered on effort framed setbacks as aspects of learning overcome with persistence](peer-effort-praise-frames-setbacks-as-learning.md) — related
+- [Effects of the resourcefulness framing were largely specific to the targeted resource, with no meaningful effects on broader motivational measures](framing-effects-resource-specific.md) — related

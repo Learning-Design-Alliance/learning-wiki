@@ -81,3 +81,4 @@ Wilcoxon signed-rank tests on self-reported perceived competence (15 items, Cron
 - [Self-confidence questionnaire totals were higher after high-fidelity simulation than before it among 177 complete pairs](post-simulation-confidence-endorsement-increase-nursing-simulation.md) — related
 - [A confidence–competence mismatch was observed after VR training, with perceived abilities exceeding objective performance in some domains](vr-bess-confidence-competence-mismatch.md) — related
 - [Medical students' perceived behavioural control over self-care rose from before to after an online professionalism workshop, with no comparison group at that point](proper-pbc-self-care-improvement.md) — related
+- [Medical students rated their rhythm-analysis competence higher after gamified VR training (median 8.0) than they recalled it being before (5.0)](vr-als-training-self-rated-competence-gain.md) — related

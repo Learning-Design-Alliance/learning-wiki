@@ -47,3 +47,4 @@ One-way ANOVA on behavioral intention by discipline shows Humanities students hi
 - [Learning motivation is positively associated with acceptance outcomes for AI-assisted English learning tools in adjusted regression models](learning-motivation-positive-ai-english-acceptance.md) — related
 - [Gender, age and English proficiency show nuanced group differences in chatbot attitudes and concerns](gender-age-proficiency-chatbot-differences.md) — related
 - [STEM students report higher behavioural intention to use e-learning than non-STEM students](stem-students-higher-intention-elearning.md) — reports the opposite
+- [Humanities educators showed significantly larger net gains in Perceived Usefulness and Behavioral Intention than STEM educators after training](humanities-larger-net-gains-ai-training.md) — related

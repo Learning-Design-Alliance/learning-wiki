@@ -74,6 +74,10 @@ Dual Coding Theory proposes that verbal and nonverbal information can be process
 - [First graders in a class taught letters with embedded picture mnemonics recognised letters faster than those in two conventional classes (large difference, partial η2 = 0.355)](../claims/embedded-picture-mnemonics-letter-recognition-speed-turkish-first-graders.md) [+W] — attached 2026-12-23 from Kalender B (2026), which proposed "Integrated Dual Coding Theory and Cognitive Load Theory account of embedded picture mnemonics as referential connections that reduce extraneous cognitive load".
 - [Design demonstration videos with textual and visual cues and pair them with supplementary explanatory videos](../strategies/cued-supplemented-demonstration-video-design.md)
 
+## Examples
+
+- [Delaying the verbal explanation after images and text appear in instructional vocabulary videos](../strategies/delayed-explanation-after-visuals-strategy.md)
+
 ## Related Theories
 
 - [Cognitive Load Theory](cognitive-load-theory.md)

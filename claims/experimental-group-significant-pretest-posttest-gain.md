@@ -50,3 +50,4 @@ Wilcoxon Signed Ranks Test on the 44-student experimental group's pre- and post-
 - [Within the experimental group, achievement scores rose significantly from pre-test to post-test after Multiple Intelligence Theory-based instruction](mi-group-pretest-posttest-gain.md) — related
 - [The experimental group's academic achievement rose significantly from pre-test to post-test under activity-based poster teaching](poster-group-significant-pre-post-gain.md) — related
 - [Within the VR experimental group, pretest-to-posttest scores improved significantly (Z = –2.564, p = .010)](vr-group-significant-within-group-gain.md) — related
+- [The experimental group's total ATSS mean rose from 83.59 at pretest to 90.59 at post-test and 91.79 at delayed post-test, while the comparison group changed only from 82.62 to 83.62.](edp-mcbl-descriptive-atss-gains-persist-delayed.md) — related

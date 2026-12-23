@@ -50,3 +50,4 @@ Anonymous author-designed yes/no questionnaire (Cronbach's alpha 0.78) administe
 - [In the same RCT, the experimental group reported higher scores than the control group across all five dimensions of teaching satisfaction (all P < 0.05)](pbl-virtual-simulation-satisfaction-all-dimensions-trauma-orthopedics.md) — related
 - [Students taught with flipped learning reported significantly higher satisfaction with the education method than traditionally taught students](flipped-learning-higher-satisfaction-patient-safety.md) — related
 - [Ten observable student behaviours representative of agentic engagement can be identified in pre-clinical medical education PBL groups](ten-agentic-engagement-behaviours-medical-pbl.md) — related
+- [Students in the cloud laboratory group reported more favorable self-assessed competency-related learning outcomes across all five questionnaire dimensions (Cronbach's α = 0.87)](cloud-lab-self-reported-competency-outcomes.md) — related

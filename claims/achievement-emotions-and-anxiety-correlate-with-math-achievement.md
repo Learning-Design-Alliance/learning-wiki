@@ -72,3 +72,4 @@ Correlations only, and the authors expect the relationship to run both ways: ach
 - [Post-intervention science motivation correlated positively with science knowledge scores](motivation-knowledge-positive-correlation.md) — a narrower finding that bears on this claim
 - [The affective dimension of mathematics anxiety is more strongly negatively correlated with mathematics achievement than the cognitive dimension in school students](affective-dimension-more-negative-achievement-correlation.md) — a narrower finding that bears on this claim
 - [Mathematics anxiety is more closely related to test anxiety than to academic performance, but is not reducible to test or general anxiety](math-anxiety-related-to-test-anxiety-not-reducible.md) — related
+- [Museum boredom is negatively associated with knowledge acquired during the visit, controlling for prior knowledge (Study 2)](museum-boredom-negative-knowledge-acquisition.md) — related

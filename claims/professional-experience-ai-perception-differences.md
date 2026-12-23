@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Earlier and mid-career teachers report more positive AI perceptions than teachers with 21 or more years of experience, except in personal experiences
-description: Earlier and mid-career teachers report more positive AI perceptions than teachers with 21 or more years of experience, except in personal experiences
+title: "Teachers with 6–10 years of experience report more positive AI perceptions than teachers with 21 or more years, except in personal experiences"
+description: "Teachers with 6–10 years of experience report more positive AI perceptions than teachers with 21 or more years, except in personal experiences"
 id: professional-experience-ai-perception-differences
 status: review
 generated:
@@ -22,7 +22,7 @@ sources:
     rigour: 1
 ---
 
-# Earlier and mid-career teachers report more positive AI perceptions than teachers with 21 or more years of experience, except in personal experiences
+# Teachers with 6–10 years of experience report more positive AI perceptions than teachers with 21 or more years, except in personal experiences
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`

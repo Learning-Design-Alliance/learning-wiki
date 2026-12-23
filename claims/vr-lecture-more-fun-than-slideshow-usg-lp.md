@@ -50,3 +50,4 @@ Dual-site randomized controlled trial of 55 medical students (27 slideshow, 28 V
 - [VR participants report more technical issues and cybersickness symptoms than slideshow participants](vr-technical-issues-cybersickness.md) — related
 - [No statistically significant difference in procedural performance between VR and slideshow lecture groups](vr-slideshow-similar-procedural-performance-usg-lp.md) — related
 - [Focus-group comments portrayed the VR version as enjoyable while the PC version was described as tedious and frustrating](vr-enjoyment-pc-tedium-theme.md) — related
+- [Students without environment-specific VR training report more distraction from interface barriers during VR assessment, while enjoyment and acceptance ratings are similar across groups](interface-barriers-distraction-vr-assessment.md) — related

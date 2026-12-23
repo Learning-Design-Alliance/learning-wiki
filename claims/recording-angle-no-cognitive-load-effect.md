@@ -54,3 +54,5 @@ Mixed-design ANOVA on video cognitive load found no significant main effects, in
 - [Fusing pose information from multiple camera views makes the model's pose-related ratings more robust than single-view human judgements, which are limited by participant angle and initial posture.](multiview-fusion-robust-pose-ratings.md) — related
 - [Poor-quality video production increases learners' cognitive load and decreases learning gains](poor-video-quality-increases-cognitive-load.md) — related
 - [Learners who perform tasks achieve better outcomes than those only viewing informational assets](performing-tasks-better-outcomes-than-viewing.md) — related
+- [Dental students shown first-person-view or hybrid video of a sinus lift reported larger self-efficacy gains than those shown fixed-camera video](fpv-video-greater-self-efficacy-gains.md) — related
+- [Adding fixed-camera video to smart-glasses first-person-view video brought no significant further gain in students' self-rated self-efficacy, higher-order thinking or reflective thinking](hybrid-no-additional-benefit-over-fpv.md) — related

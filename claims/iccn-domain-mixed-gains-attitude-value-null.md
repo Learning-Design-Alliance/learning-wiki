@@ -52,3 +52,4 @@ Domain-level analysis of the same pre/post self-assessment study (N=41). Table 2
 - [Total modified SABS scores did not change significantly after the e-learning, despite significant changes on individual items](elearning-total-sabs-no-significant-change.md) — related
 - [SABS scores of nursing students decreased significantly after simulation-based sexual counseling education, with a significant time effect (F = 113.31, p < 0.001)](sabs-decreased-significantly-after-simulation-sexual-counseling-education.md) — related
 - [Educational level showed no significant relationship with teachers' self-rated information literacy after training](educational-level-not-related-to-literacy-improvement.md) — related
+- [Educators reported no statistically significant change in professional attitude, teaching different learners or UDL-based teaching of each student after a three-session UDL programme](no-change-diversity-udl-practice-clusters.md) — related

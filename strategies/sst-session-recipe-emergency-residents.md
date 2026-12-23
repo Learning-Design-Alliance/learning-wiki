@@ -68,6 +68,7 @@ The article's implementable session recipe: distribute pre-class materials on cr
 - [Use a briefing–simulation–debriefing structure around a clinical virtual simulator scenario in a case-based lesson](briefing-simulation-debriefing-cvs-strategy.md)
 - [Localize scenario-based emergency training with local faculty, translated materials, and debriefings in the local language](localized-contextual-scenario-training-strategy.md)
 - [Derive PBL problems and simulation scenarios from learners' pre-test performance and self-identified concerns, then deliver a low-resource simulation model without high-fidelity equipment](needs-driven-low-resource-pbl-simulation-strategy.md)
+- [AI rehearsal of interviews limited to bounded tasks and fictional scenarios with structured debriefing](ai-rehearsal-limited-task-fictional-scenario.md)
 
 ## Examples
 -

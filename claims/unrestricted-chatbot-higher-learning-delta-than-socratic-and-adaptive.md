@@ -98,3 +98,4 @@ Linear mixed model on all 500 per-question learning-delta change scores with par
 - [Socratic tutoring raised situational interest and judgments of learning relative to explanation-only conditions](socratic-tutoring-raises-interest-and-jol.md) — reports the opposite
 - [Students' perceived ease of use of the Socratic agent decreased significantly while trust did not decline](socratic-agent-ease-of-use-decreased.md) — related
 - [Socratic LLM tutoring improved learning on practice-aligned transfer questions by 0.24 SD relative to explanation-only feedback conditions](socratic-tutoring-practice-aligned-transfer-benefit.md) — related
+- [Prospective biology teachers in a section using an AI Socratic tutor reached higher overall argumentation quality than a section using peer discussion, in a non-randomised comparison](genai-socratic-tutor-higher-argumentation-quality.md) — related

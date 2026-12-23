@@ -63,3 +63,4 @@ Problems in the article itself, found on checking this page against it: The prin
 - [Both experimental and control groups improved significantly in French vocabulary over time, with no time-versus-group interaction attributable to the digital game treatment](pan-no-time-group-interaction-vocabulary.md) — related
 - [AI-supported PBL offerings showed higher A-rates and fewer low grades than pre-integration control offerings when including the COVID-19 year](genai-pbl-higher-a-rates-fewer-low-grades.md) — related
 - [Eighth graders' science test scores nearly doubled from before to after a year of platform-supported STEAM units (d = 3.04), in one group with no control](student-achievement-gains-d3-04.md) — related
+- [Gain scores on the aligned trigonometry assessment differed markedly between cohorts: mean gains were 13.34 (visual-genetic) versus 3.81 (conventional), Hedges' g = 3.18](gain-score-difference-hedges-g.md) — related

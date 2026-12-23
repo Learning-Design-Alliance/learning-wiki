@@ -50,6 +50,7 @@ Based on the Optimal Development Zone finding, the authors recommend differentia
 - [Proficiency-tailored scaffolding and negotiation cues during chatbot interaction](proficiency-tailored-scaffolding-negotiation-cues.md)
 - [Assess baseline cognitive profiles and personalize training through differentiated content and tiered complexity modules](baseline-cognitive-profile-personalized-training-strategy.md)
 - [Use mixed undergraduate–postgraduate groups of six so postgraduate peers scaffold novices during greenness games](mixed-cohort-groups-of-six-greenness-games.md)
+- [Adapt a longitudinal stratified model into a short rotation by aligning tiers to baseline competency levels](adapted-hptm-three-month-rotation-strategy.md)
 
 ## Examples
 -

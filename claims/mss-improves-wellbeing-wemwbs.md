@@ -49,3 +49,4 @@ Problems in the article itself, found on checking this page against it: The abst
 - [An 8 week mindfulness course for university students (MSS) reduced psychological distress during the examination period compared with support as usual, with a moderate effect size](mss-reduces-exam-period-distress.md) — related
 - [The mindfulness course reduced distress immediately after the course compared with support as usual](mss-reduces-post-intervention-distress.md) — related
 - [More longitudinal studies are needed to see if the effects are maintained over time.](more-longitudinal-studies-needed-to-see-if-effects-maintained.md) — related
+- [Primary school students in the Sustainability for Well-Being programme showed a larger rise in psychological well-being (WEMWBS +14.8%) than a non-randomised control group, whose indicators changed within 1.5-3%](sustainability-well-being-programme-wemwbs-gains.md) — related

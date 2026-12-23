@@ -51,3 +51,4 @@ Same whole-brain voxelwise HLM analysis of gPPI connectivity in the longitudinal
 - [Neural ratio sensitivity in parietal cortex, including bilateral IPS, increases with development from childhood into adulthood](parietal-nre-increases-with-development.md) — related
 - [Children with DD show hyper-connectivity, not reduced connectivity, between the IPS and fronto-parietal and default mode networks during arithmetic](dd-ips-hyperconnectivity-fronto-parietal-dmn.md) — related
 - [DD children fail to disengage the default mode network during demanding arithmetic, showing aberrant coupling with task-positive IPS regions](dd-failure-disengage-dmn-arithmetic.md) — related
+- [Among first graders, a larger increase in left fusiform activation for words over the year correlated with larger reading gains (r = .53, n = 19), with no significant brain-behavior correlations for mathematics](fusiform-word-activation-correlates-reading-gains.md) — related

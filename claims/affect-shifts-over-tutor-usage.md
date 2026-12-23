@@ -59,3 +59,4 @@ Repeated analysis of BROMP field observations across the two halves of tutor usa
 - [Engaged concentration and frustration are both associated with positive learning outcomes](engaged-concentration-frustration-positive-outcomes.md) — related
 - [Engaged concentration is the most common cognitive-affective state across three computer-based learning environments, while surprise is the rarest](engaged-concentration-dominates-incidence-learning-environments.md) — related
 - [Across both training conditions, positive affect increased and negative affect decreased from before to after instruction](positive-affect-increased-negative-decreased-after-instruction.md) — related
+- [Within-group change over 16 weeks diverges by condition: the C-STEAM group gains on emotions and engagement while the control group declines](c-steam-within-group-gains-control-declines.md) — related

@@ -47,3 +47,4 @@ Problems in the article itself, found on checking this page against it: abstract
 ## Related Claims
 - [Evaluators rated a Nigerian university's Moodle-based e-learning system lowest on interactive learning, assessment and feedback, and flexibility of use](nigerian-elearning-weaknesses-interactive-assessment-feedback.md) — a narrower finding that bears on this claim
 - [A review of 30 publications recommends simple navigation, basic gestures, clear feedback and familiar visual metaphors in creative digital interfaces for children aged 7 to 11](systematic-review-children-interface-design-guidelines-creative-contexts.md) — related
+- [Applied-science students report higher UX scores than social-science students, but layout-related evaluation patterns do not differ by discipline](discipline-ux-difference-layout-null.md) — a narrower finding that bears on this claim

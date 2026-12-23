@@ -100,3 +100,4 @@ A systematic review of nine studies; this entry gives its account of one include
 - [Participants rated immersive VR training as more engaging and confidence-building than video training](vr-bess-higher-engagement-confidence.md) — related
 - [Skill-test results correlated positively with satisfaction and engagement, with more involved VR participants showing better learning outcomes](engagement-satisfaction-correlate-with-vr-skill-gains.md) — related
 - [Embodied interactive VR produced no significant difference in factual knowledge gain compared with lecture-style informational video, though all four conditions showed significant pre–post knowledge gains](vr-no-medium-knowledge-gain.md) — related
+- [Participants significantly preferred the VR condition over the traditional condition overall](vr-geoscience-significant-condition-preference.md) — related

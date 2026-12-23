@@ -59,3 +59,4 @@ Exploratory pre-registered mixed ANOVAs in the RCT tested treatment interactions
 - [Intervention effects did not differ significantly by gender or urban–rural residence](legal-publicity-effects-no-demographic-moderation.md) — related
 - [Exploratory sex-based subgroup analyses found no significant group × sex interactions for any outcome](sex-subgroup-analyses-non-significant.md) — related
 - No significant sex-based differences in subjective or objective outcomes within either group — related
+- [The group association did not differ by baseline performance or sex (exploratory interactions non-significant)](sit-reach-group-interactions-null.md) — related

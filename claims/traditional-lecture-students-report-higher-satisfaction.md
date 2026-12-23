@@ -54,3 +54,4 @@ Independent-samples t-test on the satisfaction questionnaire reported in section
 - [Pre-test academic achievement showed no statistically significant difference between the AI-assisted experimental group and the traditionally taught control group](pretest-no-significant-difference-ai-assisted-versus-traditional-groups.md) — related
 - [First-year nursing students report higher satisfaction with traditional skill demonstration than with video-assisted teaching](demonstration-higher-satisfaction-than-video.md) — related
 - [Student satisfaction was generally higher in the AI-assisted 2024 class than in the 2023 lecture-based group](chatbot-cohort-higher-satisfaction.md) — reports the opposite
+- [Students perceived teaching more favorably under the novel digital process, scoring about 11/48 points (23%) higher than traditional learning](novel-process-teaching-perception-23-percent.md) — related

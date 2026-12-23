@@ -60,3 +60,4 @@ Mixed-effects regression on trait anxiety in the study sample; gender was the on
 - [Female medical students report higher Year-1 stress perception than male students](female-students-higher-year1-stress.md) — related
 - [Satisfaction with the VR experience differed significantly by gender, with female students reporting higher satisfaction than male students](vr360-satisfaction-gender-difference.md) — related
 - [Trait test anxiety is negatively associated with final course grade and first exam performance in introductory biology and chemistry courses](trait-test-anxiety-negatively-predicts-stem-course-performance.md) — related
+- [Female students report higher AI anxiety, while higher income, following AI news and supporting AI courses are associated with lower AI anxiety](predictors-of-ai-anxiety-first-aid-students.md) — related

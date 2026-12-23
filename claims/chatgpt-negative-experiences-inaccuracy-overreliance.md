@@ -166,3 +166,5 @@ Participants also reported "the lack of emotional connection and dependence on t
 - [Students identify over-reliance, hallucinated outputs, and cognitive dependency as key limitations of AI in medical training](ai-limitations-overreliance-hallucination-dependency.md) — related
 - [Students reported difficulties with ChatGPT output accuracy, comprehension of dense content, and technology access when using GPT-mediated mind mapping](chatgpt-mind-mapping-perceived-difficulties.md) — related
 - [Unverified AI-generated text contains significant rates of hallucinated or inaccurate references and confidently declared errors](unverified-ai-text-hallucinated-references.md) — related
+- [Students valued immediate feedback and debugging support from the AIT system but raised concerns about dependency risk, accuracy, ethical boundaries, and the need for teacher support](ait-open-ended-feedback-valued-and-concerns.md) — related
+- [Emotional engagement showed the smallest difference, suggesting affective connection to the course was less responsive to the AI tool](edubot-emotional-engagement-smallest-difference.md) — related

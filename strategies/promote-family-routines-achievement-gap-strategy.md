@@ -46,6 +46,7 @@ The article recommends implementing more routines, including morning, mealtime a
 ## Related Strategies
 
 - [Family Engagement](family-engagement.md)
+- [Promote daily routines, homework completion, study skills and goal articulation as candidate intervention targets pending experimental evaluation](habits-and-goal-articulation-candidate-targets-experimental-testing.md)
 
 ## Examples
 -

@@ -75,3 +75,4 @@ Discussion-section statement of the defibrillation accuracy contrast drawn from 
 - [Knowledge-question performance rose significantly for every question after the programme, while attitude items showed minimal to no significant change](knowledge-gained-attitudes-unchanged.md) — related
 - [Mean multiple-choice scores for declarative knowledge rose from 5 to 7 out of 10 after ALICE use, in one uncontrolled pre-post study (P<.01)](alice-mcq-declarative-knowledge-gain.md) — related
 - [Working OOHEP know their defibrillator better and answer a defibrillation MCQ correctly more often than inactive OOHEP](working-ooh-defibrillator-knowledge-higher.md) — related
+- [On a seven-item knowledge test, one class's accuracy was 70% before and 95% after a neurodiversity-themed PBL course; a comparison class, tested only before the course, scored 72%](pbl-objective-knowledge-corroboration.md) — related

@@ -47,3 +47,4 @@ Satisfaction questionnaire completed by all 66 students (100% recovery; Cronbach
 ## Related Claims
 - [Experimental-group students reported satisfaction with corpus-based lexical teaching while finding some materials too challenging](corpus-lexical-teaching-student-satisfaction.md) — related
 - [Participants reported high satisfaction with the e-learning course](high-satisfaction-elearning-course.md) — related
+- [Frontal engagement-index values favored the experimental group in Scenes 1 and 4 but the control group in Scenes 2 and 3](engagement-index-scene-specific-advantages.md) — related

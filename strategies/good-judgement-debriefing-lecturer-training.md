@@ -48,6 +48,7 @@ Because lecturers applied debriefing inconsistently—with differences in opinio
 - [Use the PEARLS Healthcare Debriefing Tool with paired otolaryngology faculty and nurse educator facilitators](pearls-debrief-with-dual-discipline-facilitators.md)
 - [When implementing DwGJ-based simulation with CBL, structure teaching hours and expand trained instructor capacity](dwgj-cbl-implementation-recommendations.md)
 - [Structure peer debriefing around observed actions, good judgement, and closing performance gaps](structured-peer-debriefing-form-strategy.md)
+- [Explore more structured implementation models — weekly teaching themes, staged scenario release, faculty-led debriefing, and curriculum integration — to support consistent engagement](structured-implementation-models-ai-consultation.md)
 
 ## Examples
 -

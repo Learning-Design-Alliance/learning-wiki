@@ -47,3 +47,4 @@ One-sided independent samples t-tests in a two-group between-subjects experiment
 - [Presence explains additional variance in posttest interest in VR for learning beyond pretest interest and group](presence-predicts-posttest-vr-interest.md) — related
 - [Immersion in VR increases learner presence and minimizes distractions but can create extraneous cognitive load that detracts from learning objectives](vr-immersion-balance-extraneous-load.md) — related
 - [Sense of presence in the 3D mode was moderate (involvement, realism, and spatial presence below 5 out of 7) with no differences between groups, attributed to a static virtual world](rineo-3d-presence-moderate-static-world.md) — related
+- [Target and surrounding-environment representation (billboard vs 3D) do not significantly affect overall task performance, overall cognitive load, extraneous load, presence, or cybersickness in IVR visual search](billboard-vs-3d-null-effects-ivr-search.md) — related

@@ -217,6 +217,10 @@ Spatial ability covers mental rotation, visualising objects from other viewpoint
 - [Student teachers' spatial communication scores rose over seven weeks with an AI-based digital textbook (r = 0.86, no comparison group), most on spatial argumentation (r = 0.82)](../claims/ai-textbook-communication-gains.md) [+M] — measured as an outcome of the instruction studied
 - [Student teachers' spatial reasoning scores rose on all four indicators (r = 0.84–0.87) over seven weeks with an AI-based digital textbook, with no comparison group](../claims/ai-textbook-reasoning-dimension-gains.md) [+M] — measured as an outcome of the instruction studied
 - [Student teachers' total spatial literacy scores rose over seven weeks of learning with an AI-based digital textbook (r = 0.86), with no comparison group](../claims/ai-textbook-total-spatial-literacy-gain.md) [+M] — measured as an outcome of the instruction studied
+- [Lower-spatial-ability trainees show a larger front-to-rear accuracy drop and are more often classified as high-risk](../claims/low-spatial-ability-rear-side-vulnerability.md) [+M] — learners who differ on it differ in outcomes
+- [Pretest–posttest change differed significantly across implementation conditions for all four mathematical outcomes, with the largest differences in numerical and spatial reasoning](../claims/dgbl-change-differences-across-conditions.md) [+M] — measured as an outcome of the instruction studied
+- [Spatial ability is not significantly correlated with VR inspection completion time](../claims/spatial-ability-unrelated-to-inspection-time.md) [-M] — learners who differ on it differ in outcomes
+- [Spatial ability positively predicts VR aircraft inspection accuracy, accounting for about 38% of variance](../claims/spatial-ability-predicts-vr-inspection-accuracy.md) [+M] — learners who differ on it differ in outcomes
 
 ## Related Learner Variables
 

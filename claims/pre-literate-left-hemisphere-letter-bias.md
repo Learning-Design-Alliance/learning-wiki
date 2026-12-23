@@ -50,3 +50,4 @@ Pre-training scans of twelve pre-literate children (all could name at least 80% 
 - [Printing training increases letter-evoked activation in left anterior fusiform gyrus of pre-school children](printing-training-increases-left-anterior-fusiform-activation.md) — related
 - [Printing (sensori-motor) training, but not visual-only training, increases left posterior fusiform activation during letter perception in pre-school children](printing-training-increases-left-posterior-fusiform-letter-activation.md) — related
 - [Hemispheric dissociation: right hemisphere sensitive to stage differences, left hemisphere to task differences](eeg-hemispheric-stage-task-dissociation.md) — related
+- [Among first graders, a larger increase in left fusiform activation for words over the year correlated with larger reading gains (r = .53, n = 19), with no significant brain-behavior correlations for mathematics](fusiform-word-activation-correlates-reading-gains.md) — related

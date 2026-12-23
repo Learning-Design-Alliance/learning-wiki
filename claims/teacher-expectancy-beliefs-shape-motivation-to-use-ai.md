@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · theoretical `r2` · `q1`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 3 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
@@ -123,3 +123,4 @@ Theoretical argument in the same section, offered as an example with no data: th
 - [Identity acts as a selective filter on role expectations; conflict arises from perceived obligation rather than lack of competence](identity-selective-filter-role-expectation-internalization.md) — related
 - [Teacher engagement in HPE is influenced by individual, institutional, student, and relationship factors](hpe-teacher-engagement-four-factor-categories.md) — related
 - [Two students with little computer experience and negative attitudes to technology struggled to use an AI-supported mathematics platform](ai-literacy-barriers-to-benefit.md) — a narrower finding that bears on this claim
+- [Post-test acceptance beliefs predict self-rated competency but show no significant positive association with instructor-assessed performance](acceptance-beliefs-predict-self-rating-not-performance.md) — related

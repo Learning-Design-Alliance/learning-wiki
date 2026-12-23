@@ -94,3 +94,4 @@ Safety outcome from the feasibility study (n = 32), with SSQ administered before
 - [Cybersickness was low among VR completers, but motion-sickness and technical exclusions were non-trivial and qualify the safety profile](vrsq-low-completers-attrition-limits-feasibility.md) — related
 - [Delivery of VR fire-safety training was feasible, with only two mild transient adverse-symptom reports and one minor technical issue](vr-fire-safety-delivery-feasible-mild-adverse-events.md) — related
 - [No participant abandoned the 6-month VR program and no adverse events or discomfort were reported](vr-program-high-adherence-no-adverse-events.md) — related
+- [VR-induced symptoms were low during gamified VR ALS training and did not deter completion](vr-als-training-low-symptom-burden.md) — related

@@ -70,3 +70,4 @@ Item-level analyses of the math assessment in the same field study. The report s
 - [Block Play Predicts Math Achievement](block-play-predicts-math-achievement.md) — related
 - [The MSDS curriculum showed no statistically significant effects on word recognition, spelling, fluency, or comprehension outcomes](msds-no-effects-other-reading-measures.md) — related
 - [Treatment group achieved a higher posttest mean on nonstandard computation items](moss-case-nonstandard-computation-advantage.md) — related
+- [Gains were strongest on spatial and explanatory astronomy items aligned with embodied–digital activities, while observational and indigenous-knowledge items showed weak gains or regression](spatial-explanatory-item-gains-with-indigenous-regression.md) — related

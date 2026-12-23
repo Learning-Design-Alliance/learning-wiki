@@ -49,3 +49,4 @@ Primary analysis of the four-arm randomized comparative pilot at Great Western H
 - [No statistically significant differences between groups in recognition of septic shock](vr-ip-septic-shock-recognition-no-differences.md) — related
 - [Students who completed only VR simulation prior to assessment were more likely to recognize the need for critical care than IP-only students](vr-only-critical-care-recognition-advantage.md) — related
 - [No significant VPS–IPS difference in checklist items involving non-cognitive (psychomotor/affective) domains for either scenario](vps-ips-no-difference-not-only-cognitive-items.md) — related
+- [Pre-briefing and debriefing received equally high ratings in both simulation modalities, with no significant differences](prebrief-debrief-rated-equal-sp-rs.md) — related

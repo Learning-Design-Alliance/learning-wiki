@@ -66,3 +66,4 @@ Quadratic regression analyses in the same correlation study: "some plots visuall
 ## Related Claims
 - [Physiological stress markers (SCL and nsSCR) increased significantly from baseline during VR emergency scenarios, peaking in the repetition phase](eda-stress-markers-elevated-vr-emergency-training.md) — related
 - [Perceived stress and estimated learning success showed minimal correlation with objective knowledge gains in VR training](subjective-objective-measures-decoupled-vr-training.md) — related
+- [Cognitive load in VR assessment shows an inverted pattern: medium subjective load accompanies the best performance, and EDA shows no group differences during assessment](cognitive-load-inverted-moderation-vr-assessment.md) — related

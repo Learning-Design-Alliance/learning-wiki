@@ -41,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Elsayed Issa 2026: the intervention came bundled with another change · Elsayed Issa 2026 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
@@ -91,3 +91,4 @@ Mixed-effects model of lexical density (proportion of content words) from the sa
 - [In a flipped EFL course, ASR-assisted pre-class oral practice led the experimental group to significantly outscore the control group on all three lexical diversity metrics (G-index, vocd-D, MTLD) at post-intervention](asr-flipped-lexical-diversity-between-groups.md) — related
 - [Within-subjects, the ASR experimental group improved significantly on all three lexical diversity metrics over the semester, while the control group improved significantly only on G-index](asr-flipped-lexical-diversity-within-subjects.md) — related
 - [Arabic learners who added three practice sessions with a speech-based chatbot gained more in lexical complexity (MTLD, HD-D, lexical density) than classmates with regular instruction only, in a small non-randomised comparison](arabibot-lexical-complexity-gains.md) — possibly the same claim (merge candidate)
+- [GenAI support showed no significant differences from search-engine support in lexical diversity, sentence complexity, or sentence length](genai-lexical-diversity-complexity-no-difference.md) — related

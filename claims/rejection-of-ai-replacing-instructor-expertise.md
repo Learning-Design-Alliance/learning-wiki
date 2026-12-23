@@ -55,3 +55,4 @@ Descriptive item statistic from the 19-item belief scale in the survey of 72 pra
 - [Students framed AI as replacement rather than scaffolding in 48 of 49 essays](replacement-frame-near-universal-in-essays.md) — reports the opposite
 - [Students exercise ethical agency in GenAI use through human-AI collaboration strategies, personal ethical frameworks, strategic calibration of use, and resistance to over-reliance](student-ethical-agency-genai-use.md) — related
 - [Students perceived AI and non-AI work as complementary rather than opposed, valuing AI for starting and structuring tasks and human mediation for depth and ethical judgement](ai-human-complementarity-perception.md) — related
+- [Teachers still mostly opposed AI replacing classroom instruction and textbooks after training, but less than before, while agreement that AI requires careful use stayed near ceiling](opposition-to-ai-replacing-human-educators-stable.md) — related

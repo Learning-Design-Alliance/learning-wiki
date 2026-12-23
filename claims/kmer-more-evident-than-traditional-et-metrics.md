@@ -53,3 +53,4 @@ Authors' comparison of conventional AOI metrics (fixation duration, dwell time, 
 - [Expert regional anaesthesia practitioners show more efficient gaze behaviour, with fewer and longer fixations on key areas of interest, than novices in simulated procedures](experts-fewer-longer-fixations-regional-anaesthesia.md) — related
 - [Experts dwell relatively longer on relevant parameters (well spacing, d = 0.87) and shorter on the irrelevant tilt parameter (d = 0.80) than novices in Task 2](expert-novice-gaze-relevant-irrelevant-areas.md) — related
 - [Review reports 3D concept nautical charts were more effective than 2D charts per an eye-tracking-derived indicator](3d-concept-maps-more-effective-than-2d-charts-indicator.md) — related
+- [Gaze-based evaluation using fixation duration did not agree with checklist-based assessments of ECMO priming performance](gaze-fixation-evaluation-disagrees-checklist.md) — a narrower finding that bears on this claim

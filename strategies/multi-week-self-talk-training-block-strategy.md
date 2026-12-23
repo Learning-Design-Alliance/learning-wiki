@@ -45,7 +45,8 @@ The intervention delivered one hour of practice twice per week for five weeks wi
 - [The authors interpret the rally improvement as indirect evidence that instructional self-talk facilitates shifting of attention between sequential stimuli](../claims/self-talk-attention-shifting-interpretation.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Use the ST-IMPACT-based self-talk practice progression: researcher-assigned cues first, then self-selected preferred cues, with a practice card specifying what, when and why](st-impact-cue-selection-progression.md)
 
 ## Examples
 -

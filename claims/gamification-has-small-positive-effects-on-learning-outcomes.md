@@ -208,3 +208,4 @@ gamified vocabulary practice.
 - [Gamification has a small-to-medium effect on self-reported metacognitive regulation in undergraduate color education, measured four weeks post-intervention](gamification-metacognitive-regulation-color-education.md) — a narrower finding that bears on this claim
 - [Both gamified conditions outperformed traditional lecture on mathematics achievement, but AI-GILP did not significantly differ from GILP](gamified-conditions-outperformed-lecture-achievement.md) — a narrower finding that bears on this claim
 - [Learners using an app's learning-pal feature logged more vocabulary learning days than learners in a class without it](learning-pal-gamification-increases-vocabulary-learning-grit.md) — a narrower finding that bears on this claim
+- [Responses to TIRIA's gamification layer were markedly polarized across participants (individual means ranging from 1.2 to 5.0)](gamification-responses-polarized-tiria.md) — related

@@ -95,6 +95,7 @@ The study's concluding recommendation is that ethical AI use in higher education
 - [Institutional governance: clear academic integrity guidelines, transparent AI disclosure norms and responsible data governance](institutional-ai-governance-guidelines.md)
 - [Adopt structured AI governance: AI-literacy faculty development, clear use policies, AI citation requirements, and bias audits](structured-ai-governance-strategy-higher-education.md)
 - [Use the proposed framework as a guideline for developing future inclusive educational technologies](assistive-framework-guideline-inclusive-tech-development.md)
+- [Integrate teacher training, institutional rules, and process assessment for responsible GenAI use](integrated-training-governance-process-assessment.md)
 
 ## Examples
 -

@@ -50,3 +50,4 @@ Paired t-tests within the randomized quasi-experimental pilot (SB-VLS group, n =
 - [Self-efficacy and performance goal motivation did not change significantly in any of the three groups](no-change-self-efficacy-performance-goal.md) — reports the opposite
 - [Experimental and control groups were equivalent at pre-test on all motivation dimensions except test anxiety](grid-model-pretest-equivalence-except-anxiety.md) — related
 - [All three groups improved significantly from pre-test to post-test, with large within-group effects.](within-group-prepost-gains-all-groups.md) — related
+- [Grade 9 students in the AI-supported virtual laboratory class reported higher overall and intrinsic physics learning motivation than the VL and PL classes, with no significant difference in extrinsic motivation](ai-vl-motivation-intrinsic-gain-extrinsic-null.md) — related

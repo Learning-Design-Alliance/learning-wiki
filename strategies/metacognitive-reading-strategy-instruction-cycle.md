@@ -51,6 +51,7 @@ The article's instructional recipe walks learners through planning before readin
 - [Metacognitive Strategy Instruction](metacognitive-strategy-instruction.md)
 - [Teach learning strategies through direct instruction with practice on texts two or three grades below the students' level](direct-instruction-strategy-teaching-lower-grade-texts.md)
 - [Add underlining during reading and self-assessing at the end of lessons as metacognitive strategies](underlining-and-self-assessing-metacognitive-strategy.md)
+- [Model metacognitive thinking explicitly in chemistry teaching through think-aloud modelling, reflective journals, self-questioning, concept mapping, and retrieval practice](explicit-metacognition-strategies-chemistry.md)
 
 ## Examples
 -

@@ -38,7 +38,7 @@ Robert DeKeyser. (2010). Practice for Second Language Learning: Don't Throw out 
 
 `q1 · i?` · `theoretical · r2`
 
-Theoretical argument reviewing prior critiques (e.g. DeKeyser 1998; Krashen). The article argues repetitive drills fail because they do not teach "the target behavior of conceptualizing a meaning and expressing it through linguistic means".
+Theoretical argument reviewing prior critiques (e.g. DeKeyser 1998; Krashen). The article accepts the criticism that audiolingual repetition and transformation drills are of limited use because they do not teach "the target behavior of conceptualizing a meaning and expressing it through linguistic means". It goes on to defend a broader idea of practice, including communicative drills.
 
 > "It has been argued many times that such drills are of limited use because they do not teach the students to engage in the target behavior of conceptualizing a meaning and expressing it through linguistic means, let alone doing so in creative ways"
 

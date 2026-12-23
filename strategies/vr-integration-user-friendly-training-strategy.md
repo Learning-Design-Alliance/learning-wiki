@@ -53,6 +53,7 @@ The article's implications for practice recommend integrating VR for more engagi
 - [Optimize e-learning platform usability and provide technical support to maximize engagement across diverse nursing staff groups](elearning-usability-technical-support-strategy.md)
 - [Address technical infrastructure and user comfort (Wi-Fi reliability, cybersickness) when implementing holographic simulation education](holopatient-implementation-technical-infrastructure-comfort.md)
 - [Incorporate VR strategically in history instruction to maximize emotional engagement and academic achievement](strategic-vr-integration-history-instruction.md)
+- [Use VR technology to enhance engagement and interactivity when presenting museum content and educational material](vr-for-education-and-museum-presentation.md)
 
 ## Examples
 -

@@ -73,3 +73,5 @@ Illustrative student quotation (S2) within the engagement and retention theme of
 - [Virtual simulations and excursions in the Metaverse are reported to make complex concepts and real-world situations more engaging to learn](metaverse-simulations-excursions-engagement.md) — a broader claim this one bears on
 - [Participants in immersive metaverse environments showed 14.7% higher problem-solving efficiency than non-immersive participants](immersive-metaverse-higher-problem-solving-efficiency.md) — related
 - [Immersive metaverse interaction was associated with longer persistent knowledge retention and attention stability](immersive-metaverse-retention-attention-stability.md) — related
+- [Focus-group participants described the metaverse as more engaging, freer and anonymity-supportive, but noted gameplay sometimes drew attention away from content](focus-group-engagement-anonymity-gameplay-distraction.md) — related
+- [Metaverse participants reported higher engagement, comfort and focus, and confidence in learning outcomes than traditional-classroom participants](metaverse-higher-engagement-comfort-confidence.md) — related

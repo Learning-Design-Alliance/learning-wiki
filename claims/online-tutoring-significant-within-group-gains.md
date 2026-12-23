@@ -69,3 +69,4 @@ Paired-samples t-test for 50 tutored Grade 7 and 8 students in a rural Kansas sc
 - [Tutors described ongoing progress monitoring, guided practice, and multiple explanations and representations as core practices in synchronous online mathematics tutoring sessions](tutor-practices-progress-monitoring-guided-practice.md) — related
 - [The RMEP Project had no statistically detectable impact on students' mathematics achievement as measured by SOL exams](rmep-no-impact-student-achievement.md) — related
 - [Middle school students showed a statistically significant pre-to-post improvement on a five-item BFS knowledge assessment after the I-SAIL activities, with a moderate within-subject effect size](bfs-curriculum-significant-pre-post-gains.md) — related
+- [Grade 7 students' algebraic expression scores improved significantly after using the SOLO–CoI online tutoring program (mean 7.92% to 29.25%, p = 0.00).](otp-algebraic-expression-significant-gain.md) — related

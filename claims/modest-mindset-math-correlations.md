@@ -64,3 +64,4 @@ Descriptive statistics and bivariate correlations pooled across 10 plausible val
 - [Weak observed relationships between ANS measures and math achievement (r's ≈ 0.15) often vanish altogether when domain-general factors are controlled for](ans-math-weak-correlations-vanish-domain-general.md) — related
 - [Students who took the mathematical-mindset MOOC achieved significantly higher scores on SBAC mathematics assessments than control students](mooc-treatment-higher-sbac-math-scores.md) — related
 - [Growth mindset is positively correlated with academic achievement in large generalizable samples, with stronger associations among struggling students](mindset-achievement-correlation-large-samples.md) — related
+- [Growth mindset predicts slightly lower mathematics anxiety once other factors are held constant (partial r = −0.06), despite a near-zero bivariate correlation](growth-mindset-conditional-association-math-anxiety.md) — related

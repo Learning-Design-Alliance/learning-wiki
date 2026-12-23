@@ -60,3 +60,4 @@ Paired pre/post questionnaires from 74 GP trainers; knowledge items analysed wit
 - [Students improved on every content-test question, with the largest gains in experimental-logic questions 7, 8, and 10](phage-discovery-question-level-gains.md) — related
 - [Reviewed pre/post studies reported statistically significant knowledge gains after online CBL, with mixed results at topic level in one study](cl-002-online-cbl-prepost-knowledge-gains.md) — a narrower finding that bears on this claim
 - [Mentors' knowledge gains showed interindividual variability, though all mentors attending every session increased global knowledge](interindividual-variability-mentor-knowledge-gains.md) — related
+- [In the experimental group the largest item-level rise in value ratings was for charity (63 points in the share giving the top rating), while the control group's largest single-item change was 6](item-level-charity-largest-gain.md) — related

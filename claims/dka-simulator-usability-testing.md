@@ -59,3 +59,4 @@ Heuristic evaluation of the simulator prototype by a human factors engineer usin
 - [Heuristic Evaluation by one usability expert identified 28 interface problems in the VULMS e-learning system](heuristic-evaluation-28-interface-problems-vulms.md) — related
 - [Severity ratings were highest for help and documentation (median 4) and error recovery heuristics (median 3), with several heuristics showing majority-major violations](pemt-severity-help-documentation-highest.md) — related
 - [Five evaluators are generally accepted to identify about 85% of usability issues, and four evaluators are optimal for small projects by cost-benefit](five-evaluators-85-percent-usability-issues.md) — related
+- [Eye-tracking revealed that control-mode changes were not sufficiently communicated by the GUI status area or info label, a design issue not captured by SUS or heuristic ratings](eye-tracking-mode-change-communication-gap.md) — related

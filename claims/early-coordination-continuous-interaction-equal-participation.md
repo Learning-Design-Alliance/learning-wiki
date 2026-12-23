@@ -56,3 +56,4 @@ Exploratory analysis: coded forum and wiki actions (coordination, monitoring, ma
 - [Combining instructional video and self-study immediately before testing yields equally high scores regardless of sequence](immediate-video-self-study-combination-sequence-null.md) — related
 - [Automatically detected drivers report significantly higher self-reported individual engagement than passengers in face-to-face collaborative learning](drivers-higher-self-reported-engagement.md) — related
 - [Cultural alignment of self-regulation strategies is a boundary condition for engagement's binding mechanisms (as reported by Cho et al., 2017)](cultural-alignment-binding-boundary.md) — related
+- [Higher collaboration scores are associated with higher self-reported academic integrity](collaboration-associated-with-academic-integrity.md) — related

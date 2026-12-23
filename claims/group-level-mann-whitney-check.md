@@ -44,3 +44,4 @@ Group-level Mann–Whitney U-test across 35 intact groups (19 experimental, 16 c
 
 ## Related Claims
 - [At the final stage, the TICII-informed experimental group's AI competence-level distribution differed significantly from the control group's, with a medium association (Cramér's V = 0.332)](ticii-final-stage-between-group-difference.md) — a narrower finding that bears on this claim
+- [Post-test achievement of the fishbone group was significantly higher than the control group's, with a moderate-to-large effect (r = .49)](fishbone-strategy-higher-algebra-word-problem-achievement.md) — related

@@ -13,7 +13,7 @@ generated:
 # Community Building
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 5 studies (3 causal, 1 quant-synthesis, 1 review), `q2`–`q3` · 2 of 5 report an effect size
+> **Evidence** · 2 claims (2 for) · 5 studies (2 causal, 1 quant-synthesis, 1 review, 1 theoretical), `q1`–`q4` · 1 of 5 report an effect size
 
 ## Description
 Community building is the deliberate design of interpersonal structures, norms, and shared activities that create belonging, trust, and mutual accountability among learners. It is carried out through early relationship-establishing routines ([Check-In](../elements/check-in.md)), collaborative structures with interdependent goals, sustained discussion practices, and explicit norms for participation and feedback. In online settings it requires intentional scaffolding of social presence, since community does not emerge spontaneously without co-presence.
@@ -96,6 +96,7 @@ Sense of belonging predicts persistence and engagement, particularly for at-risk
 - [Pair lectures that support upcoming labs with social activities that build belonging in a research community](lectures-support-labs-plus-social-belonging.md)
 - [Implement short (under 15-minute) cooperative games at the beginning of physical education lessons, selecting games that build positive interdependence and individual accountability](short-cooperative-games-start-of-pe-lessons.md)
 - [Pair learners as accountability partners with milestone badges to sustain long-term vocabulary learning effort](learning-pal-peer-accountability-strategy.md)
+- [Structure preclinical collaborative learning with fixed teams, rotating functional roles, and interdependent case-based tasks to support professional identity formation](fixed-teams-rotating-roles-interdependent-tasks-strategy.md)
 
 ## Examples
 - **PBL teams with role rotation and team charters** — interdependent roles (facilitator, recorder, skeptic) with individual deliverables prevent free-riding while building team cohesion.

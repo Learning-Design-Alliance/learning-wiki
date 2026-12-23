@@ -90,3 +90,4 @@ Usability study (RQ3) with N=50 Prolific participants who used the UI for 10 min
 - [Participants rated the Metaverse Lanna Dance platform as acceptable and good in usability, with an average SUS score of 77](metaverse-lanna-sus-usability.md) — related
 - [The contextual VR condition was rated far more usable than the non-contextual condition on a modified SUS-style scale](contextual-vr-usability-4-62-noncontextual-2-96.md) — related
 - [A full-feature interface yields higher perceived usability than a minimal control interface in an AI-driven digital learning system](full-feature-interface-highest-sus-usability.md) — related
+- [After an interface redesign, an AI learning platform was rated more usable (SUS 62 to 80) and less cognitively demanding, though task success fell slightly from 100% to 96%](ue2-airaf-improvements-after-redesign.md) — related

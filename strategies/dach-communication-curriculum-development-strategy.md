@@ -46,6 +46,7 @@ The survey's concluding recommendation for further curricular development of com
 ## Related Strategies
 
 - [Strengthen video skills research and practice: reassess at three months, use a widely accepted tool such as the OSCE, and assure video quality](video-skills-research-recommendations-strategy.md)
+- [Evaluate routine teaching formats with anonymous pilot-tested questionnaires as evidence-based quality assurance in medical education](routine-teaching-questionnaire-quality-assurance-strategy.md)
 
 ## Examples
 -

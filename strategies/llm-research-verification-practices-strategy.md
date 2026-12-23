@@ -54,6 +54,7 @@ Based on their semester of LLM-assisted research, the students recommend that sc
 - [Use LLMs to improve and proofread your own writing while keeping your voice, define prompts carefully, and treat all LLM output as a draft to edit critically](llm-assisted-proposal-writing-strategy.md)
 - [Mandate a critical proofreading phase and targeted verification training when juniors use AI advice](critical-proofreading-phase-ai-consultation.md)
 - [Prompt LLM chatbots for explicit justification and source-linked verification so learners use them as metacognitive scaffolds rather than answer keys](llm-scaffold-justification-verification-prompting.md)
+- [Speak–Think–Feel–Verify sequence: express independently, reason, consider others' emotions, then verify AI output](speak-think-feel-verify-sequence.md)
 
 ## Examples
 -

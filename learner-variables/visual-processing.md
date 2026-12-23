@@ -13,7 +13,7 @@ generated:
 # Visual Processing
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 117 claims (73 show a difference, 24 mixed, 20 no difference) · 80 studies (40 causal, 13 associational, 12 review, 8 quant-synthesis, 3 design, 2 qualitative, 2 theoretical), `q1`–`q4` · 19 of 80 report an effect size · 114 claims rest on one study
+> **Evidence** · 117 claims (76 show a difference, 23 mixed, 18 no difference) · 80 studies (40 causal, 13 associational, 12 review, 8 quant-synthesis, 3 design, 2 qualitative, 2 theoretical), `q1`–`q4` · 19 of 80 report an effect size · 114 claims rest on one study
 
 ## Description
 Visual processing is what the brain does with the input that comes through vision: recognising, ordering and interpreting visual information. It lets learners recognise letters, numbers and symbols, read quickly and accurately, copy and solve problems correctly, and work with diagrams, drawings and geometric shapes; visual-motor integration, the coordination of hand and eye, is part of it and supports handwriting. Learners with dyslexia or dyscalculia may process words and numbers visually in different ways, which the LVN traces in many cases to phonological difficulties that disrupt visual attention during reading. It is measured with visual discrimination and matching tasks, figure-copying and design-copying tests, block design and mental rotation tasks, and computer-based tasks that use non-linguistic symbols so language skills do not affect scores. It overlaps closely with [spatial ability](spatial-ability.md), and is distinct from eyesight itself, which [access](access.md) covers.
@@ -153,6 +153,9 @@ Visual processing is what the brain does with the input that comes through visio
 - [Group × time interactions were significant for all motor measures except visual-motor integration](../claims/chin-skip-interaction-all-measures-except-vmi.md) [-M] — measured as an outcome of the instruction studied
 - [Subjective competence rose continuously and significantly in both groups, with transducer handling, visual perception and spatial orientation improving only during the in-person phase](../claims/subjective-competence-increase-both-groups.md) [~M] — measured as an outcome of the instruction studied
 - [Visual-motor integration did not differ between CHIN-SKIP and control groups and showed no group × time interaction](../claims/chin-skip-no-vmi-group-effect.md) [-W] — measured as an outcome of the instruction studied
+- [Both intervention and comparison groups improved significantly from pretest to posttest across mathematical competence, attention, and the visual perception measures.](../claims/within-group-gains-both-groups-cognitive-outcomes.md) [+M] — measured as an outcome of the instruction studied
+- [Children given visual-search training showed greater gains in visual attention span than controls, particularly on the Arabic partial-report task](../claims/intervention-improved-vas-partial-report.md) [+M] — measured as an outcome of the instruction studied
+- [The integrated STEM group scored higher than the comparison group at posttest on four of five Frostig visual perception subtests and the total raw score; the fifth, Position in Space, differed only after adjustment for pretest scores](../claims/integrated-stem-visual-perception-subtests.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **NAB Visual Discrimination Task** (Stern & White, 2003): a match-to-sample task measuring adults' visual perception and visual-spatial skill.
@@ -181,6 +184,7 @@ Visual processing is what the brain does with the input that comes through visio
 ## Examples
 
 - [Enrich ludic-motor programs with additional pre-literacy and executive-function activities](../strategies/revise-pep-add-preliteracy-ef-activities.md)
+- [Use visuo-attentional (visual-search) training as a complement to traditional reading interventions in visually complex orthographies](../strategies/visuo-attentional-training-complement-reading-intervention.md)
 
 ## Key Sources
 - Digital Promise. *Learner Variability Navigator*: Visual Processing (Adult Learner, Building Literacy 4-6, Building Literacy 7-12, Building Literacy PK-3, Building Math 3-6, Building Math 7-10, Building Math PK-2, Portrait of a Learner 4-8, Portrait of a Learner 9-12, Portrait of a Learner PK-3). [lvp.digitalpromiseglobal.org](https://lvp.digitalpromiseglobal.org/content-area/adult-learner/factors/visual-processing-adult-learner/summary). Licensed CC BY-NC 4.0.

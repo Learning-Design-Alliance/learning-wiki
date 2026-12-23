@@ -47,6 +47,7 @@ The authors recommend ongoing collaborative problem-solving partnerships among r
 - [Massive online multifactor experiments to test which instructional dimensions can be treated independently](massive-online-multifactor-instructional-experiments.md)
 - [Getting-started sequence: build authentic partnerships, assess intervention-context fit, then budget for continuous revision](stakeholder-partnership-first-implementation-strategy.md)
 - [Technical assistance providers should plan to work themselves out of a job by building districts' internal capacity](ta-providers-build-internal-capacity.md)
+- [Recommendations: replicate with larger samples, refine the Problem Solving dimension, use blinded instructors, and build sustained lecturer-practitioner partnerships](pjblctp-future-research-recommendations.md)
 
 ## Examples
 -

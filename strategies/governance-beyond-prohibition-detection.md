@@ -118,6 +118,7 @@ The article recommends that effective institutional governance extend beyond pro
 - [Case-to-governance feedback: integrity cases should trigger documented revision of policy, assessment design, literacy provision, and technology oversight](case-to-governance-feedback-mechanism.md)
 - [Mandatory first-year AI-literacy modules plus universal AI disclosure policy and institutional licences for premium AI models](mandatory-first-year-ai-literacy-and-disclosure-policy.md)
 - [Orchestrate AI tools for initial exposure and motivation while retaining explicit dictionary strategy training for consolidation and productive vocabulary use](complementary-ai-dictionary-orchestration-strategy.md)
+- [Integrate teacher training, institutional rules, and process assessment for responsible GenAI use](integrated-training-governance-process-assessment.md)
 
 ## Examples
 -

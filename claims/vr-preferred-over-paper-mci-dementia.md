@@ -56,3 +56,4 @@ Preference question asked after both conditions in the within-subjects feasibili
 - [No significant effect of condition, diagnosis or apathy on additional time played after the experiment](no-additional-time-differences.md) — related
 - [Older people with MCI and university students significantly prefer simultaneous dual-task VR cycling training over the same training in a lab environment](vrada-vr-condition-preferred-over-lab.md) — related
 - [Real-time online clinical practice improves images of the elderly with dementia (IED) in both VR and 2D groups, with no between-group difference](realtime-online-practice-improves-dementia-images.md) — related
+- [Participants significantly preferred the VR condition over the traditional condition overall](vr-geoscience-significant-condition-preference.md) — related

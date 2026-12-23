@@ -113,6 +113,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Weekly dance-first-then-physics cycle with dual experimental and experiential records](../designs/dance-first-physics-weekly-cycle-dual-record.md)
 - [Three functions of (inter)actions between digitized and physical space in classroom meaning-making](../designs/digitized-physical-space-meaning-making-functions.md)
 - [Particle Dance workshop: particle physics introduced through dance in the dance studio](../designs/particle-dance-workshop.md)
+- [Three-unit module with three embodied classroom lessons followed by one coordinating digital lesson per unit](../designs/three-units-four-lesson-module-structure.md)
 
 ## Key Sources
 - Kontra, C., Lyons, D. J., Fischer, S. M., & Beilock, S. L. (2015). Physical Experience Enhances Science Learning. *Psychological Science, 26*(6), 737–749. [doi:10.1177/0956797615569355](https://doi.org/10.1177/0956797615569355)

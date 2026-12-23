@@ -54,3 +54,4 @@ Regions-of-significance procedures in Mplus conditioned the treatment effect on 
 - [K–2 children receiving conceptually coherent texts performed similarly to children receiving leveled texts on standardized reading comprehension outcomes](cct-versus-lt-similar-reading-comprehension.md) — a broader claim this one bears on
 - [Adequate response on an oral reading fluency benchmark was low, with only 32% of extended-schedule and 20% of concentrated-schedule students meeting the 35 wcpm criterion](low-orf-adequate-response-first-grade-tier2.md) — related
 - [Interventions targeting anxiety alongside reading show preliminary benefits for reading outcomes](anxiety-reading-intervention-preliminary-evidence.md) — related
+- [MAP Fluency picture-vocabulary and listening-comprehension performance-level distributions descriptively favored treatment students but chi-square tests were not significant](jrr-map-fluency-descriptive-patterns.md) — related

@@ -13,7 +13,7 @@ generated:
 # Learning Disabilities and Developmental Differences
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 224 claims (154 show a difference, 42 mixed, 28 no difference) · 128 studies (61 associational, 34 causal, 14 review, 10 quant-synthesis, 5 theoretical, 3 design, 1 qualitative), `q1`–`q4` · 30 of 128 report an effect size · 221 claims rest on one study
+> **Evidence** · 228 claims (157 show a difference, 42 mixed, 29 no difference) · 129 studies (61 associational, 33 causal, 15 review, 10 quant-synthesis, 5 theoretical, 4 design, 1 qualitative), `q1`–`q4` · 30 of 129 report an effect size · 226 claims rest on one study
 
 ## Description
 Identified differences in how a learner learns: specific learning disabilities such as dyslexia and dyscalculia, autism, intellectual disability, and the special educational needs (an IEP in the United States, an EHC plan in England) that formally record them. In the research it appears as a population a design targets, as a moderator (an approach that works differently for these learners), and as a predictor of outcomes. It is distinct from [access](access.md), which is about perceiving and operating the material (sensory and motor impairments, devices); a learner can need both. Attention-related differences such as ADHD sit on [attention](attention.md).
@@ -258,6 +258,10 @@ Identified differences in how a learner learns: specific learning disabilities s
 - [Academic and engagement gains were broadly similar across SES, IEP, and ELL subgroups in game-based Grade 1 instruction](../claims/game-based-gains-similar-across-demographics.md) [-M] — an instructional effect differs with it
 - [Program effects on achievement were concentrated among primary school students and students with special education needs, with no significant effects among secondary school students](../claims/summer-program-effects-primary-bes-students.md) [~M] — an instructional effect differs with it
 - [TTS produces a significantly larger comprehension gain for autistic children with co-occurring dyslexia (+19.4 points) than for autistic children without dyslexia (+8.6 points)](../claims/tts-larger-gain-asd-dyslexia-than-asd-only.md) [+M] — an instructional effect differs with it
+- [Graduates with disabilities who complete postsecondary education still tend to have lower employment outcomes than adults without disabilities](../claims/swd-outcomes-lower-than-non-disabled-peers.md) [+W] — learners who differ on it differ in outcomes
+- [In the Igloo minigame played without facilitations, accuracy decreases as intellectual disability severity increases (ρ=–0.87, P<.001)](../claims/igloo-accuracy-negatively-correlated-idd-severity.md) [+W] — learners who differ on it differ in outcomes
+- [In the Igloo minigame, reaction time increases as intellectual disability severity increases (ρ=0.69, P=.02)](../claims/igloo-reaction-time-positively-correlated-idd-severity.md) [+W] — learners who differ on it differ in outcomes
+- [In the Volcano minigame played with personalized facilitations and best-performing devices, accuracy showed no significant correlation with intellectual disability severity (ρ=0.24, P=.48)](../claims/volcano-personalized-facilitations-eliminate-severity-performance-correlation.md) [-W] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Do learners with disabilities reach lower achievement, graduation and postsecondary outcomes than their peers, by how much, and does it differ by disability type?* [Students with disabilities attained postsecondary readiness and success outcomes at about one half to one third the rate of students without disabilities, the largest difference between any student group and its counterpart](../claims/disability-largest-postsecondary-outcome-gap.md) [+M]

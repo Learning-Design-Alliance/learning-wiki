@@ -53,3 +53,4 @@ Comparison of IPQ presence ratings between the two VR conditions in both studies
 - [Immersive VR via HMD yields higher treadmill walking speed than semi-immersive VR and no-VR treadmill training in healthy participants](hmd-treadmill-higher-walking-speed-healthy.md) — related
 - [Subjective presence did not differ between HMD and triple-monitor conditions, and objective and subjective presence measures were uncorrelated](subjective-presence-no-display-difference-uncorrelated-measures.md) — reports the opposite
 - [Immersive VR increases self-reported involvement but not presence overall, with no Violence x Immersivity interaction on presence](ive-increases-involvement-partial-presence.md) — reports the opposite
+- [Semi-immersive group reported significantly higher spatial presence than the traditional classroom group on the ITC-SOPI](spatial-presence-higher-immersive-itc-sopi.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Intervention improves information gathering, hypothesis generation, and differential diagnosis but not treatment planning
-description: Intervention improves information gathering, hypothesis generation, and differential diagnosis but not treatment planning
+title: "Classes taught with GenAI-assisted progressive-disclosure CBL scored higher on information gathering, hypothesis generation and differential diagnosis, but not treatment planning, than static-CBL classes in a nonrandomized comparison"
+description: "Classes taught with GenAI-assisted progressive-disclosure CBL scored higher on information gathering, hypothesis generation and differential diagnosis, but not treatment planning, than static-CBL classes in a nonrandomized comparison"
 id: genai-cbl-reasoning-dimensions
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Intervention improves information gathering, hypothesis generation, and differential diagnosis but not treatment planning
+# Classes taught with GenAI-assisted progressive-disclosure CBL scored higher on information gathering, hypothesis generation and differential diagnosis, but not treatment planning, than static-CBL classes in a nonrandomized comparison
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
@@ -48,7 +48,7 @@ Subdimensional analysis of the case-analysis score across 4 reasoning dimensions
 
 ## Related Claims
 - [Students reported high confidence gains in history-taking, differential diagnosis, and management planning from AIVP](aivp-survey-confidence-gains.md) — related
-- [GenAI-assisted progressive-disclosure CBL improves case-analysis performance with a large effect size](genai-progressive-disclosure-cbl-case-analysis.md) — related
+- [Classes taught with GenAI-assisted progressive-disclosure CBL scored higher on a case-analysis assignment than classes taught with static CBL, a large difference (d = 1.51) in a nonrandomized comparison](genai-progressive-disclosure-cbl-case-analysis.md) — related
 - [GenAI-assisted progressive-disclosure CBL is associated with modestly higher delayed final exam performance in a nonrandomized class-level comparison](genai-progressive-disclosure-cbl-final-exam.md) — related
 - [A retrospective pre-post survey of 30 BS/MD students found that self-rated scores for distinguishing CBL roles, interpreting case components, and formulating a differential diagnosis rose significantly from before to after a student-led CBL workshop, in one group without a comparison group](cbl-workshop-significant-competency-gains-bsmd.md) — related
 - [A hypothesis-driven physical exam session significantly increases rising third-year students' confidence in performing a problem-focused PE and using a differential diagnosis to select PE maneuvers](hdpe-session-increases-student-confidence.md) — related

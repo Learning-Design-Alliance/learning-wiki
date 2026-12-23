@@ -52,3 +52,5 @@ Problems in the article itself, found on checking this page against it: The sign
 - [Redesigning an online learning platform significantly increased overall System Usability Scale scores from 42 to 78](redesign-sus-42-to-78.md) — related
 - [A User Centered Design redesign of the MTsN 33 Jakarta e-learning website averaged 82.00 on the SUS, against 48.71 for the old site](ucd-redesign-sus-improvement-mtsn33-elearning.md) — a narrower finding that bears on this claim
 - [Redesigning Platform 1 based on established design principles produced statistically significant improvements in all measured usability areas](redesign-improves-platform-usability-significantly.md) — a narrower finding that bears on this claim
+- [A university e-learning system's mean SUS score was 44.56, and a Lean UX prototype of its redesign scored 62.37 from the same users, still short of acceptable](lean-ux-redesign-sus-44-56-to-62-37.md) — related
+- [The average SUS score of the E-Campuz website was 61.35 before a User Centered Design redesign and 70.4 after it, reaching the acceptable usability category](ucd-redesign-e-campuz-sus-increase.md) — a narrower finding that bears on this claim

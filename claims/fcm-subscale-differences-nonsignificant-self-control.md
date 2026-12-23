@@ -73,3 +73,4 @@ Authors' interpretation in the discussion of the self-control finding, where the
 - [The self-awareness metacognition subscale improved more in the traditionally taught control group than in the flipped classroom group](self-awareness-gain-greater-in-control-group.md) — related
 - [Online-only instruction is associated with more self-directed learning behaviors and greater reported time on course activities than flipped instruction](online-only-more-self-directed-learning.md) — reports the opposite
 - [Integrated model produces greater gains in self-directed learning readiness, with significant group-by-time interaction on SDLRS total scores](flipped-mini-cex-sdlrs-gains.md) — related
+- [BOPPPS + flipped classroom training raises self-directed learning readiness (SDLRS total and all three subscales) in gastroenterology residents](boppps-flipped-sdlrs-self-directed-learning.md) — reports the opposite

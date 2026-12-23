@@ -54,3 +54,4 @@ Implementation evaluation reporting on participants' service use in the Way2Work
 - [Service use differed across local school systems in Way2Work Maryland](way2work-service-use-differences-across-school-systems.md) — related
 - [LLC produced large impacts on service use in the two years after enrollment, particularly services the program intended to offer](llc-large-impact-service-use-two-years.md) — related
 - [Participants reported satisfaction with selected Way2Work Maryland service components](way2work-participant-satisfaction-service-components.md) — related
+- [Work-related experience during college, especially paid work experience alongside a college degree, is the most frequently named facilitator and a strong predictor of post-graduation employment for students with disabilities](work-experience-during-college-facilitates-employment.md) — related

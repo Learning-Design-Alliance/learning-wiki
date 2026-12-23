@@ -70,3 +70,4 @@ Comprehensive rotation evaluation comparisons in the same quasi-experimental coh
 - [A virtual 4-week urology course for sub-interns significantly increased confidence and knowledge at seven-month follow-up](virtual-urology-course-sub-interns-outcomes.md) — related
 - [No difference in GAP-test competence scores between vertically integrated and non-vertically integrated curricula](no-curriculum-type-difference-gap-test.md) — related
 - [The study could not demonstrate that vertically integrated curricula prepare graduates better for clinical practice](vi-readiness-advantage-not-demonstrated.md) — related
+- [The one-on-one mentorship cohort scored significantly lower on the end-of-clerkship theoretical examination than the historical cohort-rotation cohort (mean difference −7.6, d = 0.93)](mentorship-cohort-lower-theoretical-exam-scores.md) — related

@@ -56,3 +56,4 @@ A post hoc hierarchical regression estimate presented in the discussion, assumin
 - [Each admissions tool adds incremental validity for explaining GPA variance, jointly explaining 3 to 36 per cent of variance](incremental-validity-multiple-admissions-tools.md) — related
 - [Adding placement test scores as baseline covariates yields only a small gain in explained outcome variance, similar to adding survey covariates](cc-placement-tests-small-r2-gain.md) — a narrower finding that bears on this claim
 - [Board readability remains the only significant predictor of the composite survey score after controlling for class size, course grade and study year](readability-unique-predictor-after-covariates.md) — related
+- [The five personality dimensions jointly predict self-reported academic dishonesty, academic integrity, and GPA after controlling for gender](big-five-predict-dishonesty-integrity-gpa.md) — related

@@ -67,3 +67,4 @@ Theoretical argument, not a tested result: the article formalizes Hypothesis 3 a
 - [RL-timed GenAI access yields higher objective post-test scores than unrestricted access in higher education students](rl-timed-genai-access-beats-always-allow-posttest.md) — related
 - [Success on recognition-style verification items did not predict success on the transfer-oriented prediction task](verification-does-not-predict-prediction-success.md) — related
 - [Revised accessibility-audit assignment scores did not differ significantly between students given AI-generated and instructor feedback](ai-feedback-comparable-short-term-accessibility-assignment.md) — related
+- [Students high in dependent offloading tendency re-delegated their assigned evaluation to the AI, and re-outsourcing scaled with tendency but did not statistically mediate the transfer shortfall](reoutsourcing-assigned-evaluation-scales-with-tendency.md) — related

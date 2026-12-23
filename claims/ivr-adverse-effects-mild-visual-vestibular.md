@@ -82,3 +82,5 @@ Narrative synthesis of adverse-effect reporting across 7 included RCTs. The most
 - [Cybersickness is the most frequently reported human-centric factor affecting VR experience quality in nursing education, cited in 25 of 45 studies](cybersickness-prevalent-vr-nursing-quality.md) — related
 - [Discomfort such as dizziness or vertigo was reported more often in the immersive VR condition than in the desktop condition, though the difference was not statistically significant](vr-flight-sim-discomfort-nonsignificant.md) — a narrower finding that bears on this claim
 - [A minority of pupils permanently discontinued headset use because of discomfort in IVR lessons](ivr-discomfort-discontinuation.md) — related
+- [Cardiac surgery patients had a low mean VR sickness score after a virtual patient tour (12.5 ± 9.1), though more than half reported difficulty focusing or blurred vision](vpt-tolerable-low-vrsq.md) — a narrower finding that bears on this claim
+- [VR-induced symptoms were low during gamified VR ALS training and did not deter completion](vr-als-training-low-symptom-burden.md) — a narrower finding that bears on this claim

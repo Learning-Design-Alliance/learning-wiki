@@ -42,6 +42,7 @@ The review recommends webcam eye tracking as a way to move educational eye track
 ## Related Strategies
 
 - [Explore multimodal signal combinations to capture less-represented competency dimensions](multimodal-signals-for-underassessed-dimensions.md)
+- [Provide an accessible, affordable webcam-based alternative to expensive commercial eye-tracking devices for inclusive education](low-cost-webcam-alternative-commercial-eye-trackers.md)
 
 ## Examples
 -

@@ -84,6 +84,7 @@ Gamification reliably increases short-term engagement and activity completion, b
 - [Use reward-based incentives such as points and badges to sustain motivation in grammar practice](ai-reward-incentives-grammar-motivation.md)
 - [Integrate assessment questions subtly into gameplay environments instead of explicit question-and-reward formats to preserve immersion and autonomy](subtle-question-integration-game-strategy.md)
 - [Implement gamification as non-evaluative informational feedback under otherwise identical assessment conditions](nonevaluative-informational-gamification-feedback-strategy.md)
+- [Select gamification mechanisms according to the intended engagement outcome in synchronous VC course design](select-gamification-by-intended-engagement-outcome.md)
 
 ## Related Elements
 - [Provide feedback](../elements/provide-feedback.md) — points and badges are feedback delivery mechanisms; their instructional value depends on informational content

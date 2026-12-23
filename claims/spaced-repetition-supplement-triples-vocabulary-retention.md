@@ -61,3 +61,4 @@ A randomized controlled double-blind study in which 22 cadets were independently
 - [Authentic problem-based vocabulary tasks improve immediate vocabulary recall of intermediate Iranian EFL learners compared with conventional input-based tasks](pbl-tasks-improve-vocabulary-recall-efl.md) — related
 - [Successful candidates reported using spaced repetition far more often than unsuccessful candidates in univariate analysis](spaced-repetition-univariate-success-difference.md) — related
 - [Spaced and massed anatomy instruction produced no significant difference in long-term knowledge retention among DPT students](spaced-massed-anatomy-retention-null-dpt.md) — related
+- [Adolescent EFL learners using an interactive adaptive digital mnemonic package showed significantly larger reductions in lexical retrieval time than paper-based rote learners across three assessment phases](digital-mnemonic-package-faster-lexical-retrieval.md) — related

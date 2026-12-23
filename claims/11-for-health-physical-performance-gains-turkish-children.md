@@ -57,3 +57,4 @@ Quasi-experimental pre–post study of 56 fifth-graders (CG n = 29, TG n = 27) u
 - [IFT outperformed conventional PE on all six individual health-related fitness indicators after adjustment for baseline](ift-superior-all-six-indicators.md) — related
 - [Playing Naji Iriano significantly increases children's physical activity self-efficacy relative to control at both post-tests in adjusted analyses](naji-iriano-increases-pa-self-efficacy.md) — related
 - [After 10 weeks the SEM-based PFPM group's mean health-related fitness score was higher than the control group's (59.87 vs 55.76), but the printed t value does not support the reported significance](sem-pfpm-health-fitness-indicators-posttest-gain.md) — related
+- [A 12-week EMT program produced higher adjusted post-intervention motor proficiency than standard physical education in Indonesian adolescents](emt-improves-motor-proficiency-adolescents.md) — related

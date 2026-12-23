@@ -50,3 +50,4 @@ Descriptive comparison of learning gains reported in the Discussion from the sam
 - [The experimental group's average achievement enhancement (28.14 points) exceeded the control group's (19.27 points) despite a lower pre-test mean](cta-module-greater-score-enhancement.md) — related
 - [The mentoring class showed a large post-test gain while the conventional class showed little gain.](mentoring-class-large-posttest-gain.md) — related
 - [Gain scores from pre-test to post-test are significantly larger in the PhET experimental group (≈4.26 net points)](phet-gain-score-advantage-functions.md) — related
+- [Unadjusted post-test scores were higher in the metaverse group (d = 0.59) while pre-test scores did not differ between the self-selected groups](unadjusted-posttest-difference-pretest-equivalence.md) — related

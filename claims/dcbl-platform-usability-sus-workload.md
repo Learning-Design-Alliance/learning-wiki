@@ -81,3 +81,4 @@ Two-item NASA-TLX workload assessment in the same study. The authors conclude th
 - [vIS receives a higher average SUS usability score (76) than 2D video (72) and text manual (62)](vis-sus-score-76-higher-than-comparisons.md) — related
 - [A redesign can score significantly higher on usability than the old version and still fall short of an acceptable score](marginal-sus-significant-difference-caveat.md) — related
 - [Redesigning an online learning platform significantly increased overall System Usability Scale scores from 42 to 78](redesign-sus-42-to-78.md) — related
+- [After an interface redesign, an AI learning platform was rated more usable (SUS 62 to 80) and less cognitively demanding, though task success fell slightly from 100% to 96%](ue2-airaf-improvements-after-redesign.md) — related

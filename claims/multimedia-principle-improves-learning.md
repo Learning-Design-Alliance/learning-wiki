@@ -184,3 +184,4 @@ Open questions include how the effect scales across media formats (static illust
 - [Cognitive Load Theory effects constrain the design of multiple external representations in QIST teaching](clt-effects-constrain-mer-design-qist.md) — related
 - [Mental imagery benefits are limited to imagery-friendly material, though for willing students and suitable materials it likely does not hurt learning](imagery-benefits-limited-to-imagery-friendly-material.md) — related
 - [Learners prefer content combining pictures/figures with text; text-only content makes them bored and lose concentration easily](content-style-preference-figures-plus-text.md) — related
+- [Learners reported prioritizing visual materials over the instructor's emotional cues during the videos, describing multimodal processing limitations](learner-visual-attention-dominance-multimodal.md) — related

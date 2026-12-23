@@ -26,7 +26,7 @@ sources:
 # Five blind first-graders wrote more Braille letters correctly in the mBRAILLE app after an hour of training and two follow-up sessions than at first use, with no comparison group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q1` · n=5
+> **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2019 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2022**: tool and model accuracy changes quickly
 
 ## Subclaims

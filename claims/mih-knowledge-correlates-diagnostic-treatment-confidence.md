@@ -67,3 +67,4 @@ Spearman rank correlation in the same survey between total knowledge score and s
 - [Awareness of MIH was nearly universal among surveyed clinicians, but detailed diagnostic knowledge showed substantial gaps](mih-high-awareness-variable-diagnostic-knowledge.md) — related
 - [Self-rated confidence predicts diagnostic accuracy in oral disease recognition after controlling for case and participant characteristics](confidence-predicts-oral-cancer-diagnosis-accuracy.md) — related
 - [Post-course ML self-efficacy was moderately correlated with performance on an objective ML knowledge exam](self-efficacy-correlated-with-knowledge-exam.md) — related
+- [Self-rated comprehension, motivation and collaborative participation after the Hercules VR course were not significantly correlated with one another](hercules-vr-outcomes-uncorrelated-post-test.md) — related

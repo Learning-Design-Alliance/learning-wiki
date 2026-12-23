@@ -69,3 +69,4 @@ Eye-tracking analysis (Tobii Pro Glasses 2) of the eight-participant pilot showe
 - [Attributed finding: longer fixation on an area is associated with poorer reading performance, though technical constraints and a small sample limited the study's accuracy](longer-fixation-poorer-reading-performance.md) — related
 - [Experts allocate a greater absolute amount of fixation duration to the hoop while showing the lowest fixation counts on non-critical areas](expert-greater-hoop-fixation-duration.md) — related
 - [Expert tennis players gaze longer than novices at the torso, lower limbs and racket-holding arm, while gaze time on the ball and near-court player does not differ significantly](expert-novice-aoi-gaze-differences-tennis.md) — related
+- [Experts make fewer fixations and saccades than novices overall and in rotation, but fixate longer per fixation in puncture](expert-fewer-fixations-saccades-longer-fixation.md) — related

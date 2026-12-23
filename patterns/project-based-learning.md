@@ -14,7 +14,7 @@ grain_size: unit
 # Project-Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 36 claims (25 for, 11 mixed) · 29 studies (13 causal, 5 qualitative, 4 quant-synthesis, 4 review, 3 design), `q1`–`q4` · 6 of 29 report an effect size · 34 claims rest on one study
+> **Evidence** · 35 claims (24 for, 11 mixed) · 29 studies (13 causal, 5 qualitative, 4 quant-synthesis, 4 review, 3 design), `q1`–`q4` · 6 of 29 report an effect size · 33 claims rest on one study
 
 ## Description and scope
 
@@ -111,6 +111,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Grade 11 students taught a geometrical optics unit via curriculum-integrated STEM PjBL showed significantly higher post-test achievement than students receiving conventional instruction, with a large effect size](../claims/stem-pjbl-optics-higher-posttest-achievement.md) [+W] — attached 2026-12-23 from Shalanova et al. (2026), which proposed "Curriculum-aligned engineering project design model: stage-by-stage alignment with curriculum objectives, structured worksheets, formative checkpoints, and an adaptive element with a continuously variable parameter"; tests this page's relationship.
 - [IT students randomly assigned to project-based learning in role-balanced teams placed themselves at higher teamwork levels on a Q-sort than traditionally taught students (Cramér's V 0.385–0.430)](../claims/pjbl-teamwork-skills-significant-it-students.md) [+M] — attached 2026-12-23 from Spirina Ye et al. (2026), which proposed "PjBL effectiveness depends on the combination of purposeful Belbin-based team formation, authentic industry tasks, and reflection, not on project work alone"; tests this page's relationship.
 - [IT students in a project-based course averaged 83.4% on the course post-test, up from 67.0%, against 69.6%, up from 65.9%, for traditionally taught students](../claims/pjbl-academic-performance-gain-it-students.md) [+M] — attached 2026-12-23 from Spirina Ye et al. (2026), which proposed "PjBL effectiveness depends on the combination of purposeful Belbin-based team formation, authentic industry tasks, and reflection, not on project work alone"; tests this page's relationship.
+- [A 16-week project-based C-STEAM science course raises primary students' enjoyment, curiosity, and engagement and lowers boredom relative to regular science instruction](../claims/c-steam-course-raises-enjoyment-curiosity-engagement-lowers-boredom.md) [+W] — attached 2026-12-23 from Yu L et al. (2026), which proposed "The 6C Instructional Design Model: six sequential stages for embedding cultural heritage in project-based STEAM".
 
 ## Related Patterns
 - [Problem-Based Learning](../patterns/problem-based-learning.md): centres on resolving a problem; a tangible product and public presentation are not its defining parts.

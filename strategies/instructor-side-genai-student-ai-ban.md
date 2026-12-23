@@ -38,10 +38,10 @@ The study used GenAI solely on the instructor side for instructional material de
 
 ## Claims
 
-- [GenAI-assisted progressive-disclosure CBL improves case-analysis performance with a large effect size](../claims/genai-progressive-disclosure-cbl-case-analysis.md) [+W]
-- [Intervention improves information gathering, hypothesis generation, and differential diagnosis but not treatment planning](../claims/genai-cbl-reasoning-dimensions.md) [+W]
+- [Classes taught with GenAI-assisted progressive-disclosure CBL scored higher on a case-analysis assignment than classes taught with static CBL, a large difference (d = 1.51) in a nonrandomized comparison](../claims/genai-progressive-disclosure-cbl-case-analysis.md) [+W]
+- [Classes taught with GenAI-assisted progressive-disclosure CBL scored higher on information gathering, hypothesis generation and differential diagnosis, but not treatment planning, than static-CBL classes in a nonrandomized comparison](../claims/genai-cbl-reasoning-dimensions.md) [+W]
 - [Intervention group reports higher perceived difficulty, reasoning improvement, engagement, self-efficacy, and course material evaluation](../claims/genai-cbl-subjective-experience.md) [+W]
-- [Intervention increases behavioral engagement: voluntary responses, evidence-referencing, and discussion time](../claims/genai-cbl-behavioral-engagement.md) [+W]
+- [Classes taught with GenAI-assisted progressive-disclosure CBL showed more voluntary responses, evidence-referencing and discussion time than static-CBL classes in a nonrandomized comparison](../claims/genai-cbl-behavioral-engagement.md) [+W]
 - [All AI-generated case drafts required expert correction, with a mean of 1.65 medical errors and 2.43 logical inconsistencies per case](../claims/genai-cbl-hallucination-audit.md) [~W]
 - [No reliable evidence that the intervention effect differs by academic major](../claims/genai-cbl-subgroup-major.md) [~W]
 

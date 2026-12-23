@@ -65,3 +65,4 @@ Quasi-experimental pretest-posttest study with 122 Chinese EFL students; three o
 - [AI-enhanced EFL instruction showed no significant advantage over conventional instruction in undergraduates' self-reported social competence](no-social-competence-gain-ai-efl.md) — related
 - [Fourth graders whose class revised poems with teacher-guided ChatGPT feedback scored higher in poetry writing than a class without structured feedback or revision, after controlling for pretest scores](chatgpt-feedback-improves-poetry-writing-skills.md) — related
 - [The engagement difference between AI-supported and conventional classes was largest for behavioral engagement, with competence-based indirect associations on all three engagement dimensions](engagement-dimension-exploratory-patterns.md) — related
+- [AI-enhanced instruction raised learners' self-reported engagement with a large effect](ai-instruction-raises-engagement.md) — related

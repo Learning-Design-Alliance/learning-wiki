@@ -429,6 +429,7 @@ What a learner can read without effort, and whether the language of instruction 
 - [Welsh-language literacy instruction transfers short-term to English word reading at posttest in children with reading difficulties (d = 0.20)](../claims/cross-language-transfer-welsh-english-posttest.md) [+M] — measured as an outcome of the instruction studied
 - [On immediate meaning recognition, learners with larger vocabularies did better with contextually varied texts and those with smaller vocabularies with similar texts; the pattern was not significant on recall or a week later](../claims/prior-vocab-knowledge-moderates-cd-benefit.md) [+M] — an instructional effect differs with it
 - [No transfer of the preschool language intervention to fourth-grade reading comprehension](../claims/no-fourth-grade-reading-comprehension-transfer.md) [-M] — measured as an outcome of the instruction studied
+- [Parents and educators reported increased reading confidence, independence, engagement, and family involvement among multilingual students using the Literacy Packs](../claims/jrr-literacy-packs-qualitative-engagement-themes.md) [+W] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does a learner's oral language and vocabulary predict how well they come to read and understand texts?* [A 1997 conference paper reports, citing Sticht, a positive correlation between preschool oral language skills and later reading achievement](../claims/oral-language-predicts-reading-achievement.md) [+W]

@@ -68,3 +68,4 @@ Composite expert rating from the same blind evaluation (printed r=.770); both ra
 - [VeriForge raises perceived creativity support and lowers workload relative to a same-retrieval baseline, with mixed survival after correction](veriforge-creativity-support-workload.md) — related
 - [Proactive flow-aware highlighting helps fiction writers recognize latent knowledge gaps they would not search for on their own](proactive-highlighting-reveals-latent-knowledge-gaps.md) — related
 - [Blinded artifact scoring showed higher objective behavioral-output scores in the experimental group across four dimensions](blinded-artifact-scoring-experimental-group-higher.md) — related
+- [Experts rated Version 1 of the VR learning object 0.40–0.72 points higher on all five quality dimensions (g = 0.25–0.45), a descriptive comparison only](vr-object-version1-quality-ratings-descriptive.md) — related

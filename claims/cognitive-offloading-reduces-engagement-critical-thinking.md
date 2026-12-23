@@ -87,3 +87,4 @@ The article reports, citing Stadler et al. (2024), a comparison of university st
 - [Gesturing facilitates thinking by offloading cognition and providing kinesthetic information that can change predictions](gesturing-facilitates-idea-construction.md) — related
 - [High dependence on AI correlates with lower critical-thinking performance, mediated by cognitive offloading, and AI tools that minimize cognitive struggle risk weakening critical thinking](ai-cognitive-offloading-lower-critical-thinking.md) — possibly the same claim (merge candidate)
 - [Critical-thinking and emotional-education scores predict ethical judgment less strongly among students who rely more on emotional information (interaction βs −0.13 and −0.16)](eip-negative-moderation-intervention.md) — related
+- [AI dependence showed a negative association with critical thinking in first-year Peruvian students](ai-dependence-critical-thinking-negative.md) — a narrower finding that bears on this claim

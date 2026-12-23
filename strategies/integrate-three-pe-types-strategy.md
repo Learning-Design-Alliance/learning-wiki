@@ -39,7 +39,8 @@ Based on the finding that different PE interventions produced distinct effects o
 - physical and mental health
 
 ## Related Strategies
-- 
+
+- [Evaluate FunEball-based inclusive PE across social participation, motor abilities, and cognitive functions with specified measures](funeball-three-domain-evaluation-strategy.md)
 
 ## Examples
 -

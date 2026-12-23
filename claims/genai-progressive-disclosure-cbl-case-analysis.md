@@ -1,7 +1,7 @@
 ---
 type: claim
-title: GenAI-assisted progressive-disclosure CBL improves case-analysis performance with a large effect size
-description: GenAI-assisted progressive-disclosure CBL improves case-analysis performance with a large effect size
+title: "Classes taught with GenAI-assisted progressive-disclosure CBL scored higher on a case-analysis assignment than classes taught with static CBL, a large difference (d = 1.51) in a nonrandomized comparison"
+description: "Classes taught with GenAI-assisted progressive-disclosure CBL scored higher on a case-analysis assignment than classes taught with static CBL, a large difference (d = 1.51) in a nonrandomized comparison"
 id: genai-progressive-disclosure-cbl-case-analysis
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# GenAI-assisted progressive-disclosure CBL improves case-analysis performance with a large effect size
+# Classes taught with GenAI-assisted progressive-disclosure CBL scored higher on a case-analysis assignment than classes taught with static CBL, a large difference (d = 1.51) in a nonrandomized comparison
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
@@ -48,8 +48,8 @@ Nonrandomized posttest quasi-experimental study of 224 undergraduates assigned b
 
 ## Related Claims
 - [GenAI-assisted progressive-disclosure CBL is associated with modestly higher delayed final exam performance in a nonrandomized class-level comparison](genai-progressive-disclosure-cbl-final-exam.md) — related
-- [Intervention increases behavioral engagement: voluntary responses, evidence-referencing, and discussion time](genai-cbl-behavioral-engagement.md) — related
-- [Intervention improves information gathering, hypothesis generation, and differential diagnosis but not treatment planning](genai-cbl-reasoning-dimensions.md) — related
+- [Classes taught with GenAI-assisted progressive-disclosure CBL showed more voluntary responses, evidence-referencing and discussion time than static-CBL classes in a nonrandomized comparison](genai-cbl-behavioral-engagement.md) — related
+- [Classes taught with GenAI-assisted progressive-disclosure CBL scored higher on information gathering, hypothesis generation and differential diagnosis, but not treatment planning, than static-CBL classes in a nonrandomized comparison](genai-cbl-reasoning-dimensions.md) — related
 - [No reliable evidence that the intervention effect differs by academic major](genai-cbl-subgroup-major.md) — related
 - [Intervention group reports higher perceived difficulty, reasoning improvement, engagement, self-efficacy, and course material evaluation](genai-cbl-subjective-experience.md) — related
 - [The GenAI-integrated group outperformed controls across course assessment components, with Cohen's d ranging from 0.65 to 0.88, and a higher proportion earning B+ or higher](genai-group-better-course-performance.md) — related

@@ -78,6 +78,7 @@ The brief recommends that postsecondary leaders develop comprehensive AI usage g
 - [Adopt structured AI governance: AI-literacy faculty development, clear use policies, AI citation requirements, and bias audits](structured-ai-governance-strategy-higher-education.md)
 - [Case-to-governance feedback: integrity cases should trigger documented revision of policy, assessment design, literacy provision, and technology oversight](case-to-governance-feedback-mechanism.md)
 - [Mandatory first-year AI-literacy modules plus universal AI disclosure policy and institutional licences for premium AI models](mandatory-first-year-ai-literacy-and-disclosure-policy.md)
+- [Address privacy, data governance, and LMS integration conditions when deploying learning analytics dashboards](lad-deployment-privacy-governance-strategy.md)
 
 ## Examples
 -

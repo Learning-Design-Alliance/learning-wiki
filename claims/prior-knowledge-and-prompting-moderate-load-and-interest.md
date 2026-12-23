@@ -90,3 +90,4 @@ Bayesian multilevel ordinal regression for invested mental effort (best-fitting 
 - [The intervention raised students' self-reported perceived knowledge of ChatGPT usage and working mechanism but not of limitations](intervention-perceived-knowledge-manipulation-check.md) — related
 - [Provided (interleaved) integration induces higher mental load while studying the learning environment than separated or prompted conditions](provided-integration-higher-mental-load.md) — related
 - [The article proposes cognitive load theory as an explanation for lower knowledge uptake among less-educated CHWs under standardized text-heavy curricula](cognitive-load-account-low-literacy-chw.md) — related
+- [The General and Challenging LLM conditions were associated with higher mental load and mental effort, whereas the Supportive condition was associated with lower levels of both](cognitive-load-higher-general-challenging-conditions.md) — related

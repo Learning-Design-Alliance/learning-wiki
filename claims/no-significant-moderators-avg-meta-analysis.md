@@ -56,3 +56,4 @@ Cross-sectional moderator analysis using AHT-F tests across cognitive domain, de
 - [Individual training methods (role play, feedback, lecture, and others) did not significantly moderate empathy training effect sizes](empathy-training-methods-no-moderation.md) — related
 - [Action video game experience enhances a range of perceptual, attentional, and visuomotor skills, with causation established by training studies with active control groups](action-video-game-general-learning.md) — related
 - [Non-players' visual abilities showed a marked rise from pre-training to post-training after action video game training, in one uncontrolled pre-post study](action-game-training-improves-non-players-visual-attention.md) — related
+- [Material advantages appeared across all six dance actions, with the largest adjusted difference for tendu and weight transfer and no significant action-level moderation](action-specific-genai-advantage-pattern.md) — related

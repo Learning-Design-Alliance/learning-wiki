@@ -62,3 +62,4 @@ The review proposes that "The mechanisms through which PBL is assumed to enhance
 
 ## Key Sources
 - Dolmans Diana H. J. M., Loyens Sofie M. M., Marcq Hélène, Gijbels David. (2015). Deep and surface learning in problem-based learning: a review of the literature. Advances in Health Sciences Education. https://doi.org/10.1007/s10459-015-9645-6
+- Zhou X, Chen J and Tang S-K (2026) Advancing neurodiversity inclusion and civic engagement: evidence from a technology-assisted project-based learning curriculum in Chinese higher education. Front. Public Health 14:1907642. https://doi.org/10.3389/fpubh.2026.1907642

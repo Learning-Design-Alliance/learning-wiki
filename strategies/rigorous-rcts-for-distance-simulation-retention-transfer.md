@@ -70,6 +70,8 @@ Based on the evidence gaps it identifies, the review recommends that future work
 - [Five near-term research priorities for XR in nephrology and dialysis](five-priorities-xr-nephrology-research-agenda.md)
 - [Design recommendations for school-based VR studies: physical outcomes, time-matched active comparisons, masked assessors, delayed retention tests, untrained transfer tasks, adequate samples, and separating VR from gamification](school-based-vr-study-design-recommendations.md)
 - [Priority research and implementation directions for VR in emergency nursing education](vr-emergency-nursing-research-priorities-strategy.md)
+- [Improve classroom digital-learning evaluations with longer interventions, delayed post-tests, blinded raters, language-specific outcomes, and cluster-adjusted analysis](cluster-adjusted-blinded-digital-study-design.md)
+- [Design the next evaluation as a cluster-randomised 2×2 factorial trial with linked individual records and a blinded transfer-task outcome](cluster-randomised-factorial-trial-design-strategy.md)
 
 ## Examples
 -

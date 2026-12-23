@@ -50,3 +50,4 @@ Repeated measures analysis of variance with treatment and gaming score as betwee
 - [Among students who rarely play video games, VR gains were lower than the other treatments but not significantly so](vr-lower-gains-rare-gamers-nonsignificant.md) — related
 - [Among students reporting regular video game play, VR produced significantly higher gains on dipole question pairs than video (d = 0.30) and static images (d = 0.42)](vr-gains-advantage-frequent-gamers.md) — related
 - [Preliminary VR training on unrelated content leads to a small but statistically significant improvement in electrostatics assessment gains](vr-preliminary-training-improves-electrostatics-gains.md) — related
+- [Prior 3D experience predicts VR clinical performance only after specific IC training, with a null association in untrained controls under a floor effect](prior-3d-experience-correlates-only-after-specific-training.md) — related

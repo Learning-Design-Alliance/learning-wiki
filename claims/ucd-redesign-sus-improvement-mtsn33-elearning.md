@@ -52,3 +52,9 @@ Problems in the article itself, found on checking this page against it: abstract
 - [After the Double Diamond redesign, the Digilib Unsri website prototype reached a webuse satisfaction score of 0.85, at the excellent usage level](digilib-unsri-redesign-satisfaction-085.md) — related
 - [Redesigning Platform 1 based on established design principles produced statistically significant improvements in all measured usability areas](redesign-improves-platform-usability-significantly.md) — related
 - [Older adults rated the KOKU digital programme with excellent usability and high acceptability](koku-high-usability-acceptability.md) — related
+- [A university e-learning system's mean SUS score was 44.56, and a Lean UX prototype of its redesign scored 62.37 from the same users, still short of acceptable](lean-ux-redesign-sus-44-56-to-62-37.md) — related
+- [Users rated the Open Library Telkom University interface prototype as more usable after a User-Centered Design redesign (SUS 79.5, Good) than the original interface (47.5, Poor)](open-library-sus-79-5-good-after-ucd-redesign.md) — related
+- [Parents and teachers rated a children's learning website at SUS 65.75 before a user-centred redesign and 83.47 on a partial prototype after it](pintara-sus-score-65-75-to-83-47.md) — related
+- [A redesigned prototype of a flight-attendant education website scored higher on usability than the existing site (effectiveness 94.29% vs 74.29%, efficiency 95.57% vs 74.19%, SUS 86 vs 59)](redesigned-prototype-improved-usability-scores.md) — related
+- [An English learning app prototype's mean SUS score was 71.8 before a user-centred redesign and 78.6 after it, rated by five users each time](sus-scores-71-8-to-78-6-good.md) — related
+- [The average SUS score of the E-Campuz website was 61.35 before a User Centered Design redesign and 70.4 after it, reaching the acceptable usability category](ucd-redesign-e-campuz-sus-increase.md) — related

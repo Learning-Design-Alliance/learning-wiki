@@ -55,3 +55,4 @@ Qualitative case study of 17 GenAI adoption cases at one UK Russell Group univer
 - [Student-centered approaches yield enhanced teaching readiness, academic performance, engagement, and self-assessment abilities](student-centered-approach-multiple-advantages.md) — related
 - [GPT-2-based generation of narrative fragments integrated into learning paths showed excellent results in empirical research on learner engagement](gpt2-narrative-fragments-learning-path.md) — related
 - [Current SEL implementations are frequently fragmented into short weekly sessions or standalone modules separated from the academic curriculum](sel-implementations-fragmented-weekly-modules.md) — related
+- [A four-week curriculum-embedded information ethics module improves university students' AI ethical judgment relative to regular coursework immediately after instruction](information-ethics-module-improves-ai-ethical-judgment.md) — related

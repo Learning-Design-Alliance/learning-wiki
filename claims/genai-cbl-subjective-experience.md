@@ -50,7 +50,7 @@ Self-report questionnaire on a 0-10 scale across 5 domains. All comparisons rema
 - [Students’ prompt self-efficacy increased significantly after the scaffolded GenAI course (t = 3.729, p < .001)](prompt-self-efficacy-significant-increase.md) — related
 - [Midterm self-efficacy (comfort and confidence) did not differ between conditions after three assignments, though both varied significantly across algorithmic topics](genai-condition-no-self-efficacy-difference.md) — reports the opposite
 - [Perceived adaptability significantly and positively predicted self-efficacy and all three engagement dimensions](adaptability-predicts-self-efficacy-and-engagement.md) — related
-- [GenAI-assisted progressive-disclosure CBL improves case-analysis performance with a large effect size](genai-progressive-disclosure-cbl-case-analysis.md) — related
+- [Classes taught with GenAI-assisted progressive-disclosure CBL scored higher on a case-analysis assignment than classes taught with static CBL, a large difference (d = 1.51) in a nonrandomized comparison](genai-progressive-disclosure-cbl-case-analysis.md) — related
 - [GenAI-assisted progressive-disclosure CBL is associated with modestly higher delayed final exam performance in a nonrandomized class-level comparison](genai-progressive-disclosure-cbl-final-exam.md) — related
 - [All five questionnaire domains improved significantly after training, with large effect sizes (r = 0.67–0.81)](us-training-all-questionnaire-domains-improved.md) — related
 - [No statistically significant difference was observed between groups in the psychological self-efficacy domain of the questionnaire.](no-significant-difference-psychological-self-efficacy-domain.md) — related

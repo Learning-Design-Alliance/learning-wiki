@@ -23,7 +23,7 @@ sources:
 # AI and dose-matched human process feedback show no average difference in self-reported metacognitive regulation, though the trial was underpowered so equivalence is not inferable
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i0` negligible
+> **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
@@ -49,3 +49,4 @@ Cluster-robust ANCOVA contrast comparing AI feedback (ERNIE 4.0, Arm A) with dos
 - [Prior AI credibility belief moderates the AI-versus-human indirect effect on T3 motivation, with high-belief learners benefiting; achievement-path moderation does not reach significance](prior-ai-credibility-belief-moderates-ai-feedback-indirect-effect.md) — related
 - [No significant overall difference in Learner+AI task performance across guidance types or LLM prompting, though examples and metacognitive questioning paired with an unprompted LLM showed exploratory gains](no-overall-performance-difference-guidance-llm-type.md) — related
 - [No outcome differed between socially-oriented and goal-oriented framings of learner participation feedback, though this comparison was underpowered](framing-comparison-null-underpowered.md) — related
+- [A reduced three-arm replication at a more selective site reproduced the stage main effect in direction and magnitude but was underpowered for the moderation](site-b-conceptual-replication-stage-effect.md) — related

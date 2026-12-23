@@ -122,3 +122,4 @@ Problems in the article itself, found on checking this page against it: Printed 
 - [AI-enhanced EFL instruction showed no significant advantage over conventional instruction in undergraduates' self-reported social competence](no-social-competence-gain-ai-efl.md) — related
 - [Undergraduates in AI-enhanced EFL classes scored higher on an EFL proficiency test after 12 weeks than before (74.2 to 85.6)](ai-efl-academic-gain-significant.md) — related
 - [A corpus-based TALL intervention produced significantly higher post-test medical English writing scores than traditional instruction after controlling for pre-test scores](corpus-tall-raises-medical-english-writing-scores.md) — related
+- [Blended interactive AI tools produced significantly higher English achievement than traditional online instruction in a 10-week randomized experiment](blended-ai-tools-higher-english-achievement-randomized.md) — related

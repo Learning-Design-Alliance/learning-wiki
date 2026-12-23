@@ -67,6 +67,7 @@ Self-talk works as a form of metacognitive and self-regulatory scaffolding: verb
 - [Action Planning](../strategies/action_planning.md) — pairs plan statements with the motivational talk that sustains them
 - [Attentional training interventions may improve public speaking performance for speech-anxious individuals](attentional-training-public-speaking.md)
 - [When learners reach Frustration, pair explicit step-by-step guidance with encouraging feedback to keep attention on the task](frustration-encouraging-feedback-strategy.md)
+- [Use the ST-IMPACT-based self-talk practice progression: researcher-assigned cues first, then self-selected preferred cues, with a practice card specifying what, when and why](st-impact-cue-selection-progression.md)
 
 ## Examples
 - **Meichenbaum's self-instructional training** — the original protocol: an adult models a task (e.g., copying shapes) while verbalizing "Okay, what is it I have to do?… Careful, go slowly," followed by learner rehearsal and fading; widely used with impulsive children and in clinical settings.

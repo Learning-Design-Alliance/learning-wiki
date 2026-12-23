@@ -39,7 +39,7 @@ Ebadi, S. (2016). Exploring DIALANG's Diagnostic Feedback in Online L2 Dynamic A
 
 `q2 · i?` · `qualitative · r2`
 
-Microgenetic analysis of language-related episodes from 60-minute SCMC-based interactionist DA and TR sessions. In TR2, Dena "moved up in her ZPD to level 3 of internalization of assistance", correcting a modal error with less explicit help than in DA1; later episodes suggested possible movement to level 4.
+Microgenetic analysis of language-related episodes from 60-minute SCMC-based interactionist DA sessions and from transcendence (TR) sessions, whose length is not stated. In TR2, Dena "moved up in her ZPD to level 3 of internalization of assistance", correcting a modal error with less explicit help than in DA1; later episodes suggested possible movement to level 4.
 
 > "The learner clearly moved up in her ZPD to level 3 of internalization of assistance in which he was able to notice and correct the error, but only with assistance from the mediator."
 

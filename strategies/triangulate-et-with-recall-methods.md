@@ -48,6 +48,7 @@ Because the case study showed that a bijective relation between eye movements an
 - [Use eye tracking as an objective process measure in video-based learning research, and extend bibliometric mapping to other databases and domains](eye-tracking-vbl-future-research-strategy.md)
 - [Triangulate teacher gaze data with gaze replays, interviews and questionnaires](teacher-gaze-data-triangulation.md)
 - [Use multi-method triangulation combining eye-tracking, verbal data, and questionnaires to assess professional vision](multi-method-triangulation-professional-vision.md)
+- [Verify gaze mapping and AOI geometry prospectively and measure comprehension or recall alongside visual attention in future waiting-area display studies](verify-mapping-and-add-comprehension-measures-strategy.md)
 
 ## Examples
 -

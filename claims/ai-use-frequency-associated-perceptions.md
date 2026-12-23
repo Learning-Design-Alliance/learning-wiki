@@ -46,7 +46,7 @@ One-way ANOVA by frequency of AI use in the quantitative phase (N = 302), descri
 
 
 ## Related Claims
-- [Earlier and mid-career teachers report more positive AI perceptions than teachers with 21 or more years of experience, except in personal experiences](professional-experience-ai-perception-differences.md) — related
+- [Teachers with 6–10 years of experience report more positive AI perceptions than teachers with 21 or more years, except in personal experiences](professional-experience-ai-perception-differences.md) — related
 - [Prior AI-related training is associated with higher perception scores in the overall score and the willingness, attitudes, and personal-experiences dimensions](prior-ai-training-associated-perceptions.md) — related
 - [Positive and negative AI perceptions are strongly negatively co-related within individuals (τ = −0.819), refuting an ambivalent-attitude reading of aggregate frequencies](perception-polarisation-tau-negative-0819.md) — related
 - [More extensive AI training is associated with more frequent use of AI for pronunciation teaching](ai-training-associated-with-more-frequent-pronunciation-ai-use.md) — related

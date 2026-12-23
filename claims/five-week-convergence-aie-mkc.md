@@ -53,3 +53,4 @@ Between-group analysis of five-week change scores in the follow-up sample (N = 1
 - [Guidance, immediate feedback, and system-directed control showed unadjusted moderator signals that did not survive multiplicity adjustment, making them hypothesis-generating only](design-moderators-unadjusted-only-hypothesis-generating.md) — related
 - [Knowledge advantage of e-learning at 4 weeks is not significant after multiple-testing adjustment, and no difference remains at 12 weeks](elearning-knowledge-advantage-not-retained.md) — related
 - [First-year students' engagement advantage for differentiated instruction reached nominal significance but did not survive correction for multiple comparisons](di-engagement-first-year-nominal-not-robust.md) — related
+- [Image-generative AI during convergence yields higher final Aesthetic Quality at the unadjusted level but not after Holm correction](image-ai-convergence-aesthetic-quality-mixed.md) — related

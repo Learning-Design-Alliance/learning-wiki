@@ -93,3 +93,5 @@ SSQ administered after the lab session; Table I reports nausea 3.18 (SD 4.77), o
 - [Cybersickness was low among VR completers, but motion-sickness and technical exclusions were non-trivial and qualify the safety profile](vrsq-low-completers-attrition-limits-feasibility.md) — related
 - [Simulator Sickness Questionnaire scores decreased significantly over 24 weekly VR sessions, with the largest decrease on the oculomotor subscale](ssq-simulator-sickness-decreases-repeated-vr-exposure.md) — related
 - [Delivery of VR fire-safety training was feasible, with only two mild transient adverse-symptom reports and one minor technical issue](vr-fire-safety-delivery-feasible-mild-adverse-events.md) — related
+- [In a VR task that asked for workload and fatigue ratings after every trial, simulator sickness did not rise significantly and presence ratings stayed high](repeated-subjective-measures-vr-presence-intact.md) — related
+- [Usability correlated positively with self-rated in-app performance and negatively with VR-induced symptoms](vr-usability-correlates-performance-symptoms.md) — related

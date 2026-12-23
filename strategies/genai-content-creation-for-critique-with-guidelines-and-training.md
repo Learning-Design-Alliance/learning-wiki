@@ -53,6 +53,7 @@ The article proposes that generative AI might serve educators more effectively a
 - [Develop student AI literacy and institutional GenAI policies, guidelines and safeguards for responsible integration](genai-literacy-and-institutional-policy-strategy.md)
 - [Incorporate AI-generated text into teaching: students critique AI essays and write better versions](critique-ai-generated-essays-activity.md)
 - [Include digital content creation with generative AI as part of assessment and grading in higher education courses](genai-content-creation-as-assessment.md)
+- [Integrating AI-generated texts into coursework as objects that students analyze, critique, and rebuild](ai-texts-as-critique-materials.md)
 
 ## Examples
 -

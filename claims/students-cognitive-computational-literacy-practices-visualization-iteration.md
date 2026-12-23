@@ -59,3 +59,4 @@ Analysis of the collected computational essays found "All students in the presen
 - [Students in both pilots singled out interactive real-time plotting as the component most responsible for building understanding and computational comfort, with undergraduates also naming parameter exploration](gw-explorer-visualization-driven-learning.md) — related
 - [Simultaneous multiple representations in educational technologies are associated with improved conceptual understanding](multiple-representations-improve-conceptual-understanding.md) — related
 - [Over-realistic visualizations of quantum phenomena are perceived as true to life and hinder abstraction, motivating abstract haptic representations](over-realistic-quantum-visualizations-hinder-abstraction.md) — related
+- [Students attributed conceptual understanding and learning to project implementation and iterative formative feedback](projects-and-feedback-integrate-theory-practice.md) — related

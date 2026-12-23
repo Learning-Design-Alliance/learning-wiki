@@ -49,3 +49,4 @@ Feedback collected via a 3-point Likert scale after the posttest in the same pro
 - [Blended learning with demonstration videos provides deeper understanding of pharmacology subject matter](blended-videos-deeper-understanding-pharmacology.md) — related
 - [OSPE scores rose from pre-test to post-test after access to QR-code-linked demonstration videos, in pharmacology students in one uncontrolled pre-post study](qr-code-linked-videos-improve-ospe-performance.md) — related
 - [Blended learning (virtual flipped classroom plus demonstration) achieves higher laboratory OSPE scores than traditional lectures in practical immunohematology training](blended-learning-higher-laboratory-ospe-immunohematology.md) — related
+- [Parents said the Literacy Packs made them more confident and involved in at-home reading practice, and participants valued the QR-code video lessons in both languages](jrr-packs-parent-confidence-home-practice.md) — related

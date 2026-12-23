@@ -64,3 +64,4 @@ Correlation test on questionnaire and reading-test data from the same 76 partici
 - [Reading speed and comprehension are not significantly correlated](reading-speed-comprehension-uncorrelated.md) — related
 - [Saudi EFL learners' recognition of discourse markers correlates strongly and positively with their reading comprehension](dm-knowledge-correlates-reading-comprehension.md) — related
 - [Mathematical problem solving, communication, and self-proficiency were positively and significantly correlated](mps-mc-spr-positive-correlation.md) — related
+- [Among Nigerian SSS II students, self-reported chemistry metacognitive regulation correlates strongly with chemistry achievement (r = 0.75), though authors regard this as possibly an inflated upper-bound estimate](cmq-correlates-chemistry-achievement-nigeria.md) — related

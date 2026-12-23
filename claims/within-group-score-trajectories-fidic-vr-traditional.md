@@ -23,7 +23,7 @@ sources:
 # Both instructional groups improved significantly from pre-test to immediate post-test and declined significantly by four weeks; the larger gain and larger decline in the VR group were descriptive only, as the interaction was not significant
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Shahzad Ahmed 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
@@ -53,3 +53,4 @@ Bonferroni-adjusted paired comparisons with 62 degrees of freedom within each in
 - [Midwives' knowledge gains from e-learning decay: one-month retention knowledge is significantly lower than immediately post-intervention but still significantly above pre-intervention](knowledge-decays-one-month-after-e-learning-but-stays-above-baseline.md) — related
 - [After non-contextual VR fire safety training, adults scored significantly higher than before on four of six knowledge questions, with smaller gains than the contextual group and no significant change on two](noncontextual-vr-prepost-mixed-gains.md) — a narrower finding that bears on this claim
 - [Both VR and lecture groups improved fire-safety knowledge significantly from pre- to post-test](both-groups-prepost-knowledge-gains-fire-safety.md) — related
+- [Both instructional conditions showed statistically significant pretest-to-posttest increases in German verb-complement percentage scores](both-groups-significant-german-grammar-gains.md) — related

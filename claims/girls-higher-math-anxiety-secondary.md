@@ -55,3 +55,4 @@ Univariate ANOVA on AMAS mathematics anxiety scores in the 433-pupil secondary s
 - [After controlling for test anxiety, the negative MA-performance correlation remains significant only for girls](ma-performance-remains-after-ta-control-girls-only.md) — related
 - [Test anxiety correlates negatively with mathematics performance more strongly in girls than in boys](ta-performance-correlation-gender-difference.md) — related
 - [Secondary school girls and boys show no significant difference in mathematics performance on timed mental mathematics tests](no-gender-difference-secondary-maths-performance.md) — related
+- [All six Arab systems scored above the OECD mean on mathematics anxiety, with girls reporting higher anxiety than boys in five of six systems](elevated-math-anxiety-arab-systems-gender-gap.md) — related

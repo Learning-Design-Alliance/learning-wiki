@@ -52,3 +52,4 @@ The review's discussion of its first research question reports that sensors and 
 - [Increased physiological arousal and higher physiological synchrony relate to more monitoring with negative valence](arousal-synchrony-negative-valence-monitoring.md) — related
 - [Multimodal integration of eye tracking, video, and physiological data enhances precision and robustness of aware and unaware mind-wandering detection and outperforms unimodal approaches](multimodal-outperforms-unimodal-mind-wandering-detection.md) — related
 - [The review reports innovative applications that combine eye tracking and haptic devices into multimodal frameworks for learning-based games](combined-eye-tracking-haptics-multimodal-applications.md) — related
+- [Guanga showed significantly higher algorithm-derived facial engagement than Construyendo la Autopista](guanga-higher-facial-engagement.md) — related

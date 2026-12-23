@@ -62,3 +62,5 @@ Non-randomised comparison of two year cohorts, 128 trainees (64 from the 2023 co
 - [Standardized residency trainees' knowledge scores rose from 74.47 +/- 7.99 to 92.80 +/- 5.19 over a 2-week integrated hematology rotation, in one single-group pre-post study](srt-knowledge-gain-integrated-hematology-package.md) — related
 - [Remote MDT teaching raises theoretical knowledge scores in urology postgraduate trainees relative to conventional teaching](remote-mdt-higher-theoretical-knowledge-urology.md) — related
 - [Remote MDT teaching raises clinical decision-making scores in urology postgraduate trainees relative to conventional teaching](remote-mdt-higher-clinical-decision-making.md) — related
+- [HPTM residents scored higher on theoretical knowledge than traditionally trained residents in the 3-month rotation](hptm-higher-theoretical-knowledge-scores.md) — related
+- [The one-on-one mentorship cohort scored significantly lower on the end-of-clerkship theoretical examination than the historical cohort-rotation cohort (mean difference −7.6, d = 0.93)](mentorship-cohort-lower-theoretical-exam-scores.md) — related

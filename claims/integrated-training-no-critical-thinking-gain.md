@@ -63,3 +63,4 @@ Paired t-tests on CCTST scores before and after intervention in both groups show
 - [S-PBL did not produce a significant improvement in metacognition after a one-week intervention](s-pbl-no-metacognition-effect-short-term.md) — related
 - [HSRT-N subscale scores for evaluation, explanation and induction showed no statistically significant change over the six-week co-design activity](hsrt-null-subcales-evaluation-explanation-induction.md) — related
 - [Second-year physiotherapy students' overall critical thinking (HSRT-N) scores rose from before to after six weeks of co-designing 360-degree clinical virtual environments, with no comparison group](hsrt-overall-improved-360-codesign.md) — related
+- [Explicitly integrating critical thinking into inquiry-based instruction (CT-IBI) significantly outperformed traditional teaching on overall critical thinking scores, while implicit inquiry alone did not](ct-ibi-outperformed-traditional-ct-scores.md) — reports the opposite

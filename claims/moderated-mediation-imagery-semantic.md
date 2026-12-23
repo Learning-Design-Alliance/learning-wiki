@@ -54,3 +54,4 @@ Conditional indirect effect analysis showed the mediation was non-significant at
 - [IVR presentation promoted a stronger sense of self-location in the virtual environment than desktop VR](ivr-promotes-self-location.md) — related
 - [Media presentation alone did not directly affect enjoyment or semantic knowledge performance](no-direct-media-effect-enjoyment-semantic.md) — related
 - [Spatial presence promotes semantic knowledge acquisition through increased enjoyment, supporting a serial mediation pathway](presence-enjoyment-semantic-mediation.md) — a broader claim this one bears on
+- [Interviewed students reported IVR created a stronger sense of self-location in the virtual hotel than DVR](ivr-stronger-self-location-qualitative.md) — related

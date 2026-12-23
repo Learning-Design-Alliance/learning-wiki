@@ -57,3 +57,4 @@ Authors' interpretation (e) from the article's Conclusions. The article offers n
 - [Group competition raised student interest and the authors attribute motivation gains to interest-based instruction](group-competition-raises-interest-motivation.md) — related
 - [Collaborative gains from active methodologies rely on structured roles, clear goals, shared rubrics, and teacher guidance](collaborative-gains-rely-on-structure-and-teacher-guidance.md) — related
 - [Four accounts propose the engagement–effectiveness relationship: mechanisms of action, unmeasured third variables, optimal dose, and effective features](engagement-effectiveness-four-accounts.md) — a broader claim this one bears on
+- [A proposed, untested theory holds that gamified motivation turns into reflective practice only when feedback requires learners to interpret their performance (P1)](p1-feedback-architecture-reflective-transformation.md) — related

@@ -55,3 +55,4 @@ Repeated-measures ANOVA across 11 undergraduate engineering groups comparing tur
 - [Video-graph analysis shows scaffolded tasks produced more diverse process episodes, more fluent transitions between processes, and more P3–P4 oscillation than non-scaffolded tasks](scaffolds-video-graph-episode-diversity-transitions.md) — related
 - [Practices P1, P2, P3, P4 and P7 received the highest percentages at the Redefinition level](p1-p2-p3-p4-p7-highest-redefinition-percentages.md) — related
 - [Students' self-reported attention and participation rose from a traditional class to a Story-Based Learning session within one group measured before and after](sbl-higher-attention-participation-than-traditional-class.md) — related
+- [A proposed, untested theory holds that learners with lower creative self-efficacy need more scaffolding to reach equivalent creative activation (P4a)](p4a-creative-self-efficacy-scaffolding-condition.md) — related

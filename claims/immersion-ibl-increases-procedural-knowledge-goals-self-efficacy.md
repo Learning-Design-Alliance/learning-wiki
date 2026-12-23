@@ -82,3 +82,4 @@ The same multivariate multilevel model showed no significant pre-post change in 
 - [No significant difference in motivation for learning science between computer-based and regular-classroom inquiry groups](no-motivation-difference-ibl-environments.md) — related
 - [Students showed significant learning gains on domain knowledge (large effect) and concept maps (medium effect) after a 45-minute SRL-rich learning task](srl-task-learning-gains-domain-concept-maps.md) — related
 - [Immersive inquiry research experiences produced significant gains in teachers' understanding of the nature of science and in their students' understanding](immersive-research-teacher-nos-gains.md) — related
+- [Pre-service teachers' ratings of instrumental values rose significantly after a practice-oriented course, but did not differ significantly from a non-equivalent control group's at post-test](practice-oriented-course-instrumental-values-within-group-increase.md) — related

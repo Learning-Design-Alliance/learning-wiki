@@ -63,3 +63,4 @@ Moderation analyses in the same survey (Table 2, Models 1–4). The article repo
 - [Conscientiousness shows neither a main effect nor moderation of camera-condition effects on stress or performance](conscientiousness-no-effect-no-moderation.md) — related
 - [Neuroticism shows a small positive association with perceived stress but does not moderate camera-condition effects](neuroticism-stress-main-effect-no-moderation.md) — related
 - [GPA does not moderate the sequencing–performance relationship, but GPA has a significant main effect on MCQ performance](gpa-main-effect-no-moderation-mcq-sequencing.md) — related
+- [Cooperation scores correlate positively with all five personality traits](cooperation-correlates-with-all-five-traits.md) — related

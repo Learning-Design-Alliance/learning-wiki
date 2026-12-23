@@ -48,3 +48,4 @@ Evaluation of three baselines (TF-IDF keyword matching, zero-shot Claude classif
 ## Related Claims
 - [LoRA fine-tuning improves generated misconception style and raises cosine similarity with expert labels, letting small open-source models rival larger closed-source ones](lora-finetuning-improves-misconception-generation-style.md) — related
 - [Sentiment classification transfers to English under the unchanged protocol, with a frozen multilingual encoder the strongest arm at wF1 0.73 and LLMs matching it only with few-shot prompting](english-sentiment-transfer-encoder-strongest.md) — related
+- [Hybrid BM25-plus-dense retrieval outperformed either single retrieval method, and adding a cross-encoder reranker raised recall further at a latency cost](hybrid-retrieval-beats-single-methods.md) — related

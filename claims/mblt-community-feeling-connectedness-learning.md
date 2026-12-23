@@ -93,3 +93,4 @@ Independent-samples t-test on the total community feeling score: "the experiment
 - [The metaverse intervention produced significantly larger L2 vocabulary learning gains than traditional technology-based instruction, with a large effect size](mblt-larger-vocabulary-learning-gains.md) — related
 - [High school L2 learners reported an overall moderate engagement with the metaverse environment, with the Reward Factor dimension yielding a mean of 3.77](mblt-user-engagement-descriptive-profile.md) — related
 - [Metaverse-based vocabulary lessons showed significantly higher delayed retention than traditional instruction on a test taken 25 days after the post-test](mblt-vocabulary-retention-advantage.md) — related
+- [Metaverse participants reported higher engagement, comfort and focus, and confidence in learning outcomes than traditional-classroom participants](metaverse-higher-engagement-comfort-confidence.md) — related

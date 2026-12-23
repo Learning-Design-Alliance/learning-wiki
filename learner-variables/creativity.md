@@ -13,7 +13,7 @@ generated:
 # Creativity
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 251 claims (186 show a difference, 47 mixed, 18 no difference) · 142 studies (71 causal, 26 associational, 20 review, 11 quant-synthesis, 7 design, 4 theoretical, 3 qualitative), `q1`–`q3` · 36 of 142 report an effect size · 245 claims rest on one study
+> **Evidence** · 247 claims (185 show a difference, 45 mixed, 17 no difference) · 141 studies (69 causal, 26 associational, 20 review, 11 quant-synthesis, 7 design, 5 theoretical, 3 qualitative), `q1`–`q3` · 36 of 141 report an effect size · 241 claims rest on one study
 
 ## Description
 Creativity as a learner characteristic is the ability to produce ideas that are both new and fitting. It is most often measured with divergent-thinking tests (how many and how varied the uses someone can find for an object). It correlates with intelligence and with achievement, including in mathematics, where generating several solution paths may deepen understanding. Creativity can also be an outcome that instruction aims at; this page is about learners who differ in it.
@@ -283,6 +283,9 @@ Creativity as a learner characteristic is the ability to produce ideas that are 
 - [The spread of creative potential scores widened over the year in both a STEAM and a theme-based group, more for total score in the STEAM group](../claims/widening-individual-differences-steam.md) [~M] — measured as an outcome of the instruction studied
 - [Total creative potential rose more over the year in a project-based STEAM kindergarten than in a theme-based one (Group × Time interaction, ηp² = 0.072)](../claims/group-time-interaction-creative-potential.md) [+M] — measured as an outcome of the instruction studied
 - [Within a project-based STEAM group, only flexibility rose significantly over a year, and no single dimension rose significantly more than in a theme-based group](../claims/dimension-specific-steam-creativity-effects.md) [~M] — measured as an outcome of the instruction studied
+- [A proposed, untested theory holds that reflective engagement raises divergent- and convergent-thinking performance only under psychological safety and meaningful challenge (P2)](../claims/p2-reflective-engagement-creative-activation.md) [~W] — measured as an outcome of the instruction studied
+- [A proposed, untested theory holds that repeated, reflected creative activity in authentic professional tasks consolidates into durable creative competence (P3)](../claims/p3-professional-consolidation-retention-transfer.md) [+W] — measured as an outcome of the instruction studied
+- [Text-based AI during the divergent phase produces higher divergent creative performance than image-generative AI in art and design students](../claims/text-ai-divergence-higher-divergent-performance.md) [+M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

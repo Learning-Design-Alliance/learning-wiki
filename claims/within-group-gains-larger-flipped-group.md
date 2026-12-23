@@ -63,3 +63,4 @@ Paired-samples t-tests within each group showed significant pre- to post-test ga
 - [Students in a flipped class gained more on an oral idiom test than students in a lecture-based class (gain-score d = 0.63), in two non-randomised classes](flipped-classroom-idiom-gain-scores.md) — related
 - [Knowledge score improved significantly only in the flipped classroom group (p = 0.034, Cohen's d = 1)](knowledge-gain-only-flipped-classroom.md) — related
 - [All three groups improved significantly from pre-test to post-test, with large within-group effects.](within-group-prepost-gains-all-groups.md) — related
+- [Within-group pre-to-post changes in questionnaire scores were larger with Smart Green Pedagogy (Cohen's d = 1.79 to 2.01, largest for Workforce Sustainability Readiness) than with conventional instruction (d = 0.49–0.58)](smart-green-pedagogy-effect-sizes-d-179-201.md) — related

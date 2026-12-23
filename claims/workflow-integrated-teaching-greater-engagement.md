@@ -49,3 +49,4 @@ Qualitative interview and focus group findings from trainers, educators/facilita
 - [A train-the-trainer peer education model feasibly trained 28 trainers and 114 care home staff learners across 17 homes in nine months, reaching 56% of the targeted learners](ttt-trained-114-learners-56-percent-of-target.md) — related
 - [In three areas where attendees had trained colleagues no carers received START, with set-up time, staffing shortfalls and competing service priorities cited as barriers](start-implementation-barriers-time-and-resources.md) — related
 - [Implementing peer review with audit and feedback without embedded researchers proved not feasible in Dutch primary care](peer-review-audit-feedback-implementation-infeasible.md) — related
+- [Trainers reported VR ALS training feasible: short setup, manageable supervision ratios, but frequent technical support needs](vr-als-training-trainer-reported-feasibility.md) — related

@@ -47,6 +47,7 @@ The article advocates integrating AI and chatbots into Early and Primary Languag
 - [Integrate AI chatbots deeply with digital game-based learning strategies, combining narrative elements with real-world problems](integrate-chatbot-with-game-narrative-strategy.md)
 - [Tailor future intervention programs to target socioeconomically disadvantaged populations](tailor-programs-to-disadvantaged-populations.md)
 - [Target remedial interventions specifically at vulnerable students after pandemic-related school closures](target-interventions-vulnerable-students-post-closure.md)
+- [Integrate localized AI-supported chatbot interventions in schools to promote inclusive, scalable learning](integrate-localized-ai-chatbot-interventions.md)
 
 ## Examples
 -

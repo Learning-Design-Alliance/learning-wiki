@@ -97,3 +97,4 @@ Problems in the article itself, found on checking this page against it: The prin
 - [Satisfied and unsatisfied students did not differ significantly in self-perceived skill ratings in either teaching group](no-satisfaction-skill-rating-difference-satisfied-unsatisfied.md) — related
 - [More flipped-classroom students agreed the course improved learning motivation, understanding of material, and examination preparation](flipped-classroom-motivation-understanding-exam-prep.md) — related
 - [Students using the multisensory SV-IVR system reported significantly higher learning model satisfaction than students in the traditional teaching group](sv-ivr-higher-learning-model-satisfaction.md) — related
+- [Interns in the PDCA-CBL group reported significantly higher overall teaching satisfaction than those taught traditionally](pdca-cbl-higher-teaching-satisfaction.md) — related

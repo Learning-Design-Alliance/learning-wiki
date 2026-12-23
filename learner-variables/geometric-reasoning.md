@@ -13,7 +13,7 @@ generated:
 # Geometric Reasoning
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 79 claims (60 show a difference, 11 mixed, 8 no difference) · 49 studies (32 causal, 6 qualitative, 3 associational, 3 design, 2 quant-synthesis, 2 theoretical, 1 review), `q1`–`q3` · 10 of 49 report an effect size · 79 claims rest on one study
+> **Evidence** · 78 claims (58 show a difference, 11 mixed, 9 no difference) · 50 studies (32 causal, 6 qualitative, 4 associational, 3 design, 2 quant-synthesis, 2 theoretical, 1 review), `q1`–`q3` · 10 of 50 report an effect size · 78 claims rest on one study
 
 ## Description
 Geometric reasoning is the abstract thinking used to define shapes, analyse their properties and relationships, and argue about them; in the secondary grades it extends to formalising those arguments as written proofs. The Learner Variability Navigator notes that geometric knowledge gives concrete representations and models for abstract mathematical ideas, which can serve as an entry point to higher-order mathematical thinking. It is assessed with short geometry tasks that ask learners to explain their reasoning in writing or diagrams, which also reveal misconceptions, and with the geometry subtests of diagnostic batteries.
@@ -116,6 +116,9 @@ LVN follows it from grade 3 to grade 10. It is distinct from, but draws on, [spa
 - [Student teachers' spatial reasoning scores rose on all four indicators (r = 0.84–0.87) over seven weeks with an AI-based digital textbook, with no comparison group](../claims/ai-textbook-reasoning-dimension-gains.md) [+M] — measured as an outcome of the instruction studied
 - [Student teachers' total spatial literacy scores rose over seven weeks of learning with an AI-based digital textbook (r = 0.86), with no comparison group](../claims/ai-textbook-total-spatial-literacy-gain.md) [+M] — measured as an outcome of the instruction studied
 - [Student teachers' visualization scores rose overall over seven weeks with an AI-based digital textbook (r = 0.74, no comparison group), but 3D object visualization did not change significantly (r = 0.26, p = 0.077)](../claims/ai-textbook-visualization-mixed-gains.md) [~M] — measured as an outcome of the instruction studied
+- [DMP pupils showed a small-to-moderate unadjusted spatial-perception advantage over GP pupils (d = 0.39) that did not survive Holm correction](../claims/dmp-unadjusted-spatial-perception-advantage-holm-nonsignificant.md) [~M] — measured as an outcome of the instruction studied
+- [Geometry scores did not differ between DMP and GP pupils](../claims/geometry-no-difference-dmp-gp.md) [-M] — measured as an outcome of the instruction studied
+- [Most VR study participants (15 of 18) judged LSA contour line art better than no stylization for understanding object shape](../claims/lsa-contours-preferred-geometric-understanding.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Geometry Tasks with Explanation** (e.g., Carroll, 1998): Short geometry tasks that elicit reasoning and argumentation through writing, diagrams, and other representations can be used to assess students' understanding and misconceptions of basic geometric properties while giving insight into students' thinking.

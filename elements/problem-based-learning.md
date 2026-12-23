@@ -18,7 +18,7 @@ sources:
 # Problem-Based Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 49 claims (36 for, 12 mixed, 1 against) · 27 studies (20 causal, 4 quant-synthesis, 2 design, 1 qualitative), `q1`–`q3` · 12 of 27 report an effect size · 49 claims rest on one study
+> **Evidence** · 48 claims (36 for, 11 mixed, 1 against) · 29 studies (22 causal, 4 quant-synthesis, 2 design, 1 qualitative), `q1`–`q3` · 13 of 29 report an effect size · 47 claims rest on one study
 
 ## Description
 Problem-based learning, as an element, refers to the use of an authentic or ill-structured problem as the immediate driver of inquiry, information seeking, and solution development inside a larger design. This page serves as the canonical short-form target for element links that point to PBL-style problem framing.
@@ -96,6 +96,7 @@ Problem-based learning, as an element, refers to the use of an authentic or ill-
 - [Engagement with authentic community health issues supported students' perceived growth in community health nursing competencies](../claims/authentic-community-issues-competency-growth.md) [+W] — attached 2026-12-17 from An Soomin (2026), which proposed "Action learning-based Public Health Program Development course for undergraduate nursing students".
 - [Nautical cadets' learning-outcome scores rose significantly from pre-test to post-test after contextualized PBL in spherical trigonometry, in a one-group pre-post study](../claims/pbl-spherical-trigonometry-outcome-increase.md) [+W] — attached 2026-12-23 from Yudhiyono Yudhiyono et al. (2026), which proposed "Contextualized PBL intervention for spherical trigonometry in maritime navigation"; tests this page's relationship.
 - [Cadets rated contextualized PBL slightly above conventional learning for understanding, motivation, self-direction and collaboration, but slightly below it for problem-solving (descriptive, untested)](../claims/pbl-perception-four-positive-one-decline.md) [~W] — attached 2026-12-23 from Yudhiyono Yudhiyono et al. (2026), which proposed "Contextualized PBL intervention for spherical trigonometry in maritime navigation".
+- [Students in one class rated their understanding of (d = 0.77), interest in (d = 0.48) and willingness to socialize with neurodivergent people (d = 0.37) higher after a neurodiversity-themed PBL course than before it](../claims/pbl-neurodiversity-within-group-gains.md) [+W] — attached 2026-12-23 from Zhou X et al. (2026), which proposed "Technology-assisted neurodiversity-themed PBL module for design students".
 
 ## Related Elements
 - [Problem Scenario](problem-scenario.md)

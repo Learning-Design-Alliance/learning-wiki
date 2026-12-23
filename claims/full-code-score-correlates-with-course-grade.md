@@ -52,3 +52,4 @@ Retrospective observational analysis of platform scoring data and university cou
 - [Voluntary use of the Full Code platform was highly feasible, with 590 of 1452 enrolled students (40.6%) participating](full-code-voluntary-use-feasible-590-students.md) — related
 - [Clinical reasoning performance in the FPE is positively but weakly correlated with average academic performance](fpe-weakly-correlated-with-academic-performance.md) — related
 - [The authors report a strong correlation between proper use of the platform and obtained results](arco-proper-use-correlated-with-results.md) — related
+- [Regular student work with the platforms' interactive tools directly correlates with competence development](regular-platform-activity-correlates-competence-development.md) — related

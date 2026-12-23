@@ -17,7 +17,7 @@ sources:
 # Configure a course-specific AI learning agent as a Socratic scaffold that withholds direct answers and adjusts support across instructional stages
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (6 for, 1 mixed) · 3 studies (2 design, 1 causal), `q1`–`q2` · 1 of 3 report an effect size · 7 claims rest on one study
+> **Evidence** · 8 claims (7 for, 1 mixed) · 3 studies (2 design, 1 causal), `q1`–`q2` · 1 of 3 report an effect size · 8 claims rest on one study
 
 ## Description
 The article operationalized an AI learning agent built on the Coze platform (Doubao 1.5 Pro 32 K model) that was "instructed not to provide complete answers immediately" and instead to identify reasoning gaps, ask progressively focused questions, give graduated hints, and prompt consideration of alternative explanations. Its three configured roles were a "logic gatekeeper," a "persistent patient," and a "laboratory data auditor." AI support was staged across case phases, shifting from information retrieval to Socratic questioning to evaluative prompts, mirroring cognitive-apprenticeship scaffold fading. Students used the agent collaboratively in small groups rather than individually.
@@ -60,6 +60,7 @@ The article operationalized an AI learning agent built on the Coze platform (Dou
 - [Use a Socratic-type prompting script that asks the AI to provoke reflection rather than deliver ready-made answers](socratic-agent-to-think-with-prompting-strategy.md)
 - [Design AI tutoring behaviors that withhold solutions, prompt recall, and ask critical questions](withhold-answers-prompt-recall-ask-questions.md)
 - [Use Socratic questioning AI designs that withhold direct answers to reshape the trust-reliance relationship](socratic-withhold-answers-reshape-trust-reliance.md)
+- [Prompt-engineering strategy configuring AI as a strict, skeptical Socratic tutor with a four-step interaction algorithm](socratic-tutor-prompt-engineering-strategy.md)
 
 ## Examples
 -

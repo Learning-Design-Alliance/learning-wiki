@@ -44,6 +44,7 @@ Students in the blended group proposed improvements to the model in the final in
 - [Provide adaptive online support and targeted guidance for students with weaker self-study motivation in blended flipped courses](adaptive-online-support-varied-self-study-strategy.md)
 - [PBL-CBL session structure: pre-class preparation, in-class group case analysis, post-class independent learning](pbl-cbl-icd-encoding-classroom-process.md)
 - [Run a blended practical course with MOOC pre-class preview, post-class online tests, and a WeChat interaction group](mooc-preclass-postclass-wechat-recipe.md)
+- [Adapt the experiential networking cycle to flipped and blended designs by moving theoretical explanation to pre-class materials and combining virtual and physical practice](flipped-blended-experiential-networking-strategy.md)
 
 ## Examples
 -

@@ -13,7 +13,7 @@ generated:
 # Multimedia Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 78 claims (54 for, 24 mixed) · 71 studies (42 causal, 8 review, 6 quant-synthesis, 6 associational, 5 design, 3 qualitative, 1 theoretical), `q1`–`q4` · 17 of 71 report an effect size · 71 claims rest on one study
+> **Evidence** · 80 claims (56 for, 24 mixed) · 72 studies (43 causal, 8 review, 6 quant-synthesis, 6 associational, 5 design, 3 qualitative, 1 theoretical), `q1`–`q4` · 17 of 72 report an effect size · 73 claims rest on one study
 
 ## Description
 Multimedia learning is the element in which learners engage with coordinated combinations of words, visuals, audio, animation, or interactive media. It is useful when multiple representations clarify structure, process, or relationship more effectively than a single mode alone.
@@ -114,6 +114,8 @@ Multimedia learning is the element in which learners engage with coordinated com
 - [In one single-group pre-post study with no comparison group, overall EFL writing scores of eighth graders rose significantly from pre-test to post-test after a single 10-minute interactive video session (t(24) = 4.72, p < .001)](../claims/interactive-video-improved-efl-writing-overall-t24.md) [+W] — attached 2026-12-23 from Najla AlNehabi (2026), which proposed "H5P interactive video on 'The Fisherman and the Goldfish' with quizzes, branching scenarios, and adaptive feedback paths".
 - [No statistically significant difference in OSCE lumbar puncture scores among medical students taught with 360° VR video, 2D video, or PowerPoint lecture](../claims/no-osce-score-difference-vr-2d-lecture-lp.md) [~W] — attached 2026-12-23 from Driss Salem et al. (2026), which proposed "Interactive 360° immersive lumbar puncture OSCE training video with Meta Quest 3 headset".
 - [Sixth graders in VR-supported Tang poetry classes scored higher on an adjusted achievement post-test than traditionally taught classes, a small difference (partial η² = 0.04) in a non-randomised comparison](../claims/vr-tang-poetry-achievement-gain.md) [+M] — attached 2026-12-23 from Lin Cheng et al. (2026), which proposed "Immersive VR Tang poetry learning environment (panoramic scenes, narration, interactive recitation)".
+- [Post-session self-rated understanding was higher after the interactive 360 video module than after catheterization-laboratory observation](../claims/interactive-360-video-higher-post-session-understanding-than-cathlab-observation.md) [+W] — attached 2026-12-23 from Tanimoto T et al. (2026), which proposed "Interactive 360 immersive video module of nine video units with pointer-based selection, embedded explanations, and question-and-answer elements"; tests this page's relationship.
+- [Self-rated understanding rose more after interactive 360 video than after observation when each came first, and rose after the video in either order](../claims/interactive-360-video-larger-first-session-gains-either-order.md) [+W] — attached 2026-12-23 from Tanimoto T et al. (2026), which proposed "Interactive 360 immersive video module of nine video units with pointer-based selection, embedded explanations, and question-and-answer elements"; tests this page's relationship.
 
 ## The evidence by question
 

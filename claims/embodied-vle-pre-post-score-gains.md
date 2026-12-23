@@ -52,3 +52,4 @@ Pre-/post-test student trial (Section 5): students from materials, mechanical, c
 - [Physical Experience Enhances Science Learning](physical-experience-enhances-science-learning.md) — a broader claim this one bears on
 - [Undergraduates' content-learning scores rose from pre-test to post-test after UW Virtual Brain lessons on both VR and PC devices, in single-group pre-post studies](uw-virtual-brain-learning-gains-both-devices.md) — related
 - [VR laboratories enhance learning experiences and knowledge levels, and can match traditional laboratory outcomes](vr-laboratories-enhance-learning.md) — a broader claim this one bears on
+- [Grade 9 students in government schools using the embodied–digital astronomy module showed significantly larger pre-to-post gains in astronomy content knowledge than students taught by chalk-and-talk](intervention-schools-larger-gains-embodied-digital-astronomy.md) — related

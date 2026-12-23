@@ -50,3 +50,4 @@ ANCOVA on post-intervention learning scores with age as covariate and gender as 
 - [Gamified mobile-based learning improves puzzle-based integrative diagnostic reasoning scores compared with routine internship training](gamified-mobile-learning-puzzle-based-integrative-reasoning-gain.md) — related
 - [Undergraduate medical students receiving puzzle-based GBL achieved significantly higher learning scores than lecture-based controls (Cohen’s d = 0.29)](puzzle-gbl-higher-learning-scores-unadjusted.md) — possibly the same claim (merge candidate)
 - Endorsement effects on trust remain significant after controlling for gender via ANCOVA — related
+- [After ANCOVA adjustment for pre-test scores, metaverse participation remained associated with a higher post-test score (adjusted difference 0.77, partial η² = 0.102)](ancova-adjusted-posttest-difference-metaverse.md) — related

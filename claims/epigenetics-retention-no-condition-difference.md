@@ -49,3 +49,4 @@ The same field test's follow-up analysis: an ANCOVA on the 2-week retention post
 - [Heuristic worked examples improve fifth graders' modeling-specific strategy knowledge at posttest, but the effect fades by follow-up](worked-examples-improve-grade5-strategy-knowledge-posttest.md) — related
 - [Optimized and control conditions showed no significant difference in post-test or two-week-later retention performance](no-performance-difference-optimized-vs-control-tutor.md) — related
 - [ChatGPT-4.0 provided no statistically significant short-term retention advantage one week later, with all groups retaking the quiz without resources](chatgpt-no-retention-advantage-week2.md) — related
+- [The naive individual-level ANCOVA of posttest rubric scores did not yield a statistically significant Condition term](ancova-condition-term-not-significant.md) — related

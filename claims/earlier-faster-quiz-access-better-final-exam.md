@@ -47,3 +47,4 @@ Spearman correlation of quiz-related behavioral variables with final examination
 ## Related Claims
 - [Male students show a trend toward more quiz attempts, and time spent per attempt decreases with each new attempt](males-trend-more-quiz-attempts.md) — related
 - [ECG quiz scores and final ECG examination scores do not differ between female and male medical students](no-gender-difference-ecg-quiz-final-scores.md) — related
+- [Positive affect correlated positively with competence, immersion, and flow; competence correlated with better accuracy, less time spent, and lower cybersickness](competence-correlates-positive-affect-accuracy-low-vrsq.md) — related

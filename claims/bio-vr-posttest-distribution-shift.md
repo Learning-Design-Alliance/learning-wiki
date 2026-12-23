@@ -59,3 +59,4 @@ Performance classification of post-test results on the 10-point test (weak/poor 
 - [A larger proportion of VR-group students (89%) than lecture-group students (62%) achieved good post-test knowledge (≥ 9/12)](vr-group-larger-proportion-good-knowledge-89-vs-62.md) — related
 - [Students shifted from lower achievement levels at pretest to higher achievement levels at posttest in research competencies.](achievement-level-shift-pre-post.md) — related
 - [Far more experimental-group students reached high normalized gain (41% vs 8%), and fewer fell in the low category (10% vs 28%).](n-gain-high-category-radec-virtual-lab.md) — related
+- [Intervention-cohort students scored 4.67 points higher on the experimental grade (Hedges’ g = 1.28), concentrated in the 80–89 ‘good’ band](building-materials-reform-experimental-grade-gain.md) — related

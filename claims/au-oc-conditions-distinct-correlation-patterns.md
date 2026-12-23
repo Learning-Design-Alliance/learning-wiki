@@ -51,3 +51,4 @@ Bivariate correlations between scanner task scores and out-of-scanner measures. 
 - [A 50-minute metacognitive strategy instruction produced positive effects on secondary students' fluency, flexibility and originality of ideas in both cohorts](strategy-instruction-improves-divergent-thinking.md) — related
 - [Creativity, crystallized intelligence, fluid intelligence and executive functions are all correlated in children aged 8 to 13](cognitive-variables-creativity-correlations-children.md) — related
 - [Creativity scores correlate positively with total verbal fluency responses](creativity-correlates-verbal-fluency-responses.md) — related
+- [Text-based AI during the divergent phase produces higher divergent creative performance than image-generative AI in art and design students](text-ai-divergence-higher-divergent-performance.md) — related

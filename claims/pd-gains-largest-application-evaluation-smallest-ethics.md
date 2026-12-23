@@ -59,3 +59,4 @@ Study 3 pre-post dimension analysis (n=36). Table 5: practical application 45(20
 - [Women postgraduates' scores on a chatbot-development knowledge test were slightly higher after an AI-based training programme, with no comparison group](ai-training-system-cognitive-achievement-chatbot-ethics.md) — related
 - [Among recall, understanding and application, the chatbot group's most notable improvement was in application skills (mean = 72.3)](chatbot-application-skill-largest-gain-mean-72-3.md) — related
 - [Knowledge gains varied by domain, with the largest improvements in GTN management and CIN staging and only modest, non-significant gains in vulvar cancer](cpd-domain-dependent-gains.md) — a narrower finding that bears on this claim
+- [Daily internet usage time relates only to the usage and ethics dimensions of self-rated AI literacy, not overall scores](internet-time-usage-ethics-dimensions.md) — related

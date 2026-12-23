@@ -65,6 +65,7 @@ The article recommends a staged approach to simulation training for paediatric s
 - [Adopt simulation-based training in nursing education, particularly high-fidelity simulations, to develop students' essential skills](adopt-simulation-based-training-nursing-education-strategy.md)
 - [Structure the internship with a simple and progressive weekly learning task list of technical operations and teaching hours](progressive-weekly-internship-task-list.md)
 - [Explore cognitive load management strategies and simulation-based training frameworks to support nursing students' clinical decision-making](cognitive-load-management-and-simulation-training-strategy.md)
+- [Explore more structured implementation models — weekly teaching themes, staged scenario release, faculty-led debriefing, and curriculum integration — to support consistent engagement](structured-implementation-models-ai-consultation.md)
 
 ## Examples
 -

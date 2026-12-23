@@ -48,3 +48,4 @@ In the same randomized between-subject experiment with children aged 5–7, the 
 - [The adaptive peer-like agent brought the most benefit to children's vocabulary learning and affective engagement compared with fixed-role agents](adaptive-peer-agent-most-benefit.md) — related
 - [A synergistic effect between tutor and tutee roles may explain the peer agent's advantage](tutor-tutee-synergistic-effect.md) — related
 - [Overhearing dialogue between virtual tutor and tutee produced more recall propositions, transfer questions, and deeper reasoning than monologue](pal-dialogue-beats-monologue-recall-reasoning.md) — related
+- [Guanga showed significantly higher algorithm-derived facial engagement than Construyendo la Autopista](guanga-higher-facial-engagement.md) — related

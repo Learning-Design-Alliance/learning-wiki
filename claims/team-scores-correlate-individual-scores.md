@@ -47,3 +47,4 @@ Spearman correlation analysis of individual vs team MCQ scores across 4 tests (n
 ## Related Claims
 - [TRAT scores correlate only very low-to-low with lecture assessment scores, with significance limited to a few topics](trat-weak-correlation-lecture-assessments.md) — related
 - [IRAT scores correlate low-to-moderately and significantly with pharmacy calculations lecture assessment scores](irat-low-moderate-correlation-lecture-assessments.md) — related
+- [Students' iRAT and iPAT scores show only a weak correlation across both academic years](weak-spearman-correlation-irat-ipat.md) — related

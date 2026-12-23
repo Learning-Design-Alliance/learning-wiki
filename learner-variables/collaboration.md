@@ -13,7 +13,7 @@ generated:
 # Collaboration
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 244 claims (187 show a difference, 37 mixed, 20 no difference) · 212 studies (84 causal, 34 review, 28 qualitative, 23 associational, 22 design, 13 quant-synthesis, 8 theoretical), `q1`–`q3` · 24 of 212 report an effect size · 242 claims rest on one study
+> **Evidence** · 245 claims (187 show a difference, 38 mixed, 20 no difference) · 213 studies (85 causal, 34 review, 28 qualitative, 23 associational, 21 design, 13 quant-synthesis, 9 theoretical), `q1`–`q3` · 24 of 213 report an effect size · 243 claims rest on one study
 
 ## Description
 Collaboration is the ability to work with a diverse group toward a common goal: putting forward one's own ideas, listening to others' thoughts and needs, being flexible and compromising, and sharing responsibility for the result. It is measured in several ways, including observation, self-report, rating scales, standardised measures and performance tasks.
@@ -288,6 +288,8 @@ It overlaps with [social awareness and relationship skills](social-awareness-and
 - [Cadets rated contextualized PBL slightly above conventional learning for understanding, motivation, self-direction and collaboration, but slightly below it for problem-solving (descriptive, untested)](../claims/pbl-perception-four-positive-one-decline.md) [+W] — measured as an outcome of the instruction studied
 - [Natural science students in CURE courses reported significant gains in group work, presenting posters and critiquing peers' work; the smaller social science group's changes were not significant](../claims/discipline-split-collaborative-presentation-skills.md) [~M] — measured as an outcome of the instruction studied
 - [In two environmental engineering courses, student reflections indicated enhanced contextual understanding, engagement, professional reasoning, and collaborative problem-solving (exploratory, perception-based)](../claims/role-play-outcomes-contextual-understanding-engagement.md) [+W] — measured as an outcome of the instruction studied
+- [Synergistic cognitive, peer and metacognitive scaffolds shift collaborative GBL behavior toward higher-order thinking more than cognitive scaffolding alone (Kuo and Hou, 2025)](../claims/kuo-hou-2025-lsa-synergistic-scaffolds-higher-order-behaviors.md) [+M] — measured as an outcome of the instruction studied
+- [Teamwork appraisal showed an inverse marginal association with adjusted post-test performance within the game-based group (B = −0.811), which should not be interpreted as evidence that teamwork impaired learning](../claims/teamwork-appraisal-inverse-posttest-association.md) [~M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Measuring Student Collaboration** (Evans et al., 2020): a guide to collaboration measures of several types: observation, self-report, rating scales, standardised measures and performance assessments.

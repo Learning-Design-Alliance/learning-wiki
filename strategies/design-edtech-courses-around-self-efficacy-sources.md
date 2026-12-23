@@ -53,6 +53,7 @@ The article recommends that educational technology instructors design courses to
 - [Minimize platform complexity and build instructor self-efficacy through training to support e-learning adoption](minimize-complexity-and-build-self-efficacy-training.md)
 - [Support self-efficacy through positive reinforcement, peer modeling, constructive feedback, and early mastery experiences](self-efficacy-support-strategies-clinical-skills.md)
 - [Build confidence and early mastery experiences to address self-efficacy gaps and miscalibrated difficulty perceptions in introductory programming](confidence-building-mastery-experiences-cs1-strategy.md)
+- [Design gradual, experiential research training that builds academic self-efficacy through mastery experiences, focused feedback, and guided research support](gradual-experiential-research-training-self-efficacy.md)
 
 ## Examples
 -

@@ -53,3 +53,4 @@ Qualitative content analysis of students' free-text 'comments for improvement' c
 - [Students value knowing class routines and report that rushed pacing, especially in Advanced Placement courses, is a barrier to mastering content](students-report-routines-help-and-rushed-pacing-hurts.md) — related
 - [Students reported similar perceived information quantity across conditions, indicating diverse explanations did not produce perceived information overload](diverse-explanations-no-perceived-information-overload.md) — related
 - [Flipped learning using pre-session video is effective, but students report the pre-session video volume can cause cognitive overload](flipped-learning-video-overload-caution.md) — related
+- [Four of 34 eligible cardiac surgery patients declined a video and VR tour on their preoperative visit day because it felt like too much information at once](timing-information-overload-declined-participation.md) — related

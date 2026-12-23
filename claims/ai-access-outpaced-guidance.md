@@ -88,3 +88,4 @@ Survey finding (120 respondents): over 70% reported campus provision of paid gen
 - [Poorly defined national policies and chronic resource deficits consistently undermine practical application of inclusive education across global contexts](policy-vagueness-underfunding-impede-inclusion.md) — related
 - [A majority of undergraduate students use GenAI tools with little or no formal institutional guidance on ethical and effective AI use](undergraduates-use-genai-without-institutional-guidance.md) — related
 - [AI literacy supports judgement but cannot neutralize strategic misconduct](ai-literacy-necessary-not-sufficient-for-integrity.md) — related
+- [Undergraduate calculus students report widespread AI tool use, with most using AI for graded schoolwork](widespread-student-ai-use-graded-coursework.md) — related

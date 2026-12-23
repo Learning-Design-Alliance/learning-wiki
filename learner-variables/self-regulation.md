@@ -362,6 +362,7 @@ Whether a learner can plan, monitor and adjust without the structure being suppl
 - [Successful learners of lexical collocations employed varied cognitive and metacognitive strategies, with notable emphasis on metacognitive strategies](../claims/successful-collocation-learners-use-metacognitive-strategies.md) [+M] — learners who differ on it differ in outcomes
 - [AI self-study rooms raised primary-school students' self-reported self-regulation relative to traditional self-study rooms over 10 weeks](../claims/ai-self-study-rooms-raise-self-regulation.md) [+M] — measured as an outcome of the instruction studied
 - [Flipped classroom environments support self-regulated learning when explicit guidance in planning, monitoring, and evaluation is provided](../claims/flipped-classroom-self-regulated-learning-scaffolds.md) [~W] — measured as an outcome of the instruction studied
+- [In non-randomised school volleyball classes, self-reported goal setting and time management rose with SGA plus explicit life skills teaching and ended higher than with direct instruction or control, while communication was only maintained](../claims/sga-ls-goal-setting-time-management-communication.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does a learner's self-regulation predict achievement, and how strongly?* [Self Regulated Learning Predicts Achievement](../claims/self-regulated-learning-predicts-achievement.md) [+S]

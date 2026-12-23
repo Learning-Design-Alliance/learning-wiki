@@ -14,7 +14,7 @@ grain_size: course
 # AI Tutoring
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 468 claims (214 for, 197 mixed, 57 against) · 323 studies (137 causal, 60 review, 43 design, 28 theoretical, 22 quant-synthesis, 17 associational, 16 qualitative), `q1`–`q4` · 71 of 323 report an effect size · 451 claims rest on one study
+> **Evidence** · 468 claims (215 for, 196 mixed, 57 against) · 323 studies (137 causal, 60 review, 43 design, 28 theoretical, 22 quant-synthesis, 17 associational, 16 qualitative), `q1`–`q4` · 71 of 323 report an effect size · 451 claims rest on one study
 
 ## Description and scope
 
@@ -349,6 +349,8 @@ Claims linked to this pattern that the model above does not use. All were read a
 - [Indonesian grade XI students who used an AI chatbot as a practice partner scored higher on a foreign language posttest than a conventionally taught group](../claims/ai-chatbot-interactive-companion-posttest-gain.md) [+W] — attached 2026-12-23 from Jihad et al. (2025), which proposed "Integrate AI chatbots into the formal high school language curriculum as interactive companions to enrich the foreign language learning experience"; tests this page's relationship.
 - [Socratic LLM tutoring improved learning on practice-aligned transfer questions by 0.24 SD relative to explanation-only feedback conditions](../claims/socratic-tutoring-practice-aligned-transfer-benefit.md) [+W] — attached 2026-12-23 from Asher et al. (2026), which proposed "Build AI tutors proactively into the feedback cycle so students resolve their errors through scaffolded practice rather than reading explanations"; tests this page's relationship.
 - [Adding personalized LLM explanations to generic ones showed no learning benefit, and explaining the correct answer did not reliably outperform showing the correct answer](../claims/no-personalization-or-explanation-learning-benefit.md) [~W] — attached 2026-12-23 from Asher et al. (2026), which proposed "Build AI tutors proactively into the feedback cycle so students resolve their errors through scaffolded practice rather than reading explanations".
+- [Access to a Socratic AI conversational agent was associated with higher self-reported behavioural, cognitive, agentic and emotional engagement over a semester among Chinese undergraduates](../claims/edubot-socratic-agent-higher-engagement-all-dimensions.md) [+M] — attached 2026-12-23 from Chen Y et al. (2026), which proposed "Design AI learning tools as pedagogical scaffolds that guide rather than provide answers, with priority on Socratic dialogue, clarification prompts and metacognitive questioning"; tests this page's relationship.
+- [Qualitative analysis identified three hypothesised mechanisms: a judgment-free interaction space, scaffolded persistence and temporal flexibility](../claims/edubot-three-hypothesised-mechanisms.md) [+W] — attached 2026-12-23 from Chen Y et al. (2026), which proposed "Design AI learning tools as pedagogical scaffolds that guide rather than provide answers, with priority on Socratic dialogue, clarification prompts and metacognitive questioning".
 
 ## Illustrative design instance and observation record
 

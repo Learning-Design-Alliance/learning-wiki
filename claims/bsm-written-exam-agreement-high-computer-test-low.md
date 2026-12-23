@@ -50,3 +50,4 @@ Evaluation study in which 152 students took both a PMatE computerized test and a
 - [Expert graders show high agreement among themselves when scoring a written exam on first degree equations](expert-inter-rater-agreement-high-written-exam.md) — related
 - [An LLM-based AI Evaluator agrees with expert human raters on collaboration transcripts at a level similar to inter-expert agreement](llm-evaluator-agreement-matches-expert-raters.md) — related
 - [The generic Bayesian student model had been evaluated with simulated students before its first real application](gbsm-simulated-then-real-evaluation.md) — related
+- [AI-generated diagnoses under the MDAF show high agreement with expert assessments](ai-diagnoses-agree-with-expert-assessments.md) — related

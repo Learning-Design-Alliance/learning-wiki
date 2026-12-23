@@ -55,7 +55,7 @@ Proportion of class time devoted to group work 0.04 0.01 **"
 - [Evidence that classroom network structure relates to course outcomes under interactive pedagogies is mixed](mixed-evidence-network-density-course-outcomes.md) — related
 - [The author proposes that students in flipped classes perceive less learning because they experience difficulty during class-time problem solving, whereas lecture students perceive understanding while following lectures](difficulty-in-class-lowers-perceived-learning.md) — related
 - [Faculty report spending significantly more time on lecture than any other classroom practice in their largest courses, though average lecture time is below 50%.](lecture-dominates-classroom-time.md) — related
-- [Intervention increases behavioral engagement: voluntary responses, evidence-referencing, and discussion time](genai-cbl-behavioral-engagement.md) — related
+- [Classes taught with GenAI-assisted progressive-disclosure CBL showed more voluntary responses, evidence-referencing and discussion time than static-CBL classes in a nonrandomized comparison](genai-cbl-behavioral-engagement.md) — related
 - [Instructors in traditional fixed-seat classrooms report more lecture than those in classrooms designed to accommodate group work](fixed-seat-classrooms-more-lecture.md) — related
 - [Generative-instruction classes spend a significantly greater proportion of class time on higher-order cognitive skill questions than active-instruction classes](generative-instructors-more-time-on-hocs.md) — related
 - [Students perceived the problem-based fundamental nursing curriculum as predominantly lecture-based despite its problem-based design intention](students-perceived-pbln-as-lecture-based.md) — related

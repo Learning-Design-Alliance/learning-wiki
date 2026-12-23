@@ -13,7 +13,7 @@ generated:
 # Nursing Simulation Teaching Information System (NSTIS)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 6 claims (5 for, 1 mixed) · 2 studies (2 causal), `q3` · 0 of 2 report an effect size · 6 claims rest on one study
+> **Evidence** · 6 claims (5 for, 1 mixed) · 3 studies (3 causal), `q3` · 0 of 3 report an effect size · 5 claims rest on one study
 
 ## Description
 The Nursing Simulation Teaching Information System (NSTIS) is an academic hospital-information-system simulator developed by the research team for nursing simulation teaching and assessment.

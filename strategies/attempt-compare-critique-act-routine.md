@@ -51,6 +51,7 @@ The article proposes a learner routine in which the learner first completes the 
 - [Revision And Resubmission](revision-and-resubmission.md)
 - [Revision Cycles](revision-cycles.md)
 - [On resubmission, never take rejection personally, use reviewer feedback to improve, make the proposal clearer and shorter, strengthen the science case, and spread referee risk across applications](resubmission-improvement-strategy.md)
+- [Speak–Think–Feel–Verify sequence: express independently, reason, consider others' emotions, then verify AI output](speak-think-feel-verify-sequence.md)
 
 ## Examples
 -

@@ -52,6 +52,7 @@ The authors recommend that future evaluations of clinical simulation use rigorou
 - [Prioritize multicenter, randomized designs with standardized reporting and longitudinal follow-up in future surgical education research](prioritize-multicenter-randomized-standardized-reporting-research.md)
 - [Design recommendations for future school-based curriculum evaluations using cluster designs](future-cluster-design-recommendations-strategy.md)
 - [Future research should use mixed-method, quasi-experimental, or experimental designs to evaluate the pedagogy's impact on learning outcomes and professional identity](future-research-designs-role-play-gamification.md)
+- [Design the next evaluation as a cluster-randomised 2×2 factorial trial with linked individual records and a blinded transfer-task outcome](cluster-randomised-factorial-trial-design-strategy.md)
 
 ## Examples
 -

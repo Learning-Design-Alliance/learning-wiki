@@ -88,6 +88,7 @@ Structured roles counteract the well-documented failure modes of unstructured gr
 - [Use competency maps to rotate differentiated team roles such as facilitator, equity advocate, and data integrator based on expertise](../strategies/competency-maps-rotate-smh-team-roles.md)
 - [Run in-class group assignments with rotating member roles, ID-integrated problems, and JEDI ground rules reinforced by role holders](../strategies/rotating-roles-jedi-ground-rules-group-work.md)
 - [Use rotational role-based collaboration as a practical strategy for structuring student engagement in modelling-centred project-based learning](../strategies/rotational-roles-structuring-collaborative-modelling-strategy.md)
+- [Structure preclinical collaborative learning with fixed teams, rotating functional roles, and interdependent case-based tasks to support professional identity formation](../strategies/fixed-teams-rotating-roles-interdependent-tasks-strategy.md)
 
 ## Key Sources
 - Aronson, E., Blaney, N., Stephan, C., Sikes, J., & Snapp, M. (1978). *The jigsaw classroom*. Sage.

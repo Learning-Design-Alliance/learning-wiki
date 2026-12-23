@@ -92,3 +92,4 @@ Table 1 prints theoretical-assessment means of "82.54 ± 8.08" versus "77.58 ± 
 - [Blended laboratory instruction improves laboratory report quality versus traditional teaching, especially discussion depth](blended-lab-instruction-improves-report-quality.md) — related
 - [Under the “BOPPPS + PAD” blended learning model, surgical nursing students achieved significantly higher overall course grades than students under traditional blended learning](boppps-pad-higher-overall-course-grades.md) — related
 - [Plant taxonomy students in a smart-platform-supported flipped classroom scored slightly higher on the theory exam than the previous year's lecture cohort (d = 0.33)](flipped-classroom-theory-exam-advantage-plant-taxonomy.md) — related
+- [First-year undergraduates scored higher on a labor competence scale after a series of five PDCA-based theory-practice lectures than before it (d = 1.07, no control group reported)](tpdel-improves-overall-labor-competence.md) — related

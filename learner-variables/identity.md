@@ -224,6 +224,9 @@ Identity is a learner's sense of self and understanding of who they are, which s
 - [Internships' employability link is mediated by practical skill development, professional network expansion, and professional identity creation](../claims/internship-employability-mediators-skill-network-identity.md) [+M] — measured as an outcome of the instruction studied
 - [Interviewed students described active participation, peer-supported confidence and, for some, a wish to act as cultural ambassadors after DSTNCA digital storytelling](../claims/dstnca-qualitative-confidence-identity.md) [+W] — measured as an outcome of the instruction studied
 - [Learning Assistant programs increase student gains in introductory physics and support physics-identity development for the assistants, per research cited in the Guidelines](../claims/learning-assistants-increase-introductory-physics-gains.md) [+W] — measured as an outcome of the instruction studied
+- [Cultural identity and perceived learning value predict continuance intention but are not necessary conditions for it](../claims/identity-learning-value-not-necessary-for-continuance.md) [+M] — learners who differ on it differ in outcomes
+- [Self-rated cultural identity rose more in classes using the VSD-guided AI pipeline than in classes using traditional methods, though a ceiling effect bounds interpretation](../claims/vsd-generative-ai-cultural-identity-gains-ceiling.md) [~M] — measured as an outcome of the instruction studied
+- [Social presence is positively associated with perceived learning value, flow experience, and cultural identity, which are each positively associated with continuance intention](../claims/social-presence-psychological-states-continuance.md) [+M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Multigroup Ethnic Identity Measure, Revised (MEIM-R)** (Phinney & Ong, 2007): a brief survey of affiliation with one's ethnic group for older elementary students and adolescents.

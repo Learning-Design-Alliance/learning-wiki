@@ -55,3 +55,5 @@ Observation from the first experiment with 10 naval engineers, where only comple
 - [Novices take significantly longer to complete simulated WFWB procedures than intermediate and expert providers](novices-longer-completion-times-wfwb-simulation.md) — related
 - [The full-feature interface speeds task completion and lowers navigation entropy compared with the minimal control interface](interface-features-speed-completion-lower-entropy.md) — related
 - [Farmers who adapted to VR devices faster were reported to get better results from VR training than those who had difficulty adapting](technology-familiarity-moderates-vr-training-outcomes.md) — related
+- [Completion times in a VR memory-matching game differed significantly between stylized line-art and standard rendering, though the report does not print which was faster](line-art-stylization-vr-memory-timing.md) — related
+- [In a nine-person pilot, the Puzzle Playground group was faster in the first few VR tasks, and the reading group caught up after about 5 minutes](puzzle-playground-skips-trial-and-error-phase.md) — related

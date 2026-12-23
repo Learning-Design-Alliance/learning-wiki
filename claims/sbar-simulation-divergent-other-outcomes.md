@@ -61,3 +61,4 @@ Narrative synthesis of the 12 included studies' outcome measures, which included
 - [Communication feedback in adult nursing assessment is perfunctory unless tied to functional safety tasks such as SBAR handover and escalation of concerns](communication-feedback-perfunctory-except-functional-contexts.md) — related
 - [Diverging is the most common learning style among nursing students, and critical thinking does not differ across style groups](diverging-dominant-style-ct-similar-across-styles.md) — related
 - [Reviewed studies yield divergent results on TBL effects for problem solving and critical thinking skills](tbl-problem-solving-critical-thinking-divergent.md) — related
+- [Simulated patient simulation yields higher perceived confidence in communication with patients, education, team communication, prioritisation, patient safety, and evidence-based practice than robotic simulator simulation](sp-higher-non-technical-confidence-communication-safety.md) — related

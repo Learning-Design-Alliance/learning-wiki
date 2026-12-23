@@ -50,3 +50,4 @@ Usability testing of release 1 and release 2 with five faculty members and five 
 - [By release 3, unacceptable task results dropped to zero (100% decrease from release 2) and 73% of participants rated Shake Hand as very easy](shake-hand-release3-usability-outcomes.md) — related
 - [Expert review of a library website before user testing led to clearer menu labels, a home link placed first and the same menu on every page](ucd-lis-site-iterative-redesign.md) — a broader claim this one bears on
 - [Redesigning Platform 1 based on established design principles produced statistically significant improvements in all measured usability areas](redesign-improves-platform-usability-significantly.md) — related
+- [Iterative usability testing of SMARTCLOTH web prototypes showed error rates and required guidance decreasing as prototypes evolved](smartcloth-errors-guidance-decreased-iterations.md) — related

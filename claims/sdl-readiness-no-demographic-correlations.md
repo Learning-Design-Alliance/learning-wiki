@@ -68,3 +68,4 @@ The review reports, citing Ghiyasvandian and Chakkaravarthy, that nurses showed 
 - [None of the studied background variables (age group, sex, sexual orientation, marital status, IPV survivor status) significantly relate to changes in IPV self-efficacy](no-background-variable-effect-on-ipv-se-change.md) — related
 - [Gender (feminine) correlated significantly with perceived level of linguistic communication, while age showed no significant correlations](gender-age-correlates-papua-attitudes.md) — related
 - [Higher CGPA, older age, and off-campus residence were significantly associated with higher knowledge and academic self-confidence scores](cgpa-age-residence-associated-with-outcomes-nursing-research.md) — reports the opposite
+- [Gender and educational background showed no significant effects on emotions or self-efficacy as covariates](no-gender-background-covariate-effects.md) — related

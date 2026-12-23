@@ -72,3 +72,4 @@ Post-hoc reading of Fig. 2: in the 70–79 band the control group had 15 student
 - [The final exam score distribution shifted upward under flipped classroom, with more excellent and fewer fair or failing students than traditional teaching](flipped-classroom-better-qualitative-grade-distribution-social-work.md) — related
 - [Score distributions shifted toward higher ranges in the combined teaching model group, but the between-group difference was not statistically significant](combined-group-score-distribution-shift-not-significant.md) — related
 - [The post-test achievement distribution shifted upward in the VR group, with fewer students in weak/average bands and more reaching good or excellent performance levels](bio-vr-posttest-distribution-shift.md) — related
+- [Intervention-cohort students scored 4.67 points higher on the experimental grade (Hedges’ g = 1.28), concentrated in the 80–89 ‘good’ band](building-materials-reform-experimental-grade-gain.md) — related

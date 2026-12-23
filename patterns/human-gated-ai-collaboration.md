@@ -114,6 +114,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [University students who created digital stories with generative-AI help rated their own collaborative problem-solving skills higher than students who created digital stories with traditional digital tools](../claims/gai-assisted-dst-improves-cps-skills.md) [~M]
 - [All AI-generated case drafts required expert correction, with a mean of 1.65 medical errors and 2.43 logical inconsistencies per case](../claims/genai-cbl-hallucination-audit.md) [+W] — attached 2026-12-17 from Su P et al. (2026), which proposed "Human-in-the-loop expert verification is required when GenAI generates clinical teaching cases".
 - [Unverified AI-generated text contains significant rates of hallucinated or inaccurate references and confidently declared errors](../claims/unverified-ai-text-hallucinated-references.md) [+W] — attached 2026-12-23 from Chisale PB (2026), which proposed "Use AI to extend inquiry rather than bypass it: a cognitive gym, not a prosthetic".
+- [In the latest offering, moderated marks of students interviewed with AI-generated viva questions did not differ detectably from those of the 16 other interviews (pilot 3.5 marks higher, 95% CI for the difference (−13.7, 6.8))](../claims/pilot-no-difference-latest-offering.md) [~M] — attached 2026-12-23 from Md Mainul Islam et al. (2026), which proposed "Keep the lecturer in the loop: every generated viva question must be reviewed before use, and the lecturer conducts the viva".
 
 ## Related Patterns
 - [AI Tutoring](../patterns/ai-tutoring.md): the AI is the main source of instruction in a dialogue; here the AI is a bounded contributor and the human holds criteria and the final decision.
@@ -138,6 +139,9 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Card-based design-time GenUI paradigm for educational content](../designs/card-based-design-time-genui-paradigm.md)
 - [Two-stage data comic creation pattern separating human-led narrative design from human–AI co-creation of visual elements](../designs/two-stage-human-narrative-genai-comic-creation.md)
 - [Constrain GenAI storytelling with a structured four-block prompt protocol and staged quality screening to keep adaptive narrative support within an approved cultural knowledge boundary](../strategies/bounded-genai-storytelling-prompt-protocol-strategy.md)
+- [Assignment-to-Viva Assessment Framework (AVAF)](../designs/avaf-framework.md)
+- [Six-week human-first AI-use intervention pattern: practise the human skill first, use AI for feedback and refinement](../designs/human-first-six-week-ai-use-intervention.md)
+- [Integrated set of six AI tools with differentiated pedagogical functions](../designs/six-ai-tools-research-training-toolset.md)
 
 ## Key Sources
 - Sora Kang. (2026). Stop Writing for Me: Generative Refusal in AI Tools for Thought. In Proceedings of CHI 2026 Workshop on Tools for Thought. https://arxiv.org/abs/2607.24751 [doi:10.48550/arxiv.2607.24751](https://doi.org/10.48550/arxiv.2607.24751)

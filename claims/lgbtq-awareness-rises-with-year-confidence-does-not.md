@@ -68,3 +68,4 @@ Dunn's post hoc tests with Holm adjustment followed the significant Kruskal–Wa
 - [Indian MBBS students showed moderate awareness and generally favourable attitudes but comparatively lower clinical confidence, lowest for ward placement and identifying LGBTQ+-specific services](moderate-awareness-favourable-attitudes-lower-confidence.md) — related
 - [Third- and final-year students reported significantly lower confidence than second-year students after adjustment for awareness, attitudes, and prior training](senior-students-lower-confidence-after-adjustment.md) — reports the opposite
 - [Attitudes partially mediated the awareness–confidence association, accounting for approximately 27.1% of the effect](attitudes-partially-mediate-awareness-confidence.md) — related
+- [Change scores differed significantly across years of study, with the largest increase among second-year students](year-differences-planetary-health-change-scores.md) — related

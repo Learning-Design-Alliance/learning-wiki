@@ -51,3 +51,4 @@ Automated retrieval evaluation across the 15 sessions, using reciprocal rank fus
 - [Retrieval context has a sweet spot at Top-K = 10: raising it to 15 did not improve recall but significantly worsened context precision via the distraction issue](rag-top-k-10-sweet-spot-context-precision.md) — related
 - [CARES achieved an overall answer relevance score of 1.00, consistently addressing the user's immediately preceding message](cares-answer-relevance-100.md) — related
 - [Generated answers sometimes added correct background knowledge not explicitly supported by retrieved evidence, an unsupported-answer behavior the authors flag as requiring faithfulness evaluation](answers-add-unsupported-background-knowledge.md) — related
+- [Hybrid BM25-plus-dense retrieval outperformed either single retrieval method, and adding a cross-encoder reranker raised recall further at a latency cost](hybrid-retrieval-beats-single-methods.md) — related

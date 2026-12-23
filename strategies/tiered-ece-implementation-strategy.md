@@ -159,6 +159,7 @@ The authors recommend a sequenced implementation model: "It is recommended to ac
 - [A stepwise preclinical learning flow: begin with high-frequency, higher-evidence formulas, progress to specialty-prevalent cases, then teach Sho-based theoretical foundations](kampo-stepwise-learning-flow-strategy.md)
 - [Integrate remote MDT teaching with supervised hands-on procedural training rather than replacing it](remote-mdt-complementary-to-hands-on-training.md)
 - [Adopt interactive multi-guideline knowledge graph platforms with case simulations in CAP curricula, adding progressively complex cases](kg-platform-case-simulation-strategy.md)
+- [Adopt scaffolded, tiered IVR case design progressing from simple to complex CTG scenarios](tiered-ivr-case-scaffolding-strategy.md)
 
 ## Examples
 -

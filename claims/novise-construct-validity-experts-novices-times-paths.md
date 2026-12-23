@@ -49,3 +49,4 @@ Construct validity analysis comparing operative metrics of 4 experts vs 7 novice
 - [Experts and novices do not differ in applied tissue forces or diathermy accuracy, suggesting novices operate safely but inefficiently](novise-no-force-or-accuracy-differences.md) — related
 - [Looping of the endoscope shaft after entering the peritoneal cavity is the key challenge separating novices from experts](endoscope-looping-key-notes-skill-challenge.md) — related
 - [Kinematic-based metrics such as reduced path length and lower instrument vibration correlate with higher rubric scores and distinguish experts from novices](kinematic-metrics-correlate-rubric-performance.md) — a broader claim this one bears on
+- [Expert ICSI operators complete microinjection significantly faster than novices and stably from the first trial](experts-faster-stable-icsi-task-times.md) — related

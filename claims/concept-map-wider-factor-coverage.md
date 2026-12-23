@@ -47,3 +47,6 @@ GPA-adjusted ANCOVA coverage metrics (n = 177). The concept-map group covered "m
 ## Related Claims
 - [At Kirkpatrick's reaction level, the concept map group rated program objectives and relevance higher than the lecture group, but engagement did not differ significantly](kirkpatrick-reaction-subscales-concept-map-mixed.md) — related
 - [Concept-map users' discourse showed stronger cross-dimensional integration of motivational factors in ENA networks](concept-map-ena-cross-dimensional-integration.md) — related
+- [Epistemic Network Analysis showed concept-map users linked motivational factors more frequently, including cross-dimensional academic-career connections](ena-cross-dimensional-integration-concept-map.md) — related
+- [Concept-map users spent more time per chat session with the GenAI advisor in the main analysis, but the difference was not significant when sessions were re-split at 30- or 60-minute gaps](concept-map-longer-chat-sessions.md) — related
+- [Concept-map users generated more total user words and received more total assistant words in course-selection conversations](concept-map-more-total-words-genai.md) — related

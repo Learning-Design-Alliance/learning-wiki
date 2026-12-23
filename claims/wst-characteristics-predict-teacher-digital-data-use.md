@@ -54,3 +54,4 @@ Multilevel regression (teachers nested in 112 schools) on survey data from N = 2
 - [Teachers' expectancy beliefs about successfully using AI applications shape their motivation to use them (theoretical argument).](teacher-expectancy-beliefs-shape-motivation-to-use-ai.md) — related
 - [Gender, prior digital experience, training and related factors influence digital competence](digital-competence-influencing-factors.md) — related
 - [Institutional culture, prior teaching experience, and motivational profiles shape residents' teaching effectiveness](factors-shaping-resident-teaching-effectiveness.md) — related
+- [Confidence in using digital technology shows the strongest positive associations with all five self-reported competence dimensions](confidence-strongest-association-teacher-digital-competence.md) — related

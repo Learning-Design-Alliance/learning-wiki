@@ -13,7 +13,7 @@ generated:
 # Motivation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 546 claims (348 show a difference, 141 mixed, 57 no difference) · 402 studies (148 associational, 138 causal, 53 review, 18 quant-synthesis, 16 qualitative, 15 theoretical, 14 design), `q1`–`q4` · 107 of 402 report an effect size · 531 claims rest on one study
+> **Evidence** · 541 claims (344 show a difference, 140 mixed, 57 no difference) · 395 studies (146 associational, 133 causal, 53 review, 18 quant-synthesis, 16 qualitative, 15 theoretical, 14 design), `q1`–`q4` · 103 of 395 report an effect size · 528 claims rest on one study
 
 ## Description
 Whether a learner will spend effort here, and what makes it feel worth spending. It decides whether a page must earn attention before it can teach, and how much open-endedness is tolerable. The honest state of the evidence is that the mechanisms are well supported and the *interventions* are modest — growth-mindset programmes produce small average effects concentrated in specific subgroups [+W], which is a reason to design for motivation rather than to bolt an intervention on.
@@ -583,6 +583,7 @@ Whether a learner will spend effort here, and what makes it feel worth spending.
 - [Interest increases in AI-supported learning were concentrated among students in the middle and upper portions of the interest distribution; students with initially low interest showed no reliable change](../claims/ai-math-interest-quantile-differences.md) [~M] — an instructional effect differs with it
 - [Students in a flipped class reported higher engagement than students in a lecture-based class on every engagement subscale, including cognitive engagement (d = 5.04) and engagement with teachers (d = 6.55)](../claims/flipped-classroom-heses-engagement-domains.md) [+M] — measured as an outcome of the instruction studied
 - [The engagement difference between AI-supported and conventional classes was largest for behavioral engagement, with competence-based indirect associations on all three engagement dimensions](../claims/engagement-dimension-exploratory-patterns.md) [+M] — measured as an outcome of the instruction studied
+- [The AIT class showed greater pretest-posttest gains than the conventional class in self-reported behavioral, emotional, cognitive, and overall engagement, strongest for overall and behavioral engagement](../claims/ait-class-engagement-gains.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does autonomy-supportive teaching raise motivation and engagement compared with controlling teaching?* [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](../claims/autonomy-supports-intrinsic-motivation.md) [+M]

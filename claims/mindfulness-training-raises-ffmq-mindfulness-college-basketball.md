@@ -108,3 +108,5 @@ Repeated measures ANOVA over the whole sample showed a significant "interaction 
 - [Eight-week mindfulness training significantly increased CUBA athletes' mindfulness levels relative to control](mindfulness-training-increases-mindfulness-levels.md) — related
 - [Eight-week mindfulness training significantly increased CUBA athletes' self-efficacy in sports training relative to control](mindfulness-training-increases-sports-training-self-efficacy.md) — related
 - [An eight-week mindfulness training intervention significantly increased CUBA athletes' training competition satisfaction relative to a control group](mindfulness-training-increases-competition-satisfaction.md) — related
+- [The experimental group's mindfulness scores increased significantly from pre-test to post-test over the eight-week program](blended-program-within-group-mindfulness-gain.md) — related
+- [An 8-week mindfulness training program is associated with large improvements in total psychological resilience in adolescent athletes, while the control group shows no significant changes](mindfulness-training-large-resilience-gains-adolescent-athletes.md) — related

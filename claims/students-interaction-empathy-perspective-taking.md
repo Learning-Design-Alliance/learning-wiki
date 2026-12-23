@@ -117,3 +117,4 @@ Study 2 thematic analysis of twelve student interviews produced Global Theme 1 f
 - [Students and teachers described new relationships across the class and fewer static subgroups during a Baskin programme built on role rotation and cooperative play](baskin-reduces-static-subgroups.md) — related
 - [Reviewed studies linked sustained engagement with nature and community in NbS-based learning to social-emotional competencies such as stewardship and care](nbs-social-emotional-competencies.md) — related
 - [In a review of 24 studies, learning environments built on nature-based solutions were associated with cognitive, social-emotional and behavioral sustainability competencies](nbs-support-three-competency-domains.md) — related
+- [Students described collaborative teamwork and an initial-challenge-then-confidence growth trajectory in the redesigned course](teamwork-and-challenge-growth-themes-obe-course.md) — related

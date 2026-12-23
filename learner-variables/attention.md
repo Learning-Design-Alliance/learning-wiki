@@ -346,6 +346,7 @@ How long a learner can sustain focus, and how readily something else takes it. D
 - [ERTL showed no significant effect on distraction use over time](../claims/ertl-no-effect-distraction.md) [-W] — measured as an outcome of the instruction studied
 - [Students report that P4C sessions support sustained attention, understanding of textual coherence, and willingness to listen to peers](../claims/p4c-qualitative-listening-experiences.md) [+W] — measured as an outcome of the instruction studied
 - [Sustained visual attention in the lesson concentrated on assessment elements and the navigation bar, which together accounted for roughly 62% of sustained dwell](../claims/assessment-navigation-sustained-attention-concentration.md) [+W] — measured as an outcome of the instruction studied
+- [Children given visual-search training showed greater gains in visual attention span than controls, particularly on the Arabic partial-report task](../claims/intervention-improved-vas-partial-report.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does making material more interesting with details that do not carry the target cost learning?* [Interesting but irrelevant details can impair comprehension and transfer, with effects that vary with the material and the learner](../claims/seductive-details-effect.md) [+S]

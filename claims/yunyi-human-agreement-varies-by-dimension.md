@@ -87,3 +87,4 @@ Dimension-level agreement on the 40 pilot recordings was strongest for logical c
 - [Peer rating accuracy in interpreting varies by directionality, rating domain, rater experience, and interpretation quality](peer-rating-accuracy-varies-direction-domain-experience.md) — related
 - [ChatGPT-based automated scoring correlates strongly with human ratings of L2 writing accuracy, surpassing Grammarly in one comparison](chatgpt-writing-accuracy-assessment-human-correlation.md) — related
 - [Rater reliability varies widely with scoring rubric specificity, scale points, and administrative conditions](claim-rater-reliability-varies-with-rubrics-and-conditions.md) — related
+- [In the latest offering, moderated marks of students interviewed with AI-generated viva questions did not differ detectably from those of the 16 other interviews (pilot 3.5 marks higher, 95% CI for the difference (−13.7, 6.8))](pilot-no-difference-latest-offering.md) — related

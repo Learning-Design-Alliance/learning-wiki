@@ -52,3 +52,4 @@ Group comparison via independent t-test among 66 medical interns (36 male, 30 fe
 - [Female physiotherapy students achieve higher GPAs than male students](female-students-higher-gpa-physiotherapy.md) — related
 - [Female residents showed a better post-course performance, a secondary outcome reported cautiously due to reduced subgroup power](female-residents-better-post-course-performance.md) — reports the opposite
 - [Male students report more confidence in clinical situations than female students, with no gender difference in demonstrated knowledge](gender-confidence-knowledge-gap.md) — reports the opposite
+- [Female medical students initially self-assess dermatological knowledge and diagnostic skills significantly lower than male students despite comparable objective performance](female-students-initially-lower-dermatology-self-assessment.md) — related

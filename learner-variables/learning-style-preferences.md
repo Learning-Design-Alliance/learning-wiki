@@ -13,7 +13,7 @@ generated:
 # Learning-Style Preferences
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 97 claims (43 show a difference, 22 mixed, 32 no difference) · 58 studies (30 causal, 11 associational, 8 review, 4 design, 2 qualitative, 2 theoretical, 1 quant-synthesis), `q1`–`q3` · 11 of 58 report an effect size · 96 claims rest on one study
+> **Evidence** · 98 claims (43 show a difference, 22 mixed, 33 no difference) · 59 studies (31 causal, 11 associational, 8 review, 4 design, 2 qualitative, 2 theoretical, 1 quant-synthesis), `q1`–`q3` · 11 of 59 report an effect size · 97 claims rest on one study
 
 ## Bottom line
 
@@ -135,6 +135,7 @@ Learning-style preferences are learners' reported preferences for one mode or fo
 - [CBM performance does not differ significantly across VARK learner types](../claims/cbm-no-vark-learner-type-discrimination.md) [-M] — learners reporting different styles differed here; not a test of matching instruction to style
 - [Individual differences in acoustic preference did not moderate the effect of auditory adjuncts in Experiment 1](../claims/acoustic-preference-no-moderation.md) [-W] — an effect differed by reported style in this study; matching to style is not supported overall
 - [Elaborate pedagogical-agent feedback outperformed simple feedback, while a politeness benefit for low-knowledge learners was not replicated](../claims/pa-feedback-style-moderators.md) [~M] — an effect differed by reported style in this study; matching to style is not supported overall
+- [Learning preference did not moderate the delivery-modality effect: no interaction between modality and kinesthetic-only versus other preferences](../claims/vark-does-not-moderate-modality-effect.md) [-M] — an effect differed by reported style in this study; matching to style is not supported overall
 
 ## The evidence by question
 - *What should the adaptation be based on: responses, or learner styles and preferences?* [Learning Styles Matching Does Not Improve Learning](../claims/learning-styles-matching-does-not-improve-learning.md) [+S]

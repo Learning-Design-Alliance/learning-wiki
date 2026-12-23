@@ -48,3 +48,4 @@ The article presents CAPE as "a responsive lesson-planning framework that sequen
 
 ## Key Sources
 - Ironsi, C. S. & Bensen Bostanci, H. (2026). The efficacy of integrating assistive technology and the CAPE lesson planning framework toward improving students' speaking skills. Scientific Reports. https://doi.org/10.1038/s41598-026-40481-y
+- [Cape Siri Higher Speaking Pass Rate Than Ppp Siri](../claims/cape-siri-higher-speaking-pass-rate-than-ppp-siri.md) [+M]

@@ -48,3 +48,4 @@ Authors' summary of Theme 4 (participant confidence in using interventions taugh
 - [Managers perceive that nurses need confidence in their practical role before they can lead, distribute and prioritise work](confidence-before-leadership-nurses.md) — related
 - [Most laypersons felt capable of performing BLS/AED three months after course completion irrespective of teaching technique](bls-aed-self-confidence-retained-three-months.md) — related
 - [Teaching experience increased students' self-reported confidence to apply and teach BLS](teaching-raises-student-bls-confidence.md) — related
+- [After training, participants in one group with no comparison group had higher perceived teaching competence and more diverse, concrete methods for teaching and assessing CT than before.](ct-training-raises-perceived-teaching-competence.md) — related

@@ -51,3 +51,4 @@ A 5-point Likert-scale survey of the moderated AI-generated feedback completed b
 - [No statistical differences were found across feedback methods in survey results for clarity, perceived utility, and skill building](no-statistical-difference-across-feedback-methods.md) — related
 - [Validators rated LLM-generated personalized recommendations as generally clear and actionable for most of the eight evaluated students](llm-recommendations-rated-clear-actionable.md) — related
 - Among Year 10 respondents, perceived usefulness of ClassQuest was favourable (mean 8.0, median 9 on a 10-point scale) — related
+- [Students in the RAG-enhanced cohort perceived AI-generated feedback as more useful than the pre-RAG cohort](rag-cohort-higher-perceived-feedback-usefulness.md) — related

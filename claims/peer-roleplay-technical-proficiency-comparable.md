@@ -50,3 +50,4 @@ Final assessment rubric domain analysis of the two cohorts. The article reports 
 - [Several included studies found no significant difference between haptic VR and conventional dental training, rather than an advantage for VR](ir-dental-equivalence-mixed-findings.md) — related
 - [Linear virtual patients and student role-plays produce equivalent patient-centered attitudes (PPOS) in third-year medical students](linear-vps-roleplay-equivalent-ppos-attitudes.md) — related
 - [Both the online role-playing game-based guide and the traditional online guide produced significant pretest-to-posttest learning effectiveness gains, with no significant difference between the two groups](game-guide-and-traditional-guide-both-significant-learning-gains.md) — related
+- [Final-paper scores on an identical rubric did not differ between the lecture-based and reformed cohorts](smart-reform-final-paper-no-difference.md) — related

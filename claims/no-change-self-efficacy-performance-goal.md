@@ -95,3 +95,5 @@ Wilcoxon signed-rank tests within each group (Tables 5-7); self-efficacy and per
 - [Generative learning students scored higher on five of six motivation dimensions (self-efficacy, active learning strategies, value of learning, performance goals, stimulating learning environment), but not on science achievement goals](generative-learning-motivation-dimensions-mixed.md) — reports the opposite
 - [The modeling intervention did not significantly change reported strategy use, task performance, self-efficacy, or utility beliefs](modeling-video-no-effects-strategy-use-performance.md) — related
 - The traditional-lecture group showed no significant gains on any of the three outcome measures — related
+- [Grade 9 students in the AI-supported virtual laboratory class reported higher overall and intrinsic physics learning motivation than the VL and PL classes, with no significant difference in extrinsic motivation](ai-vl-motivation-intrinsic-gain-extrinsic-null.md) — related
+- [The self-determination index showed no significant change and no differential response across instructional conditions](sd-index-no-differential-response.md) — related

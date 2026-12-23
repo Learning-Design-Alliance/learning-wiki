@@ -115,3 +115,5 @@ Same assessor-blinded RCT of 50 clinical medical students. Teaching effectivenes
 - [Overall satisfaction and satisfaction with knowledge- and skill-oriented objectives did not differ between the blended and traditional courses](satisfaction-no-difference-blended-traditional.md) — related
 - [Operating room nurses trained with the BL-BOPPPS model reported significantly higher training satisfaction than those receiving traditional training](bl-boppps-higher-training-satisfaction.md) — related
 - [Intervention students showed higher diagnostic accuracy (89.2% vs 72.5%), better antibiotic selection (91.6% vs 68.3%), and shorter decision time (8.2 vs 12.7 min) on simulated skills assessment](kg-cap-clinical-skills-performance.md) — related
+- [Interns taught CPR with case-based scenario simulation reported higher satisfaction with classroom interaction and teaching methods than lecture-based peers](case-scenario-simulation-higher-satisfaction.md) — related
+- [Interns in the PDCA-CBL group reported significantly higher overall teaching satisfaction than those taught traditionally](pdca-cbl-higher-teaching-satisfaction.md) — related

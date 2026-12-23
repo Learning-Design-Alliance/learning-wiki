@@ -50,6 +50,7 @@ The article defines two methods of blended teaching with E-textbooks/EEGR: in cl
 - [Implement Math 180 as a blended rotation model with 1:1 computer use during rotation and roughly half the class on software at a time](math-180-blended-rotation-implementation.md)
 - [Blended Cognitive Tutor® implementation alternating collaborative textbook periods with adaptive software lab periods](cognitive-tutor-blended-textbook-software-schedule.md)
 - [Teacher training directions for Smart Kids technology in pre-service elementary teacher education](smart-kids-teacher-training-directions.md)
+- [Implement the OTP in computer-lab lessons with brief teacher-led introduction followed by independent student use with automated feedback](otp-lab-lesson-structure-strategy.md)
 
 ## Examples
 -

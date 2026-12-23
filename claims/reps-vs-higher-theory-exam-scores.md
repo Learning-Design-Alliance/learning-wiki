@@ -94,3 +94,4 @@ Baseline check on the same randomized sample: after both groups attended the sam
 - [VR group outperformed lecture group on MCQ learning performance (d = 1.00)](vr-outperformed-mcq-learning.md) — related
 - [Undergraduates taught powder bed fusion in VR scored higher on procedural skills than those taught by lecture, in groups that were not randomised and took different test formats](vr-procedural-skills-pbf-quasi-experiment.md) — related
 - [Medical undergraduates taught with a multi-guideline knowledge graph platform scored significantly higher on theoretical CAP assessments than peers receiving traditional lectures (87.6 vs 76.3; p < 0.001)](kg-cap-higher-theoretical-scores.md) — related
+- [First-year undergraduates scored higher on a labor competence scale after a series of five PDCA-based theory-practice lectures than before it (d = 1.07, no control group reported)](tpdel-improves-overall-labor-competence.md) — related

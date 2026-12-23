@@ -64,6 +64,7 @@ The article recommends that although AI provides scalable educational support, "
 - [Counter algorithmic bias with representative training datasets and continuous algorithm auditing](bias-mitigation-representative-datasets-auditing.md)
 - [Safeguard emotional data in AI-supported assessment: anonymise, restrict use to teacher support, and exclude it from grading](aivaluate-emotion-data-ethics-strategy.md)
 - [Position AI in teacher training as an auxiliary scaffold with explicit cultivation of critical audit ability](ai-auxiliary-scaffold-critical-audit-strategy.md)
+- [Address privacy, data governance, and LMS integration conditions when deploying learning analytics dashboards](lad-deployment-privacy-governance-strategy.md)
 
 ## Examples
 -

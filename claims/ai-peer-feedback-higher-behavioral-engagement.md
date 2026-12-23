@@ -57,3 +57,4 @@ One-way ANCOVA on posttest behavioral engagement with pretest covariate in the q
 - [Structured AI feedback was associated with higher cognitive and behavioral engagement but not emotional engagement](structured-ai-feedback-engagement-cognitive-behavioral.md) — related
 - [AI-enhanced EFL instruction showed no significant advantage over conventional instruction in undergraduates' self-reported social competence](no-social-competence-gain-ai-efl.md) — related
 - [The engagement difference between AI-supported and conventional classes was largest for behavioral engagement, with competence-based indirect associations on all three engagement dimensions](engagement-dimension-exploratory-patterns.md) — related
+- [AI-enhanced instruction raised learners' self-reported engagement with a large effect](ai-instruction-raises-engagement.md) — related

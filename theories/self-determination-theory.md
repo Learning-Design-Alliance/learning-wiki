@@ -19,7 +19,7 @@ moved_from: [principle/self-determination-theory]
 # Self-Determination Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 200 claims (147 for, 48 mixed, 5 against) · 134 studies (53 associational, 34 causal, 15 review, 11 quant-synthesis, 11 qualitative, 6 theoretical, 4 design), `q1`–`q4` · 35 of 134 report an effect size · 192 claims rest on one study
+> **Evidence** · 3 claims (3 unmarked) · 5 studies (2 review, 2 theoretical, 1 causal), `q2`–`q3` · 0 of 5 report an effect size · 1 claim rests on one study
 
 ## Description
 Self-Determination Theory (SDT) explains motivation in terms of the degree to which behavior is experienced as autonomous, competent, and socially connected. Developed by Edward Deci and Richard Ryan, the theory argues that learners are more likely to engage deeply and persist when three basic psychological needs are supported: autonomy, competence, and relatedness.
@@ -256,6 +256,9 @@ These tactics are not unconditionally beneficial, however. Offering choice can h
 - [Perceived autonomy did not significantly mediate the AI-supported teaching–engagement association in this structured vocational context](../claims/autonomy-mediation-non-significant-vocational.md) [~W] — attached 2026-12-23 from Yin L et al. (2026), which proposed "Competence-oriented SDT mediation framework for AI-supported teaching in vocational education".
 - [Self-rated competence satisfaction statistically accounted for the difference in learning performance between positive and negative social-comparison feedback](../claims/competence-satisfaction-mediation-feedback-performance.md) [+W] — attached 2026-12-23 from Fang et al. (2026), which proposed "Self-determination theory account of feedback styles in process assessment: social-comparison feedback acts through competence satisfaction, bounded by mastery goal orientation"; tests this page's relationship.
 - [Gamified ESP course showed directional but non-significant differences on perceived competence and support for individual learning after correction](../claims/gamified-esp-competence-individual-learning-non-significant.md) [~W] — attached 2026-12-23 from Iva Grubješić et al. (2026), which proposed "Self-Determination Theory as the interpretive framework for gamified course design".
+- [Competence and challenge were the only independent predictors of final positive affect; display mode and objective performance were not](../claims/competence-challenge-predict-positive-affect.md) [+W] — attached 2026-12-23 from XiaCheng Song et al. (2026), which proposed "The immersion paradox: maximizing immersion alone is insufficient for sustaining older adults' positive affect in repeated exergame sessions"; tests this page's relationship.
+- [Secondary students at risk of educational exclusion reported higher intrinsic motivation after a twelve-week accessible playful-experiences program (η² = .31)](../claims/accessible-play-experiences-intrinsic-motivation-gains.md) [+W] — attached 2026-12-23 from Marcos Cantos (2026), which proposed "Self-determination theory framing of motivation change through accessible playful learning experiences".
+- [Students at risk of educational exclusion reported higher identified regulation after an accessible gamified program (η² = .27)](../claims/identified-regulation-gains-accessible-gamification.md) [+W] — attached 2026-12-23 from Marcos Cantos (2026), which proposed "Self-determination theory framing of motivation change through accessible playful learning experiences".
 
 ## The evidence by question
 

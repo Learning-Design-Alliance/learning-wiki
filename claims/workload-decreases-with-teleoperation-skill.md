@@ -90,3 +90,4 @@ Within-subject Pearson correlations between NASA-TLX and performance score acros
 - [Higher NASA-TLX mental load is associated with longer completion times and more collisions in VR](mental-load-predicts-time-and-collisions-vr.md) — related
 - [Skin conductance response amplitude correlates moderately with temporal demand during VR training](scramp-temporal-demand-correlation.md) — related
 - [Subjective ease of imagery improved across sessions and was harder on narrow paths, but did not correlate with accuracy](ease-of-imagery-improves-no-correlation-with-accuracy.md) — related
+- [Adapting VR task difficulty using both performance and self-reported mental workload lowers participants' self-rated mental workload compared with performance-only adaptation](mw-adaptive-vr-reduces-mental-workload.md) — related

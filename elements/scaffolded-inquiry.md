@@ -87,6 +87,7 @@ Scaffolded inquiry resolves the central tension of inquiry learning: open explor
 - [Fade structured teaching sessions into independent project work over the semester](../strategies/fade-schools-into-independent-project-work.md)
 - [Guide experimental design with a generic scheme of indirect questions about the independent variable, dependent variable and constants](../strategies/indirect-question-design-scheme-strategy.md)
 - [Explicit and reflective inquiry with progressive scaffolding from structured toward open investigative activities](../strategies/explicit-reflective-scaffolded-inquiry-historical-experiment.md)
+- [Scaffold inquiry tasks by breaking them into small sequential subtasks embedded with CT fire-up questions, and support self-assessment with modelling and guidance](../strategies/ct-fire-up-question-scaffolding-strategy.md)
 
 ## Key Sources
 - Hmelo-Silver, C. E., Duncan, R. G., & Chinn, C. A. (2007). Scaffolding and achievement in problem-based and inquiry learning: A response to Kirschner, Sweller, and Clark (2006). *Educational Psychologist, 42*(2), 99–107. [doi:10.1080/00461520701263368](https://doi.org/10.1080/00461520701263368)

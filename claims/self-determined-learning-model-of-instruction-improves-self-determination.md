@@ -76,3 +76,4 @@ A further measurement caveat: self-determination is typically assessed via self-
 - [Motivational apprenticeship progresses through three phases from expert-directed to learner-directed control](motivational-apprenticeship-three-phases.md) — related
 - [Students reported that coaching enhanced their self-determination in five ways, including autonomy, self-awareness, self-esteem, goal effectiveness, and realistic goal setting](coaching-enhances-self-determination-five-ways.md) — related
 - [VRG training improved memory, perception, and self-control in people with intellectual disabilities across four studies with 167 participants](vrg-id-memory-self-control-gains.md) — related
+- [During SDLMI implementation, Participant B's verbal responses to teacher questions were more frequent than at a low baseline, with high accuracy and gradually decreasing physical prompting](sdlmi-participant-b-engagement-increase.md) — a narrower finding that bears on this claim

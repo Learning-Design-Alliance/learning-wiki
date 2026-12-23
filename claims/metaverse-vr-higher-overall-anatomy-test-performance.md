@@ -65,3 +65,4 @@ Nonrandomized curriculum-embedded comparison of intact cohorts: fourth-year Zoom
 - [Immersive 180° video-based VR instruction yields higher learning satisfaction than conventional 2D video instruction in undergraduate physical therapy students](vr-180-video-higher-learning-satisfaction-vs-2d-video.md) — related
 - [Students taught with multi-sensory VR simulation gained more in spatial understanding and reconstruction accuracy than traditionally instructed students (Cohen's d = 0.91)](vr-multisensory-spatial-understanding-gains.md) — related
 - [Immersive metaverse interaction was associated with longer persistent knowledge retention and attention stability](immersive-metaverse-retention-attention-stability.md) — related
+- [Unadjusted post-test scores were higher in the metaverse group (d = 0.59) while pre-test scores did not differ between the self-selected groups](unadjusted-posttest-difference-pretest-equivalence.md) — related

@@ -58,3 +58,4 @@ The author's own observation during the treatment, not a measured outcome: parti
 - [Anxiety in foreign language classroom learning experiences is linked with oral performance among Japanese EFL learners](flca-linked-with-oral-performance-japanese-efl.md) — related
 - [EFL learners practicing via voice messages on WhatsApp significantly outperformed text-message peers on an oral post-test](whatsapp-voice-messages-outperform-text-verbal-interaction.md) — related
 - [Non-verbal communication is impaired online and students compensate with increased verbal communication](online-nonverbal-impairment-verbal-compensation.md) — related
+- [Some EFL learners reported that Siri's availability outside class gave them low-stress, self-paced speaking practice, including for shy students](siri-autonomous-low-anxiety-speaking-practice.md) — related

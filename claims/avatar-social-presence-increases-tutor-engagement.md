@@ -98,3 +98,4 @@ The paper cites Basori et al. (2011) for the claim that realistic avatars commun
 - [Anthropomorphic features such as avatars, voice interfaces, and conversational tone can enhance trust and engagement](anthropomorphic-features-enhance-trust-engagement.md) — a broader claim this one bears on
 - [Primary students taught science through avatar-based storytelling in a metaverse-type environment improved in learning and engagement over two weeks](avatar-storytelling-improved-learning-engagement-p001.md) — a narrower finding that bears on this claim
 - [Primary students qualitatively perceived avatars as credible and relatable characters that evoked emotions](avatars-perceived-credible-relatable-evoked-emotions.md) — related
+- [Perceived social presence statistically accounted for the higher satisfaction with a humanoid virtual teacher when it used a social style, but not a task-oriented one](social-presence-mediation-fidelity-communication-satisfaction.md) — related

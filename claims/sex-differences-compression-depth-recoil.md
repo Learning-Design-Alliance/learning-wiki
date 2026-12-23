@@ -55,3 +55,4 @@ Student t-test comparison of CPR quality metrics by sex in the 47-participant pr
 - [Real-time feedback device use increases chest compression depth by trainee doctors in simulated CPR](truecpr-feedback-increases-compression-depth.md) — related
 - [Self-rated self-efficacy scores rose from pre-test to post-test after SBTT in one uncontrolled pre-post study, with a larger rise among men than women](sbtt-self-efficacy-sex-difference.md) — related
 - [Post-test chest compression rates and depths were mostly within ERC recommended ranges, with no significant differences between group sizes](post-test-compression-quality-within-recommended-ranges.md) — related
+- [In open-ended feedback on hands-on CPR practice, exploratory variation between women and men appeared as differences in emphasis within shared themes, not as distinct themes](gender-differences-in-emphasis-shared-themes-mr-cpr.md) — related

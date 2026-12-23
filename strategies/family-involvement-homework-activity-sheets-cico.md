@@ -51,6 +51,7 @@ The article describes three concrete ways families were involved in the SDLMI: "
 - [Family Engagement In Homework](family-engagement-in-homework.md)
 - [Teachers guide parents on homework support types and hold family meetings on learning goals](teacher-guidance-family-meetings-homework-support.md)
 - [Parent Workshops](parent-workshops.md)
+- [Culturally adapted SDLMI delivery combining small-group format, visual supports, and systematic parental involvement](sdlmi-cultural-adaptation-strategy.md)
 
 ## Examples
 -

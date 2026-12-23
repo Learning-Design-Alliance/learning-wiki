@@ -47,3 +47,4 @@ Pre/post comparison of matched scores by question type in the same matched sampl
 ## Related Claims
 - [Overall pre/post-test scores rose from 61% to 80% for the full sample after a three-phase astronomy dataset activity, in one uncontrolled pre-post study](astronomy-dataset-activity-overall-learning-gains.md) — related
 - [In physics-based courses for non-science majors taught with active-engagement pedagogy, normalized gains were 0.38–0.42 on content tests but 0.06 on a scientific-reasoning test](reformed-pedagogy-content-gains-but-no-reasoning-gains.md) — related
+- [Grade 9 students in government schools using the embodied–digital astronomy module showed significantly larger pre-to-post gains in astronomy content knowledge than students taught by chalk-and-talk](intervention-schools-larger-gains-embodied-digital-astronomy.md) — related

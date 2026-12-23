@@ -52,3 +52,4 @@ Between-group post-training SDLRS comparison in the intergroup results section; 
 - [At post-test, the FCM group rated high on desire for learning and overall SDLR, while the CTM group remained fairly high](posttest-fcm-desire-learning-high.md) — related
 - [A flipped classroom approach produces greater pre-to-post gains than traditional teaching in overall self-directed learning readiness, including the active learning subscale](flipped-classroom-self-directed-learning-readiness-gain.md) — related
 - [The iHEC cohort showed higher post-rotation self-directed learning readiness than the conventional cohort (Cohen's d = 0.78)](ihec-higher-sdl-readiness.md) — related
+- [BOPPPS + flipped classroom training raises self-directed learning readiness (SDLRS total and all three subscales) in gastroenterology residents](boppps-flipped-sdlrs-self-directed-learning.md) — related

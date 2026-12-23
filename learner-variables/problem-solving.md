@@ -13,7 +13,7 @@ generated:
 # Problem Solving
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 281 claims (210 show a difference, 30 mixed, 41 no difference) · 229 studies (131 causal, 30 review, 16 associational, 16 qualitative, 16 design, 13 quant-synthesis, 6 theoretical), `q1`–`q4` · 43 of 229 report an effect size · 273 claims rest on one study
+> **Evidence** · 280 claims (208 show a difference, 31 mixed, 41 no difference) · 227 studies (131 causal, 29 review, 16 associational, 16 qualitative, 15 design, 13 quant-synthesis, 6 theoretical), `q1`–`q4` · 44 of 227 report an effect size · 272 claims rest on one study
 
 ## Description
 Problem solving is the ability to work through a challenge that has no ready answer: defining the goal, drawing on relevant [prior knowledge](prior-knowledge.md), resources and skills, generating options and choosing among them. The LVN record (written for adult learners) treats it broadly, covering everyday, career and academic problems and conflicts, and includes both critical and creative thinking within it. It can be measured with scenario-based tasks in which learners analyse realistic problems from home, family and work life.
@@ -319,6 +319,8 @@ For adults, problem solving bears on navigating personal, workplace and educatio
 - [Pretest problem-solving scores, not metacognitive awareness, significantly predict posttest problem-solving ability (β = 0.45)](../claims/pretest-strongest-predictor-metacognition-not-predictive.md) [+M] — learners who differ on it differ in outcomes
 - [Reviewed studies report cognitive gains from transmedia digital narratives in mathematics, including conceptual understanding, problem solving, creativity, and transferable learning](../claims/tdn-cognitive-outcomes-math.md) [+M] — measured as an outcome of the instruction studied
 - [Traditional lecture-based instruction leaves students underprepared for ill-structured collaborative engineering problems (author's argument)](../claims/traditional-instruction-ill-structured-problems-gap.md) [+W] — measured as an outcome of the instruction studied
+- [In one class per condition, students taught TGfU basketball with positive error-handling improved more in tactical decision-making than students taught with neutral error-handling (exploratory condition × time interaction)](../claims/peh-tgfu-decision-making-interaction.md) [+M] — measured as an outcome of the instruction studied
+- [Within the PEH condition, increases in perceived psychological safety covaried with pre-post improvements in tactical decision-making (indirect effect ab = 0.160, exploratory)](../claims/peh-safety-decision-covariation.md) [~W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Everyday Problem Solving Inventory** (Cornelius & Capsi, 1987): task-based assessment in which learners analyse 48 real-life scenarios about family, home, conflict and managing information.

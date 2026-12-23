@@ -50,6 +50,7 @@ The article demonstrates and recommends a concrete evaluation recipe: expose par
 ## Related Strategies
 
 - [Evaluate chatbot-supported language learning with pretest–posttest scores plus engagement questionnaires and behavioral observation](evaluate-chatbot-with-pretest-posttest-and-engagement.md)
+- [Verify gaze mapping and AOI geometry prospectively and measure comprehension or recall alongside visual attention in future waiting-area display studies](verify-mapping-and-add-comprehension-measures-strategy.md)
 
 ## Examples
 -

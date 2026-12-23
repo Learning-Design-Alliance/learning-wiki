@@ -74,3 +74,4 @@ Simple main effects breaking down the self-regulation interaction in the same mi
 - [AI self-study rooms raised primary-school students' self-reported self-regulation relative to traditional self-study rooms over 10 weeks](ai-self-study-rooms-raise-self-regulation.md) — related
 - [AI self-study rooms raised primary-school students' self-reported enjoyment relative to traditional self-study rooms over 10 weeks](ai-self-study-rooms-raise-enjoyment.md) — related
 - [AI self-study rooms raised primary-school students' self-reported motivation relative to traditional self-study rooms over 10 weeks](ai-self-study-rooms-raise-motivation.md) — related
+- [Participation in the eight-week EDP-MGBL intervention was associated with a significantly different pattern of change in overall attitudes toward science than conventional instruction (significant Group × Time interaction).](edp-mcbl-group-time-interaction-science-attitudes.md) — related

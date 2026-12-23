@@ -36,8 +36,8 @@ A Just Right Reader take-home literacy package that provides skill-leveled decod
 
 ## Key Sources
 - Just Right Reader Take-Everywhere Literacy Packs™: Evidence Rating. (2025). Program description with quasi-experimental evaluation. https://evidenceforessa.org/program/just-right-reader-take-everywhere-literacy-packs/
-
 <!-- merged 2026-10-10 from elements/just-right-reader-take-everywhere-literacy-packs ("Just Right Reader Take-Everywhere Literacy Packs™"), misfiled as a element and a duplicate of this page: its body as it stood. Its bullets this page lacked were added above.
+- Krystina Raymond, Sofia Jimenez, Madison Lee Mason, and Rachel Schechter. (2026). Inclusive Literacy Practices Using English and Spanish Decodable Texts for Multilingual Students. Educ. Sci. https://doi.org/10.3390/educsci16091493
 
 # Just Right Reader Take-Everywhere Literacy Packs™
 

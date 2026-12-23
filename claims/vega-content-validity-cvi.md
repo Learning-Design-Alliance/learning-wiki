@@ -72,3 +72,4 @@ Content validity evaluation by six nursing faculty and clinical nurses using an 
 - [Content validity of the debriefing protocol's core questions was high, with total CVI of 0.92](debriefing-protocol-cvi-092.md) — related
 - [Face and content validity of the C-Scale-I reached perfect indices (S-FVI/Ave = 1.00; S-CVI/Ave = 1.00)](c-scale-i-face-content-validity-perfect-indices.md) — related
 - [Expert panels rated the questionnaire's content validity as good, with S-CVI of 0.98 (knowledge) and 0.93 (attitude)](content-validity-s-cvi-knowledge-attitude.md) — related
+- [After revision, 11 of 12 REALTM activity stations met the Round 3 retention criterion; The Drama of Life was removed after uniformly unfavourable ratings (I-CVI = 0.00)](realtm-round3-eleven-retained-drama-removed.md) — related

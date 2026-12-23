@@ -129,3 +129,4 @@ Thematic synthesis codes 31 studies to self-efficacy and self-confidence enhance
 - [Interviewed English students said voice chatbots let them practise speaking more, at their own pace and without fear of being judged](vbc-student-perceptions-interviews-explored.md) — a narrower finding that bears on this claim
 - [EFL learners said that AI-assisted dynamic assessment made them more confident and more positive about reading challenges](ai-da-confidence-positive-mindset.md) — a narrower finding that bears on this claim
 - [EFL learners said that timely, context-sensitive feedback in AI-assisted dynamic assessment made them feel less nervous about reading difficulties](ai-da-timely-support-reduced-stress.md) — a narrower finding that bears on this claim
+- [EFL learners taught with Siri and the CAPE framework reported that practising with Siri motivated them to speak English](siri-cape-sustained-speaking-motivation.md) — a narrower finding that bears on this claim

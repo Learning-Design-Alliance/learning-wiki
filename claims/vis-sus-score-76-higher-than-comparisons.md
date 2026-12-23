@@ -55,3 +55,4 @@ A system usability scale questionnaire on a five-point Likert scale was administ
 - [Mobile AR for anatomy education received a mean System Usability Scale score of 58.25 (SD ±15.41), below the average threshold of 68 and translating to a 'D' grade](mobile-ar-anatomy-sus-58-25-d-grade.md) — related
 - [The VR scenarios achieved above-average system usability, with a total SUS score of 74.25](vr-scenarios-sus-74-25.md) — related
 - [System Usability Scale ratings did not differ meaningfully between the 360° video and 2D conditions (p = 0.25), and both exceeded the SUS = 68 benchmark](sus-usability-comparable-360-vs-2d.md) — related
+- [All three virtual field trip modalities achieved acceptable System Usability Scale grades, with the desktop walkthrough scoring highest (mean SUS 79.96)](acceptable-sus-all-three-modalities.md) — related

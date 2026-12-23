@@ -64,3 +64,4 @@ Satisfaction survey of the same 128-trainee cohort comparison using a 25-item Li
 - [Intervention students reported significantly higher satisfaction in knowledge integration (4.5 vs 3.2), decision confidence (4.3 vs 3.1), and guideline comprehension (4.6 vs 2.9) on a 5-point Likert scale](kg-cap-learner-satisfaction.md) — related
 - [Trainees evaluate the remote MDT teaching model more favourably than conventional teaching on a 100-point questionnaire scale](remote-mdt-higher-model-evaluation-score.md) — related
 - [Remote MDT teaching raises overall competency scores in urology postgraduate trainees, driven mainly by clinical reasoning, teamwork and communication domains](remote-mdt-higher-overall-competency.md) — related
+- [Interns in the PDCA-CBL group reported significantly higher overall teaching satisfaction than those taught traditionally](pdca-cbl-higher-teaching-satisfaction.md) — related

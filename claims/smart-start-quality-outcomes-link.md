@@ -46,3 +46,4 @@ The report's North Carolina case study summary attributes this correlational fin
 
 ## Related Claims
 - [Only about half of eligible children attend NC Pre-K, leaving almost 33,000 eligible children per year unserved](nc-pre-k-half-of-eligible-children-unserved.md) — related
+- [Educator professional development improved educator engagement in movement activities, which was positively associated with children's physical activity (ACTNOW trial)](actnow-pd-engagement-associated-child-physical-activity.md) — related

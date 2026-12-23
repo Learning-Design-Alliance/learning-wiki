@@ -13,7 +13,7 @@ generated:
 # Gradual Release Of Responsibility
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (4 for, 1 mixed, 2 against) · 17 studies (6 causal, 5 quant-synthesis, 4 review, 1 qualitative, 1 theoretical), `q2`–`q4` · 4 of 17 report an effect size · 1 claim rests on one study
+> **Evidence** · 4 claims (2 for, 1 mixed, 1 against) · 13 studies (4 quant-synthesis, 4 review, 3 causal, 1 qualitative, 1 theoretical), `q2`–`q4` · 3 of 13 report an effect size
 
 ## Description
 Gradual Release of Responsibility (GRR) is an instructional sequence in which the teacher first models the target skill, then guides learners through joint practice, and finally releases learners to independent application — often summarized as "I do, we do, you do." The model, formalized by Pearson and Gallagher (1983) from Vygotsky's zone of proximal development, treats responsibility as a continuum that the instructor deliberately transfers rather than a binary choice between telling and letting go.
@@ -93,6 +93,7 @@ GRR operationalizes [Scaffolding](../principles/scaffolding.md) as a temporal se
 - [Use worked cases, part task practice, hints and gradually increasing task complexity to prepare novices for open cases](scaffold-open-cases-worked-examples-hints.md)
 - [Gradually reduce teacher guidance of AI use to hand regulation over to learners](gradual-fading-teacher-ai-guidance.md)
 - [Explicit and reflective inquiry with progressive scaffolding from structured toward open investigative activities](explicit-reflective-scaffolded-inquiry-historical-experiment.md)
+- [Teachers may incorporate scaffolding-based differentiated instruction in algebra through structured guidance, questioning, worked examples, collaborative learning, formative feedback, and differentiated tasks while gradually transferring responsibility](sbdi-implementation-strategy.md)
 
 ## Examples
 - **Fisher & Frey's framework at Health Sciences High (San Diego)** — a four-phase GRR model (focused instruction, guided instruction, collaborative learning, independent learning) used school-wide across content areas; documented in *Better Learning Through Structured Teaching* (ASCD, 2021, 3rd ed.).

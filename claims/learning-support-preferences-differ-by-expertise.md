@@ -53,3 +53,4 @@ Case study of user-study participants' behavioral patterns. Beginners (P4, P8-10
 - [SupplyNet fostered a reciprocal relationship between engagement and learning support operating through two pathways: engagement leading to learning and learning itself becoming engaging.](reciprocal-engagement-learning-dual-pathway.md) — related
 - [SupplyNet was rated significantly higher than the Beer Game baseline on learning support (p<0.01), including connecting decisions to performance.](supplynet-higher-learning-support-than-baseline.md) — related
 - [Most trainees self-rated as beginner or intermediate in overall EBM ability](trainees-self-rate-beginner-intermediate-ebm.md) — related
+- [Overall simulator preference was nearly split, and preference was not significantly associated with expertise level](lp-simulator-preference-split-not-expertise-linked.md) — related

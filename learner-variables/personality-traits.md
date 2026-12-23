@@ -256,6 +256,8 @@ Personality traits are relatively stable individual differences, most often meas
 - [High-grit students showed comparable physical literacy outcomes across app-integrated and non-app PBL conditions](../claims/high-grit-students-comparable-across-instructional-models.md) [-W] — an instructional effect differs with it
 - [Instructional model × grit interaction significantly predicts post-test physical literacy in vocational PE (F(1,60) = 6.214, p = 0.015, ηp2 = 0.094)](../claims/pbl-fitness-app-grit-interaction-physical-literacy.md) [+M] — an instructional effect differs with it
 - [Low-grit vocational students achieved significantly higher physical literacy in fitness-app-integrated PBL than in PBL without app support](../claims/low-grit-students-benefit-app-integrated-pbl.md) [+W] — an instructional effect differs with it
+- [Cooperation scores correlate positively with all five personality traits](../claims/cooperation-correlates-with-all-five-traits.md) [+W] — learners who differ on it differ in outcomes
+- [The five personality dimensions jointly predict self-reported academic dishonesty, academic integrity, and GPA after controlling for gender](../claims/big-five-predict-dishonesty-integrity-gpa.md) [+M] — learners who differ on it differ in outcomes
 
 ## Related Learner Variables
 

@@ -51,3 +51,4 @@ Retrospective pre/post self-assessment collected at the end of the seminar; "all
 - [Pre-post evaluations in reviewed SBLE studies report significant gains in EOL knowledge and attitudes, but not uniformly across studies](pre-post-sble-gains-mixed.md) — related
 - [All three instructional groups showed significant pre- to post-class quiz improvements with no statistically significant between-group difference in knowledge gains](equal-quiz-gains-across-srp-teaching-groups.md) — related
 - [Theoretical exam scores did not differ between conventional, digital-only, and hybrid instructional groups](theoretical-exam-scores-similar-three-instructional-models.md) — related
+- [Gender differences in self-assessed dermatological knowledge and skills were no longer significant after the seminar](post-seminar-gender-self-assessment-gap-disappears.md) — related

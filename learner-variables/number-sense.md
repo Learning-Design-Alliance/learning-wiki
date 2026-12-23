@@ -222,6 +222,11 @@ Number sense is a learner's grasp of how large numbers are and how they relate t
 - [Students with MLD also show poorer mapping precision between ANS representations and number words (higher cv) than all peer groups](../claims/mld-poorer-ans-number-word-mapping-cv.md) [+M] — learners who differ on it differ in outcomes
 - [The preschool ANS-to-mathematics association holds among children performing above chance on the ANS task](../claims/ans-math-link-above-chance-subgroup.md) [~W] — learners who differ on it differ in outcomes
 - [The w group effect persists when six longitudinal domain-general covariates are controlled, whereas the cv effect does not](../claims/w-persists-cv-diminishes-with-domain-general-covariates.md) [~M] — learners who differ on it differ in outcomes
+- [Number-line estimation training with trial-by-trial feedback reduces preschoolers' percentage of absolute error more than regular preschool instruction alone](../claims/number-line-training-reduces-pae-preschoolers.md) [+M] — measured as an outcome of the instruction studied
+- [Number-line training gains in estimation accuracy are specific to the experimental group, whose PAE fell about 32% while controls remained stable](../claims/pae-reduction-experimental-only.md) [+M] — measured as an outcome of the instruction studied
+- [Number-sense gains during a co-developed self-regulated learning programme were not found in every school: near zero in two schools and 1.2 to 2.0 points on a 12-point test in the other three](../claims/no-overall-knowledge-progression-srl-material.md) [~M] — measured as an outcome of the instruction studied
+- [Number-sense progress during a self-regulated learning programme differed significantly between schools, with School E progressing more than Schools A and B and School D more than School B](../claims/school-differences-knowledge-progression-srl.md) [~M] — measured as an outcome of the instruction studied
+- [Post-hoc analyses suggest, but do not establish, that early nonsymbolic skill predicted later symbolic skill more strongly in number-line-trained preschoolers than in controls (interaction p = 0.090)](../claims/stronger-ans-sns-pathway-in-trained-group.md) [~M] — learners who differ on it differ in outcomes
 
 ## Related Learner Variables
 

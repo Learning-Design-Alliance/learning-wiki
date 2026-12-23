@@ -49,6 +49,7 @@ Score-based prompting addresses the positivity limitation of RLHF-aligned models
 
 - [Include an explicit rubric in GenAI feedback prompts, even in Zero-shot conditions](include-explicit-rubric-in-genai-feedback-prompts.md)
 - [Implement AI-peer integrated feedback as a standardized two-phase revision cycle with rubric-aligned prompting and instructor monitoring](ai-peer-integrated-feedback-cycle-strategy.md)
+- [Design rubric-aligned LLM feedback for time-limited classroom revision: criterion headings, capped length, and actionable suggestions](rubric-aligned-llm-feedback-design-strategy.md)
 
 ## Examples
 -

@@ -48,3 +48,4 @@ Problems in the article itself, found on checking this page against it: Printed 
 ## Related Claims
 - [In-service personnel using an adaptive microlearning system reported significantly lower cognitive load than those using a conventional microlearning system](aml-lower-cognitive-load-than-cml.md) — related
 - [Learning-styles-based adaptive tutoring did not increase academic achievement relative to conventional computer-based tutoring in EFL](learning-styles-tutoring-no-achievement-gain-efl.md) — related
+- [A 12-week GenAI-oriented microlearning intervention is associated with greater gains in self-rated GenAI literacy, including the Knowledge and Skills dimensions, among pre-service L2 teachers](genai-microlearning-gains-genai-literacy.md) — a narrower finding that bears on this claim

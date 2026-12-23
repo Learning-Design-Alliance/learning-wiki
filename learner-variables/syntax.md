@@ -142,6 +142,7 @@ Syntactic knowledge starts to develop in early childhood and keeps growing throu
 - [Preschoolers receiving picture-book read-alouds with visual design and story grammar instruction scored significantly higher on the Story Grammar Composite than BAU peers](../claims/visual-narrative-intervention-sgc-gains.md) [+M] — measured as an outcome of the instruction studied
 - [Recurring error patterns in past simple habitual expressions were consistently fewer in the experimental group than the control group](../claims/error-patterns-fewer-in-experimental-group.md) [+M] — measured as an outcome of the instruction studied
 - [Within the board-game group, an exploratory mediation analysis was consistent with anxiety reduction relating to grammar gains through increased motivation, with modest evidence](../claims/mediation-anxiety-to-grammar-gains-via-motivation.md) [~M] — measured as an outcome of the instruction studied
+- [GenAI support showed no significant differences from search-engine support in lexical diversity, sentence complexity, or sentence length](../claims/genai-lexical-diversity-complexity-no-difference.md) [-M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Measures of syntactic complexity** (Beers & Nagy, 2007): Student writing samples are coded to identify how many words per clause and clauses per T-units (sentences) students use.

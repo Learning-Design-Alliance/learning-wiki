@@ -87,3 +87,4 @@ Course evaluation survey using a researcher-designed five-point Likert scale adm
 - [Teachers rated the RP training as predominantly relevant but used the RP methods only to a small extent](teachers-rate-rp-training-relevant-low-use.md) — related
 - [Nurses rated the web-based program's usability and quality positively, with overall course evaluation highest and computer use lowest among usability variables](nurses-positive-usability-quality-ratings.md) — related
 - [Both curriculum groups rated knowledge and skills gain highly, with nearly identical perceived practical skills gain and comparable course organization ratings](blended-ultrasound-high-acceptance.md) — related
+- [The novel integrated digital learning process yields higher academic performance than traditional learning, averaging about 18 points on a 100-point scale](integrated-digital-process-higher-academic-performance.md) — related

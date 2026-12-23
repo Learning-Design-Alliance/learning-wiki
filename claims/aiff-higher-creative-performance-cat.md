@@ -47,3 +47,4 @@ Problems in the article itself, found on checking this page against it: The ANCO
 ## Related Claims
 - [After controlling for pretest performance, students receiving AI-supported iterative feedback earned higher design quality scores than students in teacher-led critique](aiff-higher-design-quality-than-teacher-led-critique.md) — related
 - [AIFF students reported higher design self-efficacy at posttest than TLC students after controlling for pretest self-efficacy](aiff-higher-design-self-efficacy-posttest.md) — related
+- [At posttest, the experimental group received higher expert-rated instructional-content quality than the control group (7.8 vs. 6.9 on a 0-10 scale, Cohen's d = 0.74, unadjusted).](ai-ustaz-content-quality-rating.md) — related

@@ -51,3 +51,4 @@ The review attributes this position to Stolpe et al. (2026) and their Discipline
 - [Expert-led curriculum mapping of two programs shows discipline-specific AIL emphasis: technical programs stress TKS and AP, humanities-oriented programs stress EAR and SIU](curriculum-mapping-discipline-specific-ail-profiles.md) — a narrower finding that bears on this claim
 - [Human judgement is central to accurate and ethical human-AI knowledge building](human-judgement-central-ai-knowledge-building.md) — related
 - [Prompt engineering is an emerging essential skill — a new computational literacy — for AI-augmented programming environments](prompt-engineering-emerging-computational-literacy.md) — related
+- [Pedagogical supervision of GenAI requires multidimensional teacher competence, and technological knowledge alone does not guarantee appropriate integration](multidimensional-teacher-competence-genai-latam.md) — related

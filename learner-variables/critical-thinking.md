@@ -13,7 +13,7 @@ generated:
 # Critical Thinking
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 288 claims (214 show a difference, 42 mixed, 32 no difference) · 204 studies (116 causal, 28 review, 21 associational, 12 design, 10 quant-synthesis, 9 theoretical, 8 qualitative), `q1`–`q3` · 45 of 204 report an effect size · 286 claims rest on one study
+> **Evidence** · 289 claims (214 show a difference, 42 mixed, 33 no difference) · 204 studies (115 causal, 28 review, 21 associational, 12 design, 10 quant-synthesis, 10 theoretical, 8 qualitative), `q1`–`q3` · 45 of 204 report an effect size · 287 claims rest on one study
 
 ## Description
 Critical thinking is purposeful, reasoned evaluation: asking who is presenting information, in what context and on what evidence, considering several perspectives and kinds of evidence before drawing an inference, and using that to make decisions and solve problems. It combines a set of reasoning skills with a disposition to use them. It is often measured by questionnaires about attitudes toward critical thinking, as well as by reasoning tasks.
@@ -328,6 +328,10 @@ It draws on [metacognition](metacognition.md) (monitoring one's own reasoning), 
 - [Among three self-rated historical critical thinking dimensions, ratings for synthesizing historical arguments rose most in the FPBL group](../claims/fpbl-synthesis-largest-hct-gain.md) [+M] — measured as an outcome of the instruction studied
 - [Life skills and critical thinking were significantly positively correlated, and mathematical thinking correlated with critical thinking, while life skills and mathematical thinking were not significantly related](../claims/life-skills-ct-correlations-preschool.md) [+M] — learners who differ on it differ in outcomes
 - [Scientific thinking and critical thinking skills correlate positively with each other and with school grades in fifth-grade primary students](../claims/sct-crt-positive-correlation-school-grades.md) [+W] — learners who differ on it differ in outcomes
+- [Adding fixed-camera video to smart-glasses first-person-view video brought no significant further gain in students' self-rated self-efficacy, higher-order thinking or reflective thinking](../claims/hybrid-no-additional-benefit-over-fpv.md) [-W] — measured as an outcome of the instruction studied
+- [Dental students shown smart-glasses first-person-view video of a sinus lift reported larger gains in higher-order thinking than those shown fixed-camera video](../claims/fpv-video-greater-hots-gains-than-fixed-camera.md) [+W] — measured as an outcome of the instruction studied
+- [Pre-service teachers' self-reported critical thinking dispositions were higher after a 9-week critical thinking course than before it (dz = 0.67), with no comparison group](../claims/structured-ct-training-improves-dispositions.md) [+M] — measured as an outcome of the instruction studied
+- [Synergistic cognitive, peer and metacognitive scaffolds shift collaborative GBL behavior toward higher-order thinking more than cognitive scaffolding alone (Kuo and Hou, 2025)](../claims/kuo-hou-2025-lsa-synergistic-scaffolds-higher-order-behaviors.md) [+W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **California Critical Thinking Disposition Inventory** (Facione et al., 2001): learner questionnaire on attitudes and dispositions toward critical thinking.

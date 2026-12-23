@@ -84,3 +84,4 @@ Descriptive thematic analysis of focus group discussions conducted after the pos
 - [Interviewed students said the knowledge graph made guideline differences visible and the case simulations helped them reason like clinicians, and they wanted more complex cases](kg-cap-interview-themes.md) — related
 - [Interns' qualitative feedback converged on five themes about structure, responsibility, and identity](ritbe-qualitative-feedback-themes.md) — related
 - [Focus groups identified four qualitative themes: perspective enhancement, enabling self, dialogic reflection, and strengthening axiology](proper-four-qualitative-themes.md) — related
+- [Interviews with 11 HR professionals yielded four team-development themes, and one interviewee saw VR as a promising tool to restore emotional depth to team interactions](hr-experts-four-themes-vr-emotional-depth.md) — related

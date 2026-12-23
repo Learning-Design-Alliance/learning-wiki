@@ -70,3 +70,4 @@ Standardized SUS questionnaire administered to the 101 participants (Fig. 4 dist
 - [Nursing category was positively associated with higher IVR ratings, while hospital physicians gave the lowest ratings to VR](nurses-higher-physicians-lowest-ivr-ratings.md) — related
 - [System Usability Scale ratings did not differ meaningfully between the 360° video and 2D conditions (p = 0.25), and both exceeded the SUS = 68 benchmark](sus-usability-comparable-360-vs-2d.md) — related
 - [The VR system's usability fell below the commonly cited acceptability threshold of 68](vr-medication-system-usability-below-threshold.md) — related
+- [All three virtual field trip modalities achieved acceptable System Usability Scale grades, with the desktop walkthrough scoring highest (mean SUS 79.96)](acceptable-sus-all-three-modalities.md) — related

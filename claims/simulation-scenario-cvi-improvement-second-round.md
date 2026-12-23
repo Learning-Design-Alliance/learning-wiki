@@ -9,6 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: weak
 newest_evidence: 2025
+source_checked: 2026-12-23
 recheck_by: 2028
 sources:
   - id: antequera-moron-roberson-2025
@@ -25,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
+> **Currency** · newest study 2025 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` After expert-suggested adjustments, scenario items with low first-round CVI (clinical case 60.0%, complementary tests 70.0%) rose to 100.0% agreement in round two. [→ Antequera Moron Roberson 2025](#antequera-moron-roberson-2025)

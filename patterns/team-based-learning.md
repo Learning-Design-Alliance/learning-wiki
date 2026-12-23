@@ -15,7 +15,7 @@ grain_size: unit, course
 # Team Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 141 claims (92 for, 45 mixed, 4 against) · 75 studies (28 causal, 18 quant-synthesis, 10 review, 8 design, 7 associational, 3 theoretical, 1 qualitative), `q1`–`q4` · 22 of 75 report an effect size · 131 claims rest on one study
+> **Evidence** · 139 claims (93 for, 42 mixed, 4 against) · 75 studies (27 causal, 18 quant-synthesis, 10 review, 8 associational, 8 design, 3 theoretical, 1 qualitative), `q1`–`q4` · 22 of 75 report an effect size · 129 claims rest on one study
 
 ## Description and scope
 
@@ -163,6 +163,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Discordant tRAT votes are submitted more frequently in temporary than in permanent TBL teams, for both correct and incorrect majority decisions](../claims/discordant-trat-more-frequent-temporary-teams.md) [~W] — attached 2026-12-23 from Wagner-Menghin M. et al. (2026), which proposed "Use temporary teams strategically in preclinical TBL to prepare relational team competencies, since low familiarity does not harm motivation or cognitive gain".
 - [Learning climate is rated lower in temporary than in permanent TBL teams, while intrinsic motivation and iRAT/tRAT correctness are similar](../claims/temporary-teams-poorer-climate-similar-motivation.md) [~W] — attached 2026-12-23 from Wagner-Menghin M. et al. (2026), which proposed "Use temporary teams strategically in preclinical TBL to prepare relational team competencies, since low familiarity does not harm motivation or cognitive gain".
 - [Team composition does not affect knowledge gain from iRAT to tRAT; the assembly bonus effect appears in both permanent and temporary teams](../claims/assembly-bonus-effect-in-unfamiliar-teams.md) [~M] — attached 2026-12-23 from Wagner-Menghin M. et al. (2026), which proposed "Use temporary teams strategically in preclinical TBL to prepare relational team competencies, since low familiarity does not harm motivation or cognitive gain".
+- [Higher standardized iPAT scores are positively associated with Module Summative Test scores across modules in an integrated online TBL pathology course](../claims/ipat-positively-associated-with-mst.md) [+W] — attached 2026-12-23 from Anastassia Kolde et al. (2026), which proposed "Integrated Online TBL weekly cycle extending application activities over one to two weeks with individual post-application assessment".
 
 ## Illustrative design instance and observation record
 

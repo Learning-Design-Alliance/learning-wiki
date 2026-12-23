@@ -51,3 +51,4 @@ Logistic regression on NSF-funded survey data from 1,134 undergraduates at Minor
 - [Public recognition of STEM accomplishments without personal interest in STEM may not meaningfully nurture STEM identity](recognition-without-interest-insufficient-for-stem-identity.md) — related
 - [Individuals involved in technology exposure and exploration programs are more likely to pursue or enroll in technology-related education and training](exposure-programs-increase-tech-pursuit.md) — a broader claim this one bears on
 - [Youth STEM interest, self-efficacy, and career aspirations explain a large portion of students' pathways to STEM careers](stem-interest-explains-career-pathways.md) — related
+- [In the intervention group, above-median improvement was observed from pre-test to post-test and was associated with the number of awards received (OR = 1.475)](awards-number-predicts-improvement.md) — related

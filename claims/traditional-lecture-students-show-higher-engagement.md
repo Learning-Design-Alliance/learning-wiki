@@ -54,3 +54,4 @@ Independent-samples t-test on engagement reported in section 3.4: control-group 
 - [AI-assisted PBL-CBL combined teaching raises medical interns' theoretical examination scores in post-herpetic neuralgia compared with lecture-based teaching](ai-pbl-cbl-improves-theoretical-examination-scores.md) — reports the opposite
 - [Experimental-group students rated the IAVSE course significantly higher than the control group rated traditional instruction across seven Likert-scale pedagogical dimensions](iavse-higher-likert-feedback.md) — reports the opposite
 - [Vocational students in AI-supported classes gained more on a composite engagement index over 10 weeks than students in conventional classes](ai-teaching-raises-vocational-engagement.md) — reports the opposite
+- [AI-enhanced instruction raised learners' self-reported motivation with a large effect](ai-instruction-raises-motivation.md) — related

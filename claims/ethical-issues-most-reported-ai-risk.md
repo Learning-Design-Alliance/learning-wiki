@@ -105,3 +105,4 @@ Content analysis of risks/limitations across the 18 included studies, coded into
 - [A systematic review found 92% of GenAI tools used for supporting learning are transparent only to AI experts, not to educators, students, or other stakeholders](92-percent-genai-learning-tools-transparent-only-to-experts.md) — related
 - [AI-enabled personalized learning pathways in the metaverse raise ethical dilemmas, notably biometric data privacy and algorithmic biases](metaverse-ai-ethical-dilemmas-privacy-bias.md) — related
 - [Instructors reported mixed preparedness to assess AI-assisted work and prominent fairness, transparency, and bias concerns](instructor-preparedness-fairness-concerns-ai-assessment.md) — related
+- [Students valued immediate feedback and debugging support from the AIT system but raised concerns about dependency risk, accuracy, ethical boundaries, and the need for teacher support](ait-open-ended-feedback-valued-and-concerns.md) — related

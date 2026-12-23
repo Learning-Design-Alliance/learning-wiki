@@ -65,3 +65,4 @@ Descriptive comparison of final-test means from the results section, with 31 res
 - [Chatbot-assisted groups showed larger descriptive score gains and more consistent posttest performance than conventional-instruction groups](chatbot-group-descriptive-gains-consistency.md) — related
 - [The chatbot group showed the largest descriptive mean gain (ΔM = 25.70) versus the traditional group (5.88) and control (4.38)](chatbot-group-largest-descriptive-gain.md) — related
 - [Fifth-grade science students in KANA-chatbot blended learning had higher posttest scores than a control class (76.94 vs 54.05), but had also started higher (45 vs 31.62)](kana-chatbot-blended-learning-significant-outcome-effect.md) — related
+- [ChatGPT had the highest average effectiveness score (4.71 points) among the integrated AI tools, though the article does not say how the scores were obtained](chatgpt-highest-tool-effectiveness-rating.md) — related

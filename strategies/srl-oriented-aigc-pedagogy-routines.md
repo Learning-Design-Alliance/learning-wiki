@@ -70,6 +70,7 @@ The article recommends that instructors scaffold self-regulated learning by desi
 - [Embed teacher-guided, verification-focused AI routines into blended PBL nursing courses](teacher-guided-verification-ai-pbl-nursing.md)
 - [Use learner motivation and performance evidence as ongoing feedback to adapt AI literacy instructional support](motivation-performance-feedback-adaptation-strategy.md)
 - [Scaffold effort regulation early, before content demands peak](early-effort-regulation-scaffolding.md)
+- [Supplement AI-supported group tasks with explicit metacognitive scaffolds if improved judgement accuracy is a goal](metacognitive-scaffolds-alongside-ai-group-tasks.md)
 
 ## Examples
 -

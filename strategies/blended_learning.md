@@ -121,6 +121,8 @@ Blended designs outperform either mode alone when the two components are deliber
 - [Use e-learning preparation within a blended-learning flipped classroom, retaining hands-on training under direct instructor supervision](elearning-flipped-classroom-blended-strategy.md)
 - [Run a flipped teacher-education course with pre-class digital materials plus in-class active learning activities using LMS and interactive tools](flipped-iep-course-implementation-strategy.md)
 - [Design virtual CPD with modular LMS structure, expert-led case-based webinars, and peer discussion forums](three-design-elements-virtual-cpd.md)
+- [Blend digitally mediated learning for conceptual content with face-to-face instruction for practical skill development](blend-digital-conceptual-face-to-face-practical.md)
+- [Adapt the experiential networking cycle to flipped and blended designs by moving theoretical explanation to pre-class materials and combining virtual and physical practice](flipped-blended-experiential-networking-strategy.md)
 
 ## Related Elements
 - [Lectures](../elements/lectures.md) — typically relocated to the online strand as recorded video

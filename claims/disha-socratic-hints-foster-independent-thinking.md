@@ -52,3 +52,4 @@ Thematic analysis of 25 semi-structured interviews (424.16 minutes of recordings
 - [Supervising tutors praised LearnLM's Socratic dialogue, and three of five interviewed tutors reported professional growth from supervising it](tutors-praise-learnlm-socratic-dialogue.md) — related
 - [High school students who used AI chatbots reported greater learning independence afterwards, though no scores or group comparison are given](ai-chatbot-use-fostered-learning-independence.md) — related
 - [Interviewed English students said voice chatbots let them practise speaking more, at their own pace and without fear of being judged](vbc-student-perceptions-interviews-explored.md) — related
+- [Three interviewed students credited 3D visualization, interactivity and structured guidance in STEM-AR/VR learning with helping them think critically](tap-themes-visualization-interactivity-gains.md) — related

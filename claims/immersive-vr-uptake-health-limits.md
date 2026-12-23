@@ -52,3 +52,4 @@ Uptake measured as proportion of participants completing the training session of
 - [Immersive VR and AR hand hygiene training show good usability while non-immersive VR shows borderline poor usability in care home staff](vr-ar-hand-hygiene-usability-care-homes.md) — related
 - [A systematic review and meta-analysis of fifty-two empirical studies (2014–2024) concluded VR offers teacher education immersive, interactive, repeatable environments, while noting the evidence base remains fragmented](vr-teacher-ed-meta-analysis-52-studies.md) — related
 - [Immersive VR was unfamiliar to most participating biology teachers and grade 10 students in the surveyed Hanoi schools](low-prior-vr-exposure-hanoi-secondary.md) — related
+- [MR group participants reported usability challenges during CPR compressions, including headset slippage, calibration difficulties, and limited visibility](mr-cpr-usability-challenges-during-compressions.md) — related

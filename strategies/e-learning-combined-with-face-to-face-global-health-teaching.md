@@ -55,6 +55,7 @@ The article recommends using e-learning modules as a supplement and primer rathe
 - [Consider VR as an adjunct to dissection and evaluate cost-effectiveness and adverse reactions when adopting VR for anatomy teaching](vr-anatomy-adjunct-adoption-strategy.md)
 - [Introduce new learning technologies to practicing physicians through blended learning combining lectures with matching e-learning sessions](blended-learning-introduction-for-practicing-gps.md)
 - [Integrate disaster medicine into the fifth-year medical curriculum with a blended e-learning plus F2F practical-sessions design](blended-disaster-medicine-fifth-year-integration-strategy.md)
+- [Blend digitally mediated learning for conceptual content with face-to-face instruction for practical skill development](blend-digital-conceptual-face-to-face-practical.md)
 
 ## Examples
 -

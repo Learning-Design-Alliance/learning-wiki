@@ -54,3 +54,4 @@ Spearman's rho correlational test administered in the same study to measure the 
 - [POGIL instruction produces significantly higher posttest problem solving skills than traditional lecture among preservice elementary teachers](pogil-raises-posttest-problem-solving-preservice-elementary-teachers.md) — related
 - [Supplementary questionnaire responses from the experimental group indicate perceived gains in learning experience, problem-solving, cooperation, communication, and commitment](boppps-rain-classroom-supplementary-questionnaire-perceptions.md) — related
 - [Critical thinking skills correlate strongly and positively with personal and professional competency perceptions among earthquake-exposed teacher candidates](ct-competency-strong-correlation-earthquake-candidates.md) — related
+- [Students' critical thinking scores correlated strongly and positively with their ODE achievement (r = 0.746)](ct-ode-achievement-correlation.md) — related

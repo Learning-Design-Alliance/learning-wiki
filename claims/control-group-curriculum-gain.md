@@ -54,3 +54,4 @@ Paired-samples t test within the control group (n=36): t = -16.621, p = .000, si
 - [Control-group gains were under 1 point per dimension and non-significant only in debugging](control-group-debugging-gain-nonsignificant.md) — reports the opposite
 - [The control group's academic achievement also rose significantly from pre-test to post-test under guidebook-based teaching](control-group-significant-pre-post-gain.md) — related
 - [The experimental group's total score increased 510 points (32.58%) under CIRC versus 225 points (16.69%) for the control group](circ-larger-score-gain-than-classical-method.md) — related
+- [Both experimental and control groups improved from entry to exit, and the group × time interaction (OR = 1.33) has intervals including 1 under all design-effect adjustments](both-arms-improved-interaction-not-significant.md) — related

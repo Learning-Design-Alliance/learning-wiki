@@ -81,3 +81,4 @@ MSLQ task value subscale with printed effect size ω2 = 0.137, significant betwe
 - [Low- and high-proficiency EFL learners differ significantly in self-efficacy, intrinsic goal orientation, and test anxiety](proficiency-groups-differ-motivational-factors.md) — related
 - [Positive feedback produces higher self-efficacy for learning and performance than negative feedback.](positive-feedback-higher-self-efficacy.md) — related
 - [The adaptive gamified group reported higher post-study intrinsic motivation and self-efficacy than the control group](adaptive-gamification-intrinsic-motivation-self-efficacy-gains.md) — related
+- [Experimental groups reported higher intrinsic goal orientation, task value, self-efficacy, cognitive strategy use, and self-regulation than the control group, with causality unwarranted](mslq-higher-in-experimental-groups-correlational.md) — related

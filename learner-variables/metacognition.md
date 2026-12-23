@@ -13,7 +13,7 @@ generated:
 # Metacognition
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 235 claims (156 show a difference, 45 mixed, 34 no difference) · 174 studies (92 causal, 26 associational, 20 review, 12 qualitative, 12 theoretical, 7 quant-synthesis, 5 design), `q1`–`q4` · 45 of 174 report an effect size · 232 claims rest on one study
+> **Evidence** · 236 claims (157 show a difference, 44 mixed, 35 no difference) · 174 studies (92 causal, 27 associational, 19 review, 12 qualitative, 12 theoretical, 7 quant-synthesis, 5 design), `q1`–`q4` · 45 of 174 report an effect size · 231 claims rest on one study
 
 ## Description
 Metacognition is knowing about and managing one's own cognition. It has two sides: knowledge (what a learner knows about how they learn, what they do and do not understand, and which strategies suit a task) and regulation (planning an approach, monitoring progress and comprehension, and adjusting when it is not working). It is usually measured by self-report inventories of strategy awareness, by parent and teacher rating scales, and by comparing a learner's confidence judgements with their actual performance (calibration).
@@ -278,6 +278,11 @@ It overlaps heavily with [self-regulation](self-regulation.md), of which monitor
 - [GIEB students rated their own metacognitive self-regulation significantly higher after instruction than the traditional-lecture group, adjusting for pretest](../claims/gieb-greater-msr-gains.md) [+M] — measured as an outcome of the instruction studied
 - [Pretest problem-solving scores, not metacognitive awareness, significantly predict posttest problem-solving ability (β = 0.45)](../claims/pretest-strongest-predictor-metacognition-not-predictive.md) [-M] — learners who differ on it differ in outcomes
 - [Self-reported metacognitive awareness declined in both the worked-example and control groups, with no significant difference in change between them](../claims/metacognitive-awareness-no-significant-gain.md) [-M] — measured as an outcome of the instruction studied
+- [AI-supported and non-AI-supported conditions did not differ significantly in calibration bias or absolute calibration error, despite the performance difference](../claims/no-condition-difference-cognitive-calibration.md) [-M] — measured as an outcome of the instruction studied
+- [AI-supported and non-AI-supported conditions did not differ significantly in predicted performance, confidence in performance, or confidence in understanding](../claims/no-condition-difference-predictions-confidence.md) [-S] — measured as an outcome of the instruction studied
+- [Among Nigerian SSS II students, self-reported chemistry metacognitive regulation correlates strongly with chemistry achievement (r = 0.75), though authors regard this as possibly an inflated upper-bound estimate](../claims/cmq-correlates-chemistry-achievement-nigeria.md) [+M] — learners who differ on it differ in outcomes
+- [Male and female students do not differ significantly in chemistry achievement or metacognitive regulation, and gender does not moderate the regulation–achievement link](../claims/gender-null-metacognition-achievement.md) [-M] — learners who differ on it differ in outcomes
+- [Students report moderate chemistry-specific metacognitive regulation: 74.3% fall in the moderate band (composite M = 2.80), and the moderate band scored 20 CAT points below the high band](../claims/moderate-reported-regulation-level.md) [+M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Behavior Rating Inventory of Executive Function (BRIEF)** (Gioia et al., 2000): parent and teacher questionnaires whose metacognition index covers ages 5 to 18.

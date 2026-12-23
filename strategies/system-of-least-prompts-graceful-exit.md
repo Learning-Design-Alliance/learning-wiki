@@ -43,7 +43,8 @@ When a student struggles, the AI proctor employs the System of Least Prompts, "o
 - [AI Tutoring](../patterns/ai-tutoring.md): carries out Configure the tutor
 
 ## Related Strategies
-- 
+
+- [Prompt-engineering strategy configuring AI as a strict, skeptical Socratic tutor with a four-step interaction algorithm](socratic-tutor-prompt-engineering-strategy.md)
 
 ## Examples
 -

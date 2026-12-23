@@ -14,7 +14,7 @@ grain_size: lesson
 # Generate-Compare-Revise Cycles
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 28 claims (10 for, 14 mixed, 4 against) · 25 studies (12 causal, 8 design, 2 qualitative, 2 theoretical, 1 review), `q1`–`q4` · 4 of 25 report an effect size · 27 claims rest on one study
+> **Evidence** · 29 claims (11 for, 14 mixed, 4 against) · 25 studies (12 causal, 8 design, 2 qualitative, 2 theoretical, 1 review), `q1`–`q4` · 6 of 25 report an effect size · 28 claims rest on one study
 
 ## Description and scope
 
@@ -144,6 +144,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [RADEC learning model (Read, Answer, Discuss, Explain, Create)](../designs/radec-learning-model.md)
 - [Structured three-stage remote MDT teaching model (preparation–discussion–reflection)](../designs/remote-mdt-three-stage-teaching-model.md)
 - [The t' framework: comparing measurements against their combined uncertainty to guide iterative lab improvement](../designs/t-prime-comparison-framework.md)
+- [Six formative moments model for AI-integrated ethnographic pedagogy](../designs/six-formative-moments-ai-ethnographic-pedagogy.md)
 
 ## Key Sources
 - Ates, H. (2026). Human-centered GenAI feedback design in higher education: a multisite experiment on direct, reflective, and hybrid approaches to scientific argumentation. International Journal of Educational Technology in Higher Education. https://doi.org/10.1186/s41239-026-00614-9

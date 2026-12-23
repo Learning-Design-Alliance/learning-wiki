@@ -45,3 +45,5 @@ Problems in the article itself, found on checking this page against it: The prin
 ## Related Claims
 - [Teacher-rated visual, phonetic and total spelling scores rose significantly from pre-test to post-test in the group given the remedial spelling program](remedial-spelling-program-significant-gains-experimental-group.md) — related
 - [The experimental group's teacher-rated spelling scores showed no statistically significant change from post-test to the two-month follow-up](spelling-gains-maintained-followup.md) — related
+- [A 20-session structured remedial program produces larger English spelling gains than regular classroom instruction in Saudi primary students with learning disabilities (d = 1.92)](remedial-spelling-program-beats-regular-instruction-ld.md) — possibly the same claim (merge candidate)
+- [Spelling scores after the remedial program were still at post-test level two months later in the experimental group, with no control-group follow-up](spelling-gains-maintained-two-month-follow-up.md) — related

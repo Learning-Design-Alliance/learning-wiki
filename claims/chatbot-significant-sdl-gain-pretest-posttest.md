@@ -47,3 +47,4 @@ Paired-sample t-test on SRSSDL scores of the 25-student experimental group after
 
 ## Related Claims
 - [The experimental group scored significantly higher than the control group on the posttest of self-directed learning](chatbot-posttest-between-group-difference.md) — related
+- [Self-directed learning rose from pretest to posttest in the section taught with the SDL design (d = 0.41) but not significantly in the lecture section (d = 0.08)](sdl-gain-experimental-not-control.md) — related

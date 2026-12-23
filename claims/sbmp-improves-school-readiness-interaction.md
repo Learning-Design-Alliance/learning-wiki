@@ -66,3 +66,5 @@ Post hoc Bonferroni-corrected pairwise comparisons following the mixed-design AN
 ## Related Claims
 - [A trained classroom teacher delivering the mindfulness program achieved outcomes comparable to researcher-led implementation, with no significant difference between the two conditions](teacher-led-comparable-to-researcher-led.md) — related
 - [A 12-week mindfulness-based Kindness Curriculum produced greater gains in teacher-rated social competence than a wait-list control in preschool children](kc-greater-gains-teacher-rated-social-competence.md) — related
+- [Kindergarten children in an eight-week blended mindfulness program had higher mindfulness post-test scores than children following the regular curriculum, after adjusting for pre-test scores](blended-learning-mindfulness-kindergarten-posttest-advantage.md) — related
+- [The experimental group's mindfulness scores increased significantly from pre-test to post-test over the eight-week program](blended-program-within-group-mindfulness-gain.md) — related

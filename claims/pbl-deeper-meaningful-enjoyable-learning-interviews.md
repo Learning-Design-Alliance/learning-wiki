@@ -25,8 +25,8 @@ sources:
 # In interviews, students said PBL gave them deeper and more meaningful learning, more specialty knowledge, and more enjoyable and active learning
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q1` · n=10
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 1 study · causal `r?` · `q2`
+> **Currency** · newest study 2023 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` In interviews, students from the PBL class described their learning as deeper and more meaningful. [→ Kaeedi 2023](#kaeedi-2023)

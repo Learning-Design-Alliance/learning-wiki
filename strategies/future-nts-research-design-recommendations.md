@@ -57,6 +57,7 @@ The review recommends that future research "adopt cluster-randomised or stepped-
 - [Prioritise rigorous intervention research with standardised behavioural outcome measures to build causal evidence for communication skills training](prioritise-rigorous-intervention-research-standardised-behavioural-measures-strategy.md)
 - [Evaluate teaching skills programs with valid, reliable, objective outcome measures and report results using the Kirkpatrick model](validated-outcome-measures-kirkpatrick-reporting.md)
 - [Future cultural safety training initiatives should include patient-related outcomes and use designs less prone to contamination, such as cluster RCTs](patient-related-outcomes-cluster-rcts-future-cultural-safety.md)
+- [Design the next evaluation as a cluster-randomised 2×2 factorial trial with linked individual records and a blinded transfer-task outcome](cluster-randomised-factorial-trial-design-strategy.md)
 
 ## Examples
 -

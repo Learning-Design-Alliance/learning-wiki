@@ -46,6 +46,7 @@ The review identifies five interrelated gaps across methodological, contextual, 
 - [Future research should pursue the directions the authors outline for L2 anxiety research](l2-anxiety-future-research-directions.md)
 - [SLA researchers should make future research more contextualised, theoretically broader, methodologically wider, and involve teachers](nunan-five-research-design-points.md)
 - [Future CT-in-ELT research should prioritise inclusive, data-driven, longitudinal approaches integrating pedagogical experimentation and sociocultural perspectives](ct-elt-future-research-recommendations.md)
+- [Future studies of AI affordances and autonomy should use more discriminating measures and longitudinal or experimental designs](more-discriminating-measures-longitudinal-designs-future.md)
 
 ## Examples
 -

@@ -60,3 +60,4 @@ Paired-samples t-test on the SAELKIS PEOU subscale in the same pilot pre-post ev
 - [Instructional approach, AI technology type, assessment instrument, educational level, and publication year do not significantly moderate AI literacy intervention effects](five-moderators-non-significant-ai-literacy.md) — related
 - [Students' Domain interest increased largely across a short introductory teaching course (Cohen's d = 2.07).](domain-interest-large-increase-short-course.md) — related
 - [Provision of teacher training on digital tool use significantly moderates the effect of digital tools on learning](teacher-training-moderates-digital-tool-effect.md) — related
+- [Teachers' self-rated Perceived Usefulness scores rose significantly from pre-test to post-test after a 10 h TPACK-aligned AI literacy training, in one uncontrolled pre-post study (dz = 0.52)](tpack-ai-training-increases-perceived-usefulness.md) — related

@@ -47,3 +47,4 @@ End-of-workshop survey asking participants to describe their experience "using o
 ## Related Claims
 - [Teachers at the NiCE workshop produced 13 publicly available network science resources: 10 lesson plans and 3 education projects](nice-workshop-produced-13-resources.md) — related
 - [K-12 teachers who attended the NiCE workshop reported large increases in both their knowledge of network concepts and their likelihood of using them in the classroom](nice-workshop-teacher-knowledge-use-increase.md) — related
+- [More practice time was the most common improvement requested after a 20-minute GenAI safety-planning simulation (6 of 20 professionals)](open-ended-feedback-simulator-useful-innovative-time-limited.md) — related

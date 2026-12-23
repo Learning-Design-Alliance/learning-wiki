@@ -47,3 +47,4 @@ Descriptive pilot observation from instructor notes, scenario responses and post
 ## Related Claims
 - [Case-based learning benefits were reported particularly when GenAI was embedded in faculty-guided teaching, while complex cases and team workflows showed null or unfavorable effects](genai-cbl-faculty-guided-conditional-benefits.md) — related
 - [Interviews indicated flipped learning supported studio readiness while the GenAI module served as a supplementary tool for early-stage visual ideation](interviews-flipped-readiness-genai-supplementary.md) — related
+- [Participants perceived the platform's AI-related features — intelligent distractors and AI-generated probability feedback — as structured supports for comparison and reflective reasoning rather than standalone answers](ai-features-perceived-structured-comparison-supports.md) — possibly the same claim (merge candidate)

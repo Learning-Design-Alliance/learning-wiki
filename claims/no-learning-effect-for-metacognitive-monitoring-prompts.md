@@ -39,7 +39,7 @@ Lallé, S., Mudrick, N., Conati, C., Taub, M., Azevedo, R. (2017). On the Influe
 
 `q2 · i?` · `associational · r1`
 
-Regressions over the three behavioral measures for the 16 students with valid gaze data found no effects for these metacognitive monitoring prompts; Appendix B reports effect sizes such as ηp2 = .00 to .03. The authors caution the dataset is not large.
+Regressions over the three behavioral measures for the 16 students with valid gaze data found no significant effects for these metacognitive monitoring prompts; Appendix B reports effect sizes such as ηp2 = .00 to .03. The authors caution that the dataset is not large and that no final conclusion about these prompts can be drawn from it.
 
 > "We found no effects and small effect sizes  (see Appendix B)  for the other inferred compliance pro mpts, namely stay on page  and move to next page , two prompts related to metacognitive monitor ing processes."
 

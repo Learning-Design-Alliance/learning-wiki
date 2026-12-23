@@ -74,3 +74,4 @@ SHAP summary-plot analysis of psychosocial predictors in the same model; the art
 - [Biology and Introduction to Health Sciences midterm scores are the strongest predictors of at-risk classification, with SHAP analyses showing the largest case-level impact](biology-intro-midterms-strongest-predictors.md) — related
 - [Demographic variables such as sex, institution and country had near-zero influence on predicted ChatGPT assignment use](demographics-near-zero-influence-chatgpt-use.md) — related
 - [Mathematics skills are the dominant positive predictor of first-round success, while conventional vocational interests negatively predict success](shap-predictors-olympiad-success.md) — related
+- [Mathematics self-efficacy, effort and persistence, and reasoning self-efficacy are the leading conditional predictors of mathematics anxiety, outweighing structural and demographic variables](self-efficacy-dominant-predictor-math-anxiety-mena.md) — related

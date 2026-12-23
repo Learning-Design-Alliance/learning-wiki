@@ -51,3 +51,4 @@ Self-report questionnaire applied at different times (case after teaching, contr
 - [The large majority of students (93.5%) expressed confidence in their ability to perform BLS maneuvers after the online course](online-bls-self-efficacy-confidence-rate.md) — related
 - [Two out of three participants felt confident applying the behavioral methods taught, compared to fewer than one in five who did not feel confident](vp-mooc-confidence-applying-interventions.md) — related
 - [SAT participants showed significant increases in teaching confidence and self-perceived teaching skills over the 7-month program](sat-significant-confidence-teaching-skill-gains.md) — related
+- [After training, participants in one group with no comparison group had higher perceived teaching competence and more diverse, concrete methods for teaching and assessing CT than before.](ct-training-raises-perceived-teaching-competence.md) — related

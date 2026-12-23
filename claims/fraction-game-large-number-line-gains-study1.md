@@ -54,3 +54,4 @@ Study 1, a simple pretest/posttest design with 26 fourth and fifth graders, meas
 - [Children with less initial fraction knowledge showed greater pretest-to-posttest gains, reversing the typical Matthew effect](lower-initial-knowledge-greater-gains.md) — related
 - [The intervention produced a smaller, condition × time interaction on fraction magnitude comparison, with the experimental group's gain only marginal](magnitude-comparison-interaction-study2.md) — related
 - [Recall of exact fractions and filler information did not change, providing discriminant validity for the magnitude-knowledge interpretation](recall-discriminant-validity-exact-filler.md) — related
+- [Number-line training gains in estimation accuracy are specific to the experimental group, whose PAE fell about 32% while controls remained stable](pae-reduction-experimental-only.md) — related
