@@ -99,3 +99,4 @@ Metaregression (ROBUMETA) of the partialled longitudinal SES-reading relation wi
 - [Some measures of oral language explain less than 10% of variance in later reading whereas other measures explain about 50%](oral-language-measures-vary-in-reading-variance-explained.md) — related
 - [Intervention type accounts for only a small proportion of the variance in read-aloud outcomes](read-alouds-intervention-type-small-variance.md) — related
 - [Oral language skill at kindergarten entry explained most of the effect of SES on elementary school performance](oral-language-mediation-ses-achievement.md) — related
+- [Prior single-country studies report small positive SES–achievement motivation correlations, mostly r = .04 to r = .27](prior-studies-small-ses-motivation-correlations.md) — related

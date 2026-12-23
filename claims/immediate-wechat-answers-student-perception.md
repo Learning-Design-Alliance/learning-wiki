@@ -49,3 +49,4 @@ Descriptive results from the experimental group's WeChat platform use over one s
 - [Only 62.5% of students felt free to pose questions in the WeChat-PBL group, the lowest-agreement item in the overall evaluation](wechat-pbl-low-question-posing.md) — related
 - [Timely feedback on homework increases learning, and computer platforms providing immediate feedback help teachers adapt](timely-feedback-improves-homework-learning.md) — a broader claim this one bears on
 - [Students preferred short SMS exercises answerable immediately without reference materials](sms-short-immediate-exercises-preferred.md) — related
+- [Educational chatbots provide targeted, immediate assistance and constant access to online STEM content at any time](chatbots-targeted-immediate-assessment-stem.md) — related

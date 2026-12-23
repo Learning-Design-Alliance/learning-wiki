@@ -47,3 +47,4 @@ Background claim asserted in the article's introduction, citing prior literature
 ## Related Claims
 - [Student engagement in online courses is associated with satisfaction, motivation, reduced isolation, and improved performance](engagement-benefits-satisfaction-motivation-isolation-performance.md) — related
 - [Students in emergency remote physics courses rarely felt connected or engaged with classmates, and over half reported far fewer social connections than in face-to-face classes](remote-physics-reduced-social-connection.md) — related
+- [Online course dropout rates are 30% to 50% higher than in traditional formats](online-dropout-30-to-50-percent-higher.md) — related

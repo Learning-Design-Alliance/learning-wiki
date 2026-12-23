@@ -66,3 +66,4 @@ Bayes factor equivalence analysis at retention. The article reports "BF10 = 0.27
 ## Related Claims
 - [Watching either a novice or an expert video model improves robotic ring-carrying performance over a no-observation control immediately after observation](novice-expert-observation-beat-control-post-intervention.md) — related
 - [Observation condition had no effect on either transfer task (knot tying and ball drop), with Bayes evidence of equivalence across groups](no-transfer-task-group-effects.md) — related
+- [An external focus impaired acquisition of a novel floor routine in novices, with no clear between-group differences at one-week retention or transfer](external-focus-poorer-acquisition-floor-routine.md) — related

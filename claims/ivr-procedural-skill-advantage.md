@@ -57,3 +57,4 @@ The review reports Sankaranarayanan et al. (2018), an I-VR training study for em
 - [Evidence on the added value of higher immersion and on VR superiority over conventional training is inconsistent](inconsistent-evidence-immersion-and-vr-superiority.md) — reports the opposite
 - [IVR's primary benefits in higher education include enhanced skill acquisition, experiences, and learning outcomes](ivr-enhanced-skill-acquisition-experiences-outcomes.md) — a broader claim this one bears on
 - [Motor skill acquisition on the SVIPT occurs at a similar rate in HMD-VR and conventional screen environments](svipt-acquisition-similar-rate-hmd-vr-screen.md) — related
+- [Randomised controlled trials found IVR outcomes comparable to or superior to traditional teaching in undergraduate health sciences education](ivr-rct-outcomes-comparable-or-superior-traditional-teaching.md) — related

@@ -66,3 +66,4 @@ Post-practice experience questionnaire in the non-inferiority RCT: few students 
 ## Related Claims
 - [Traditional-practice students reported completing the full ABCDE examination more often during the 20-min self-practice session](tp-more-full-abcde-repetitions.md) — related
 - [Students practicing in VR completed more full ABCDE examinations during the practice session than students practicing with traditional equipment](vr-more-full-abcde-repetitions.md) — related
+- [Immersive VR produced cognitive knowledge outcomes non-inferior to conventional physical training for ABCDE assessment, with differences of 2.3 to 7.8 percentage points within a pre-specified 13% margin](vr-abcde-knowledge-non-inferiority-berg.md) — related

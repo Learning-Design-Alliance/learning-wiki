@@ -44,6 +44,7 @@ The authors tentatively recommend creating a task force comprised of members fro
 - [Convene cross-functional generative AI task forces to guide ethical adoption decisions and procurement](cross-functional-generative-ai-task-force.md)
 - [Co-create contextualized AI literacy policies via multi-stakeholder task forces with phased roadmaps](co-create-ai-literacy-policies-task-forces.md)
 - [Multi-source intensive case study followed by a stakeholder conference](intensive-case-study-conference-procedure.md)
+- [Adopt XR in bounded stages and publish results, including inconvenient findings](bounded-xr-implementation-publish-inconvenient-findings.md)
 
 ## Examples
 -

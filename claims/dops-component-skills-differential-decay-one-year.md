@@ -76,3 +76,4 @@ From the same per-skill DOPS analysis (Table 1): scene safety showed a non-signi
 - [Scores on the 12-item BLS checklist improved significantly on ten of twelve items over the three post-training tests](bls-checklist-items-improved-ten-of-twelve.md) — related
 - [Fourth-year nursing students' CPR performance was moderate to weak before the intervention](nursing-students-cpr-performance-moderate-weak-baseline.md) — related
 - [Recommended-rate performance declined significantly by three months, while depth, recoil and adequate-depth changes were not statistically significant](rate-declined-three-months-other-parameters-stable.md) — related
+- [VR psychomotor advantages in emergency nursing training are task-specific: large gains for CPR hand positioning but no significant between-group differences for decontamination skills](vr-psychomotor-task-specific-emergency-nursing.md) — related

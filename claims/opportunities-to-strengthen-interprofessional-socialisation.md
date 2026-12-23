@@ -52,3 +52,4 @@ Interpretive description analysis of the same 17 interviews. Educators suggested
 - [Structural and institutional constraints — time limitations, large class sizes, and dense curricular content — restrict implementation of active learning in nursing education](structural-institutional-constraints-active-learning-nursing.md) — related
 - [Departmental and individual faculty support facilitates Sim-IPE, but the absence of formal administrative policies hinders it](sim-ipe-support-and-policy-gap.md) — related
 - [Professional hierarchization, work overload, and absent pedagogical methodologies hinder the consolidation of interprofessional work](barriers-hinder-interprofessional-work.md) — related
+- [Structural barriers persist despite recognition of interprofessional collaboration's value in special education: only 42% of programs have formal collaborative frameworks](formal-collaboration-frameworks-adoption-gap.md) — related

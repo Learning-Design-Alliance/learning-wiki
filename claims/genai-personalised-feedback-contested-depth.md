@@ -64,3 +64,5 @@ The review reports a consensus that GenAI tailors responses to students' work an
 - [Explainable AI contributes to improved learning outcomes by helping educators identify student strengths and weaknesses and tailor interventions](explainable-ai-supports-tailored-learning-interventions.md) — related
 - [ChatGPT-adjusted telescope time proposals received lower grades than the original proposals, and ChatGPT as an evaluator summarises well but identifies weaknesses poorly and prefers proposals written by itself](chatgpt-adjusted-proposals-lower-grades.md) — related
 - [The article asserts ChatGPT enables personalized medical education by generating materials adapted to each student's needs and feedback](chatgpt-personalized-learning-materials-assertion.md) — related
+- [AI-supported adaptive learning and generative AI can personalize content, explanations, practice, and feedback to individual learning requirements](ai-personalized-learning-pathways-inclusion.md) — related
+- [Educational chatbots offer continuous interaction with instructional support and feedback tailored to individual needs](chatbots-continuous-interaction-tailored-feedback.md) — related

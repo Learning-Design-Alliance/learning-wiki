@@ -46,3 +46,4 @@ Pre/post-survey of 29 participating students in a nine-week studio physics actio
 
 ## Related Claims
 - [Conferences increased the TA's name recognition of students from approximately 50% to 77%](conferences-increase-ta-name-recognition.md) — related
+- [A longitudinal coaching program significantly increased medical students reporting that at least one faculty member knew them personally and professionally](longitudinal-coaching-increases-faculty-knowing.md) — related

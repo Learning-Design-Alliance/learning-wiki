@@ -66,6 +66,9 @@ The paper's policy recommendations center on inclusive digital strategies: "A ke
 - [Three-priority policy agenda for equitable AI adoption in LMICs: foundational infrastructure investment, sustained teacher training, and clear governance frameworks](three-priority-lmic-ai-policy-agenda.md)
 - [Policy and practice strategies for ethical, equitable integration of AI chatbots in schools](ai-chatbot-school-integration-policy-strategies.md)
 - [Prioritize hybrid metaverse models that balance innovation with equity, supported by inclusive policies, faculty training, and robust ethical frameworks](hybrid-metaverse-models-equity-strategy.md)
+- [Coordinated institutional implementation: involve students with disabilities in selecting, testing, and evaluating AI against accessibility and inclusion objectives](coordinated-ai-implementation-student-involvement-strategy.md)
+- [Educators follow the review's practical recommendations and pursue research on long-term impact and ethical safeguards](educator-recommendations-and-ethics-research-agenda-chatbot-efl.md)
+- [Integrate generative AI chatbots into ESL/EFL as complementary mediators under teacher-led, instructionally planned, ethically governed practice](teacher-mediated-human-centered-chatbot-integration-strategy.md)
 
 ## Examples
 -

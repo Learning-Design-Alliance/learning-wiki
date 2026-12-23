@@ -50,3 +50,4 @@ Authors' interpretation of the interaction plots in Figure 2 (mean ratings by co
 - [AI TA condition shows no statistically significant differences in perceived task-comprehension support, correctness, or interaction stress](ai-ta-condition-no-effect-other-perceptions.md) — related
 - [Direct conditions descriptively show higher post-task full comprehension than Socratic conditions, with Direct + Full Context highest and Socratic + Full Context lowest](direct-conditions-higher-full-comprehension.md) — related
 - [15% of students used an external LLM, with the highest descriptive rate in the Socratic + Full Context condition, mainly citing inadequate guidance](external-llm-use-inadequate-guidance.md) — related
+- [Chatbot effectiveness depends on pedagogical organization of use rather than the tool's technical characteristics](chatbot-effect-depends-on-pedagogical-organization.md) — a broader claim this one bears on

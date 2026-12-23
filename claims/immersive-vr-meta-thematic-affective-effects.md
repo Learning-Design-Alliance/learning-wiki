@@ -62,3 +62,4 @@ Meta-thematic content analysis of participant views in 8 studies; affective code
 - [In a low-immersion didactic VR environment, no statistically significant changes in tone, excitement or well-being were found](low-immersion-vr-no-mental-state-changes.md) — related
 - [Undergraduates in 3D VR-based synchronous distance courses report higher perceived sociability than those in web-based synchronous courses](vr-synchronous-courses-higher-perceived-sociability.md) — related
 - [Flow positively affects intrinsic motivation, situational interest, and self-efficacy in VR nursing training](flow-boosts-motivation-interest-self-efficacy.md) — related
+- [Broader reviews of immersive VR in higher education identify recurring design elements—narrative framing, embodied interaction, and structured debriefing—that distinguish effective VR instruction from novelty use](immersive-vr-higher-ed-design-elements-narrative-embodiment-debriefing.md) — related

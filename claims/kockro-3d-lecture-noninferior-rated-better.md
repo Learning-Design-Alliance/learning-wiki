@@ -159,3 +159,4 @@ Randomised study of 169 second-year medical students comparing a stereoscopicall
 - [Industrial design students enjoyed VR-based 3D modelling significantly more than conventional 3D modelling software](vr-3d-modelling-higher-enjoyment.md) — related
 - [The single WBLT item favoring the 2D LO was ease of use, while the highest-rated IVR item was that the learning object made learning fun](ivr-engagement-vs-ease-of-use.md) — related
 - [Real-time online clinical practice improves images of the elderly with dementia (IED) in both VR and 2D groups, with no between-group difference](realtime-online-practice-improves-dementia-images.md) — related
+- [The review reports a comparison finding no statistically significant difference in assessment scores between a VR metaverse environment and traditional lectures, with higher motivation in the metaverse group](review-metaverse-lecture-null-scores-higher-motivation.md) — related

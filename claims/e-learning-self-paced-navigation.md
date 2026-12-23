@@ -49,3 +49,4 @@ The review offers a possible explanation that e-learning platforms allow partici
 - [Letting learners pace instruction helped on complex material in one experiment, while learner control in general showed almost no effect across 18 studies](learner-paced-beats-system-paced-complex-material.md) — a broader claim this one bears on
 - [Learner flow control over animations is rarely used, and the authors report no correlation between its use and knowledge-test results although the printed Spearman r is 0.464](flow-control-unused-no-learning-correlation.md) — reports the opposite
 - [Step-by-step explanations revealed one at a time, plus removed code auto-insertion and copy buttons, encouraged deeper engagement with generated explanations](step-by-step-friction-deeper-engagement.md) — related
+- [Review finds VR enables personalized learning by adapting academic content to individual students' needs and paces](vr-personalizes-content-for-inclusion.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-23
 evidence_strength: moderate
 newest_evidence: 2021
+source_checked: 2026-12-23
 sources:
   - id: felix-s-wang-2021
     resource: "https://doi.org/10.3758/s13428-021-01652-z"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Expert pattern appearances resembled a constant learning plateau, and novice pattern frequencies moved towards the expert reference count from earlier to later trials in one group over eight trials. [→ Felix S. Wang 2021](#felix-s-wang-2021)
@@ -47,4 +48,4 @@ Results of plotting mean and SEM appearance frequencies of patterns ACB, ACAC, B
 ## Related Claims
 - [Novice gaze sequences develop expert k-mer patterns significantly over repeated assembly trials](novice-gaze-develops-expert-kmer-patterns.md) — related
 - [Expert gaze behavior in the assembly task is dominated by a few k-mer patterns, while novice gaze is more broadly distributed](expert-gaze-dominated-by-few-kmer-patterns.md) — related
-- [In one uncontrolled pre-post study, learning behavior was more evident in gaze patterns of k ≥ 2 than in traditional eye-tracking metrics such as fixation duration](kmer-more-evident-than-traditional-et-metrics.md) — related
+- [Across novices' repeated assembly trials, learning behavior was more evident in gaze patterns of k ≥ 2 than in traditional eye-tracking metrics such as fixation duration](kmer-more-evident-than-traditional-et-metrics.md) — related

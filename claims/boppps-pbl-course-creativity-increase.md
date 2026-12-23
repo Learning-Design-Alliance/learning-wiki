@@ -57,3 +57,4 @@ Single-group pretest–posttest pilot with all 60 newly recruited nurses analyse
 - [Undergraduate MSUS course participants' self-rated ultrasound competency rose significantly from course start to end within the course group during a blended-learning course](msus-course-self-perceived-competency-gain.md) — related
 - [Students' preference for collaborative learning increased significantly after the tool-assisted course, while preference for general learning did not change significantly](collaborative-learning-preference-increased-kbdex-course.md) — related
 - [Learning flow increases significantly after online learning among senior nursing students](online-learning-significant-learning-flow-increase.md) — related
+- [Technical stream chapter: score gain and a collaborative-learning–efficacy correlation of 0.606 in an uncontrolled 20-student study](technical-stream-collaboration-efficacy-0-606.md) — related

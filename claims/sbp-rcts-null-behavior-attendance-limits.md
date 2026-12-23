@@ -80,3 +80,4 @@ The review attributes the null RCT findings partly to implementation: "SBP atten
 - [School Breakfast Program availability is associated with better attendance and reading scores, especially among boys and lower-income students](sbp-attendance-reading-gains.md) — reports the opposite
 - [Breakfast club provision showed no evidence of an impact on the body mass index of Year 6 students](breakfast-club-no-bmi-impact.md) — related
 - [The integrated program was associated with improved breakfast habits, school engagement, and academic grades](breakfast-morning-sport-improves-breakfast-habits-engagement-grades.md) — reports the opposite
+- [The five most methodologically rigorous SBP studies show diverse effectiveness across implementations](sbp-rigorous-studies-diverse-effectiveness.md) — related

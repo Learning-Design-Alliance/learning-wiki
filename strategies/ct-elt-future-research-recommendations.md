@@ -48,6 +48,7 @@ The article recommends directions for future research on critical thinking in En
 - [Prioritise equity-centred approaches, methodological diversity, contextual specificity, implementation science and interdisciplinary collaboration in GenAI research](equity-centred-genai-research-priorities.md)
 - [Combine multiple-case studies with single-case quasi-experimental designs and broaden research perspectives (teacher guidance, digital technology, computing thinking)](future-research-single-case-quasi-experimental-designs.md)
 - [Use longitudinal and pluralistic methodological approaches rather than single-timepoint single-method quantitative measures for developmental constructs](longitudinal-pluralistic-assessment-complex-constructs.md)
+- [Prioritise experimental and longitudinal research on GAI's impact in Ecuadorian higher education](experimental-longitudinal-gai-ecuador-research-gap.md)
 
 ## Examples
 -

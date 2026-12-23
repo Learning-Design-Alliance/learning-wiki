@@ -58,3 +58,4 @@ Pre-post facilitator training surveys (Table II.4) showed gains on five self-reg
 - [CBT training raised primary teachers' brain-based learning management competency from pre-test to post-test with statistical significance at .05](cbt-training-raises-teachers-brain-based-competency-pre-post.md) — related
 - [The interactive training program did not develop planning, locus of control, or self-confidence, which the authors attribute to prior knowledge and insufficient activities](program-failed-planning-locus-self-confidence.md) — related
 - [A 21-h SRL teacher training program did not significantly change university teachers' knowledge about self-regulated learning](srl-teacher-training-no-knowledge-gain.md) — related
+- [A self-regulated learning intervention including coaching significantly increased first-year medical students' anticipated use of SRL skills](srl-intervention-increases-srl-use-medical-students.md) — related

@@ -47,3 +47,4 @@ The review's meta-analysis found "The effect size for a composite of all nonacad
 ## Related Claims
 - [Montessori education outperforms traditional education on a composite of academic outcomes (g = 0.24)](montessori-academic-composite-positive-effect.md) — related
 - [Montessori shows positive effects on executive function (g = 0.36) and creativity (g = 0.26) with moderate-quality evidence, and on inner experience of school (g = 0.41) and social skills (g = 0.23) with low-quality evidence](montessori-executive-function-creativity-effects.md) — a narrower finding that bears on this claim
+- [Exploratory analysis finds slightly lower outcome dispersion in Montessori groups (lnVR = −0.10, p = .036), not greater individualized-learning variability](montessori-outcome-dispersion-exploratory-lower.md) — related

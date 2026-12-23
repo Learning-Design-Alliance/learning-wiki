@@ -76,3 +76,5 @@ Narrative synthesis in the Discussion contrasting two included reviews' retentio
 - [Long-term effects of peer-teaching during medical school remain poorly understood due to short follow-up durations](peer-teaching-long-term-effects-unknown.md) — a narrower finding that bears on this claim
 - [Excessively short and long training durations obtain poorer empathy results, and the optimum training time remains undetermined](empathy-training-duration-middle-term.md) — related
 - [Evidence is insufficient to support an effect of CRM training on clinical care outcomes or long-term impacts](crm-training-insufficient-evidence-clinical-outcomes.md) — possibly the same claim (merge candidate)
+- [Evidence on IVR in health sciences education is limited from low- and middle-income countries, and few studies evaluate long-term retention or transfer to clinical practice](ivr-lmic-and-retention-transfer-evidence-gaps.md) — related
+- [Long-term evidence of VR intervention effectiveness remains scarce, with novelty effects and insufficient durations as named gaps](vr-long-term-evidence-scarce.md) — a narrower finding that bears on this claim

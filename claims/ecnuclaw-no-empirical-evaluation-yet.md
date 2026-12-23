@@ -57,3 +57,4 @@ Authors' stated limitations in the paper's discussion section (§9.3). The paper
 - [Openness entails inherent partial understanding of learner actions in collaborative settings](openness-partial-understanding-collaborative-learning.md) — related
 - [The index system lacks empirical verification: it has not undergone large-sample, multi-centre reliability and validity testing, and contextualized weight stratification across clinical settings has not been done](index-system-lacks-empirical-verification-and-context-weights.md) — related
 - [The authors assert the proposed system can improve learning results significantly, without reporting any empirical evaluation](claimed-significant-learning-improvement-unevaluated.md) — possibly the same claim (merge candidate)
+- [The proposed XR design guidelines are theoretically motivated design propositions not yet empirically validated](xr-guidelines-not-yet-empirically-validated.md) — related

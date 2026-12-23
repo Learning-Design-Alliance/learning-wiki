@@ -51,3 +51,4 @@ Background synthesis attributing to a 2016 systematic review (Saposnik et al.) t
 - [During the debrief, most students reported noticing wrong turns but very few spoke up, illustrating authoritative bias, bandwagon effect and halo effect first-hand](deliberate-getting-lost-evoked-biases-first-hand.md) — related
 - [Awareness of biases in combining assessment information could improve the robustness of student progression decisions](awareness-of-biases-improves-progression-decisions.md) — related
 - [Group decision-making attenuates, amplifies, and reproduces individual biases with no consistent pattern, and consensus discussion is likely to lower candidate scores](group-progression-decision-biases-mixed-effects.md) — related
+- [Debriefing with structured reflection supports clinical reasoning development and helps minimize cognitive biases and diagnostic errors](debriefing-structured-reflection-supports-reasoning-reduces-bias.md) — related

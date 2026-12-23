@@ -66,3 +66,4 @@ Across the four-course comparison with pre–post measures, the article reports 
 - [Social Skills did not change significantly after the program, despite being targeted as a secondary outcome](hami-no-significant-social-skills-change.md) — related
 - [During the experimental period, learning diaries showed master's students identifying more efficient strategies, barriers, knowledge gaps, and study timelines](learning-diaries-strategy-identification-masters.md) — related
 - [Fear of failure was the most frequently reported barrier to learning among experimental-group master's students (63.26%)](fear-of-failure-top-learning-barrier-masters.md) — related
+- [Pooled-sample DERS improved over time but with no condition-specific advantage](dbt-digital-formats-ders-time-effect-no-interaction.md) — related

@@ -45,7 +45,8 @@ The article recommends that institutions strengthen the perceived relevance of t
 - [Faculty in private institutions report higher agreement that teaching performance influences promotion than those in public institutions (exploratory)](../claims/private-institution-teaching-promotion-perception.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Integrate existing faculty development activities explicitly into advancement and promotion criteria rather than creating new programs](integrate-faculty-development-into-promotion-criteria-strategy.md)
 
 ## Examples
 -

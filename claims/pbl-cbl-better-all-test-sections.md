@@ -55,3 +55,4 @@ Results section reporting Table 1 post-class test scores for the two randomized 
 - [The experimental group scored significantly higher than the control group on the practical course operation examination](flipped-virtual-simulation-higher-operation-exam-scores.md) — related
 - [After class, quiz scores showed no significant difference between the PBL–CBL and traditional groups](no-postclass-quiz-difference-pbl-cbl-vs-lecture.md) — reports the opposite
 - [In the PBL–CBL group, clinical case analysis scores improved more than basic knowledge scores](pbl-cbl-case-analysis-gains-exceed-basic-knowledge.md) — related
+- [Cohorts exposed to integrated teaching models performed significantly better than traditional teaching cohorts on theoretical knowledge exams and clinical case analyses (P < 0.05)](integrated-teaching-outperforms-traditional-neurology.md) — related

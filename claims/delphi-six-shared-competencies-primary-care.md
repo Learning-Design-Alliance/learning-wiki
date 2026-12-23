@@ -63,3 +63,4 @@ Three-round online Delphi survey (November 2024–February 2025) with 30 experts
 - [The participatory development process yielded a nursing role profile structured into four competence areas focused on direct resident care](pepa-role-profile-four-competence-areas.md) — related
 - A Delphi expert panel finalized 72 clinical competencies for alcohol care teams, aligned to eight core service descriptors — related
 - [A two-round Delphi with 22 experts produced competency-based CPD curricula differentiated by professional title (primary, intermediate, senior)](delphi-competency-cpd-curriculum-military-nurses.md) — related
+- [Fifteen core collaboration elements emerged from open coding, with three primary elements appearing in over 80% of studies](fifteen-collaboration-elements-three-tiers.md) — related

@@ -55,3 +55,4 @@ The review reports, citing Yoganathan et al, a randomized controlled trial in wh
 - [Enactment after a lesson improves procedural knowledge and transfer in IVR but not video](media-method-interaction-enactment-ivr.md) — related
 - [IVR's primary benefits in higher education include enhanced skill acquisition, experiences, and learning outcomes](ivr-enhanced-skill-acquisition-experiences-outcomes.md) — a broader claim this one bears on
 - [IVR-based instruction yields higher knowledge acquisition than traditional analog teaching in vocational retail lessons](ivr-higher-knowledge-acquisition-vet.md) — related
+- [Randomised controlled trials found IVR outcomes comparable to or superior to traditional teaching in undergraduate health sciences education](ivr-rct-outcomes-comparable-or-superior-traditional-teaching.md) — related

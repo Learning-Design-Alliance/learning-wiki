@@ -70,3 +70,4 @@ Thematic analysis identified absence of formal administrative support as a theme
 - [Opportunities to strengthen interprofessional socialisation include enhanced institutional support, opportunities for socialisation and more collaboration](opportunities-to-strengthen-interprofessional-socialisation.md) — related
 - [Local departmental culture is a leading barrier to establishing simulation-based training in emergency departments](local-culture-barrier-ed-sbt.md) — related
 - [Institutional IT departments and policies form a barrier specific to integrating computation, as instructors may need server access and support that IT does not provide](it-department-barrier-computation.md) — related
+- [Structural barriers persist despite recognition of interprofessional collaboration's value in special education: only 42% of programs have formal collaborative frameworks](formal-collaboration-frameworks-adoption-gap.md) — a narrower finding that bears on this claim

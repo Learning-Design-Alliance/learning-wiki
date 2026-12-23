@@ -69,3 +69,4 @@ Same within-group ANOVA for the experimental group's motor time outcome. The pri
 - [Eye–hand coordination gains from the eight-day VR training were sustained at 31-day follow-up, while TPED gains were not](vr-ehc-gains-sustained-followup.md) — related
 - [Five weeks of VR reaction training shortens sprint reaction time in young healthy adults](vrrt-improves-sprint-reaction-time.md) — related
 - [Five weeks of VR reaction training shortens cognitive-task response time in young healthy adults](vrrt-improves-cognitive-response-time.md) — related
+- [The review reports that immersive VR studies included trials of VR exergaming, reaction training, e-athlete attention training, and VR in cardiovascular rehabilitation affecting adherence, motivation and engagement](vr-athlete-study-types-included.md) — a broader claim this one bears on

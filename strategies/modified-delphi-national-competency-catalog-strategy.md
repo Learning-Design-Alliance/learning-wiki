@@ -57,6 +57,7 @@ The article's method pairs preliminary catalogs developed by specialty Scientifi
 - [Establish an Austrian-wide Competency Catalog for clinical training with supervisor accountability](competency-catalog-clinical-training-strategy.md)
 - [Multi-stage instrument development combining a systematic review, Delphi expert rounds and teacher consultation](ecaq-multi-stage-item-development-strategy.md)
 - [Cross-cultural adaptation procedure combining two-round Delphi expert judgment, semantic pilot testing, and preliminary psychometric evaluation](delphi-semantic-pilot-cross-cultural-adaptation-strategy.md)
+- [Use the modified Delphi technique as the primary consensus method for developing EPAs for educators](modified-delphi-consensus-epa-development-strategy.md)
 
 ## Examples
 -

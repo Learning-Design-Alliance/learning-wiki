@@ -56,3 +56,4 @@ Multilevel analyses of PISA 2012 (480,174 students, 65 countries) and PISA 2015 
 - [Family income is the strongest positive predictor of good academic performance among Haor secondary students](family-income-strongest-predictor-haor-academic-performance.md) — a narrower finding that bears on this claim
 - [Male sex predicted 0.60 more years of education and each 1 SD higher household economic status predicted 0.82 more years, with no sex-by-HES interaction in phenotypic regression](hes-and-sex-predict-ea-multilevel-regression.md) — related
 - [Sex, family economic status, and college entrance exam scores are significant predictors of learning outcomes under the personalized learning mode](pal-covariate-sex-income-entrance-exam-effects.md) — related
+- [Higher family SES is associated with slightly higher achievement motivation among 15-year-old students (r = .10)](ses-motivation-association-small-positive.md) — related

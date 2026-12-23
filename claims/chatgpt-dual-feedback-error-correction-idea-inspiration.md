@@ -55,3 +55,4 @@ Thematic analysis of semi-structured interviews with six experimental-group stud
 - [Written corrective feedback reduces grammatical errors in EFL post-test writing](wcf-reduces-grammatical-errors-posttest.md) — related
 - [Written corrective feedback reduces lexical errors in EFL post-test writing](wcf-reduces-lexical-errors-posttest.md) — related
 - [A cited EFL case study found learners were more satisfied with teacher-mediated than ChatGPT-assisted writing tasks, valuing ChatGPT mainly for ease of use and grammar corrections](efl-learners-prefer-teacher-over-chatgpt-writing-tasks.md) — related
+- [L2 learners use ChatGPT more during planning and idea generation than during grammar and text editing in writing tasks, per Hwang et al. (2025)](chatgpt-writing-stage-use-planning-over-editing.md) — related

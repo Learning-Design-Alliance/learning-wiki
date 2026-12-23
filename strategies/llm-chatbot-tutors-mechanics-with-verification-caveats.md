@@ -59,6 +59,7 @@ The article recommends deploying LLM-based chatbots as dynamic tutors in mechani
 - [Establish ethical safeguards and debrief participants when piloting LLM tools with learners](ethical-safeguards-debrief-llm-pilots.md)
 - [Safeguards for equitable and unbiased educational GAI deployment: access subsidies, bias testing, and diverse training datasets](gai-education-equity-bias-safeguards.md)
 - [Prioritize evaluation studies and effectiveness research when deploying chatbots in education](prioritize-chatbot-effectiveness-evaluation-research.md)
+- [Combine educational chatbots with teaching methods to enable a dynamic, hands-on, learner-driven acquisition of STEM skills](combine-chatbots-teaching-methods-stem.md)
 
 ## Examples
 -

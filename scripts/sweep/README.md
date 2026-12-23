@@ -17,6 +17,7 @@ State lives in `$SWEEP_DIR` (default `eval/runs/sweep/`, ignored): `drive.log`, 
 `ATTENTION`, the per-tranche batch counters and `PAUSE`.
 
 | `refresh.sh` | The monthly refresh: a dated addition of new sources per universe, screened and recorded, then the queues rebuilt. |
+| `order_refresh.py` | Orders the refresh queue: syntheses, then trials, newest first. Run by `refresh.sh`; run it again after `rebuild_queues.py`, which writes the queue in universe order. |
 
 ## The monthly refresh
 
@@ -57,8 +58,9 @@ share of the index.
 
 **Expected growth.** A batch article yields about 6.6 pages (December's PubMed refresh: 209 articles,
 1,373 pages). The first OpenAlex refresh passed 1,298 papers; at the 60% fetch rate the earlier OpenAlex
-sweep saw, about 800 will be read, about 5,300 pages and 30 MB. A month at the scheduled cap (six
-batches of 120) is at most about 4,750 pages, 25 MB.
+sweep saw, about 800 will be read, about 5,300 pages and 30 MB. A month
+has no batch cap (maintainer, 2026-12-23; the six-batch limit was an agent's precaution): it reads the whole
+refresh queue, stops ingesting if the site reaches 850 MB, and then prunes (Tier B, below).
 
 **In order, cheapest loss first:**
 
@@ -71,8 +73,9 @@ batches of 120) is at most about 4,750 pages, 25 MB.
    2,383 results, from 4,354). The repository, the MCP server and
    `search_index.py` are untouched (the maintainer's rule: shrink the site by rendering, never by taking
    a page out of the repo).
-2. **Tier B pruning, at the threshold.** When a monthly run starts with `site-size.json` at 850 MB or
-   more, before ingesting: claims resting on one study coded `q2` or below that no principle, element,
+2. **Tier B pruning, after every monthly update** (maintainer, 2026-12-23: "we can always prune after a monthly
+   update to make sure we only have the most important and high quality studies"), and before ingesting when a run
+   starts with `site-size.json` at 850 MB or more: claims resting on one study coded `q2` or below that no principle, element,
    pattern, design, strategy, theory or product cites (21,713 on 2026-12-17; 11,375 sorted
    `design-choice`, 2,734 `context-general`, 2,328 `component`, 563 `context-local`, 4,868 with a split
    sort) are asked, by two models, the 2026-10-13 test: could a design decision change because of this

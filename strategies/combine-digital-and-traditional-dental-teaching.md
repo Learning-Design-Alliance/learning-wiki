@@ -64,6 +64,7 @@ The article recommends deploying digital evaluation systems as a supplement to, 
 - [Use AI to monitor and support peer collaborations rather than replace them, combining modalities by affordance](ai-monitors-and-supports-peer-collaboration.md)
 - [Deploy the chatbot as a support tool alongside human teaching, with teachers using conversation logs to diagnose student weaknesses](chatbot-as-support-tool-teacher-logs.md)
 - [Use VR simulation alongside, not instead of, traditional video in teacher education](use-vr-alongside-video-teacher-education.md)
+- [Combine educational chatbots with teaching methods to enable a dynamic, hands-on, learner-driven acquisition of STEM skills](combine-chatbots-teaching-methods-stem.md)
 
 ## Examples
 -

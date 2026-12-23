@@ -54,3 +54,4 @@ Bivariate Cholesky behavioral genetic analysis of approximately 650 four-year-ol
 - [SES accounts for a modest 9% of variance in learning motivation but a larger 28% of variance in math achievement among four-year-olds](ses-variance-motivation-versus-math.md) — related
 - [SES does not moderate genetic, shared, or nonshared environmental variance in four-year-olds' learning motivation](no-ses-moderation-motivation-variance.md) — related
 - [Belongingness is among the factors that most strongly and reliably affect learners' academic motivation and achievement](belongingness-strongly-affects-motivation-achievement.md) — related
+- [The SES–achievement motivation association varies across SES indicators and motivational components, with educational home resources strongest and self-efficacy showing the largest association](ses-motivation-moderated-by-indicator-component.md) — related

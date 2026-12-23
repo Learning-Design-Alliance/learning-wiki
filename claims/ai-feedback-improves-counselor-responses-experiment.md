@@ -51,3 +51,4 @@ Mixed between-within experiment with 43 novice counselors (control N=21, experim
 - [Fine-tuned model generates explanations that nearly double baseline BLEU-1 and receive near-ceiling expert ratings](finetuned-model-explanations-outperform-baselines.md) — related
 - [Repeated, feedback-guided rehearsal of one validation response improved its clarity and fluency and reduced its experienced difficulty across four attempts in one session](repeated-rehearsal-improves-validation-fluency.md) — related
 - [Interviews revealed six themes: enhanced efficiency, improved quality, facilitated reflection, increased interaction, improved collaboration, and concerns about over-reliance](gai-dst-interview-six-themes.md) — related
+- [In a 5-week classroom MRT, AI feedback with utterance-level reflection raised perceived learning utility by +1.29 (p < 0.05) over the no-feedback, session-reflection baseline](ai-feedback-utterance-reflection-learning-utility-mrt.md) — related

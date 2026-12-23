@@ -64,3 +64,4 @@ Thematic analysis of student dialog transcripts identified three themes, includi
 - [Students generally trusted ChatGPT's theoretical answers without fact-checking, and some anthropomorphized the tool as possessing knowledge](student-trust-and-anthropomorphizing-chatgpt.md) — related
 - [Most educational chatbots act as teaching agents, with peer agents the second most common role](educational-chatbots-mostly-teaching-agents.md) — related
 - [Educational technology professionals attribute teacher-like characteristics to non-AI chatbots](teacher-like-perceptions-of-non-ai-chatbots.md) — related
+- [Anthropomorphic features such as avatars, voice interfaces, and conversational tone can enhance trust and engagement](anthropomorphic-features-enhance-trust-engagement.md) — related

@@ -51,3 +51,4 @@ Authors' interpretation (type e) in the Discussion, contrasting the strong TT pr
 - [Metacognition assessment is shifting from self-report questionnaires toward process-oriented multimodal methods, which face validity and data-alignment challenges](process-oriented-metacognition-assessment-shift.md) — related
 - [Students prefer traditional teaching over Jigsaw and believe it will improve their grades more](students-prefer-traditional-teaching-over-jigsaw.md) — a narrower finding that bears on this claim
 - [Qualitative trends point to cognitive and metacognitive gains supported by peer teaching under the Jigsaw method](jigsaw-qualitative-metacognitive-gains.md) — related
+- [Triangulating presence measurement across sentiment analysis, physiological, and behavioral methods is recommended over questionnaires alone](presence-measurement-triangulation.md) — related

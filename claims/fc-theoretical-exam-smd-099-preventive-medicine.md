@@ -102,3 +102,4 @@ Meta-analysis of 24 studies comparing theoretical exam scores between FC and LBL
 - [Subgroup analyses of theoretical scores show higher FC scores in some segments, limited by heterogeneity the subgroups were unable to reduce](fc-theoretical-subgroups-heterogeneity-limited.md) — related
 - [Flipped classrooms show significantly better pre–post examination gains and course grades than lecture-based learning, but no significant OSCE advantage](fc-prepost-grades-significant-osce-null.md) — related
 - [Flipped classroom improves student learning outcomes compared with conventional teaching in health professions education](flipped-classroom-improves-outcomes-health-professions.md) — a broader claim this one bears on
+- [Blended learning is associated with higher course-specific theoretical knowledge test performance than traditional face-to-face teaching (SMD = 1.30, very low certainty)](blended-learning-test-performance-smd-1-30.md) — related

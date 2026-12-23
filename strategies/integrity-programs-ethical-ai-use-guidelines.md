@@ -58,6 +58,7 @@ The article recommends that universities "implement educational programs to esta
 - [Extend AI tutor implementation across modules, expand question banks, and establish ethical oversight guidelines](future-directions-ai-tutor-expansion-and-oversight.md)
 - [Enable phase: update ethics, privacy and academic integrity guidelines, upskill staff and students, and make evaluation GenAI-friendly](genai-enable-phase-guidelines-and-upskilling.md)
 - [Provide educator training and establish clear ethical guidelines for responsible AI use in science education](ai-teacher-training-ethical-guidelines-strategy.md)
+- [Implementation recommendations: teacher training in prompt design, syllabus use rules, gradual topic-by-topic rollout, and combined traditional controls](gradual-chatbot-implementation-recommendations.md)
 
 ## Examples
 -

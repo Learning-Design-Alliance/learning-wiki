@@ -60,3 +60,4 @@ ANCOVA on post-test mock scores in a 16-week quasi-experiment with intact classe
 - [Daily assessments improved final exam performance on five of eight topics](daily-assessments-improved-final-exam-topics.md) — related
 - [Class 1 students outperformed Class 2 on post-intervention knowledge tests, a contrast the authors interpret in terms of teacher involvement and motivation](class-1-outperformed-class-2-knowledge-tests.md) — related
 - [AI-generated feedback improved overall critical writing scores more than instructor feedback over a four-week intervention](aigc-feedback-improves-overall-critical-writing-did.md) — related
+- [Instructor-designed AI innovations improved student learning in applied STEM classes, by 0.32 SD at the student level and 0.26 SD at the class level](instructor-designed-ai-improves-learning-rct.md) — related

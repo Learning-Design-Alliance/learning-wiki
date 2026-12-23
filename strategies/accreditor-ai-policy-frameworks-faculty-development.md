@@ -57,6 +57,7 @@ The article recommends that, given substantial variation in policy structure and
 - [Institutions should adopt clear, prominently displayed AI policies and cultivate AI literacy for ethical, employability-oriented use](clear-ai-policies-and-ai-literacy-strategy.md)
 - [Establish transparent ethical guidelines and faculty development for AI use in postgraduate coursework](ethical-ai-integration-guidelines-faculty-development-strategy.md)
 - [Use accreditation standards and inclusive curriculum governance to drive integration of geriatric competencies](accreditation-governance-geriatric-competency-integration.md)
+- [Institutional governance: clear academic integrity guidelines, transparent AI disclosure norms and responsible data governance](institutional-ai-governance-guidelines.md)
 
 ## Examples
 -

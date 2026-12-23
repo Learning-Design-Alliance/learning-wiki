@@ -98,3 +98,4 @@ Survey finding (120 respondents): over 70% reported campus provision of paid gen
 - [Medical students showed low objectively assessed AI knowledge but self-reported knowledge varied widely across countries, and formal AI course availability was inconsistent](low-objective-ai-knowledge-medical-students.md) — related
 - [In most reviewed studies, students were not instructed on how to use generative AI](most-studies-lacked-guidance-on-genai-use.md) — related
 - [A large majority of faculty perceive their institutions' AI guidelines for teaching as incomprehensive and unclear.](faculty-find-institutional-ai-guidelines-unclear.md) — related
+- [Institutional AI adoption shows full integration (Stanford, Harvard) versus selective implementation in policy and monitoring (Georgia State, Khan Academy)](institutional-ai-adoption-alignment-apim.md) — related

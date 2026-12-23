@@ -77,3 +77,4 @@ The editorial's methodological-considerations section states this validity chall
 - [Metacognitive awareness was positively and significantly associated with performance in object-oriented programming (γ1 = 0.21, p < 0.05) in second introductory programming students](metacognitive-awareness-positive-effect-oop-performance.md) — related
 - [Gender differences in self-handicapping are inconsistent and may depend on whether measures assess behavioral versus claimed self-handicapping](gender-differences-inconsistent-measure-dependent.md) — a narrower finding that bears on this claim
 - [Teachers' perceived appropriate approaches are dissonant with their actual traditional, memory-based practice](dissonance-perceived-approach-actual-practice.md) — related
+- [Triangulating presence measurement across sentiment analysis, physiological, and behavioral methods is recommended over questionnaires alone](presence-measurement-triangulation.md) — related

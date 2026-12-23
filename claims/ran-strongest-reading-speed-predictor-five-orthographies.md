@@ -77,3 +77,4 @@ Simple correlations based on grade-specific scores, tabulated separately for eac
 - [Wagner and Torgesen's (1987) tripartite phonological processing model transfers to German and its transparent orthography](phonological-processing-model-transfers-german.md) — related
 - [Endophenotypes explain roughly 3–17% of variance in decoding and comprehension, with PA best for decoding and RAN best for comprehension](endophenotypes-variance-reading-skills-correlations.md) — related
 - [Reading speed must be considered to correctly classify dyslexics into subtypes, at least in transparent orthographies](reading-speed-needed-subtype-classification-transparent-orthographies.md) — related
+- [RAN is more strongly associated with word reading fluency than with accuracy, whereas phonological awareness shows the converse pattern](ran-fluency-pa-accuracy-task-moderation.md) — related

@@ -79,6 +79,7 @@ Based on the pooled findings, the review recommends that training programs adopt
 - [Adopt HMD VR simulation to expand surgical training access for institutions without bioskills labs](hmd-vr-institutional-simulation-access-strategy.md)
 - [Use immersive VR training systems with objective assessment capability to enable blinded review of resident performance](vr-blinded-objective-assessment-strategy.md)
 - [Integrate VR technology into the higher-education renewable energy curriculum](integrate-vr-into-renewable-energy-curriculum.md)
+- [Evaluate educational-technology adjuncts cautiously with longitudinal designs, matched teaching exposure, and validated outcomes before assuming visualization improves learning](cautious-evaluation-of-visualization-adjuncts.md)
 
 ## Examples
 -

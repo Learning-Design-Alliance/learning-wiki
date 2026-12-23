@@ -68,3 +68,4 @@ Same synthesis finding, highlighting the mismatch case: instructional support sh
 - [Guided play outperforms direct instruction or free play on a few early-childhood outcomes, with no reliable difference on most others, in one meta-analysis](play-based-learning-improves-outcomes.md) — related
 - [Maternal contingency during infant play is consistent across toys at 12 months but shows no consistency over time](contingency-consistent-across-toys-not-over-time.md) — related
 - [Quality measures vary widely in foci, observation approach and index derivation, obscuring which specific characteristics drive stronger child outcomes](quality-measures-vary-in-foci-observation-and-index-derivation.md) — related
+- [Interaction and teaching quality, rather than external structural conditions, plays the most decisive role in children's learning in ECEC](interaction-quality-decisive-for-ecec-learning.md) — related

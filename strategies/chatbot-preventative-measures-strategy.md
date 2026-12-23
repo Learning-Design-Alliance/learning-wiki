@@ -50,6 +50,7 @@ The review recommends that educational institutions implement preventative measu
 - [Institutional adoption recipe: teacher training, content review, diverse-learner support and mixed evaluation](aigc-teacher-training-and-content-review-strategy.md)
 - [Train teachers through professional development to teach critical and scientific competencies with active, collaborative pedagogical tools](teacher-pd-critical-scientific-competencies.md)
 - [Policy and practice strategies for ethical, equitable integration of AI chatbots in schools](ai-chatbot-school-integration-policy-strategies.md)
+- [Implementation recommendations: teacher training in prompt design, syllabus use rules, gradual topic-by-topic rollout, and combined traditional controls](gradual-chatbot-implementation-recommendations.md)
 
 ## Examples
 -

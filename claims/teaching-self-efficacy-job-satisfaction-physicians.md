@@ -53,3 +53,4 @@ Cross-sectional questionnaire study of physicians in didactics training at TUM U
 - [Physicians' teaching-related self-efficacy correlates positively with their job motivation (r=0.278)](teaching-self-efficacy-job-motivation-physicians.md) — related
 - [Physicians' teaching-related self-efficacy did not correlate significantly with emotional exhaustion](teaching-self-efficacy-emotional-exhaustion-null.md) — related
 - [Teaching self-efficacy positively predicts perceived teacher competence and job satisfaction](self-efficacy-predicts-competence-satisfaction.md) — related
+- [Teacher engagement outcomes in HPE cluster around personal satisfaction, teaching practices, and teacher well-being, with cognitive engagement sometimes higher than emotional or social engagement](hpe-teacher-engagement-outcomes-cognitive-skew.md) — related

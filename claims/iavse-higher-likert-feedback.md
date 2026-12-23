@@ -79,3 +79,4 @@ Questionnaire administered to all 102 students after the intervention with 100% 
 - [Participant feedback scores do not differ significantly across experience groups and are uniformly favorable](simulator-feedback-favorable-no-group-difference.md) — related
 - [AI chatbot use produced no significant difference in student engagement compared with traditional instruction](ai-chatbots-no-engagement-difference.md) — related
 - [VR-arm students report significantly higher satisfaction than traditional-visit students on all satisfaction variables except the environment variable](vr-higher-satisfaction-except-environment.md) — related
+- [Trainees in the humanism-centered group report higher satisfaction across all assessed aspects of the training program](humanism-curriculum-trainee-satisfaction.md) — related

@@ -55,6 +55,7 @@ A discussion-section recommendation grounded in self-determination theory, achie
 - [Promote autonomous motivation in low-education adult learners by helping them grasp the meaning of education and providing choice and volition](promote-autonomous-motivation-low-education-adults.md)
 - [Teachers emphasize the value and joy of learning rather than relying on rewards or punishments](value-and-joy-messages-over-rewards-punishments.md)
 - [Precede non-obligatory e-learning with face-to-face education that explains the subject's importance to enhance autonomous motivation and participation](face-to-face-rationale-before-elearning.md)
+- [Promote intermediate-level design knowledge on intrinsic motivation in CCI by synthesizing theories and applying learning theory generatively rather than using it 'as is'](intermediate-level-knowledge-intrinsic-motivation-cci.md)
 
 ## Examples
 -

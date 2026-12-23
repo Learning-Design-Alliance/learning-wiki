@@ -110,6 +110,8 @@ The article recommends that effective institutional governance extend beyond pro
 - [Three-question clinical governance cycle for deployed AI tools](three-question-ai-clinical-governance-strategy.md)
 - [Structured LLM utilization guidelines with permitted and prohibited uses and logged supervision](llm-utilization-guidelines-permitted-prohibited-uses.md)
 - [Train education stakeholders on benefits, limitations, and risks of AI tools and implement data-protection policies](responsible-ai-use-training-and-policies.md)
+- [Institutional governance: clear academic integrity guidelines, transparent AI disclosure norms and responsible data governance](institutional-ai-governance-guidelines.md)
+- [Integrate generative AI chatbots into ESL/EFL as complementary mediators under teacher-led, instructionally planned, ethically governed practice](teacher-mediated-human-centered-chatbot-integration-strategy.md)
 
 ## Examples
 -

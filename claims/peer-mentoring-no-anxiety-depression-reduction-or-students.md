@@ -57,3 +57,4 @@ In the same randomized controlled trial, anxiety and depression scores decreased
 - [Peer mentoring increased self-confidence of operating room students compared with traditional clinical training](peer-mentoring-raises-self-confidence-or-students.md) — related
 - [Depression scores increased significantly in the control group while remaining stable in the mentoring group over the semester](mentoring-protective-against-depression-worsening.md) — related
 - [Mentoring participation showed no significant group main effect on depression scores](no-group-main-effect-depression-mentoring.md) — related
+- [Mentorship reduced clinical stress in two included studies versus traditional faculty-led methods](mentorship-reduced-clinical-stress.md) — related

@@ -49,3 +49,4 @@ This is the authors' position-paper assessment of prior taxonomies (e.g. Diziol 
 - [Marzano's taxonomy chosen over Bloom's because it accommodates three knowledge types and positions metacognition and ethics](marzano-over-bloom-rationale-genai-literacy.md) — related
 - [Existing reviews and meta-studies of pedagogical agents provide neither a comprehensive design framework nor a consistent picture of contested design aspects](pa-reviews-lack-design-guidance.md) — related
 - [Prior WoT frameworks omit computational thinking and lack practical guidance for physics contexts](prior-wot-frameworks-gap-ct-guidance.md) — related
+- [The systematic review identifies the absence of a structured, replicable framework providing end-to-end, pedagogically grounded design guidance for metaverse-based educational environments](review-gap-no-end-to-end-metaverse-design-framework.md) — related

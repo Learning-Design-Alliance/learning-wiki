@@ -53,3 +53,4 @@ The article reports second-hand figures, citing Meyer (2012), that "the dropout 
 - [Software Carpentry's online MOOC-style offerings failed, with only 5-10% of starters finishing and most finishers already knowing the material](software-carpentry-mooc-low-completion.md) — related
 - [A University of Pennsylvania study found only about half of MOOC registrants viewed a lecture and only about four percent finished a course entirely](mooc-completion-four-percent.md) — related
 - [Coursera's AI-powered learning path personalization is reported to enable higher course completion rates and superior learner outcomes](coursera-ai-personalization-higher-completion-reported.md) — related
+- [Online course dropout rates are 30% to 50% higher than in traditional formats](online-dropout-30-to-50-percent-higher.md) — related

@@ -49,3 +49,4 @@ A review-level statement of barriers, noting that "ongoing research is focused o
 - [Teachers identified cost, bulky headsets, Wi-Fi connectivity, and technical issues as key challenges to integrating VR into ML2 teaching](vr-challenges-cost-headsets-wifi.md) — related
 - [VR/AR implementation challenges fall on three fronts: learner distraction and discomfort, teacher classroom-management and design burdens, and school cost and infrastructure limits](vr-ar-challenges-learners-teachers-schools.md) — related
 - [Barriers to adopting personalization technologies include inadequate teacher training, high implementation costs, and insufficient infrastructure, especially in under-resourced systems](pl-implementation-barriers-training-costs-infrastructure.md) — related
+- [Review identifies teacher training, cost and infrastructure, and student data privacy as the main challenges for VR in inclusive education](vr-inclusion-challenges-training-cost-privacy.md) — related

@@ -60,6 +60,7 @@ Based on findings that NIVR matched conventional training on knowledge and drill
 - [Conduct a large, well-designed, preferably multicenter RCT of virtual simulation for competent and safe clinical robotic-assisted surgery](multicenter-rct-robotic-simulator-efficacy.md)
 - [Integrate VR into chemistry instruction to promote higher-order thinking and learning outcomes](integrate-vr-chemistry-instruction-strategy.md)
 - [Prioritize simulator-sickness testing when extending VR training duration or intensity](prioritize-simulator-sickness-testing-extended-vr.md)
+- [Evaluate educational-technology adjuncts cautiously with longitudinal designs, matched teaching exposure, and validated outcomes before assuming visualization improves learning](cautious-evaluation-of-visualization-adjuncts.md)
 
 ## Examples
 -

@@ -44,6 +44,7 @@ A recommendation that surgical education institutions, professional organisation
 - [Training programmes for nurse managers should target emotional intelligence, ethical leadership and adaptability to develop conflict management competency](training-emotional-intelligence-ethical-leadership-conflict-management.md)
 - [Build conflict-resolution and communication skills into multidisciplinary team projects](conflict-resolution-modules-multidisciplinary-teams.md)
 - [When planning mentoring to support evidence uptake, plan regular meetings over time, choose an appropriate delivery approach, establish a mentor-mentee matching process, and consider combining mentoring with other KT interventions](plan-mentoring-kt-implementation-recommendations.md)
+- [Structure reverse mentoring programmes with participant matching, orientation, mentor preparation, defined objectives and organisational support](reverse-mentoring-implementation-supports-strategy.md)
 
 ## Examples
 -

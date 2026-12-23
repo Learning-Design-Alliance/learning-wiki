@@ -53,6 +53,7 @@ The review proposes shifting from isolated initiatives to coordinated ecosystem-
 - [Prioritize prospective, in-curriculum evaluations of AI governance interventions over additional isolated benchmark studies](prospective-governance-evaluations-over-benchmarks.md)
 - [Treat the STEM competition landscape as an interconnected ecosystem with multiple entry points rather than as isolated programs](interconnected-competition-ecosystem-entry-points.md)
 - [Future research priorities: adolescents, experimental paradigms, and intervention studies of epistemic stances](epistemic-trust-future-research-priorities.md)
+- [Coordinated institutional implementation: involve students with disabilities in selecting, testing, and evaluating AI against accessibility and inclusion objectives](coordinated-ai-implementation-student-involvement-strategy.md)
 
 ## Examples
 -

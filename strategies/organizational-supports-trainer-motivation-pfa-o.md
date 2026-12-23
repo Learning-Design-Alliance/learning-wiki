@@ -50,6 +50,7 @@ The authors' discussion recommends organizational measures to sustain trainers' 
 
 - [Policy recommendations for protecting clinical education during health system reforms: protected teaching time, aligned evaluation, teaching-linked compensation, and embedded educational objectives](protecting-education-in-health-system-reforms-strategy.md)
 - [Build equitable IVE capacity through faculty training, ambassador roles, institutional incentives, and inclusive technologies](ive-faculty-training-ambassador-inclusive-tech-strategy.md)
+- [Sustain humanism-centered curricula through governance, train-the-trainer, protected time, and shared assessment resources](sustain-humanism-curriculum-implementation-strategy.md)
 
 ## Examples
 -

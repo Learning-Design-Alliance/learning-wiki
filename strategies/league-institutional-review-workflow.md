@@ -40,7 +40,8 @@ The article operationalizes LEAGUE as a review workflow for committees adopting 
 - [League Framework Ethical Student Data Governance](../products/league-framework.md)
 
 ## Related Strategies
-- 
+
+- [Instrument XR learning analytics through construct-mapped event dictionaries with triangulated candidate indicators and ethics compliance](xapi-event-dictionary-construct-triangulation-strategy.md)
 
 ## Examples
 -

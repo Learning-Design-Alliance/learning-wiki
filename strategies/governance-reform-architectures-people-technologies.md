@@ -44,6 +44,7 @@ The article prescribes a three-part reform agenda for academic governance in the
 
 - [Foster communities of practice for AI governance instead of rigid top-down policies](communities-of-practice-for-ai-governance.md)
 - [Apply red teaming (adversarial penetration testing) to expose vulnerabilities in assessment integrity](red-teaming-assessment-integrity.md)
+- [Sustain humanism-centered curricula through governance, train-the-trainer, protected time, and shared assessment resources](sustain-humanism-curriculum-implementation-strategy.md)
 
 ## Examples
 -

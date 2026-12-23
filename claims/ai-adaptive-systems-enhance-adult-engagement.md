@@ -105,3 +105,7 @@ The review reports, in its section on adult learning theory and AI integration, 
 - [AI tools support learner autonomy and self-directed learning, though nine studies report reduced cognitive engagement](ai-supports-learner-autonomy-review.md) — a narrower finding that bears on this claim
 - [Active methodologies in Basic Education improve student performance and academic achievement and foster emotional development](active-methodologies-performance-and-emotional-gains.md) — related
 - [Across all Experiential Learning Cycle stages, digital simulation should include supportive features — constructive feedback, flexible design and gamification — to support formative and adaptive learning and sustain motivation](ds-supportive-features-feedback-adaptive-gamification.md) — related
+- [Personalization, feedback, learner autonomy, and adaptive learning pathways are reported as core mechanisms by which AI enhances EFL learning across skills, per Kundu & Bej (2025)](ai-personalization-feedback-autonomy-core-mechanisms-efl.md) — related
+- [AI tutors can improve student retention by up to 21% through personalized, adaptive feedback (review synthesis)](ai-tutors-retain-up-to-21-percent.md) — related
+- [Assistive and AI-mediated technology extends access when aligned with instructional goals](assistive-ai-technology-extends-access.md) — related
+- [Review finds VR enables personalized learning by adapting academic content to individual students' needs and paces](vr-personalizes-content-for-inclusion.md) — related

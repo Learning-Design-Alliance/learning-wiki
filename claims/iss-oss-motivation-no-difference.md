@@ -55,3 +55,4 @@ Randomised trial comparing Intrinsic Motivation Inventory scores one week after 
 - [Safety attitudes (SAQ) one month after training do not differ between in situ and off-site simulation groups](iss-oss-saq-no-difference.md) — related
 - [Expert video-assessed team performance does not differ between in situ and off-site simulation groups, but teams perform better on their second simulation](iss-oss-team-performance-no-difference.md) — related
 - [No significant group differences emerged on IMI effort/importance or pressure/tension after a single 20-minute play session](tpr-mmf-no-difference-effort-tension.md) — related
+- [Interest/enjoyment was the most common intrinsic-motivation subscale associated with learning in the corpus's experimental studies](interest-enjoyment-most-common-subscale-learning.md) — related

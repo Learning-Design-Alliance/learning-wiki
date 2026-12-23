@@ -50,3 +50,4 @@ Quasi-experimental cluster-randomized study of 193 nursing students (97 interven
 - [Humanistic care-integrated Mini-CEX teaching improves self-directed learning ability in nursing students](mini-cex-humanistic-care-sdl-gains.md) — related
 - [Humanistic care-integrated Mini-CEX teaching improves Mini-CEX scores and comprehensive course performance but not the personal traits dimension](mini-cex-humanistic-care-minicex-course-gains.md) — related
 - [Infectious disease nurses show above-average core competence, with professional development competence lowest and humanistic quality highest](core-competence-levels-infectious-disease-nurses.md) — related
+- [Emergency medicine trainees receiving a medical humanism–centered curriculum show higher posttraining humanistic competence than conventionally trained peers](humanism-centered-curriculum-higher-hpas-hsp-em-trainees.md) — related

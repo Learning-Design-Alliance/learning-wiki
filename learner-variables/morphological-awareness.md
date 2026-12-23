@@ -13,7 +13,7 @@ generated:
 # Morphological Awareness
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 35 claims (25 show a difference, 5 mixed, 5 no difference) · 23 studies (13 causal, 6 quant-synthesis, 2 associational, 1 review, 1 qualitative), `q2`–`q4` · 8 of 23 report an effect size · 34 claims rest on one study
+> **Evidence** · 41 claims (28 show a difference, 7 mixed, 6 no difference) · 25 studies (13 causal, 8 quant-synthesis, 2 associational, 1 review, 1 qualitative), `q2`–`q4` · 8 of 25 report an effect size · 40 claims rest on one study
 
 ## Description
 Morphological awareness is recognising and using morphemes, the smallest meaningful parts of words, such as the root and prefix in *replay*. This page also covers morphological knowledge, the LVN's name for the same capacity in older children. Learners who understand morphemes can treat them as building blocks, recognising, understanding and producing longer, more complex words when reading and writing. It also includes knowing how stress and pronunciation change between related words (*sign* and *signature*) and how some morphemes carry grammatical meaning (adding *-ed* for the past tense). It is measured with tasks in which learners choose or complete the right word form, such as picking the suffix that fits a sentence.
@@ -84,6 +84,12 @@ It sits within the wiki's broader [reading and language](reading-and-language.md
 - [Linear growth best fit morphology and CC3 irregular words, while a diminishing negative quadratic best fit the other outcomes](../claims/linear-versus-diminishing-growth-patterns-outcomes.md) [+W] — measured as an outcome of the instruction studied
 - [Growth within the intervention period correlated with phonological awareness (r = .31), RAN (r = .34), word reading (r = .35), oral language (r = .19), and spelling/orthography (r = .38)](../claims/blc-correlations-with-growth-within-intervention.md) [+M] — measured as an outcome of the instruction studied
 - [Heritage-language phonological, morphological, and comprehension skills transfer to learning to read in English](../claims/heritage-language-skills-transfer-english-literacy.md) [+M] — learners who differ on it differ in outcomes
+- [Children reading the traditional Chinese script show stronger associations of orthographic and morphological awareness with word reading than children reading the simplified script](../claims/traditional-script-stronger-orthographic-morphological-associations.md) [~M] — learners who differ on it differ in outcomes
+- [Developmentally, the association of code-based strategies with Chinese word reading decreases while that of meaning-based strategies (morphological awareness and vocabulary) increases](../claims/developmental-shift-code-based-to-meaning-based-word-reading.md) [+M] — learners who differ on it differ in outcomes
+- [Instructional contexts involving phonological instruction show a stronger role of phonological awareness but a reduced role of morphological awareness in word reading](../claims/phonological-instruction-strengthens-pa-reduces-ma-role.md) [~M] — learners who differ on it differ in outcomes
+- [L1 orthographic, phonological, and morphological awareness each significantly predict the corresponding L2 skill (construct-level transfer facilitation), with PA showing the largest path coefficient](../claims/construct-level-transfer-metalinguistic-awareness.md) [+M] — learners who differ on it differ in outcomes
+- [Only L1 phonological awareness shows a significant direct cross-over effect on L2 word reading; direct effects of L1 orthographic and morphological awareness are not significant once other variables are controlled](../claims/pa-only-direct-crossover-transfer-l2-word-reading.md) [-M] — learners who differ on it differ in outcomes
+- [Orthographic, phonological, and morphological awareness are each unique, significant predictors of word reading within both L1 and English L2 among school-aged DLLs, with morphological awareness the strongest](../claims/metalinguistic-awareness-unique-predictors-l1-l2-word-reading.md) [+M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **The Suffix Choice Test** (Nagy et al., 2003): recognising, understanding and using morphemes by choosing the right suffixed form.

@@ -64,6 +64,7 @@ The review identifies key methodological gaps in the current evidence base and s
 - [Gather validity evidence for evaluation instruments early in study design and prioritize multi-institutional studies with higher-level outcomes](gather-validity-evidence-early-strategy.md)
 - [Future virtual CME efforts should add longitudinal follow-up, objective practice-change measures, and multilingual, adaptive access features](cme-longitudinal-followup-and-multilingual-access-strategy.md)
 - [Develop companion design outputs in a range of media and formats, and run long-term follow-up studies to measure adherence](companion-outputs-and-long-term-adherence-studies.md)
+- [Prioritize multi-institutional, longitudinal, and mixed-methods designs and cultivate educational scholarship through protected time and dedicated funding](singapore-hpe-research-agenda-strategy.md)
 
 ## Examples
 -

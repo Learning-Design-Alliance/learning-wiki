@@ -43,6 +43,7 @@ The article identifies reproducible research as a recurrent workshop issue with 
 - [Education journal editors adopt staged TOP-aligned transparency policies, enforced with the TOP Statement](editor-staged-top-policy-adoption-strategy.md)
 - [Share all study materials on open repositories to enhance reproducibility and transparency](share-study-materials-open-repositories.md)
 - [Reduce systematic bias in published findings through pre-registration of analysis plans and registration and reporting of all study results](preregistration-and-full-results-reporting-strategy.md)
+- [Preregistration, open data, and multimethod bias diagnostics as metascientific safeguards in education research syntheses](preregistration-open-data-multimethod-bias-diagnostics-strategy.md)
 
 ## Examples
 -

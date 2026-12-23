@@ -50,3 +50,4 @@ Exploratory regression and correlation analyses of age and gender effects on pre
 ## Related Claims
 - [About 26% of children in the BB condition advanced in strategy use after a single inquiry-based lesson, with more improvements than in the control condition](26-percent-strategy-advancement-inquiry.md) — related
 - [A single inquiry-based lesson about balance beams improved balance beam problem-solving accuracy in primary school children, while a control inquiry lesson about gears did not](inquiry-lesson-improves-balance-beam-accuracy.md) — related
+- [The authors attribute effect-size variability to target audience, scientific discipline, instructional integration, and assessment method](chatbot-moderators-audience-discipline-assessment.md) — reports the opposite

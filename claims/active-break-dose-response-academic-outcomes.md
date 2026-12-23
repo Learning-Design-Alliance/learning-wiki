@@ -83,3 +83,4 @@ Narrative synthesis of two dose studies: Janssen et al. compared no break, passi
 - [Daily 10-min classroom exercise breaks increased children's moderate-to-vigorous physical activity during school hours by 2.9 min per day](exercise-breaks-increase-school-mvpa-2-9-min.md) — related
 - [Time-on-task was significantly higher after F&V lessons than after regular control lessons (ES = 0.41), with effects emerging at the midway and end observations](fv-lessons-increase-time-on-task.md) — a narrower finding that bears on this claim
 - [Evidence is insufficient on whether curriculum-integrated PA breaks or content-free PA breaks more effectively improve academic performance in children](pa-breaks-academic-performance-evidence-gap.md) — related
+- [VR intervention dosage varied enormously across CRC studies, reflecting the absence of an evidence-based dose-recommendation system](vr-dosing-heterogeneity-no-dose-recommendation.md) — related

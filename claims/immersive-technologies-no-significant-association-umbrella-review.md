@@ -54,3 +54,4 @@ The review reports, citing Tene et al., an umbrella review analyzing 28 studies 
 - [Most studies comparing HMD-based I-VR with less immersive methods found a significant advantage for I-VR in quantitative learning outcomes](ivr-most-studies-significant-advantage.md) — reports the opposite
 - [Virtual technologies improved dental education outcomes in a majority of reviewed studies and were positively perceived by participants](vr-improves-dental-education-outcomes-review.md) — reports the opposite
 - [A large majority of participants report higher engagement in VR training than in traditional training methods](vr-training-higher-engagement-reports.md) — reports the opposite
+- [Umbrella reviews report VR learning benefits with small to moderate effects on student motivation and academic performance, while research quality varies a great deal](vr-learning-small-moderate-effects-umbrella-reviews.md) — reports the opposite

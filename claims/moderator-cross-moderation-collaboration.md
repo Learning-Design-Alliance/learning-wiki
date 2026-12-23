@@ -51,3 +51,4 @@ Findings from the thematic analysis of moderator-moderator exchanges in the CFC 
 - [Principal leadership, school orientation toward innovation, and teacher professional community promote professional development quality, with mutual reinforcement](school-supports-promote-pd-quality.md) — related
 - [Moderators fostered participation through personalized prompts, affirming language, welcoming tone, and balanced encouragement frequency](moderator-participation-encouragement-techniques.md) — related
 - [Promotive interaction and mutual support and motivation were reported in all nine groups as factors in effective collaboration](promotive-interaction-mutual-support.md) — related
+- [Three interconnection patterns among primary elements: goal–communication reciprocity, role clarity as foundation, and mutual respect mediating structural elements](collaboration-element-interconnections.md) — related

@@ -70,3 +70,4 @@ ANCOVA with the pre-test score as covariate compared post-intervention means bet
 - [Peer mentoring increased self-confidence of operating room students compared with traditional clinical training](peer-mentoring-raises-self-confidence-or-students.md) — related
 - [Higher stress is associated with lower academic progress among operating room students](stress-associated-lower-academic-progress-or-students.md) — related
 - [GAD-7 and PSS declined significantly over time in both groups, but treatment-by-time interactions were not significant](gad7-pss-time-decline-no-group-interaction.md) — related
+- [Mentorship reduced clinical stress in two included studies versus traditional faculty-led methods](mentorship-reduced-clinical-stress.md) — related

@@ -46,3 +46,4 @@ The article's report of hierarchical regression analyses in a college student st
 
 ## Related Claims
 - [Attitudes, subjective norms, and perceived behavioral control predict intentions, with multiple correlations averaging .71](tpb-three-predictors-intention-average-r-71.md) — a broader claim this one bears on
+- [A TPB-informed continuing education class significantly increased mental health professionals' intentions and implementation of a new tool compared to a standard class](tpb-informed-ce-class-intentions-implementation.md) — related

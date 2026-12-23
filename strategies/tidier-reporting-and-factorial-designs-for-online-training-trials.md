@@ -55,6 +55,8 @@ The review's future-work recommendations for strengthening the online training e
 - [Future mLearning research agenda: validated measures, powered trials, theoretical grounding, LMIC and allied-health coverage, cost and retention data](mlearning-future-research-agenda.md)
 - [Future DGBL research agenda: RCTs, learning-dynamics comparisons, broader outcome areas, and traditional-teaching comparisons](dgbl-future-research-agenda-strategy.md)
 - [Future trials should use factorial or multi-arm designs and control for instructor effects before widespread implementation](future-multicentre-factorial-designs-boppps-cbl-strategy.md)
+- [Future research agenda: extend metacognition-in-simulation research to SimZones 3 and 4, Kirkpatrick Levels 3 and 4, and AI-supported metacognition](future-agenda-zones-3-4-kirkpatrick-3-4-ai.md)
+- [Report training objectives, intervention content, frequency, duration, and cumulative exposure explicitly in simulation team training studies](sbtt-clearer-intervention-reporting-strategy.md)
 
 ## Examples
 -

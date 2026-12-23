@@ -49,3 +49,4 @@ Meta-analysis of 20 CRM-type team training evaluation studies in acute health ca
 - [CRM training in acute care produces only a small effect on attitudes (d=0.22)](crm-training-small-attitude-effect-acute-care.md) — related
 - [Evidence is insufficient to support an effect of CRM training on clinical care outcomes or long-term impacts](crm-training-insufficient-evidence-clinical-outcomes.md) — related
 - [Team training programs in hospitals produce sustained improvements in teamwork knowledge, skills, attitudes, and behaviors on the job, up to 12 months after training](team-training-sustained-ksa-transfer-hospitals.md) — related
+- [Most controlled studies of simulation-based team training in acute care report improvements in at least one outcome domain, but effects are inconsistent across studies](sbtt-inconsistent-improvement-controlled-studies.md) — related

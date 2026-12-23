@@ -47,3 +47,4 @@ Secondary correlational analysis within the observational presentation data: the
 ## Related Claims
 - [CTML multimedia design principles show much smaller effects on quiz performance in an authentic physics classroom than in Mayer's laboratory studies](ctml-principles-muted-effects-physics-classroom.md) — related
 - [Presentation quality stays roughly constant with a slight decline across each semester, and correlates weakly negatively with number of peer evaluations completed](presentation-quality-declines-across-semester.md) — related
+- [No well-defined relationship between the number of UDL principles present and effect size could be established in the three group studies](udl-principles-effect-untested.md) — a narrower finding that bears on this claim

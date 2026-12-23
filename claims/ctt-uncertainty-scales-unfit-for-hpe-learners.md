@@ -49,3 +49,4 @@ The article's discursive synthesis of the uncertainty tolerance measurement lite
 - [Existing cognitive hope theories presuppose predictability and control, an assumption that breaks down under radical uncertainty](hope-theories-presuppose-predictability.md) — related
 - [Model-data fit evaluation in IRT is claimed to be crucial for both linear and adaptive tests because item response model goodness-of-fit is relevant to any test purpose](irt-model-fit-crucial-any-test-purpose.md) — related
 - [Existing item fit statistics are derived for linear tests under assumptions of no missing responses and normal ability distributions, leaving adaptive testing contexts understudied](item-fit-statistics-derived-for-linear-tests-only.md) — related
+- [UWES and ETS are the dominant instruments for measuring teacher engagement in HPE, often without consideration of contextual suitability](hpe-teacher-engagement-instruments-uwes-ets.md) — related

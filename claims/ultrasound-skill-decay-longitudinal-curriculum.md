@@ -75,3 +75,4 @@ The review identifies an evidence gap: "only few studies examine the long-time r
 - [Trainees proficient in vessel anastomosis after a microsurgical course may show measurable skill decline within weeks to months without reinforcement](anastomosis-proficiency-declines-weeks-to-months.md) — related
 - [Frequent clinical practice, refresher sessions and structured longitudinal training are associated with better ultrasound skill retention](reinforcement-associated-with-retention.md) — possibly the same claim (merge candidate)
 - [Simulation-based rehearsal, cadaveric training, and deliberate practice can mitigate skill decay and accelerate skill reacquisition, but optimal retraining intervals remain poorly defined](simulation-cadaveric-deliberate-practice-mitigate-decay.md) — related
+- [Evidence against skill decay as the primary cause of fade-out](evidence-against-skill-decay-forgetting.md) — related

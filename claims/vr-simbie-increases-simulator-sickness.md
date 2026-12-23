@@ -74,3 +74,4 @@ Table 4 oculomotor subscale differences: arm A 2.64 (P=.58), arm B 8.03 (P=.15),
 - [Mild simulator sickness occurred in 36% of medical students during 360° VR learning and was accompanied by larger VLF and total power HRV during the dynamic segment](mild-ss-36-percent-larger-vlf-tp-360vr.md) — related
 - [IVR-based lessons produce moderate motion sickness symptoms, with means below the scale midpoint across three measurement points](moderate-motion-sickness-ivr-lessons.md) — related
 - [VR sickness symptoms at a 'significant' level (SSQ total score 11.43) occur after VR/MR paramedic team training](vr-sickness-significant-ssq-paramedic-training.md) — related
+- [VR interventions showed a favourable safety profile with only three mild motion sickness cases among 388 CRC participants](vr-safety-favorable-crc-review.md) — reports the opposite

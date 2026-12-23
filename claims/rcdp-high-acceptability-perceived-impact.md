@@ -68,3 +68,4 @@ Paper-based acceptability and impact survey completed by all 23 learners who fin
 - [Providers rated PRONTO training very positively: 100 % rated it very important for their clinic and 97 % would use the concepts in future work](pronto-provider-acceptance-ratings.md) — related
 - [After exposure, intervention residents rated stress-inoculation training as more relevant and important than control residents did](post-survey-relevance-importance-btsf.md) — related
 - [Healthcare students rate high-fidelity simulation highly for achieving learning objectives and instructional effectiveness](hfs-learner-satisfaction-ratings.md) — related
+- [Participants reported high satisfaction and self-confidence after RCDP-based training](high-satisfaction-self-confidence-rcdp-undocking.md) — related

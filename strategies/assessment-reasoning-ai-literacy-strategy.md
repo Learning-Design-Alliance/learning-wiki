@@ -49,6 +49,7 @@ The article's design implication is structural rather than tool-based: because g
 - [Embed AI training for pre-service science teachers within science pedagogy and inquiry-based teaching rather than general tool operation](embed-ai-training-within-science-pedagogy-inquiry-teaching.md)
 - [Faculty development for GenAI-era teaching innovation should address professional identity, AI literacy, and teaching self-efficacy alongside knowledge](faculty-development-targeting-identity-literacy-and-efficacy.md)
 - [Strategies for integrating GenAI in STEAM teaching: outcome-anchored lesson planning, differentiation, inquiry and project variants, assessment redesign, and integrity as pedagogy](genai-steam-integration-strategies.md)
+- [Design AI-integrated inquiry tasks, assess reasoning processes with oral defences and project-based evaluation, and build faculty AI literacy](ai-integrated-inquiry-assessment-strategies.md)
 
 ## Examples
 -

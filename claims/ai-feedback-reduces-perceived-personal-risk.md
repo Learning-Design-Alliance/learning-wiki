@@ -72,3 +72,5 @@ A conceptual paper on feedback, care and trust in the age of GenAI, reporting no
 - [Students report reduced language anxiety and higher confidence when practicing English with AI tools](ai-practice-reduced-language-anxiety-confidence.md) — related
 - [AI feedback was associated with self-efficacy gains and anxiety reduction, but post hoc between-group contrasts were not significant and confidence can also decline](ai-feedback-confidence-outcomes-mixed-no-competence-evidence.md) — related
 - [Feedback separated from ASSESSMENT, as in coaching clearly distinguished from evaluation, fosters psychological safety and openness about weaknesses](feedback-without-assessment-fosters-psychological-safety.md) — related
+- [AI chatbot use in EFL is associated with increased learner confidence and reduced language anxiety](ai-chatbots-reduce-language-anxiety-raise-confidence-efl.md) — related
+- [Chatbots can be perceived as safe conversation partners supporting reflection and confession, while simultaneously fostering isolation, emotional dependence and deterioration of interpersonal relationships](chatbot-safe-confidant-but-isolation-dependence.md) — related

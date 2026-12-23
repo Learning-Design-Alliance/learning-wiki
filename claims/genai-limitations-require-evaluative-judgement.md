@@ -90,3 +90,5 @@ Literature synthesis in the processing-feedback section. The paper cites Essien 
 - [AI hallucinations, digital literacy gaps, and cultural biases underscored risks of over-reliance and superficial engagement](gai-risks-over-reliance-superficial-engagement.md) — related
 - [ChatGPT cannot produce the latest information because of a limited time frame](chatgpt-limited-time-frame-latest-information.md) — a narrower finding that bears on this claim
 - [GenAI use introduces three new metacognitive difficulties: Interruption, Mislead, and Progression](genai-new-metacognitive-difficulties.md) — related
+- [Learning analytics can reveal patterns such as repeated coursework difficulties or reduced participation, but must prompt human review rather than automatic high-risk classification](learning-analytics-prompt-human-review-support.md) — related
+- [Prompt engineering significantly improved the quality of ChatGPT-generated EFL writing feedback, per Algobaei & Alzain (2026)](prompt-engineering-improves-chatgpt-feedback-quality.md) — related

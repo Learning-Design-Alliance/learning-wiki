@@ -13,7 +13,7 @@ generated:
 # Academic and Critical Literacy
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 112 claims (78 show a difference, 24 mixed, 10 no difference) · 86 studies (32 causal, 18 associational, 10 quant-synthesis, 9 review, 8 qualitative, 5 design, 4 theoretical), `q1`–`q4` · 15 of 86 report an effect size · 109 claims rest on one study
+> **Evidence** · 113 claims (78 show a difference, 25 mixed, 10 no difference) · 87 studies (32 causal, 18 associational, 10 quant-synthesis, 10 review, 8 qualitative, 5 design, 4 theoretical), `q1`–`q4` · 15 of 87 report an effect size · 110 claims rest on one study
 
 ## Description
 This page brings together two related factors from the Learner Variability Navigator; its third, Core Academic Literacies (general fluency across the core subjects), is on [prior knowledge](prior-knowledge.md). Disciplinary literacy is the ability to read, write, speak and present in the ways each discipline uses (proofs, lab reports, historical arguments) and, for adults, in real-world domains such as health and finance. Critical literacy is the ability to identify a text's purpose, motives and possible biases, which supports comprehension and critical thinking and prepares learners for civic participation.
@@ -162,6 +162,7 @@ They are assessed through performance tasks rather than a single test: argumenta
 - [Critical thinking and clinical judgment are identified as central indicators of readiness for autonomous dental hygiene practice](../claims/critical-thinking-clinical-judgment-readiness-indicator.md) [+W] — learners who differ on it differ in outcomes
 - [The cognitive-stimulation mediation pathway is domain-specific: the stimulation–achievement association held for literacy but not numeracy](../claims/stimulation-achievement-link-literacy-not-numeracy.md) [~W] — measured as an outcome of the instruction studied
 - [An advertising literacy intervention increases adolescents' perceived dispositional advertising literacy and, through it, their motivation to critically reflect on advertising compared to no intervention](../claims/ad-literacy-intervention-raises-dispositional-literacy-and-critical-reflection.md) [+M] — measured as an outcome of the instruction studied
+- [ChatGPT can support academic performance in higher education, especially for second-language learners and students needing writing support, while sometimes increasing technostress](../claims/chatgpt-supports-performance-second-language-learners.md) [~M] — an instructional effect differs with it
 
 ## Measures
 - **Test of Functional Health Literacy in Adults (TOFHLA)** (Parker et al., 1995): This test measures the reading comprehension and numeracy skill components of health literacy in adults using real-life health situations.

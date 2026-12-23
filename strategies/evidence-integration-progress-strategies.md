@@ -52,6 +52,7 @@ A set of forward-looking recommendations the article derives from its gap analys
 - [Replicate and extend the evaluation with comparative and correlative designs at other institutions, and evaluate enhanced postgraduate HIV training programmes](replicate-hiv-training-evaluation-comparative-designs.md)
 - [Broaden reading literacy research to adults and L2 learners and develop support or intervention measures](future-reading-literacy-adults-l2-interventions.md)
 - [Broaden serious-game research to learning processes, affective outcomes, 21st-century skills, and classroom integration](sg-science-education-future-research-directions.md)
+- [Prioritize multi-institutional, longitudinal, and mixed-methods designs and cultivate educational scholarship through protected time and dedicated funding](singapore-hpe-research-agenda-strategy.md)
 
 ## Examples
 -

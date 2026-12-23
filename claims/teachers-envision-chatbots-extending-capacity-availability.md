@@ -62,3 +62,5 @@ Focus-group thematic analysis identified two complementary ways teachers envisio
 - [AI models could forecast student outcomes, supporting personalised learning strategies and early intervention](ai-models-forecast-student-outcomes-personalised-learning.md) — related
 - [Automatic grading of quantum programming assignments reduces instructor workload and gives students immediate feedback](auto-grading-reduces-instructor-workload.md) — related
 - [AI-based tools substantially lighten instructor workload by automating grading, feedback analysis, and adaptive teaching support](ai-automation-lightens-instructor-workload.md) — a broader claim this one bears on
+- [Assistive and AI-mediated technology extends access when aligned with instructional goals](assistive-ai-technology-extends-access.md) — related
+- [Chatbot assistance used in addition to the instructor is associated with moderate increases in student achievement, rather than replacing the instructor's methods](chatbot-assistance-additive-to-instructor.md) — related

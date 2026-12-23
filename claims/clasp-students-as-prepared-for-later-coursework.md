@@ -71,3 +71,4 @@ Comparison of final-2.5-year GPAs (N = 487, 19 majors, ≥4 terms and ≥43 unit
 - [Students are less likely to drop the reformed CLASP introductory physics course than the traditional course it replaced, at both universities, for all demographic groups examined.](clasp-lower-drop-rates-two-institutions.md) — related
 - [Tutorial-cohort students earn marginally but not significantly higher upper-division course grades than non-Tutorial peers](tutorial-cohort-upper-division-grades.md) — related
 - [Bioscience students who took the CLASP series had statistically significantly higher upper-division GPAs than students who took the traditional Physics 5 series](clasp-higher-udgpa-than-physics5.md) — related
+- [SBP academic evaluations rely mainly on subsequent course performance, retention or graduation rates, and GPA, mostly short-term](sbp-outcomes-course-retention-gpa-short-term.md) — a broader claim this one bears on

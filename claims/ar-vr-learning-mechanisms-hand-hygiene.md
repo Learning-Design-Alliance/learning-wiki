@@ -77,3 +77,4 @@ Objective performance data across three repetitions recorded by the AR app (pose
 - [Immersive VR training decreases hand hygiene confidence from baseline while AR training improves it](immersive-vr-confidence-decrease-ar-increase.md) — related
 - [Only two of eleven reviewed studies grounded immersive hand hygiene training in pedagogical theories or concepts](few-theory-grounded-immersive-hand-hygiene-studies.md) — related
 - [Most reviewed studies found immersive technology useful for teaching hand hygiene, though a substantial minority did not establish usefulness](immersive-tech-usefulness-hand-hygiene.md) — related
+- [A systematic review and meta-analysis of fifty-two empirical studies (2014–2024) concluded VR offers teacher education immersive, interactive, repeatable environments, while noting the evidence base remains fragmented](vr-teacher-ed-meta-analysis-52-studies.md) — related

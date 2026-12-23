@@ -81,3 +81,4 @@ Study 2 evaluated a behavioural-based coaching program with trainee accountants.
 - [School-based PSC programs improve students' self-esteem, relationships, school performance and reduce stress, anxiety, depression, bullying and violence compared to controls](psc-programs-improve-mental-health-and-school-outcomes.md) — related
 - [Non-significant changes in deep and surface learning approaches for intervention versus control groups](curriculum-embedded-interventions-null-learning-approach.md) — related
 - [Peer mentoring did not significantly reduce anxiety or depression in operating room students](peer-mentoring-no-anxiety-depression-reduction-or-students.md) — related
+- [Coaching interventions improve psychological well-being outcomes including depression, anxiety, and stress in graduate health professions students](coaching-improves-psychological-wellbeing.md) — related

@@ -65,3 +65,6 @@ Qualitative thematic analysis of semi-structured interviews with 14 purposively 
 - [Students report reduced language anxiety and higher confidence when practicing English with AI tools](ai-practice-reduced-language-anxiety-confidence.md) — possibly the same claim (merge candidate)
 - [Students experienced chatbot-integrated IDLE as more interactive, engaging, and personalized than traditional out-of-class resources](chatbot-idle-interactivity-personalization-experience.md) — related
 - [Prior studies report statistically significant positive effects of chatbots on speaking skills and reduced anxiety](chatbots-positive-speaking-and-affective-effects-review.md) — related
+- [AI chatbot use in EFL is associated with increased learner confidence and reduced language anxiety](ai-chatbots-reduce-language-anxiety-raise-confidence-efl.md) — related
+- [Personalization, feedback, learner autonomy, and adaptive learning pathways are reported as core mechanisms by which AI enhances EFL learning across skills, per Kundu & Bej (2025)](ai-personalization-feedback-autonomy-core-mechanisms-efl.md) — a broader claim this one bears on
+- [Educational chatbots offer continuous interaction with instructional support and feedback tailored to individual needs](chatbots-continuous-interaction-tailored-feedback.md) — related

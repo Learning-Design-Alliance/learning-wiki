@@ -54,3 +54,4 @@ Prospective, experimental, nonrandomized controlled trial of 49 first-year OT st
 - [A significant time-by-phase interaction in state anxiety: the VR group avoided the pre-OSCE rise, but the reduction was not retained after the exam](vr-state-anxiety-time-phase-interaction.md) — a broader claim this one bears on
 - [Participation in a peer-led mock OSCE significantly reduced state anxiety during the summative OSCE among fifth-semester medical students](peer-led-mock-osce-reduces-state-anxiety.md) — related
 - [Greater total study time was associated with higher peak state anxiety, with no significant difference in study time between groups](study-time-correlates-with-peak-anxiety.md) — related
+- [Direction of anxiety findings varies with the comparator: immersive interventions favoured over usual preparation, but facilitated simulation favoured over immersive technology](comparator-determines-anxiety-finding-direction.md) — a broader claim this one bears on

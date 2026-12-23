@@ -74,3 +74,4 @@ The review reports, citing Protzko (2015), a meta-analysis of 23 evaluations of 
 - [The Chess in Primary Schools programme showed no evidence of a positive impact on Key Stage 2 mathematics attainment one year after the intervention ended](chess-primary-schools-no-impact-ks2-maths.md) — related
 - [PFL effects on learning materials and environmental variety were limited to the early phase: higher at 6 months but faded by 3 years](pfl-learning-material-variety-early-only.md) — related
 - [Cognitive skill impacts faded from 0.40 SD at post-test to 0.22 SD at 6-12 months and 0.16 SD at 1-2 years](cognitive-impacts-fadeout-trajectory-descriptives.md) — a narrower finding that bears on this claim
+- [Fade-out of intervention effects is a genuine phenomenon, not mainly a measurement or estimation artifact](fadeout-is-genuine-not-measurement-artifact.md) — related

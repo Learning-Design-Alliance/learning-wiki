@@ -50,3 +50,4 @@ Likert-scale usability surveys of the experimental groups: 16 respondents in Coh
 - Students taught with VOLTA v2 plus TA assistance significantly outperformed TA-only controls on gain scores (Cohort 2) — related
 - [Students hold generally positive attitudes toward educational chatbots and agree the chatbots they used improved their knowledge and understanding](positive-student-attitudes-chatbot-knowledge-gains.md) — a broader claim this one bears on
 - VOLTA v1 added to TA instruction produced no statistically significant gain-score difference but a medium effect size (Cohort 1) — related
+- [Chatbot assistance used in addition to the instructor is associated with moderate increases in student achievement, rather than replacing the instructor's methods](chatbot-assistance-additive-to-instructor.md) — a broader claim this one bears on

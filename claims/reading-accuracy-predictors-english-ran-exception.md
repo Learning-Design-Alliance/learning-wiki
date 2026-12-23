@@ -76,3 +76,4 @@ In the same regression models "phonological awareness accounted for more varianc
 - [Endophenotypes explain roughly 3–17% of variance in decoding and comprehension, with PA best for decoding and RAN best for comprehension](endophenotypes-variance-reading-skills-correlations.md) — related
 - [Intervention type accounts for only a small proportion of the variance in read-aloud outcomes](read-alouds-intervention-type-small-variance.md) — related
 - [Reading speed must be considered to correctly classify dyslexics into subtypes, at least in transparent orthographies](reading-speed-needed-subtype-classification-transparent-orthographies.md) — related
+- [RAN is more strongly associated with word reading fluency than with accuracy, whereas phonological awareness shows the converse pattern](ran-fluency-pa-accuracy-task-moderation.md) — related

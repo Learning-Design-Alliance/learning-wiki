@@ -52,3 +52,4 @@ Secondary outcome analysis of individual observations in the practical test from
 - [The application's usability in two RCTs was similar to practicing the ABCDE approach with physical equipment](vr-abcde-usability-similar-to-physical-equipment.md) — a broader claim this one bears on
 - [Eight basic ABCDE observations were selected for the VR application based on UK resuscitation guidelines and expert input](eight-abcde-observations-selected.md) — related
 - [Traditional-practice students more often observed respiratory frequency correctly on the practical test than VR students](tp-better-respiratory-frequency-reporting.md) — reports the opposite
+- [Immersive VR produced cognitive knowledge outcomes non-inferior to conventional physical training for ABCDE assessment, with differences of 2.3 to 7.8 percentage points within a pre-specified 13% margin](vr-abcde-knowledge-non-inferiority-berg.md) — related

@@ -59,3 +59,5 @@ Machine learning classification study with 143 upper-secondary students using a 
 - [Machine learning, including neural nets, can detect localized instances of good or poor collaboration during collaborative learning](neural-nets-detect-collaboration-quality.md) — related
 - [Machine learning classification of trainee skill level from automatically recorded robotic motion data achieved high accuracy](svm-classifies-skill-level.md) — related
 - [Teachers can predict with great accuracy whether students answered math problems correctly based solely on eye-tracking videos](teachers-predict-accuracy-from-et-videos.md) — related
+- [Eye-tracking data analysis employs classification, regression and clustering ML paradigms that are interpretable and computationally efficient for educational real-time use but require manual feature engineering](ml-paradigms-for-et-in-education.md) — a broader claim this one bears on
+- [Webcam-based gaze features moderately correlate with eye-tracker-based features and can model user engagement and comprehension with similar accuracy](webcam-et-correlates-with-tracker-features.md) — related

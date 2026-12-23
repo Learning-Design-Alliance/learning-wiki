@@ -55,3 +55,5 @@ The review attributes this finding to meta-analytic and synthesis work it cites 
 - [Global ECEC quality indices show little evidence of relating to child outcomes](global-ecec-quality-indices-little-evidence-child-outcomes.md) — related
 - [Prior meta-analyses report few or weak associations between ECEC quality indices and child progress, with process quality more predictive than structural quality](prior-meta-analyses-weak-quality-outcome-associations.md) — related
 - [School-only substance use interventions such as HeadOn and SUPEP improved knowledge and attitudes without corresponding behavioural change](school-only-interventions-knowledge-attitude-no-behaviour-change.md) — related
+- [Critical studies argue manual-based programmes in Nordic ECEC can normalise behaviour, subordinate professional knowledge, and reproduce inequalities](critical-perspectives-manual-based-programmes-normalising.md) — related
+- [Interaction and teaching quality, rather than external structural conditions, plays the most decisive role in children's learning in ECEC](interaction-quality-decisive-for-ecec-learning.md) — related

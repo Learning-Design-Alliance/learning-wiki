@@ -50,3 +50,4 @@ The review's synthesis of its 16 included studies across three statistical genre
 - [A systematic search found almost no rigorous studies contrasting online and face-to-face instruction for K–12 students: none with computable effect sizes through 2006, and only five meeting meta-analysis criteria through July 2008.](few-rigorous-k12-online-studies.md) — related
 - [Pre- and post-test score gains show no significant difference between online and offline learning](pre-post-gains-no-significant-difference.md) — related
 - [A single retention-test comparison found online learning more effective than offline learning (SMD = 4.64)](retention-test-online-favored-single-study.md) — related
+- [Vote-count across 14 studies without extractable effect sizes shows twelve reporting significant positive outcomes, two mixed or non-significant, and none reporting negative learning effects](tiktok-vote-count-positive-outcomes.md) — related

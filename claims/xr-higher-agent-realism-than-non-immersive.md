@@ -64,3 +64,4 @@ Conceptual synthesis in the technical foundation section of the review, arguing 
 - [Primary studies show no consensus on the definition of immersive learning, splitting between pedagogical/subjective and technological viewpoints](no-consensus-immersive-learning-definition.md) — related
 - [VR/XR enables psychological assessment combining ecological validity with full experimental control](vr-xr-assessment-ecological-validity-with-control.md) — related
 - [AI-integrated VR can adapt the learning environment in real time to personalize support and challenges](ai-adaptive-vr-personalization.md) — related
+- [Empathic pedagogical conversational agents incorporating affective feedback and personalised, theory-based scenarios tend to improve student motivation and perceived support](empathic-pcas-improve-motivation-support.md) — related

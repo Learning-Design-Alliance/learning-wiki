@@ -49,3 +49,4 @@ A multiinstitution study of 20 surgeons (14 experts) found "a statistically sign
 - [Gesture usage correlates with DART technical skills scores, with retraction proportion negatively associated with total DART score](gestures-correlate-dart-scores.md) — related
 - [More coagulation and hook gestures during apical dissection are found in cases with 3-month continence recovery than ongoing incontinence](coagulation-hook-gestures-continence-recovery.md) — related
 - [No statistically significant associations were found between DART domains and time to continence recovery](dart-domains-null-continence-association.md) — related
+- [VR training produced negative or partial transfer to physical performance, including disrupted putting in experts, lower dart accuracy, and only partial transfer and retention of obstacle avoidance](vr-negative-partial-transfer.md) — related

@@ -131,3 +131,4 @@ The three entries here are a review's recommendation, a practitioner account and
 - [Children who begin their education in their mother tongue make a better start and continue to perform better than those who start school in a new language](mother-tongue-better-start-better-performance.md) — related
 - [Bilingual learners may fail to notice even obvious cross-language cognates unless explicitly trained in language similarity awareness](bilinguals-miss-cognates-without-awareness-training.md) — related
 - [Linguistically relevant teaching, including L1 as a springboard for L2 acquisition, is necessary for ELL success](linguistically-relevant-teaching-l1-springboard.md) — related
+- [Foundational literacy components remain essential in bilingual contexts when coordinated across languages and supported by oral language development and cross-linguistic transfer](foundational-literacy-essential-in-bilingual-contexts.md) — related

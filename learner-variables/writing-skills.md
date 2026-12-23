@@ -13,7 +13,7 @@ generated:
 # Writing Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 275 claims (192 show a difference, 49 mixed, 34 no difference) · 169 studies (96 causal, 29 associational, 20 review, 13 quant-synthesis, 5 design, 4 theoretical, 2 qualitative), `q1`–`q4` · 50 of 169 report an effect size · 270 claims rest on one study
+> **Evidence** · 276 claims (193 show a difference, 49 mixed, 34 no difference) · 170 studies (96 causal, 29 associational, 21 review, 13 quant-synthesis, 5 design, 4 theoretical, 2 qualitative), `q1`–`q4` · 50 of 170 report an effect size · 271 claims rest on one study
 
 ## Description
 Writing skills run from the foundational to the compositional. At the foundation are the motor skills of handwriting, knowledge of letters and print, spelling, punctuation, capitalisation and writing speed. Composition is the expression of ideas in writing: setting goals for a piece, deciding on content and structure, and shaping it for an audience and purpose. Genre knowledge is knowing the elements, vocabulary and order a narrative, persuasive or informative text calls for, and argumentative reasoning is the ability to make and support a claim with evidence and judge other people's arguments. The Learner Variability Navigator covers these as five factors across early childhood, the primary and secondary grades and adult learning.
@@ -345,6 +345,7 @@ They are assessed with curriculum-based measures (copying, dictation, spelling, 
 - [Feedback effects on deep-level argumentative writing features depended on the interaction of time, feedback condition, and achievement level](../claims/deep-level-features-time-condition-achievement-interaction.md) [~M] — an instructional effect differs with it
 - [Teacher training in instructional language modification improved students' written expression and listening comprehension, but gains were not maintained](../claims/teacher-language-modification-training-effects.md) [~M] — measured as an outcome of the instruction studied
 - [Writing Instagram captions through a process approach has a positive effect on vocational high school students' English writing skill in recount text](../claims/instagram-caption-process-approach-writing-effect.md) [+M] — measured as an outcome of the instruction studied
+- [AI chatbot use in EFL contexts is associated with improvements in vocabulary acquisition, grammar mastery, and writing fluency](../claims/ai-chatbots-improve-vocabulary-grammar-writing-efl.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Wechsler Individual Achievement Test (Third Edition)** (Breaux & Frey, 2010): This multi-battery test can be used in a variety of settings to measure ability and screen for potential learning disabilities. There are extensive written expression sub-tests to analyze Composition abilities.

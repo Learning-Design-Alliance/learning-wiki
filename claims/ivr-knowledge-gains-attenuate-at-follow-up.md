@@ -60,3 +60,4 @@ Subgroup analysis of the knowledge-acquisition meta-analysis by assessment timin
 - [Knowledge change differs by content domain: dehydration knowledge declines over time while pneumonia knowledge shows no significant change](subscore-differential-acquisition-retention.md) — a narrower finding that bears on this claim
 - [Clinical virtual simulation improves nursing students' knowledge retention and clinical reasoning immediately after a lesson and 2 months later](cvs-improves-knowledge-retention-nursing.md) — related
 - [Game jam learning was associated with higher transcultural self-efficacy immediately after the intervention, but the between-group difference was not sustained six months later](game-jam-higher-transcultural-self-efficacy-immediately.md) — related
+- [Affective gains from VR-based emergency nursing training attenuate at follow-up, from three weeks to six months post-intervention](vr-affective-gain-attenuation-follow-up.md) — related

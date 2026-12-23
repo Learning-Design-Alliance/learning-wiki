@@ -50,3 +50,4 @@ This is reported in Table 1 as the purpose of Davies et al. (2021), a systematic
 - [Learners valued safe, repeatable, nonjudgmental AI practice environments that reduced anxiety and bridged the theory-practice gap](ai-simulation-safe-practice-environments.md) — related
 - [Immersive VR tracheostomy training reduced anxiety more than regular training at follow-up](vr-tracheostomy-training-reduced-anxiety.md) — related
 - [A simulation-based group showed stronger emotional and clinical preparedness and knowledge-to-practice conversion than a seminar-based comparison group](sble-group-stronger-than-seminar-eol-preparedness.md) — related
+- [A systematic review and meta-analysis of fifty-two empirical studies (2014–2024) concluded VR offers teacher education immersive, interactive, repeatable environments, while noting the evidence base remains fragmented](vr-teacher-ed-meta-analysis-52-studies.md) — related

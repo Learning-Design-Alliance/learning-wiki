@@ -67,3 +67,4 @@ The review reports, citing Dehbozorgi & Dindu (2023) and Abid et al. (2024), tha
 - [AI chatbots used as substitutes for human social support are associated with isolation, reduced well-being, and diminished belonging](ai-chatbot-substitution-loneliness-belonging.md) — related
 - [Students in ChatGPT-integrated classroom activities found ChatGPT easy to use and beneficial for learning, but did not believe it could replace instructors in addressing individual needs](chatgpt-easy-use-beneficial-not-instructor-replacement.md) — related
 - [Interviews with ChatBot-group students highlighted increased confidence, motivation, and engagement, alongside concerns about over-reliance and plagiarism](chatbot-interviews-confidence-motivation-engagement.md) — related
+- [Human-like AI features risk over-reliance and reduced critical thinking because students may misjudge the AI as emotionally intelligent](anthropomorphic-ai-overreliance-reduced-critical-thinking.md) — related

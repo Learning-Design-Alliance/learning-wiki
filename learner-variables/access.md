@@ -13,7 +13,7 @@ generated:
 # Access
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 155 claims (116 show a difference, 26 mixed, 13 no difference) · 120 studies (41 associational, 21 causal, 19 review, 18 design, 11 qualitative, 7 theoretical, 3 quant-synthesis), `q1`–`q4` · 7 of 120 report an effect size · 150 claims rest on one study
+> **Evidence** · 158 claims (119 show a difference, 26 mixed, 13 no difference) · 123 studies (41 associational, 21 causal, 21 review, 19 design, 11 qualitative, 7 theoretical, 3 quant-synthesis), `q1`–`q4` · 7 of 123 report an effect size · 153 claims rest on one study
 
 ## Description
 Whether a learner can perceive and operate the material at all: device, bandwidth, screen reader, captions, motor demands. Distinct from [digital literacy](digital-literacy.md), which is whether they can *drive* it. Access is binary in a way the other dimensions are not — a design that cannot be perceived does not teach less, it teaches nothing — which is why it is checked rather than optimised.
@@ -207,6 +207,9 @@ Whether a learner can perceive and operate the material at all: device, bandwidt
 - [Captions benefit D/deaf and hearing children equally, with no interaction between hearing status and captioning](../claims/captions-benefit-deaf-and-hearing-children-equally.md) [-M] — an instructional effect differs with it
 - [Deaf children took longer than hearing children on travel and object construction tasks on both platforms](../claims/deaf-children-slower-smile-tasks.md) [+W] — learners who differ on it differ in outcomes
 - [Accessibility was the lowest-rated quality variable because heavy audio-visual content and low-speed internet limited quick access to the modules](../claims/lms-accessibility-lowest-rating-bandwidth.md) [+W] — measured as an outcome of the instruction studied
+- [Assistive and AI-mediated technology extends access when aligned with instructional goals](../claims/assistive-ai-technology-extends-access.md) [+W] — measured as an outcome of the instruction studied
+- [Spatial audio cues with gaze-based selection and configurable contrast improve XR accessibility for visually impaired and neurodivergent learners (as reported by cited 2025 studies)](../claims/spatial-audio-gaze-configurable-contrast-xr-accessibility.md) [+M] — measured as an outcome of the instruction studied
+- [Traditional laboratory settings, because of students' dependence on visual cues, create difficulties and restrict full involvement for students with visual impairments](../claims/traditional-labs-restrict-involvement-visual-impairment.md) [+M] — an instructional effect differs with it
 
 ## The evidence by question
 

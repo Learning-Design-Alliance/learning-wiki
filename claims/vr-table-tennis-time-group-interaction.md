@@ -52,3 +52,4 @@ Mixed ANOVA with time (pre/post) as within-subjects and group (VR vs control) as
 - [In an eight-week PSAU pilot, the adaptive gamified group outperformed the control group on post-test scores](adaptive-gamified-posttest-gains-psau.md) — related
 - [No significant instruction-by-time interaction was found on the discourse completion test](dct-no-interaction-instruction-time.md) — related
 - [VR-trained novices achieve a higher overall table tennis test battery score than untrained controls](vr-training-higher-overall-test-battery-score.md) — related
+- [VR motor training improves corresponding physical skill relative to no-training controls, and adaptive VR training improved baseball batting performance beyond extra physical practice](vr-positive-transfer-physical-performance.md) — related

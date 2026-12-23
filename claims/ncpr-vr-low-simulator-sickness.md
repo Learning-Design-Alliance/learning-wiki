@@ -88,3 +88,4 @@ Safety outcome from the feasibility study (n = 32), with SSQ administered before
 - [The VRTS receives acceptable usability (SUS above 70 in both groups), tolerable cybersickness (SSQ 43.5) and high presence (PQ 180.3)](vrts-acceptable-usability-cybersickness-presence.md) — related
 - [Immersive VR is highly feasible for young adults with Down syndrome, with mild and short-lived cybersickness](vr-feasibility-down-syndrome-mild-cybersickness.md) — related
 - [VR sickness symptoms at a 'significant' level (SSQ total score 11.43) occur after VR/MR paramedic team training](vr-sickness-significant-ssq-paramedic-training.md) — reports the opposite
+- [VR interventions showed a favourable safety profile with only three mild motion sickness cases among 388 CRC participants](vr-safety-favorable-crc-review.md) — related

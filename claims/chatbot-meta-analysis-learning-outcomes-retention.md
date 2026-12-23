@@ -57,3 +57,5 @@ The review reports, citing Deng and Yu (2023), that "Chatbot technology demonstr
 - [AI yields overall learning gains that are attenuated or negative for higher-order skills, and decline under prolonged or substitutive use](ai-learning-gains-attenuated-higher-order-skills.md) — a broader claim this one bears on
 - [GAI use interacted positively with critical thinking skills in predicting in-depth learning, amplifying effects for students with high critical thinking](gai-amplifies-critical-thinking-interaction-in-depth-learning.md) — related
 - [The review reports a 32% increase in student retention rates in AI-integrated learning environments, citing prior studies](llm-ai-integrated-32-percent-retention-increase.md) — related
+- [Instructional design conditions, not the technology itself, determine whether chatbots affect critical thinking positively or negatively](instructional-design-determines-chatbot-outcomes.md) — related
+- [Cited meta-analyses report positive effects of chatbots and step-by-step tutoring on learning outcomes, indirectly supporting a Socratic chatbot model](meta-analyses-support-socratic-chatbot-model.md) — related

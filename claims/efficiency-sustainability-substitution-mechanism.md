@@ -52,3 +52,4 @@ Analytical result from the article's qualitative value-critical analysis of cont
 - [Most ITS applications augment existing mathematics teaching practices rather than transform instruction, indicating technological sophistication does not independently determine pedagogical value](its-applications-augment-not-transform.md) — related
 - [The article argues current AI tools focus on the products of learning rather than the human process of learning](ai-focus-products-not-processes.md) — related
 - [Cost reduction competencies focus on operational efficiency, resource optimization, and economic evaluation of digital health solutions](cost-reduction-digital-health-competencies.md) — related
+- [Converging moral leadership and functional efficiency makes educational reforms more sustainable, inclusive, and aligned with national learning goals, the review reports](moral-leadership-functional-efficiency-convergence-sustainable-reforms.md) — reports the opposite

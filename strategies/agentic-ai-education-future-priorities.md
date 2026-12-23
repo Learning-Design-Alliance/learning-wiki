@@ -66,6 +66,8 @@ Drawing on the converging gaps across the reviewed literature, the review recomm
 - [Future educational LLM deployments: interactive multimodal environments, collaborative teacher-AI tools, and longitudinal feedback mechanisms](llm-education-future-enhancements-strategy.md)
 - [Develop and adopt standardized guidelines for implementing and reporting LLM assessments in medical domains](standardized-llm-medical-reporting-guidelines.md)
 - [Develop pedagogical agent communication toward adaptive, adequate, relational, and logical communication using AI, affective computing, and psychometric assessment](pa-communication-development-recommendations.md)
+- [Educators follow the review's practical recommendations and pursue research on long-term impact and ethical safeguards](educator-recommendations-and-ethics-research-agenda-chatbot-efl.md)
+- [Prioritise experimental and longitudinal research on GAI's impact in Ecuadorian higher education](experimental-longitudinal-gai-ecuador-research-gap.md)
 
 ## Examples
 -

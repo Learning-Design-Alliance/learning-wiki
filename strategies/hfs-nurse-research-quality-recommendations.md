@@ -62,6 +62,7 @@ The review recommends strengthening the evidence base through "more rigorous RCT
 - [Develop standardised delivery-quality assessment using a maximum of two scores (one communication, one content-delivery)](standardised-two-score-delivery-quality-assessment.md)
 - [Evaluate teaching skills programs with valid, reliable, objective outcome measures and report results using the Kirkpatrick model](validated-outcome-measures-kirkpatrick-reporting.md)
 - [Strengthen empathy intervention research through multicentre trials, dimension-specific reporting, data triangulation and monitoring](empathy-research-design-recommendations.md)
+- [Priority research and implementation directions for VR in emergency nursing education](vr-emergency-nursing-research-priorities-strategy.md)
 
 ## Examples
 -

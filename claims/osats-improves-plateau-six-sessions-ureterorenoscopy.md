@@ -51,3 +51,4 @@ Repeated-measures simulation study of 17 medical students trained in a mock oper
 - [Subjective mental workload (NASA-TLX) declines continually across repeated ureterorenoscopy simulation sessions without plateauing in both tasks](mental-workload-declines-without-plateau-repeated-simulation.md) — related
 - [Total operative time for both ureterorenoscopy simulation tasks decreases over the training sessions](operative-time-decreases-over-training-sessions.md) — related
 - [All OSATS scores increased significantly from pre- to post-course assessment across all six training tasks](osats-scores-increased-all-tasks.md) — related
+- [Structured scoring systems show progressively higher checklist and procedure-specific scores across repeated simulation sessions](checklist-score-gains-repeated-simulation-sessions.md) — a broader claim this one bears on

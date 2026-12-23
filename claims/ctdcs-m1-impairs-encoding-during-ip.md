@@ -70,3 +70,4 @@ On the retention test blocks (Post 5 min, 6 h, 24 h), a significant main effect 
 - [ctDCS to M1 during interleaved practice does not disrupt subsequent offline consolidation, which proceeds similarly with and without stimulation](ctdcs-does-not-disrupt-consolidation.md) — related
 - [Early offline gain after interleaved practice is reduced by ctDCS: IP-Sham improves from final training block to the 5-min test while IP-ctDCS remains stable](ctdcs-reduces-early-offline-gain.md) — related
 - [Interleaved practice produces better long-term retention than repetitive practice via offline gains at 6 h and 24 h](ip-better-retention-than-rp.md) — related
+- [An external focus impaired acquisition of a novel floor routine in novices, with no clear between-group differences at one-week retention or transfer](external-focus-poorer-acquisition-floor-routine.md) — related

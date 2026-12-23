@@ -1,0 +1,52 @@
+---
+type: claim
+title: Affective gains from VR-based emergency nursing training attenuate at follow-up, from three weeks to six months post-intervention
+description: Affective gains from VR-based emergency nursing training attenuate at follow-up, from three weeks to six months post-intervention
+id: vr-affective-gain-attenuation-follow-up
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-23
+evidence_strength: weak
+newest_evidence: 2026
+sources:
+  - id: wei-liu-2026
+    resource: "https://doi.org/10.1186/s12909-026-09767-7"
+    title: "Wei Liu, Weilan Mu, Yuhao Zhang, Yiyan Su and Tianyan Yu. (2026). Virtual reality applications in emergency nursing education: a scoping review. BMC Medical Education. https://doi.org/10.1186/s12909-026-09767-7"
+    author: Wei Liu, Weilan Mu, Yuhao Zhang, Yiyan Su and Tianyan Yu
+    q: 2
+    i: "?"
+    kind: review
+    rigour: 3
+---
+
+# Affective gains from VR-based emergency nursing training attenuate at follow-up, from three weeks to six months post-intervention
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · review `r3` · `q2`
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i?` Chang et al. found self-efficacy gains significant at one week were no longer statistically significant at three weeks; two of three studies with follow-up documented attenuation of reported gains. [→ Wei Liu 2026](#wei-liu-2026)
+
+## Evidence
+
+### Wei Liu 2026
+
+Wei Liu, Weilan Mu, Yuhao Zhang, Yiyan Su and Tianyan Yu. (2026). Virtual reality applications in emergency nursing education: a scoping review. BMC Medical Education. https://doi.org/10.1186/s12909-026-09767-7
+
+`q2 · i?` · `review · r3`
+
+Quasi-experimental study (moderate-immersion 360° chemical disaster training, IG n = 32, CG n = 35) with follow-up; self-efficacy was significantly higher at one week but the advantage was not significant at three weeks. A third study reported maintained outcomes at three and six months.
+
+> "Chang et al. (2022) [19] found that self-efficacy gains observed at one week were no longer statistically significant at three weeks, suggesting that affective improvements may be susceptible to attenuation over time."
+
+## Discussion
+
+
+## Related Claims
+- [IVR knowledge benefits appear immediately post-intervention but attenuate at later follow-up](ivr-knowledge-gains-attenuate-at-follow-up.md) — related
+- [Training-related improvements were retained at post-training follow-ups, which were reported in 8/13 articles ranging from 4 days to 7 months](cbat-retention-of-learning-follow-ups.md) — related
+- [Knowledge and self-efficacy scores remained stable, while attitude scores slightly decreased from post-test to two-month follow-up among medical interns in one uncontrolled pre-post study](knowledge-self-efficacy-attitude-retention.md) — related
+- [Skill retention after simulation is rarely measured; at 2-month follow-up only the VR group maintained significant ISVS improvement](simulation-skill-retention-two-month-follow-up.md) — related
+- [Self-reported confidence gains from on-call simulation may not persist: at 6-month follow-up, confidence was lower than immediately after simulation](confidence-gains-decline-six-months-followup.md) — related

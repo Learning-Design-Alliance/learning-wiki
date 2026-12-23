@@ -68,3 +68,4 @@ The review attributes this finding to the NUSTEM primary partnerships evaluation
 - [Short series of STEM interventions show some impacts but limited evidence of lasting aspiration change](short-series-interventions-limited-aspiration-evidence.md) — related
 - [PRiSE students show lasting STEM confidence and skills effects and greater physics and STEM uptake at university three years later](prise-lasting-longitudinal-impacts.md) — related
 - [PRiSE participation moderately increases physics aspirations and confirms or maintains already-high STEM aspirations, with 80 ± 8% of students reporting positive influence](prise-aspirations-physics-stem.md) — a narrower finding that bears on this claim
+- [Primary students' self-reported STEM career aspirations rose from pre-test to post-test after a role model-based science show, in one single-group pre-post study](science-show-increased-stem-career-aspirations.md) — a narrower finding that bears on this claim

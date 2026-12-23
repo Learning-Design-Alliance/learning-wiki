@@ -68,3 +68,4 @@ The guide's summary, in Recommendation 1's carry-out section, of studies contras
 - The literature review reports multiple ways YouTube can support language learning, including listening skills, reading comprehension and learner autonomy — related
 - [Code-related skills remain important predictors throughout development even as oral language gains importance for comprehension](code-related-skills-remain-important-throughout.md) — related
 - [Heritage-language phonological, morphological, and comprehension skills transfer to learning to read in English](heritage-language-skills-transfer-english-literacy.md) — reports the opposite
+- [Foundational literacy components remain essential in bilingual contexts when coordinated across languages and supported by oral language development and cross-linguistic transfer](foundational-literacy-essential-in-bilingual-contexts.md) — reports the opposite

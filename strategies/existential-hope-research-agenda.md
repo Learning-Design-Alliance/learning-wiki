@@ -43,6 +43,7 @@ The article recommends a two-step empirical agenda. First, develop a psychometri
 - [Adopt a staged research agenda: measure the three belief dimensions, test incremental validity, and run component-level and person-centered tests](possibility-mindset-staged-research-agenda.md)
 - [Conduct longitudinal, culturally grounded, structurally informed research and develop Ubuntu-informed instruments in African and Global South higher education](culturally-grounded-structural-research-agenda.md)
 - [Test PESPAAP with mediation models, SEM, and compositional data analysis](pespaap-testing-analyses-strategy.md)
+- [Develop and validate an HPE-specific teacher engagement framework grounded in established psychological causal models rather than a single unified model](hpe-specific-teacher-engagement-framework-strategy.md)
 
 ## Examples
 -

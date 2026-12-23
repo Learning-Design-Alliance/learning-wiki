@@ -15,7 +15,7 @@ grain_size: course
 # Blended Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 157 claims (108 for, 46 mixed, 3 against) · 108 studies (62 causal, 16 quant-synthesis, 12 associational, 7 review, 4 qualitative, 4 design, 3 theoretical), `q1`–`q4` · 28 of 108 report an effect size · 152 claims rest on one study
+> **Evidence** · 159 claims (109 for, 47 mixed, 3 against) · 109 studies (62 causal, 17 quant-synthesis, 12 associational, 7 review, 4 qualitative, 4 design, 3 theoretical), `q1`–`q4` · 29 of 109 report an effect size · 154 claims rest on one study
 
 ## Description and scope
 
@@ -184,6 +184,8 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Blended practicum students reported significantly lower use of avoidance coping than conventional practicum students](../claims/blended-practicum-lower-avoidance-coping.md) [+W] — attached 2026-12-17 from Tsai Li-Hung et al. (2026), which proposed "Preserve sufficient supervised in-person hospital practicum while strategically integrating flexible online learning components and reflective debriefing into clinical practicums"; tests this page's relationship.
 - [Blended practicum students reported significantly higher self-reported clinical competence on the management, self-growth, and positiveness subscales](../claims/blended-practicum-higher-self-reported-competence.md) [+W] — attached 2026-12-17 from Tsai Li-Hung et al. (2026), which proposed "Preserve sufficient supervised in-person hospital practicum while strategically integrating flexible online learning components and reflective debriefing into clinical practicums"; tests this page's relationship.
 - [No statistically significant difference in overall perceived stress between conventional and blended nursing practicum groups](../claims/blended-practicum-no-overall-stress-difference.md) [~W] — attached 2026-12-17 from Tsai Li-Hung et al. (2026), which proposed "Preserve sufficient supervised in-person hospital practicum while strategically integrating flexible online learning components and reflective debriefing into clinical practicums"; tests this page's relationship.
+- [Blended learning is associated with higher course-specific theoretical knowledge test performance than traditional face-to-face teaching (SMD = 1.30, very low certainty)](../claims/blended-learning-test-performance-smd-1-30.md) [+W] — attached 2026-12-23 from Man Li et al. (2026), which proposed "Consider blended learning as a course-design option, with online time for preparation/review and face-to-face time for interaction and practical work"; tests this page's relationship.
+- [Effects of blended learning on test performance are highly heterogeneous, with the prediction interval crossing the null](../claims/blended-learning-performance-heterogeneity-prediction-interval.md) [~W] — attached 2026-12-23 from Man Li et al. (2026), which proposed "Consider blended learning as a course-design option, with online time for preparation/review and face-to-face time for interaction and practical work"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

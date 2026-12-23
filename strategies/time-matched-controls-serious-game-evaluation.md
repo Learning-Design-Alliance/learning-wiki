@@ -46,6 +46,7 @@ The article recommends that future evaluations of serious-game add-ons use time-
 - [Use controlled designs with larger samples to confirm preclinical psychomotor training effects](controlled-designs-for-preclinical-psychomotor-training-research.md)
 - [Use serious games with unlimited-time access for teaching assessment of distressing clinical content](serious-game-strategy-distressing-clinical-content.md)
 - [Design future serious gaming/gamification studies as theory-driven, adequately powered RCTs with validated outcome tools, including low- and middle-income settings](future-serious-gaming-research-recommendations.md)
+- [Design recommendations for school-based VR studies: physical outcomes, time-matched active comparisons, masked assessors, delayed retention tests, untrained transfer tasks, adequate samples, and separating VR from gamification](school-based-vr-study-design-recommendations.md)
 
 ## Examples
 -

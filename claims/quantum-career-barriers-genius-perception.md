@@ -74,3 +74,4 @@ Focus group participants also identified opportunities: anticipated growth in qu
 - [Through independent project exploration, students developed the ability to explain quantum technologies and their limitations, going further than directed assignments would likely have achieved](independent-projects-built-technology-understanding.md) — related
 - [Researching medical applications for a quantum vision poster shifted some premed-oriented high-school students' career perspectives toward quantum technologies in medicine](vision-poster-shifted-premed-perspectives.md) — related
 - [Fields perceived to require innate brilliance are male-dominated, and fixed mindsets disproportionately harm girls' math performance](brilliance-beliefs-linked-to-male-dominated-fields.md) — related
+- [Focus groups identified perceived danger of science jobs as a deterrent, raised equally by boys and girls](perceived-danger-deters-stem-jobs.md) — related

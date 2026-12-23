@@ -51,3 +51,4 @@ Across the 51 included trials, 44 were conducted in high-income countries and 7 
 - [School belonging research is geographically concentrated in WEIRD contexts, with entire world regions virtually absent from the evidence base](weird-concentration-school-belonging-research.md) — related
 - [Constantly changing, regionally varying COVID-19 guidelines were handled in VPs by open questions with feedback linking to up-to-date global guidelines](open-questions-guideline-links-for-changing-context.md) — related
 - [Evidence on HMDs in medical education comes overwhelmingly from high-income countries](hmd-evidence-scarce-in-lmics.md) — related
+- [Evidence on IVR in health sciences education is limited from low- and middle-income countries, and few studies evaluate long-term retention or transfer to clinical practice](ivr-lmic-and-retention-transfer-evidence-gaps.md) — related

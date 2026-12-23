@@ -57,6 +57,7 @@ This strategy packages the eight best practices Digital Promise identified for d
 - [Adopt AI incrementally in waves from simple to complex tasks, on free-tier tools, with mandatory multi-step human review before any document is issued](incremental-free-tier-ai-adoption-with-triple-review.md)
 - [Distinguish academic AIED from the commercial sector and develop ways to hold the sector to account](distinguish-academic-aied-from-commercial-sector.md)
 - [Engage both data professionals and teaching professionals, and involve students, in LA data use](engage-data-and-teaching-professionals-involve-students.md)
+- [Educators can adopt MITE incrementally, starting with an independent TPACK-informed Phase 1 investigation before any technical development](mite-incremental-adoption-phase1-first.md)
 
 ## Examples
 -

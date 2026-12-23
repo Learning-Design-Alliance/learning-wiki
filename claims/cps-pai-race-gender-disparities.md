@@ -59,3 +59,4 @@ Disaggregated PAI analysis (Figure 2, Table A.2): Asian/Pacific Islander young w
 - [College aspirations doubled between 1980 and 2002 while readiness and completion gaps by race, ethnicity, and income persisted or widened](college-aspirations-doubled-readiness-gaps-persist.md) — related
 - [Pre-med aspiration, excitement about learning, and competitiveness each predict higher engagement; gender, race, and most pre-college measures do not](motivation-and-background-predictors-engagement.md) — related
 - [The Akamai Internship Program maintains an 83% retention rate across 144 participants from underrepresented groups](akamai-program-retention-diversity.md) — related
+- [Black student fathers withdraw from college before earning a degree at nearly 75%, more than double the rate for all undergraduate students](black-student-fathers-withdrawal-rate-75-percent.md) — related

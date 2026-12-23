@@ -69,3 +69,4 @@ The article reports, citing Droop and Verhoeven (2003), that bilingual Turkish-D
 - The literature review reports multiple ways YouTube can support language learning, including listening skills, reading comprehension and learner autonomy — related
 - [Code-related skills remain important predictors throughout development even as oral language gains importance for comprehension](code-related-skills-remain-important-throughout.md) — related
 - [No evidence of an increasing role for oral language across time relative to code-related skills](no-increasing-oral-language-role-over-time.md) — related
+- [Foundational literacy components remain essential in bilingual contexts when coordinated across languages and supported by oral language development and cross-linguistic transfer](foundational-literacy-essential-in-bilingual-contexts.md) — related

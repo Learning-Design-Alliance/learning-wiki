@@ -201,3 +201,4 @@ A meta-analysis of 50 controlled evaluations of intelligent computer tutoring sy
 - [The authors report AI-Tutor outperforms state-of-the-art baselines on engagement, retention, and final outcomes in a large-scale empirical evaluation](ai-tutor-outperforms-baselines-large-scale-evaluation.md) — a narrower finding that bears on this claim
 - [Intelligent tutoring systems and adaptive platforms improve mastery of pharmacology and pathophysiology through real-time gap detection and personalized remediation](its-adaptive-platforms-domain-knowledge.md) — a broader claim this one bears on
 - [Computer-aided instruction for multiple component reading skills shows no benefit for secondary school students](cai-reading-secondary-no-benefit.md) — reports the opposite
+- [AI tutors can improve student retention by up to 21% through personalized, adaptive feedback (review synthesis)](ai-tutors-retain-up-to-21-percent.md) — related

@@ -52,3 +52,4 @@ Synthesis across the 20 included CRM-type team training evaluation studies in ac
 - [CRM training in acute care produces a large effect on behaviours (d=1.25)](crm-training-large-behaviour-effect-acute-care.md) — reports the opposite
 - [CRM training in acute care produces large effects on participants' knowledge (d=1.05)](crm-training-large-knowledge-effect-acute-care.md) — related
 - [CRM training in acute care produces only a small effect on attitudes (d=0.22)](crm-training-small-attitude-effect-acute-care.md) — related
+- [Most controlled studies of simulation-based team training in acute care report improvements in at least one outcome domain, but effects are inconsistent across studies](sbtt-inconsistent-improvement-controlled-studies.md) — reports the opposite

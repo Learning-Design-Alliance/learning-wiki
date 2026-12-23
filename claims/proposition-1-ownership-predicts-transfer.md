@@ -54,3 +54,4 @@ This is a theoretical proposition from a conceptual article, not an empirical re
 - [Engagement remains an observable and evidential proxy for learning that AI has not broken, though it is not invulnerable](engagement-surviving-proxy.md) — related
 - [The article proposes an empirical validation agenda: comparing perceived competence under LLM-assisted versus unaided conditions, with measurement frameworks and longitudinal designs](llm-fallacy-empirical-validation-agenda.md) — related
 - [RAIL-Ed's integrative commitment holds that the absence of any pillar produces a characteristic pedagogical failure](rail-ed-integrative-failure-modes.md) — related
+- [The proposed XR design guidelines are theoretically motivated design propositions not yet empirically validated](xr-guidelines-not-yet-empirically-validated.md) — related

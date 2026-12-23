@@ -55,3 +55,4 @@ Thematic review of 31 empirical studies on PA communication. The review identifi
 - [Pedagogical agents show a small-to-moderate but non-significant effect on learners' utility beliefs (g = 0.34, p = 0.05)](pa-non-significant-utility-beliefs.md) — related
 - [At the interpersonal level, pedagogical agents scaffold learning by giving feedback, prompts, hints, and task-related messages](pa-interpersonal-scaffolding-feedback-prompts.md) — related
 - [Metacognitive support delivered via a pedagogical agent in a flipped classroom produces statistically significantly higher self-regulation skills than no such support](pedagogical-agent-metacognitive-support-raises-self-regulation.md) — a narrower finding that bears on this claim
+- [Empathic pedagogical conversational agents incorporating affective feedback and personalised, theory-based scenarios tend to improve student motivation and perceived support](empathic-pcas-improve-motivation-support.md) — related

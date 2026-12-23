@@ -64,3 +64,4 @@ Systematic review of 18 studies (1204 screened) validating neurosurgical simulat
 - [A VR hip arthroscopy simulator achieves acceptable realism ratings in all assessed domains except soft-tissue tactile feedback](vr-hip-arthroscopy-simulator-face-validity-realism.md) — a narrower finding that bears on this claim
 - [Expert assessment of simulator fluoroscopic images shows preliminary face validity (median similarity 4 of 5)](simulator-fluoroscopic-face-validity-preliminary.md) — related
 - [Free-hand VR interaction yields significantly lower haptic realism ratings than controller, tangible, and real-world training](free-hand-vr-lowest-haptic-realism.md) — a narrower finding that bears on this claim
+- [IVR implementation in health sciences education faces challenges of cybersickness, limited haptic feedback, high costs and inconsistent outcome measures](ivr-implementation-challenges-cybersickness-cost-outcome-measures.md) — related

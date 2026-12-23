@@ -53,6 +53,7 @@ As part of its third contribution, the paper recommends that implementations of 
 - [Design AI mediators with negotiable intervention, participant-controlled synthesis, and transparent role transitions that preserve human ownership of team decisions](negotiable-transparent-ai-mediation-design.md)
 - [Deploy agentic AI in education with transparency about agentic decisions, human oversight and institutional responsibility](responsible-deployment-transparency-human-oversight-agentic-ai.md)
 - [Treat equity and student access to technology and materials as a primary constraint in remote and hybrid lab course design](equity-first-remote-lab-design.md)
+- [Integrate generative AI chatbots into ESL/EFL as complementary mediators under teacher-led, instructionally planned, ethically governed practice](teacher-mediated-human-centered-chatbot-integration-strategy.md)
 
 ## Examples
 -

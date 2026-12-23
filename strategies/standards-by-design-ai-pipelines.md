@@ -45,6 +45,7 @@ The report recommends standards-by-design: embedding checklists and audit hooks 
 - [Staged institutional implementation: audit interactions, map to teaming levels, build AI literacy, co-design, and evaluate iteratively](staged-teacher-ai-teaming-implementation.md)
 - [Embed verification routines and cognitive forcing functions into AI-supported learning tasks](verification-routines-cognitive-forcing-ai-tasks.md)
 - [Embed dyslexia accessibility guidelines in AI-generated worksheet generation](dyslexia-accessibility-guidelines-in-generation.md)
+- [Instrument XR learning analytics through construct-mapped event dictionaries with triangulated candidate indicators and ethics compliance](xapi-event-dictionary-construct-triangulation-strategy.md)
 
 ## Examples
 -

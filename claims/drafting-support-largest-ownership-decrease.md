@@ -66,3 +66,4 @@ Pre-planned contrast C3 directly comparing ai plan to ai revision on the ownersh
 - [Planning-stage AI ideas were often redundant with or rejected in favor of writers' own ideas: idea attribution was 17.8% among users versus 2.9% among non-users, but ownership did not differ between users and non-users within ai plan.](planning-ai-ideas-redundant-unused.md) — related
 - [ChatGPT-assisted students reported substantially lower ownership of their submitted code across self-attributed ownership, psychological ownership, and authorship attribution](chatgpt-lower-code-ownership.md) — related
 - Evaluators attribute substantially less ownership to writers who used GenAI ideas, but impose only a marginal profit-sharing penalty — related
+- [L2 learners use ChatGPT more during planning and idea generation than during grammar and text editing in writing tasks, per Hwang et al. (2025)](chatgpt-writing-stage-use-planning-over-editing.md) — related

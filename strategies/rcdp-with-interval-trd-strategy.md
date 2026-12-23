@@ -53,6 +53,7 @@ The article recommends that future simulation training trial a combined strategy
 - [Embed short, high-frequency RCDP-based interprofessional simulation sessions early in undergraduate health curricula](embed-rcdp-ipse-sessions-undergraduate.md)
 - [Rapid cycle deliberate practice: repeat the same simulation three times with instructor micro-debriefs, stopping and restarting when critical actions are omitted](rcdp-repeat-with-micro-debriefs-strategy.md)
 - [Provide three kinds of feedback during simulation-based skill acquisition: automatic simulator feedback, instructor feedback during training, and post-session debriefing](three-source-feedback-simulation-skill-acquisition.md)
+- [Apply Rapid Cycle Deliberate Practice to interprofessional emergency undocking training with facilitator-interrupted cycles and performance-based progression](rcdp-emergency-undocking-training-strategy.md)
 
 ## Examples
 -

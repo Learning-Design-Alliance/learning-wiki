@@ -49,3 +49,4 @@ Single-blind RCT of 44 nursing students randomized to VR CPR (n = 23) or BLS (n 
 - [Compression depth differed only marginally between groups and compression rate, relaxation rate, and depth accuracy showed no significant differences](vr-cpr-compression-depth-rate-no-difference.md) — related
 - [BLS-certified nursing students cannot adequately perform CPR compressions and ventilations at pretest](bls-certified-students-fail-cpr-pretest.md) — related
 - [CPR knowledge improved significantly in both VR CPR and BLS groups with no significant between-group difference](vr-cpr-knowledge-gains-equal-to-bls.md) — related
+- [VR psychomotor advantages in emergency nursing training are task-specific: large gains for CPR hand positioning but no significant between-group differences for decontamination skills](vr-psychomotor-task-specific-emergency-nursing.md) — possibly the same claim (merge candidate)

@@ -47,3 +47,4 @@ Practical-test secondary outcome in the non-inferiority RCT: respiratory frequen
 ## Related Claims
 - [VR students more often correctly observed respiratory frequency than traditional-practice students, while other individual ABCDE observations were similar](vr-respiratory-frequency-observation-advantage.md) — reports the opposite
 - [Individual self-practice of the ABCDE approach in an immersive and interactive VR application is non-inferior to individual self-practice with traditional equipment for first-year medical and nursing students](vr-self-practice-abcde-non-inferior.md) — related
+- [Immersive VR produced cognitive knowledge outcomes non-inferior to conventional physical training for ABCDE assessment, with differences of 2.3 to 7.8 percentage points within a pre-specified 13% margin](vr-abcde-knowledge-non-inferiority-berg.md) — reports the opposite

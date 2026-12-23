@@ -51,3 +51,4 @@ Pearson correlation analysis (Table 5) in the 48-student eye-tracking experiment
 - [Fixation duration average significantly differentiated the tasks, with the highest value for task MATH1](fixation-duration-differentiates-tasks.md) — a narrower finding that bears on this claim
 - [Rate indicators contributed more to the model than either count or duration indicators](rate-indicators-outweigh-count-duration.md) — related
 - [Subjective and behavioural criteria yield discrepant task-difficulty classifications, most extremely for tasks ALG2 and MATH1](subjective-behavioural-difficulty-classification-discrepancy.md) — related
+- [Eye-tracking metrics respond differentially to time pressure versus task complexity in maritime tasks](eye-metrics-sensitive-time-pressure-versus-task-complexity.md) — related

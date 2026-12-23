@@ -56,3 +56,5 @@ Thematic synthesis of gaps in this conceptual review of 39 articles. The review 
 - [Parental and teacher attitudes and technology infrastructure costs are barriers to adopting games in schools](barriers-to-dgbl-adoption-attitudes-and-infrastructure.md) — related
 - [Flipped classroom implementation faces challenges of insufficient training, technology access, and teacher motivation linked to salary cuts](fc-implementation-challenges-palestine.md) — a narrower finding that bears on this claim
 - [Implementation of immersive technologies in education faces challenges of high costs, technological literacy, and curricular integration](immersive-tech-implementation-challenges.md) — related
+- [Integrating pedagogy, accessibility, and analytics in one XR design artifact increases conceptual and organizational adoption overhead](framework-breadth-adoption-overhead-tradeoff.md) — related
+- [Review identifies teacher training, cost and infrastructure, and student data privacy as the main challenges for VR in inclusive education](vr-inclusion-challenges-training-cost-privacy.md) — related

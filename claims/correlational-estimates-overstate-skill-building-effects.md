@@ -64,3 +64,4 @@ Randomized cluster trial of the TRIAD preschool math curriculum (42 schools rand
 - [Regression, AR(1), and AR(2) models consistently overestimate the long-run treatment impacts of early math interventions](ar-models-overestimate-long-run-impacts.md) — related
 - [Early math intervention effects fadeout substantially, with 45% to 79% of original impacts decaying in the first year after end of treatment](early-math-intervention-fadeout-45-79-percent.md) — related
 - [Abecedarian children receiving both preschool and school-age intervention surpassed preschool-only peers by one-third of a standard deviation at age 8, with the advantage fading by age 21](abecedarian-extended-intervention-dosage-effect.md) — related
+- [Evidence against skill decay as the primary cause of fade-out](evidence-against-skill-decay-forgetting.md) — related

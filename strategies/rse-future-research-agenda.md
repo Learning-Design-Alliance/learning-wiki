@@ -48,6 +48,7 @@ The review's forward-looking agenda for the field: "Future research should seek 
 - [Adopt consistent PAL terminology based on the six proposed groupings and expand MeSH terms](consistent-pal-terminology-mesh-expansion-strategy.md)
 - [Report control-condition context fully and adapt comparative methods to information completeness](report-control-context-recommendations.md)
 - [Future research should focus on the noticing–knowledge–beliefs interplay, expertise characteristics, and clear terminology to reduce the jingle-jangle fallacy](future-noticing-research-interplay-terminology-strategy.md)
+- [Prioritise standardised evaluation methods, cost-effectiveness analysis and resource-constrained contexts in future IVR education research](ivr-research-priorities-standardised-evaluation-lmic.md)
 
 ## Examples
 -

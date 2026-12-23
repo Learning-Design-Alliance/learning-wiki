@@ -51,3 +51,4 @@ Meta-analysis covering the two studies reporting neonatal hypoxic ischemic encep
 - [Obstetric team training is associated with reduced delay of birth at emergency cesarean section (decision-to-delivery time excess of 30 min), with very low certainty evidence](obstetric-team-training-reduces-decision-to-delivery-delay.md) — related
 - [Multidisciplinary simulation training for shoulder dystocia reduced neonatal brachial plexus injury rates (RR 0.37), but the effect declined over time](shoulder-dystocia-simulation-brachial-plexus-reduction.md) — related
 - [Prior observational studies of PROMPT training reported large reductions in adverse perinatal outcomes, motivating the randomised evaluation](prompt-observational-outcome-improvements.md) — related
+- [Simulation-based team training improved morbidity outcomes in 3 of 8 controlled studies](sbtt-morbidity-three-of-eight-improved.md) — related

@@ -42,6 +42,7 @@ The dialogue's contributors converge on institutional actions: developing inclus
 ## Related Strategies
 
 - [Strengthen institutional policies, ethics education, verification, disclosure, and data protection to support ethical GenAI use](institutional-strategies-ethical-genai-use.md)
+- [Institutional governance: clear academic integrity guidelines, transparent AI disclosure norms and responsible data governance](institutional-ai-governance-guidelines.md)
 
 ## Examples
 -

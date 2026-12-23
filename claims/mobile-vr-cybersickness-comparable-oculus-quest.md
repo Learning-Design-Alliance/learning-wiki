@@ -50,3 +50,4 @@ The review reports Isham et al.'s Simulation Sickness Questionnaire comparison a
 - [Reported barriers to the VR session include headset ergonomics and occasional motion sickness](vr-barriers-headset-ergonomics-motion-sickness.md) — related
 - [Physical symptoms such as dizziness and nausea are common during VR MCI training and can degrade training quality for some users](vr-mci-training-physical-symptoms.md) — related
 - [Students report technical and comfort difficulties with VR head-mounted displays, including for glasses wearers](vr-headset-setup-difficulties-librarian-students.md) — related
+- [Device-specific patterns: HTC users more frequently reported physical discomfort while Oculus users more frequently encountered technical glitches](htc-oculus-device-specific-vr-discomfort-glitches.md) — related

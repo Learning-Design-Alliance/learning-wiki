@@ -59,3 +59,4 @@ Linear mixed-effects modelling of 31,950 fixations with participants and videos 
 - [Expert golfers showed fewer but longer visual fixations in a virtual green-reading task](expert-golfers-fewer-longer-fixations-green-reading.md) — related
 - [Experienced drivers did not outperform inexperienced drivers in speed reduction or collisions during simulated hazard perception](no-expertise-difference-simulated-hazard-perception.md) — related
 - [Mean gaze duration shows no significant difference across interface interest areas](aoi-gaze-duration-null.md) — related
+- [Attributed finding: longer fixation on an area is associated with poorer reading performance, though technical constraints and a small sample limited the study's accuracy](longer-fixation-poorer-reading-performance.md) — related

@@ -57,3 +57,4 @@ The committee assigned a grade of Not Assignable for dose-response due to "heter
 - [In acute interventions, shorter exercise bouts are associated with greater improvements in attention and cognitive flexibility](acute-shorter-bouts-more-effective.md) — reports the opposite
 - [The authors' hypothesis that acute cognitive effects of short exercise bouts accumulate over time was not confirmed](acute-exercise-effects-do-not-accumulate-9-weeks.md) — a narrower finding that bears on this claim
 - [Evidence is insufficient on whether curriculum-integrated PA breaks or content-free PA breaks more effectively improve academic performance in children](pa-breaks-academic-performance-evidence-gap.md) — a narrower finding that bears on this claim
+- [VR intervention dosage varied enormously across CRC studies, reflecting the absence of an evidence-based dose-recommendation system](vr-dosing-heterogeneity-no-dose-recommendation.md) — related

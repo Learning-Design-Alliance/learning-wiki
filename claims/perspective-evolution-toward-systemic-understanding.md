@@ -55,3 +55,4 @@ Theme 4 traced how transformative patient encounters, Asian American identity de
 - [Supporters and non-supporters of race-conscious admissions differed in whether they viewed race and socioeconomic status as intertwined structural forces or separate variables](intersectional-versus-separate-race-ses-views.md) — related
 - [Prenatal clinicians report increased empathy and understanding of patient behavior through TIC learning](tic-increased-empathy-prenatal-clinicians.md) — related
 - [Widespread misunderstanding of race-conscious admissions practices exists, particularly among unsupportive physicians, including those with admissions experience](widespread-misunderstanding-race-conscious-admissions-unsupportive.md) — related
+- [Reverse mentoring promoted perspective transformation through experiential dialogue rather than simple knowledge transfer](reverse-mentoring-perspective-transformation.md) — related

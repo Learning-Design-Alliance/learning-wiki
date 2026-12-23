@@ -45,6 +45,7 @@ The review closes by offering guidance for practice and research, stating that "
 - [Future research should include long-term RCTs with adequate sample sizes, standardized outcome measures, and cost-effectiveness analyses](strategy-long-term-rcts-standardized-outcomes-arvr.md)
 - [Direct future VR/AR-supported K-12 STEM research and development toward underexplored subjects, immersive devices, senior high schools and 21st-century skills](vr-ar-k12-stem-six-research-agendas.md)
 - [Use mobile game-based learning findings to guide practice and pursue smartphone-enabled virtual reality and design-pedagogy-impact research directions](mgb-practice-and-future-directions.md)
+- [Educators follow the review's practical recommendations and pursue research on long-term impact and ethical safeguards](educator-recommendations-and-ethics-research-agenda-chatbot-efl.md)
 
 ## Examples
 -

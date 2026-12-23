@@ -53,3 +53,4 @@ Meta-analysis of 5 trials using skills as the outcome measure; all included tria
 - [VR instruction raises nursing students' academic satisfaction more than control teaching modalities (SMD = 1.14)](vr-raises-nursing-student-satisfaction.md) — related
 - [Virtual simulations and mannequins or real persons show no significant difference in improving knowledge in medical and nursing education](vs-mannequin-rp-no-difference-knowledge.md) — related
 - [VR instruction improves nursing students' theoretical knowledge more than traditional teaching methods (SMD = 0.97)](vr-improves-nursing-theoretical-knowledge.md) — related
+- [Pooled across both outcome domains, VR significantly improves objectively assessed learning outcomes versus traditional methods (SMD = 0.65, 24 datasets)](vr-overall-pooled-effect-smd-065.md) — related

@@ -1,0 +1,12 @@
+{"universe": "arxiv-education-research--2026-12-23", "source": "arxiv", "query": "DataCite arXiv records created since 2026-11-02, filtered as the universe: categories contains physics.ed-ph; or primary in cs.CY, cs.HC, cs.AI, cs.CL, cs.LG, stat.AP and title+abstract match ARXIV_EDU and ARXIV_OUTCOME", "note": "arXiv papers registered since the universe's last file (less 45 days), from DataCite", "refresh_of": "arxiv-education-research", "since": "2026-11-02", "built": "2026-12-23", "members": 11}
+{"id": "arxiv-2612.34859", "title": "A New Assessment of Undergraduates' Use and Integrity Perceptions of AI for Homework: A Cross-National Validation of Paired Scales", "year": 2026, "doi": null}
+{"id": "arxiv-2612.32343", "title": "Local Hire, Global Model: A Cross-National Conjoint Experiment on Applicant Identity and Recruiter Instructions in LLM-Assisted Screening", "year": 2026, "doi": null}
+{"id": "arxiv-2612.31569", "title": "Tracing Temporal Profiles of Self-Regulated Learning in AI-Scaffolded Multi-Source Writing", "year": 2026, "doi": null}
+{"id": "arxiv-2612.27331", "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation", "year": 2026, "doi": null}
+{"id": "arxiv-2612.32378", "title": "Staged directed acyclic graphs for context-specific causal discovery in health data", "year": 2026, "doi": null}
+{"id": "arxiv-2612.34758", "title": "Behavioral Change Supervision for Sequential Decision Making", "year": 2026, "doi": null}
+{"id": "arxiv-2612.35248", "title": "EVERA: Data-Free Self-Evolution of Unified Multimodal Models through Verifiable Experience", "year": 2026, "doi": null}
+{"id": "arxiv-2612.29038", "title": "daVinci-Searcher: Eliciting Deep Research Capabilities Data Efficiently", "year": 2026, "doi": null}
+{"id": "arxiv-2612.30115", "title": "Why Does Rewriting Pretraining Data Improve Generalization?", "year": 2026, "doi": null}
+{"id": "arxiv-2612.34262", "title": "More Evidence to Build Than to Answer: The Sufficiency-Necessity Gap in Task Synthesis for Multimodal Search Agent Post-Training", "year": 2026, "doi": null}
+{"id": "arxiv-2612.31665", "title": "When Does Fine-Tuning Help Tabular Foundation Models?", "year": 2026, "doi": null}

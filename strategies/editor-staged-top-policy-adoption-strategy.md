@@ -53,6 +53,7 @@ The article recommends that editors, publishers, and editorial committees at edu
 - [Share all study materials on open repositories to enhance reproducibility and transparency](share-study-materials-open-repositories.md)
 - [Reduce systematic bias in published findings through pre-registration of analysis plans and registration and reporting of all study results](preregistration-and-full-results-reporting-strategy.md)
 - [Use standardized supplemental websites to resolve the tension between complete reporting and print space limits](supplemental-websites-for-complete-reporting.md)
+- [Adopt XR in bounded stages and publish results, including inconvenient findings](bounded-xr-implementation-publish-inconvenient-findings.md)
 
 ## Examples
 -

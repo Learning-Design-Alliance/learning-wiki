@@ -55,6 +55,7 @@ The review proposes a ten-item checklist guiding institutions through adopting v
 - [Expand low-cost case-based tele-education to other emerging ICUs using a train-the-trainer model](train-the-trainer-tele-education-expansion.md)
 - [Adopt HMD VR simulation to expand surgical training access for institutions without bioskills labs](hmd-vr-institutional-simulation-access-strategy.md)
 - [Tiered community-hospital adaptation: retain the PBL+CBL closed loop, omit 3D reconstruction content](community-hospital-cttm-omission-adaptation.md)
+- [Adopt mentorship as a supplementary strategy in resource-constrained perioperative education, adapted to institutional needs, with peer mentoring as a promising model](peer-mentoring-supplementary-strategy-resource-constrained-perioperative.md)
 
 ## Examples
 -

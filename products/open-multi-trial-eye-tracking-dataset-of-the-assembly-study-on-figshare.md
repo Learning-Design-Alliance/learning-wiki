@@ -24,7 +24,7 @@ A publicly released dataset of eye-tracking sequences from novice and expert air
 ### Claims
 
 - [Novice gaze sequences develop expert k-mer patterns significantly over repeated assembly trials](../claims/novice-gaze-develops-expert-kmer-patterns.md) [+W]
-- [In one uncontrolled pre-post study, learning behavior was more evident in gaze patterns of k ≥ 2 than in traditional eye-tracking metrics such as fixation duration](../claims/kmer-more-evident-than-traditional-et-metrics.md) [+W]
+- [Across novices' repeated assembly trials, learning behavior was more evident in gaze patterns of k ≥ 2 than in traditional eye-tracking metrics such as fixation duration](../claims/kmer-more-evident-than-traditional-et-metrics.md) [+W]
 - [Expert gaze behavior in the assembly task is dominated by a few k-mer patterns, while novice gaze is more broadly distributed](../claims/expert-gaze-dominated-by-few-kmer-patterns.md) [+W]
 - [In one uncontrolled pre-post study, novice frequencies of the four analyzed gaze patterns moved towards the expert reference over eight trials of task practice](../claims/gaze-patterns-converge-to-expert-plateau.md) [+W]
 

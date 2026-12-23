@@ -52,6 +52,7 @@ The article recommends that VLC research follow the Belmont Report principles: "
 - [Pursue open AIED-in-MOOCs research directions: sensing-based affective modeling for embodied adaptive learning and MOOC data visualization for stakeholder feedback](ai4moocs-open-research-directions.md)
 - [Three-level data protection mechanism for AI-SP privacy, informed consent, and legal risk management](ai-sp-three-level-data-protection.md)
 - [Six APA-informed ethical considerations for integrating AI into systemic practice](apa-informed-ethical-considerations-ai-integration.md)
+- [Educators follow the review's practical recommendations and pursue research on long-term impact and ethical safeguards](educator-recommendations-and-ethics-research-agenda-chatbot-efl.md)
 
 ## Examples
 -

@@ -94,3 +94,4 @@ Paired-samples t-test on perceived mental effort; the with condition reported lo
 - [MLM students report more positive perceptions of instructor clarity, class atmosphere, and effective use of class time than non-MLM students despite identical instructors and in-class activities](mlm-students-better-perceptions-of-instruction.md) — related
 - [An ARS creates a more interactive, positive learning atmosphere even when it does not raise exam scores](ars-positive-learning-atmosphere.md) — related
 - [Lower-achieving students perform better on quizzes after instructor-only videos, while higher-achieving students perform equivalently](lower-gpa-students-better-instructor-only-videos.md) — related
+- [Instructor-designed AI showed no statistically significant effect on student satisfaction measured by course evaluations](no-satisfaction-effect-instructor-ai.md) — related

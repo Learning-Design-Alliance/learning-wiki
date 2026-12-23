@@ -94,3 +94,4 @@ Participants described ASR benefits, including "a safe space to practice speakin
 - [Crowdsourced videos exhibit significant diversity in presentation format, language style, and pedagogical approach](crowdsourced-video-multidimensional-diversity.md) — related
 - [The voice recognition system in the VR module was highly accurate, with incorrect NLP interpretations affecting under 2% of scoring modifications](vr-voice-recognition-high-accuracy.md) — related
 - [Hello English covers all four language skills with voice recognition and mostly works offline, but is mobile-only](hello-english-four-skills-offline.md) — related
+- [Interaction relying only on children's speech remains out of reach for current speech recognition engines under realistic interaction conditions](child-speech-recognition-out-of-reach.md) — related

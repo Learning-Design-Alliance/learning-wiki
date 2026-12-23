@@ -55,6 +55,8 @@ The review's forward-looking recommendations urge researchers to move "beyond is
 - [Prioritize longitudinal, equity-focused, and comparative research on AI-driven micro-credentialing](ai-microcredential-research-agenda.md)
 - [Diversify Scandinavian ECEC research methods by incorporating tests and intervention-effect studies alongside the prevailing qualitative designs.](diversify-scandinavian-ecec-research-methods.md)
 - [Use longitudinal and pluralistic methodological approaches rather than single-timepoint single-method quantitative measures for developmental constructs](longitudinal-pluralistic-assessment-complex-constructs.md)
+- [Prioritise experimental and longitudinal research on GAI's impact in Ecuadorian higher education](experimental-longitudinal-gai-ecuador-research-gap.md)
+- [Promote intermediate-level design knowledge on intrinsic motivation in CCI by synthesizing theories and applying learning theory generatively rather than using it 'as is'](intermediate-level-knowledge-intrinsic-motivation-cci.md)
 
 ## Examples
 -

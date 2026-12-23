@@ -50,3 +50,4 @@ Third-order interpretation from the review's thematic synthesis, attributed to t
 - [The review interprets mentorship as a supportive framework for surgical trainees' work-life balance](mentorship-supports-work-life-balance-surgical-trainees.md) — related
 - [The review interprets mentorship as a protective factor against burnout among surgical trainees](mentorship-protective-factor-against-burnout-surgical-trainees.md) — related
 - [Lack of mentorship and guidance is a key barrier for first-generation chemists, stemming from limited awareness rather than ability](mentorship-gap-barrier-first-generation-chemists.md) — related
+- [Teacher engagement in HPE is influenced by individual, institutional, student, and relationship factors](hpe-teacher-engagement-four-factor-categories.md) — related

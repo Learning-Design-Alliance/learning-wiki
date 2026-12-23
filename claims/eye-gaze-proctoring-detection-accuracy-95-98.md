@@ -55,3 +55,4 @@ The review reports, citing Jagendra Singh et al., an eye-gaze classification sys
 - [Remote proctoring is perceived as an effective deterrent against cheating in nursing assessments, with 98–100% of graduate NP students agreeing webcam proctoring and lockdown browsers deterred cheating](remote-proctoring-perceived-deterrent-nursing.md) — related
 - [A webcam-only automatic cheating detector achieved recall of 78.6%, precision of 84.6%, and accuracy of 83.3% in a MOOP experiment](moop-webcam-acd-detection-metrics.md) — related
 - [The decision to cheat is influenced by perceived monitoring and likelihood of getting caught rather than severity of punishment](cheating-decision-perceived-surveillance-and-catch-likelihood.md) — related
+- [Webcam-based gaze features moderately correlate with eye-tracker-based features and can model user engagement and comprehension with similar accuracy](webcam-et-correlates-with-tracker-features.md) — related

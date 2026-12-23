@@ -53,3 +53,4 @@ Comparative synthesis in the review's literature-analysis section contrasts CNN 
 - [Model accuracy of vision-based proctoring systems can vary across demographics, lighting conditions, and hardware setups, potentially disadvantaging some students](proctoring-accuracy-demographic-bias.md) — a broader claim this one bears on
 - [DMO-GRU trains faster than the deep learning baselines, with a 98 s training time versus 150 s for CNN-GRU and 138 s for LSTM](dmo-gru-faster-training-time.md) — related
 - [In the narrative synthesis, deep learning models classify surgeon skill levels from kinematic data with accuracy up to 95.4%](deep-learning-skill-classification-up-to-95-percent.md) — related
+- [Attributed review finding: hybrid models such as CNN–LSTM combinations have demonstrated consistently superior accuracy compared to traditional methods for eye-movement classification](hybrid-cnn-lstm-superior-accuracy-et.md) — a narrower finding that bears on this claim

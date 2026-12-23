@@ -81,3 +81,4 @@ Faculty-perspective synthesis in the RQ3 section: automation of routine feedback
 - [Automated analysis found AI-mediated feedback offered significantly greater actionability and stronger support for independent learning than human-only feedback](ai-mediated-feedback-actionability-independent-learning.md) — a narrower finding that bears on this claim
 - [Educators in the reviewed studies identify enhanced personalized instruction as the most emphasized benefit of AI-automated feedback in higher education](personalization-most-emphasized-ai-feedback-benefit.md) — related
 - [Frequent regular feedback enables better student monitoring and self-regulation of progress (Gibbs and Simpson, attributed)](frequent-regular-feedback-self-regulation.md) — related
+- [AI tutors can reduce faculty grading time by more than 30% (review synthesis)](ai-tutors-reduce-grading-time-over-30-percent.md) — related

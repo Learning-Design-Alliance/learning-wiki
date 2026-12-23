@@ -42,6 +42,7 @@ The review's design principle for curriculum leaders is to "integrate GenAI arou
 ## Related Strategies
 
 - [Begin implementation with the curriculum problem rather than the AI tool, specifying learning outcome, learner task, AI contribution, educator role, and required learner action](curriculum-problem-first-implementation-design.md)
+- [Begin XR design with learning outcomes, learner profiles, and accessibility requirements rather than technology-first decisions](objectives-first-xr-design-strategy.md)
 
 ## Examples
 -

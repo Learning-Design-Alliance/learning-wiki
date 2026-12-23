@@ -57,3 +57,4 @@ Self-reported survey data from the same 273-respondent cross-sectional study. Th
 - [Simulators were not integrated into surgical specialist training in 81.8% of clinics, though 94% favored future integration](simulator-training-rarely-integrated-into-surgical-training.md) — related
 - [All surveyed residents wanted more expert-made videos of specific surgical techniques in their training](residents-want-more-expert-technique-videos.md) — related
 - [Early career ACPSEM ROMP members report wanting more involvement in supervision, academic work and research, a trend not evident for experienced members](early-career-romp-desire-supervision-academic-research.md) — related
+- [Fire-safety training access among Dubai and Sharjah residents is structurally unequal and employer-dependent, with 37.58% never having received training](fire-safety-training-access-unequal-employer-dependent.md) — related

@@ -55,3 +55,4 @@ Subjective symptom reports collected during the two-week usability assessment wi
 - [Physical symptoms such as dizziness and nausea are common during VR MCI training and can degrade training quality for some users](vr-mci-training-physical-symptoms.md) — related
 - [Senior midwives rated the ViRGiD VR delivery-training system favourably usable, with a PSSUQ overall mean of 2.08 below the published benchmark of 2.82](virgid-favorable-pssuq-usability-senior-midwives.md) — related
 - [Cybersickness in the simulator is low and acceptable across all three circuits](cybersickness-low-acceptable-simulator.md) — related
+- [VR interventions showed a favourable safety profile with only three mild motion sickness cases among 388 CRC participants](vr-safety-favorable-crc-review.md) — related

@@ -79,3 +79,4 @@ Theoretical argument in the commentary: the same physiological indicators would 
 - [TMR effects depend on outcome measure: significant for recall and behavioral performance, not for recognition, SCR, or subjective ratings](tmr-outcome-measure-moderator.md) — related
 - [Existing imagery assessment tools have validity concerns: subjective and objective tests are unrelated and most subjective tests are not sport-specific](imagery-assessment-tools-validity-concerns.md) — related
 - [Mathematics anxiety questionnaires show good reliability, but self-report is vulnerable to accuracy and truthfulness limits, motivating physiological measures](math-anxiety-questionnaires-reliable-self-report-limits.md) — related
+- [Triangulating presence measurement across sentiment analysis, physiological, and behavioral methods is recommended over questionnaires alone](presence-measurement-triangulation.md) — related

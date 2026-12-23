@@ -13,7 +13,7 @@ generated:
 # Metacognition
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 221 claims (146 show a difference, 43 mixed, 32 no difference) · 163 studies (83 causal, 26 associational, 18 review, 12 qualitative, 12 theoretical, 7 quant-synthesis, 5 design), `q1`–`q4` · 39 of 163 report an effect size · 219 claims rest on one study
+> **Evidence** · 222 claims (146 show a difference, 44 mixed, 32 no difference) · 164 studies (83 causal, 26 associational, 19 review, 12 qualitative, 12 theoretical, 7 quant-synthesis, 5 design), `q1`–`q4` · 39 of 164 report an effect size · 220 claims rest on one study
 
 ## Description
 Metacognition is knowing about and managing one's own cognition. It has two sides: knowledge (what a learner knows about how they learn, what they do and do not understand, and which strategies suit a task) and regulation (planning an approach, monitoring progress and comprehension, and adjusting when it is not working). It is usually measured by self-report inventories of strategy awareness, by parent and teacher rating scales, and by comparing a learner's confidence judgements with their actual performance (calibration).
@@ -276,6 +276,7 @@ It overlaps heavily with [self-regulation](self-regulation.md), of which monitor
 - [Students with high baseline metacognitive awareness reported higher self-perceived creativity than moderately aware peers, with no statistically significant between-group differences in problem-solving, strategy use, group metacognition, or knowledge](../claims/cpssm-high-mai-higher-self-perceived-creativity.md) [~M] — learners who differ on it differ in outcomes
 - [Interaction mode shifts metacognitive calibration: voice command users show overconfidence and VR controller users underconfidence](../claims/interaction-mode-confidence-bias-voice-overconfidence.md) [~M] — measured as an outcome of the instruction studied
 - [Metacognitive support delivered via a pedagogical agent in a flipped classroom produces statistically significantly higher self-regulation skills than no such support](../claims/pedagogical-agent-metacognitive-support-raises-self-regulation.md) [+M] — measured as an outcome of the instruction studied
+- [Emotional calibration in simulation has both positive and negative implications: balanced confidence is optimal, excessive or absent confidence is problematic](../claims/emotional-calibration-confidence-double-edged-simulation.md) [~M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Behavior Rating Inventory of Executive Function (BRIEF)** (Gioia et al., 2000): parent and teacher questionnaires whose metacognition index covers ages 5 to 18.

@@ -58,3 +58,4 @@ The review's narrative synthesis across its 292 included studies. It reports tha
 - [Health science staff and students consistently express a desire for blended teaching of practical clinical skills in the post-pandemic era](staff-students-desire-blended-clinical-skills-teaching.md) — related
 - [Professional reasoning and procedural knowledge were the clinical skill components most integrated into digital learning in OT education](clinical-skills-procedural-knowledge-professional-reasoning-integrated.md) — a narrower finding that bears on this claim
 - [VR, AR, and ALT implementations consistently improve English vocabulary acquisition in ESL education](vr-ar-alt-improve-esl-vocabulary-acquisition.md) — related
+- [Healthcare studies show growing AR/VR applications in clinical visualization, medical education, and procedure support](arvr-healthcare-growing-applications.md) — a narrower finding that bears on this claim

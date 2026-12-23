@@ -68,3 +68,4 @@ Trim-and-fill sensitivity analysis in the same meta-analysis: after adjusting fo
 - [Blended learning produces significantly better knowledge outcomes than traditional learning in health professions education (pooled SMD 1.07)](blended-learning-knowledge-outcomes-meta-analysis.md) — related
 - [Publication bias inflates the blended learning effect estimate: trim-and-fill adjusted SMD is 0.41](publication-bias-trim-fill-adjustment.md) — related
 - [Virtual patients blended with traditional education improve knowledge more than traditional education alone (pooled SMD 0.73 in Kononowicz et al. 2019, 0.62 in Vallée et al. 2020)](vp-blended-knowledge-advantage.md) — related
+- [Effects of blended learning on test performance are highly heterogeneous, with the prediction interval crossing the null](blended-learning-performance-heterogeneity-prediction-interval.md) — related

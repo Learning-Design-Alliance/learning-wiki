@@ -68,3 +68,4 @@ Longitudinal comparison of LIST-K SRL sub-scale scores across the pre-, post-, a
 - [Studying with chatbots was associated with more effective learning strategies, greater goal-setting awareness, engagement, self-efficacy and some SRL skill transfer](chatbots-positive-srl-process-outcomes.md) — related
 - [Subject-level effects of the SRL training were significant only at follow-up, for science, Spanish language, and English language, but not mathematics](srl-training-subject-level-followup-effects.md) — related
 - [Postgraduate students using the Bashayer chatbot practiced more cognitive and metacognitive self-regulation learning strategies than control-group peers](bashayer-cognitive-metacognitive-strategies.md) — related
+- [A self-regulated learning intervention including coaching significantly increased first-year medical students' anticipated use of SRL skills](srl-intervention-increases-srl-use-medical-students.md) — related

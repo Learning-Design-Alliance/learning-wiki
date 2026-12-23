@@ -64,3 +64,4 @@ Survey-based case study findings section; Table 2 summarizes unit adoption level
 - [A qualitative case study of 17 GenAI adoption cases in a UK business school identified current integration practices along with associated benefits, challenges and influencing factors](genai-adoption-practices-benefits-challenges-17-cases.md) — related
 - [Skills gained from GenAI integration vary with teaching methodology, tool choice, and assessment methods, with student performance varying by engagement level](genai-skills-vary-by-methodology-engagement.md) — related
 - [Public universities sampled showed more complete AI-use policies than allied health/nursing schools](institutional-policy-scan-ai-coverage-gap.md) — related
+- [Institutional AI adoption shows full integration (Stanford, Harvard) versus selective implementation in policy and monitoring (Georgia State, Khan Academy)](institutional-ai-adoption-alignment-apim.md) — related

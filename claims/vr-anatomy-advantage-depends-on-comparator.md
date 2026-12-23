@@ -54,3 +54,4 @@ Subgroup analysis of the 15 trials by comparator type, reported in Table 2. The 
 - [VR improves postintervention skills compared with other digital education, favoring the VR group (SMD=0.5)](vr-skills-versus-other-digital-education.md) — related
 - [Effects are consistent across intervention types: clinical simulation (SMD 0.46), VR (SMD 0.47), and AR/MR (SMD 0.44) with no statistically significant subgroup differences](empathy-effect-consistent-across-modalities.md) — related
 - [The in situ Coupling Index moderates technology effects: VR holds an advantage at low CI, while AR approaches or matches VR on higher-order outcomes as CI increases](coupling-index-moderates-vr-ar.md) — related
+- [Collaborative VR meta-analysis reports a positive effect on learning achievement (g = 0.50), but the intervention bundles collaboration with immersion](collaborative-vr-achievement-positive-g050.md) — related

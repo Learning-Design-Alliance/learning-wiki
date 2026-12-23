@@ -55,6 +55,7 @@ The article's third session opened with a detailed prompt instructing the chatbo
 - [Socratic Questioning](socratic_questioning.md)
 - [Structure chatbot teacher-training activities as find a right and a wrong answer, guide improvement with questions, then reflect](chatgpt-socratic-activity-three-task-structure.md)
 - [Deepening Prompt v1.0: a five-component Socratic tutoring prompt structure for evaluating AI tutors](deepening-prompt-v1-socratic-components.md)
+- [Five-step algorithm for a teacher's preparation of a course chatbot](five-step-chatbot-preparation-algorithm.md)
 
 ## Examples
 -

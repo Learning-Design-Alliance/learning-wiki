@@ -46,7 +46,8 @@ The article's forward-looking recommendation is that VRT be used in education an
 - [The SpeakApp-Kids! condition showed a larger decrease in general public speaking anxiety from the first practice session until one week after the actual presentation compared to control.](../claims/vr-condition-larger-decrease-general-public-speaking-anxiety.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Train practising speech therapists in VR use, progress-tracking tools, and specified timing and frequency of VR in therapy](vr-slt-therapist-training-strategy.md)
 
 ## Examples
 -

@@ -69,3 +69,4 @@ Patient study (n = 14) with pre/post mood and motivation ratings per condition. 
 - [Immersive VR treadmill training shows no heart-rate increase, low simulator sickness, and high usability (SUS ≈ 83) in both groups](immersive-vr-low-side-effects-high-usability.md) — related
 - [Patients with MS or stroke walk faster in the HMD condition than in the monitor and no-VR conditions, with monitor not differing from no-VR](hmd-treadmill-higher-walking-speed-patients.md) — related
 - [Patients' self-reported mood (VAS emoji scale) improved after VR exposure in prototypes 2 and 3 but not prototype 1](vr-dementia-vas-mood-improvement.md) — related
+- [Within-session self-reported mood change did not differ significantly across the three delivery formats](dbt-digital-formats-mood-change-null.md) — related

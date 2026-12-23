@@ -73,3 +73,4 @@ Cross-dataset fadeout result in the results section: 'Treatment effects across d
 - [In the project's earlier reported years, TRIAD students learned more mathematics than controls in pre-K (g = .72) and follow-through students outperformed controls in kindergarten (ITT g = .33)](triad-prek-kindergarten-effects-prior-years.md) — related
 - [The Building Blocks pre-K implementation showed positive effects on pre-K mathematics (ES=.72) and kindergarten language competencies, with stronger first-grade effects for those with follow-through](triad-building-blocks-legacy-positive-effects.md) — related
 - [Perry Preschool's IQ impact faded from .75 sd to an insignificant .08 sd by age 8, while the Abecedarian Project's IQ impacts persisted well beyond age 8](perry-iq-fadeout-abecedarian-persistence.md) — a broader claim this one bears on
+- [Evidence against skill decay as the primary cause of fade-out](evidence-against-skill-decay-forgetting.md) — related

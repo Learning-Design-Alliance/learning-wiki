@@ -52,3 +52,4 @@ Review results section (RQ7) cataloguing challenges shown in Figure 14. The revi
 - [Participants experienced technical problems, limited time, and health problems during immersive virtual reality environments](immersive-vr-problems-technical-time-health.md) — related
 - [Computer-based simulation and immersive VR platforms differ in their primary limitations: feedback timeliness versus physiological discomfort](vs-platform-specific-limitations.md) — related
 - [Participants report hand tracking promotes better understanding through actual handling, while controllers are easier to command](hand-tracking-realism-understanding-interviews.md) — related
+- [VR in nursing education presents inclusivity challenges for users who wear glasses, left-handed users, elderly users, and women](vr-inclusivity-challenges-glasses-handedness-age-sex.md) — a narrower finding that bears on this claim

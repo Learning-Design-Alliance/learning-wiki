@@ -56,6 +56,7 @@ Based on participants' accounts, the authors recommend that health system reform
 - [Stakeholder-recommended improvements: better SP compensation and breaks, backup rosters, hybrid training, and clinical faculty involvement](stakeholder-sp-programme-improvement-strategies.md)
 - [Sustain trainer motivation through financial incentives, chosen partners, institutional recognition and dedicated scheduling time](organizational-supports-trainer-motivation-pfa-o.md)
 - [Include dedicated teaching time in consultant job plans to counteract time constraints](dedicated-teaching-time-in-job-plans.md)
+- [Sustain humanism-centered curricula through governance, train-the-trainer, protected time, and shared assessment resources](sustain-humanism-curriculum-implementation-strategy.md)
 
 ## Examples
 -

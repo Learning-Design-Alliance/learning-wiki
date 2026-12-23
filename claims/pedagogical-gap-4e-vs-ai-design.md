@@ -55,3 +55,4 @@ Theoretical argument in the Pedagogical Gap section: the misalignment is 'not an
 - New technologies excite creative pedagogical ideas but are rarely designed with teaching and learning in mind — related
 - [Because learning theories are not operationalized into system structures, pedagogical use of digital resources is delegated to teachers' judgment at the moment of use](pedagogical-use-delegated-to-teacher-judgment.md) — a narrower finding that bears on this claim
 - [There is not currently a research foundation for K-12 AI education comparable to those for K-12 science and mathematics education](no-research-foundation-k12-ai-education.md) — related
+- [The systematic review identifies the absence of a structured, replicable framework providing end-to-end, pedagogically grounded design guidance for metaverse-based educational environments](review-gap-no-end-to-end-metaverse-design-framework.md) — related

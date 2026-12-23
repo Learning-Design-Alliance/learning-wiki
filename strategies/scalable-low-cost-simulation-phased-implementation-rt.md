@@ -56,6 +56,8 @@ A forward-looking recommendation for making the proposed competency framework fe
 - [Implement FLS-style simulation training with low-cost materials in resource-limited settings](low-cost-fls-implementation-resource-limited-settings.md)
 - [Deploy low-cost consumer VR simulation to scale surgical training in low-resource settings](low-cost-vr-scaling-surgical-training-low-resource.md)
 - [Design high-investment surgical training pathways as modular programs so low-cost metric-based simulations, virtual/augmented reality, and remote-learning alternatives can substitute when resources are constrained](modular-low-cost-adaptations-constrained-settings.md)
+- [Begin with lower-cost immersive formats such as 360-degree video before investing in fully immersive VR, especially in rural and under-resourced institutes](start-360-degree-video-before-full-vr-rural-institutes.md)
+- [Threefold planning agenda for embedding VR in sustainable education: teacher development, low-cost scalable solutions, and sustainability criteria](vr-sustainable-education-planning-agenda.md)
 
 ## Examples
 -

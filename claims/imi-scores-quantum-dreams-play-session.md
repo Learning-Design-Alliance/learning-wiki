@@ -72,3 +72,4 @@ Validation-item correlations in the same survey correlation matrix. The game "wa
 - [Playing Quantum Odyssey increases participants' interest in finding out more about quantum computing](quantum-odyssey-increases-quantum-learning-interest.md) — related
 - [Anecdotal trial: a few children who played Quantum Focus became motivated to learn quantum mechanics](children-playing-quantum-focus-want-to-learn-quantum-mechanics.md) — related
 - [The motivational manipulations raised children's perceived competence at the computer games](cordova-lepper-1996-perceived-competence.md) — related
+- [Interest/enjoyment was the most common intrinsic-motivation subscale associated with learning in the corpus's experimental studies](interest-enjoyment-most-common-subscale-learning.md) — related

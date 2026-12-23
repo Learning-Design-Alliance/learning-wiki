@@ -57,6 +57,7 @@ The article recommends that institutions sequence AI and online expansion so tha
 - [Multi-level intervention strategies for institutions, faculty and students to improve online engineering instruction](online-engineering-instruction-intervention-strategies.md)
 - [Institutional adoption strategy for ABCD assessments: infrastructure, policy, faculty development, audits, and hybrid human-AI grading](abcd-assessment-institutional-adoption-strategy.md)
 - [Stage ECEC physical activity policy implementation beginning with strategies rated easy and highly influential](staged-implementation-easy-influential-strategies.md)
+- [Design AI-integrated inquiry tasks, assess reasoning processes with oral defences and project-based evaluation, and build faculty AI literacy](ai-integrated-inquiry-assessment-strategies.md)
 
 ## Examples
 -

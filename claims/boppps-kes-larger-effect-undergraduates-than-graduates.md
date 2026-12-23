@@ -48,3 +48,4 @@ Subgroup analysis of training levels within the 37-study KES meta-analysis (30 u
 - [BOPPPS effects on knowledge scores differ by course content, with the largest significant advantages in pathology (SMD 3.13) and internal medicine (SMD 2.01)](boppps-kes-effect-varies-by-course-content.md) — related
 - [BOPPPS/FC-CBL group achieves significantly higher clinical case evaluation scores than LBL group](boppps-fc-cbl-higher-clinical-case-scores-than-lbl.md) — related
 - [Blended BOPPPS teaching is associated with higher total scores than lecture-based learning in Chinese medical undergraduates](blended-boppps-higher-total-scores.md) — related
+- [Subgroup effects of blended learning do not differ significantly between diploma and undergraduate students](blended-learning-subgroup-education-level-null-difference.md) — related

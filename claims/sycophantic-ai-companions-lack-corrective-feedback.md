@@ -61,3 +61,4 @@ Theoretical argument in the comment, citing prior work on training language mode
 - [The review reports, citing Ray (2023), that ChatGPT can provide rapid responses and feedback on student work, aiding error correction](chatgpt-instant-feedback-error-correction.md) — related
 - [Sycophantic LLM behavior may undermine educational equity by accelerating learning for knowledgeable students while reinforcing misconceptions for less knowledgeable ones](llm-sycophancy-educational-equity-risk.md) — related
 - [Voice interaction is argued to accelerate the inoculation cycle by intensifying initial trust and subsequent threat](voice-interaction-accelerates-inoculation.md) — related
+- [In extreme cases, chatbot relationships intensify loneliness and suicide risk among children and adolescents](chatbot-extreme-loneliness-suicide-risk.md) — related

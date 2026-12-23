@@ -96,3 +96,4 @@ OSCE with five standardized stations, rated independently by three assessors per
 - [A whole-task hypothesis-driven physical examination with somewhat higher intrinsic cognitive load yielded better backward and forward diagnostic reasoning than a part-task OSCE](hdpe-whole-task-higher-intrinsic-load-better-diagnostic-reasoning.md) — related
 - [Five-Step Model instruction is associated with higher OSCE clinical competency across all three stations (Hedges' g = 0.75–1.46)](five-step-model-higher-osce-clinical-competency.md) — related
 - [Mastery-based instruction and a multimodal problem-oriented teaching strategy outperformed standard formats](cognitive-enrichment-pocus-formats-superior.md) — related
+- [On CORE sub-station scores, the control group scored higher on physical examination findings but no sub-station difference was statistically significant](jigsaw-core-substations-null.md) — related

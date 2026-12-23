@@ -54,3 +54,4 @@ Meta-regression with theoretical knowledge scores as outcome and intervention me
 - [Intervention effect sizes on mathematics are negatively associated with participants' age and intervention duration, while intervention type does not explain heterogeneity](pa-math-effect-modifiers-age-duration.md) — related
 - [Duration of the TPR intervention in weeks significantly predicts effect size, explaining 35% of the variance](tpr-intervention-duration-predicts-effect.md) — related
 - [Grade level, instrument type, intervention length, and country did not significantly moderate mathematics game-based learning effects](gbl-math-null-moderators-grade-instrument-length-country.md) — related
+- [Educational level, discipline type, intervention duration, and inquiry skill dimension show no significant overall moderating effects on the virtual-versus-physical effect](no-significant-moderators-ve-pe.md) — related

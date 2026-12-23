@@ -90,3 +90,5 @@ RCT of 120 medical and nursing students comparing VR with live simulation, asses
 - [Skills and knowledge acquired through either simulation fidelity were retained at 3 months with no significant between-group difference](three-month-retention-similar-both-groups.md) — related
 - [Socially engaged imitation gains generalized to unfamiliar contexts and were maintained through the six-month follow-up, with no significant skill loss in the IS group](sei-gains-maintained-follow-up.md) — related
 - [VR training produces significantly larger self-assessed gains in empathy, active listening, and conflict handling than traditional training](vr-training-self-assessed-soft-skill-gains.md) — related
+- [Recent representative primary studies report mixed VR learning outcomes: gains on some measures and non-significant results on others](recent-vr-studies-mixed-outcomes.md) — related
+- [Affective gains from VR-based emergency nursing training attenuate at follow-up, from three weeks to six months post-intervention](vr-affective-gain-attenuation-follow-up.md) — related

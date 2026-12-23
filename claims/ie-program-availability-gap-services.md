@@ -49,3 +49,4 @@ Cross-sectional survey results (Table 1 items): recognition that IE should be pe
 - [Nephrologists who recommended intradialytic exercise and those who believed exercise improves patients' condition were more likely to have received information about intradialytic exercise](ie-knowledge-associated-with-recommendation-and-benefit-belief.md) — related
 - [The longer the time since nephrology training, the less likely nephrologists were to have received information about intradialytic exercise](training-recency-inverse-ie-information.md) — related
 - [Nephrologists' provision of exercise guidance for CKD patients was associated with their perception of the benefit of exercise](exercise-guidance-linked-to-perceived-benefit.md) — related
+- [Structural barriers persist despite recognition of interprofessional collaboration's value in special education: only 42% of programs have formal collaborative frameworks](formal-collaboration-frameworks-adoption-gap.md) — related

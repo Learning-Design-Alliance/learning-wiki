@@ -62,3 +62,4 @@ The paper, a workshop-informed white paper and curriculum-oriented position arti
 - [A minimalist approach to intelligence and adaptivity can still achieve practical success at scale in real classrooms](a-little-intelligence-can-go-a-long-way.md) — related
 - [Frequent, timely, actionable feedback improves learning, and AI mentors can help provide it under oversight](ai-mentor-frequent-feedback-improves-learning.md) — a broader claim this one bears on
 - [Direction of effects varies by AI role: tutor/mentor systems favored AI in 5 of 6 studies (83%) and feedback generators in 8 of 10 (80%), versus simulation-only in 1 of 5 (20%)](ai-vp-effect-varies-by-ai-role.md) — a narrower finding that bears on this claim
+- [AI tutors can improve student retention by up to 21% through personalized, adaptive feedback (review synthesis)](ai-tutors-retain-up-to-21-percent.md) — related

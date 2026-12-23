@@ -49,3 +49,4 @@ Comparison of end-of-term course evaluations: 11 of 14 students in the GAI-integ
 - [Midterm performance showed no statistically significant difference between GAI-assisted-learning topics and non-GAI topics, with weak statistical power](midterm-no-significant-difference-gai-vs-non-gai-topics.md) — related
 - [Easy access to AI-generated answers may reduce learners' motivation to engage deeply with material](ai-over-reliance-reduces-deep-engagement.md) — related
 - [Unguided, open-ended GAI exploration of broad topics was viewed unfavorably by students relative to narrower, guided uses](unguided-gai-exploration-viewed-unfavorably.md) — related
+- [Instructor-designed AI showed no statistically significant effect on student satisfaction measured by course evaluations](no-satisfaction-effect-instructor-ai.md) — related

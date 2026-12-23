@@ -78,3 +78,4 @@ A narrative discussion article with no systematic review method. In its discussi
 - [MOOC dropout rates are very high, with reported rates of 80-95% at Stanford, MIT and UC Berkeley and only 7% of 50,000 students completing a Coursera-UC Berkeley software engineering course](mooc-dropout-rates-80-95-percent.md) — related
 - [MOOCs suffer notoriously low completion rates, while regional MOOC providers attract more diverse underrepresented groups through native-language, culturally familiar instruction](mooc-low-completion-regional-providers-diversity.md) — possibly the same claim (merge candidate)
 - [Students sustained video watching across the six weeks but sharply reduced online exercise completion after the second week](mbfl-participation-videos-vs-exercises.md) — a narrower finding that bears on this claim
+- [Online course dropout rates are 30% to 50% higher than in traditional formats](online-dropout-30-to-50-percent-higher.md) — related

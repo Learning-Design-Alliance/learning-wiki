@@ -13,7 +13,7 @@ generated:
 # Reading and Language
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 387 claims (244 show a difference, 71 mixed, 72 no difference) · 276 studies (113 causal, 65 associational, 42 quant-synthesis, 37 review, 8 theoretical, 6 design, 5 qualitative), `q1`–`q4` · 63 of 276 report an effect size · 374 claims rest on one study
+> **Evidence** · 388 claims (245 show a difference, 71 mixed, 72 no difference) · 277 studies (113 causal, 65 associational, 42 quant-synthesis, 38 review, 8 theoretical, 6 design, 5 qualitative), `q1`–`q4` · 63 of 277 report an effect size · 375 claims rest on one study
 
 ## Description
 What a learner can read without effort, and whether the language of instruction is the one they think in. LVN's largest factor family — decoding, vocabulary, fluency, composition, disciplinary literacy and language of instruction all sit here. The load-bearing fact is that decoding which is not automatic spends the same budget comprehension needs, so a reading problem presents as a thinking problem [+S].
@@ -465,6 +465,7 @@ What a learner can read without effort, and whether the language of instruction 
 - [Publication year and pretest reading ability did not predict effect sizes of intensive early reading interventions](../claims/publication-year-pretest-ability-null-moderators.md) [-M] — an instructional effect differs with it
 - [Same-language (English) captions yield better second-language recall than native-language (Japanese) captions](../claims/same-language-captions-beat-native-language-captions-l2-recall.md) [+M] — an instructional effect differs with it
 - [Same-language captions improve second-language learners' listening comprehension across languages and genres](../claims/captions-improve-l2-listening-comprehension-across-genres.md) [+M] — an instructional effect differs with it
+- [ChatGPT can support academic performance in higher education, especially for second-language learners and students needing writing support, while sometimes increasing technostress](../claims/chatgpt-supports-performance-second-language-learners.md) [+M] — an instructional effect differs with it
 
 ## The evidence by question
 - *Does a learner's oral language and vocabulary predict how well they come to read and understand texts?* [A 1997 conference paper reports, citing Sticht, a positive correlation between preschool oral language skills and later reading achievement](../claims/oral-language-predicts-reading-achievement.md) [+W]

@@ -47,3 +47,4 @@ Subgroup meta-analysis of the nine RCTs with comparison conditions administering
 ## Related Claims
 - [Exergame interventions have moderately-large positive eﬀects on global cognition in comparison to control conditions](exergames-improve-global-cognition-versus-controls.md) — related
 - [Adding exercise to cognitive remediation therapy shows no significant global cognitive benefit over CRT alone (g = 0.21, P = .45)](exercise-plus-crt-no-added-global-benefit.md) — related
+- [Meta-analytic evidence finds exergames do not outperform cognitively demanding control conditions or conventional exercise for cognition in older adults](exergames-no-advantage-over-conventional-training.md) — reports the opposite

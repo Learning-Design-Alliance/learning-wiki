@@ -79,3 +79,4 @@ This Learning Policy Institute research overview summarises (its notes 36–37) 
 - [Teachers who enjoy teaching, maintain close relationships, and adapt content tend to foster greater student engagement, a key to learning](teacher-enthusiasm-fosters-engagement.md) — related
 - [Learning engagement mediates the relationship between professional identity and academic achievement in nursing students](learning-engagement-mediate-professional-identity-academic-achievement.md) — related
 - [Conscientiousness and intrinsic motivation jointly predicted achievement, with school belonging as partial mediator](individual-factors-predict-achievement-belonging-partial-mediation.md) — related
+- [Teacher engagement in HPE is influenced by individual, institutional, student, and relationship factors](hpe-teacher-engagement-four-factor-categories.md) — related

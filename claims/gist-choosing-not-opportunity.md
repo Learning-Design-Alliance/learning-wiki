@@ -48,3 +48,4 @@ The review reports, citing Whyte (1986), that the GIST project followed a cohort
 - [High school girls and boys take largely similar math and science coursework, with girls more likely to complete biology and chemistry and boys more likely to complete physics and calculus](gender-parity-high-school-math-science-course-taking.md) — reports the opposite
 - [Girls show less confidence and interest in math and science from early adolescence, and a strong math/science self-concept predicts course choice and performance for both genders](girls-confidence-interest-gap-self-concept-predicts-choices.md) — related
 - [PSAT-based National Merit scholarship selection distributes awards disproportionately to boys, with girls receiving 36 percent of scholarships](psat-national-merit-awards-skew-male.md) — related
+- [Girls cited altruism and boys enjoyment as reasons for choosing role models](altruism-enjoyment-role-model-choice-gender.md) — related

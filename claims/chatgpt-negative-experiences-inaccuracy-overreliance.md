@@ -169,3 +169,4 @@ Participants also reported "the lack of emotional connection and dependence on t
 - [The LLM-based simulation produced no significant safety concerns, and GPT-4 Turbo reduced fabrications to a practical level compared with GPT-3.5 Turbo](llm-simulation-safety-fabrications.md) — related
 - [The article identifies inconsistent, potentially inaccurate ChatGPT answers and overreliance as challenges that may hinder critical thinking and communication skills](chatgpt-inconsistent-answers-overreliance-challenges.md) — related
 - [Nursing students' top reported generative AI barriers are information accuracy, variable output quality, and medical terminology misunderstanding](ai-barriers-accuracy-terminology-nursing.md) — related
+- [Some included studies caution against over-reliance on AI chatbots in EFL learning](studies-caution-against-chatbot-over-reliance-efl.md) — a broader claim this one bears on

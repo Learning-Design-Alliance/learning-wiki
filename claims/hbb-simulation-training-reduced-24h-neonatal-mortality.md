@@ -70,3 +70,4 @@ Single-center prospective before–after study in Tanzania with 9708 newborns ac
 - [The workshop significantly improved educators' EmONC practical skills, with the largest gain in newborn resuscitation](emonc-workshop-improved-educator-skills.md) — related
 - [Low-dose high-frequency onsite clinical mentorship in EmONC improved referral and breech delivery outcomes in a rural Kenyan hospital](ldhf-clinical-mentorship-improved-emonc-outcomes-kenya.md) — related
 - [Patient mortality after translational simulation initiatives improved in 9 of 17 studies reporting it, with no effect in 7](ts-anaesthesia-mortality-outcomes.md) — related
+- [Reported benefits of simulation-based team training are more frequent in district or lower-resource hospital settings, while brief one-off interventions show fewer measurable effects](sbtt-benefits-context-and-dose-dependent.md) — related

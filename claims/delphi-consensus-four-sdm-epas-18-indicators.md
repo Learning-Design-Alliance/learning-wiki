@@ -9,6 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-23
 sources:
   - id: baghus-a-2020
     resource: "https://doi.org/10.1097/ACM.0000000000003618"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q2`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` After 3 Delphi rounds, a multidisciplinary expert panel reached consensus on 4 SDM EPAs and 18 associated behavioral indicators for postgraduate medical education, and 30 of 32 experts (94%) agreed on the list. [→ Baghus A 2020](#baghus-a-2020)
@@ -37,7 +38,7 @@ Baghus A, Giroldi E, Muris J, Stiggelbout A, van de Pol M, Timmerman A, van der 
 
 `q2 · i?` · `design · r3`
 
-A 3-round modified online Delphi study among a purposively sampled multidisciplinary Dutch expert panel (N = 32 completing all rounds) rated EPAs and behavioral indicators on 7-point Likert statements; consensus was defined as a median score of >= 6 with >= 75% scoring >= 6, and the article reports "30 (94%) agreed" on the final list.
+A 3-round modified online Delphi study among a purposively sampled multidisciplinary Dutch expert panel (N = 32 completing all rounds) rated EPAs and behavioral indicators on 7-point Likert statements; in the first two rounds consensus on an item was a median score of >= 6 with >= 75% scoring >= 6, and in the third at least 80% agreement on the whole list; the article reports "30 (94%) agreed" on the final list.
 
 > "After 3 Delphi rounds, consensus was reached on 4 SDM EPAs and 18 behavioral indicators for postgraduate medical education (see Table 2). Of the 32 experts, 30 (94%) agreed on this list of SDM EPAs and behavioral indicators."
 

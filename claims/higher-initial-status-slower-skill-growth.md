@@ -69,3 +69,4 @@ In the executive function latent growth curve model, the intercept–slope covar
 - [Faster object control skill growth predicted higher initial status and faster growth of executive function](faster-object-control-growth-predicts-executive-function-growth.md) — related
 - [Children with higher initial levels in NRS or CS show slower subsequent linear growth in the same component](negative-intercept-slope-correlations-numeracy.md) — a broader claim this one bears on
 - [Initial level and growth were negatively related within phonological awareness and letter-name knowledge, consistent with a compensatory pattern](negative-intercept-slope-within-code-related-skills.md) — a broader claim this one bears on
+- [Most support for mechanisms predicting slower treatment-group skill growth relative to controls](most-support-slower-treatment-growth-mechanisms.md) — related

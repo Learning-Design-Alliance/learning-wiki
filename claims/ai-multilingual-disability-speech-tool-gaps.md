@@ -72,3 +72,4 @@ A teacher's observation reported in the interviews about speech tool limitations
 - [The voice recognition system in the VR module was highly accurate, with incorrect NLP interpretations affecting under 2% of scoring modifications](vr-voice-recognition-high-accuracy.md) — related
 - [AI-based speech recognition correction of oral tests is feasible, showing a small score gap versus teacher grading](ai-sr-oral-correction-feasible.md) — related
 - [Automated speech-recognition captions still contain interfering errors and lag human-transcribed captions](auto-generated-captions-contain-interfering-errors.md) — related
+- [Multilingual learners with disabilities achieve strong outcomes under systematic, scaffolded, accessible instruction](multilingual-learners-disabilities-strong-outcomes.md) — related

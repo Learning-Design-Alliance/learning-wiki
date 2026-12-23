@@ -69,3 +69,4 @@ Blink-frequency ANOVA (F(7,322)=2.114, p=0.042) in the 48-student experiment, wi
 - [Fixation parameters correlate with correctness-based task difficulty whereas blink parameters do not](fixation-not-blink-parameters-track-correctness-difficulty.md) — related
 - [Cognitive workload measures (SURG-TLX, heart rate, pupil size, fixation, blink frequency) are similar between virtual and face-to-face MIS training groups](similar-cognitive-workload-virtual-f2f.md) — related
 - [Fixation duration average significantly differentiated the tasks, with the highest value for task MATH1](fixation-duration-differentiates-tasks.md) — related
+- [Eye-tracking metrics respond differentially to time pressure versus task complexity in maritime tasks](eye-metrics-sensitive-time-pressure-versus-task-complexity.md) — related

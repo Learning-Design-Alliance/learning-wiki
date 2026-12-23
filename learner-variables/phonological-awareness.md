@@ -13,7 +13,7 @@ generated:
 # Phonological Awareness
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 157 claims (96 show a difference, 26 mixed, 35 no difference) · 100 studies (44 causal, 32 associational, 10 quant-synthesis, 10 review, 2 design, 2 theoretical), `q1`–`q4` · 31 of 100 report an effect size · 154 claims rest on one study
+> **Evidence** · 159 claims (97 show a difference, 27 mixed, 35 no difference) · 102 studies (44 causal, 32 associational, 12 quant-synthesis, 10 review, 2 design, 2 theoretical), `q1`–`q4` · 31 of 102 report an effect size · 156 claims rest on one study
 
 ## Description
 Phonological awareness is the ability to hear and manipulate the sound structure of spoken words: recognising rhymes, splitting words into syllables and individual sounds (phonemes), and blending sounds into words. The broader term phonological processing, which this page also covers, includes detecting and handling speech sounds rapidly in both spoken and written words and holding sound information briefly in memory. These skills are measured with tasks such as rhyming, blending (combining separate sounds into a word), elision (saying what remains when a sound is removed) and phoneme manipulation.
@@ -213,6 +213,8 @@ It sits within the wiki's broader [reading and language](reading-and-language.md
 - [GG Rime showed larger post-test effect sizes than GG Phoneme for single word reading, nonword reading and rhyme oddity, but these differences only approached statistical significance.](../claims/gg-rime-larger-effects-than-gg-phoneme-trends.md) [~M] — measured as an outcome of the instruction studied
 - [Intervention gains were largely maintained four months after the interventions ceased, with large spelling effects for both games, but GG Phoneme showed no effect on phonological awareness at follow-up.](../claims/graphogame-gains-maintained-followup.md) [~M] — measured as an outcome of the instruction studied
 - [The two games produced differential phonological awareness effects: GG Rime improved awareness at both phoneme and rhyme levels, whereas GG Phoneme improved phoneme-level but only weakly rhyme-level awareness.](../claims/differential-phonological-awareness-training-effects.md) [~M] — measured as an outcome of the instruction studied
+- [Instructional contexts involving phonological instruction show a stronger role of phonological awareness but a reduced role of morphological awareness in word reading](../claims/phonological-instruction-strengthens-pa-reduces-ma-role.md) [~M] — learners who differ on it differ in outcomes
+- [L1 orthographic, phonological, and morphological awareness each significantly predict the corresponding L2 skill (construct-level transfer facilitation), with PA showing the largest path coefficient](../claims/construct-level-transfer-metalinguistic-awareness.md) [+M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **The Phonological Awareness Test 2 (PAT 2)** (Robertson & Salter, 2007): covers rhyming and detecting and manipulating phonemes, ages 5 to 9.

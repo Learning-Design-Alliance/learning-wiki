@@ -74,3 +74,4 @@ In the Discussion, the authors summarize the behavioral outcome of the reward co
 - [Humans can readily abandon operant win-stay/lose-shift outcome-action associations when a loss-maximization goal requires the reversed strategies](flexible-abandonment-of-win-stay-lose-shift.md) — related
 - [Win-stay/lose-shift associations are not privileged: consistency sometimes favours win-shift, and reaction times show no outcome-by-action interaction](win-stay-lose-shift-not-privileged.md) — related
 - [Self-reported activity preferences are inconsistent across question formats in people with Down syndrome](inconsistent-self-report-choice-paradigm-down-syndrome.md) — related
+- [Students with Down syndrome show high engagement with AI interventions but little evidence of autonomous transfer without support](ds-engagement-without-autonomous-transfer.md) — related

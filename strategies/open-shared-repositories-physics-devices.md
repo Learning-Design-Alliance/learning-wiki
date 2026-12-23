@@ -46,6 +46,7 @@ As a future direction the article recommends moving towards "open repositories o
 - [Provide success cues, component labelling, and hybrid documentation combining video, still images, and step-by-step diagrams for buildable robot kits](success-cues-labelling-hybrid-documentation.md)
 - [Involve preservice teachers in constructing and analyzing their own low-cost experiments as simultaneous physics learning and teacher training](preservice-constructed-low-cost-experiments-strategy.md)
 - [Build teacher capacity and shared repositories for sourcing cultural resources in chemistry teaching](retrain-teachers-source-cultural-resources-repository.md)
+- [Fund decentralized open-source digital toolkits and cross-cultural research syndicates for low-resource special education contexts](open-source-toolkits-cross-cultural-syndicates.md)
 
 ## Examples
 -

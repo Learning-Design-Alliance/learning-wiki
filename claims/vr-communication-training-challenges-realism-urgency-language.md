@@ -89,3 +89,4 @@ The review's thematic synthesis of challenges across the included studies identi
 - [Clunky, unnatural controls and displays in virtual worlds reduce students' opportunity to immerse themselves and focus on experiential learning](clunky-vw-controls-reduce-immersion.md) — related
 - [Insufficient integration between virtual and real-life tools causes users to prefer the No VR option](insufficient-vr-integration-prefers-no-vr.md) — related
 - [Well-designed Metaverse classroom configurations, realistic avatars, and virtual co-learner characters contribute to greater immersion and improved learning experience](metaverse-design-immersion-learning-experience.md) — related
+- [Lack of immersion is the most frequently reported system-centric factor limiting VR quality in nursing education, reported in 12 studies](limited-immersion-system-centric-vr-quality.md) — related

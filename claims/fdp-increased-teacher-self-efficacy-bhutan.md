@@ -73,3 +73,4 @@ Same before-after quasi-experiment, domain-level results from Table 1 of the 10-
 - [Item writing flaws in MCQ examinations dropped roughly tenfold after faculty development training](fdp-reduces-item-writing-flaws.md) — related
 - [Faculty self-rated attitudes toward the formative function and overall clinical supervision rose from pre-test to post-test, while normative and restorative attitude scores rose without statistically significant gains, in one uncontrolled pre-post study](formative-attitude-gain-significant-restorative-not.md) — related
 - [The training program significantly improved teacher self-efficacy for instructional strategies across all faculties](instructional-strategies-efficacy-all-faculties.md) — related
+- [A longitudinal coaching program significantly increased medical students reporting that at least one faculty member knew them personally and professionally](longitudinal-coaching-increases-faculty-knowing.md) — related

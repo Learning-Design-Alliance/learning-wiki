@@ -67,4 +67,4 @@ The same dwell-time analysis found "a signiﬁcantly lower dwell time on the til
 - [Total dwell time on the graph and on the tilt parameter linearly predict Task 2 score, with dwell time on well spacing moderating the tilt-parameter effect](dwell-time-predicts-task2-score.md) — related
 - [Experts dissect pulmonary vessels faster and complete robotic vascular tasks in shorter time than novices, with no difference in path length](expert-novice-speed-time-motion-metrics-rats.md) — related
 - [Kinematic-based metrics such as reduced path length and lower instrument vibration correlate with higher rubric scores and distinguish experts from novices](kinematic-metrics-correlate-rubric-performance.md) — related
-- [In one uncontrolled pre-post study, learning behavior was more evident in gaze patterns of k ≥ 2 than in traditional eye-tracking metrics such as fixation duration](kmer-more-evident-than-traditional-et-metrics.md) — related
+- [Across novices' repeated assembly trials, learning behavior was more evident in gaze patterns of k ≥ 2 than in traditional eye-tracking metrics such as fixation duration](kmer-more-evident-than-traditional-et-metrics.md) — related

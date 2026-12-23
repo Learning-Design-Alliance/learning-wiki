@@ -61,3 +61,5 @@ Thematic analysis of semi-structured interviews (30–45 min) with 25 Malaysian 
 - [ChatBot-assisted instruction raised EFL students' writing self-efficacy, with scores increasing from 20.46 to 30.38](chatbot-instruction-raises-efl-writing-self-efficacy.md) — related
 - [Chatbot-assisted self-regulated vocabulary learning improves EFL learners' incidental vocabulary knowledge more than traditional instruction](chatbot-srl-improves-incidental-vocabulary.md) — related
 - [Chatbot interaction effects differ by learner proficiency, so lessons must be differentiated by level](chatbot-effects-differ-by-proficiency-level.md) — related
+- [AI chatbot use in EFL contexts is associated with improvements in vocabulary acquisition, grammar mastery, and writing fluency](ai-chatbots-improve-vocabulary-grammar-writing-efl.md) — related
+- [L2 learners use ChatGPT more during planning and idea generation than during grammar and text editing in writing tasks, per Hwang et al. (2025)](chatgpt-writing-stage-use-planning-over-editing.md) — related

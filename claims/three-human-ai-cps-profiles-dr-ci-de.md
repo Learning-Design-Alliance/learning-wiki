@@ -66,3 +66,4 @@ Cluster analysis of proportion vectors of SEDA-adapted dialogue codes from 173 s
 - [Two types of effective learners can be identified: anticipative reasoners and principle-based explorers](two-types-effective-learners.md) — related
 - [Hierarchical clustering identifies three in-service teacher response groups with distinct training-need priorities](three-teacher-response-profiles-clustering.md) — related
 - [GAI chatbot responses contained more prior-knowledge, elaboration and coordination talk than peer responses in CPS dialogues](gai-chatbot-more-prior-knowledge-elaboration-coordination-responses.md) — related
+- [Selective coding integrated the categories into eight distinct collaboration model types ranging from parallel cooperative approaches to integrated co-treatment](eight-collaboration-model-types.md) — related

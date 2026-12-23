@@ -50,6 +50,7 @@ The article's third pillar holds that "Strategies must address the speciﬁc nee
 
 - Whole University Approach Student Mental Health
 - [Culturally Responsive Teaching](culturally-responsive-teaching.md)
+- [Coordinated institutional implementation: involve students with disabilities in selecting, testing, and evaluating AI against accessibility and inclusion objectives](coordinated-ai-implementation-student-involvement-strategy.md)
 
 ## Examples
 -

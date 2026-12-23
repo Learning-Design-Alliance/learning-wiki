@@ -52,3 +52,4 @@ Univariate pre-post comparison in the same 32-resident prospective study; paired
 - [Structured trauma resuscitation team training augmented by simulation improved teamwork domain ratings and reduced time to CT scanner, intubation, and operating room](simulation-augmented-team-training-improves-trauma-care-efficiency.md) — related
 - [AccuTouch VR simulator training improved live fibreoptic intubation performance in inexperienced paediatric residents, reducing time to intubation from 5.15 to 0.88 minutes](accutouch-training-improves-live-intubation-time.md) — related
 - [Failure rates fell and excellent grades rose markedly in the post-simulation cohort](sbl-reduces-failure-rate-raises-excellent-grades.md) — related
+- [Uncontrolled before-and-after studies show significant knowledge improvement after e-learning, but this is evidence of change, not comparative effectiveness](elearning-before-after-knowledge-change-not-causal.md) — related

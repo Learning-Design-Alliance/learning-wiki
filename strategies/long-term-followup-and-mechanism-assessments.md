@@ -53,6 +53,7 @@ The review's forward-looking recommendation for research and policy is that a st
 - [Future reading intervention studies for students with disorders of ID should include at least a one-year follow-up to establish sustainable effects](one-year-follow-up-reading-interventions-id.md)
 - [Strengthen vascular simulation research with modern validity frameworks, longer skill-retention follow-up, cost-effectiveness analysis, and more nontechnical-skills and cadaver models](vascular-simulation-research-recommendations.md)
 - [Prioritize larger multi-center RCTs with standardized AR systems, uniform metrics, and long-term follow-up when evaluating AR surgical training](strategy-standardized-ar-training-protocols-research.md)
+- [Design future studies to distinguish compensatory catch-up from treatment-induced catch-up](future-designs-distinguish-fadeout-mechanisms.md)
 
 ## Examples
 -

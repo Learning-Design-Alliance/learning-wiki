@@ -55,3 +55,4 @@ Mixed-methods cluster randomized controlled trial with 43 undergraduate physioth
 - [Immediately after a single 90‐minute session, physiotherapy students learning neuroanatomy with immersive VR scored higher overall than students studying with atlases and textbooks](ivr-higher-neuroanatomy-posttest-overall.md) — related
 - [Students retain information better when a virtual learning environment complements the traditional learning environment](vle-complement-traditional-teaching-retention.md) — related
 - [Interactive websites/apps in blended learning improve practical skills in physiotherapy education compared to traditional teaching](interactive-websites-apps-practical-skills-physiotherapy.md) — related
+- [Randomised controlled trials found IVR outcomes comparable to or superior to traditional teaching in undergraduate health sciences education](ivr-rct-outcomes-comparable-or-superior-traditional-teaching.md) — related

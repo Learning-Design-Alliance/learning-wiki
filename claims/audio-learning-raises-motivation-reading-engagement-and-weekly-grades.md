@@ -50,3 +50,4 @@ Multilevel regression in the pre-registered RCT on 273 analyzed first-year psych
 - [Textbook reading time mediated the effect of audio-learning on exam grades](reading-time-mediation-audio-learning-exam-grades.md) — related
 - [Audio-learning improved exam grades through a serial path from motivation to reading time](serial-mediation-motivation-reading-time-exam-grades.md) — related
 - [Motivation did not mediate the effect of audio-learning on exam grades](motivation-does-not-mediate-exam-grade-effect.md) — related
+- [Instructor-designed AI innovations improved student learning in applied STEM classes, by 0.32 SD at the student level and 0.26 SD at the class level](instructor-designed-ai-improves-learning-rct.md) — related

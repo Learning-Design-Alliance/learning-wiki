@@ -45,6 +45,7 @@ The article recommends moving beyond a single representation for all learners: "
 - [Involve stakeholders in dashboard co-design and select visualizations that avoid ineffective practices](dashboard-stakeholder-co-design-strategy.md)
 - [Adaptive feedback designs that tailor feedback elaboration and representational format to learner profiles](adaptive-feedback-tailoring-elaboration-and-format.md)
 - [Adaptively time feedback to moments of declining attention or rising workload rather than delivering at fixed intervals](adaptive-timing-over-fixed-interval-feedback.md)
+- [Apply four visualization-guidance techniques for teacher-facing dashboards grounded in teachers' Visual Literacy](visual-literacy-dashboard-guidance-strategy.md)
 
 ## Examples
 -
